@@ -1,0 +1,24 @@
+name: Report a Project
+description: Report a broken, unsafe, or misclassified catalog entry
+title: "[Report]: "
+labels: ["catalog-report"]
+body:
+  - type: input
+    id: catalog-url
+    attributes:
+      label: Catalog Project URL
+    validations:
+      required: true
+  - type: dropdown
+    id: report-reason
+    attributes:
+      label: Report Reason
+      options: [Unavailable, Misclassified, Malicious or deceptive, Rights concern, Other]
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence and Details
+    validations:
+      required: true

@@ -1,0 +1,17 @@
+name: Appeal a Decision
+description: Appeal a moderation decision on a specific submission
+title: "[Appeal]: "
+labels: ["appeal"]
+body:
+  - type: input
+    id: submission-issue
+    attributes:
+      label: Submission Issue URL
+    validations:
+      required: true
+  - type: textarea
+    id: appeal-reason
+    attributes:
+      label: Reason for Appeal
+    validations:
+      required: true

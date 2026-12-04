@@ -1,0 +1,17 @@
+name: Update a Project
+description: Request a metadata correction for a catalog entry
+title: "[Update]: "
+labels: ["catalog-update"]
+body:
+  - type: input
+    id: catalog-url
+    attributes:
+      label: Catalog Project URL
+    validations:
+      required: true
+  - type: textarea
+    id: requested-change
+    attributes:
+      label: Requested Change
+    validations:
+      required: true

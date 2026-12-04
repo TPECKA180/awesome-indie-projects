@@ -1,0 +1,68 @@
+name: Submit a Project
+description: Add one public GitHub project to the AIP catalog
+title: "[Submission]: "
+labels: ["submission"]
+body:
+  - type: input
+    id: project-name
+    attributes:
+      label: Project Name
+      placeholder: "Example Project"
+    validations:
+      required: true
+  - type: input
+    id: repository-url
+    attributes:
+      label: GitHub Repository URL
+      placeholder: "https://github.com/owner/repository"
+    validations:
+      required: true
+  - type: textarea
+    id: short-description
+    attributes:
+      label: Short Description
+      description: One English sentence, 20–200 characters. No links or formatting.
+    validations:
+      required: true
+  - type: dropdown
+    id: main-category
+    attributes:
+      label: Main Category
+      options:
+        - Developer Tools
+        - Artificial Intelligence
+        - Games
+        - Productivity
+        - Education
+        - Science
+        - Design
+        - Multimedia
+        - Communication
+        - Security and Privacy
+        - Web Applications
+        - Mobile Applications
+        - Desktop Applications
+        - Libraries and Frameworks
+        - Operating Systems
+        - Data and Databases
+        - Hardware and Embedded
+        - Business and Finance
+        - Lifestyle
+        - Other Software
+    validations:
+      required: true
+  - type: input
+    id: topics
+    attributes:
+      label: Topics
+      description: Enter 1–5 comma-separated approved topics.
+      placeholder: "python, developer-tools"
+    validations:
+      required: true
+  - type: checkboxes
+    id: agreement
+    attributes:
+      label: Agreement
+      options:
+        - label: I accept the submission rules.
+          required: true

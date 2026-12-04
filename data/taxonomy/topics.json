@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "topics": [
+    "accessibility", "android", "api", "automation", "backend", "cli",
+    "cross-platform", "database", "desktop", "developer-tools", "education",
+    "embedded", "frontend", "game-development", "games", "github", "ios",
+    "javascript", "library", "linux", "macos", "mobile", "open-source",
+    "privacy", "productivity", "python", "rust", "security", "self-hosted",
+    "typescript", "web", "windows"
+  ]
+}
