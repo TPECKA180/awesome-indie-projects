@@ -2,28 +2,54 @@
 
 Awesome Indie Projects was created by TPECKA180.
 
+![Awesome Indie Projects — Small projects. Big ideas.](assets/aip-mark.svg)
+
 **Small projects. Big ideas. Equal opportunities.**
 
-AIP is being built as a free, international directory of independent software projects hosted on GitHub. Submissions are intended to be evaluated by published, deterministic rules on the maintainer’s local computer. There is no minimum star count.
+AIP is a free, international directory for independent software projects hosted on GitHub. It is designed to give new and experienced developers the same chance to be discovered.
 
-- **Status:** development; automated moderation and public catalog are not yet online.
-- **Submit a project:** GitHub Issue Form will be linked after repository setup.
-- **Browse the catalog:** [TPECKA180 GitHub Pages](https://tpecka180.github.io/awesome-indie-projects/) (publication pending).
-- **Rules:** see [MODERATION.md](MODERATION.md).
-- **Developer:** [TPECKA180](https://tpecka180.github.io/TPECKA180/).
+**Current status: early development.** The public catalog and preview submission form are online. The local review workflow is still being built, so submitted issues are not yet automatically processed.
+
+| Resource | Link |
+|---|---|
+| Public catalog | [awesome-indie-projects site](https://tpecka180.github.io/awesome-indie-projects/) |
+| Preview submission form | [Submit a project](https://github.com/TPECKA180/awesome-indie-projects/issues/new?template=submit-project.yml) |
+| Moderation rules | [MODERATION.md](MODERATION.md) |
+| Application source | [AIP Control Center and engine](application/) |
+| Developer | [TPECKA180 official website](https://tpecka180.github.io/TPECKA180/) |
+
+## What belongs in the catalog?
+
+Independent software across categories including developer tools, artificial intelligence, games, productivity, education, science, design, multimedia, communication, security, web, mobile, desktop, libraries, operating systems, data, hardware, business, and lifestyle.
+
+There is **no minimum star count**. Popularity and maintainer identity do not affect decisions. Adding a project is free. A reciprocal link, star, or subscription is never required. Any project badge is optional.
 
 ## AIP Algorithmic Brain
 
-The moderation engine is a local, deterministic Python component. Given the same rule version, catalog state, submission, and verified repository facts, it produces the same decision. It does not use AI, machine learning, paid APIs, or GitHub Actions. Network failures are retryable and do not count as approvals.
+The moderation engine is a local, deterministic Python component. The same rule version, catalog state, submission, and verified repository facts produce the same decision. It does not use AI, machine learning, paid APIs, GitHub Actions, or an external moderation server. Temporary API failures are retried instead of being treated as approvals.
 
-## Categories
+The initial rule set validates the Issue Form, repository visibility and contents, strict age greater than 14 days, the rolling 168-hour user limit, stable repository and owner IDs, category and topic values, and duplicate submissions. A personal repository must be submitted by the account whose immutable GitHub user ID owns it. Organization repositories remain pending until representative authority can be verified. No decision uses project stars, author followers, or stars given to AIP.
 
-The initial taxonomy is maintained in [`data/taxonomy/categories.json`](data/taxonomy/categories.json). It is designed to cover software broadly and will evolve through documented changes.
+The local Author Registry tracks stable user IDs, renamed usernames, submission counts, next eligible times, and private violation history. The public Developers directory shows only profile details and published projects.
+
+## Optional project badge
+
+Developers may choose to display an AIP badge after a listing is live. It is never required; see [docs/BADGE.md](docs/BADGE.md).
+
+## Live catalog statistics
+
+The current public data file lists **0 projects**. The count shown on the site and in the machine-readable JSON is generated from the catalog itself; no popularity estimates are displayed.
+
+## Categories and topics
+
+The versioned taxonomy is maintained in [data/taxonomy](data/taxonomy/). Each submission selects one category and one to five approved topics. The catalog is not limited to one programming language, operating system, or software field.
 
 ## Contributing
 
-The submission form and full review workflow are being prepared. Until the repository is configured, please do not treat this development repository as accepting live applications. See [CONTRIBUTING.md](CONTRIBUTING.md).
+See [CONTRIBUTING.md](CONTRIBUTING.md). The submission form is a preview until the GitHub App integration and controlled end-to-end test are complete.
 
-## License
+## Project relationship and licenses
 
-Application source code is MIT licensed. Original catalog metadata may be released under CC0 once the catalog is populated. Third-party projects retain their own licenses and rights; AIP does not relicense their code, artwork, or descriptions.
+AIP is an independent project. It is not affiliated with or endorsed by the Awesome Lists community or its maintainers.
+
+Application source code is MIT licensed in [LICENSE](LICENSE). Original catalog metadata may be dedicated under CC0 in [LICENSE-DATA](LICENSE-DATA), but that dedication does not cover third-party code, artwork, or descriptions. Each listed project retains its own rights and license.

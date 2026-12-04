@@ -4,8 +4,10 @@ AIP is in development; submissions are not yet being processed. When live, each 
 
 Descriptions must be one English text line, 20–200 characters, with no HTML, Markdown markup, or unrelated URLs. The project name must be 2–80 characters. Select one supported category and 1–5 topics from the published taxonomy. The applicant must accept the rules.
 
-A user may make one new submission per rolling 168 hours. The limit uses the immutable GitHub user ID and the issue creation time. Edits to the same submission do not reset it; replacing the repository is treated as a new submission. A project may have only one active submission and one catalog entry.
+A user may make one new submission per rolling 168 hours. The limit uses the immutable GitHub user ID and the issue creation time. Rejected, closed, or deleted issues do not erase local history. Edits to the same issue do not reset the limit when repository identity is unchanged. A repository identity change is E020 and must be submitted as a new issue. A project may have only one active submission and one catalog entry.
 
-There is no minimum star count. Popularity, account fame, and maintainer identity do not affect decisions. The rules apply equally to TPECKA180. Spam, fraud, and prohibited content are rejected.
+For personal repositories, the submitting account's immutable GitHub user ID must equal the repository owner's immutable ID. A login name, commit, or contributor role is not proof of ownership. Organization repositories require separate, verifiable authorization. If it cannot be confirmed, the request remains pending and is not published automatically.
 
-Decisions are deterministic for the same rules version, catalog state, submission, and verified repository facts. Transient API failures are retried and are not treated as approvals.
+There is no minimum star count. Project stars, developer followers, AIP stars, popularity, account fame, and maintainer identity do not affect decisions. The rules apply equally to TPECKA180. Spam, fraud, and prohibited content are rejected.
+
+The repository ID and owner ID are rechecked immediately before publication. A changed identity fails closed. Decisions are deterministic for the same rules version, catalog state, submission, and verified repository facts. Transient API failures are retried and are not treated as approvals.

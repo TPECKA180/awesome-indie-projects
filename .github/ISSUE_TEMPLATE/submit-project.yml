@@ -17,6 +17,14 @@ body:
       placeholder: "https://github.com/owner/repository"
     validations:
       required: true
+  - type: input
+    id: ownership-authorization
+    attributes:
+      label: Ownership Authorization
+      description: For a personal repository, enter N/A. For an organization repository, link public evidence that shows your authority to represent it. Organization submissions remain pending until authority can be verified.
+      placeholder: N/A or a public evidence URL
+    validations:
+      required: true
   - type: textarea
     id: short-description
     attributes:

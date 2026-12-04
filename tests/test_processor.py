@@ -1,0 +1,137 @@
+import asyncio
+from datetime import datetime, timedelta, timezone
+import hashlib
+
+from engine.aip.core import RepositoryFacts
+from engine.aip.store import CatalogStore
+from application.github_app import GitHubAPIError
+from application.processor import SubmissionProcessor
+
+
+UTC = timezone.utc
+NOW = datetime(2026, 12, 4, tzinfo=UTC)
+BODY = """### Project Name
+Living Planet
+
+### GitHub Repository URL
+https://github.com/example/living-planet
+
+### Ownership Authorization
+N/A
+
+### Short Description
+A civilization simulator for building and exploring virtual worlds.
+
+### Main Category
+Games
+
+### Topics
+games, python
+
+### Agreement
+- [x] I accept the submission rules.
+"""
+
+
+class FakeAppClient:
+    async def close(self):
+        pass
+
+
+class FakePublicClient:
+    def __init__(self, facts=None, *, user_id=7, error=None):
+        self.facts = facts
+        self.user_id = user_id
+        self.error = error
+
+    async def user_snapshot(self, login):
+        if self.error:
+            raise self.error
+        return {"user_id": self.user_id, "login": login, "profile_url": f"https://github.com/{login}"}
+
+    async def repository_facts(self, url):
+        if self.error:
+            raise self.error
+        return self.facts
+
+    async def close(self):
+        pass
+
+
+def issue(number=10, body=BODY, login="alice"):
+    return {
+        "number": number,
+        "created_at": (NOW-timedelta(days=1)).isoformat(),
+        "body": body,
+        "user": {"id": 7, "login": login, "html_url": f"https://github.com/{login}"},
+    }
+
+
+def facts(*, repo_id=42, owner_id=7, owner_type="User"):
+    return RepositoryFacts(
+        repo_id, "alice", "living-planet", True, False, NOW-timedelta(days=15),
+        owner_id=owner_id, owner_type=owner_type,
+        canonical_url="https://github.com/alice/living-planet",
+        verified_submitted_url="https://github.com/example/living-planet",
+    )
+
+
+def test_processor_rejects_third_party_personal_repo(tmp_path):
+    store = CatalogStore(tmp_path / "db.sqlite3")
+    processor = SubmissionProcessor(store, FakeAppClient(), FakePublicClient(facts(owner_id=8)))
+    result = asyncio.run(processor.evaluate_issue(issue(), now=NOW))
+    assert result.status == "rejected"
+    assert {"E018", "E019"}.issubset(result.reason_codes)
+    assert store.list_projects() == []
+
+
+def test_processor_keeps_organization_repo_pending_and_records_request(tmp_path):
+    store = CatalogStore(tmp_path / "db.sqlite3")
+    processor = SubmissionProcessor(store, FakeAppClient(), FakePublicClient(facts(owner_type="Organization", owner_id=900)))
+    result = asyncio.run(processor.evaluate_issue(issue(), now=NOW))
+    assert result.status == "pending"
+    with store.connect() as db:
+        row = db.execute("SELECT status,organization_id FROM organization_authorization_requests").fetchone()
+    assert tuple(row) == ("pending", 900)
+    assert store.list_projects() == []
+
+
+def test_processor_rejects_repository_identity_change_on_edit(tmp_path):
+    store = CatalogStore(tmp_path / "db.sqlite3")
+    body_hash = hashlib.sha256(BODY.encode()).hexdigest()
+    store.record_submission(issue_id=10, user_id=7, created_at=NOW-timedelta(days=1),
+                            repository_id=42, body_sha256=body_hash)
+    processor = SubmissionProcessor(store, FakeAppClient(), FakePublicClient(facts(repo_id=43)))
+    result = asyncio.run(processor.evaluate_issue(issue(), now=NOW))
+    assert result.status == "rejected"
+    assert result.reason_codes == ("E020",)
+
+
+def test_pre_publish_owner_change_fails_closed(tmp_path):
+    store = CatalogStore(tmp_path / "db.sqlite3")
+    processor = SubmissionProcessor(store, FakeAppClient(), FakePublicClient(facts(repo_id=42, owner_id=8)))
+    result = asyncio.run(processor.verify_ownership_before_publish(
+        issue_id=10, applicant_user_id=7,
+        repository_url="https://github.com/example/living-planet",
+        expected_repository_id=42, expected_owner_id=7,
+    ))
+    assert result.status == "rejected"
+    assert result.reason_codes == ("E017",)
+
+
+def test_user_id_mismatch_does_not_trust_login_name(tmp_path):
+    store = CatalogStore(tmp_path / "db.sqlite3")
+    processor = SubmissionProcessor(store, FakeAppClient(), FakePublicClient(facts(), user_id=999))
+    result = asyncio.run(processor.evaluate_issue(issue(), now=NOW))
+    assert result.status == "retry"
+    assert result.reason_codes == ("E015",)
+    assert store.list_projects() == []
+
+
+def test_temporary_identity_api_failure_is_retryable(tmp_path):
+    store = CatalogStore(tmp_path / "db.sqlite3")
+    error = GitHubAPIError(503, "unavailable")
+    processor = SubmissionProcessor(store, FakeAppClient(), FakePublicClient(error=error))
+    result = asyncio.run(processor.evaluate_issue(issue(), now=NOW))
+    assert result.status == "retry"
+    assert "E015" in result.reason_codes

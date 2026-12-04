@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="130" viewBox="0 0 520 130" role="img" aria-labelledby="title desc">
+  <title id="title">Awesome Indie Projects</title>
+  <desc id="desc">Original AIP mark with an open green square and an orange spark.</desc>
+  <rect x="7" y="13" width="96" height="96" rx="25" fill="#171c18" stroke="#a4f07a" stroke-width="4"/>
+  <path d="M37 78V46h14c11 0 18 5 18 15s-7 16-18 16H37Zm0 0v15" fill="none" stroke="#eef2ec" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="m77 36 4-12 4 12 12 4-12 4-4 12-4-12-12-4z" fill="#f2a66f"/>
+  <text x="126" y="65" fill="#eef2ec" font-family="Arial,sans-serif" font-size="32" font-weight="700">AWESOME INDIE</text>
+  <text x="126" y="99" fill="#a4f07a" font-family="Arial,sans-serif" font-size="25" letter-spacing="5">PROJECTS</text>
+</svg>

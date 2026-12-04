@@ -2,7 +2,7 @@
 from __future__ import annotations
 import json
 import sqlite3
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Iterable
 from .core import Decision, PriorSubmission
@@ -18,7 +18,38 @@ CREATE INDEX IF NOT EXISTS idx_submissions_repo_state ON submissions(repository_
 CREATE TABLE IF NOT EXISTS decisions (
   id INTEGER PRIMARY KEY AUTOINCREMENT, issue_id INTEGER NOT NULL REFERENCES submissions(issue_id),
   ruleset_version TEXT NOT NULL, status TEXT NOT NULL, reason_codes_json TEXT NOT NULL,
-  input_sha256 TEXT NOT NULL, decided_at TEXT NOT NULL
+  details_json TEXT NOT NULL DEFAULT '[]', input_sha256 TEXT NOT NULL, decided_at TEXT NOT NULL
+);
+CREATE TABLE IF NOT EXISTS projects (
+  repository_id INTEGER PRIMARY KEY, name TEXT NOT NULL, url TEXT NOT NULL,
+  description TEXT NOT NULL, category TEXT NOT NULL, topics_json TEXT NOT NULL,
+  status TEXT NOT NULL, added_at TEXT NOT NULL, source TEXT NOT NULL DEFAULT 'submission',
+  author_user_id INTEGER, author_login TEXT, owner_id INTEGER, owner_type TEXT
+);
+CREATE TABLE IF NOT EXISTS authors (
+  user_id INTEGER PRIMARY KEY, login TEXT NOT NULL, profile_url TEXT NOT NULL,
+  first_submission_at TEXT, last_submission_at TEXT, next_eligible_at TEXT,
+  total_submissions INTEGER NOT NULL DEFAULT 0, accepted_count INTEGER NOT NULL DEFAULT 0,
+  rejected_count INTEGER NOT NULL DEFAULT 0
+);
+CREATE TABLE IF NOT EXISTS author_usernames (
+  user_id INTEGER NOT NULL, login TEXT NOT NULL, first_seen_at TEXT NOT NULL,
+  last_seen_at TEXT NOT NULL, PRIMARY KEY(user_id,login)
+);
+CREATE TABLE IF NOT EXISTS author_violations (
+  id INTEGER PRIMARY KEY AUTOINCREMENT, user_id INTEGER NOT NULL, issue_id INTEGER NOT NULL,
+  reason_code TEXT NOT NULL, observed_at TEXT NOT NULL, UNIQUE(issue_id,reason_code)
+);
+CREATE TABLE IF NOT EXISTS ownership_checks (
+  id INTEGER PRIMARY KEY AUTOINCREMENT, issue_id INTEGER NOT NULL, repository_id INTEGER NOT NULL,
+  applicant_user_id INTEGER NOT NULL, repository_owner_id INTEGER, owner_type TEXT NOT NULL,
+  result TEXT NOT NULL, checked_at TEXT NOT NULL
+);
+CREATE TABLE IF NOT EXISTS organization_authorization_requests (
+  repository_id INTEGER NOT NULL, organization_id INTEGER NOT NULL, applicant_user_id INTEGER NOT NULL,
+  issue_id INTEGER NOT NULL, status TEXT NOT NULL DEFAULT 'pending',
+  created_at TEXT NOT NULL, evidence_url TEXT,
+  PRIMARY KEY(repository_id,applicant_user_id)
 );
 CREATE TABLE IF NOT EXISTS sync_state (key TEXT PRIMARY KEY, value TEXT NOT NULL);
 """
@@ -34,10 +65,21 @@ class CatalogStore:
         Path(self.path).parent.mkdir(parents=True, exist_ok=True)
         with self.connect() as db:
             db.executescript(SCHEMA)
+            existing = {row["name"] for row in db.execute("PRAGMA table_info(projects)")}
+            for name, sql_type in (
+                ("author_user_id", "INTEGER"), ("author_login", "TEXT"),
+                ("owner_id", "INTEGER"), ("owner_type", "TEXT"),
+            ):
+                if name not in existing:
+                    db.execute(f"ALTER TABLE projects ADD COLUMN {name} {sql_type}")
+            decision_columns = {row["name"] for row in db.execute("PRAGMA table_info(decisions)")}
+            if "details_json" not in decision_columns:
+                db.execute("ALTER TABLE decisions ADD COLUMN details_json TEXT NOT NULL DEFAULT '[]'")
 
     def connect(self) -> sqlite3.Connection:
         db = sqlite3.connect(self.path, timeout=15, isolation_level="DEFERRED")
         db.row_factory = sqlite3.Row
+        db.execute("PRAGMA foreign_keys = ON")
         db.execute("PRAGMA busy_timeout=15000")
         return db
 
@@ -50,25 +92,115 @@ class CatalogStore:
             if row:
                 if row["user_id"] != user_id or row["created_at"] != utc_iso(created_at):
                     raise ValueError("immutable issue identity or creation time changed")
-                db.execute("UPDATE submissions SET repository_id=?, body_sha256=? WHERE issue_id=?", (repository_id, body_sha256, issue_id))
+                db.execute(
+                    "UPDATE submissions SET repository_id=COALESCE(?,repository_id), body_sha256=? WHERE issue_id=?",
+                    (repository_id, body_sha256, issue_id),
+                )
                 return False
             db.execute("INSERT INTO submissions(issue_id,user_id,created_at,repository_id,body_sha256) VALUES(?,?,?,?,?)",
                        (issue_id,user_id,utc_iso(created_at),repository_id,body_sha256))
             return True
 
+    def get_submission(self, issue_id: int) -> dict[str, object] | None:
+        with self.connect() as db:
+            row = db.execute(
+                "SELECT issue_id,user_id,created_at,repository_id,body_sha256,state FROM submissions WHERE issue_id=?",
+                (issue_id,),
+            ).fetchone()
+        return dict(row) if row else None
+
+    def record_author_snapshot(
+        self, *, user_id: int, login: str, profile_url: str,
+        submitted_at: datetime, is_new_submission: bool,
+    ) -> None:
+        stamp = utc_iso(submitted_at)
+        with self.connect() as db:
+            db.execute("BEGIN IMMEDIATE")
+            db.execute(
+                """INSERT INTO author_usernames(user_id,login,first_seen_at,last_seen_at) VALUES(?,?,?,?)
+                   ON CONFLICT(user_id,login) DO UPDATE SET last_seen_at=excluded.last_seen_at""",
+                (user_id, login, stamp, stamp),
+            )
+            old = db.execute(
+                "SELECT login,profile_url,first_submission_at,last_submission_at,next_eligible_at,total_submissions "
+                "FROM authors WHERE user_id=?", (user_id,)
+            ).fetchone()
+            if old:
+                latest = max(filter(None, (old["last_submission_at"], stamp))) if is_new_submission else old["last_submission_at"]
+                first = min(filter(None, (old["first_submission_at"], stamp))) if is_new_submission else old["first_submission_at"]
+                next_at = utc_iso(datetime.fromisoformat(latest) + timedelta(hours=168)) if latest else None
+                db.execute(
+                    """UPDATE authors SET login=?,profile_url=?,first_submission_at=?,last_submission_at=?,
+                       next_eligible_at=?,total_submissions=total_submissions+? WHERE user_id=?""",
+                    (login, profile_url, first, latest, next_at, int(is_new_submission), user_id),
+                )
+            else:
+                next_at = utc_iso(submitted_at + timedelta(hours=168)) if is_new_submission else None
+                db.execute(
+                    """INSERT INTO authors(user_id,login,profile_url,first_submission_at,last_submission_at,
+                       next_eligible_at,total_submissions) VALUES(?,?,?,?,?,?,?)""",
+                    (user_id, login, profile_url, stamp if is_new_submission else None,
+                     stamp if is_new_submission else None, next_at, int(is_new_submission)),
+                )
+
+    def save_ownership_check(
+        self, *, issue_id: int, repository_id: int, applicant_user_id: int,
+        repository_owner_id: int | None, owner_type: str, result: str, checked_at: datetime,
+    ) -> None:
+        with self.connect() as db:
+            db.execute(
+                """INSERT INTO ownership_checks(issue_id,repository_id,applicant_user_id,
+                   repository_owner_id,owner_type,result,checked_at) VALUES(?,?,?,?,?,?,?)""",
+                (issue_id, repository_id, applicant_user_id, repository_owner_id,
+                 owner_type, result, utc_iso(checked_at)),
+            )
+
+    def request_organization_authorization(
+        self, *, repository_id: int, organization_id: int, applicant_user_id: int,
+        issue_id: int, created_at: datetime, evidence_url: str | None = None,
+    ) -> None:
+        with self.connect() as db:
+            db.execute(
+                """INSERT INTO organization_authorization_requests(repository_id,organization_id,
+                   applicant_user_id,issue_id,status,created_at,evidence_url) VALUES(?,?,?,?,?,?,?)
+                   ON CONFLICT(repository_id,applicant_user_id) DO UPDATE SET
+                   issue_id=excluded.issue_id,evidence_url=excluded.evidence_url""",
+                (repository_id, organization_id, applicant_user_id, issue_id, "pending",
+                 utc_iso(created_at), evidence_url),
+            )
+
     def prior_submissions(self, user_id: int) -> tuple[PriorSubmission, ...]:
         with self.connect() as db:
             rows = db.execute("SELECT issue_id,user_id,created_at,repository_id,state FROM submissions WHERE user_id=? ORDER BY created_at,issue_id", (user_id,)).fetchall()
-        return tuple(PriorSubmission(r["user_id"], datetime.fromisoformat(r["created_at"]), r["repository_id"], r["issue_id"], r["state"] in {"queued","accepted"}) for r in rows)
+        return tuple(PriorSubmission(r["user_id"], datetime.fromisoformat(r["created_at"]), r["repository_id"], r["issue_id"], r["state"] in {"queued","retry","pending","accepted"}) for r in rows)
 
     def save_decision(self, issue_id: int, decision: Decision, input_sha256: str, decided_at: datetime) -> None:
         with self.connect() as db:
             db.execute("BEGIN IMMEDIATE")
-            if not db.execute("SELECT 1 FROM submissions WHERE issue_id=?", (issue_id,)).fetchone():
+            row = db.execute("SELECT user_id,state FROM submissions WHERE issue_id=?", (issue_id,)).fetchone()
+            if not row:
                 raise KeyError(f"unknown issue {issue_id}")
-            db.execute("INSERT INTO decisions(issue_id,ruleset_version,status,reason_codes_json,input_sha256,decided_at) VALUES(?,?,?,?,?,?)",
-                       (issue_id, decision.ruleset_version, decision.status, json.dumps(decision.reason_codes), input_sha256, utc_iso(decided_at)))
+            db.execute("INSERT INTO decisions(issue_id,ruleset_version,status,reason_codes_json,details_json,input_sha256,decided_at) VALUES(?,?,?,?,?,?,?)",
+                       (issue_id, decision.ruleset_version, decision.status,
+                        json.dumps(decision.reason_codes), json.dumps(decision.details),
+                        input_sha256, utc_iso(decided_at)))
             db.execute("UPDATE submissions SET state=? WHERE issue_id=?", (decision.status, issue_id))
+            user_id, old_state = row["user_id"], row["state"]
+            if old_state != decision.status:
+                if old_state == "accepted":
+                    db.execute("UPDATE authors SET accepted_count=MAX(0,accepted_count-1) WHERE user_id=?", (user_id,))
+                elif old_state == "rejected":
+                    db.execute("UPDATE authors SET rejected_count=MAX(0,rejected_count-1) WHERE user_id=?", (user_id,))
+                if decision.status == "accepted":
+                    db.execute("UPDATE authors SET accepted_count=accepted_count+1 WHERE user_id=?", (user_id,))
+                elif decision.status == "rejected":
+                    db.execute("UPDATE authors SET rejected_count=rejected_count+1 WHERE user_id=?", (user_id,))
+            if decision.status == "rejected":
+                for code in decision.reason_codes:
+                    db.execute(
+                        "INSERT OR IGNORE INTO author_violations(user_id,issue_id,reason_code,observed_at) VALUES(?,?,?,?)",
+                        (user_id, issue_id, code, utc_iso(decided_at)),
+                    )
 
     def set_sync_state(self, key: str, value: str) -> None:
         with self.connect() as db:
@@ -78,3 +210,152 @@ class CatalogStore:
         with self.connect() as db:
             row = db.execute("SELECT value FROM sync_state WHERE key=?", (key,)).fetchone()
         return row[0] if row else None
+
+    def active_repository_ids(self, *, exclude_issue_id: int | None = None) -> set[int]:
+        with self.connect() as db:
+            if exclude_issue_id is None:
+                rows = db.execute(
+                    "SELECT DISTINCT repository_id FROM submissions "
+                    "WHERE repository_id IS NOT NULL AND state IN ('queued','retry','pending','accepted')"
+                ).fetchall()
+            else:
+                rows = db.execute(
+                    "SELECT DISTINCT repository_id FROM submissions "
+                    "WHERE repository_id IS NOT NULL AND state IN ('queued','retry','pending','accepted') AND issue_id<>?",
+                    (exclude_issue_id,),
+                ).fetchall()
+        return {int(row[0]) for row in rows}
+
+    def catalog_repository_ids(self) -> set[int]:
+        with self.connect() as db:
+            rows = db.execute("SELECT repository_id FROM projects WHERE status <> 'removed'").fetchall()
+        return {int(row[0]) for row in rows}
+
+    def put_project(
+        self, *, repository_id: int, name: str, url: str, description: str,
+        category: str, topics: Iterable[str], added_at: datetime, status: str = "active",
+        source: str = "submission", author_user_id: int | None = None,
+        author_login: str | None = None, owner_id: int | None = None, owner_type: str = "User",
+    ) -> None:
+        with self.connect() as db:
+            db.execute(
+                """INSERT INTO projects(repository_id,name,url,description,category,topics_json,status,added_at,source,
+                   author_user_id,author_login,owner_id,owner_type)
+                   VALUES(?,?,?,?,?,?,?,?,?,?,?,?,?)
+                   ON CONFLICT(repository_id) DO UPDATE SET
+                   name=excluded.name,url=excluded.url,description=excluded.description,
+                   category=excluded.category,topics_json=excluded.topics_json,
+                   status=excluded.status,source=excluded.source,author_user_id=excluded.author_user_id,
+                   author_login=excluded.author_login,owner_id=excluded.owner_id,owner_type=excluded.owner_type""",
+                (repository_id, name, url, description, category,
+                 json.dumps(sorted(set(topics))), status, utc_iso(added_at), source,
+                 author_user_id, author_login, owner_id, owner_type),
+            )
+
+    def list_projects(self) -> list[dict[str, object]]:
+        with self.connect() as db:
+            rows = db.execute(
+                "SELECT p.repository_id,p.name,p.url,p.description,p.category,p.topics_json,p.status,p.added_at,p.source,"
+                "p.author_user_id,COALESCE(a.login,p.author_login) AS author_login,a.profile_url AS author_profile_url "
+                "FROM projects p LEFT JOIN authors a ON a.user_id=p.author_user_id "
+                "WHERE p.status <> 'removed' ORDER BY p.name COLLATE NOCASE,p.repository_id"
+            ).fetchall()
+        return [
+            {
+                "repository_id": row["repository_id"], "name": row["name"], "url": row["url"],
+                "description": row["description"], "category": row["category"],
+                "topics": json.loads(row["topics_json"]), "status": row["status"],
+                "added_at": row["added_at"], "source": row["source"],
+                "author_user_id": row["author_user_id"], "author_login": row["author_login"],
+                "author_profile_url": row["author_profile_url"],
+            }
+            for row in rows
+        ]
+
+    def dashboard_counts(self) -> dict[str, int]:
+        with self.connect() as db:
+            submissions = db.execute("SELECT COUNT(*) FROM submissions").fetchone()[0]
+            accepted = db.execute("SELECT COUNT(*) FROM submissions WHERE state='accepted'").fetchone()[0]
+            rejected = db.execute("SELECT COUNT(*) FROM submissions WHERE state='rejected'").fetchone()[0]
+            projects = db.execute("SELECT COUNT(*) FROM projects WHERE status <> 'removed'").fetchone()[0]
+            authors = db.execute("SELECT COUNT(*) FROM authors").fetchone()[0]
+        return {
+            "projects": int(projects), "submissions": int(submissions),
+            "accepted": int(accepted), "rejected": int(rejected), "authors": int(authors),
+        }
+
+    def list_authors(self) -> list[dict[str, object]]:
+        with self.connect() as db:
+            rows = db.execute(
+                """SELECT a.user_id,a.login,a.profile_url,a.first_submission_at,a.last_submission_at,
+                   a.next_eligible_at,a.total_submissions,a.accepted_count,a.rejected_count,
+                   COUNT(DISTINCT p.repository_id) AS project_count
+                   FROM authors a LEFT JOIN projects p ON p.author_user_id=a.user_id AND p.status<>'removed'
+                   GROUP BY a.user_id ORDER BY a.login COLLATE NOCASE"""
+            ).fetchall()
+        return [dict(row) for row in rows]
+
+    def author_violations(self, user_id: int) -> list[dict[str, object]]:
+        with self.connect() as db:
+            rows = db.execute(
+                "SELECT issue_id,reason_code,observed_at FROM author_violations WHERE user_id=? ORDER BY observed_at",
+                (user_id,),
+            ).fetchall()
+        return [dict(row) for row in rows]
+
+    def list_submissions(self, states: set[str] | None = None) -> list[dict[str, object]]:
+        query = """
+            SELECT s.issue_id,s.user_id,a.login,s.created_at,s.repository_id,s.state,
+                   d.reason_codes_json,d.details_json,d.decided_at
+            FROM submissions s
+            LEFT JOIN authors a ON a.user_id=s.user_id
+            LEFT JOIN decisions d ON d.id=(
+              SELECT MAX(d2.id) FROM decisions d2 WHERE d2.issue_id=s.issue_id
+            )
+        """
+        params: tuple[object, ...] = ()
+        if states:
+            ordered = sorted(states)
+            query += " WHERE s.state IN (" + ",".join("?" for _ in ordered) + ")"
+            params = tuple(ordered)
+        query += " ORDER BY s.created_at DESC,s.issue_id DESC"
+        with self.connect() as db:
+            rows = db.execute(query, params).fetchall()
+        return [
+            {
+                "issue_id": row["issue_id"], "user_id": row["user_id"], "login": row["login"],
+                "created_at": row["created_at"], "repository_id": row["repository_id"],
+                "state": row["state"],
+                "reason_codes": json.loads(row["reason_codes_json"] or "[]"),
+                "details": json.loads(row["details_json"] or "[]"), "decided_at": row["decided_at"],
+            }
+            for row in rows
+        ]
+
+    def audit_entries(self, limit: int = 500) -> list[dict[str, object]]:
+        with self.connect() as db:
+            rows = db.execute(
+                "SELECT id,issue_id,ruleset_version,status,reason_codes_json,details_json,input_sha256,decided_at "
+                "FROM decisions ORDER BY id DESC LIMIT ?", (max(1, min(int(limit), 5000)),)
+            ).fetchall()
+        return [
+            {
+                "decision_id": row["id"], "issue_id": row["issue_id"],
+                "ruleset_version": row["ruleset_version"], "status": row["status"],
+                "reason_codes": json.loads(row["reason_codes_json"]),
+                "details": json.loads(row["details_json"] or "[]"),
+                "input_sha256": row["input_sha256"], "decided_at": row["decided_at"],
+            }
+            for row in rows
+        ]
+
+    def duplicate_repository_groups(self) -> list[dict[str, object]]:
+        with self.connect() as db:
+            rows = db.execute(
+                """SELECT repository_id,COUNT(*) AS issue_count,
+                   GROUP_CONCAT(issue_id, ',') AS issue_ids
+                   FROM submissions WHERE repository_id IS NOT NULL
+                   GROUP BY repository_id HAVING COUNT(*) > 1 ORDER BY issue_count DESC,repository_id"""
+            ).fetchall()
+        return [{"repository_id": r["repository_id"], "issue_count": r["issue_count"],
+                 "issue_ids": r["issue_ids"]} for r in rows]
