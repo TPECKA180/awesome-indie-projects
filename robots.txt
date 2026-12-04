@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://tpecka180.github.io/awesome-indie-projects/sitemap.xml

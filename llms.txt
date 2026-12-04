@@ -1,0 +1,8 @@
+# Awesome Indie Projects
+
+> A free catalog of independent software projects. Created by TPECKA180.
+
+- [Catalog](https://tpecka180.github.io/awesome-indie-projects/catalog.html): browse current listings.
+- [Rules](https://tpecka180.github.io/awesome-indie-projects/rules.html): published admission rules.
+- [Machine-readable catalog](https://tpecka180.github.io/awesome-indie-projects/projects.json): JSON data.
+- [Source repository](https://github.com/TPECKA180/awesome-indie-projects).

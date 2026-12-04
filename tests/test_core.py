@@ -73,3 +73,14 @@ def test_at_168_hour_boundary_quota_is_available():
 
 def test_missing_repository_facts_retry_instead_of_accepting():
     assert decision(repository=None).status == "retry"
+
+
+def test_store_persists_issue_creation_and_edit_without_new_quota(tmp_path):
+    from aip.store import CatalogStore
+    store = CatalogStore(tmp_path / "catalog.sqlite3")
+    assert store.record_submission(issue_id=501, user_id=7, created_at=BASE, repository_id=42, body_sha256="first") is True
+    assert store.record_submission(issue_id=501, user_id=7, created_at=BASE, repository_id=43, body_sha256="edited") is False
+    prior = store.prior_submissions(7)
+    assert len(prior) == 1 and prior[0].repository_id == 43 and prior[0].created_at == BASE
+    with __import__("pytest").raises(ValueError):
+        store.record_submission(issue_id=501, user_id=7, created_at=BASE+timedelta(seconds=1), repository_id=42, body_sha256="bad")
