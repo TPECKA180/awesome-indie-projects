@@ -2,11 +2,11 @@
 
 Local verification on Python 3.12.7 and pytest 8.4.2 (2026-12-05):
 
-- python -m pytest -q: **38 passed**.
+- python -m pytest -q: **39 passed**, including Control Center Russian/English switching, localized table values, and visible-label coverage.
 - python -m compileall -q engine application site tests benchmarks: completed successfully.
 - python site/build_site.py: generated the static site successfully with 0 catalog projects.
-- PySide6 window construction: succeeded in offscreen mode with 15 navigation screens and an empty database (previous verification).
-- PyInstaller one-file windowed executable: rebuilt after the SQLite connection fix, launched from `F:\AIP\BUILD\AIP_Control_Center.exe`, and verified with a successful GitHub connection check plus a completed zero-issue Dry Run. SHA-256: `95acda9c8872354960e11637b840115d3ef1041803b62ee6368d1af353226ede`.
+- PySide6 window construction: succeeded in offscreen mode with 15 navigation screens and an empty database; UI tests check Russian text on all screens and switching back to English.
+- PyInstaller one-file windowed executable: rebuilt after the SQLite connection fix and full Control Center localization, then launched and observed with a Russian dashboard, menu, buttons, cards, and status text. SHA-256: `e94ff271c298f6ef5c3b6eca6774992fe2a90ba7d950c600fde57e2a20c0990e`.
 - On 2026-12-05, Windows Credential Manager import and readback were verified using chunked storage for a GitHub App PEM key; the key contents were not logged.
 - Mocked GitHub App checks verify RS256 JWT signing, one-repository token scoping, required permission validation, public anonymous requests, and empty-repository detection.
 - Ownership tests cover personal owner match/mismatch by stable ID, pending organization submissions, a changed repository identity on issue edit, pre-publish owner changes, and retry on temporary API failure.

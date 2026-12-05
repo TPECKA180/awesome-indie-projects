@@ -43,7 +43,132 @@ RU = {
     "Start": "Запуск", "Pause": "Пауза", "Stop": "Стоп", "Process Now": "Проверить сейчас",
     "Dry Run": "Пробный запуск", "Synchronize": "Синхронизация", "Backup": "Резервная копия",
     "Emergency Stop": "Аварийная остановка",
+    "GitHub Connection": "Подключение к GitHub",
+    "The GitHub App must be installed only on TPECKA180/awesome-indie-projects. The private key is stored in Windows Credential Manager and is never written to settings.json.":
+        "GitHub App должна быть установлена только для TPECKA180/awesome-indie-projects. Приватный ключ хранится в Диспетчере учётных данных Windows и не записывается в settings.json.",
+    "GitHub App ID": "Идентификатор GitHub App", "Installation ID": "Идентификатор установки",
+    "App ID": "Идентификатор App", "Save IDs": "Сохранить идентификаторы",
+    "Import private key": "Импортировать приватный ключ", "Test connection": "Проверить подключение",
+    "Connection is not configured.": "Подключение не настроено.",
+    "IDs must be positive integers.": "Идентификаторы должны быть положительными целыми числами.",
+    "App and installation IDs saved locally.": "Идентификаторы App и установки сохранены локально.",
+    "Invalid configuration": "Некорректные настройки",
+    "Select GitHub App PEM private key": "Выберите PEM-файл приватного ключа GitHub App",
+    "PEM key (*.pem);;All files (*)": "PEM-ключ (*.pem);;Все файлы (*)",
+    "Private key imported into Windows Credential Manager. Remove the downloaded key file from Downloads.":
+        "Приватный ключ импортирован в Диспетчер учётных данных Windows. Удалите загруженный файл ключа из папки «Загрузки».",
+    "Key import failed": "Не удалось импортировать ключ",
+    "Dry Run is the only processing mode available.": "Сейчас доступен только пробный запуск без изменений в GitHub.",
+    "Projects": "Проекты", "Submissions": "Заявки", "Accepted": "Принятые", "Rejected": "Отклонённые",
+    "Connect the GitHub App to inspect submission issues. No write operation is enabled in this build.":
+        "Подключите GitHub App, чтобы просматривать заявки. В этой версии запись в GitHub отключена.",
+    "Author Registry": "Реестр авторов",
+    "Accounts are keyed by immutable GitHub user ID. Renamed usernames remain in the private local history.":
+        "Учётные записи связываются с неизменяемым ID пользователя GitHub. История прежних имён хранится локально и не публикуется.",
+    "GitHub ID": "ID GitHub", "Username": "Имя пользователя", "Profile": "Профиль",
+    "First submission": "Первая заявка", "Last submission": "Последняя заявка",
+    "Next eligible": "Следующая заявка с", "Accepted": "Принятые", "Rejected": "Отклонённые",
+    "GitHub API Statistics": "Статистика GitHub API",
+    "No GitHub API requests have been made in this session.": "В этом сеансе запросов к GitHub API ещё не было.",
+    "not reported by GitHub": "GitHub не сообщил значение",
+    "Private local author history keyed by immutable GitHub user ID. Public developer pages contain only published project information.":
+        "Закрытая локальная история авторов по неизменяемому ID GitHub. На публичных страницах разработчиков показываются только опубликованные проекты.",
+    "New and retryable submission records fetched from the GitHub App issue queue.": "Новые заявки и заявки, ожидающие повторной проверки из очереди GitHub App.",
+    "Queued, retryable, and organization-pending submissions. Processing is currently Dry Run only.": "Заявки в очереди, ожидающие повтора или подтверждения организации. Сейчас доступен только пробный запуск.",
+    "Locally recorded catalog projects. Live publication is not enabled in this build.": "Проекты, записанные в локальный каталог. Публикация в GitHub в этой версии отключена.",
+    "Rejected decisions and deterministic reason codes from the local audit database.": "Отклонённые заявки и коды причин из локального журнала решений.",
+    "Repository IDs appearing in more than one submission record.": "ID репозиториев, встречающиеся более чем в одной заявке.",
+    "Versioned taxonomy values and local project counts.": "Версионированный список категорий и локальные числа проектов.",
+    "Rule set 1.0.0. Deterministic parsing and checks run locally without AI or machine learning.": "Набор правил 1.0.0. Разбор и проверки выполняются локально по детерминированным правилам, без ИИ и машинного обучения.",
+    "App private key storage uses the Windows keyring backend. Tokens are held in memory and redacted.": "Приватный ключ App хранится в защищённом хранилище Windows. Токены находятся только в памяти и скрываются в журналах.",
+    "API usage and rate-limit telemetry will be displayed after a GitHub App connection.": "Статистика API и лимитов запросов появится после подключения GitHub App.",
+    "No automated publication has been performed.": "Автоматических публикаций пока не было.",
+    "Decision snapshots and reason codes are recorded in the local SQLite database.": "Решения и коды причин записываются в локальную базу SQLite.",
+    "Create a consistent SQLite backup in F:\\AIP\\BACKUPS.": "Создание согласованной резервной копии SQLite в F:\\AIP\\BACKUPS.",
+    "This view is not implemented yet.": "Этот экран ещё не реализован.",
+    "Offline · Dry Run": "Нет подключения · пробный запуск",
+    "A task is already running.": "Задача уже выполняется.",
+    "Connected · Dry Run": "Подключено · пробный запуск",
+    "all rules passed": "все правила пройдены", "No open submissions found.": "Открытых заявок нет.",
+    "Connection unavailable": "Нет подключения",
+    "Dry Run stopped. No GitHub writes were made.": "Пробный запуск остановлен. Изменений в GitHub не было.",
+    "AIP task failed": "Ошибка задачи AIP", "GitHub connection": "Подключение к GitHub",
+    "Save valid App ID and Installation ID first.": "Сначала сохраните корректные ID App и установки.",
+    "GitHub App connection verified. Processing remains Dry Run only.": "Подключение GitHub App проверено. Обработка по-прежнему выполняется только в пробном режиме.",
+    "Configure the GitHub App to run a Dry Run.": "Настройте GitHub App, чтобы запустить пробную проверку.",
+    "Dry Run completed. No GitHub writes were made.": "Пробная проверка завершена. Изменений в GitHub не было.",
+    "Automatic Dry Run · 60 seconds": "Автопроверка без изменений · 60 секунд",
+    "Paused · Dry Run": "Приостановлено · пробный режим", "Stopped · Dry Run": "Остановлено · пробный режим",
+    "Emergency stop · remote writes disabled": "Аварийная остановка · запись в GitHub отключена",
+    "Automatic polling is stopped. This build performs no remote writes.": "Автоматическая проверка остановлена. Эта версия не вносит изменений в GitHub.",
+    "Emergency stop": "Аварийная остановка", "Backup complete": "Резервная копия создана",
+    "Database backup saved to:\n": "Резервная копия базы сохранена:\n",
+    "Backup failed": "Не удалось создать резервную копию",
+    "installation token expires": "Срок действия токена установки",
+    "app permissions": "Разрешения приложения", "app rate limit remaining": "Остаток лимита запросов приложения",
+    "app rate limit reset": "Сброс лимита запросов приложения",
+    "public rate limit remaining": "Остаток лимита публичного API",
+    "public rate limit reset": "Сброс лимита публичного API",
+    "queued": "в очереди", "retry": "повторная проверка", "pending": "ожидание",
+    "accepted": "принята", "rejected": "отклонена",
+    "issue_id": "ID заявки", "login": "Имя пользователя", "user_id": "ID пользователя",
+    "created_at": "Дата создания", "repository_id": "ID репозитория", "state": "Статус", "status": "Статус",
+    "reason_codes": "Коды причин", "details": "Подробности", "name": "Название",
+    "url": "Ссылка", "category": "Категория", "topics": "Темы", "author_login": "Автор",
+    "added_at": "Дата добавления", "decision_id": "ID решения", "ruleset_version": "Версия правил",
+    "input_sha256": "SHA-256 входных данных", "decided_at": "Дата решения",
+    "issue_count": "Количество заявок", "issue_ids": "ID заявок",
+    "The selected file is not a valid unencrypted RSA PEM private key": "Выбранный файл не является незашифрованным PEM-ключом RSA.",
+    "Expected an RSA PEM private key": "Требуется PEM-файл приватного ключа RSA.",
+    "GitHub App keys must use RSA": "Ключи GitHub App должны использовать алгоритм RSA.",
+    "A protected Windows Credential Manager keyring is unavailable": "Защищённое хранилище учётных данных Windows недоступно.",
+    "GitHub App private key record is incomplete": "Запись приватного ключа GitHub App неполная.",
+    "GitHub App private key is not configured in Windows Credential Manager": "Приватный ключ GitHub App не настроен в Диспетчере учётных данных Windows.",
+    "Could not sign GitHub App JWT with the configured key": "Не удалось подписать JWT GitHub App настроенным ключом.",
+    "installation token request failed": "не удалось получить токен установки",
+    "GitHub returned an incomplete installation token response": "GitHub вернул неполные данные токена установки.",
+    "GitHub App client is restricted to the AIP repository": "Клиент GitHub App ограничен репозиторием AIP.",
+    "Every mutating request must explicitly pass write=True": "Для каждого запроса, изменяющего данные, требуется явное разрешение write=True.",
+    "Writes are disabled until GitHub App permissions are verified": "Запись отключена, пока разрешения GitHub App не проверены.",
+    "rate limit pause is active": "действует пауза из-за лимита запросов",
+    "public API rate limit pause is active": "действует пауза из-за лимита публичного API",
+    "GitHub API redirected outside api.github.com": "GitHub API перенаправил запрос за пределы api.github.com.",
+    "Repository URL is not canonical": "Ссылка на репозиторий не соответствует допустимому формату.",
+    "Repository is not public": "Репозиторий не является публичным.",
+    "Invalid GitHub login": "Некорректное имя пользователя GitHub.",
+    "GitHub timestamp has no timezone": "Временная метка GitHub не содержит часовой пояс.",
+    "Windows local application data directory is unavailable": "Локальная папка данных приложения Windows недоступна.",
+    "immutable issue identity or creation time changed": "Изменились неизменяемые данные заявки или время её создания.",
 }
+
+
+def translate_text(value: str, language: str) -> str:
+    """Translate known application text while leaving user data and identifiers intact."""
+    if "\n" in value:
+        return "\n".join(translate_text(line, language) for line in value.split("\n"))
+    if value.startswith(("Issue #", "Заявка #")) and ": " in value:
+        prefix, _, remainder = value.partition(": ")
+        number_text = prefix.removeprefix("Issue #").removeprefix("Заявка #")
+        localized_prefix = "Заявка #" if language == "Русский" else "Issue #"
+        status, marker, detail = remainder.partition(" — ")
+        localized_status = translate_text(status, language)
+        return f"{localized_prefix}{number_text}: {localized_status}{marker}{detail}"
+    if ": " in value:
+        heading, remainder = value.split(": ", 1)
+        translated_heading = translate_text(heading, language)
+        if translated_heading != heading:
+            return f"{translated_heading}: {remainder}"
+    if value.startswith("GitHub API ") and language == "Русский":
+        prefix, separator, message = value.partition(": ")
+        if separator:
+            code = prefix.removeprefix("GitHub API ")
+            return f"Ошибка GitHub API ({code}): {translate_text(message, language)}"
+    if language != "Русский":
+        reverse: dict[str, str] = {}
+        for source, translated in RU.items():
+            reverse.setdefault(translated, source)
+        return reverse.get(value, value)
+    return RU.get(value, value)
 
 
 class WorkerSignals(QObject):
@@ -117,26 +242,41 @@ class SettingsPanel(QWidget):
     @Slot()
     def save_ids(self):
         try:
-            app_id = int(self.app_id.text().strip())
-            installation_id = int(self.installation_id.text().strip())
+            app_id_text = self.app_id.text().strip()
+            installation_id_text = self.installation_id.text().strip()
+            if not app_id_text.isdecimal() or not installation_id_text.isdecimal():
+                raise ValueError("IDs must be positive integers.")
+            app_id = int(app_id_text)
+            installation_id = int(installation_id_text)
             if app_id <= 0 or installation_id <= 0:
                 raise ValueError("IDs must be positive integers.")
             save_config(app_id, installation_id)
             self.message.setText("App and installation IDs saved locally.")
+            self.main.apply_translations()
         except Exception as exc:
-            QMessageBox.warning(self, "Invalid configuration", str(exc))
+            QMessageBox.warning(
+                self, translate_text("Invalid configuration", self.main.language),
+                translate_text(str(exc), self.main.language),
+            )
 
     @Slot()
     def import_key(self):
-        filename, _ = QFileDialog.getOpenFileName(self, "Select GitHub App PEM private key", "", "PEM key (*.pem);;All files (*)")
+        filename, _ = QFileDialog.getOpenFileName(
+            self, translate_text("Select GitHub App PEM private key", self.main.language), "",
+            translate_text("PEM key (*.pem);;All files (*)", self.main.language),
+        )
         if not filename:
             return
         try:
             pem = Path(filename).read_text(encoding="utf-8")
             store_private_key_in_keyring(pem)
             self.message.setText("Private key imported into Windows Credential Manager. Remove the downloaded key file from Downloads.")
+            self.main.apply_translations()
         except Exception as exc:
-            QMessageBox.warning(self, "Key import failed", str(exc))
+            QMessageBox.warning(
+                self, translate_text("Key import failed", self.main.language),
+                translate_text(str(exc), self.main.language),
+            )
 
 
 class DashboardPanel(QWidget):
@@ -439,6 +579,7 @@ class MainWindow(QMainWindow):
             QPushButton:hover { border-color:#a4f07a; }
             QLineEdit,QComboBox { background:#171c18; border:1px solid #39433b; border-radius:5px; padding:7px; }
         """)
+        self.language_choice.setCurrentText("Русский")
 
     def select_page(self, name: str):
         self.stack.setCurrentWidget(self.pages[name])
@@ -448,9 +589,27 @@ class MainWindow(QMainWindow):
     @Slot(str)
     def change_language(self, language: str):
         self.language = language
-        russian = language == "Русский"
-        for key, button in self.nav_buttons:
-            button.setText(RU.get(key, key) if russian else key)
+        self.apply_translations()
+
+    def apply_translations(self):
+        """Refresh visible labels, buttons, form hints, and table text."""
+        self.setWindowTitle(translate_text("AIP Control Center", self.language))
+        for label in self.findChildren(QLabel):
+            label.setText(translate_text(label.text(), self.language))
+        for button in self.findChildren(QPushButton):
+            button.setText(translate_text(button.text(), self.language))
+        for field in self.findChildren(QLineEdit):
+            field.setPlaceholderText(translate_text(field.placeholderText(), self.language))
+        for table in self.findChildren(QTableWidget):
+            for column in range(table.columnCount()):
+                header = table.horizontalHeaderItem(column)
+                if header:
+                    header.setText(translate_text(header.text(), self.language))
+            for row in range(table.rowCount()):
+                for column in range(table.columnCount()):
+                    item = table.item(row, column)
+                    if item:
+                        item.setText(translate_text(item.text(), self.language))
 
     def _config(self) -> AppConfig | None:
         try:
@@ -461,7 +620,9 @@ class MainWindow(QMainWindow):
 
     def _launch(self, coroutine_factory, success_message: str):
         if self.current_task is not None:
-            QMessageBox.information(self, "AIP", "A task is already running.")
+            QMessageBox.information(
+                self, "AIP", translate_text("A task is already running.", self.language),
+            )
             return
         worker = AsyncWorker(coroutine_factory)
         self.current_task = worker
@@ -486,23 +647,30 @@ class MainWindow(QMainWindow):
             result = result.get("decisions", result)
         if isinstance(result, list):
             self.dashboard.detail.setText(
-                "\n".join(f"Issue #{number}: {decision.status} — {', '.join(decision.reason_codes) or 'all rules passed'}"
+                "\n".join(f"{translate_text('Issue #', self.language)}{number}: "
+                          f"{translate_text(decision.status, self.language)} — "
+                          f"{', '.join(decision.reason_codes) or translate_text('all rules passed', self.language)}"
                           f"{'; ' + ', '.join(decision.details) if decision.details else ''}"
                           for number, decision in result) or "No open submissions found."
             )
+        self.apply_translations()
 
     @Slot(str)
     def _task_failed(self, error: str):
         self.current_task = None
         self.footer_status.setText("Connection unavailable")
         self.dashboard.status.setText("Dry Run stopped. No GitHub writes were made.")
-        QMessageBox.warning(self, "AIP task failed", error)
+        self.apply_translations()
+        QMessageBox.warning(self, translate_text("AIP task failed", self.language), translate_text(error, self.language))
 
     @Slot()
     def test_connection(self):
         cfg = self._config()
         if cfg is None:
-            QMessageBox.information(self, "GitHub connection", "Save valid App ID and Installation ID first.")
+            QMessageBox.information(
+                self, translate_text("GitHub connection", self.language),
+                translate_text("Save valid App ID and Installation ID first.", self.language),
+            )
             return
 
         async def task():
@@ -526,6 +694,7 @@ class MainWindow(QMainWindow):
         cfg = self._config()
         if cfg is None:
             self.dashboard.status.setText("Configure the GitHub App to run a Dry Run.")
+            self.apply_translations()
             self.select_page("Settings")
             return
 
@@ -556,24 +725,30 @@ class MainWindow(QMainWindow):
             return
         self.timer.start()
         self.footer_status.setText("Automatic Dry Run · 60 seconds")
+        self.apply_translations()
         self.run_dry_run()
 
     @Slot()
     def pause(self):
         self.timer.stop()
         self.footer_status.setText("Paused · Dry Run")
+        self.apply_translations()
 
     @Slot()
     def stop(self):
         self.timer.stop()
         self.footer_status.setText("Stopped · Dry Run")
+        self.apply_translations()
 
     @Slot()
     def emergency_stop(self):
         self.timer.stop()
         self.current_task = None
         self.footer_status.setText("Emergency stop · remote writes disabled")
-        QMessageBox.information(self, "Emergency stop", "Automatic polling is stopped. This build performs no remote writes.")
+        QMessageBox.information(
+            self, translate_text("Emergency stop", self.language),
+            translate_text("Automatic polling is stopped. This build performs no remote writes.", self.language),
+        )
 
     @Slot()
     def backup(self):
@@ -586,9 +761,14 @@ class MainWindow(QMainWindow):
                     source.backup(dest)
                 finally:
                     dest.close()
-            QMessageBox.information(self, "Backup complete", f"Database backup saved to:\n{target}")
+            QMessageBox.information(
+                self, translate_text("Backup complete", self.language),
+                translate_text("Database backup saved to:\n", self.language) + str(target),
+            )
         except Exception as exc:
-            QMessageBox.warning(self, "Backup failed", str(exc))
+            QMessageBox.warning(
+                self, translate_text("Backup failed", self.language), translate_text(str(exc), self.language),
+            )
 
 
 def main() -> int:

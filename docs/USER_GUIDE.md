@@ -9,9 +9,10 @@ The internal Windows app connects to the AIP GitHub App and can poll submission 
 ## First launch and connection
 
 1. Launch `F:\AIP\BUILD\AIP_Control_Center.exe`.
-2. Open **Settings → GitHub Connection**. App ID and Installation ID are saved locally.
-3. Use **Test connection** to verify the installation token. A successful result does not enable writes.
-4. The private key is held in Windows Credential Manager. Do not copy it into the repository or send it in chat.
+2. The interface starts in Russian. Use the language selector in the sidebar to switch the interface to English.
+3. Open **Настройки → Подключение к GitHub** (English: **Settings → GitHub Connection**). App ID and Installation ID are saved locally.
+4. Use **Проверить подключение** (English: **Test connection**) to verify the installation token. A successful result does not enable writes.
+5. The private key is held in Windows Credential Manager. Do not copy it into the repository or send it in chat.
 
 ## Dry Run
 

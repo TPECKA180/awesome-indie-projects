@@ -8,9 +8,9 @@ Last checked: 2026-12-05. This is a progress report, not a 1.0.0 readiness claim
 - GitHub App `AIP Algorithmic Brain` installed with selected-repository access limited to this repository. App/Installation IDs are saved locally; the private key is in Windows Credential Manager.
 - Live App token request succeeded with `issues: write`, `contents: write`, and `metadata: read`. A read-only queue check succeeded and found zero labeled open submission Issues. No GitHub writes were made.
 - Issue Forms, deterministic local rules, rolling 168-hour quota, personal-repository owner-ID checks, organization-pending behavior, duplicate checks, SQLite author/ownership history, and public Developers page generation are present.
-- AIP Control Center launches from the rebuilt internal Windows EXE, has 15 navigation screens, passed a live connection check and zero-issue Dry Run after the SQLite connection fix, can poll every 60 seconds while open, and creates a SQLite backup.
+- AIP Control Center launches from the rebuilt internal Windows EXE, has 15 navigation screens, starts in Russian with an English switch, passed a live connection check and zero-issue Dry Run after the SQLite connection fix, can poll every 60 seconds while open, and creates a SQLite backup.
 - The static site is online and the homepage returned HTTP 200. The public catalog currently has zero projects and zero developer records.
-- The current automated suite has 38 passing tests, including rejected-issue quota persistence, per-user limits across different repositories, author rename history, and SQLite connection closure. Synthetic SQLite read benchmarks completed through 100,000 projects; see `docs/BENCHMARK_REPORT.md`. The internal EXE hash is recorded in `F:\AIP\BUILD\AIP_Control_Center.sha256`.
+- The current automated suite has 39 passing tests, including Russian/English Control Center switching, rejected-issue quota persistence, per-user limits across different repositories, author rename history, and SQLite connection closure. Synthetic SQLite read benchmarks completed through 100,000 projects; see `docs/BENCHMARK_REPORT.md`. The internal EXE hash is recorded in `F:\AIP\BUILD\AIP_Control_Center.sha256`.
 
 ## Still incomplete
 

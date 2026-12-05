@@ -1,0 +1,66 @@
+import re
+
+from PySide6.QtWidgets import QApplication, QLabel, QLineEdit, QPushButton, QTableWidget, QTableWidgetItem
+
+from application import main as app_main
+from engine.aip.core import Decision
+
+
+def test_control_center_translates_all_static_views_and_switches_back(tmp_path, monkeypatch):
+    app = QApplication.instance() or QApplication([])
+    monkeypatch.setattr(app_main, "database_path", lambda: tmp_path / "catalog.sqlite3")
+    monkeypatch.setattr(app_main, "load_config", lambda: {})
+
+    window = app_main.MainWindow()
+    try:
+        assert window.language_choice.currentText() == "Русский"
+        assert window.pages["Settings"].findChildren(QLabel)[0].text() == "Подключение к GitHub"
+        assert window.pages["API Statistics"].findChildren(QLabel)[0].text() == "Статистика GitHub API"
+        assert all(app_main.translate_text(label.text(), "Русский") == label.text()
+                   for label in window.findChildren(QLabel))
+        assert "status" not in [
+            table.horizontalHeaderItem(column).text()
+            for table in window.findChildren(QTableWidget)
+            for column in range(table.columnCount())
+        ]
+        visible_text = [label.text() for label in window.findChildren(QLabel)]
+        visible_text += [button.text() for button in window.findChildren(QPushButton)]
+        visible_text += [field.placeholderText() for field in window.findChildren(QLineEdit)]
+        visible_text += [
+            table.horizontalHeaderItem(column).text()
+            for table in window.findChildren(QTableWidget)
+            for column in range(table.columnCount())
+        ]
+        technical_terms = {
+            "AIP", "Control", "Center", "GitHub", "App", "API", "ID", "SQLite",
+            "SHA", "JWT", "Windows", "RSA", "PEM", "TPECKA", "json", "settings",
+            "F", "write", "True", "awesome", "indie", "projects", "BACKUPS",
+        }
+        untranslated = sorted({
+            word for text in visible_text
+            for word in re.findall(r"[A-Za-z]{2,}", text)
+            if word not in technical_terms
+        })
+        assert not untranslated, f"Untranslated interface words: {untranslated}"
+
+        queue = window.pages["Incoming Submissions"].table
+        window._task_finished([(12, Decision("rejected", ("E019",)))], "Dry Run completed. No GitHub writes were made.")
+        assert "Заявка #12: отклонена" in window.dashboard.detail.text()
+        queue.setRowCount(1)
+        queue.setItem(0, 5, QTableWidgetItem("accepted"))
+        window.apply_translations()
+        assert queue.item(0, 5).text() == "принята"
+
+        window.change_language("English")
+        assert window.pages["Settings"].findChildren(QLabel)[0].text() == "GitHub Connection"
+        assert next(button for key, button in window.nav_buttons if key == "Dashboard").text() == "Dashboard"
+        assert queue.item(0, 5).text() == "accepted"
+        assert "Issue #12: rejected" in window.dashboard.detail.text()
+
+        window.change_language("Русский")
+        assert window.pages["Settings"].findChildren(QLabel)[0].text() == "Подключение к GitHub"
+        assert next(button for key, button in window.nav_buttons if key == "Dashboard").text() == "Обзор"
+        assert "Заявка #12: отклонена" in window.dashboard.detail.text()
+    finally:
+        window.close()
+        app.processEvents()
