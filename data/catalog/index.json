@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T15:30:16Z",
-  "count": 100,
+  "generated_at": "2026-12-05T15:39:32Z",
+  "count": 189,
   "shard_size": 500,
   "categories": [
     {
@@ -30,19 +30,24 @@
     {
       "category": "Data and Databases",
       "slug": "data-and-databases",
-      "count": 2,
+      "count": 4,
       "shards": [
         {
           "path": "data/catalog/shards/data-and-databases-0001.json",
-          "count": 2
+          "count": 4
         }
       ]
     },
     {
       "category": "Design",
       "slug": "design",
-      "count": 0,
-      "shards": []
+      "count": 1,
+      "shards": [
+        {
+          "path": "data/catalog/shards/design-0001.json",
+          "count": 1
+        }
+      ]
     },
     {
       "category": "Desktop Applications",
@@ -75,23 +80,33 @@
     {
       "category": "Games",
       "slug": "games",
-      "count": 0,
-      "shards": []
+      "count": 2,
+      "shards": [
+        {
+          "path": "data/catalog/shards/games-0001.json",
+          "count": 2
+        }
+      ]
     },
     {
       "category": "Hardware and Embedded",
       "slug": "hardware-and-embedded",
-      "count": 0,
-      "shards": []
+      "count": 1,
+      "shards": [
+        {
+          "path": "data/catalog/shards/hardware-and-embedded-0001.json",
+          "count": 1
+        }
+      ]
     },
     {
       "category": "Libraries and Frameworks",
       "slug": "libraries-and-frameworks",
-      "count": 25,
+      "count": 32,
       "shards": [
         {
           "path": "data/catalog/shards/libraries-and-frameworks-0001.json",
-          "count": 25
+          "count": 32
         }
       ]
     },
@@ -104,11 +119,11 @@
     {
       "category": "Mobile Applications",
       "slug": "mobile-applications",
-      "count": 5,
+      "count": 9,
       "shards": [
         {
           "path": "data/catalog/shards/mobile-applications-0001.json",
-          "count": 5
+          "count": 9
         }
       ]
     },
@@ -121,17 +136,22 @@
     {
       "category": "Operating Systems",
       "slug": "operating-systems",
-      "count": 0,
-      "shards": []
+      "count": 1,
+      "shards": [
+        {
+          "path": "data/catalog/shards/operating-systems-0001.json",
+          "count": 1
+        }
+      ]
     },
     {
       "category": "Other Software",
       "slug": "other-software",
-      "count": 42,
+      "count": 71,
       "shards": [
         {
           "path": "data/catalog/shards/other-software-0001.json",
-          "count": 42
+          "count": 71
         }
       ]
     },
@@ -155,22 +175,22 @@
     {
       "category": "Security and Privacy",
       "slug": "security-and-privacy",
-      "count": 4,
+      "count": 44,
       "shards": [
         {
           "path": "data/catalog/shards/security-and-privacy-0001.json",
-          "count": 4
+          "count": 44
         }
       ]
     },
     {
       "category": "Web Applications",
       "slug": "web-applications",
-      "count": 1,
+      "count": 3,
       "shards": [
         {
           "path": "data/catalog/shards/web-applications-0001.json",
-          "count": 1
+          "count": 3
         }
       ]
     }

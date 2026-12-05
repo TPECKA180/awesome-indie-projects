@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T15:30:16Z",
+  "generated_at": "2026-12-05T15:39:32Z",
   "projects": [
     {
       "repository_id": 13191344,
@@ -2869,6 +2869,2556 @@
         "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
         "source_license": "CC-BY-SA-4.0",
         "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 31452467,
+      "name": "awesome-ctf",
+      "url": "https://github.com/apsdehal/awesome-ctf",
+      "description": "Public GitHub software project in Security and Privacy.",
+      "category": "Security and Privacy",
+      "topics": [
+        "privacy",
+        "security"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:37:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 3616806,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "apsdehal/awesome-ctf",
+        "source_url": "https://github.com/apsdehal/awesome-ctf",
+        "source_file": "README.md",
+        "source_commit_sha": "eb504b242be3918cbd46e1a5a6274671f477071f",
+        "source_license": "CC0-1.0",
+        "discovered_at": "2026-12-05T15:37:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 7448868,
+      "name": "dnscat2",
+      "url": "https://github.com/iagox86/dnscat2",
+      "description": "Public GitHub software project in Other Software.",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:37:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 526412,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "apsdehal/awesome-ctf",
+        "source_url": "https://github.com/apsdehal/awesome-ctf",
+        "source_file": "README.md",
+        "source_commit_sha": "eb504b242be3918cbd46e1a5a6274671f477071f",
+        "source_license": "CC0-1.0",
+        "discovered_at": "2026-12-05T15:37:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 28681142,
+      "name": "CTFd",
+      "url": "https://github.com/CTFd/CTFd",
+      "description": "Public GitHub software project in Security and Privacy.",
+      "category": "Security and Privacy",
+      "topics": [
+        "privacy",
+        "security"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:37:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 18561578,
+      "owner_type": "Organization",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "apsdehal/awesome-ctf",
+        "source_url": "https://github.com/apsdehal/awesome-ctf",
+        "source_file": "README.md",
+        "source_commit_sha": "eb504b242be3918cbd46e1a5a6274671f477071f",
+        "source_license": "CC0-1.0",
+        "discovered_at": "2026-12-05T15:37:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 218938061,
+      "name": "echoCTF.RED",
+      "url": "https://github.com/echoCTF/echoCTF.RED",
+      "description": "Public GitHub software project in Security and Privacy.",
+      "category": "Security and Privacy",
+      "topics": [
+        "security"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:37:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 24669788,
+      "owner_type": "Organization",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "apsdehal/awesome-ctf",
+        "source_url": "https://github.com/apsdehal/awesome-ctf",
+        "source_file": "README.md",
+        "source_commit_sha": "eb504b242be3918cbd46e1a5a6274671f477071f",
+        "source_license": "CC0-1.0",
+        "discovered_at": "2026-12-05T15:37:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 53877810,
+      "name": "fbctf",
+      "url": "https://github.com/facebookarchive/fbctf",
+      "description": "Public GitHub software project in Security and Privacy.",
+      "category": "Security and Privacy",
+      "topics": [
+        "security"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:37:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 7560860,
+      "owner_type": "Organization",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "apsdehal/awesome-ctf",
+        "source_url": "https://github.com/apsdehal/awesome-ctf",
+        "source_file": "README.md",
+        "source_commit_sha": "eb504b242be3918cbd46e1a5a6274671f477071f",
+        "source_license": "CC0-1.0",
+        "discovered_at": "2026-12-05T15:37:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 142140375,
+      "name": "haaukins",
+      "url": "https://github.com/aau-network-security/haaukins",
+      "description": "Public GitHub software project in Games.",
+      "category": "Games",
+      "topics": [
+        "cli",
+        "developer-tools",
+        "game-development",
+        "games",
+        "privacy",
+        "security"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:37:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 35218840,
+      "owner_type": "Organization",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "apsdehal/awesome-ctf",
+        "source_url": "https://github.com/apsdehal/awesome-ctf",
+        "source_file": "README.md",
+        "source_commit_sha": "eb504b242be3918cbd46e1a5a6274671f477071f",
+        "source_license": "CC0-1.0",
+        "discovered_at": "2026-12-05T15:37:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 39899904,
+      "name": "hack-the-arch",
+      "url": "https://github.com/mcpa-stlouis/hack-the-arch",
+      "description": "Public GitHub software project in Other Software.",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:37:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 12989063,
+      "owner_type": "Organization",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "apsdehal/awesome-ctf",
+        "source_url": "https://github.com/apsdehal/awesome-ctf",
+        "source_file": "README.md",
+        "source_commit_sha": "eb504b242be3918cbd46e1a5a6274671f477071f",
+        "source_license": "CC0-1.0",
+        "discovered_at": "2026-12-05T15:37:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 11420532,
+      "name": "mellivora",
+      "url": "https://github.com/Nakiami/mellivora",
+      "description": "Public GitHub software project in Security and Privacy.",
+      "category": "Security and Privacy",
+      "topics": [
+        "security"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:37:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 2215870,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "apsdehal/awesome-ctf",
+        "source_url": "https://github.com/apsdehal/awesome-ctf",
+        "source_file": "README.md",
+        "source_commit_sha": "eb504b242be3918cbd46e1a5a6274671f477071f",
+        "source_license": "CC0-1.0",
+        "discovered_at": "2026-12-05T15:37:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 188899038,
+      "name": "motherfucking-ctf",
+      "url": "https://github.com/andreafioraldi/motherfucking-ctf",
+      "description": "Public GitHub software project in Security and Privacy.",
+      "category": "Security and Privacy",
+      "topics": [
+        "javascript"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:37:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 16168186,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "apsdehal/awesome-ctf",
+        "source_url": "https://github.com/apsdehal/awesome-ctf",
+        "source_file": "README.md",
+        "source_commit_sha": "eb504b242be3918cbd46e1a5a6274671f477071f",
+        "source_license": "CC0-1.0",
+        "discovered_at": "2026-12-05T15:37:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 12523931,
+      "name": "NightShade",
+      "url": "https://github.com/akama/NightShade",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "category": "Libraries and Frameworks",
+      "topics": [
+        "library",
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:37:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 2373027,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "apsdehal/awesome-ctf",
+        "source_url": "https://github.com/apsdehal/awesome-ctf",
+        "source_file": "README.md",
+        "source_commit_sha": "eb504b242be3918cbd46e1a5a6274671f477071f",
+        "source_license": "CC0-1.0",
+        "discovered_at": "2026-12-05T15:37:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 46539973,
+      "name": "librectf",
+      "url": "https://github.com/easyctf/librectf",
+      "description": "Public GitHub software project in Security and Privacy.",
+      "category": "Security and Privacy",
+      "topics": [
+        "security"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:37:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 8552412,
+      "owner_type": "Organization",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "apsdehal/awesome-ctf",
+        "source_url": "https://github.com/apsdehal/awesome-ctf",
+        "source_file": "README.md",
+        "source_commit_sha": "eb504b242be3918cbd46e1a5a6274671f477071f",
+        "source_license": "CC0-1.0",
+        "discovered_at": "2026-12-05T15:37:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 53499652,
+      "name": "picoCTF",
+      "url": "https://github.com/CyLabAcademy/picoCTF",
+      "description": "Public GitHub software project in Other Software.",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:37:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 5315773,
+      "owner_type": "Organization",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "apsdehal/awesome-ctf",
+        "source_url": "https://github.com/apsdehal/awesome-ctf",
+        "source_file": "README.md",
+        "source_commit_sha": "eb504b242be3918cbd46e1a5a6274671f477071f",
+        "source_license": "CC0-1.0",
+        "discovered_at": "2026-12-05T15:37:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 78870422,
+      "name": "mkctf",
+      "url": "https://github.com/koromodako/mkctf",
+      "description": "Public GitHub software project in Security and Privacy.",
+      "category": "Security and Privacy",
+      "topics": [
+        "library",
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:37:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 9016310,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "apsdehal/awesome-ctf",
+        "source_url": "https://github.com/apsdehal/awesome-ctf",
+        "source_file": "README.md",
+        "source_commit_sha": "eb504b242be3918cbd46e1a5a6274671f477071f",
+        "source_license": "CC0-1.0",
+        "discovered_at": "2026-12-05T15:37:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 3685111,
+      "name": "RootTheBox",
+      "url": "https://github.com/moloch--/RootTheBox",
+      "description": "Public GitHub software project in Security and Privacy.",
+      "category": "Security and Privacy",
+      "topics": [
+        "game-development",
+        "games",
+        "privacy",
+        "security"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:37:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 875022,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "apsdehal/awesome-ctf",
+        "source_url": "https://github.com/apsdehal/awesome-ctf",
+        "source_file": "README.md",
+        "source_commit_sha": "eb504b242be3918cbd46e1a5a6274671f477071f",
+        "source_license": "CC0-1.0",
+        "discovered_at": "2026-12-05T15:37:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 24823873,
+      "name": "scorebot",
+      "url": "https://github.com/legitbs/scorebot",
+      "description": "Public GitHub software project in Other Software.",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:37:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 6764834,
+      "owner_type": "Organization",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "apsdehal/awesome-ctf",
+        "source_url": "https://github.com/apsdehal/awesome-ctf",
+        "source_file": "README.md",
+        "source_commit_sha": "eb504b242be3918cbd46e1a5a6274671f477071f",
+        "source_license": "CC0-1.0",
+        "discovered_at": "2026-12-05T15:37:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 30029712,
+      "name": "SecGen",
+      "url": "https://github.com/cliffe/SecGen",
+      "description": "Public GitHub software project in Security and Privacy.",
+      "category": "Security and Privacy",
+      "topics": [
+        "privacy",
+        "security"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:37:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 670192,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "apsdehal/awesome-ctf",
+        "source_url": "https://github.com/apsdehal/awesome-ctf",
+        "source_file": "README.md",
+        "source_commit_sha": "eb504b242be3918cbd46e1a5a6274671f477071f",
+        "source_license": "CC0-1.0",
+        "discovered_at": "2026-12-05T15:37:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 2293158,
+      "name": "metasploit-framework",
+      "url": "https://github.com/rapid7/metasploit-framework",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "category": "Libraries and Frameworks",
+      "topics": [
+        "library",
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:37:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 1013671,
+      "owner_type": "Organization",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "apsdehal/awesome-ctf",
+        "source_url": "https://github.com/apsdehal/awesome-ctf",
+        "source_file": "README.md",
+        "source_commit_sha": "eb504b242be3918cbd46e1a5a6274671f477071f",
+        "source_license": "CC0-1.0",
+        "discovered_at": "2026-12-05T15:37:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 5569059,
+      "name": "UglifyJS",
+      "url": "https://github.com/mishoo/UglifyJS",
+      "description": "Public GitHub software project in Other Software.",
+      "category": "Other Software",
+      "topics": [
+        "javascript"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:37:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 334725,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "apsdehal/awesome-ctf",
+        "source_url": "https://github.com/apsdehal/awesome-ctf",
+        "source_file": "README.md",
+        "source_commit_sha": "eb504b242be3918cbd46e1a5a6274671f477071f",
+        "source_license": "CC0-1.0",
+        "discovered_at": "2026-12-05T15:37:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 116576783,
+      "name": "bettercap",
+      "url": "https://github.com/bettercap/bettercap",
+      "description": "Public GitHub software project in Security and Privacy.",
+      "category": "Security and Privacy",
+      "topics": [
+        "privacy",
+        "security"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:37:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 16231217,
+      "owner_type": "Organization",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "apsdehal/awesome-ctf",
+        "source_url": "https://github.com/apsdehal/awesome-ctf",
+        "source_file": "README.md",
+        "source_commit_sha": "eb504b242be3918cbd46e1a5a6274671f477071f",
+        "source_license": "CC0-1.0",
+        "discovered_at": "2026-12-05T15:37:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 10085972,
+      "name": "yersinia",
+      "url": "https://github.com/tomac/yersinia",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "category": "Libraries and Frameworks",
+      "topics": [
+        "library",
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:37:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 130437,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "apsdehal/awesome-ctf",
+        "source_url": "https://github.com/apsdehal/awesome-ctf",
+        "source_file": "README.md",
+        "source_commit_sha": "eb504b242be3918cbd46e1a5a6274671f477071f",
+        "source_license": "CC0-1.0",
+        "discovered_at": "2026-12-05T15:37:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 57991345,
+      "name": "featherduster",
+      "url": "https://github.com/nccgroup/featherduster",
+      "description": "Public GitHub software project in Security and Privacy.",
+      "category": "Security and Privacy",
+      "topics": [
+        "privacy",
+        "python",
+        "security"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:37:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 4067082,
+      "owner_type": "Organization",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "apsdehal/awesome-ctf",
+        "source_url": "https://github.com/apsdehal/awesome-ctf",
+        "source_file": "README.md",
+        "source_commit_sha": "eb504b242be3918cbd46e1a5a6274671f477071f",
+        "source_license": "CC0-1.0",
+        "discovered_at": "2026-12-05T15:37:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 5556050,
+      "name": "hash_extender",
+      "url": "https://github.com/iagox86/hash_extender",
+      "description": "Public GitHub software project in Other Software.",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:37:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 526412,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "apsdehal/awesome-ctf",
+        "source_url": "https://github.com/apsdehal/awesome-ctf",
+        "source_file": "README.md",
+        "source_commit_sha": "eb504b242be3918cbd46e1a5a6274671f477071f",
+        "source_license": "CC0-1.0",
+        "discovered_at": "2026-12-05T15:37:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 184933759,
+      "name": "padding-oracle-attacker",
+      "url": "https://github.com/KishanBagaria/padding-oracle-attacker",
+      "description": "Public GitHub software project in Security and Privacy.",
+      "category": "Security and Privacy",
+      "topics": [
+        "cli",
+        "developer-tools",
+        "library",
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:37:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 1093313,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "apsdehal/awesome-ctf",
+        "source_url": "https://github.com/apsdehal/awesome-ctf",
+        "source_file": "README.md",
+        "source_commit_sha": "eb504b242be3918cbd46e1a5a6274671f477071f",
+        "source_license": "CC0-1.0",
+        "discovered_at": "2026-12-05T15:37:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 31820613,
+      "name": "RsaCtfTool",
+      "url": "https://github.com/RsaCtfTool/RsaCtfTool",
+      "description": "Public GitHub software project in Security and Privacy.",
+      "category": "Security and Privacy",
+      "topics": [
+        "security"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:37:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 108934343,
+      "owner_type": "Organization",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "apsdehal/awesome-ctf",
+        "source_url": "https://github.com/apsdehal/awesome-ctf",
+        "source_file": "README.md",
+        "source_commit_sha": "eb504b242be3918cbd46e1a5a6274671f477071f",
+        "source_license": "CC0-1.0",
+        "discovered_at": "2026-12-05T15:37:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 3088326,
+      "name": "rsatool",
+      "url": "https://github.com/ius/rsatool",
+      "description": "Public GitHub software project in Other Software.",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:37:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 529626,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "apsdehal/awesome-ctf",
+        "source_url": "https://github.com/apsdehal/awesome-ctf",
+        "source_file": "README.md",
+        "source_commit_sha": "eb504b242be3918cbd46e1a5a6274671f477071f",
+        "source_license": "CC0-1.0",
+        "discovered_at": "2026-12-05T15:37:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 1267824,
+      "name": "xortool",
+      "url": "https://github.com/hellman/xortool",
+      "description": "Public GitHub software project in Security and Privacy.",
+      "category": "Security and Privacy",
+      "topics": [
+        "security"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:37:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 571028,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "apsdehal/awesome-ctf",
+        "source_url": "https://github.com/apsdehal/awesome-ctf",
+        "source_file": "README.md",
+        "source_commit_sha": "eb504b242be3918cbd46e1a5a6274671f477071f",
+        "source_license": "CC0-1.0",
+        "discovered_at": "2026-12-05T15:37:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 2997204,
+      "name": "john",
+      "url": "https://github.com/openwall/john",
+      "description": "Public GitHub software project in Other Software.",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:37:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 1579552,
+      "owner_type": "Organization",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "apsdehal/awesome-ctf",
+        "source_url": "https://github.com/apsdehal/awesome-ctf",
+        "source_file": "README.md",
+        "source_commit_sha": "eb504b242be3918cbd46e1a5a6274671f477071f",
+        "source_license": "CC0-1.0",
+        "discovered_at": "2026-12-05T15:37:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 84258608,
+      "name": "nozzlr",
+      "url": "https://github.com/intrd/nozzlr",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "category": "Libraries and Frameworks",
+      "topics": [
+        "library",
+        "open-source",
+        "python"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:37:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 2204686,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "apsdehal/awesome-ctf",
+        "source_url": "https://github.com/apsdehal/awesome-ctf",
+        "source_file": "README.md",
+        "source_commit_sha": "eb504b242be3918cbd46e1a5a6274671f477071f",
+        "source_license": "CC0-1.0",
+        "discovered_at": "2026-12-05T15:37:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 23297444,
+      "name": "patator",
+      "url": "https://github.com/lanjelot/patator",
+      "description": "Public GitHub software project in Design.",
+      "category": "Design",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:37:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 214154,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "apsdehal/awesome-ctf",
+        "source_url": "https://github.com/apsdehal/awesome-ctf",
+        "source_file": "README.md",
+        "source_commit_sha": "eb504b242be3918cbd46e1a5a6274671f477071f",
+        "source_license": "CC0-1.0",
+        "discovered_at": "2026-12-05T15:37:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 7038350,
+      "name": "dllinjector",
+      "url": "https://github.com/OpenSecurityResearch/dllinjector",
+      "description": "Public GitHub software project in Other Software.",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:37:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 1873076,
+      "owner_type": "Organization",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "apsdehal/awesome-ctf",
+        "source_url": "https://github.com/apsdehal/awesome-ctf",
+        "source_file": "README.md",
+        "source_commit_sha": "eb504b242be3918cbd46e1a5a6274671f477071f",
+        "source_license": "CC0-1.0",
+        "discovered_at": "2026-12-05T15:37:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 3213035,
+      "name": "libformatstr",
+      "url": "https://github.com/hellman/libformatstr",
+      "description": "Public GitHub software project in Other Software.",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:37:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 571028,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "apsdehal/awesome-ctf",
+        "source_url": "https://github.com/apsdehal/awesome-ctf",
+        "source_file": "README.md",
+        "source_commit_sha": "eb504b242be3918cbd46e1a5a6274671f477071f",
+        "source_license": "CC0-1.0",
+        "discovered_at": "2026-12-05T15:37:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 81182710,
+      "name": "one_gadget",
+      "url": "https://github.com/david942j/one_gadget",
+      "description": "Public GitHub software project in Security and Privacy.",
+      "category": "Security and Privacy",
+      "topics": [
+        "security"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:37:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 4191701,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "apsdehal/awesome-ctf",
+        "source_url": "https://github.com/apsdehal/awesome-ctf",
+        "source_file": "README.md",
+        "source_commit_sha": "eb504b242be3918cbd46e1a5a6274671f477071f",
+        "source_license": "CC0-1.0",
+        "discovered_at": "2026-12-05T15:37:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 9750233,
+      "name": "pwntools",
+      "url": "https://github.com/Gallopsled/pwntools",
+      "description": "Public GitHub software project in Security and Privacy.",
+      "category": "Security and Privacy",
+      "topics": [
+        "library",
+        "open-source",
+        "python"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:37:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 4292577,
+      "owner_type": "Organization",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "apsdehal/awesome-ctf",
+        "source_url": "https://github.com/apsdehal/awesome-ctf",
+        "source_file": "README.md",
+        "source_commit_sha": "eb504b242be3918cbd46e1a5a6274671f477071f",
+        "source_license": "CC0-1.0",
+        "discovered_at": "2026-12-05T15:37:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 23707362,
+      "name": "qira",
+      "url": "https://github.com/geohot/qira",
+      "description": "Public GitHub software project in Other Software.",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:37:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 72895,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "apsdehal/awesome-ctf",
+        "source_url": "https://github.com/apsdehal/awesome-ctf",
+        "source_file": "README.md",
+        "source_commit_sha": "eb504b242be3918cbd46e1a5a6274671f477071f",
+        "source_license": "CC0-1.0",
+        "discovered_at": "2026-12-05T15:37:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 2234715,
+      "name": "ROPgadget",
+      "url": "https://github.com/JonathanSalwan/ROPgadget",
+      "description": "Public GitHub software project in Other Software.",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:37:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 991046,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "apsdehal/awesome-ctf",
+        "source_url": "https://github.com/apsdehal/awesome-ctf",
+        "source_file": "README.md",
+        "source_commit_sha": "eb504b242be3918cbd46e1a5a6274671f477071f",
+        "source_license": "CC0-1.0",
+        "discovered_at": "2026-12-05T15:37:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 39846418,
+      "name": "v0lt",
+      "url": "https://github.com/P1kachu/v0lt",
+      "description": "Public GitHub software project in Security and Privacy.",
+      "category": "Security and Privacy",
+      "topics": [
+        "privacy",
+        "security"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:37:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 8723837,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "apsdehal/awesome-ctf",
+        "source_url": "https://github.com/apsdehal/awesome-ctf",
+        "source_file": "README.md",
+        "source_commit_sha": "eb504b242be3918cbd46e1a5a6274671f477071f",
+        "source_license": "CC0-1.0",
+        "discovered_at": "2026-12-05T15:37:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 33460801,
+      "name": "creddump",
+      "url": "https://github.com/moyix/creddump",
+      "description": "Public GitHub software project in Other Software.",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:37:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 34380,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "apsdehal/awesome-ctf",
+        "source_url": "https://github.com/apsdehal/awesome-ctf",
+        "source_file": "README.md",
+        "source_commit_sha": "eb504b242be3918cbd46e1a5a6274671f477071f",
+        "source_license": "CC0-1.0",
+        "discovered_at": "2026-12-05T15:37:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 6347029,
+      "name": "dvcs-ripper",
+      "url": "https://github.com/kost/dvcs-ripper",
+      "description": "Public GitHub software project in Web Applications.",
+      "category": "Web Applications",
+      "topics": [
+        "frontend",
+        "web"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:37:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 68575,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "apsdehal/awesome-ctf",
+        "source_url": "https://github.com/apsdehal/awesome-ctf",
+        "source_file": "README.md",
+        "source_commit_sha": "eb504b242be3918cbd46e1a5a6274671f477071f",
+        "source_license": "CC0-1.0",
+        "discovered_at": "2026-12-05T15:37:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 54714794,
+      "name": "fibratus",
+      "url": "https://github.com/rabbitstack/fibratus",
+      "description": "Public GitHub software project in Security and Privacy.",
+      "category": "Security and Privacy",
+      "topics": [
+        "privacy",
+        "security"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:37:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 11174375,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "apsdehal/awesome-ctf",
+        "source_url": "https://github.com/apsdehal/awesome-ctf",
+        "source_file": "README.md",
+        "source_commit_sha": "eb504b242be3918cbd46e1a5a6274671f477071f",
+        "source_license": "CC0-1.0",
+        "discovered_at": "2026-12-05T15:37:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 2832673,
+      "name": "shellbags",
+      "url": "https://github.com/williballenthin/shellbags",
+      "description": "Public GitHub software project in Other Software.",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:37:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 156560,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "apsdehal/awesome-ctf",
+        "source_url": "https://github.com/apsdehal/awesome-ctf",
+        "source_file": "README.md",
+        "source_commit_sha": "eb504b242be3918cbd46e1a5a6274671f477071f",
+        "source_license": "CC0-1.0",
+        "discovered_at": "2026-12-05T15:37:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 126223631,
+      "name": "usbrip",
+      "url": "https://github.com/snovvcrash/usbrip",
+      "description": "Public GitHub software project in Security and Privacy.",
+      "category": "Security and Privacy",
+      "topics": [
+        "privacy",
+        "security"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:37:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 23141800,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "apsdehal/awesome-ctf",
+        "source_url": "https://github.com/apsdehal/awesome-ctf",
+        "source_file": "README.md",
+        "source_commit_sha": "eb504b242be3918cbd46e1a5a6274671f477071f",
+        "source_license": "CC0-1.0",
+        "discovered_at": "2026-12-05T15:37:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 19114225,
+      "name": "volatility",
+      "url": "https://github.com/volatilityfoundation/volatility",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "category": "Libraries and Frameworks",
+      "topics": [
+        "library",
+        "open-source",
+        "python"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:37:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 6001145,
+      "owner_type": "Organization",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "apsdehal/awesome-ctf",
+        "source_url": "https://github.com/apsdehal/awesome-ctf",
+        "source_file": "README.md",
+        "source_commit_sha": "eb504b242be3918cbd46e1a5a6274671f477071f",
+        "source_license": "CC0-1.0",
+        "discovered_at": "2026-12-05T15:37:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 11715753,
+      "name": "masscan",
+      "url": "https://github.com/robertdavidgraham/masscan",
+      "description": "Public GitHub software project in Other Software.",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:37:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 3814757,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "apsdehal/awesome-ctf",
+        "source_url": "https://github.com/apsdehal/awesome-ctf",
+        "source_file": "README.md",
+        "source_commit_sha": "eb504b242be3918cbd46e1a5a6274671f477071f",
+        "source_license": "CC0-1.0",
+        "discovered_at": "2026-12-05T15:37:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 42069173,
+      "name": "nipe",
+      "url": "https://github.com/htrgouvea/nipe",
+      "description": "Public GitHub software project in Security and Privacy.",
+      "category": "Security and Privacy",
+      "topics": [
+        "security"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:37:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 10741284,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "apsdehal/awesome-ctf",
+        "source_url": "https://github.com/apsdehal/awesome-ctf",
+        "source_file": "README.md",
+        "source_commit_sha": "eb504b242be3918cbd46e1a5a6274671f477071f",
+        "source_license": "CC0-1.0",
+        "discovered_at": "2026-12-05T15:37:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 23953531,
+      "name": "androguard",
+      "url": "https://github.com/androguard/androguard",
+      "description": "Public GitHub software project in Mobile Applications.",
+      "category": "Mobile Applications",
+      "topics": [
+        "android",
+        "mobile"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:37:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 8758456,
+      "owner_type": "Organization",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "apsdehal/awesome-ctf",
+        "source_url": "https://github.com/apsdehal/awesome-ctf",
+        "source_file": "README.md",
+        "source_commit_sha": "eb504b242be3918cbd46e1a5a6274671f477071f",
+        "source_license": "CC0-1.0",
+        "discovered_at": "2026-12-05T15:37:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 40328394,
+      "name": "angr",
+      "url": "https://github.com/angr/angr",
+      "description": "Public GitHub software project in Other Software.",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:37:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 12520807,
+      "owner_type": "Organization",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "apsdehal/awesome-ctf",
+        "source_url": "https://github.com/apsdehal/awesome-ctf",
+        "source_file": "README.md",
+        "source_commit_sha": "eb504b242be3918cbd46e1a5a6274671f477071f",
+        "source_license": "CC0-1.0",
+        "discovered_at": "2026-12-05T15:37:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 7741034,
+      "name": "apk2gold",
+      "url": "https://github.com/lxdvs/apk2gold",
+      "description": "Public GitHub software project in Mobile Applications.",
+      "category": "Mobile Applications",
+      "topics": [
+        "android",
+        "cli",
+        "developer-tools",
+        "mobile"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:37:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 368697,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "apsdehal/awesome-ctf",
+        "source_url": "https://github.com/apsdehal/awesome-ctf",
+        "source_file": "README.md",
+        "source_commit_sha": "eb504b242be3918cbd46e1a5a6274671f477071f",
+        "source_license": "CC0-1.0",
+        "discovered_at": "2026-12-05T15:37:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 25641440,
+      "name": "barf-project",
+      "url": "https://github.com/programa-stic/barf-project",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "category": "Libraries and Frameworks",
+      "topics": [
+        "library",
+        "open-source",
+        "python"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:37:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 5522055,
+      "owner_type": "Organization",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "apsdehal/awesome-ctf",
+        "source_url": "https://github.com/apsdehal/awesome-ctf",
+        "source_file": "README.md",
+        "source_commit_sha": "eb504b242be3918cbd46e1a5a6274671f477071f",
+        "source_license": "CC0-1.0",
+        "discovered_at": "2026-12-05T15:37:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 14434734,
+      "name": "binwalk",
+      "url": "https://github.com/ReFirmLabs/binwalk",
+      "description": "Public GitHub software project in Hardware and Embedded.",
+      "category": "Hardware and Embedded",
+      "topics": [
+        "embedded"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:37:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 34041118,
+      "owner_type": "Organization",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "apsdehal/awesome-ctf",
+        "source_url": "https://github.com/apsdehal/awesome-ctf",
+        "source_file": "README.md",
+        "source_commit_sha": "eb504b242be3918cbd46e1a5a6274671f477071f",
+        "source_license": "CC0-1.0",
+        "discovered_at": "2026-12-05T15:37:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 7819729,
+      "name": "boomerang",
+      "url": "https://github.com/BoomerangDecompiler/boomerang",
+      "description": "Public GitHub software project in Other Software.",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:37:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 42965754,
+      "owner_type": "Organization",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "apsdehal/awesome-ctf",
+        "source_url": "https://github.com/apsdehal/awesome-ctf",
+        "source_file": "README.md",
+        "source_commit_sha": "eb504b242be3918cbd46e1a5a6274671f477071f",
+        "source_license": "CC0-1.0",
+        "discovered_at": "2026-12-05T15:37:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 76296765,
+      "name": "ctf_import",
+      "url": "https://github.com/sciencemanx/ctf_import",
+      "description": "Public GitHub software project in Security and Privacy.",
+      "category": "Security and Privacy",
+      "topics": [
+        "security"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:37:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 6300101,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "apsdehal/awesome-ctf",
+        "source_url": "https://github.com/apsdehal/awesome-ctf",
+        "source_file": "README.md",
+        "source_commit_sha": "eb504b242be3918cbd46e1a5a6274671f477071f",
+        "source_license": "CC0-1.0",
+        "discovered_at": "2026-12-05T15:37:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 152072866,
+      "name": "cwe_checker",
+      "url": "https://github.com/fkie-cad/cwe_checker",
+      "description": "Public GitHub software project in Security and Privacy.",
+      "category": "Security and Privacy",
+      "topics": [
+        "privacy",
+        "security"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:37:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 25243744,
+      "owner_type": "Organization",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "apsdehal/awesome-ctf",
+        "source_url": "https://github.com/apsdehal/awesome-ctf",
+        "source_file": "README.md",
+        "source_commit_sha": "eb504b242be3918cbd46e1a5a6274671f477071f",
+        "source_license": "CC0-1.0",
+        "discovered_at": "2026-12-05T15:37:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 61482236,
+      "name": "demovfuscator",
+      "url": "https://github.com/leetonidas/demovfuscator",
+      "description": "Public GitHub software project in Other Software.",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:37:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 20044194,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "apsdehal/awesome-ctf",
+        "source_url": "https://github.com/apsdehal/awesome-ctf",
+        "source_file": "README.md",
+        "source_commit_sha": "eb504b242be3918cbd46e1a5a6274671f477071f",
+        "source_license": "CC0-1.0",
+        "discovered_at": "2026-12-05T15:37:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 32955140,
+      "name": "gef",
+      "url": "https://github.com/hugsy/gef",
+      "description": "Public GitHub software project in Security and Privacy.",
+      "category": "Security and Privacy",
+      "topics": [
+        "python"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:37:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 590234,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "apsdehal/awesome-ctf",
+        "source_url": "https://github.com/apsdehal/awesome-ctf",
+        "source_file": "README.md",
+        "source_commit_sha": "eb504b242be3918cbd46e1a5a6274671f477071f",
+        "source_license": "CC0-1.0",
+        "discovered_at": "2026-12-05T15:37:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 8859474,
+      "name": "jadx",
+      "url": "https://github.com/skylot/jadx",
+      "description": "Public GitHub software project in Mobile Applications.",
+      "category": "Mobile Applications",
+      "topics": [
+        "android",
+        "mobile"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:37:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 118523,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "apsdehal/awesome-ctf",
+        "source_url": "https://github.com/apsdehal/awesome-ctf",
+        "source_file": "README.md",
+        "source_commit_sha": "eb504b242be3918cbd46e1a5a6274671f477071f",
+        "source_license": "CC0-1.0",
+        "discovered_at": "2026-12-05T15:37:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 6304196,
+      "name": "Krakatau",
+      "url": "https://github.com/Storyyeller/Krakatau",
+      "description": "Public GitHub software project in Other Software.",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:37:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 999674,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "apsdehal/awesome-ctf",
+        "source_url": "https://github.com/apsdehal/awesome-ctf",
+        "source_file": "README.md",
+        "source_commit_sha": "eb504b242be3918cbd46e1a5a6274671f477071f",
+        "source_license": "CC0-1.0",
+        "discovered_at": "2026-12-05T15:37:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 95770373,
+      "name": "objection",
+      "url": "https://github.com/sensepost/objection",
+      "description": "Public GitHub software project in Mobile Applications.",
+      "category": "Mobile Applications",
+      "topics": [
+        "android",
+        "ios",
+        "library",
+        "mobile",
+        "open-source",
+        "privacy",
+        "security"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:37:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 1193973,
+      "owner_type": "Organization",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "apsdehal/awesome-ctf",
+        "source_url": "https://github.com/apsdehal/awesome-ctf",
+        "source_file": "README.md",
+        "source_commit_sha": "eb504b242be3918cbd46e1a5a6274671f477071f",
+        "source_license": "CC0-1.0",
+        "discovered_at": "2026-12-05T15:37:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 5282021,
+      "name": "peda",
+      "url": "https://github.com/longld/peda",
+      "description": "Public GitHub software project in Other Software.",
+      "category": "Other Software",
+      "topics": [
+        "python"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:37:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 38460,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "apsdehal/awesome-ctf",
+        "source_url": "https://github.com/apsdehal/awesome-ctf",
+        "source_file": "README.md",
+        "source_commit_sha": "eb504b242be3918cbd46e1a5a6274671f477071f",
+        "source_license": "CC0-1.0",
+        "discovered_at": "2026-12-05T15:37:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 52111486,
+      "name": "PINCE",
+      "url": "https://github.com/korcankaraokcu/PINCE",
+      "description": "Public GitHub software project in Other Software.",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:37:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 5638719,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "apsdehal/awesome-ctf",
+        "source_url": "https://github.com/apsdehal/awesome-ctf",
+        "source_file": "README.md",
+        "source_commit_sha": "eb504b242be3918cbd46e1a5a6274671f477071f",
+        "source_license": "CC0-1.0",
+        "discovered_at": "2026-12-05T15:37:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 117361066,
+      "name": "PinCTF",
+      "url": "https://github.com/ChrisTheCoolHut/PinCTF",
+      "description": "Public GitHub software project in Security and Privacy.",
+      "category": "Security and Privacy",
+      "topics": [
+        "security"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:37:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 10480015,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "apsdehal/awesome-ctf",
+        "source_url": "https://github.com/apsdehal/awesome-ctf",
+        "source_file": "README.md",
+        "source_commit_sha": "eb504b242be3918cbd46e1a5a6274671f477071f",
+        "source_license": "CC0-1.0",
+        "discovered_at": "2026-12-05T15:37:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 31923165,
+      "name": "plasma",
+      "url": "https://github.com/plasma-disassembler/plasma",
+      "description": "Public GitHub software project in Other Software.",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:37:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 24658830,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "apsdehal/awesome-ctf",
+        "source_url": "https://github.com/apsdehal/awesome-ctf",
+        "source_file": "README.md",
+        "source_commit_sha": "eb504b242be3918cbd46e1a5a6274671f477071f",
+        "source_license": "CC0-1.0",
+        "discovered_at": "2026-12-05T15:37:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 31181767,
+      "name": "pwndbg",
+      "url": "https://github.com/pwndbg/pwndbg",
+      "description": "Public GitHub software project in Security and Privacy.",
+      "category": "Security and Privacy",
+      "topics": [
+        "python"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:37:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 19614813,
+      "owner_type": "Organization",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "apsdehal/awesome-ctf",
+        "source_url": "https://github.com/apsdehal/awesome-ctf",
+        "source_file": "README.md",
+        "source_commit_sha": "eb504b242be3918cbd46e1a5a6274671f477071f",
+        "source_license": "CC0-1.0",
+        "discovered_at": "2026-12-05T15:37:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 4869294,
+      "name": "radare2",
+      "url": "https://github.com/radareorg/radare2",
+      "description": "Public GitHub software project in Security and Privacy.",
+      "category": "Security and Privacy",
+      "topics": [
+        "library",
+        "open-source",
+        "privacy",
+        "security"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:37:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 2842539,
+      "owner_type": "Organization",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "apsdehal/awesome-ctf",
+        "source_url": "https://github.com/apsdehal/awesome-ctf",
+        "source_file": "README.md",
+        "source_commit_sha": "eb504b242be3918cbd46e1a5a6274671f477071f",
+        "source_license": "CC0-1.0",
+        "discovered_at": "2026-12-05T15:37:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 29811166,
+      "name": "Triton",
+      "url": "https://github.com/JonathanSalwan/Triton",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "category": "Libraries and Frameworks",
+      "topics": [
+        "library",
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:37:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 991046,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "apsdehal/awesome-ctf",
+        "source_url": "https://github.com/apsdehal/awesome-ctf",
+        "source_file": "README.md",
+        "source_commit_sha": "eb504b242be3918cbd46e1a5a6274671f477071f",
+        "source_license": "CC0-1.0",
+        "discovered_at": "2026-12-05T15:37:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 943700,
+      "name": "uncompyle",
+      "url": "https://github.com/gstarnberger/uncompyle",
+      "description": "Public GitHub software project in Other Software.",
+      "category": "Other Software",
+      "topics": [
+        "python"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:37:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 48601,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "apsdehal/awesome-ctf",
+        "source_url": "https://github.com/apsdehal/awesome-ctf",
+        "source_file": "README.md",
+        "source_commit_sha": "eb504b242be3918cbd46e1a5a6274671f477071f",
+        "source_license": "CC0-1.0",
+        "discovered_at": "2026-12-05T15:37:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 32944298,
+      "name": "z3",
+      "url": "https://github.com/Z3Prover/z3",
+      "description": "Public GitHub software project in Other Software.",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:37:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 11668813,
+      "owner_type": "Organization",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "apsdehal/awesome-ctf",
+        "source_url": "https://github.com/apsdehal/awesome-ctf",
+        "source_file": "README.md",
+        "source_commit_sha": "eb504b242be3918cbd46e1a5a6274671f477071f",
+        "source_license": "CC0-1.0",
+        "discovered_at": "2026-12-05T15:37:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 647944,
+      "name": "RABCDAsm",
+      "url": "https://github.com/CyberShadow/RABCDAsm",
+      "description": "Public GitHub software project in Other Software.",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:37:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 160894,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "apsdehal/awesome-ctf",
+        "source_url": "https://github.com/apsdehal/awesome-ctf",
+        "source_file": "README.md",
+        "source_commit_sha": "eb504b242be3918cbd46e1a5a6274671f477071f",
+        "source_license": "CC0-1.0",
+        "discovered_at": "2026-12-05T15:37:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 4799391,
+      "name": "SmartDeblur",
+      "url": "https://github.com/Y-Vladimir/SmartDeblur",
+      "description": "Public GitHub software project in Other Software.",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:37:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 1895463,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "apsdehal/awesome-ctf",
+        "source_url": "https://github.com/apsdehal/awesome-ctf",
+        "source_file": "README.md",
+        "source_commit_sha": "eb504b242be3918cbd46e1a5a6274671f477071f",
+        "source_license": "CC0-1.0",
+        "discovered_at": "2026-12-05T15:37:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 107186881,
+      "name": "StegCracker",
+      "url": "https://github.com/Paradoxis/StegCracker",
+      "description": "Public GitHub software project in Security and Privacy.",
+      "category": "Security and Privacy",
+      "topics": [
+        "security"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:37:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 6770124,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "apsdehal/awesome-ctf",
+        "source_url": "https://github.com/apsdehal/awesome-ctf",
+        "source_file": "README.md",
+        "source_commit_sha": "eb504b242be3918cbd46e1a5a6274671f477071f",
+        "source_license": "CC0-1.0",
+        "discovered_at": "2026-12-05T15:37:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 128096556,
+      "name": "stegextract",
+      "url": "https://github.com/evyatarmeged/stegextract",
+      "description": "Public GitHub software project in Security and Privacy.",
+      "category": "Security and Privacy",
+      "topics": [
+        "security"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:37:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 29180932,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "apsdehal/awesome-ctf",
+        "source_url": "https://github.com/apsdehal/awesome-ctf",
+        "source_file": "README.md",
+        "source_commit_sha": "eb504b242be3918cbd46e1a5a6274671f477071f",
+        "source_license": "CC0-1.0",
+        "discovered_at": "2026-12-05T15:37:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 7473367,
+      "name": "zsteg",
+      "url": "https://github.com/zed-0xff/zsteg",
+      "description": "Public GitHub software project in Data and Databases.",
+      "category": "Data and Databases",
+      "topics": [
+        "database"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:37:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 5986,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "apsdehal/awesome-ctf",
+        "source_url": "https://github.com/apsdehal/awesome-ctf",
+        "source_file": "README.md",
+        "source_commit_sha": "eb504b242be3918cbd46e1a5a6274671f477071f",
+        "source_license": "CC0-1.0",
+        "discovered_at": "2026-12-05T15:37:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 32572504,
+      "name": "commix",
+      "url": "https://github.com/commixproject/commix",
+      "description": "Public GitHub software project in Operating Systems.",
+      "category": "Operating Systems",
+      "topics": [
+        "python"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:37:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 22997896,
+      "owner_type": "Organization",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "apsdehal/awesome-ctf",
+        "source_url": "https://github.com/apsdehal/awesome-ctf",
+        "source_file": "README.md",
+        "source_commit_sha": "eb504b242be3918cbd46e1a5a6274671f477071f",
+        "source_license": "CC0-1.0",
+        "discovered_at": "2026-12-05T15:37:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 133257682,
+      "name": "Raccoon",
+      "url": "https://github.com/evyatarmeged/Raccoon",
+      "description": "Public GitHub software project in Security and Privacy.",
+      "category": "Security and Privacy",
+      "topics": [
+        "privacy",
+        "security"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:37:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 29180932,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "apsdehal/awesome-ctf",
+        "source_url": "https://github.com/apsdehal/awesome-ctf",
+        "source_file": "README.md",
+        "source_commit_sha": "eb504b242be3918cbd46e1a5a6274671f477071f",
+        "source_license": "CC0-1.0",
+        "discovered_at": "2026-12-05T15:37:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 4793392,
+      "name": "sqlmap",
+      "url": "https://github.com/sqlmapproject/sqlmap",
+      "description": "Public GitHub software project in Data and Databases.",
+      "category": "Data and Databases",
+      "topics": [
+        "database",
+        "python"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:37:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 735289,
+      "owner_type": "Organization",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "apsdehal/awesome-ctf",
+        "source_url": "https://github.com/apsdehal/awesome-ctf",
+        "source_file": "README.md",
+        "source_commit_sha": "eb504b242be3918cbd46e1a5a6274671f477071f",
+        "source_license": "CC0-1.0",
+        "discovered_at": "2026-12-05T15:37:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 2304783,
+      "name": "w3af",
+      "url": "https://github.com/andresriancho/w3af",
+      "description": "Public GitHub software project in Security and Privacy.",
+      "category": "Security and Privacy",
+      "topics": [
+        "frontend",
+        "library",
+        "open-source",
+        "privacy",
+        "security",
+        "web"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:37:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 865200,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "apsdehal/awesome-ctf",
+        "source_url": "https://github.com/apsdehal/awesome-ctf",
+        "source_file": "README.md",
+        "source_commit_sha": "eb504b242be3918cbd46e1a5a6274671f477071f",
+        "source_license": "CC0-1.0",
+        "discovered_at": "2026-12-05T15:37:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 96361940,
+      "name": "flare-vm",
+      "url": "https://github.com/mandiant/flare-vm",
+      "description": "Public GitHub software project in Other Software.",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:37:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 331209,
+      "owner_type": "Organization",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "apsdehal/awesome-ctf",
+        "source_url": "https://github.com/apsdehal/awesome-ctf",
+        "source_file": "README.md",
+        "source_commit_sha": "eb504b242be3918cbd46e1a5a6274671f477071f",
+        "source_license": "CC0-1.0",
+        "discovered_at": "2026-12-05T15:37:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 35215245,
+      "name": "ctf-tools",
+      "url": "https://github.com/zardus/ctf-tools",
+      "description": "Public GitHub software project in Security and Privacy.",
+      "category": "Security and Privacy",
+      "topics": [
+        "privacy",
+        "security"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:37:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 3453847,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "apsdehal/awesome-ctf",
+        "source_url": "https://github.com/apsdehal/awesome-ctf",
+        "source_file": "README.md",
+        "source_commit_sha": "eb504b242be3918cbd46e1a5a6274671f477071f",
+        "source_license": "CC0-1.0",
+        "discovered_at": "2026-12-05T15:37:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 66726332,
+      "name": "lazykali",
+      "url": "https://github.com/jlevitsk/lazykali",
+      "description": "Public GitHub software project in Other Software.",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:37:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 695509,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "apsdehal/awesome-ctf",
+        "source_url": "https://github.com/apsdehal/awesome-ctf",
+        "source_file": "README.md",
+        "source_commit_sha": "eb504b242be3918cbd46e1a5a6274671f477071f",
+        "source_license": "CC0-1.0",
+        "discovered_at": "2026-12-05T15:37:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 25430491,
+      "name": "mipt-ctf",
+      "url": "https://github.com/xairy/mipt-ctf",
+      "description": "Public GitHub software project in Security and Privacy.",
+      "category": "Security and Privacy",
+      "topics": [
+        "security"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:37:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 4965052,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "apsdehal/awesome-ctf",
+        "source_url": "https://github.com/apsdehal/awesome-ctf",
+        "source_file": "README.md",
+        "source_commit_sha": "eb504b242be3918cbd46e1a5a6274671f477071f",
+        "source_license": "CC0-1.0",
+        "discovered_at": "2026-12-05T15:37:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 2524532,
+      "name": "gracker",
+      "url": "https://github.com/Samuirai/gracker",
+      "description": "Public GitHub software project in Other Software.",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:37:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 782513,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "apsdehal/awesome-ctf",
+        "source_url": "https://github.com/apsdehal/awesome-ctf",
+        "source_file": "README.md",
+        "source_commit_sha": "eb504b242be3918cbd46e1a5a6274671f477071f",
+        "source_license": "CC0-1.0",
+        "discovered_at": "2026-12-05T15:37:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 30856141,
+      "name": "game",
+      "url": "https://github.com/xelenonz/game",
+      "description": "Public GitHub software project in Games.",
+      "category": "Games",
+      "topics": [
+        "game-development",
+        "games"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:37:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 1938259,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "apsdehal/awesome-ctf",
+        "source_url": "https://github.com/apsdehal/awesome-ctf",
+        "source_file": "README.md",
+        "source_commit_sha": "eb504b242be3918cbd46e1a5a6274671f477071f",
+        "source_license": "CC0-1.0",
+        "discovered_at": "2026-12-05T15:37:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 74905947,
+      "name": "juice-shop-ctf",
+      "url": "https://github.com/juice-shop/juice-shop-ctf",
+      "description": "Public GitHub software project in Security and Privacy.",
+      "category": "Security and Privacy",
+      "topics": [
+        "security"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:37:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 83415759,
+      "owner_type": "Organization",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "apsdehal/awesome-ctf",
+        "source_url": "https://github.com/apsdehal/awesome-ctf",
+        "source_file": "README.md",
+        "source_commit_sha": "eb504b242be3918cbd46e1a5a6274671f477071f",
+        "source_license": "CC0-1.0",
+        "discovered_at": "2026-12-05T15:37:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 138573380,
+      "name": "CTF-Writeups",
+      "url": "https://github.com/0e85dc6eaf/CTF-Writeups",
+      "description": "Public GitHub software project in Security and Privacy.",
+      "category": "Security and Privacy",
+      "topics": [
+        "security"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:37:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 19695201,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "apsdehal/awesome-ctf",
+        "source_url": "https://github.com/apsdehal/awesome-ctf",
+        "source_file": "README.md",
+        "source_commit_sha": "eb504b242be3918cbd46e1a5a6274671f477071f",
+        "source_license": "CC0-1.0",
+        "discovered_at": "2026-12-05T15:37:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 71215156,
+      "name": "CTFWriteupScrapper",
+      "url": "https://github.com/abdilahrf/CTFWriteupScrapper",
+      "description": "Public GitHub software project in Web Applications.",
+      "category": "Web Applications",
+      "topics": [
+        "web"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:37:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 6015012,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "apsdehal/awesome-ctf",
+        "source_url": "https://github.com/apsdehal/awesome-ctf",
+        "source_file": "README.md",
+        "source_commit_sha": "eb504b242be3918cbd46e1a5a6274671f477071f",
+        "source_license": "CC0-1.0",
+        "discovered_at": "2026-12-05T15:37:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 54710810,
+      "name": "CTF-Writeups",
+      "url": "https://github.com/HackThisSite/CTF-Writeups",
+      "description": "Public GitHub software project in Security and Privacy.",
+      "category": "Security and Privacy",
+      "topics": [
+        "security"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:37:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 477713,
+      "owner_type": "Organization",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "apsdehal/awesome-ctf",
+        "source_url": "https://github.com/apsdehal/awesome-ctf",
+        "source_file": "README.md",
+        "source_commit_sha": "eb504b242be3918cbd46e1a5a6274671f477071f",
+        "source_license": "CC0-1.0",
+        "discovered_at": "2026-12-05T15:37:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 152884501,
+      "name": "ctf-writeups",
+      "url": "https://github.com/mzfr/ctf-writeups",
+      "description": "Public GitHub software project in Security and Privacy.",
+      "category": "Security and Privacy",
+      "topics": [
+        "security"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:37:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 16623935,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "apsdehal/awesome-ctf",
+        "source_url": "https://github.com/apsdehal/awesome-ctf",
+        "source_file": "README.md",
+        "source_commit_sha": "eb504b242be3918cbd46e1a5a6274671f477071f",
+        "source_license": "CC0-1.0",
+        "discovered_at": "2026-12-05T15:37:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 22632144,
+      "name": "pwntools-write-ups",
+      "url": "https://github.com/Gallopsled/pwntools-write-ups",
+      "description": "Public GitHub software project in Security and Privacy.",
+      "category": "Security and Privacy",
+      "topics": [
+        "security"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:37:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 4292577,
+      "owner_type": "Organization",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "apsdehal/awesome-ctf",
+        "source_url": "https://github.com/apsdehal/awesome-ctf",
+        "source_file": "README.md",
+        "source_commit_sha": "eb504b242be3918cbd46e1a5a6274671f477071f",
+        "source_license": "CC0-1.0",
+        "discovered_at": "2026-12-05T15:37:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 211388480,
+      "name": "ctf-writeups",
+      "url": "https://github.com/SababaSec/ctf-writeups",
+      "description": "Public GitHub software project in Security and Privacy.",
+      "category": "Security and Privacy",
+      "topics": [
+        "security"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:37:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 55895677,
+      "owner_type": "Organization",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "apsdehal/awesome-ctf",
+        "source_url": "https://github.com/apsdehal/awesome-ctf",
+        "source_file": "README.md",
+        "source_commit_sha": "eb504b242be3918cbd46e1a5a6274671f477071f",
+        "source_license": "CC0-1.0",
+        "discovered_at": "2026-12-05T15:37:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 32361215,
+      "name": "CTF_WRITEUPS",
+      "url": "https://github.com/smokeleeteveryday/CTF_WRITEUPS",
+      "description": "Public GitHub software project in Security and Privacy.",
+      "category": "Security and Privacy",
+      "topics": [
+        "security"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:37:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 11511763,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "apsdehal/awesome-ctf",
+        "source_url": "https://github.com/apsdehal/awesome-ctf",
+        "source_file": "README.md",
+        "source_commit_sha": "eb504b242be3918cbd46e1a5a6274671f477071f",
+        "source_license": "CC0-1.0",
+        "discovered_at": "2026-12-05T15:37:49Z",
         "classification_version": "1.1.0"
       }
     }

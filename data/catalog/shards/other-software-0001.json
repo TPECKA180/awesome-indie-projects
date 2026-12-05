@@ -1,10 +1,35 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T15:30:16Z",
+  "generated_at": "2026-12-05T15:39:32Z",
   "category": "Other Software",
   "offset": 0,
-  "count": 42,
+  "count": 71,
   "projects": [
+    {
+      "repository_id": 40328394,
+      "name": "angr",
+      "url": "https://github.com/angr/angr",
+      "description": "Public GitHub software project in Other Software.",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:37:49Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "apsdehal/awesome-ctf",
+        "source_url": "https://github.com/apsdehal/awesome-ctf",
+        "source_file": "README.md",
+        "source_commit_sha": "eb504b242be3918cbd46e1a5a6274671f477071f",
+        "source_license": "CC0-1.0",
+        "discovered_at": "2026-12-05T15:37:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
     {
       "repository_id": 10230369,
       "name": "auto",
@@ -77,6 +102,31 @@
         "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
         "source_license": "CC-BY-SA-4.0",
         "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 7819729,
+      "name": "boomerang",
+      "url": "https://github.com/BoomerangDecompiler/boomerang",
+      "description": "Public GitHub software project in Other Software.",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:37:49Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "apsdehal/awesome-ctf",
+        "source_url": "https://github.com/apsdehal/awesome-ctf",
+        "source_file": "README.md",
+        "source_commit_sha": "eb504b242be3918cbd46e1a5a6274671f477071f",
+        "source_license": "CC0-1.0",
+        "discovered_at": "2026-12-05T15:37:49Z",
         "classification_version": "1.1.0"
       }
     },
@@ -206,6 +256,106 @@
       }
     },
     {
+      "repository_id": 33460801,
+      "name": "creddump",
+      "url": "https://github.com/moyix/creddump",
+      "description": "Public GitHub software project in Other Software.",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:37:49Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "apsdehal/awesome-ctf",
+        "source_url": "https://github.com/apsdehal/awesome-ctf",
+        "source_file": "README.md",
+        "source_commit_sha": "eb504b242be3918cbd46e1a5a6274671f477071f",
+        "source_license": "CC0-1.0",
+        "discovered_at": "2026-12-05T15:37:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 61482236,
+      "name": "demovfuscator",
+      "url": "https://github.com/leetonidas/demovfuscator",
+      "description": "Public GitHub software project in Other Software.",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:37:49Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "apsdehal/awesome-ctf",
+        "source_url": "https://github.com/apsdehal/awesome-ctf",
+        "source_file": "README.md",
+        "source_commit_sha": "eb504b242be3918cbd46e1a5a6274671f477071f",
+        "source_license": "CC0-1.0",
+        "discovered_at": "2026-12-05T15:37:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 7038350,
+      "name": "dllinjector",
+      "url": "https://github.com/OpenSecurityResearch/dllinjector",
+      "description": "Public GitHub software project in Other Software.",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:37:49Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "apsdehal/awesome-ctf",
+        "source_url": "https://github.com/apsdehal/awesome-ctf",
+        "source_file": "README.md",
+        "source_commit_sha": "eb504b242be3918cbd46e1a5a6274671f477071f",
+        "source_license": "CC0-1.0",
+        "discovered_at": "2026-12-05T15:37:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 7448868,
+      "name": "dnscat2",
+      "url": "https://github.com/iagox86/dnscat2",
+      "description": "Public GitHub software project in Other Software.",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:37:49Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "apsdehal/awesome-ctf",
+        "source_url": "https://github.com/apsdehal/awesome-ctf",
+        "source_file": "README.md",
+        "source_commit_sha": "eb504b242be3918cbd46e1a5a6274671f477071f",
+        "source_license": "CC0-1.0",
+        "discovered_at": "2026-12-05T15:37:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
       "repository_id": 18128548,
       "name": "docker-maven-plugin",
       "url": "https://github.com/fabric8io/docker-maven-plugin",
@@ -306,6 +456,31 @@
       }
     },
     {
+      "repository_id": 96361940,
+      "name": "flare-vm",
+      "url": "https://github.com/mandiant/flare-vm",
+      "description": "Public GitHub software project in Other Software.",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:37:49Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "apsdehal/awesome-ctf",
+        "source_url": "https://github.com/apsdehal/awesome-ctf",
+        "source_file": "README.md",
+        "source_commit_sha": "eb504b242be3918cbd46e1a5a6274671f477071f",
+        "source_license": "CC0-1.0",
+        "discovered_at": "2026-12-05T15:37:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
       "repository_id": 35448780,
       "name": "google-java-format",
       "url": "https://github.com/google/google-java-format",
@@ -331,6 +506,31 @@
       }
     },
     {
+      "repository_id": 2524532,
+      "name": "gracker",
+      "url": "https://github.com/Samuirai/gracker",
+      "description": "Public GitHub software project in Other Software.",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:37:49Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "apsdehal/awesome-ctf",
+        "source_url": "https://github.com/apsdehal/awesome-ctf",
+        "source_file": "README.md",
+        "source_commit_sha": "eb504b242be3918cbd46e1a5a6274671f477071f",
+        "source_license": "CC0-1.0",
+        "discovered_at": "2026-12-05T15:37:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
       "repository_id": 302322,
       "name": "gradle",
       "url": "https://github.com/gradle/gradle",
@@ -352,6 +552,56 @@
         "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
         "source_license": "CC-BY-SA-4.0",
         "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 39899904,
+      "name": "hack-the-arch",
+      "url": "https://github.com/mcpa-stlouis/hack-the-arch",
+      "description": "Public GitHub software project in Other Software.",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:37:49Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "apsdehal/awesome-ctf",
+        "source_url": "https://github.com/apsdehal/awesome-ctf",
+        "source_file": "README.md",
+        "source_commit_sha": "eb504b242be3918cbd46e1a5a6274671f477071f",
+        "source_license": "CC0-1.0",
+        "discovered_at": "2026-12-05T15:37:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 5556050,
+      "name": "hash_extender",
+      "url": "https://github.com/iagox86/hash_extender",
+      "description": "Public GitHub software project in Other Software.",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:37:49Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "apsdehal/awesome-ctf",
+        "source_url": "https://github.com/apsdehal/awesome-ctf",
+        "source_file": "README.md",
+        "source_commit_sha": "eb504b242be3918cbd46e1a5a6274671f477071f",
+        "source_license": "CC0-1.0",
+        "discovered_at": "2026-12-05T15:37:49Z",
         "classification_version": "1.1.0"
       }
     },
@@ -581,6 +831,31 @@
       }
     },
     {
+      "repository_id": 2997204,
+      "name": "john",
+      "url": "https://github.com/openwall/john",
+      "description": "Public GitHub software project in Other Software.",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:37:49Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "apsdehal/awesome-ctf",
+        "source_url": "https://github.com/apsdehal/awesome-ctf",
+        "source_file": "README.md",
+        "source_commit_sha": "eb504b242be3918cbd46e1a5a6274671f477071f",
+        "source_license": "CC0-1.0",
+        "discovered_at": "2026-12-05T15:37:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
       "repository_id": 8880675,
       "name": "jqassistant",
       "url": "https://github.com/jQAssistant/jqassistant",
@@ -606,6 +881,31 @@
       }
     },
     {
+      "repository_id": 6304196,
+      "name": "Krakatau",
+      "url": "https://github.com/Storyyeller/Krakatau",
+      "description": "Public GitHub software project in Other Software.",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:37:49Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "apsdehal/awesome-ctf",
+        "source_url": "https://github.com/apsdehal/awesome-ctf",
+        "source_file": "README.md",
+        "source_commit_sha": "eb504b242be3918cbd46e1a5a6274671f477071f",
+        "source_license": "CC0-1.0",
+        "discovered_at": "2026-12-05T15:37:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
       "repository_id": 38829639,
       "name": "kubernetes-client",
       "url": "https://github.com/fabric8io/kubernetes-client",
@@ -627,6 +927,56 @@
         "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
         "source_license": "CC-BY-SA-4.0",
         "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 66726332,
+      "name": "lazykali",
+      "url": "https://github.com/jlevitsk/lazykali",
+      "description": "Public GitHub software project in Other Software.",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:37:49Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "apsdehal/awesome-ctf",
+        "source_url": "https://github.com/apsdehal/awesome-ctf",
+        "source_file": "README.md",
+        "source_commit_sha": "eb504b242be3918cbd46e1a5a6274671f477071f",
+        "source_license": "CC0-1.0",
+        "discovered_at": "2026-12-05T15:37:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 3213035,
+      "name": "libformatstr",
+      "url": "https://github.com/hellman/libformatstr",
+      "description": "Public GitHub software project in Other Software.",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:37:49Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "apsdehal/awesome-ctf",
+        "source_url": "https://github.com/apsdehal/awesome-ctf",
+        "source_file": "README.md",
+        "source_commit_sha": "eb504b242be3918cbd46e1a5a6274671f477071f",
+        "source_license": "CC0-1.0",
+        "discovered_at": "2026-12-05T15:37:49Z",
         "classification_version": "1.1.0"
       }
     },
@@ -677,6 +1027,31 @@
         "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
         "source_license": "CC-BY-SA-4.0",
         "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 11715753,
+      "name": "masscan",
+      "url": "https://github.com/robertdavidgraham/masscan",
+      "description": "Public GitHub software project in Other Software.",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:37:49Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "apsdehal/awesome-ctf",
+        "source_url": "https://github.com/apsdehal/awesome-ctf",
+        "source_file": "README.md",
+        "source_commit_sha": "eb504b242be3918cbd46e1a5a6274671f477071f",
+        "source_license": "CC0-1.0",
+        "discovered_at": "2026-12-05T15:37:49Z",
         "classification_version": "1.1.0"
       }
     },
@@ -831,6 +1206,106 @@
       }
     },
     {
+      "repository_id": 5282021,
+      "name": "peda",
+      "url": "https://github.com/longld/peda",
+      "description": "Public GitHub software project in Other Software.",
+      "category": "Other Software",
+      "topics": [
+        "python"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:37:49Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "apsdehal/awesome-ctf",
+        "source_url": "https://github.com/apsdehal/awesome-ctf",
+        "source_file": "README.md",
+        "source_commit_sha": "eb504b242be3918cbd46e1a5a6274671f477071f",
+        "source_license": "CC0-1.0",
+        "discovered_at": "2026-12-05T15:37:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 53499652,
+      "name": "picoCTF",
+      "url": "https://github.com/CyLabAcademy/picoCTF",
+      "description": "Public GitHub software project in Other Software.",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:37:49Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "apsdehal/awesome-ctf",
+        "source_url": "https://github.com/apsdehal/awesome-ctf",
+        "source_file": "README.md",
+        "source_commit_sha": "eb504b242be3918cbd46e1a5a6274671f477071f",
+        "source_license": "CC0-1.0",
+        "discovered_at": "2026-12-05T15:37:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 52111486,
+      "name": "PINCE",
+      "url": "https://github.com/korcankaraokcu/PINCE",
+      "description": "Public GitHub software project in Other Software.",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:37:49Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "apsdehal/awesome-ctf",
+        "source_url": "https://github.com/apsdehal/awesome-ctf",
+        "source_file": "README.md",
+        "source_commit_sha": "eb504b242be3918cbd46e1a5a6274671f477071f",
+        "source_license": "CC0-1.0",
+        "discovered_at": "2026-12-05T15:37:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 31923165,
+      "name": "plasma",
+      "url": "https://github.com/plasma-disassembler/plasma",
+      "description": "Public GitHub software project in Other Software.",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:37:49Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "apsdehal/awesome-ctf",
+        "source_url": "https://github.com/apsdehal/awesome-ctf",
+        "source_file": "README.md",
+        "source_commit_sha": "eb504b242be3918cbd46e1a5a6274671f477071f",
+        "source_license": "CC0-1.0",
+        "discovered_at": "2026-12-05T15:37:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
       "repository_id": 4992906,
       "name": "pmd",
       "url": "https://github.com/pmd/pmd",
@@ -877,6 +1352,56 @@
         "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
         "source_license": "CC-BY-SA-4.0",
         "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 23707362,
+      "name": "qira",
+      "url": "https://github.com/geohot/qira",
+      "description": "Public GitHub software project in Other Software.",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:37:49Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "apsdehal/awesome-ctf",
+        "source_url": "https://github.com/apsdehal/awesome-ctf",
+        "source_file": "README.md",
+        "source_commit_sha": "eb504b242be3918cbd46e1a5a6274671f477071f",
+        "source_license": "CC0-1.0",
+        "discovered_at": "2026-12-05T15:37:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 647944,
+      "name": "RABCDAsm",
+      "url": "https://github.com/CyberShadow/RABCDAsm",
+      "description": "Public GitHub software project in Other Software.",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:37:49Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "apsdehal/awesome-ctf",
+        "source_url": "https://github.com/apsdehal/awesome-ctf",
+        "source_file": "README.md",
+        "source_commit_sha": "eb504b242be3918cbd46e1a5a6274671f477071f",
+        "source_license": "CC0-1.0",
+        "discovered_at": "2026-12-05T15:37:49Z",
         "classification_version": "1.1.0"
       }
     },
@@ -956,6 +1481,81 @@
       }
     },
     {
+      "repository_id": 2234715,
+      "name": "ROPgadget",
+      "url": "https://github.com/JonathanSalwan/ROPgadget",
+      "description": "Public GitHub software project in Other Software.",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:37:49Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "apsdehal/awesome-ctf",
+        "source_url": "https://github.com/apsdehal/awesome-ctf",
+        "source_file": "README.md",
+        "source_commit_sha": "eb504b242be3918cbd46e1a5a6274671f477071f",
+        "source_license": "CC0-1.0",
+        "discovered_at": "2026-12-05T15:37:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 3088326,
+      "name": "rsatool",
+      "url": "https://github.com/ius/rsatool",
+      "description": "Public GitHub software project in Other Software.",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:37:49Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "apsdehal/awesome-ctf",
+        "source_url": "https://github.com/apsdehal/awesome-ctf",
+        "source_file": "README.md",
+        "source_commit_sha": "eb504b242be3918cbd46e1a5a6274671f477071f",
+        "source_license": "CC0-1.0",
+        "discovered_at": "2026-12-05T15:37:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 24823873,
+      "name": "scorebot",
+      "url": "https://github.com/legitbs/scorebot",
+      "description": "Public GitHub software project in Other Software.",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:37:49Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "apsdehal/awesome-ctf",
+        "source_url": "https://github.com/apsdehal/awesome-ctf",
+        "source_file": "README.md",
+        "source_commit_sha": "eb504b242be3918cbd46e1a5a6274671f477071f",
+        "source_license": "CC0-1.0",
+        "discovered_at": "2026-12-05T15:37:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
       "repository_id": 7243421,
       "name": "shadow",
       "url": "https://github.com/GradleUp/shadow",
@@ -977,6 +1577,56 @@
         "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
         "source_license": "CC-BY-SA-4.0",
         "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 2832673,
+      "name": "shellbags",
+      "url": "https://github.com/williballenthin/shellbags",
+      "description": "Public GitHub software project in Other Software.",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:37:49Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "apsdehal/awesome-ctf",
+        "source_url": "https://github.com/apsdehal/awesome-ctf",
+        "source_file": "README.md",
+        "source_commit_sha": "eb504b242be3918cbd46e1a5a6274671f477071f",
+        "source_license": "CC0-1.0",
+        "discovered_at": "2026-12-05T15:37:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 4799391,
+      "name": "SmartDeblur",
+      "url": "https://github.com/Y-Vladimir/SmartDeblur",
+      "description": "Public GitHub software project in Other Software.",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:37:49Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "apsdehal/awesome-ctf",
+        "source_url": "https://github.com/apsdehal/awesome-ctf",
+        "source_file": "README.md",
+        "source_commit_sha": "eb504b242be3918cbd46e1a5a6274671f477071f",
+        "source_license": "CC0-1.0",
+        "discovered_at": "2026-12-05T15:37:49Z",
         "classification_version": "1.1.0"
       }
     },
@@ -1031,6 +1681,56 @@
       }
     },
     {
+      "repository_id": 5569059,
+      "name": "UglifyJS",
+      "url": "https://github.com/mishoo/UglifyJS",
+      "description": "Public GitHub software project in Other Software.",
+      "category": "Other Software",
+      "topics": [
+        "javascript"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:37:49Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "apsdehal/awesome-ctf",
+        "source_url": "https://github.com/apsdehal/awesome-ctf",
+        "source_file": "README.md",
+        "source_commit_sha": "eb504b242be3918cbd46e1a5a6274671f477071f",
+        "source_license": "CC0-1.0",
+        "discovered_at": "2026-12-05T15:37:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 943700,
+      "name": "uncompyle",
+      "url": "https://github.com/gstarnberger/uncompyle",
+      "description": "Public GitHub software project in Other Software.",
+      "category": "Other Software",
+      "topics": [
+        "python"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:37:49Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "apsdehal/awesome-ctf",
+        "source_url": "https://github.com/apsdehal/awesome-ctf",
+        "source_file": "README.md",
+        "source_commit_sha": "eb504b242be3918cbd46e1a5a6274671f477071f",
+        "source_license": "CC0-1.0",
+        "discovered_at": "2026-12-05T15:37:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
       "repository_id": 1276201770,
       "name": "wiredoctor",
       "url": "https://github.com/ddsha441981/wiredoctor",
@@ -1052,6 +1752,31 @@
         "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
         "source_license": "CC-BY-SA-4.0",
         "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 32944298,
+      "name": "z3",
+      "url": "https://github.com/Z3Prover/z3",
+      "description": "Public GitHub software project in Other Software.",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:37:49Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "apsdehal/awesome-ctf",
+        "source_url": "https://github.com/apsdehal/awesome-ctf",
+        "source_file": "README.md",
+        "source_commit_sha": "eb504b242be3918cbd46e1a5a6274671f477071f",
+        "source_license": "CC0-1.0",
+        "discovered_at": "2026-12-05T15:37:49Z",
         "classification_version": "1.1.0"
       }
     }

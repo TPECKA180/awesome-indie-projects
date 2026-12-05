@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-05T15:39:32Z",
+  "category": "Games",
+  "offset": 0,
+  "count": 2,
+  "projects": [
+    {
+      "repository_id": 30856141,
+      "name": "game",
+      "url": "https://github.com/xelenonz/game",
+      "description": "Public GitHub software project in Games.",
+      "category": "Games",
+      "topics": [
+        "game-development",
+        "games"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:37:49Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "apsdehal/awesome-ctf",
+        "source_url": "https://github.com/apsdehal/awesome-ctf",
+        "source_file": "README.md",
+        "source_commit_sha": "eb504b242be3918cbd46e1a5a6274671f477071f",
+        "source_license": "CC0-1.0",
+        "discovered_at": "2026-12-05T15:37:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 142140375,
+      "name": "haaukins",
+      "url": "https://github.com/aau-network-security/haaukins",
+      "description": "Public GitHub software project in Games.",
+      "category": "Games",
+      "topics": [
+        "cli",
+        "developer-tools",
+        "game-development",
+        "games",
+        "privacy",
+        "security"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:37:49Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "apsdehal/awesome-ctf",
+        "source_url": "https://github.com/apsdehal/awesome-ctf",
+        "source_file": "README.md",
+        "source_commit_sha": "eb504b242be3918cbd46e1a5a6274671f477071f",
+        "source_license": "CC0-1.0",
+        "discovered_at": "2026-12-05T15:37:49Z",
+        "classification_version": "1.1.0"
+      }
+    }
+  ]
+}

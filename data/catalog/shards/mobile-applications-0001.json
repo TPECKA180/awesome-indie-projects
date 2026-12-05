@@ -1,10 +1,64 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T15:30:16Z",
+  "generated_at": "2026-12-05T15:39:32Z",
   "category": "Mobile Applications",
   "offset": 0,
-  "count": 5,
+  "count": 9,
   "projects": [
+    {
+      "repository_id": 23953531,
+      "name": "androguard",
+      "url": "https://github.com/androguard/androguard",
+      "description": "Public GitHub software project in Mobile Applications.",
+      "category": "Mobile Applications",
+      "topics": [
+        "android",
+        "mobile"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:37:49Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "apsdehal/awesome-ctf",
+        "source_url": "https://github.com/apsdehal/awesome-ctf",
+        "source_file": "README.md",
+        "source_commit_sha": "eb504b242be3918cbd46e1a5a6274671f477071f",
+        "source_license": "CC0-1.0",
+        "discovered_at": "2026-12-05T15:37:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 7741034,
+      "name": "apk2gold",
+      "url": "https://github.com/lxdvs/apk2gold",
+      "description": "Public GitHub software project in Mobile Applications.",
+      "category": "Mobile Applications",
+      "topics": [
+        "android",
+        "cli",
+        "developer-tools",
+        "mobile"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:37:49Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "apsdehal/awesome-ctf",
+        "source_url": "https://github.com/apsdehal/awesome-ctf",
+        "source_file": "README.md",
+        "source_commit_sha": "eb504b242be3918cbd46e1a5a6274671f477071f",
+        "source_license": "CC0-1.0",
+        "discovered_at": "2026-12-05T15:37:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
     {
       "repository_id": 25201361,
       "name": "bytecode-viewer",
@@ -84,6 +138,32 @@
       }
     },
     {
+      "repository_id": 8859474,
+      "name": "jadx",
+      "url": "https://github.com/skylot/jadx",
+      "description": "Public GitHub software project in Mobile Applications.",
+      "category": "Mobile Applications",
+      "topics": [
+        "android",
+        "mobile"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:37:49Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "apsdehal/awesome-ctf",
+        "source_url": "https://github.com/apsdehal/awesome-ctf",
+        "source_file": "README.md",
+        "source_commit_sha": "eb504b242be3918cbd46e1a5a6274671f477071f",
+        "source_license": "CC0-1.0",
+        "discovered_at": "2026-12-05T15:37:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
       "repository_id": 149152428,
       "name": "jspecify",
       "url": "https://github.com/jspecify/jspecify",
@@ -132,6 +212,37 @@
         "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
         "source_license": "CC-BY-SA-4.0",
         "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 95770373,
+      "name": "objection",
+      "url": "https://github.com/sensepost/objection",
+      "description": "Public GitHub software project in Mobile Applications.",
+      "category": "Mobile Applications",
+      "topics": [
+        "android",
+        "ios",
+        "library",
+        "mobile",
+        "open-source",
+        "privacy",
+        "security"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:37:49Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "apsdehal/awesome-ctf",
+        "source_url": "https://github.com/apsdehal/awesome-ctf",
+        "source_file": "README.md",
+        "source_commit_sha": "eb504b242be3918cbd46e1a5a6274671f477071f",
+        "source_license": "CC0-1.0",
+        "discovered_at": "2026-12-05T15:37:49Z",
         "classification_version": "1.1.0"
       }
     }
