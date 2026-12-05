@@ -2,9 +2,12 @@
 from __future__ import annotations
 
 import asyncio
+import re
 import sys
 from dataclasses import dataclass
 from datetime import datetime, timedelta, timezone
+from hashlib import sha1
+from pathlib import PurePosixPath
 from typing import Any
 
 import httpx
@@ -249,15 +252,19 @@ class GitHubAppClient:
         request_headers = dict(headers or {})
         request_headers["Authorization"] = f"Bearer {token.value}"
         response = None
-        for attempt in range(3):
+        # A server-side failure can occur after GitHub applied a mutation. Retrying
+        # POST/PATCH here could duplicate a reply or publication, so only safe
+        # read-only calls receive automatic transient retries.
+        attempts = 1 if write else 3
+        for attempt in range(attempts):
             try:
                 response = await self._client.request(method, path, headers=request_headers, **kwargs)
             except httpx.TransportError:
-                if attempt == 2:
+                if attempt + 1 == attempts:
                     raise
                 await asyncio.sleep(2 ** attempt)
                 continue
-            if response.status_code not in (500, 502, 503, 504) or attempt == 2:
+            if response.status_code not in (500, 502, 503, 504) or attempt + 1 == attempts:
                 break
             await asyncio.sleep(2 ** attempt)
         if response.status_code == 401:
@@ -295,3 +302,177 @@ class GitHubAppClient:
             return [], etag, True
         entries = response.json()
         return [item for item in entries if "pull_request" not in item], response.headers.get("ETag"), False
+
+    @staticmethod
+    def _validate_issue_number(issue_number: int) -> int:
+        number = int(issue_number)
+        if number <= 0:
+            raise ValueError("Issue number must be a positive integer")
+        return number
+
+    async def ensure_issue_comment(
+        self, issue_number: int, *, idempotency_key: str, body: str,
+    ) -> dict[str, Any]:
+        """Create a marked comment once; reconcile a previous uncertain response."""
+        number = self._validate_issue_number(issue_number)
+        if not re.fullmatch(r"[a-f0-9]{64}", idempotency_key):
+            raise ValueError("Comment idempotency key must be a lowercase SHA-256 digest")
+        marker = f"<!-- aip-moderation:{number}:{idempotency_key} -->"
+        for page in range(1, 11):
+            response = await self.request(
+                "GET", f"/repos/{APP_REPOSITORY}/issues/{number}/comments",
+                params={"per_page": 100, "page": page},
+            )
+            comments = response.json()
+            for comment in comments:
+                if marker in str(comment.get("body", "")):
+                    return {"created": False, "id": comment.get("id"), "html_url": comment.get("html_url")}
+            if len(comments) < 100:
+                break
+        else:
+            raise RuntimeError("Comment history exceeded the idempotency scan limit")
+        content = f"{body.rstrip()}\n\n{marker}"
+        response = await self.request(
+            "POST", f"/repos/{APP_REPOSITORY}/issues/{number}/comments",
+            write=True, json={"body": content},
+        )
+        result = response.json()
+        return {"created": True, "id": result.get("id"), "html_url": result.get("html_url")}
+
+    async def ensure_issue_label(self, issue_number: int, label: str) -> dict[str, Any]:
+        """Add one existing repository label without replacing the issue labels."""
+        number = self._validate_issue_number(issue_number)
+        normalized = label.strip()
+        if not normalized or len(normalized) > 50 or any(ord(char) < 32 for char in normalized):
+            raise ValueError("Issue label must contain 1–50 printable characters")
+        response = await self.request("GET", f"/repos/{APP_REPOSITORY}/issues/{number}")
+        labels = response.json().get("labels", [])
+        if any(str(item.get("name", "")).casefold() == normalized.casefold() for item in labels):
+            return {"added": False, "label": normalized}
+        response = await self.request(
+            "POST", f"/repos/{APP_REPOSITORY}/issues/{number}/labels",
+            write=True, json={"labels": [normalized]},
+        )
+        return {"added": True, "labels": response.json()}
+
+    async def ensure_issue_closed(
+        self, issue_number: int, *, reason: str,
+    ) -> dict[str, Any]:
+        """Close an open issue once, reconciling its current state before mutation."""
+        number = self._validate_issue_number(issue_number)
+        if reason not in {"completed", "not_planned"}:
+            raise ValueError("Issue close reason must be completed or not_planned")
+        response = await self.request("GET", f"/repos/{APP_REPOSITORY}/issues/{number}")
+        issue = response.json()
+        if str(issue.get("state", "")).casefold() == "closed":
+            return {"closed": False, "state_reason": issue.get("state_reason")}
+        response = await self.request(
+            "PATCH", f"/repos/{APP_REPOSITORY}/issues/{number}", write=True,
+            json={"state": "closed", "state_reason": reason},
+        )
+        result = response.json()
+        if str(result.get("state", "")).casefold() != "closed":
+            raise RuntimeError("GitHub did not confirm that the issue was closed")
+        return {"closed": True, "state_reason": result.get("state_reason")}
+
+    @staticmethod
+    def _validate_catalog_files(files: dict[str, str]) -> dict[str, str]:
+        allowed_roots = ("data/catalog/", "projects/", "developers/", "categories/", "topics/", "badges/")
+        allowed_root_files = {
+            "index.html", "catalog.html", "developers.html", "projects.json",
+            "robots.txt", "sitemap.xml", "feed.xml", "llms.txt",
+        }
+        if not files:
+            raise ValueError("Catalog publication must contain at least one file")
+        checked: dict[str, str] = {}
+        for raw_path, content in files.items():
+            if not isinstance(raw_path, str) or not isinstance(content, str):
+                raise TypeError("Catalog paths and contents must be strings")
+            path = PurePosixPath(raw_path)
+            if (
+                path.is_absolute() or "\\" in raw_path
+                or any(part in {"", ".", ".."} for part in raw_path.split("/"))
+                or not (raw_path in allowed_root_files or raw_path.startswith(allowed_roots))
+            ):
+                raise ValueError(f"Catalog path is outside the publication allowlist: {raw_path}")
+            if len(content.encode("utf-8")) > 1_000_000:
+                raise ValueError(f"Catalog file exceeds the 1 MB safety limit: {raw_path}")
+            checked[raw_path] = content
+        return dict(sorted(checked.items()))
+
+    async def publish_catalog_files(
+        self, files: dict[str, str], *, issue_number: int,
+    ) -> dict[str, Any]:
+        """Publish an allowlisted catalog/site change in one fast-forward commit."""
+        number = self._validate_issue_number(issue_number)
+        checked = self._validate_catalog_files(files)
+        branch = "main"
+        ref = await self.request("GET", f"/repos/{APP_REPOSITORY}/git/ref/heads/{branch}")
+        head_sha = str(ref.json()["object"]["sha"])
+        head = await self.request("GET", f"/repos/{APP_REPOSITORY}/git/commits/{head_sha}")
+        base_tree_sha = str(head.json()["tree"]["sha"])
+        tree_response = await self.request(
+            "GET", f"/repos/{APP_REPOSITORY}/git/trees/{base_tree_sha}",
+            params={"recursive": "1"},
+        )
+        tree_raw = tree_response.json()
+        if tree_raw.get("truncated"):
+            raise RuntimeError("GitHub truncated the repository tree; publication stopped safely")
+        current = {
+            str(entry["path"]): str(entry.get("sha", ""))
+            for entry in tree_raw.get("tree", [])
+            if entry.get("type") == "blob" and entry.get("path")
+        }
+        changed = {
+            path: content for path, content in checked.items()
+            if current.get(path) != sha1(
+                b"blob " + str(len(content.encode("utf-8"))).encode("ascii") + b"\0" + content.encode("utf-8")
+            ).hexdigest()
+        }
+        if not changed:
+            return {"created": False, "commit_sha": head_sha, "changed_paths": []}
+
+        entries = []
+        for path, content in changed.items():
+            blob = await self.request(
+                "POST", f"/repos/{APP_REPOSITORY}/git/blobs", write=True,
+                json={"content": content, "encoding": "utf-8"},
+            )
+            entries.append({"path": path, "mode": "100644", "type": "blob", "sha": blob.json()["sha"]})
+        tree = await self.request(
+            "POST", f"/repos/{APP_REPOSITORY}/git/trees", write=True,
+            json={"base_tree": base_tree_sha, "tree": entries},
+        )
+        tree_sha = str(tree.json()["sha"])
+        commit_message = f"Publish AIP catalog updates for issue #{number}"
+        commit = await self.request(
+            "POST", f"/repos/{APP_REPOSITORY}/git/commits", write=True,
+            json={"message": commit_message, "tree": tree_sha, "parents": [head_sha]},
+        )
+        commit_raw = commit.json()
+        commit_sha = str(commit_raw["sha"])
+        published_tree_sha = str(commit_raw["tree"]["sha"])
+        await self.request(
+            "PATCH", f"/repos/{APP_REPOSITORY}/git/refs/heads/{branch}", write=True,
+            json={"sha": commit_sha, "force": False},
+        )
+        verification = await self.request(
+            "GET", f"/repos/{APP_REPOSITORY}/git/trees/{published_tree_sha}",
+            params={"recursive": "1"},
+        )
+        verified_tree = verification.json()
+        if verified_tree.get("truncated"):
+            raise RuntimeError("Published commit exists, but its tree verification was truncated")
+        verified = {
+            str(entry["path"]): str(entry.get("sha", ""))
+            for entry in verified_tree.get("tree", []) if entry.get("path")
+        }
+        expected = {
+            path: sha1(
+                b"blob " + str(len(content.encode("utf-8"))).encode("ascii") + b"\0" + content.encode("utf-8")
+            ).hexdigest()
+            for path, content in changed.items()
+        }
+        if any(verified.get(path) != blob_sha for path, blob_sha in expected.items()):
+            raise RuntimeError("Published commit does not contain every expected catalog file")
+        return {"created": True, "commit_sha": commit_sha, "changed_paths": list(changed)}

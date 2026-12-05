@@ -2,7 +2,7 @@
 
 Local verification on Python 3.12.7 and pytest 8.4.2 (2026-12-05):
 
-- python -m pytest -q: **45 passed**, including Control Center Russian/English switching, localized table values, visible-label coverage, backup validation, safe restore, older-schema migration, and preservation of the live database on rejected restores.
+- python -m pytest -q: **52 passed**, including Control Center Russian/English switching, localized table values, visible-label coverage, safe backup/restore, older-schema migration, idempotent issue-write reconciliation, no blind mutation retries, allowlisted catalog files, fast-forward commit creation, and retry reconciliation.
 - python -m compileall -q engine application site tests benchmarks: completed successfully.
 - python site/build_site.py: generated the static site successfully with 0 catalog projects.
 - PySide6 window construction: succeeded in offscreen mode with 15 navigation screens and an empty database; UI tests check Russian text on all screens and switching back to English.

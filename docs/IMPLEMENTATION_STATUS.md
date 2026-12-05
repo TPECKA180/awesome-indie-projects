@@ -6,7 +6,7 @@ Last checked: 2026-12-05. This is a progress report, not a 1.0.0 readiness claim
 
 - Public repository `TPECKA180/awesome-indie-projects`; Issues and Discussions enabled, Wiki disabled, Pages enabled, `main` default branch, GitHub Actions absent from the repository workflow directory.
 - GitHub App `AIP Algorithmic Brain` installed with selected-repository access limited to this repository. App/Installation IDs are saved locally; the private key is in Windows Credential Manager.
-- Live App token request succeeded with `issues: write`, `contents: write`, and `metadata: read`. A read-only queue check succeeded and found zero labeled open submission Issues. No GitHub writes were made.
+- Live App token request succeeded with `issues: write`, `contents: write`, and `metadata: read`. A read-only queue check succeeded and found zero labeled open submission Issues. Mocked tests now cover narrowly scoped write primitives, but no moderation writes or catalog commits have been made live.
 - Issue Forms, deterministic local rules, rolling 168-hour quota, personal-repository owner-ID checks, organization-pending behavior, duplicate checks, SQLite author/ownership history, and public Developers page generation are present.
 - AIP Control Center launches from the rebuilt internal Windows EXE, has 15 navigation screens, starts in Russian with an English switch, passed a live connection check and zero-issue Dry Run after the SQLite connection fix, can poll every 60 seconds while open, and creates a SQLite backup.
 - The static site is online and the homepage returned HTTP 200. The public catalog currently has zero projects and zero developer records.
@@ -14,7 +14,7 @@ Last checked: 2026-12-05. This is a progress report, not a 1.0.0 readiness claim
 
 ## Still incomplete
 
-- No live moderation comments, labels, issue closure, catalog commits, or publication are implemented. The App has write permissions, but this build exposes no remote write path.
+- GitHub write primitives for comments, label addition, issue closure, and one-commit catalog publication are tested in isolation. They are not yet orchestrated by the moderation controller, so no complete live decision-to-publication workflow is available.
 - No real submission Issue was available for an end-to-end test. The complete issue-to-decision-to-publication flow has not been verified.
 - Organization authority is fail-closed and remains pending; no affirmative verification mechanism exists.
 - AIP Guardian controls are partial. Rate limits and input checks exist, but abuse controls, operational monitoring, recovery drills, and mutation safeguards are not complete.
