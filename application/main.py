@@ -104,6 +104,28 @@ RU = {
     "Emergency stop": "Аварийная остановка", "Backup complete": "Резервная копия создана",
     "Database backup saved to:\n": "Резервная копия базы сохранена:\n",
     "Backup failed": "Не удалось создать резервную копию",
+    "Restore": "Восстановить базу",
+    "Select an AIP database backup": "Выберите резервную копию базы AIP",
+    "SQLite backup (*.sqlite3 *.db);;All files (*)": "Резервная копия SQLite (*.sqlite3 *.db);;Все файлы (*)",
+    "Backup check failed": "Не удалось проверить резервную копию",
+    "Restore backup": "Восстановление базы",
+    "Backup validated": "Резервная копия проверена.",
+    "Projects in backup": "Проектов в копии",
+    "Submissions in backup": "Заявок в копии",
+    "The current database will first be saved to:": "Текущая база сначала будет сохранена сюда:",
+    "Replace the current database with this backup?": "Заменить текущую базу этой копией?",
+    "Restore now": "Восстановить",
+    "Cancel": "Отмена",
+    "Restore complete": "Восстановление завершено",
+    "The backup has been restored. The previous database was saved to:\n": "Копия восстановлена. Предыдущая база сохранена сюда:\n",
+    "Restore failed": "Не удалось восстановить базу",
+    "Wait for the current AIP task to finish before restoring a backup.": "Перед восстановлением дождитесь завершения текущей задачи AIP.",
+    "Close other AIP database users before restoring a backup": "Перед восстановлением закройте другие программы, использующие базу AIP.",
+    "Backup destination must differ from the live database": "Резервная копия должна сохраняться отдельно от рабочей базы.",
+    "Backup path is not a file": "Указанный путь резервной копии не является файлом.",
+    "Backup is missing required tables": "В резервной копии отсутствуют обязательные таблицы",
+    "Cannot restore the live database as its own backup": "Нельзя восстановить рабочую базу из неё самой.",
+    "Safety backup must use a separate path": "Страховочная копия должна иметь отдельный путь.",
     "installation token expires": "Срок действия токена установки",
     "app permissions": "Разрешения приложения", "app rate limit remaining": "Остаток лимита запросов приложения",
     "app rate limit reset": "Сброс лимита запросов приложения",
@@ -144,6 +166,17 @@ RU = {
 
 def translate_text(value: str, language: str) -> str:
     """Translate known application text while leaving user data and identifiers intact."""
+    if language == "Русский":
+        prefixes = {
+            "Backup is missing required tables: ": "В резервной копии отсутствуют обязательные таблицы: ",
+            "Backup already exists: ": "Файл резервной копии уже существует: ",
+            "File is not a valid AIP SQLite database: ": "Файл не является корректной базой SQLite AIP: ",
+            "SQLite integrity check failed: ": "Проверка целостности SQLite завершилась ошибкой: ",
+            "SQLite foreign key check failed": "Проверка связей SQLite завершилась ошибкой",
+        }
+        for source, translated in prefixes.items():
+            if value.startswith(source):
+                return translated + value.removeprefix(source)
     if "\n" in value:
         return "\n".join(translate_text(line, language) for line in value.split("\n"))
     if value.startswith(("Issue #", "Заявка #")) and ": " in value:
@@ -555,6 +588,7 @@ class MainWindow(QMainWindow):
             ("Start", self.start), ("Pause", self.pause), ("Stop", self.stop),
             ("Process Now", self.run_dry_run), ("Dry Run", self.run_dry_run),
             ("Synchronize", self.run_dry_run), ("Backup", self.backup),
+            ("Restore", self.restore_backup),
             ("Emergency Stop", self.emergency_stop),
         ):
             button = QPushButton(label)
@@ -752,15 +786,9 @@ class MainWindow(QMainWindow):
 
     @Slot()
     def backup(self):
-        target = backup_dir() / f"aip-backup-{datetime.now(timezone.utc).strftime('%Y%m%dT%H%M%SZ')}.sqlite3"
+        target = backup_dir() / f"aip-backup-{datetime.now(timezone.utc).strftime('%Y%m%dT%H%M%S.%fZ')}.sqlite3"
         try:
-            with self.store.connect() as source:
-                import sqlite3
-                dest = sqlite3.connect(target)
-                try:
-                    source.backup(dest)
-                finally:
-                    dest.close()
+            self.store.create_backup(target)
             QMessageBox.information(
                 self, translate_text("Backup complete", self.language),
                 translate_text("Database backup saved to:\n", self.language) + str(target),
@@ -769,6 +797,76 @@ class MainWindow(QMainWindow):
             QMessageBox.warning(
                 self, translate_text("Backup failed", self.language), translate_text(str(exc), self.language),
             )
+
+    @Slot()
+    def restore_backup(self):
+        if self.current_task is not None:
+            QMessageBox.information(
+                self, translate_text("Restore backup", self.language),
+                translate_text("Wait for the current AIP task to finish before restoring a backup.", self.language),
+            )
+            return
+        filename, _ = QFileDialog.getOpenFileName(
+            self, translate_text("Select an AIP database backup", self.language), str(backup_dir()),
+            translate_text("SQLite backup (*.sqlite3 *.db);;All files (*)", self.language),
+        )
+        if not filename:
+            return
+        try:
+            report = self.store.inspect_database(filename)
+        except Exception as exc:
+            QMessageBox.warning(
+                self, translate_text("Backup check failed", self.language),
+                translate_text(str(exc), self.language),
+            )
+            return
+
+        safety = backup_dir() / (
+            f"aip-pre-restore-{datetime.now(timezone.utc).strftime('%Y%m%dT%H%M%S.%fZ')}.sqlite3"
+        )
+        prompt = "\n".join((
+            translate_text("Backup validated", self.language),
+            f"{translate_text('Projects in backup', self.language)}: {report['project_count']}",
+            f"{translate_text('Submissions in backup', self.language)}: {report['submission_count']}",
+            f"{translate_text('The current database will first be saved to:', self.language)}\n{safety}",
+            translate_text("Replace the current database with this backup?", self.language),
+        ))
+        confirmation = QMessageBox(
+            QMessageBox.Icon.Warning, translate_text("Restore backup", self.language), prompt, parent=self,
+        )
+        restore_button = confirmation.addButton(
+            translate_text("Restore now", self.language), QMessageBox.ButtonRole.AcceptRole,
+        )
+        cancel_button = confirmation.addButton(
+            translate_text("Cancel", self.language), QMessageBox.ButtonRole.RejectRole,
+        )
+        confirmation.setDefaultButton(cancel_button)
+        confirmation.exec()
+        if confirmation.clickedButton() is not restore_button:
+            return
+
+        resume_timer = self.timer.isActive()
+        self.timer.stop()
+        try:
+            self.store.restore_backup(filename, safety_backup_path=safety)
+            self.dashboard.refresh()
+            for page in self.pages.values():
+                if isinstance(page, (AuthorsPanel, StoreTablePanel)):
+                    page.refresh()
+            self.apply_translations()
+            QMessageBox.information(
+                self, translate_text("Restore complete", self.language),
+                translate_text("The backup has been restored. The previous database was saved to:\n", self.language)
+                + str(safety),
+            )
+        except Exception as exc:
+            QMessageBox.warning(
+                self, translate_text("Restore failed", self.language),
+                translate_text(str(exc), self.language),
+            )
+        finally:
+            if resume_timer:
+                self.timer.start()
 
 
 def main() -> int:

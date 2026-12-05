@@ -10,7 +10,7 @@ Last checked: 2026-12-05. This is a progress report, not a 1.0.0 readiness claim
 - Issue Forms, deterministic local rules, rolling 168-hour quota, personal-repository owner-ID checks, organization-pending behavior, duplicate checks, SQLite author/ownership history, and public Developers page generation are present.
 - AIP Control Center launches from the rebuilt internal Windows EXE, has 15 navigation screens, starts in Russian with an English switch, passed a live connection check and zero-issue Dry Run after the SQLite connection fix, can poll every 60 seconds while open, and creates a SQLite backup.
 - The static site is online and the homepage returned HTTP 200. The public catalog currently has zero projects and zero developer records.
-- The current automated suite has 39 passing tests, including Russian/English Control Center switching, rejected-issue quota persistence, per-user limits across different repositories, author rename history, and SQLite connection closure. Synthetic SQLite read benchmarks completed through 100,000 projects; see `docs/BENCHMARK_REPORT.md`. The internal EXE hash is recorded in `F:\AIP\BUILD\AIP_Control_Center.sha256`.
+- The current automated suite has 45 passing tests, including Russian/English Control Center switching, rejected-issue quota persistence, per-user limits across different repositories, author rename history, SQLite connection closure, backup validation, and safe restore/migration. Synthetic SQLite read benchmarks completed through 100,000 projects; see `docs/BENCHMARK_REPORT.md`. The internal EXE hash is recorded in `F:\AIP\BUILD\AIP_Control_Center.sha256`.
 
 ## Still incomplete
 
@@ -19,7 +19,7 @@ Last checked: 2026-12-05. This is a progress report, not a 1.0.0 readiness claim
 - Organization authority is fail-closed and remains pending; no affirmative verification mechanism exists.
 - AIP Guardian controls are partial. Rate limits and input checks exist, but abuse controls, operational monitoring, recovery drills, and mutation safeguards are not complete.
 - Static-site SEO and generated pages exist, but there is no populated public directory, no live publication pipeline, and no search-index submission evidence.
-- Backup creation exists; restore validation and complete recovery are unfinished.
+- Backup creation and a validated restore flow with a pre-restore safety copy are implemented. A full-system recovery drill remains outstanding.
 - The desktop polling loop runs only while the UI is open; no Windows startup/service or unattended operation is configured.
 - The supplement's personal ownership, author rename, 167/168-hour boundary, organization-pending, and no-popularity checks are partly covered; organization representative verification, broad transfer/edit race cases, several-project sequences, and full load tests remain outstanding.
 - No static-site generation benchmark, signed/public release, portable package, release certification, or promotion campaign have been completed.

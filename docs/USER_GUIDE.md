@@ -23,7 +23,7 @@ The internal Windows app connects to the AIP GitHub App and can poll submission 
 
 ## Local data and backups
 
-The database is stored at `F:\AIP\DATA\aip-catalog.sqlite3`. **Backup** creates a consistent SQLite copy in `F:\AIP\BACKUPS`. The app currently has no restore screen; see [RECOVERY_GUIDE.md](RECOVERY_GUIDE.md) before attempting recovery.
+The database is stored at `F:\AIP\DATA\aip-catalog.sqlite3`. **Backup** creates and validates a consistent SQLite copy in `F:\AIP\BACKUPS`. **Restore** checks a selected backup, shows its project and submission counts, asks for confirmation, preserves the current database as a safety copy, and then replaces it. See [RECOVERY_GUIDE.md](RECOVERY_GUIDE.md) for the recovery steps and limits.
 
 ## The GitHub App is not a project member
 

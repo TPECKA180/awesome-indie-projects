@@ -1,11 +1,14 @@
 """SQLite persistence for issue history and audit decisions."""
 from __future__ import annotations
 import json
+import os
 import sqlite3
+import shutil
 from contextlib import contextmanager
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Iterable, Iterator
+from uuid import uuid4
 from .core import Decision, PriorSubmission
 
 SCHEMA = """
@@ -55,6 +58,11 @@ CREATE TABLE IF NOT EXISTS organization_authorization_requests (
 CREATE TABLE IF NOT EXISTS sync_state (key TEXT PRIMARY KEY, value TEXT NOT NULL);
 """
 
+REQUIRED_TABLES = {
+    "submissions", "decisions", "projects", "authors", "author_usernames",
+    "author_violations", "ownership_checks", "organization_authorization_requests", "sync_state",
+}
+
 def utc_iso(value: datetime) -> str:
     if value.tzinfo is None:
         raise ValueError("timezone-aware UTC timestamp required")
@@ -64,6 +72,9 @@ class CatalogStore:
     def __init__(self, path: str | Path):
         self.path = str(path)
         Path(self.path).parent.mkdir(parents=True, exist_ok=True)
+        self._initialize_database()
+
+    def _initialize_database(self) -> None:
         with self.connect() as db:
             db.executescript(SCHEMA)
             existing = {row["name"] for row in db.execute("PRAGMA table_info(projects)")}
@@ -76,6 +87,100 @@ class CatalogStore:
             decision_columns = {row["name"] for row in db.execute("PRAGMA table_info(decisions)")}
             if "details_json" not in decision_columns:
                 db.execute("ALTER TABLE decisions ADD COLUMN details_json TEXT NOT NULL DEFAULT '[]'")
+
+    @staticmethod
+    def inspect_database(path: str | Path) -> dict[str, int | str]:
+        """Validate a SQLite catalog without modifying the inspected file."""
+        database_path = Path(path).resolve(strict=True)
+        if not database_path.is_file():
+            raise ValueError("Backup path is not a file")
+        db = sqlite3.connect(database_path.as_uri() + "?mode=ro", uri=True, timeout=15)
+        try:
+            integrity = [str(row[0]) for row in db.execute("PRAGMA integrity_check").fetchall()]
+            if integrity != ["ok"]:
+                raise ValueError("SQLite integrity check failed: " + "; ".join(integrity[:5]))
+            tables = {
+                str(row[0]) for row in db.execute(
+                    "SELECT name FROM sqlite_master WHERE type='table'"
+                ).fetchall()
+            }
+            missing = sorted(REQUIRED_TABLES - tables)
+            if missing:
+                raise ValueError("Backup is missing required tables: " + ", ".join(missing))
+            foreign_key_errors = db.execute("PRAGMA foreign_key_check").fetchall()
+            if foreign_key_errors:
+                raise ValueError(f"SQLite foreign key check failed ({len(foreign_key_errors)} error(s))")
+            submissions = int(db.execute("SELECT COUNT(*) FROM submissions").fetchone()[0])
+            projects = int(db.execute("SELECT COUNT(*) FROM projects").fetchone()[0])
+            return {
+                "integrity": "ok", "table_count": len(tables),
+                "submission_count": submissions, "project_count": projects,
+            }
+        except sqlite3.DatabaseError as exc:
+            raise ValueError(f"File is not a valid AIP SQLite database: {exc}") from exc
+        finally:
+            db.close()
+
+    def create_backup(self, target: str | Path) -> Path:
+        """Create and validate a consistent SQLite backup without overwriting files."""
+        destination = Path(target).resolve(strict=False)
+        source = Path(self.path).resolve(strict=False)
+        if destination == source:
+            raise ValueError("Backup destination must differ from the live database")
+        destination.parent.mkdir(parents=True, exist_ok=True)
+        if destination.exists():
+            raise FileExistsError(f"Backup already exists: {destination}")
+        temporary = destination.with_name(f".{destination.name}.{uuid4().hex}.tmp")
+        source_db = destination_db = None
+        try:
+            source_db = sqlite3.connect(self.path, timeout=15)
+            destination_db = sqlite3.connect(temporary, timeout=15)
+            source_db.backup(destination_db)
+            destination_db.close()
+            destination_db = None
+            source_db.close()
+            source_db = None
+            self.inspect_database(temporary)
+            os.replace(temporary, destination)
+            return destination
+        finally:
+            if destination_db is not None:
+                destination_db.close()
+            if source_db is not None:
+                source_db.close()
+            temporary.unlink(missing_ok=True)
+
+    def restore_backup(self, backup: str | Path, *, safety_backup_path: str | Path) -> dict[str, int | str]:
+        """Validate and stage a backup, preserve the current DB, then atomically replace it."""
+        source = Path(backup).resolve(strict=True)
+        live = Path(self.path).resolve(strict=False)
+        safety = Path(safety_backup_path).resolve(strict=False)
+        if source == live:
+            raise ValueError("Cannot restore the live database as its own backup")
+        if safety in {source, live}:
+            raise ValueError("Safety backup must use a separate path")
+        if source == safety:
+            raise ValueError("Restore source and safety backup must differ")
+
+        self.inspect_database(source)
+        live.parent.mkdir(parents=True, exist_ok=True)
+        if Path(str(live) + "-wal").exists() or Path(str(live) + "-shm").exists():
+            raise RuntimeError("Close other AIP database users before restoring a backup")
+
+        staged = live.with_name(f".{live.name}.{uuid4().hex}.restore")
+        try:
+            shutil.copy2(source, staged)
+            self.inspect_database(staged)
+            # Run the normal schema migrations against the staged copy before it can
+            # replace the live database, so migration failures leave live data intact.
+            CatalogStore(staged)
+            report = self.inspect_database(staged)
+            if live.exists():
+                self.create_backup(safety)
+            os.replace(staged, live)
+            return report
+        finally:
+            staged.unlink(missing_ok=True)
 
     @contextmanager
     def connect(self) -> Iterator[sqlite3.Connection]:

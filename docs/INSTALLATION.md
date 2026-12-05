@@ -8,7 +8,7 @@
 - The local database is stored at F:\AIP\DATA\aip-catalog.sqlite3.
 - App ID and Installation ID are stored under the Windows local application data directory. The private key belongs in Windows Credential Manager, imported from Settings in AIP Control Center.
 
-The internal build artifact is F:\AIP\BUILD\AIP_Control_Center.exe. It was launched and its GitHub connection was verified on 2026-12-05. Its SHA-256 digest is recorded in F:\AIP\BUILD\AIP_Control_Center.sha256. This remains an internal build, not a public release.
+The internal build artifact is F:\AIP\BUILD\AIP_Control_Center.exe. It was launched on 2026-12-05, and the backup/restore entry point was verified in the Russian interface. Its SHA-256 digest is recorded in F:\AIP\BUILD\AIP_Control_Center.sha256. The GitHub connection remains unverified in this rebuilt executable; this is an internal build, not a public release.
 
 ## GitHub setup
 
