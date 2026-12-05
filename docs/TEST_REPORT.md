@@ -15,7 +15,7 @@ Verification performed on 2026-12-05 from the repository's pinned Windows Python
 - Built one-file windowed executable from `packaging/AIP_Control_Center.spec` using PyInstaller 6.22.3 and launched the current candidate from `F:\\AIP\\BUILD\\AIP-1.0.0-RC4\\AIP_Control_Center.exe`.
 - Verified the Russian dashboard, GitHub connection test, live moderation confirmation, successful moderation completion, backup, restore confirmation, and post-restore dashboard counts.
 - First packaged integration attempt failed safely before publication because the dynamically loaded site builder could not import `xml.etree.ElementTree`. Added the hidden import, rebuilt, confirmed the archive contains ElementTree and its runtime modules, and reran the controlled workflow successfully.
-- A separate Dry Run returned an empty open queue and made no GitHub writes. RC4 launched and displayed the Russian dashboard, updated status explanation, and zero metrics. The new scheduled-moderation confirmation/cancel/start behavior is covered by the UI test. A new live connection check could not be completed through RC4's UI in this session; the previous candidate's packaged token check and Dry Run had succeeded.
+- A separate Dry Run returned an empty open queue and made no GitHub writes. RC4 launched and displayed the Russian dashboard, updated status explanation, and zero metrics. RC4 also launched with `PATH` restricted to `C:\\Windows\\System32`; its window remained accessible without Python on `PATH`. This is not a fresh Windows-profile test. The new scheduled-moderation confirmation/cancel/start behavior is covered by the UI test. A new live connection check could not be completed through RC4's UI in this session; the previous candidate's packaged token check and Dry Run had succeeded.
 - Current RC4 EXE SHA-256: `E01C049F54AEC5BC6E5251EBCD0FAFBA623E875881CDF8ED1733B48B009A8D56` (57,492,543 bytes). Portable ZIP SHA-256: `4251A983BC5A155F188C4F51D65BBF8F55E9456C7B8F8AB79C00F509D25623EF` (57,120,578 bytes). Package contents were inspected. Both artifacts are release candidates, not a certified 1.0.0 release.
 - Cancelling the live-moderation confirmation started no moderation task.
 
@@ -40,6 +40,6 @@ Verification performed on 2026-12-05 from the repository's pinned Windows Python
 
 ## Remaining release blockers
 
-- No fresh Windows profile test without development Python, long-running polling soak, disk-full drill, or full network-loss/recovery matrix has been completed.
+- No fresh Windows-profile test, long-running polling soak, disk-full drill, or full network-loss/recovery matrix has been completed. The RC4 launch with a restricted `PATH` passed, but it used the existing Windows profile.
 - One accepted live case is not enough to validate every live rejection, retry, quota, changed-owner, and organization-pending scenario; these remain covered only in unit/mocked tests where noted.
 - Several app panels remain informational; configurable operating modes, tray/background operation, and clean-profile Windows checks remain incomplete. Do not tag or announce a certified 1.0.0 until these remaining checks and release artifact review are complete.
