@@ -37,7 +37,14 @@ def main(
     categories = json.loads(categories_path.read_text(encoding="utf-8"))["categories"]
     projects = sorted(catalog.get("projects", []), key=lambda p: (p.get("name", "").casefold(), p.get("repository_id", 0)))
     count = len(projects)
-    generated = datetime.now(timezone.utc).replace(microsecond=0).isoformat().replace("+00:00", "Z")
+    catalog_generated = catalog.get("generated_at")
+    if catalog_generated:
+        parsed_generated = datetime.fromisoformat(str(catalog_generated).replace("Z", "+00:00"))
+        if parsed_generated.tzinfo is None:
+            raise ValueError("Catalog generated_at must include a timezone")
+        generated = parsed_generated.astimezone(timezone.utc).replace(microsecond=0).isoformat().replace("+00:00", "Z")
+    else:
+        generated = datetime.now(timezone.utc).replace(microsecond=0).isoformat().replace("+00:00", "Z")
     category_list = "\n".join(
         f'<li><a href="categories/{slug(category)}/index.html">{esc(category)}</a></li>'
         for category in categories

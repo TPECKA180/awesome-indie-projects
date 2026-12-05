@@ -64,3 +64,26 @@ def test_control_center_translates_all_static_views_and_switches_back(tmp_path, 
     finally:
         window.close()
         app.processEvents()
+
+
+def test_live_moderation_requires_confirmation_and_cancel_does_not_start(tmp_path, monkeypatch):
+    app = QApplication.instance() or QApplication([])
+    monkeypatch.setattr(app_main, "database_path", lambda: tmp_path / "catalog.sqlite3")
+    monkeypatch.setattr(app_main, "load_config", lambda: {"app_id": "34", "installation_id": "12"})
+    prompts = []
+    monkeypatch.setattr(
+        app_main.QMessageBox, "warning",
+        lambda *args: prompts.append(args) or app_main.QMessageBox.StandardButton.Cancel,
+    )
+    window = app_main.MainWindow()
+    try:
+        window.moderate_now()
+        assert len(prompts) == 1
+        assert "репозиторий AIP на GitHub" in prompts[0][2]
+        assert window.current_task is None
+        assert window.moderation_stop is None
+        assert window.dashboard.status.text() == "Модерация отменена."
+        assert any(button.text() == "Модерировать" for button in window.findChildren(QPushButton))
+    finally:
+        window.close()
+        app.processEvents()

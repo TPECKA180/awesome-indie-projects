@@ -76,3 +76,40 @@ def test_retry_journal_sanitizes_errors_and_supports_retry(tmp_path):
     assert row["state"] == "retry"
     assert row["error_code"] == "remote_error"
     assert store.begin_remote_action(**{**args, "now": NOW + timedelta(seconds=2)}) is True
+
+
+def test_publication_job_snapshot_is_durable_and_immutable_until_published(tmp_path):
+    store = store_with_submission(tmp_path)
+    project = {
+        "repository_id": 99, "name": "AIP fixture", "url": "https://github.com/alice/aip-fixture",
+        "description": "A stable public project record.", "category": "Developer Tools", "topics": ["python"],
+        "added_at": NOW.isoformat(), "author_user_id": 42, "author_login": "alice",
+    }
+
+    job = store.prepare_publication_job(
+        issue_id=1, repository_id=99, project=project, issue_body_sha256=PAYLOAD_HASH, now=NOW,
+        expected_owner_id=42, owner_type="User",
+    )
+    assert store.prepare_publication_job(
+        issue_id=1, repository_id=99, project=project, issue_body_sha256=PAYLOAD_HASH,
+        expected_owner_id=42, owner_type="User", now=NOW + timedelta(seconds=5),
+    )["payload_sha256"] == job["payload_sha256"]
+    assert store.publication_job(1)["project"] == project
+
+    edited = {**project, "name": "AIP fixture v2"}
+    replaced = store.prepare_publication_job(
+        issue_id=1, repository_id=99, project=edited,
+        issue_body_sha256=hashlib.sha256(b"corrected issue").hexdigest(),
+        expected_owner_id=42, owner_type="User", now=NOW + timedelta(minutes=1),
+    )
+    assert replaced["project"]["name"] == "AIP fixture v2"
+
+    store.update_publication_job(1, state="published", commit_sha="abc123", now=NOW + timedelta(minutes=2))
+    with pytest.raises(ValueError, match="published project snapshot"):
+        store.prepare_publication_job(
+            issue_id=1, repository_id=99, project={**edited, "name": "Changed"},
+            issue_body_sha256=PAYLOAD_HASH, expected_owner_id=42, owner_type="User", now=NOW,
+        )
+
+    assert store.pending_publication_jobs() == []
+    assert store.publication_job(1)["commit_sha"] == "abc123"

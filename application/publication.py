@@ -3,13 +3,14 @@ from __future__ import annotations
 
 import importlib.util
 import json
+import sys
 from pathlib import Path
 from tempfile import TemporaryDirectory
 from typing import Any
 
 from .github_app import GitHubAppClient
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(getattr(sys, "_MEIPASS", Path(__file__).resolve().parents[1]))
 SITE_BUILDER = ROOT / "site" / "build_site.py"
 DEFAULT_SITE_BASE = "https://tpecka180.github.io/awesome-indie-projects/"
 

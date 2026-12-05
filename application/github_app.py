@@ -11,7 +11,8 @@ from dataclasses import dataclass
 from datetime import datetime, timedelta, timezone
 from hashlib import sha1
 from pathlib import PurePosixPath
-from typing import Any
+from typing import Any, Awaitable, Callable
+from urllib.parse import quote
 
 import httpx
 import jwt
@@ -376,12 +377,55 @@ class GitHubAppClient:
         result = response.json()
         return {"created": True, "id": result.get("id"), "html_url": result.get("html_url")}
 
+    async def get_issue(self, issue_number: int) -> dict[str, Any]:
+        number = self._validate_issue_number(issue_number)
+        response = await self.request("GET", f"/repos/{APP_REPOSITORY}/issues/{number}")
+        return response.json()
+
+    async def ensure_repository_label(
+        self, name: str, *, color: str, description: str,
+    ) -> dict[str, Any]:
+        """Create a missing AIP workflow label, reconciling an uncertain create response."""
+        normalized = name.strip()
+        if not normalized or len(normalized) > 50 or any(ord(char) < 32 for char in normalized):
+            raise ValueError("Repository label must contain 1–50 printable characters")
+        if not re.fullmatch(r"[0-9A-Fa-f]{6}", color):
+            raise ValueError("Repository label color must be a six-digit RGB value")
+        label_path = f"/repos/{APP_REPOSITORY}/labels/{quote(normalized, safe='')}"
+        try:
+            existing = await self.request("GET", label_path)
+            return existing.json()
+        except GitHubAPIError as exc:
+            if exc.status_code != 404:
+                raise
+        try:
+            created = await self.request(
+                "POST", f"/repos/{APP_REPOSITORY}/labels", write=True,
+                json={"name": normalized, "color": color.casefold(), "description": description[:100]},
+            )
+            return created.json()
+        except GitHubAPIError as exc:
+            if exc.status_code not in {422, 503}:
+                raise
+            # A previous attempt may have created the label before its response was
+            # lost, or another local process may have created it concurrently.
+            existing = await self.request("GET", label_path)
+            return existing.json()
+
     async def ensure_issue_label(self, issue_number: int, label: str) -> dict[str, Any]:
         """Add one existing repository label without replacing the issue labels."""
         number = self._validate_issue_number(issue_number)
         normalized = label.strip()
         if not normalized or len(normalized) > 50 or any(ord(char) < 32 for char in normalized):
             raise ValueError("Issue label must contain 1–50 printable characters")
+        workflow_labels = {
+            "aip:accepted": ("0e8a16", "Accepted by AIP deterministic moderation."),
+            "aip:rejected": ("d73a4a", "Rejected by AIP deterministic moderation."),
+            "aip:authorization-pending": ("fbca04", "Waiting for verifiable organization authorization."),
+        }
+        if normalized.casefold() in workflow_labels:
+            color, description = workflow_labels[normalized.casefold()]
+            await self.ensure_repository_label(normalized, color=color, description=description)
         response = await self.request("GET", f"/repos/{APP_REPOSITORY}/issues/{number}")
         labels = response.json().get("labels", [])
         if any(str(item.get("name", "")).casefold() == normalized.casefold() for item in labels):
@@ -439,6 +483,7 @@ class GitHubAppClient:
 
     async def publish_catalog_files(
         self, files: dict[str, str], *, issue_number: int,
+        before_ref_update: Callable[[], Awaitable[None]] | None = None,
     ) -> dict[str, Any]:
         """Publish an allowlisted catalog/site change in one fast-forward commit."""
         number = self._validate_issue_number(issue_number)
@@ -489,6 +534,8 @@ class GitHubAppClient:
         commit_raw = commit.json()
         commit_sha = str(commit_raw["sha"])
         published_tree_sha = str(commit_raw["tree"]["sha"])
+        if before_ref_update is not None:
+            await before_ref_update()
         await self.request(
             "PATCH", f"/repos/{APP_REPOSITORY}/git/refs/heads/{branch}", write=True,
             json={"sha": commit_sha, "force": False},

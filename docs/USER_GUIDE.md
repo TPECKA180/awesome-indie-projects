@@ -4,22 +4,23 @@
 
 ## Current operating boundary
 
-The internal Windows app connects to the AIP GitHub App and can poll submission Issues. It evaluates submissions locally in **Dry Run**. It does not post comments, close Issues, commit catalog files, or publish site updates. The app must remain open for automatic 60-second polling; it is not a Windows service. At the 2026-12-05 live check, the repository had no open submission Issues.
+The Windows app connects to the AIP GitHub App and polls submission Issues. **Dry Run** is read-only. **Moderate** requires an explicit confirmation, then applies deterministic decisions: it publishes accepted projects and the generated public site in one fast-forward commit, comments and closes rejected Issues, and leaves organization authorization requests open. The app must remain open for automatic 60-second Dry Runs; it is not a Windows service. At the 2026-12-05 live check, the repository had no open submission Issues, so the live decision-to-publication workflow has not yet been exercised against a real submission.
 
 ## First launch and connection
 
 1. Launch `F:\AIP\BUILD\AIP_Control_Center.exe`.
 2. The interface starts in Russian. Use the language selector in the sidebar to switch the interface to English.
 3. Open **Настройки → Подключение к GitHub** (English: **Settings → GitHub Connection**). App ID and Installation ID are saved locally.
-4. Use **Проверить подключение** (English: **Test connection**) to verify the installation token. A successful result does not enable writes.
+4. Use **Проверить подключение** (English: **Test connection**) to verify the installation token and its permissions. A successful check alone does not write to GitHub.
 5. The private key is held in Windows Credential Manager. Do not copy it into the repository or send it in chat.
 
 ## Dry Run
 
-- **Dry Run** or **Synchronize** reads the labeled issue queue and evaluates its current submissions locally.
+- **Dry Run** reads the labeled issue queue and evaluates its current submissions locally. It never writes to GitHub.
+- **Moderate** requires an explicit confirmation, then applies decisions to GitHub. Review every issue result and GitHub's audit history afterward.
 - **Start** enables repeated Dry Runs every 60 seconds while the app remains open.
-- **Pause** pauses automatic polling; **Stop** stops it. **Emergency Stop** stops polling immediately.
-- Decisions and author history are stored in the local SQLite database. They are not sent back to GitHub.
+- **Pause** pauses automatic polling; **Stop** stops it. **Emergency Stop** cancels later moderation steps; a request already in flight may still finish.
+- Decisions and author history are stored in the local SQLite database. Live moderation also posts decision comments, workflow labels, issue closure, and accepted public catalog data to GitHub.
 
 ## Local data and backups
 
@@ -27,4 +28,4 @@ The database is stored at `F:\AIP\DATA\aip-catalog.sqlite3`. **Backup** creates 
 
 ## The GitHub App is not a project member
 
-The App is an installed integration rather than a human GitHub account or collaborator. Its absence from the repository's People/Collaborators or Contributors list is expected. Verify installation under GitHub's Installed GitHub Apps/integrations settings. An App bot identity is attributed to actions the App actually performs; this build does not make remote changes.
+The App is an installed integration rather than a human GitHub account or collaborator. Its absence from the repository's People/Collaborators or Contributors list is expected. Verify installation under GitHub's Installed GitHub Apps/integrations settings. GitHub attributes comments and commits to an App bot identity when the App performs those actions.

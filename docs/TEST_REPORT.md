@@ -1,20 +1,35 @@
 # Test report
 
-Local verification on Python 3.12.7 and pytest 8.4.2 (2026-12-05):
+Verification performed on 2026-12-05 from the repository's pinned Windows Python 3.12.7 environment.
 
-- python -m pytest -q: **59 passed**, including Control Center Russian/English switching, localized table values, visible-label coverage, safe backup/restore, older-schema migration, remote-action recovery and sanitization, idempotent issue-write reconciliation, no blind mutation retries, allowlisted catalog files, fast-forward commit creation, published-catalog duplicate detection, and isolated site generation.
-- python -m compileall -q engine application site tests benchmarks: completed successfully.
-- python site/build_site.py: generated the static site successfully with 0 catalog projects.
-- PySide6 window construction: succeeded in offscreen mode with 15 navigation screens and an empty database; UI tests check Russian text on all screens and switching back to English.
-- PyInstaller one-file windowed executable: rebuilt with the backup/restore flow, launched, and observed with the Russian dashboard and visible **Восстановить базу** action. The restore file picker opened and was cancelled without changing the live database. SHA-256: `5aaf470c899e1a8fb26a354706cc31e71a7d88b34efd4c4353a9c954d91745dc`.
-- On 2026-12-05, Windows Credential Manager import and readback were verified using chunked storage for a GitHub App PEM key; the key contents were not logged.
-- Mocked GitHub App checks verify RS256 JWT signing, one-repository token scoping, required permission validation, public anonymous requests, and empty-repository detection.
-- Ownership tests cover personal owner match/mismatch by stable ID, pending organization submissions, a changed repository identity on issue edit, pre-publish owner changes, and retry on temporary API failure.
-- Rule and registry tests cover 13/14/15-day age cases, 167/168-hour boundary, rejected-issue quota persistence, per-user rolling limits across different repositories, username changes with stable ID, exact next eligible timestamp, rendered form checks, injection checks, duplicates, and edit idempotency.
-- Site tests verify stable project/category/topic pages and HTML escaping.
-- Live GitHub App verification: installation token issued successfully with Issues/Contents write and Metadata read permissions; the actual queue read returned 0 submission Issues and performed no remote writes.
-- Public website homepage returned HTTP 200.
-- Synthetic SQLite benchmarks completed for 1,000, 10,000, and 100,000 catalog rows; results and limits are recorded in `BENCHMARK_REPORT.md`.
-- A Windows file-lock found during benchmark cleanup led to explicit SQLite connection closing; the regression test passes.
+## Automated checks
 
-This remains an initial unit suite. Restore validation and migration are covered by local synthetic tests; a full system recovery drill covering the EXE, Windows Credential Manager, site regeneration, and GitHub App reconnection remains outstanding. The live integration check covered authentication and an empty read-only queue only. No controlled real issue, full issue-to-publication test, static-site generation scale benchmark, or public release certification has been completed. The static site currently has 0 catalog projects and 0 developer pages.
+- `.venv\Scripts\python.exe -m pytest -q`: **70 passed**.
+- `.venv\Scripts\python.exe -m compileall -q application engine site tests`: passed.
+- `git diff --check`: passed.
+- The tests cover deterministic rule boundaries, strict Issue Forms, 168-hour quotas, ownership and transfer checks, organization-pending behavior, duplicate catalog IDs, author history, backup/restore and schema migration, idempotent GitHub comments and labels, non-blind retries, fast-forward publication, recoverable remote action journals, edit/retry behavior, emergency stop, Russian UI text and confirmation cancellation, and isolated generated-site output.
+- GitHub write behavior is exercised with mocked API responses only; these tests do not mutate the real repository.
+
+## Packaged Windows app
+
+- Built one-file windowed executable from `packaging/AIP_Control_Center.spec` using PyInstaller 6.22.3.
+- Launched `F:\AIP\BUILD\AIP_Control_Center.exe`; verified the Russian dashboard and the **Модерировать** and **Восстановить базу** controls.
+- Used the packaged app's **Проверить подключение** action. The installation-token request succeeded. The token value was not displayed or logged.
+- Used the packaged app's read-only **Пробный запуск** action. It connected to GitHub, read the queue, returned 0 open submissions, and reported that no GitHub writes were made.
+- Opened the live-moderation warning and cancelled it. No moderation task or remote write started.
+- SHA-256: `c8e289b01018af97428595630e84274e72757853be6b268ee63d1b16260869d2`.
+
+## Live GitHub and site checks
+
+- The GitHub App is scoped to `TPECKA180/awesome-indie-projects`; its live token includes `issues: write`, `contents: write`, and `metadata: read`.
+- A live read of the labeled open submission queue returned **0 Issues**. No live comments, labels, closures, commits, or catalog changes were made.
+- The public site was previously observed returning HTTP 200. Its catalog currently has 0 projects and 0 developer pages.
+
+## Remaining release blockers
+
+- No controlled real submission Issue has been processed end to end. Live accept/reject comments, workflow labels, closure, publication commit, deployed generated pages, and removal of a temporary test listing are not yet verified.
+- No full-system recovery drill has exercised the packaged EXE, Windows Credential Manager, database restore, and GitHub reconnection together.
+- The site generator has unit coverage, but a full 1,000/10,000/100,000 project site-render benchmark has not been run.
+- Several Control Center screens are informational panels rather than complete operational views. Do not claim that every planned product feature is implemented.
+
+The software is a release candidate, not a certified 1.0.0 release, until the live controlled integration test and remaining release checks are complete.

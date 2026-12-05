@@ -96,6 +96,51 @@ def test_label_is_added_without_removing_existing_issue_labels(already_present):
     asyncio.run(run())
 
 
+def test_workflow_label_is_created_before_it_is_applied_to_an_issue():
+    private = rsa.generate_private_key(public_exponent=65537, key_size=2048)
+    pem = private.private_bytes(
+        serialization.Encoding.PEM, serialization.PrivateFormat.PKCS8, serialization.NoEncryption(),
+    ).decode()
+    events = []
+
+    def handler(request):
+        path = request.url.path
+        if path.endswith("/access_tokens"):
+            return httpx.Response(201, json={
+                "token": "test-token",
+                "expires_at": (datetime.now(timezone.utc) + timedelta(hours=1)).isoformat(),
+                "permissions": {"metadata": "read", "issues": "write", "contents": "write"},
+                "repositories": [{"full_name": APP_REPOSITORY}],
+            })
+        if request.method == "GET" and path.endswith("/labels/aip:accepted"):
+            events.append("label-missing")
+            return httpx.Response(404, json={"message": "Not Found"})
+        if request.method == "POST" and path.endswith("/labels"):
+            payload = json.loads(request.content)
+            if "labels" not in payload:
+                events.append("create-repository-label")
+                assert payload["name"] == "aip:accepted"
+                return httpx.Response(201, json={"id": 88, **payload})
+            events.append("apply-issue-label")
+            return httpx.Response(200, json=[{"name": "submission"}, {"name": "aip:accepted"}])
+        if request.method == "GET" and path.endswith("/issues/10"):
+            return httpx.Response(200, json={"labels": [{"name": "submission"}]})
+        raise AssertionError((request.method, request.url))
+
+    async def run():
+        http = httpx.AsyncClient(base_url=API_BASE, transport=httpx.MockTransport(handler))
+        client = GitHubAppClient(AppConfig(34, 12), private_key=pem, client=http)
+        try:
+            result = await client.ensure_issue_label(10, "aip:accepted")
+            assert result["added"] is True
+            assert events == ["label-missing", "create-repository-label", "apply-issue-label"]
+        finally:
+            await client.close()
+            await http.aclose()
+
+    asyncio.run(run())
+
+
 def test_issue_close_reconciles_already_closed_issue_without_patch():
     private = rsa.generate_private_key(public_exponent=65537, key_size=2048)
     pem = private.private_bytes(
@@ -178,6 +223,7 @@ def test_catalog_files_publish_in_one_fast_forward_commit_and_reconcile_retry():
     tree_sha = "c" * 40
     ref_sha = head_sha
     write_methods = []
+    pre_ref_checks = []
 
     def handler(request):
         nonlocal ref_sha
@@ -218,6 +264,7 @@ def test_catalog_files_publish_in_one_fast_forward_commit_and_reconcile_retry():
             assert json.loads(request.content)["parents"] == [head_sha]
             return httpx.Response(201, json={"sha": commit_sha, "tree": {"sha": tree_sha}})
         if path.endswith("/git/refs/heads/main") and request.method == "PATCH":
+            assert pre_ref_checks == ["checked"]
             write_methods.append((request.method, request.url.path))
             payload = json.loads(request.content)
             assert payload == {"sha": commit_sha, "force": False}
@@ -229,8 +276,12 @@ def test_catalog_files_publish_in_one_fast_forward_commit_and_reconcile_retry():
         http = httpx.AsyncClient(base_url=API_BASE, transport=httpx.MockTransport(handler))
         client = GitHubAppClient(AppConfig(34, 12), private_key=pem, client=http)
         try:
+            async def ownership_guard():
+                pre_ref_checks.append("checked")
+
             first = await client.publish_catalog_files(
                 {"data/catalog/projects.json": content}, issue_number=12,
+                before_ref_update=ownership_guard,
             )
             second = await client.publish_catalog_files(
                 {"data/catalog/projects.json": content}, issue_number=12,

@@ -1,6 +1,7 @@
 """SQLite persistence for issue history and audit decisions."""
 from __future__ import annotations
 import json
+import hashlib
 import os
 import sqlite3
 import shutil
@@ -63,6 +64,15 @@ CREATE TABLE IF NOT EXISTS remote_actions (
   remote_id TEXT, error_code TEXT, created_at TEXT NOT NULL, updated_at TEXT NOT NULL
 );
 CREATE INDEX IF NOT EXISTS idx_remote_actions_issue ON remote_actions(issue_id, action_type);
+CREATE TABLE IF NOT EXISTS publication_jobs (
+  issue_id INTEGER PRIMARY KEY REFERENCES submissions(issue_id), repository_id INTEGER NOT NULL,
+  project_json TEXT NOT NULL, payload_sha256 TEXT NOT NULL, issue_body_sha256 TEXT NOT NULL,
+  expected_owner_id INTEGER NOT NULL, owner_type TEXT NOT NULL,
+  state TEXT NOT NULL CHECK(state IN ('queued','retry','published')),
+  commit_sha TEXT, error_code TEXT, created_at TEXT NOT NULL, updated_at TEXT NOT NULL,
+  UNIQUE(repository_id)
+);
+CREATE INDEX IF NOT EXISTS idx_publication_jobs_state ON publication_jobs(state, updated_at);
 """
 
 REQUIRED_TABLES = {
@@ -94,6 +104,13 @@ class CatalogStore:
             decision_columns = {row["name"] for row in db.execute("PRAGMA table_info(decisions)")}
             if "details_json" not in decision_columns:
                 db.execute("ALTER TABLE decisions ADD COLUMN details_json TEXT NOT NULL DEFAULT '[]'")
+            publication_columns = {row["name"] for row in db.execute("PRAGMA table_info(publication_jobs)")}
+            if publication_columns and "issue_body_sha256" not in publication_columns:
+                db.execute("ALTER TABLE publication_jobs ADD COLUMN issue_body_sha256 TEXT NOT NULL DEFAULT ''")
+            if publication_columns and "expected_owner_id" not in publication_columns:
+                db.execute("ALTER TABLE publication_jobs ADD COLUMN expected_owner_id INTEGER NOT NULL DEFAULT 0")
+            if publication_columns and "owner_type" not in publication_columns:
+                db.execute("ALTER TABLE publication_jobs ADD COLUMN owner_type TEXT NOT NULL DEFAULT 'Unknown'")
 
     @staticmethod
     def inspect_database(path: str | Path) -> dict[str, int | str]:
@@ -273,6 +290,22 @@ class CatalogStore:
                  owner_type, result, utc_iso(checked_at)),
             )
 
+    def latest_ownership_check(self, issue_id: int) -> dict[str, object] | None:
+        with self.connect() as db:
+            row = db.execute(
+                "SELECT issue_id,repository_id,applicant_user_id,repository_owner_id,owner_type,result,checked_at "
+                "FROM ownership_checks WHERE issue_id=? ORDER BY id DESC LIMIT 1", (issue_id,),
+            ).fetchone()
+        return dict(row) if row else None
+
+    def first_decision_at(self, issue_id: int, status: str) -> datetime | None:
+        with self.connect() as db:
+            row = db.execute(
+                "SELECT decided_at FROM decisions WHERE issue_id=? AND status=? ORDER BY id LIMIT 1",
+                (issue_id, status),
+            ).fetchone()
+        return datetime.fromisoformat(row[0]) if row else None
+
     def request_organization_authorization(
         self, *, repository_id: int, organization_id: int, applicant_user_id: int,
         issue_id: int, created_at: datetime, evidence_url: str | None = None,
@@ -405,6 +438,102 @@ class CatalogStore:
             rows = db.execute(
                 "SELECT action_key,issue_id,action_type,state,error_code,updated_at FROM remote_actions "
                 "WHERE state<>'complete' ORDER BY updated_at,action_key"
+            ).fetchall()
+        return [dict(row) for row in rows]
+
+    def prepare_publication_job(
+        self, *, issue_id: int, repository_id: int, project: dict[str, object],
+        issue_body_sha256: str, expected_owner_id: int, owner_type: str, now: datetime,
+    ) -> dict[str, object]:
+        """Persist an immutable public project snapshot before the remote commit starts."""
+        if int(project.get("repository_id", -1)) != int(repository_id):
+            raise ValueError("Publication job repository ID does not match the project snapshot")
+        if len(issue_body_sha256) != 64 or any(c not in "0123456789abcdef" for c in issue_body_sha256):
+            raise ValueError("Publication job issue snapshot must be identified by a SHA-256 digest")
+        project_json = json.dumps(project, ensure_ascii=False, sort_keys=True, separators=(",", ":"))
+        payload_sha256 = hashlib.sha256(project_json.encode("utf-8")).hexdigest()
+        stamp = utc_iso(now)
+        with self.connect() as db:
+            db.execute("BEGIN IMMEDIATE")
+            row = db.execute("SELECT * FROM publication_jobs WHERE issue_id=?", (issue_id,)).fetchone()
+            if row:
+                if (
+                    int(row["repository_id"]) != int(repository_id)
+                ):
+                    raise ValueError("Publication repository identity changed after it was queued")
+                if (
+                    row["payload_sha256"] != payload_sha256
+                    or row["issue_body_sha256"] != issue_body_sha256
+                    or int(row["expected_owner_id"]) != int(expected_owner_id)
+                    or row["owner_type"] != owner_type
+                ):
+                    if row["state"] == "published":
+                        raise ValueError("A published project snapshot cannot be replaced")
+                    db.execute(
+                        """UPDATE remote_actions SET state='complete',remote_id='superseded',
+                           error_code=NULL,updated_at=? WHERE issue_id=? AND action_type='publish' AND state='retry'""",
+                        (stamp, issue_id),
+                    )
+                    db.execute(
+                        """UPDATE publication_jobs SET project_json=?,payload_sha256=?,issue_body_sha256=?,
+                           expected_owner_id=?,owner_type=?,state='queued',commit_sha=NULL,error_code=NULL,updated_at=?
+                           WHERE issue_id=?""",
+                        (project_json, payload_sha256, issue_body_sha256, expected_owner_id, owner_type, stamp, issue_id),
+                    )
+                    result = db.execute("SELECT * FROM publication_jobs WHERE issue_id=?", (issue_id,)).fetchone()
+                    result = dict(result)
+                    result["project"] = json.loads(result.pop("project_json"))
+                    return result
+                result = dict(row)
+                result["project"] = json.loads(result.pop("project_json"))
+                return result
+            try:
+                db.execute(
+                    """INSERT INTO publication_jobs(issue_id,repository_id,project_json,payload_sha256,
+                       issue_body_sha256,expected_owner_id,owner_type,state,created_at,updated_at)
+                       VALUES(?,?,?,?,?,?,?,?,?,?)""",
+                    (issue_id, repository_id, project_json, payload_sha256, issue_body_sha256,
+                     expected_owner_id, owner_type, "queued", stamp, stamp),
+                )
+            except sqlite3.IntegrityError as exc:
+                raise ValueError("A publication job already exists for this repository") from exc
+            row = db.execute("SELECT * FROM publication_jobs WHERE issue_id=?", (issue_id,)).fetchone()
+            result = dict(row)
+            result["project"] = json.loads(result.pop("project_json"))
+        return result
+
+    def publication_job(self, issue_id: int) -> dict[str, object] | None:
+        with self.connect() as db:
+            row = db.execute("SELECT * FROM publication_jobs WHERE issue_id=?", (issue_id,)).fetchone()
+        if not row:
+            return None
+        result = dict(row)
+        result["project"] = json.loads(result.pop("project_json"))
+        return result
+
+    def update_publication_job(
+        self, issue_id: int, *, state: str, now: datetime,
+        commit_sha: str | None = None, error_code: str | None = None,
+    ) -> None:
+        if state not in {"queued", "retry", "published"}:
+            raise ValueError("Invalid publication job state")
+        safe_error = error_code if error_code and error_code.isascii() and all(
+            char.isalnum() or char in "_.-" for char in error_code
+        ) and len(error_code) <= 80 else None
+        with self.connect() as db:
+            cursor = db.execute(
+                "UPDATE publication_jobs SET state=?,commit_sha=COALESCE(?,commit_sha),error_code=?,updated_at=? "
+                "WHERE issue_id=?",
+                (state, commit_sha, safe_error, utc_iso(now), issue_id),
+            )
+            if cursor.rowcount != 1:
+                raise KeyError(f"publication job not found for issue {issue_id}")
+
+    def pending_publication_jobs(self) -> list[dict[str, object]]:
+        with self.connect() as db:
+            rows = db.execute(
+                "SELECT issue_id,repository_id,payload_sha256,state,commit_sha,error_code,updated_at "
+                "FROM publication_jobs WHERE state<>'published' ORDER BY updated_at,issue_id"
             ).fetchall()
         return [dict(row) for row in rows]
 

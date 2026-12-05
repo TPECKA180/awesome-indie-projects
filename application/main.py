@@ -5,6 +5,7 @@ import asyncio
 import json
 import shutil
 import sys
+import threading
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -18,6 +19,7 @@ from PySide6.QtWidgets import (
 from engine.aip.store import CatalogStore
 from .config import backup_dir, database_path, load_config, save_config
 from .github_app import AppConfig, GitHubAppClient, store_private_key_in_keyring
+from .moderation import ModerationRunner
 from .processor import SubmissionProcessor
 
 
@@ -41,7 +43,8 @@ RU = {
     "API Statistics": "Статистика API", "Publication History": "История публикаций",
     "Audit Log": "Журнал аудита", "Settings": "Настройки", "Backup and Recovery": "Резервные копии",
     "Start": "Запуск", "Pause": "Пауза", "Stop": "Стоп", "Process Now": "Проверить сейчас",
-    "Dry Run": "Пробный запуск", "Synchronize": "Синхронизация", "Backup": "Резервная копия",
+    "Dry Run": "Пробный запуск", "Synchronize": "Синхронизация", "Moderate": "Модерировать",
+    "Backup": "Резервная копия",
     "Emergency Stop": "Аварийная остановка",
     "GitHub Connection": "Подключение к GitHub",
     "The GitHub App must be installed only on TPECKA180/awesome-indie-projects. The private key is stored in Windows Credential Manager and is never written to settings.json.":
@@ -58,10 +61,10 @@ RU = {
     "Private key imported into Windows Credential Manager. Remove the downloaded key file from Downloads.":
         "Приватный ключ импортирован в Диспетчер учётных данных Windows. Удалите загруженный файл ключа из папки «Загрузки».",
     "Key import failed": "Не удалось импортировать ключ",
-    "Dry Run is the only processing mode available.": "Сейчас доступен только пробный запуск без изменений в GitHub.",
+    "Dry Run is the safe inspection mode. Use Moderate to apply decisions in GitHub.": "Пробный запуск только проверяет заявки. Нажмите «Модерировать», чтобы применить решения в GitHub.",
     "Projects": "Проекты", "Submissions": "Заявки", "Accepted": "Принятые", "Rejected": "Отклонённые",
-    "Connect the GitHub App to inspect submission issues. No write operation is enabled in this build.":
-        "Подключите GitHub App, чтобы просматривать заявки. В этой версии запись в GitHub отключена.",
+    "Connect the GitHub App to inspect and moderate submission issues.":
+        "Подключите GitHub App, чтобы просматривать и модерировать заявки.",
     "Author Registry": "Реестр авторов",
     "Accounts are keyed by immutable GitHub user ID. Renamed usernames remain in the private local history.":
         "Учётные записи связываются с неизменяемым ID пользователя GitHub. История прежних имён хранится локально и не публикуется.",
@@ -74,8 +77,8 @@ RU = {
     "Private local author history keyed by immutable GitHub user ID. Public developer pages contain only published project information.":
         "Закрытая локальная история авторов по неизменяемому ID GitHub. На публичных страницах разработчиков показываются только опубликованные проекты.",
     "New and retryable submission records fetched from the GitHub App issue queue.": "Новые заявки и заявки, ожидающие повторной проверки из очереди GitHub App.",
-    "Queued, retryable, and organization-pending submissions. Processing is currently Dry Run only.": "Заявки в очереди, ожидающие повтора или подтверждения организации. Сейчас доступен только пробный запуск.",
-    "Locally recorded catalog projects. Live publication is not enabled in this build.": "Проекты, записанные в локальный каталог. Публикация в GitHub в этой версии отключена.",
+    "Queued, retryable, and organization-pending submissions. Use Moderate to apply decisions in GitHub.": "Заявки в очереди, ожидающие повтора или подтверждения организации. Нажмите «Модерировать», чтобы применить решения в GitHub.",
+    "Projects published to the public AIP catalog.": "Проекты, опубликованные в открытом каталоге AIP.",
     "Rejected decisions and deterministic reason codes from the local audit database.": "Отклонённые заявки и коды причин из локального журнала решений.",
     "Repository IDs appearing in more than one submission record.": "ID репозиториев, встречающиеся более чем в одной заявке.",
     "Versioned taxonomy values and local project counts.": "Версионированный список категорий и локальные числа проектов.",
@@ -94,13 +97,20 @@ RU = {
     "Dry Run stopped. No GitHub writes were made.": "Пробный запуск остановлен. Изменений в GitHub не было.",
     "AIP task failed": "Ошибка задачи AIP", "GitHub connection": "Подключение к GitHub",
     "Save valid App ID and Installation ID first.": "Сначала сохраните корректные ID App и установки.",
-    "GitHub App connection verified. Processing remains Dry Run only.": "Подключение GitHub App проверено. Обработка по-прежнему выполняется только в пробном режиме.",
+    "GitHub App connection verified. Live moderation is available after explicit confirmation.": "Подключение GitHub App проверено. Живая модерация доступна после явного подтверждения.",
     "Configure the GitHub App to run a Dry Run.": "Настройте GitHub App, чтобы запустить пробную проверку.",
     "Dry Run completed. No GitHub writes were made.": "Пробная проверка завершена. Изменений в GitHub не было.",
+    "Moderation completed. Review the issue results and GitHub audit log.": "Модерация завершена. Проверьте результаты заявок и журнал GitHub.",
+    "Moderation writes to the AIP GitHub repository. Accepted projects are published; rejected issues receive a reason and are closed; organization authorization requests remain open. Continue?": "Модерация изменит репозиторий AIP на GitHub. Принятые проекты будут опубликованы, отклонённые заявки получат причину и будут закрыты, заявки на подтверждение организации останутся открытыми. Продолжить?",
+    "Confirm GitHub moderation": "Подтвердите модерацию GitHub",
+    "Moderation stopped. Check the GitHub issue and catalog before retrying; some actions may already have completed.": "Модерация остановлена. Перед повтором проверьте заявку и каталог в GitHub: часть действий уже могла завершиться.",
+    "Moderation cancelled.": "Модерация отменена.",
+    "Connected · GitHub moderation": "Подключено · модерация GitHub",
+    "Polling stopped. Further moderation steps are cancelled; an in-flight GitHub request may still finish.": "Проверка остановлена. Следующие действия отменены, но уже отправленный запрос GitHub ещё может завершиться.",
     "Automatic Dry Run · 60 seconds": "Автопроверка без изменений · 60 секунд",
     "Paused · Dry Run": "Приостановлено · пробный режим", "Stopped · Dry Run": "Остановлено · пробный режим",
-    "Emergency stop · remote writes disabled": "Аварийная остановка · запись в GitHub отключена",
-    "Automatic polling is stopped. This build performs no remote writes.": "Автоматическая проверка остановлена. Эта версия не вносит изменений в GitHub.",
+    "Emergency stop · stopping": "Аварийная остановка · остановка",
+    "Automatic polling is stopped. This build performs no remote writes.": "Автоматический пробный запуск остановлен; удалённые изменения не выполнялись.",
     "Emergency stop": "Аварийная остановка", "Backup complete": "Резервная копия создана",
     "Database backup saved to:\n": "Резервная копия базы сохранена:\n",
     "Backup failed": "Не удалось создать резервную копию",
@@ -320,7 +330,7 @@ class DashboardPanel(QWidget):
         self.title = QLabel("AIP Control Center")
         self.title.setObjectName("pageTitle")
         layout.addWidget(self.title)
-        self.status = QLabel("Dry Run is the only processing mode available.")
+        self.status = QLabel("Dry Run is the safe inspection mode. Use Moderate to apply decisions in GitHub.")
         self.status.setObjectName("status")
         layout.addWidget(self.status)
         self.cards = QHBoxLayout()
@@ -329,7 +339,7 @@ class DashboardPanel(QWidget):
         self.accepted_count = self.card("Accepted", "0")
         self.rejected_count = self.card("Rejected", "0")
         layout.addLayout(self.cards)
-        self.detail = QLabel("Connect the GitHub App to inspect submission issues. No write operation is enabled in this build.")
+        self.detail = QLabel("Connect the GitHub App to inspect and moderate submission issues.")
         self.detail.setWordWrap(True)
         self.detail.setObjectName("muted")
         layout.addWidget(self.detail)
@@ -478,6 +488,7 @@ class MainWindow(QMainWindow):
         self.timer.timeout.connect(self.run_dry_run)
         self.language = "English"
         self.current_task = None
+        self.moderation_stop = None
         self.api_stats: dict[str, object] = {}
 
         shell = QWidget()
@@ -502,8 +513,8 @@ class MainWindow(QMainWindow):
         descriptions = {
             "Author Registry": "Private local author history keyed by immutable GitHub user ID. Public developer pages contain only published project information.",
             "Incoming Submissions": "New and retryable submission records fetched from the GitHub App issue queue.",
-            "Processing Queue": "Queued, retryable, and organization-pending submissions. Processing is currently Dry Run only.",
-            "Accepted Projects": "Locally recorded catalog projects. Live publication is not enabled in this build.",
+            "Processing Queue": "Queued, retryable, and organization-pending submissions. Use Moderate to apply decisions in GitHub.",
+            "Accepted Projects": "Projects published to the public AIP catalog.",
             "Rejected Submissions": "Rejected decisions and deterministic reason codes from the local audit database.",
             "Duplicate Detection": "Repository IDs appearing in more than one submission record.",
             "Categories and Topics": "Versioned taxonomy values and local project counts.",
@@ -586,8 +597,7 @@ class MainWindow(QMainWindow):
         action_row = QHBoxLayout()
         for label, callback in (
             ("Start", self.start), ("Pause", self.pause), ("Stop", self.stop),
-            ("Process Now", self.run_dry_run), ("Dry Run", self.run_dry_run),
-            ("Synchronize", self.run_dry_run), ("Backup", self.backup),
+            ("Dry Run", self.run_dry_run), ("Moderate", self.moderate_now), ("Backup", self.backup),
             ("Restore", self.restore_backup),
             ("Emergency Stop", self.emergency_stop),
         ):
@@ -652,7 +662,7 @@ class MainWindow(QMainWindow):
         except (KeyError, ValueError, OSError):
             return None
 
-    def _launch(self, coroutine_factory, success_message: str):
+    def _launch(self, coroutine_factory, success_message: str, *, mode: str = "dry_run"):
         if self.current_task is not None:
             QMessageBox.information(
                 self, "AIP", translate_text("A task is already running.", self.language),
@@ -660,19 +670,25 @@ class MainWindow(QMainWindow):
             return
         worker = AsyncWorker(coroutine_factory)
         self.current_task = worker
-        worker.signals.finished.connect(lambda result: self._task_finished(result, success_message))
-        worker.signals.failed.connect(self._task_failed)
+        self.task_mode = mode
+        worker.signals.finished.connect(lambda result: self._task_finished(result, success_message, mode))
+        worker.signals.failed.connect(lambda error: self._task_failed(error, mode))
         self.thread_pool.start(worker)
 
     @Slot(object)
-    def _task_finished(self, result, message: str):
+    def _task_finished(self, result, message: str, mode: str = "dry_run"):
         self.current_task = None
+        self.moderation_stop = None
         self.dashboard.refresh()
         for page in self.pages.values():
             if isinstance(page, (AuthorsPanel, StoreTablePanel)):
                 page.refresh()
-        self.footer_status.setText("Connected · Dry Run")
+        self.footer_status.setText("Connected · GitHub moderation" if mode == "moderation" else "Connected · Dry Run")
         self.dashboard.status.setText(message)
+        if mode == "connection":
+            self.settings.message.setText(message)
+        elif mode == "moderation":
+            self.settings.message.setText(message)
         if isinstance(result, dict):
             self.api_stats = result.get("api_stats", {})
             stats_page = self.pages.get("API Statistics")
@@ -690,10 +706,15 @@ class MainWindow(QMainWindow):
         self.apply_translations()
 
     @Slot(str)
-    def _task_failed(self, error: str):
+    def _task_failed(self, error: str, mode: str = "dry_run"):
         self.current_task = None
+        self.moderation_stop = None
         self.footer_status.setText("Connection unavailable")
-        self.dashboard.status.setText("Dry Run stopped. No GitHub writes were made.")
+        self.dashboard.status.setText(
+            "Moderation stopped. Check the GitHub issue and catalog before retrying; some actions may already have completed."
+            if mode == "moderation" else "Dry Run stopped. No GitHub writes were made."
+        )
+        self.settings.message.setText(error)
         self.apply_translations()
         QMessageBox.warning(self, translate_text("AIP task failed", self.language), translate_text(error, self.language))
 
@@ -721,7 +742,11 @@ class MainWindow(QMainWindow):
             finally:
                 await client.close()
 
-        self._launch(task, "GitHub App connection verified. Processing remains Dry Run only.")
+        self._launch(
+            task,
+            "GitHub App connection verified. Live moderation is available after explicit confirmation.",
+            mode="connection",
+        )
 
     @Slot()
     def run_dry_run(self):
@@ -752,6 +777,47 @@ class MainWindow(QMainWindow):
         self._launch(task, "Dry Run completed. No GitHub writes were made.")
 
     @Slot()
+    def moderate_now(self):
+        cfg = self._config()
+        if cfg is None:
+            self.dashboard.status.setText("Configure the GitHub App to run a Dry Run.")
+            self.apply_translations()
+            self.select_page("Settings")
+            return
+        choice = QMessageBox.warning(
+            self, translate_text("Confirm GitHub moderation", self.language),
+            translate_text("Moderation writes to the AIP GitHub repository. Accepted projects are published; rejected issues receive a reason and are closed; organization authorization requests remain open. Continue?", self.language),
+            QMessageBox.StandardButton.Yes | QMessageBox.StandardButton.Cancel,
+            QMessageBox.StandardButton.Cancel,
+        )
+        if choice != QMessageBox.StandardButton.Yes:
+            self.dashboard.status.setText("Moderation cancelled.")
+            self.apply_translations()
+            return
+
+        stop_event = threading.Event()
+        self.moderation_stop = stop_event
+
+        async def task():
+            client = GitHubAppClient(cfg)
+            processor = SubmissionProcessor(self.store, client)
+            try:
+                runner = ModerationRunner(self.store, processor, client, should_stop=stop_event.is_set)
+                decisions = await runner.process_queue()
+                stats = {
+                    "app rate limit remaining": client.rate_limit_remaining,
+                    "app rate limit reset": client.rate_limit_reset,
+                    "public rate limit remaining": processor.public_client.rate_limit_remaining,
+                    "public rate limit reset": processor.public_client.rate_limit_reset,
+                }
+                return {"decisions": decisions, "api_stats": stats}
+            finally:
+                await processor.close()
+                await client.close()
+
+        self._launch(task, "Moderation completed. Review the issue results and GitHub audit log.", mode="moderation")
+
+    @Slot()
     def start(self):
         cfg = self._config()
         if cfg is None:
@@ -777,11 +843,12 @@ class MainWindow(QMainWindow):
     @Slot()
     def emergency_stop(self):
         self.timer.stop()
-        self.current_task = None
-        self.footer_status.setText("Emergency stop · remote writes disabled")
+        if self.moderation_stop is not None:
+            self.moderation_stop.set()
+        self.footer_status.setText("Emergency stop · stopping")
         QMessageBox.information(
             self, translate_text("Emergency stop", self.language),
-            translate_text("Automatic polling is stopped. This build performs no remote writes.", self.language),
+            translate_text("Polling stopped. Further moderation steps are cancelled; an in-flight GitHub request may still finish.", self.language),
         )
 
     @Slot()

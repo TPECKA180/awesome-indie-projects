@@ -8,8 +8,16 @@
 - The local database is stored at F:\AIP\DATA\aip-catalog.sqlite3.
 - App ID and Installation ID are stored under the Windows local application data directory. The private key belongs in Windows Credential Manager, imported from Settings in AIP Control Center.
 
-The internal build artifact is F:\AIP\BUILD\AIP_Control_Center.exe. It was launched on 2026-12-05, and the backup/restore entry point was verified in the Russian interface. Its SHA-256 digest is recorded in F:\AIP\BUILD\AIP_Control_Center.sha256. The GitHub connection remains unverified in this rebuilt executable; this is an internal build, not a public release.
+Build the one-file Windows app from the repository root with the pinned environment:
+
+```powershell
+.venv\Scripts\python.exe -m PyInstaller --noconfirm --clean --distpath F:\AIP\BUILD --workpath build packaging\AIP_Control_Center.spec
+```
+
+The build specification includes the taxonomy data and the site generator required by the accepted-project publication path. It does not contain App IDs, private keys, installation tokens, or the local catalog database.
+
+The internal build artifact is F:\AIP\BUILD\AIP_Control_Center.exe. Release verification records its SHA-256 digest in F:\AIP\BUILD\AIP_Control_Center.sha256.
 
 ## GitHub setup
 
-The AIP Algorithmic Brain GitHub App is registered, privately installed with access to only `TPECKA180/awesome-indie-projects`, and connected in the local app. The App ID and Installation ID are stored in the user's local application data; the PEM key is stored in Windows Credential Manager. See [GITHUB_APP_SETUP.md](GITHUB_APP_SETUP.md) for the verified scope and key-handling notes. The processing path is Dry Run and never writes to GitHub.
+The AIP Algorithmic Brain GitHub App is registered, privately installed with access to only `TPECKA180/awesome-indie-projects`, and connected in the local app. The App ID and Installation ID are stored in the user's local application data; the PEM key is stored in Windows Credential Manager. See [GITHUB_APP_SETUP.md](GITHUB_APP_SETUP.md) for the verified scope and key-handling notes. Dry Run is read-only. **Moderate** requires an explicit confirmation before posting decisions, labels, closures, or a catalog publication commit.
