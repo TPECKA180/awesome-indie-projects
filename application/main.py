@@ -17,9 +17,10 @@ from PySide6.QtWidgets import (
     QTableWidgetItem, QVBoxLayout, QWidget,
 )
 
+from engine.aip.core import MAX_AGE, RULESET_VERSION, SUBMISSION_WINDOW
 from engine.aip.store import CatalogStore
 from .config import backup_dir, database_path, load_config, save_config
-from .github_app import AppConfig, GitHubAppClient, store_private_key_in_keyring
+from .github_app import AppConfig, GitHubAppClient, private_key_is_configured, store_private_key_in_keyring
 from .moderation import ModerationRunner
 from .processor import SubmissionProcessor
 
@@ -68,6 +69,31 @@ RU = {
     "Last sync": "Последняя синхронизация",
     "Never": "Ещё не выполнялась",
     "issue_id": "Номер заявки", "repository_id": "ID репозитория",
+    "Rule": "Правило", "Current value": "Текущее значение",
+    "Ruleset version": "Версия набора правил", "Strict age threshold": "Возраст репозитория",
+    "Strictly more than 14 days": "Строго больше 14 дней",
+    "Personal repository owner": "Владелец личного репозитория",
+    "Immutable GitHub numeric ID match": "Совпадение неизменяемых числовых ID GitHub",
+    "Organization repository": "Репозиторий организации",
+    "Pending until authority is verified": "Ожидает подтверждения полномочий",
+    "Submission cooldown": "Ограничение частоты подачи",
+    "One new issue per rolling 168 hours": "Одна новая заявка за любые 168 часов",
+    "Popularity signals": "Показатели популярности",
+    "Stars and followers never affect decisions": "Звёзды и подписчики не влияют на решения",
+    "Taxonomy": "Таксономия", "One category and 1–5 allowed topics": "Одна категория и 1–5 разрешённых тем",
+    "App IDs are configured.": "Идентификаторы App настроены.",
+    "App IDs are missing.": "Идентификаторы App не заданы.",
+    "Private key is available in Windows Credential Manager.": "Приватный ключ найден в Диспетчере учётных данных Windows.",
+    "Private key is missing or unavailable.": "Приватный ключ отсутствует или недоступен.",
+    "Live GitHub connection verified during this session.": "Подключение GitHub проверено в этом сеансе.",
+    "Live GitHub connection has not been checked in this session.": "Подключение GitHub в этом сеансе ещё не проверялось.",
+    "Token values and key material are never shown here.": "Токены и содержимое ключа здесь не отображаются.",
+    "Refresh security status": "Обновить статус безопасности",
+    "Create Backup": "Создать резервную копию", "Restore from Backup": "Восстановить из копии",
+    "Refresh": "Обновить", "Backup file": "Файл копии", "Size (bytes)": "Размер (байт)",
+    "Modified (UTC)": "Изменено (UTC)", "No backups found.": "Резервных копий пока нет.",
+    "Backups are stored at": "Резервные копии хранятся в",
+    "Backup files": "Файлов резервных копий",
     "state": "Состояние", "commit_sha": "SHA коммита", "error_code": "Код ошибки",
     "created_at": "Создано", "updated_at": "Обновлено",
     "queued": "в очереди", "retry": "повтор", "published": "опубликовано",
@@ -301,7 +327,10 @@ class SettingsPanel(QWidget):
         self.refresh()
 
     def refresh(self):
-        cfg = load_config()
+        try:
+            cfg = load_config()
+        except (OSError, ValueError, TypeError):
+            cfg = {}
         self.app_id.setText(str(cfg.get("app_id", "")))
         self.installation_id.setText(str(cfg.get("installation_id", "")))
 
@@ -419,6 +448,131 @@ class InfoPanel(QWidget):
         layout.addStretch(1)
 
 
+class AlgorithmicBrainPanel(QWidget):
+    HEADERS = ["Rule", "Current value"]
+
+    def __init__(self):
+        super().__init__()
+        layout = QVBoxLayout(self)
+        title = QLabel("Algorithmic Brain")
+        title.setObjectName("pageTitle")
+        layout.addWidget(title)
+        self.table = QTableWidget(0, len(self.HEADERS))
+        self.table.setHorizontalHeaderLabels(self.HEADERS)
+        self.table.setEditTriggers(QTableWidget.EditTrigger.NoEditTriggers)
+        self.table.horizontalHeader().setStretchLastSection(True)
+        layout.addWidget(self.table)
+        self.refresh()
+
+    def refresh(self):
+        rows = [
+            ("Ruleset version", RULESET_VERSION),
+            ("Strict age threshold", f"Strictly more than {MAX_AGE.days} days"),
+            ("Personal repository owner", "Immutable GitHub numeric ID match"),
+            ("Organization repository", "Pending until authority is verified"),
+            ("Submission cooldown", f"One new issue per rolling {int(SUBMISSION_WINDOW.total_seconds() // 3600)} hours"),
+            ("Popularity signals", "Stars and followers never affect decisions"),
+            ("Taxonomy", "One category and 1–5 allowed topics"),
+        ]
+        self.table.setRowCount(len(rows))
+        for r, values in enumerate(rows):
+            for c, value in enumerate(values):
+                self.table.setItem(r, c, QTableWidgetItem(str(value)))
+
+
+class SecurityPanel(QWidget):
+    def __init__(self, main_window: "MainWindow"):
+        super().__init__()
+        self.main = main_window
+        layout = QVBoxLayout(self)
+        title = QLabel("Security Center")
+        title.setObjectName("pageTitle")
+        layout.addWidget(title)
+        self.app_ids = QLabel()
+        self.private_key = QLabel()
+        self.connection = QLabel()
+        self.note = QLabel("Token values and key material are never shown here.")
+        self.note.setWordWrap(True)
+        self.note.setObjectName("muted")
+        for item in (self.app_ids, self.private_key, self.connection, self.note):
+            item.setWordWrap(True)
+            layout.addWidget(item)
+        refresh = QPushButton("Refresh security status")
+        refresh.clicked.connect(self.refresh)
+        layout.addWidget(refresh)
+        layout.addStretch(1)
+        self.refresh()
+
+    def refresh(self):
+        cfg = load_config()
+        self.app_ids.setText("App IDs are configured." if cfg.get("app_id") and cfg.get("installation_id")
+                             else "App IDs are missing.")
+        self.private_key.setText("Private key is available in Windows Credential Manager."
+                                 if private_key_is_configured() else "Private key is missing or unavailable.")
+        self.connection.setText("Live GitHub connection verified during this session."
+                                 if self.main.connection_verified
+                                 else "Live GitHub connection has not been checked in this session.")
+
+
+class BackupPanel(QWidget):
+    HEADERS = ["Backup file", "Size (bytes)", "Modified (UTC)"]
+
+    def __init__(self, main_window: "MainWindow"):
+        super().__init__()
+        self.main = main_window
+        layout = QVBoxLayout(self)
+        title = QLabel("Backup and Recovery")
+        title.setObjectName("pageTitle")
+        layout.addWidget(title)
+        location_label = QLabel("Backups are stored at")
+        location_label.setObjectName("muted")
+        layout.addWidget(location_label)
+        self.location = QLabel(str(backup_dir()))
+        self.location.setWordWrap(True)
+        self.location.setObjectName("muted")
+        layout.addWidget(self.location)
+        actions = QHBoxLayout()
+        create = QPushButton("Create Backup")
+        create.clicked.connect(self.create_backup)
+        restore = QPushButton("Restore from Backup")
+        restore.clicked.connect(self.restore_backup)
+        refresh = QPushButton("Refresh")
+        refresh.clicked.connect(self.refresh)
+        for button in (create, restore, refresh):
+            actions.addWidget(button)
+        layout.addLayout(actions)
+        self.table = QTableWidget(0, len(self.HEADERS))
+        self.table.setHorizontalHeaderLabels(self.HEADERS)
+        self.table.setEditTriggers(QTableWidget.EditTrigger.NoEditTriggers)
+        self.table.horizontalHeader().setStretchLastSection(True)
+        layout.addWidget(self.table)
+        self.status = QLabel("Backup files")
+        self.status.setObjectName("muted")
+        layout.addWidget(self.status)
+        self.count = QLabel("0")
+        self.count.setObjectName("metric")
+        layout.addWidget(self.count)
+        self.refresh()
+
+    def refresh(self):
+        files = sorted(backup_dir().glob("aip-*.sqlite3"), key=lambda path: path.stat().st_mtime, reverse=True)
+        self.table.setRowCount(len(files))
+        for row, path in enumerate(files):
+            values = (path.name, path.stat().st_size,
+                      datetime.fromtimestamp(path.stat().st_mtime, timezone.utc).isoformat())
+            for column, value in enumerate(values):
+                self.table.setItem(row, column, QTableWidgetItem(str(value)))
+        self.count.setText(str(len(files)))
+
+    def create_backup(self):
+        self.main.backup()
+        self.refresh()
+
+    def restore_backup(self):
+        self.main.restore_backup()
+        self.refresh()
+
+
 class AuthorsPanel(QWidget):
     HEADERS = ["GitHub ID", "Username", "Profile", "First submission", "Last submission",
                "Next eligible", "Submissions", "Accepted", "Rejected", "Projects"]
@@ -528,6 +682,7 @@ class MainWindow(QMainWindow):
         self.current_task = None
         self.moderation_stop = None
         self.scheduled_mode_state: str | None = None
+        self.connection_verified = False
         self.api_stats: dict[str, object] = {}
 
         shell = QWidget()
@@ -620,6 +775,12 @@ class MainWindow(QMainWindow):
                 )
             elif key == "API Statistics":
                 page = APIStatsPanel(self)
+            elif key == "Algorithmic Brain":
+                page = AlgorithmicBrainPanel()
+            elif key == "Security Center":
+                page = SecurityPanel(self)
+            elif key == "Backup and Recovery":
+                page = BackupPanel(self)
             else:
                 page = InfoPanel(label, descriptions.get(key, "This view is not implemented yet."))
             self.pages[key] = page
@@ -727,7 +888,7 @@ class MainWindow(QMainWindow):
         self.moderation_stop = None
         self.dashboard.refresh()
         for page in self.pages.values():
-            if isinstance(page, (AuthorsPanel, StoreTablePanel)):
+            if isinstance(page, (AuthorsPanel, StoreTablePanel, BackupPanel, SecurityPanel)):
                 page.refresh()
         if mode == "moderation" and self.scheduled_mode_state == "running" and self.timer.isActive():
             footer = "Automatic moderation · 60 seconds"
@@ -744,7 +905,11 @@ class MainWindow(QMainWindow):
                 message = "Moderation finished with retryable items. Review the issue results before retrying."
         self.dashboard.status.setText(message)
         if mode == "connection":
+            self.connection_verified = True
             self.settings.message.setText(message)
+            security = self.pages.get("Security Center")
+            if isinstance(security, SecurityPanel):
+                security.refresh()
         elif mode == "moderation":
             self.settings.message.setText(message)
         if isinstance(result, dict):
@@ -768,6 +933,11 @@ class MainWindow(QMainWindow):
         self.current_task = None
         self.moderation_stop = None
         self.footer_status.setText("Connection unavailable")
+        if mode == "connection":
+            self.connection_verified = False
+            security = self.pages.get("Security Center")
+            if isinstance(security, SecurityPanel):
+                security.refresh()
         self.dashboard.status.setText(
             "Moderation stopped. Check the GitHub issue and catalog before retrying; some actions may already have completed."
             if mode == "moderation" else "Dry Run stopped. No GitHub writes were made."
@@ -955,6 +1125,9 @@ class MainWindow(QMainWindow):
         target = backup_dir() / f"aip-backup-{datetime.now(timezone.utc).strftime('%Y%m%dT%H%M%S.%fZ')}.sqlite3"
         try:
             self.store.create_backup(target)
+            backup_panel = self.pages.get("Backup and Recovery")
+            if isinstance(backup_panel, BackupPanel):
+                backup_panel.refresh()
             QMessageBox.information(
                 self, translate_text("Backup complete", self.language),
                 translate_text("Database backup saved to:\n", self.language) + str(target),
@@ -1017,7 +1190,7 @@ class MainWindow(QMainWindow):
             self.store.restore_backup(filename, safety_backup_path=safety)
             self.dashboard.refresh()
             for page in self.pages.values():
-                if isinstance(page, (AuthorsPanel, StoreTablePanel)):
+                if isinstance(page, (AuthorsPanel, StoreTablePanel, BackupPanel, SecurityPanel)):
                     page.refresh()
             self.apply_translations()
             QMessageBox.information(

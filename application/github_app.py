@@ -105,6 +105,14 @@ def _read_private_key() -> str:
     return pem
 
 
+def private_key_is_configured() -> bool:
+    """Report credential presence without returning or logging private key material."""
+    try:
+        return bool(_read_private_key())
+    except Exception:
+        return False
+
+
 class GitHubAppClient:
     """App installation client hard-limited to the AIP repository."""
 

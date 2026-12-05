@@ -8,14 +8,13 @@ Awesome Indie Projects was created by TPECKA180.
 
 AIP is a free, international directory for independent software projects hosted on GitHub. It is designed to give new and experienced developers the same chance to be discovered.
 
-**Current status: pre-release; not yet certified as 1.0.0.** The GitHub App is installed only on this repository. A controlled end-to-end integration test has verified issue evaluation, ownership recheck, catalog commit, generated site deployment, bot response, labels, and issue closure. The temporary test catalog entry was then removed by a normal revert commit. The live queue and public catalog are currently empty. AIP Control Center keeps decisions local and deterministic. Starting automatic moderation requires one explicit confirmation; while running, it processes new submissions every 60 seconds until paused or stopped. The app must remain open.
+**Catalog release: 1.0.0.** The public site, submission form, deterministic moderation pipeline, and machine-readable catalog are available. The catalog currently contains 0 projects. A controlled live acceptance test verified ownership recheck, publication, site deployment, bot response, labeling, and issue closure; its temporary listing was then removed with a normal revert. The maintainer's moderation tool runs locally after explicit confirmation and checks the queue every 60 seconds while open. This catalog release includes no Windows application binary.
 
 | Resource | Link |
 |---|---|
 | Public catalog | [awesome-indie-projects site](https://tpecka180.github.io/awesome-indie-projects/) |
 | Submission form | [Submit a project](https://github.com/TPECKA180/awesome-indie-projects/issues/new?template=submit-project.yml) |
 | Moderation rules | [MODERATION.md](MODERATION.md) |
-| Application source | [AIP Control Center and engine](application/) |
 | Developer | [TPECKA180 official website](https://tpecka180.github.io/TPECKA180/) |
 
 ## What belongs in the catalog?
@@ -48,7 +47,7 @@ The versioned taxonomy is maintained in [data/taxonomy](data/taxonomy/). Each su
 
 ## Contributing
 
-See [CONTRIBUTING.md](CONTRIBUTING.md). The form accepts Issues. Live moderation and publication have passed one controlled integration test; the app still requires an explicit confirmation before applying decisions. See [docs/IMPLEMENTATION_STATUS.md](docs/IMPLEMENTATION_STATUS.md) for what remains before release certification.
+See [CONTRIBUTING.md](CONTRIBUTING.md). The form accepts Issues. One controlled live moderation and publication test passed; operators confirm before starting live moderation. See [docs/IMPLEMENTATION_STATUS.md](docs/IMPLEMENTATION_STATUS.md) for operating limits.
 
 ## Project relationship and licenses
 

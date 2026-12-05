@@ -16,7 +16,7 @@ Build the one-file Windows app from the repository root with the pinned environm
 
 The build specification includes the taxonomy data and the site generator required by the accepted-project publication path. It does not contain App IDs, private keys, installation tokens, or the local catalog database.
 
-The internal build artifact is F:\AIP\BUILD\AIP_Control_Center.exe. Release verification records its SHA-256 digest in F:\AIP\BUILD\AIP_Control_Center.sha256.
+The maintainer-only internal build artifact is F:\AIP\BUILD\AIP-1.0.0-INTERNAL\AIP_Control_Center.exe. The catalog release does not distribute a Windows application binary or checksum asset.
 
 ## GitHub setup
 

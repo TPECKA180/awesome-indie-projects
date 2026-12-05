@@ -8,7 +8,7 @@ The Windows app connects to the AIP GitHub App and reads submission Issues. **Dr
 
 ## First launch and connection
 
-1. Launch `F:\AIP\BUILD\AIP_Control_Center.exe`.
+1. Launch the maintainer-only internal build at `F:\AIP\BUILD\AIP-1.0.0-INTERNAL\AIP_Control_Center.exe`. The public catalog release does not include this binary.
 2. The interface starts in Russian. Use the language selector in the sidebar to switch the interface to English.
 3. Open **Настройки → Подключение к GitHub** (English: **Settings → GitHub Connection**). App ID and Installation ID are saved locally.
 4. Use **Проверить подключение** (English: **Test connection**) to verify the installation token and its permissions. A successful check alone does not write to GitHub.

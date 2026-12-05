@@ -1,6 +1,8 @@
 # Release notes
 
-## 1.0.0 — release candidate, not yet certified
+## 1.0.0 — public catalog release
+
+This release publishes the Awesome Indie Projects catalog, submission form, rules, site, and machine-readable data. It does not include a Windows application binary. The local maintainer tool is used to moderate submissions and publish accepted entries.
 
 ### AIP Control Center
 
@@ -17,11 +19,12 @@
 - The README links to the machine-readable catalog index and category shards. Category shards contain no more than 500 projects and publish in the same commit as the canonical catalog and site.
 - The static-site builder streams large JSON/HTML/XML outputs to reduce peak memory; the full generated-site and shard path was tested through 100,000 synthetic projects.
 
-### Verification still required
+### Verification
 
 - Automated tests currently pass locally; see [TEST_REPORT.md](TEST_REPORT.md) for the exact run.
-- RC4 was rebuilt and launched. The earlier packaged candidate's GitHub App connection check and read-only Dry Run passed. RC4's live connection check remains unverified; its EXE and portable ZIP checksums are listed in [TEST_REPORT.md](TEST_REPORT.md).
+- The latest internal maintainer build starts successfully with `PATH` restricted to `C:\Windows\System32`; no Windows binary is attached to this release.
+- The current source's GitHub App token and read-only Dry Run passed with access limited to `TPECKA180/awesome-indie-projects`; the queue contained zero submissions and the run made no writes.
 - One controlled live acceptance Issue verified ownership recheck, the catalog publication commit, deployed project page, bot comment, `aip:accepted` label, and issue closure. A normal revert removed the temporary listing afterward; the closed test Issue remains as an audit record.
 - The packaged-app backup/restore drill verified SQLite integrity, restored 0/0 project/submission counts, preserved a 1/1 pre-restore safety copy, and retained GitHub connection settings.
 - Synthetic site generation was measured through 100,000 records: the largest run took 169.889 seconds, generated 364.74 MiB of output, and used 74.48 MiB Python-tracked peak memory. See [BENCHMARK_REPORT.md](BENCHMARK_REPORT.md).
-- This build is still not a certified 1.0.0 release. Long-running/failure-injection and clean-profile Windows checks, complete operational screens and modes, final build/source parity, portable package, checksum manifest, and release review remain open.
+- The catalog currently has zero project listings. Organization submissions remain pending until authority can be verified. Long-running polling and clean-profile Windows tests for the maintainer tool remain future operational checks; see [IMPLEMENTATION_STATUS.md](IMPLEMENTATION_STATUS.md).

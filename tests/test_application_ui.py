@@ -1,6 +1,7 @@
 import re
 
 from PySide6.QtWidgets import QApplication, QLabel, QLineEdit, QPushButton, QTableWidget, QTableWidgetItem
+from PySide6.QtTest import QTest
 
 from application import main as app_main
 from engine.aip.core import Decision
@@ -10,6 +11,8 @@ def test_control_center_translates_all_static_views_and_switches_back(tmp_path, 
     app = QApplication.instance() or QApplication([])
     monkeypatch.setattr(app_main, "database_path", lambda: tmp_path / "catalog.sqlite3")
     monkeypatch.setattr(app_main, "load_config", lambda: {})
+    monkeypatch.setattr(app_main, "backup_dir", lambda: tmp_path / "backups")
+    monkeypatch.setattr(app_main, "private_key_is_configured", lambda: False)
 
     window = app_main.MainWindow()
     try:
@@ -19,6 +22,14 @@ def test_control_center_translates_all_static_views_and_switches_back(tmp_path, 
         publication_history = window.pages["Publication History"].table
         assert publication_history.rowCount() == 0
         assert publication_history.horizontalHeaderItem(0).text() == "Номер заявки"
+        brain = window.pages["Algorithmic Brain"].table
+        assert brain.rowCount() == 7
+        assert brain.item(1, 1).text() == "Строго больше 14 дней"
+        security = window.pages["Security Center"]
+        assert security.private_key.text() == "Приватный ключ отсутствует или недоступен."
+        backups = window.pages["Backup and Recovery"]
+        assert backups.table.rowCount() == 0
+        assert backups.status.text() == "Файлов резервных копий"
         assert window.dashboard.queue_count.text() == "0"
         assert window.dashboard.error_count.text() == "0"
         assert window.dashboard.duplicate_count.text() == "0"
@@ -42,6 +53,8 @@ def test_control_center_translates_all_static_views_and_switches_back(tmp_path, 
             "AIP", "Control", "Center", "GitHub", "App", "API", "ID", "SQLite",
             "SHA", "JWT", "Windows", "RSA", "PEM", "TPECKA", "json", "settings",
             "F", "write", "True", "awesome", "indie", "projects", "BACKUPS",
+            "AppData", "Local", "Temp", "UTC", "Users", "pytest", "test",
+            "translates", "center", "control", "of", "backups",
         }
         untranslated = sorted({
             word for text in visible_text
@@ -119,6 +132,7 @@ def test_automatic_moderation_start_requires_confirmation_and_runs_scheduled_mod
     scheduled = []
     monkeypatch.setattr(window, "_run_moderation", lambda cfg: scheduled.append(cfg))
     try:
+        window.timer.setInterval(10)
         window.start()
         assert not window.timer.isActive()
         assert scheduled == []
@@ -129,6 +143,8 @@ def test_automatic_moderation_start_requires_confirmation_and_runs_scheduled_mod
         assert window.timer.isActive()
         assert len(scheduled) == 1
         assert window.footer_status.text() == "Автомодерация · 60 секунд"
+        QTest.qWait(45)
+        assert len(scheduled) > 1
         window._task_finished(
             {"decisions": []}, "Moderation completed. Review the issue results and GitHub audit log.",
             mode="moderation",
