@@ -8,7 +8,7 @@ Awesome Indie Projects was created by TPECKA180.
 
 AIP is a free, international directory for independent software projects hosted on GitHub. It is designed to give new and experienced developers the same chance to be discovered.
 
-**Catalog release: 1.0.0.** The public site, submission form, deterministic moderation pipeline, and machine-readable catalog are available. The catalog currently contains 0 projects. A controlled live acceptance test verified ownership recheck, publication, site deployment, bot response, labeling, and issue closure; its temporary listing was then removed with a normal revert. The maintainer's moderation tool runs locally after explicit confirmation and checks the queue every 60 seconds while open. This catalog release includes no Windows application binary.
+**Catalog release: 1.0.0.** The public site, submission form, deterministic moderation pipeline, and machine-readable catalog are available. The catalog currently contains 100 project records, including the first automated discovery batch from [akullpp/awesome-java](https://github.com/akullpp/awesome-java). These entries are marked **Discovered** and use independently retrieved project facts; they are not owner-submitted or owner-verified listings. The batch was published to GitHub and deployed to the site. A controlled live acceptance test also verified ownership recheck, publication, site deployment, bot response, labeling, and issue closure; its temporary listing was then removed with a normal revert. The separate 1.1.0 Control Center remains a local development candidate and has not been released. No Windows application binary is included.
 
 | Resource | Link |
 |---|---|
@@ -37,7 +37,7 @@ Developers may choose to display an AIP badge after a listing is live. It is nev
 
 ## Live catalog statistics
 
-The current public data file lists **0 projects**. The count shown on the site and in the machine-readable JSON is generated from the catalog itself; no popularity estimates are displayed.
+The current public data file lists **100 project records**. The count shown on the site and in the machine-readable JSON is generated from the catalog itself; no popularity estimates are displayed.
 
 Machine-readable catalog files: [catalog index](data/catalog/index.json), [complete catalog JSON](data/catalog/projects.json), [category shards](data/catalog/shards/), and the [public JSON endpoint](https://tpecka180.github.io/awesome-indie-projects/projects.json). The index lists the bounded file parts for each category; projects are not accumulated in this README.
 
