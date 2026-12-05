@@ -56,6 +56,13 @@ CREATE TABLE IF NOT EXISTS organization_authorization_requests (
   PRIMARY KEY(repository_id,applicant_user_id)
 );
 CREATE TABLE IF NOT EXISTS sync_state (key TEXT PRIMARY KEY, value TEXT NOT NULL);
+CREATE TABLE IF NOT EXISTS remote_actions (
+  action_key TEXT PRIMARY KEY, issue_id INTEGER NOT NULL REFERENCES submissions(issue_id),
+  action_type TEXT NOT NULL, payload_sha256 TEXT NOT NULL,
+  state TEXT NOT NULL CHECK(state IN ('running','retry','complete')),
+  remote_id TEXT, error_code TEXT, created_at TEXT NOT NULL, updated_at TEXT NOT NULL
+);
+CREATE INDEX IF NOT EXISTS idx_remote_actions_issue ON remote_actions(issue_id, action_type);
 """
 
 REQUIRED_TABLES = {
@@ -321,6 +328,85 @@ class CatalogStore:
         with self.connect() as db:
             row = db.execute("SELECT value FROM sync_state WHERE key=?", (key,)).fetchone()
         return row[0] if row else None
+
+    def begin_remote_action(
+        self, *, action_key: str, issue_id: int, action_type: str, payload_sha256: str,
+        now: datetime, lease: timedelta = timedelta(minutes=2),
+    ) -> bool:
+        """Claim or recover a journal action; completed actions are immutable no-ops."""
+        if len(action_key) != 64 or any(c not in "0123456789abcdef" for c in action_key):
+            raise ValueError("Remote action key must be a lowercase SHA-256 digest")
+        if len(payload_sha256) != 64 or any(c not in "0123456789abcdef" for c in payload_sha256):
+            raise ValueError("Remote action payload must be identified by a SHA-256 digest")
+        stamp = utc_iso(now)
+        expired_before = utc_iso(now - lease)
+        with self.connect() as db:
+            db.execute("BEGIN IMMEDIATE")
+            row = db.execute("SELECT * FROM remote_actions WHERE action_key=?", (action_key,)).fetchone()
+            if row:
+                if int(row["issue_id"]) != int(issue_id) or row["action_type"] != action_type:
+                    raise ValueError("Remote action key is already bound to another action")
+                if row["payload_sha256"] != payload_sha256:
+                    raise ValueError("Remote action payload changed after it was journaled")
+                if row["state"] == "complete":
+                    return False
+                if row["state"] == "running" and row["updated_at"] > expired_before:
+                    return False
+                db.execute(
+                    "UPDATE remote_actions SET state='running',error_code=NULL,updated_at=? WHERE action_key=?",
+                    (stamp, action_key),
+                )
+                return True
+            db.execute(
+                """INSERT INTO remote_actions(action_key,issue_id,action_type,payload_sha256,state,
+                   created_at,updated_at) VALUES(?,?,?,?,?,?,?)""",
+                (action_key, issue_id, action_type, payload_sha256, "running", stamp, stamp),
+            )
+            return True
+
+    def complete_remote_action(
+        self, action_key: str, *, remote_id: str | None, now: datetime,
+    ) -> None:
+        with self.connect() as db:
+            cursor = db.execute(
+                "UPDATE remote_actions SET state='complete',remote_id=?,error_code=NULL,updated_at=? "
+                "WHERE action_key=? AND state='running'",
+                (remote_id, utc_iso(now), action_key),
+            )
+            if cursor.rowcount != 1:
+                raise KeyError(f"remote action is not currently running: {action_key}")
+
+    def retry_remote_action(self, action_key: str, *, error_code: str, now: datetime) -> None:
+        """Store a non-sensitive error class/status only; never persist response text or credentials."""
+        safe_code = (
+            error_code if 0 < len(error_code) <= 80 and all(
+                c.isascii() and (c.isalnum() or c in "_.-") for c in error_code
+            ) else "remote_error"
+        )
+        with self.connect() as db:
+            cursor = db.execute(
+                "UPDATE remote_actions SET state='retry',error_code=?,updated_at=? "
+                "WHERE action_key=? AND state='running'",
+                (safe_code, utc_iso(now), action_key),
+            )
+            if cursor.rowcount != 1:
+                raise KeyError(f"remote action is not currently running: {action_key}")
+
+    def remote_action(self, action_key: str) -> dict[str, object] | None:
+        with self.connect() as db:
+            row = db.execute(
+                "SELECT action_key,issue_id,action_type,payload_sha256,state,remote_id,error_code,created_at,updated_at "
+                "FROM remote_actions WHERE action_key=?", (action_key,),
+            ).fetchone()
+        return dict(row) if row else None
+
+    def pending_remote_actions(self) -> list[dict[str, object]]:
+        with self.connect() as db:
+            rows = db.execute(
+                "SELECT action_key,issue_id,action_type,state,error_code,updated_at FROM remote_actions "
+                "WHERE state<>'complete' ORDER BY updated_at,action_key"
+            ).fetchall()
+        return [dict(row) for row in rows]
 
     def active_repository_ids(self, *, exclude_issue_id: int | None = None) -> set[int]:
         with self.connect() as db:

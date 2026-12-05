@@ -74,7 +74,8 @@ class SubmissionProcessor:
         return found
 
     async def evaluate_issue(
-        self, issue: dict[str, Any], *, now: datetime | None = None, persist_accepted: bool = False
+        self, issue: dict[str, Any], *, now: datetime | None = None, persist_accepted: bool = False,
+        published_repository_ids: set[int] | None = None,
     ) -> Decision:
         current = now or datetime.now(timezone.utc)
         try:
@@ -190,7 +191,7 @@ class SubmissionProcessor:
         )
         categories, topics = _read_taxonomy()
         active = self.store.active_repository_ids(exclude_issue_id=issue_id)
-        catalog = self.store.catalog_repository_ids()
+        catalog = self.store.catalog_repository_ids() | (published_repository_ids or set())
         result = evaluate(
             submission,
             user_id=user_id,
@@ -254,8 +255,13 @@ class SubmissionProcessor:
         return Decision("accepted", ())
 
     async def dry_run(self, *, max_pages: int = 100) -> list[tuple[int, Decision]]:
+        published_ids: set[int] = set()
+        catalog_reader = getattr(self.app_client, "read_public_catalog", None)
+        if catalog_reader is not None:
+            catalog = await catalog_reader()
+            published_ids = {int(project["repository_id"]) for project in catalog["projects"]}
         results = []
         for issue in await self.list_open_issues(max_pages=max_pages):
-            result = await self.evaluate_issue(issue)
+            result = await self.evaluate_issue(issue, published_repository_ids=published_ids)
             results.append((int(issue["number"]), result))
         return results

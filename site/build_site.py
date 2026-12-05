@@ -22,9 +22,19 @@ def slug(value: str) -> str:
     return re.sub(r"-+", "-", re.sub(r"[^a-z0-9]+", "-", value.casefold())).strip("-") or "other"
 
 
-def main() -> None:
-    catalog = json.loads(CATALOG.read_text(encoding="utf-8"))
-    categories = json.loads(CATEGORIES.read_text(encoding="utf-8"))["categories"]
+def main(
+    *, output_root: Path | None = None, source_root: Path | None = None,
+    catalog_data: dict[str, object] | None = None, base_url: str | None = None,
+) -> dict[str, object]:
+    output_root = Path(output_root) if output_root is not None else ROOT
+    output_root.mkdir(parents=True, exist_ok=True)
+    source_root = Path(source_root) if source_root is not None else None
+    root = output_root
+    base = base_url or BASE
+    catalog_path = source_root / "data/catalog/projects.json" if source_root is not None else CATALOG
+    categories_path = source_root / "data/taxonomy/categories.json" if source_root is not None else CATEGORIES
+    catalog = catalog_data if catalog_data is not None else json.loads(catalog_path.read_text(encoding="utf-8"))
+    categories = json.loads(categories_path.read_text(encoding="utf-8"))["categories"]
     projects = sorted(catalog.get("projects", []), key=lambda p: (p.get("name", "").casefold(), p.get("repository_id", 0)))
     count = len(projects)
     generated = datetime.now(timezone.utc).replace(microsecond=0).isoformat().replace("+00:00", "Z")
@@ -56,18 +66,18 @@ def main() -> None:
         repository_id = int(project["repository_id"])
         project_path = f"projects/{repository_id}/index.html"
         project_page_by_id[repository_id] = f"projects/{repository_id}/"
-        project_paths.append(BASE + project_page_by_id[repository_id])
+        project_paths.append(base + project_page_by_id[repository_id])
         author_id = project.get("author_user_id")
         author_link = (
             f'<p>Developer: <a href="../../developers/{int(author_id)}/">{esc(project.get("author_login") or "GitHub developer")}</a></p>'
             if author_id is not None else ""
         )
         badge_markdown = (
-            f'[![Listed in AIP]({BASE}badges/{repository_id}.svg)]({BASE}{project_page_by_id[repository_id]})'
+            f'[![Listed in AIP]({base}badges/{repository_id}.svg)]({base}{project_page_by_id[repository_id]})'
         )
         project_html = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{esc(project.get("name", "Project"))} — Awesome Indie Projects</title><meta name="description" content="{esc(project.get("description", ""))}">
-<link rel="canonical" href="{BASE}{project_page_by_id[repository_id]}"><link rel="stylesheet" href="../../style.css"></head>
+<link rel="canonical" href="{base}{project_page_by_id[repository_id]}"><link rel="stylesheet" href="../../style.css"></head>
 <body><header><nav><a class="brand" href="../../">AIP</a><a href="../../catalog.html">Catalog</a><a href="../../rules.html">Rules</a></nav></header>
 <main><p class="eyebrow">{esc(project.get("category", "Unclassified"))}</p><h1>{esc(project.get("name", "Unnamed project"))}</h1>
 <p class="lead">{esc(project.get("description", ""))}</p><p><a class="button primary" href="{esc(project.get("url", ""))}">Visit GitHub repository</a></p>
@@ -76,7 +86,7 @@ def main() -> None:
 <p class="small">Optional README badge: <code>{esc(badge_markdown)}</code></p>
 <p class="small">Listed {esc(project.get("added_at", ""))}. Metadata is provided for discovery; source code and assets belong to their authors.</p></main>
 <footer><a href="../../catalog.html">All projects</a><a href="https://github.com/TPECKA180/awesome-indie-projects">AIP source</a></footer></body></html>"""
-        target = ROOT / project_path
+        target = root / project_path
         target.parent.mkdir(parents=True, exist_ok=True)
         target.write_text(project_html, encoding="utf-8", newline="\n")
         badge = (
@@ -86,7 +96,7 @@ def main() -> None:
             '<text x="30" y="18" fill="#eef2ec" font-family="Arial,sans-serif" font-size="11">'
             'LISTED IN AIP</text></svg>\n'
         )
-        badge_path = ROOT / f"badges/{repository_id}.svg"
+        badge_path = root / f"badges/{repository_id}.svg"
         badge_path.parent.mkdir(parents=True, exist_ok=True)
         badge_path.write_text(badge, encoding="utf-8", newline="\n")
 
@@ -99,7 +109,7 @@ def main() -> None:
         first_listed = min(str(p.get("added_at", "")) for p in author_projects)
         login = str(developer.get("login", "unknown"))
         profile_url = str(developer.get("profile_url", ""))
-        developer_paths.append(BASE + f"developers/{author_id}/")
+        developer_paths.append(base + f"developers/{author_id}/")
         public_developers.append({
             "user_id": author_id, "login": login, "profile_url": profile_url,
             "project_count": len(author_projects), "categories": categories_for_author,
@@ -108,7 +118,7 @@ def main() -> None:
                 "repository_id": int(p["repository_id"]), "name": p.get("name", ""),
                 "url": p.get("url", ""), "category": p.get("category", ""),
                 "topics": p.get("topics", []), "added_at": p.get("added_at", ""),
-            "badge_markdown": f'[![Listed in AIP]({BASE}badges/{int(p["repository_id"])}.svg)]({BASE}projects/{int(p["repository_id"])}/)',
+            "badge_markdown": f'[![Listed in AIP]({base}badges/{int(p["repository_id"])}.svg)]({base}projects/{int(p["repository_id"])}/)',
             } for p in author_projects],
         })
         author_rows = "\n".join(
@@ -118,7 +128,7 @@ def main() -> None:
         )
         developer_html = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{esc(login)} — AIP Developers</title><meta name="description" content="{len(author_projects)} published independent software project(s) by {esc(login)}.">
-<link rel="canonical" href="{BASE}developers/{author_id}/"><link rel="stylesheet" href="../../style.css"></head>
+<link rel="canonical" href="{base}developers/{author_id}/"><link rel="stylesheet" href="../../style.css"></head>
 <body><header><nav><a class="brand" href="../../">AIP</a><a href="../../catalog.html">Catalog</a><a href="../../developers.html">Developers</a></nav></header>
 <main><p class="eyebrow">INDEPENDENT DEVELOPER</p><h1>{esc(login)}</h1>
 <p><a class="button" href="{esc(profile_url)}">GitHub profile</a></p>
@@ -128,7 +138,7 @@ def main() -> None:
 <h2>Topics</h2><ul>{''.join(f'<li>{esc(t)}</li>' for t in topics_for_author)}</ul>
 <h2>Projects</h2><ul class="project-list">{author_rows}</ul></main>
 <footer><a href="../../developers.html">All developers</a><a href="../../catalog.html">All projects</a></footer></body></html>"""
-        target = ROOT / f"developers/{author_id}/index.html"
+        target = root / f"developers/{author_id}/index.html"
         target.parent.mkdir(parents=True, exist_ok=True)
         target.write_text(developer_html, encoding="utf-8", newline="\n")
 
@@ -138,12 +148,12 @@ def main() -> None:
     ) or '<li class="empty">No developers have published projects yet.</li>'
     developers_html = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Developers — Awesome Indie Projects</title><meta name="description" content="Independent developers with projects in the AIP catalog.">
-<link rel="canonical" href="{BASE}developers.html"><link rel="stylesheet" href="style.css"></head>
+<link rel="canonical" href="{base}developers.html"><link rel="stylesheet" href="style.css"></head>
 <body><header><nav><a class="brand" href="./">AIP</a><a href="catalog.html">Catalog</a><a href="developers.html">Developers</a></nav></header>
 <main><p class="eyebrow">THE PEOPLE BEHIND THE PROJECTS</p><h1>Developers</h1><ul class="project-list">{developers_rows}</ul></main>
 <footer><a href="./">Home</a><a href="developers.json">Public developer data</a></footer></body></html>"""
-    (ROOT / "developers.html").write_text(developers_html, encoding="utf-8", newline="\n")
-    (ROOT / "developers.json").write_text(json.dumps(public_developers, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    (root / "developers.html").write_text(developers_html, encoding="utf-8", newline="\n")
+    (root / "developers.json").write_text(json.dumps(public_developers, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
     category_paths: list[str] = []
     for category in categories:
@@ -154,14 +164,14 @@ def main() -> None:
             f'<p>{esc(p.get("description", ""))}</p></li>' for p in matching
         ) or '<li class="empty">No projects in this category yet.</li>'
         category_path = f"categories/{category_slug}/index.html"
-        category_paths.append(BASE + f"categories/{category_slug}/")
+        category_paths.append(base + f"categories/{category_slug}/")
         html_page = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{esc(category)} — Awesome Indie Projects</title><meta name="description" content="Independent software projects in {esc(category)}.">
-<link rel="canonical" href="{BASE}categories/{category_slug}/"><link rel="stylesheet" href="../../style.css"></head>
+<link rel="canonical" href="{base}categories/{category_slug}/"><link rel="stylesheet" href="../../style.css"></head>
 <body><header><nav><a class="brand" href="../../">AIP</a><a href="../../catalog.html">Catalog</a><a href="../../rules.html">Rules</a></nav></header>
 <main><p class="eyebrow">CATEGORY</p><h1>{esc(category)}</h1><p>{len(matching)} project(s)</p><ul class="project-list">{entries}</ul></main>
 <footer><a href="../../catalog.html">All projects</a></footer></body></html>"""
-        target = ROOT / category_path
+        target = root / category_path
         target.parent.mkdir(parents=True, exist_ok=True)
         target.write_text(html_page, encoding="utf-8", newline="\n")
 
@@ -175,14 +185,14 @@ def main() -> None:
             f'<p>{esc(p.get("description", ""))}</p></li>' for p in matching
         )
         topic_path = f"topics/{topic_slug}/index.html"
-        topic_paths.append(BASE + f"topics/{topic_slug}/")
+        topic_paths.append(base + f"topics/{topic_slug}/")
         html_page = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{esc(topic)} — Awesome Indie Projects</title><meta name="description" content="Independent software projects tagged {esc(topic)}.">
-<link rel="canonical" href="{BASE}topics/{topic_slug}/"><link rel="stylesheet" href="../../style.css"></head>
+<link rel="canonical" href="{base}topics/{topic_slug}/"><link rel="stylesheet" href="../../style.css"></head>
 <body><header><nav><a class="brand" href="../../">AIP</a><a href="../../catalog.html">Catalog</a><a href="../../rules.html">Rules</a></nav></header>
 <main><p class="eyebrow">TOPIC</p><h1>{esc(topic)}</h1><ul class="project-list">{entries}</ul></main>
 <footer><a href="../../catalog.html">All projects</a></footer></body></html>"""
-        target = ROOT / topic_path
+        target = root / topic_path
         target.parent.mkdir(parents=True, exist_ok=True)
         target.write_text(html_page, encoding="utf-8", newline="\n")
 
@@ -200,7 +210,7 @@ def main() -> None:
         "@context": "https://schema.org",
         "@type": "CollectionPage",
         "name": "Awesome Indie Projects",
-        "url": BASE,
+        "url": base,
         "description": "A global catalog of independent software projects hosted on GitHub.",
         "inLanguage": "en",
         "mainEntity": {
@@ -219,10 +229,10 @@ def main() -> None:
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Awesome Indie Projects — Independent software, discovered fairly</title>
 <meta name="description" content="A free global directory of independent GitHub software projects, reviewed with transparent deterministic rules and no minimum star count.">
-<link rel="canonical" href="{BASE}"><link rel="alternate" hreflang="en" href="{BASE}">
+<link rel="canonical" href="{base}"><link rel="alternate" hreflang="en" href="{base}">
 <link rel="stylesheet" href="style.css"><link rel="alternate" type="application/rss+xml" title="New AIP projects" href="feed.xml">
 <meta property="og:title" content="Awesome Indie Projects"><meta property="og:description" content="Small projects. Big ideas. Equal opportunities.">
-<meta property="og:type" content="website"><meta property="og:url" content="{BASE}"><meta property="og:image" content="{BASE}social-card.svg">
+<meta property="og:type" content="website"><meta property="og:url" content="{base}"><meta property="og:image" content="{base}social-card.svg">
 <script type="application/ld+json">{jsonld_text}</script></head>
 <body><header><nav><a class="brand" href="./">AIP</a><a href="catalog.html">Catalog</a><a href="developers.html">Developers</a><a href="rules.html">Rules</a><a href="https://github.com/TPECKA180/awesome-indie-projects">GitHub</a></nav></header>
 <main><p class="eyebrow">INDEPENDENT SOFTWARE DIRECTORY</p><h1>Small projects.<br><em>Big ideas.</em></h1>
@@ -233,11 +243,11 @@ def main() -> None:
 <section><h2>Explore by category</h2><ul class="categories">{category_list}</ul></section>
 <section><h2>For developers</h2><p>When the catalog is live, each listing will have a permanent page and an optional badge. A backlink, star, or subscription will never be required.</p><p>Created by <a href="https://tpecka180.github.io/TPECKA180/">TPECKA180</a>.</p></section></main>
 <footer><span>Awesome Indie Projects · {generated[:4]}</span><a href="https://github.com/TPECKA180/awesome-indie-projects">Source and updates</a><a href="feed.xml">RSS</a><a href="projects.json">JSON</a></footer></body></html>"""
-    (ROOT / "index.html").write_text(page, encoding="utf-8", newline="\n")
+    (root / "index.html").write_text(page, encoding="utf-8", newline="\n")
 
     catalog_html = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Catalog — Awesome Indie Projects</title><meta name="description" content="Browse independent software projects in the Awesome Indie Projects catalog.">
-<link rel="canonical" href="{BASE}catalog.html"><link rel="stylesheet" href="style.css"></head>
+<link rel="canonical" href="{base}catalog.html"><link rel="stylesheet" href="style.css"></head>
 <body><header><nav><a class="brand" href="./">AIP</a><a href="catalog.html">Catalog</a><a href="rules.html">Rules</a></nav></header>
 <main><p class="eyebrow">THE DIRECTORY</p><h1>Project catalog</h1><p>{count} projects currently listed.</p>
 <form class="filters" id="catalogFilters"><label>Search <input id="search" type="search" placeholder="Project name or description"></label>
@@ -247,11 +257,11 @@ def main() -> None:
 <ul class="project-list" id="projects">{project_rows}</ul><p class="small">Generated from public catalog data on {generated}. Project descriptions and links belong to their respective authors.</p></main>
 <script>document.getElementById('catalogFilters').addEventListener('submit',e=>{{e.preventDefault();const q=document.getElementById('search').value.toLowerCase();const c=document.getElementById('category').value;const t=document.getElementById('topic').value;for(const row of document.querySelectorAll('#projects li[data-search]')){{const tags=row.dataset.topics.split(',');row.hidden=!(row.dataset.search.includes(q)&&(!c||row.dataset.category===c)&&(!t||tags.includes(t)));}}}});</script>
 <footer><a href="./">Home</a><a href="projects.json">Machine-readable JSON</a></footer></body></html>"""
-    (ROOT / "catalog.html").write_text(catalog_html, encoding="utf-8", newline="\n")
+    (root / "catalog.html").write_text(catalog_html, encoding="utf-8", newline="\n")
 
     rules_html = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Rules — Awesome Indie Projects</title><meta name="description" content="Published AIP project submission and moderation rules.">
-<link rel="canonical" href="{BASE}rules.html"><link rel="stylesheet" href="style.css"></head>
+<link rel="canonical" href="{base}rules.html"><link rel="stylesheet" href="style.css"></head>
 <body><header><nav><a class="brand" href="./">AIP</a><a href="catalog.html">Catalog</a><a href="rules.html">Rules</a></nav></header>
 <main><p class="eyebrow">FAIR AND PREDICTABLE</p><h1>Submission rules</h1>
 <p>The desktop app can read and evaluate submissions locally in Dry Run. It does not yet post decisions or catalog entries to GitHub. These are the version 1.0 admission rules.</p>
@@ -266,7 +276,7 @@ def main() -> None:
 <p>Automated decisions are designed to be deterministic and performed locally. Temporary GitHub API failures are retried and do not count as approvals.</p>
 <p><a href="https://github.com/TPECKA180/awesome-indie-projects/blob/main/MODERATION.md">Full moderation policy on GitHub</a></p></main>
 <footer><a href="./">Home</a><a href="https://github.com/TPECKA180/awesome-indie-projects">GitHub</a></footer></body></html>"""
-    (ROOT / "rules.html").write_text(rules_html, encoding="utf-8", newline="\n")
+    (root / "rules.html").write_text(rules_html, encoding="utf-8", newline="\n")
     public_projects = [{
         key: p.get(key) for key in (
             "repository_id", "name", "url", "description", "category", "topics",
@@ -274,37 +284,37 @@ def main() -> None:
         )
     } for p in projects]
     public = {"schema_version": 1, "generated_at": generated, "count": count, "projects": public_projects}
-    (ROOT / "projects.json").write_text(json.dumps(public, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    (ROOT / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {BASE}sitemap.xml\n", encoding="utf-8")
+    (root / "projects.json").write_text(json.dumps(public, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    (root / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {base}sitemap.xml\n", encoding="utf-8")
 
     sitemap = Element("urlset", xmlns="http://www.sitemaps.org/schemas/sitemap/0.9")
-    for url in [BASE, BASE + "catalog.html", BASE + "rules.html", BASE + "developers.html",
+    for url in [base, base + "catalog.html", base + "rules.html", base + "developers.html",
                 *category_paths, *topic_paths, *project_paths, *developer_paths]:
         node = SubElement(sitemap, "url")
         SubElement(node, "loc").text = url
-    (ROOT / "sitemap.xml").write_bytes(b'<?xml version="1.0" encoding="UTF-8"?>\n' + tostring(sitemap, encoding="utf-8"))
+    (root / "sitemap.xml").write_bytes(b'<?xml version="1.0" encoding="UTF-8"?>\n' + tostring(sitemap, encoding="utf-8"))
 
     rss = Element("rss", version="2.0")
     channel = SubElement(rss, "channel")
     SubElement(channel, "title").text = "Awesome Indie Projects — New listings"
-    SubElement(channel, "link").text = BASE
+    SubElement(channel, "link").text = base
     SubElement(channel, "description").text = "New independent software projects listed in AIP."
     for project in projects[:50]:
         item = SubElement(channel, "item")
         SubElement(item, "title").text = project.get("name", "")
         SubElement(item, "link").text = project.get("url", "")
         SubElement(item, "description").text = project.get("description", "")
-    (ROOT / "feed.xml").write_bytes(b'<?xml version="1.0" encoding="UTF-8"?>\n' + tostring(rss, encoding="utf-8"))
-    (ROOT / "llms.txt").write_text(
+    (root / "feed.xml").write_bytes(b'<?xml version="1.0" encoding="UTF-8"?>\n' + tostring(rss, encoding="utf-8"))
+    (root / "llms.txt").write_text(
         "# Awesome Indie Projects\n\n> A free catalog of independent software projects. Created by TPECKA180.\n\n"
-        f"- [Catalog]({BASE}catalog.html): browse current listings.\n"
-        f"- [Rules]({BASE}rules.html): published admission rules.\n"
-        f"- [Machine-readable catalog]({BASE}projects.json): JSON data.\n"
+        f"- [Catalog]({base}catalog.html): browse current listings.\n"
+        f"- [Rules]({base}rules.html): published admission rules.\n"
+        f"- [Machine-readable catalog]({base}projects.json): JSON data.\n"
         "- [Source repository](https://github.com/TPECKA180/awesome-indie-projects).\n",
         encoding="utf-8",
     )
-    (ROOT / ".nojekyll").write_text("", encoding="utf-8")
-    print(f"Built static site: {count} project(s), {len(public_developers)} developer(s), generated at {generated}")
+    (root / ".nojekyll").write_text("", encoding="utf-8")
+    return {"project_count": count, "developer_count": len(public_developers), "generated_at": generated}
 
 
 if __name__ == "__main__":

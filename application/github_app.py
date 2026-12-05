@@ -2,6 +2,9 @@
 from __future__ import annotations
 
 import asyncio
+import base64
+import binascii
+import json
 import re
 import sys
 from dataclasses import dataclass
@@ -303,6 +306,40 @@ class GitHubAppClient:
         entries = response.json()
         return [item for item in entries if "pull_request" not in item], response.headers.get("ETag"), False
 
+    async def read_public_catalog(self, *, branch: str = "main") -> dict[str, Any]:
+        """Read and validate the public catalog from the narrowly scoped AIP repository."""
+        if branch != "main":
+            raise ValueError("Catalog reads are restricted to the main branch")
+        response = await self.request(
+            "GET", f"/repos/{APP_REPOSITORY}/contents/data/catalog/projects.json",
+            params={"ref": branch},
+        )
+        payload = response.json()
+        if payload.get("encoding") != "base64" or not isinstance(payload.get("content"), str):
+            raise ValueError("GitHub returned an unsupported catalog file encoding")
+        try:
+            raw = base64.b64decode(payload["content"], validate=False).decode("utf-8")
+            catalog = json.loads(raw)
+        except (binascii.Error, UnicodeDecodeError, json.JSONDecodeError) as exc:
+            raise ValueError("The public catalog is not valid UTF-8 JSON") from exc
+        if not isinstance(catalog, dict) or catalog.get("schema_version") != 1:
+            raise ValueError("The public catalog has an unsupported schema version")
+        projects = catalog.get("projects")
+        if not isinstance(projects, list):
+            raise ValueError("The public catalog does not contain a projects list")
+        repository_ids: set[int] = set()
+        for project in projects:
+            if not isinstance(project, dict):
+                raise ValueError("The public catalog contains an invalid project entry")
+            try:
+                repository_id = int(project["repository_id"])
+            except (KeyError, TypeError, ValueError) as exc:
+                raise ValueError("The public catalog contains a project without a numeric repository ID") from exc
+            if repository_id <= 0 or repository_id in repository_ids:
+                raise ValueError("The public catalog contains a duplicate or invalid repository ID")
+            repository_ids.add(repository_id)
+        return catalog
+
     @staticmethod
     def _validate_issue_number(issue_number: int) -> int:
         number = int(issue_number)
@@ -379,8 +416,8 @@ class GitHubAppClient:
     def _validate_catalog_files(files: dict[str, str]) -> dict[str, str]:
         allowed_roots = ("data/catalog/", "projects/", "developers/", "categories/", "topics/", "badges/")
         allowed_root_files = {
-            "index.html", "catalog.html", "developers.html", "projects.json",
-            "robots.txt", "sitemap.xml", "feed.xml", "llms.txt",
+            "index.html", "catalog.html", "developers.html", "rules.html", "projects.json",
+            "developers.json", "robots.txt", "sitemap.xml", "feed.xml", "llms.txt", ".nojekyll",
         }
         if not files:
             raise ValueError("Catalog publication must contain at least one file")

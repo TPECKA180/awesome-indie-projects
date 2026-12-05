@@ -1,4 +1,5 @@
 import asyncio
+import base64
 import json
 from hashlib import sha1
 from datetime import datetime, timedelta, timezone
@@ -250,3 +251,34 @@ def test_catalog_files_publish_in_one_fast_forward_commit_and_reconcile_retry():
 def test_catalog_publisher_rejects_paths_outside_the_publication_allowlist():
     with pytest.raises(ValueError, match="allowlist"):
         GitHubAppClient._validate_catalog_files({"../../README.md": "do not overwrite"})
+
+
+def test_read_public_catalog_decodes_and_validates_repository_identity():
+    private = rsa.generate_private_key(public_exponent=65537, key_size=2048)
+    pem = private.private_bytes(
+        serialization.Encoding.PEM, serialization.PrivateFormat.PKCS8, serialization.NoEncryption(),
+    ).decode()
+    catalog = {"schema_version": 1, "projects": [{"repository_id": 99, "name": "AIP fixture"}]}
+    encoded = base64.b64encode(json.dumps(catalog).encode()).decode()
+
+    def handler(request):
+        if request.url.path.endswith("/access_tokens"):
+            return httpx.Response(201, json={
+                "token": "test-token",
+                "expires_at": (datetime.now(timezone.utc) + timedelta(hours=1)).isoformat(),
+                "permissions": {"metadata": "read", "issues": "write", "contents": "write"},
+                "repositories": [{"full_name": APP_REPOSITORY}],
+            })
+        assert request.url.params["ref"] == "main"
+        return httpx.Response(200, json={"encoding": "base64", "content": encoded})
+
+    async def run():
+        http = httpx.AsyncClient(base_url=API_BASE, transport=httpx.MockTransport(handler))
+        client = GitHubAppClient(AppConfig(34, 12), private_key=pem, client=http)
+        try:
+            assert await client.read_public_catalog() == catalog
+        finally:
+            await client.close()
+            await http.aclose()
+
+    asyncio.run(run())

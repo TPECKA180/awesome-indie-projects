@@ -151,3 +151,20 @@ def test_temporary_identity_api_failure_is_retryable(tmp_path):
     result = asyncio.run(processor.evaluate_issue(issue(), now=NOW))
     assert result.status == "retry"
     assert "E015" in result.reason_codes
+
+
+def test_dry_run_checks_published_catalog_from_github_before_accepting(tmp_path):
+    class QueueAppClient(FakeAppClient):
+        async def read_public_catalog(self):
+            return {"schema_version": 1, "projects": [{"repository_id": 42}]}
+
+        async def list_submission_issue_page(self, *, page, etag=None):
+            return ([issue()], None, False)
+
+    store = CatalogStore(tmp_path / "db.sqlite3")
+    processor = SubmissionProcessor(store, QueueAppClient(), FakePublicClient(facts()))
+    result = asyncio.run(processor.dry_run())
+
+    assert len(result) == 1
+    assert result[0][1].status == "rejected"
+    assert "duplicate_catalog_repository" in result[0][1].reason_codes

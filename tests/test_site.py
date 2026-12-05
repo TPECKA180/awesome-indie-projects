@@ -1,6 +1,7 @@
 import importlib.util
 import json
 from pathlib import Path
+from application.publication import build_catalog_publication
 
 
 SITE_BUILDER = Path(__file__).parents[1] / "site" / "build_site.py"
@@ -44,3 +45,26 @@ def test_site_builder_creates_stable_project_and_taxonomy_pages(tmp_path, monkey
     assert "rejected_count" not in public_dev and "next_eligible_at" not in public_dev
     assert "https://tpecka180.github.io/awesome-indie-projects/projects/1234/" in (root / "sitemap.xml").read_text(encoding="utf-8")
     assert json.loads((root / "projects.json").read_text(encoding="utf-8"))["count"] == 1
+
+
+def test_catalog_publication_renders_in_isolated_staging_without_touching_checkout(tmp_path):
+    catalog = {
+        "schema_version": 1,
+        "generated_at": "2026-12-05T00:00:00Z",
+        "projects": [{
+            "repository_id": 98765, "name": "AIP fixture", "url": "https://github.com/alice/aip-fixture",
+            "description": "A small example of a publishable indie project.", "category": "Developer Tools",
+            "topics": ["python"], "status": "active", "added_at": "2026-12-05T00:00:00Z",
+            "author_user_id": 7, "author_login": "alice", "author_profile_url": "https://github.com/alice",
+        }],
+    }
+    before = (SITE_BUILDER.parent.parent / "index.html").read_bytes()
+
+    files = build_catalog_publication(catalog)
+
+    assert files["data/catalog/projects.json"].startswith('{\n  "schema_version": 1')
+    assert "AIP fixture" in files["projects/98765/index.html"]
+    assert "alice" in files["developers/7/index.html"]
+    assert "98765" in files["sitemap.xml"]
+    assert (SITE_BUILDER.parent.parent / "index.html").read_bytes() == before
+    assert all("private" not in path.casefold() for path in files)
