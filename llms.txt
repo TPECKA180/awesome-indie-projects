@@ -4,5 +4,5 @@
 
 - [Catalog](https://tpecka180.github.io/awesome-indie-projects/catalog.html): browse current listings.
 - [Rules](https://tpecka180.github.io/awesome-indie-projects/rules.html): published admission rules.
-- [Machine-readable catalog](https://tpecka180.github.io/awesome-indie-projects/projects.json): JSON data.
+- [Canonical machine-readable catalog](https://github.com/TPECKA180/awesome-indie-projects/tree/main/data/catalog): full JSON, immutable blocks, and direct search indexes.
 - [Source repository](https://github.com/TPECKA180/awesome-indie-projects).
