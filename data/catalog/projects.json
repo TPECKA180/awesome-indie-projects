@@ -1,5 +1,23 @@
 {
   "schema_version": 1,
-  "generated_at": null,
-  "projects": []
+  "generated_at": "2026-12-05T08:10:03Z",
+  "projects": [
+    {
+      "added_at": "2026-12-05T08:10:03Z",
+      "author_login": "TPECKA180",
+      "author_profile_url": "https://github.com/TPECKA180",
+      "author_user_id": 350457386,
+      "category": "Games",
+      "description": "A civilization simulator for building and exploring virtual worlds.",
+      "name": "Living Planet",
+      "repository_id": 1440178814,
+      "status": "active",
+      "topics": [
+        "game-development",
+        "games",
+        "python"
+      ],
+      "url": "https://github.com/TPECKA180/living-planet"
+    }
+  ]
 }
