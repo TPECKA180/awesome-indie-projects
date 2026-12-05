@@ -187,3 +187,13 @@ def test_store_persists_issue_creation_and_edit_without_new_quota(tmp_path):
     assert [row["login"] for row in aliases] == ["alice", "alice-renamed"]
     with __import__("pytest").raises(ValueError):
         store.record_submission(issue_id=501, user_id=7, created_at=BASE+timedelta(seconds=1), repository_id=42, body_sha256="bad")
+
+
+def test_store_closes_sqlite_connections_after_context_exit(tmp_path):
+    from engine.aip.store import CatalogStore
+    path = tmp_path / "catalog.sqlite3"
+    store = CatalogStore(path)
+    with store.connect() as db:
+        db.execute("SELECT 1").fetchone()
+    path.unlink()
+    assert not path.exists()

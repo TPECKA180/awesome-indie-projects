@@ -2,9 +2,10 @@
 from __future__ import annotations
 import json
 import sqlite3
+from contextlib import contextmanager
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
-from typing import Iterable
+from typing import Iterable, Iterator
 from .core import Decision, PriorSubmission
 
 SCHEMA = """
@@ -76,12 +77,17 @@ class CatalogStore:
             if "details_json" not in decision_columns:
                 db.execute("ALTER TABLE decisions ADD COLUMN details_json TEXT NOT NULL DEFAULT '[]'")
 
-    def connect(self) -> sqlite3.Connection:
+    @contextmanager
+    def connect(self) -> Iterator[sqlite3.Connection]:
         db = sqlite3.connect(self.path, timeout=15, isolation_level="DEFERRED")
-        db.row_factory = sqlite3.Row
-        db.execute("PRAGMA foreign_keys = ON")
-        db.execute("PRAGMA busy_timeout=15000")
-        return db
+        try:
+            db.row_factory = sqlite3.Row
+            db.execute("PRAGMA foreign_keys = ON")
+            db.execute("PRAGMA busy_timeout=15000")
+            with db:
+                yield db
+        finally:
+            db.close()
 
     def record_submission(self, *, issue_id: int, user_id: int, created_at: datetime,
                           repository_id: int | None, body_sha256: str) -> bool:

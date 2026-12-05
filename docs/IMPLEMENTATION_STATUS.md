@@ -8,9 +8,9 @@ Last checked: 2026-12-05. This is a progress report, not a 1.0.0 readiness claim
 - GitHub App `AIP Algorithmic Brain` installed with selected-repository access limited to this repository. App/Installation IDs are saved locally; the private key is in Windows Credential Manager.
 - Live App token request succeeded with `issues: write`, `contents: write`, and `metadata: read`. A read-only queue check succeeded and found zero labeled open submission Issues. No GitHub writes were made.
 - Issue Forms, deterministic local rules, rolling 168-hour quota, personal-repository owner-ID checks, organization-pending behavior, duplicate checks, SQLite author/ownership history, and public Developers page generation are present.
-- AIP Control Center launches from the internal Windows EXE, has 15 navigation screens, runs local Dry Runs, can poll every 60 seconds while open, and creates a SQLite backup.
+- AIP Control Center launches from the rebuilt internal Windows EXE, has 15 navigation screens, passed a live connection check and zero-issue Dry Run after the SQLite connection fix, can poll every 60 seconds while open, and creates a SQLite backup.
 - The static site is online and the homepage returned HTTP 200. The public catalog currently has zero projects and zero developer records.
-- The current automated suite has 37 passing tests, including rejected-issue quota persistence, per-user limits across different repositories, and author rename history. The internal EXE hash is recorded in `F:\AIP\BUILD\AIP_Control_Center.sha256`.
+- The current automated suite has 38 passing tests, including rejected-issue quota persistence, per-user limits across different repositories, author rename history, and SQLite connection closure. Synthetic SQLite read benchmarks completed through 100,000 projects; see `docs/BENCHMARK_REPORT.md`. The internal EXE hash is recorded in `F:\AIP\BUILD\AIP_Control_Center.sha256`.
 
 ## Still incomplete
 
@@ -22,7 +22,7 @@ Last checked: 2026-12-05. This is a progress report, not a 1.0.0 readiness claim
 - Backup creation exists; restore validation and complete recovery are unfinished.
 - The desktop polling loop runs only while the UI is open; no Windows startup/service or unattended operation is configured.
 - The supplement's personal ownership, author rename, 167/168-hour boundary, organization-pending, and no-popularity checks are partly covered; organization representative verification, broad transfer/edit race cases, several-project sequences, and full load tests remain outstanding.
-- No performance benchmarks, signed/public release, portable package, release certification, or promotion campaign have been completed.
+- No static-site generation benchmark, signed/public release, portable package, release certification, or promotion campaign have been completed.
 - Several interface panels are informational placeholders rather than fully interactive features. User-facing setup and status documentation now distinguishes the tested Dry Run from the missing write/publish workflow.
 
 ## GitHub App and project membership
