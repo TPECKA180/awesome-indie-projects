@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-05T15:30:16Z",
+  "category": "Security and Privacy",
+  "offset": 0,
+  "count": 4,
+  "projects": [
+    {
+      "repository_id": 1067413390,
+      "name": "opentaint",
+      "url": "https://github.com/seqra/opentaint",
+      "description": "Public GitHub software project in Security and Privacy.",
+      "category": "Security and Privacy",
+      "topics": [
+        "privacy",
+        "security"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:28:48Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java",
+        "source_file": "README.md",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_license": "CC-BY-SA-4.0",
+        "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 1164939146,
+      "name": "releaserun-cli",
+      "url": "https://github.com/Releaserun/releaserun-cli",
+      "description": "Public GitHub software project in Security and Privacy.",
+      "category": "Security and Privacy",
+      "topics": [
+        "cli",
+        "developer-tools",
+        "privacy",
+        "security"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:28:48Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java",
+        "source_file": "README.md",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_license": "CC-BY-SA-4.0",
+        "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 5674787,
+      "name": "sonar-java",
+      "url": "https://github.com/SonarSource/sonar-java",
+      "description": "Public GitHub software project in Security and Privacy.",
+      "category": "Security and Privacy",
+      "topics": [
+        "privacy",
+        "security"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:28:48Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java",
+        "source_file": "README.md",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_license": "CC-BY-SA-4.0",
+        "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 1343957927,
+      "name": "supercov",
+      "url": "https://github.com/supercorp-ai/supercov",
+      "description": "Public GitHub software project in Security and Privacy.",
+      "category": "Security and Privacy",
+      "topics": [
+        "javascript",
+        "privacy",
+        "python",
+        "rust",
+        "security",
+        "typescript"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:28:48Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java",
+        "source_file": "README.md",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_license": "CC-BY-SA-4.0",
+        "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    }
+  ]
+}

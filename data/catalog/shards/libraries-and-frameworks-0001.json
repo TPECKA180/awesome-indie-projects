@@ -1,0 +1,661 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-05T15:30:16Z",
+  "category": "Libraries and Frameworks",
+  "offset": 0,
+  "count": 25,
+  "projects": [
+    {
+      "repository_id": 1193962821,
+      "name": "alivejTUI",
+      "url": "https://github.com/yehorsyrin/alivejTUI",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "category": "Libraries and Frameworks",
+      "topics": [
+        "library",
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:28:48Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java",
+        "source_file": "README.md",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_license": "CC-BY-SA-4.0",
+        "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 88962042,
+      "name": "ArchUnit",
+      "url": "https://github.com/TNG/ArchUnit",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "category": "Libraries and Frameworks",
+      "topics": [
+        "library",
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:28:48Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java",
+        "source_file": "README.md",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_license": "CC-BY-SA-4.0",
+        "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 95247959,
+      "name": "aws-sdk-java-v2",
+      "url": "https://github.com/aws/aws-sdk-java-v2",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "category": "Libraries and Frameworks",
+      "topics": [
+        "library"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:28:48Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java",
+        "source_file": "README.md",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_license": "CC-BY-SA-4.0",
+        "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 27954927,
+      "name": "caffeine",
+      "url": "https://github.com/ben-manes/caffeine",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "category": "Libraries and Frameworks",
+      "topics": [
+        "library",
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:28:48Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java",
+        "source_file": "README.md",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_license": "CC-BY-SA-4.0",
+        "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 580306209,
+      "name": "chocotea",
+      "url": "https://github.com/cleopatra27/chocotea",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "category": "Libraries and Frameworks",
+      "topics": [
+        "api",
+        "backend",
+        "library",
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:28:48Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java",
+        "source_file": "README.md",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_license": "CC-BY-SA-4.0",
+        "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 26181278,
+      "name": "google-cloud-java",
+      "url": "https://github.com/googleapis/google-cloud-java",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "category": "Libraries and Frameworks",
+      "topics": [
+        "library",
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:28:48Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java",
+        "source_file": "README.md",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_license": "CC-BY-SA-4.0",
+        "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 4950187,
+      "name": "jacoco",
+      "url": "https://github.com/jacoco/jacoco",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "category": "Libraries and Frameworks",
+      "topics": [
+        "library",
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:28:48Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java",
+        "source_file": "README.md",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_license": "CC-BY-SA-4.0",
+        "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 298328,
+      "name": "jansi",
+      "url": "https://github.com/fusesource/jansi",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "category": "Libraries and Frameworks",
+      "topics": [
+        "library",
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:28:48Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java",
+        "source_file": "README.md",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_license": "CC-BY-SA-4.0",
+        "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 90675730,
+      "name": "java",
+      "url": "https://github.com/kubernetes-client/java",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "category": "Libraries and Frameworks",
+      "topics": [
+        "library",
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:28:48Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java",
+        "source_file": "README.md",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_license": "CC-BY-SA-4.0",
+        "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 188592933,
+      "name": "java-operator-sdk",
+      "url": "https://github.com/operator-framework/java-operator-sdk",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "category": "Libraries and Frameworks",
+      "topics": [
+        "library"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:28:48Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java",
+        "source_file": "README.md",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_license": "CC-BY-SA-4.0",
+        "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 919609219,
+      "name": "java-sdk",
+      "url": "https://github.com/modelcontextprotocol/java-sdk",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "category": "Libraries and Frameworks",
+      "topics": [
+        "library"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:28:48Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java",
+        "source_file": "README.md",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_license": "CC-BY-SA-4.0",
+        "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 771886,
+      "name": "jcommander",
+      "url": "https://github.com/cbeust/jcommander",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "category": "Libraries and Frameworks",
+      "topics": [
+        "library",
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:28:48Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java",
+        "source_file": "README.md",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_license": "CC-BY-SA-4.0",
+        "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 47880207,
+      "name": "JDA",
+      "url": "https://github.com/discord-jda/JDA",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "category": "Libraries and Frameworks",
+      "topics": [
+        "api",
+        "backend"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:28:48Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java",
+        "source_file": "README.md",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_license": "CC-BY-SA-4.0",
+        "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 88024517,
+      "name": "jetcache",
+      "url": "https://github.com/alibaba/jetcache",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "category": "Libraries and Frameworks",
+      "topics": [
+        "library",
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:28:48Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java",
+        "source_file": "README.md",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_license": "CC-BY-SA-4.0",
+        "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 237967443,
+      "name": "jmolecules",
+      "url": "https://github.com/xmolecules/jmolecules",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "category": "Libraries and Frameworks",
+      "topics": [
+        "library"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:28:48Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java",
+        "source_file": "README.md",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_license": "CC-BY-SA-4.0",
+        "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 38230607,
+      "name": "lanterna",
+      "url": "https://github.com/mabe02/lanterna",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "category": "Libraries and Frameworks",
+      "topics": [
+        "library",
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:28:48Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java",
+        "source_file": "README.md",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_license": "CC-BY-SA-4.0",
+        "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 34966186,
+      "name": "minio-java",
+      "url": "https://github.com/minio/minio-java",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "category": "Libraries and Frameworks",
+      "topics": [
+        "library"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:28:48Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java",
+        "source_file": "README.md",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_license": "CC-BY-SA-4.0",
+        "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 1142043714,
+      "name": "nyagram",
+      "url": "https://github.com/Kaleert/nyagram",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "category": "Libraries and Frameworks",
+      "topics": [
+        "api",
+        "backend",
+        "library",
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:28:48Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java",
+        "source_file": "README.md",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_license": "CC-BY-SA-4.0",
+        "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 300295554,
+      "name": "RefactorFirst",
+      "url": "https://github.com/refactorfirst/RefactorFirst",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "category": "Libraries and Frameworks",
+      "topics": [
+        "library"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:28:48Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java",
+        "source_file": "README.md",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_license": "CC-BY-SA-4.0",
+        "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 102847567,
+      "name": "remap",
+      "url": "https://github.com/remondis-it/remap",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "category": "Libraries and Frameworks",
+      "topics": [
+        "library",
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:28:48Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java",
+        "source_file": "README.md",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_license": "CC-BY-SA-4.0",
+        "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 26486958,
+      "name": "revapi",
+      "url": "https://github.com/revapi/revapi",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "category": "Libraries and Frameworks",
+      "topics": [
+        "api",
+        "backend"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:28:48Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java",
+        "source_file": "README.md",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_license": "CC-BY-SA-4.0",
+        "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 648949016,
+      "name": "roseau",
+      "url": "https://github.com/alien-tools/roseau",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "category": "Libraries and Frameworks",
+      "topics": [
+        "api",
+        "backend"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:28:48Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java",
+        "source_file": "README.md",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_license": "CC-BY-SA-4.0",
+        "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 14176513,
+      "name": "spoon",
+      "url": "https://github.com/INRIA/spoon",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "category": "Libraries and Frameworks",
+      "topics": [
+        "api",
+        "backend",
+        "library",
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:28:48Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java",
+        "source_file": "README.md",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_license": "CC-BY-SA-4.0",
+        "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 808551634,
+      "name": "taikai",
+      "url": "https://github.com/enofex/taikai",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "category": "Libraries and Frameworks",
+      "topics": [
+        "library",
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:28:48Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java",
+        "source_file": "README.md",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_license": "CC-BY-SA-4.0",
+        "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 49610798,
+      "name": "TelegramBots",
+      "url": "https://github.com/rubenlagus/TelegramBots",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "category": "Libraries and Frameworks",
+      "topics": [
+        "api",
+        "backend",
+        "library",
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:28:48Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java",
+        "source_file": "README.md",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_license": "CC-BY-SA-4.0",
+        "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    }
+  ]
+}

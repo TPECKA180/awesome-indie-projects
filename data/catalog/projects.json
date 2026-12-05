@@ -1,5 +1,2876 @@
 {
   "schema_version": 1,
-  "generated_at": null,
-  "projects": []
+  "generated_at": "2026-12-05T15:30:16Z",
+  "projects": [
+    {
+      "repository_id": 13191344,
+      "name": "japicmp",
+      "url": "https://github.com/siom79/japicmp",
+      "description": "Public GitHub software project in Other Software.",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:28:48Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 3755956,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java",
+        "source_file": "README.md",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_license": "CC-BY-SA-4.0",
+        "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 26486958,
+      "name": "revapi",
+      "url": "https://github.com/revapi/revapi",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "category": "Libraries and Frameworks",
+      "topics": [
+        "api",
+        "backend"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:28:48Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 9676532,
+      "owner_type": "Organization",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java",
+        "source_file": "README.md",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_license": "CC-BY-SA-4.0",
+        "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 648949016,
+      "name": "roseau",
+      "url": "https://github.com/alien-tools/roseau",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "category": "Libraries and Frameworks",
+      "topics": [
+        "api",
+        "backend"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:28:48Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 90425711,
+      "owner_type": "Organization",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java",
+        "source_file": "README.md",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_license": "CC-BY-SA-4.0",
+        "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 88962042,
+      "name": "ArchUnit",
+      "url": "https://github.com/TNG/ArchUnit",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "category": "Libraries and Frameworks",
+      "topics": [
+        "library",
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:28:48Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 432256,
+      "owner_type": "Organization",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java",
+        "source_file": "README.md",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_license": "CC-BY-SA-4.0",
+        "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 237967443,
+      "name": "jmolecules",
+      "url": "https://github.com/xmolecules/jmolecules",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "category": "Libraries and Frameworks",
+      "topics": [
+        "library"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:28:48Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 73118507,
+      "owner_type": "Organization",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java",
+        "source_file": "README.md",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_license": "CC-BY-SA-4.0",
+        "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 8880675,
+      "name": "jqassistant",
+      "url": "https://github.com/jQAssistant/jqassistant",
+      "description": "Public GitHub software project in Other Software.",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:28:48Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 16625378,
+      "owner_type": "Organization",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java",
+        "source_file": "README.md",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_license": "CC-BY-SA-4.0",
+        "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 808551634,
+      "name": "taikai",
+      "url": "https://github.com/enofex/taikai",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "category": "Libraries and Frameworks",
+      "topics": [
+        "library",
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:28:48Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 115805582,
+      "owner_type": "Organization",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java",
+        "source_file": "README.md",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_license": "CC-BY-SA-4.0",
+        "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 1276201770,
+      "name": "wiredoctor",
+      "url": "https://github.com/ddsha441981/wiredoctor",
+      "description": "Public GitHub software project in Other Software.",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:28:48Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 44318598,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java",
+        "source_file": "README.md",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_license": "CC-BY-SA-4.0",
+        "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 976661020,
+      "name": "a2a-java",
+      "url": "https://github.com/a2aproject/a2a-java",
+      "description": "Public GitHub software project in Artificial Intelligence.",
+      "category": "Artificial Intelligence",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:28:48Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 217270365,
+      "owner_type": "Organization",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java",
+        "source_file": "README.md",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_license": "CC-BY-SA-4.0",
+        "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 1062297179,
+      "name": "agentscope-java",
+      "url": "https://github.com/agentscope-ai/agentscope-java",
+      "description": "Public GitHub software project in Artificial Intelligence.",
+      "category": "Artificial Intelligence",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:28:48Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 211762292,
+      "owner_type": "Organization",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java",
+        "source_file": "README.md",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_license": "CC-BY-SA-4.0",
+        "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 1088150246,
+      "name": "anahata-asi",
+      "url": "https://github.com/anahata-os/anahata-asi",
+      "description": "Public GitHub software project in Desktop Applications.",
+      "category": "Desktop Applications",
+      "topics": [
+        "cross-platform",
+        "desktop"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:28:48Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 78007186,
+      "owner_type": "Organization",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java",
+        "source_file": "README.md",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_license": "CC-BY-SA-4.0",
+        "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 1330746459,
+      "name": "ara",
+      "url": "https://github.com/xmor/ara",
+      "description": "Public GitHub software project in Artificial Intelligence.",
+      "category": "Artificial Intelligence",
+      "topics": [
+        "library",
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:28:48Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 8740989,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java",
+        "source_file": "README.md",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_license": "CC-BY-SA-4.0",
+        "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 1115936312,
+      "name": "dokimos",
+      "url": "https://github.com/dokimos-dev/dokimos",
+      "description": "Public GitHub software project in Artificial Intelligence.",
+      "category": "Artificial Intelligence",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:28:48Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 251028074,
+      "owner_type": "Organization",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java",
+        "source_file": "README.md",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_license": "CC-BY-SA-4.0",
+        "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 899744537,
+      "name": "java-genai",
+      "url": "https://github.com/googleapis/java-genai",
+      "description": "Public GitHub software project in Artificial Intelligence.",
+      "category": "Artificial Intelligence",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:28:48Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 16785467,
+      "owner_type": "Organization",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java",
+        "source_file": "README.md",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_license": "CC-BY-SA-4.0",
+        "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 1175352818,
+      "name": "jamjet",
+      "url": "https://github.com/jamjet-labs/jamjet",
+      "description": "Public GitHub software project in Artificial Intelligence.",
+      "category": "Artificial Intelligence",
+      "topics": [
+        "python",
+        "rust"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:28:48Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 266320741,
+      "owner_type": "Organization",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java",
+        "source_file": "README.md",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_license": "CC-BY-SA-4.0",
+        "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 656264456,
+      "name": "langchain4j",
+      "url": "https://github.com/langchain4j/langchain4j",
+      "description": "Public GitHub software project in Artificial Intelligence.",
+      "category": "Artificial Intelligence",
+      "topics": [
+        "api",
+        "backend",
+        "library",
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:28:48Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 132277850,
+      "owner_type": "Organization",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java",
+        "source_file": "README.md",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_license": "CC-BY-SA-4.0",
+        "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 1191384809,
+      "name": "liter-llm",
+      "url": "https://github.com/xberg-io/liter-llm",
+      "description": "Public GitHub software project in Artificial Intelligence.",
+      "category": "Artificial Intelligence",
+      "topics": [
+        "api",
+        "backend",
+        "python",
+        "rust",
+        "typescript"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:28:48Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 241328462,
+      "owner_type": "Organization",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java",
+        "source_file": "README.md",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_license": "CC-BY-SA-4.0",
+        "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 919609219,
+      "name": "java-sdk",
+      "url": "https://github.com/modelcontextprotocol/java-sdk",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "category": "Libraries and Frameworks",
+      "topics": [
+        "library"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:28:48Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 182288589,
+      "owner_type": "Organization",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java",
+        "source_file": "README.md",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_license": "CC-BY-SA-4.0",
+        "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 12231724,
+      "name": "protege",
+      "url": "https://github.com/protegeproject/protege",
+      "description": "Public GitHub software project in Desktop Applications.",
+      "category": "Desktop Applications",
+      "topics": [
+        "cross-platform",
+        "desktop"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:28:48Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 1696943,
+      "owner_type": "Organization",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java",
+        "source_file": "README.md",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_license": "CC-BY-SA-4.0",
+        "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 1091357873,
+      "name": "regulus",
+      "url": "https://github.com/neul-labs/regulus",
+      "description": "Public GitHub software project in Other Software.",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:28:48Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 182541516,
+      "owner_type": "Organization",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java",
+        "source_file": "README.md",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_license": "CC-BY-SA-4.0",
+        "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 671751674,
+      "name": "simple-openai",
+      "url": "https://github.com/sashirestela/simple-openai",
+      "description": "Public GitHub software project in Artificial Intelligence.",
+      "category": "Artificial Intelligence",
+      "topics": [
+        "api",
+        "backend",
+        "library",
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:28:48Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 14045506,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java",
+        "source_file": "README.md",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_license": "CC-BY-SA-4.0",
+        "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 659402878,
+      "name": "spring-ai",
+      "url": "https://github.com/spring-projects/spring-ai",
+      "description": "Public GitHub software project in Artificial Intelligence.",
+      "category": "Artificial Intelligence",
+      "topics": [
+        "library",
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:28:48Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 317776,
+      "owner_type": "Organization",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java",
+        "source_file": "README.md",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_license": "CC-BY-SA-4.0",
+        "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 854337508,
+      "name": "spring-ai-alibaba",
+      "url": "https://github.com/alibaba/spring-ai-alibaba",
+      "description": "Public GitHub software project in Productivity.",
+      "category": "Productivity",
+      "topics": [
+        "library",
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:28:48Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 1961952,
+      "owner_type": "Organization",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java",
+        "source_file": "README.md",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_license": "CC-BY-SA-4.0",
+        "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 1245479240,
+      "name": "immuto",
+      "url": "https://github.com/karunarathnad/immuto",
+      "description": "Public GitHub software project in Other Software.",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:28:48Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 4351821,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java",
+        "source_file": "README.md",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_license": "CC-BY-SA-4.0",
+        "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 4470435,
+      "name": "mapstruct",
+      "url": "https://github.com/mapstruct/mapstruct",
+      "description": "Public GitHub software project in Other Software.",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:28:48Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 4086779,
+      "owner_type": "Organization",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java",
+        "source_file": "README.md",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_license": "CC-BY-SA-4.0",
+        "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 1020601,
+      "name": "modelmapper",
+      "url": "https://github.com/modelmapper/modelmapper",
+      "description": "Public GitHub software project in Other Software.",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:28:48Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 946184,
+      "owner_type": "Organization",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java",
+        "source_file": "README.md",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_license": "CC-BY-SA-4.0",
+        "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 102847567,
+      "name": "remap",
+      "url": "https://github.com/remondis-it/remap",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "category": "Libraries and Frameworks",
+      "topics": [
+        "library",
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:28:48Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 31540437,
+      "owner_type": "Organization",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java",
+        "source_file": "README.md",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_license": "CC-BY-SA-4.0",
+        "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 60470713,
+      "name": "jbot",
+      "url": "https://github.com/rampatra/jbot",
+      "description": "Public GitHub software project in Other Software.",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:28:48Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 2862724,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java",
+        "source_file": "README.md",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_license": "CC-BY-SA-4.0",
+        "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 47880207,
+      "name": "JDA",
+      "url": "https://github.com/discord-jda/JDA",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "category": "Libraries and Frameworks",
+      "topics": [
+        "api",
+        "backend"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:28:48Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 103134607,
+      "owner_type": "Organization",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java",
+        "source_file": "README.md",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_license": "CC-BY-SA-4.0",
+        "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 1142043714,
+      "name": "nyagram",
+      "url": "https://github.com/Kaleert/nyagram",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "category": "Libraries and Frameworks",
+      "topics": [
+        "api",
+        "backend",
+        "library",
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:28:48Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 142114945,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java",
+        "source_file": "README.md",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_license": "CC-BY-SA-4.0",
+        "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 49610798,
+      "name": "TelegramBots",
+      "url": "https://github.com/rubenlagus/TelegramBots",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "category": "Libraries and Frameworks",
+      "topics": [
+        "api",
+        "backend",
+        "library",
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:28:48Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 2874352,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java",
+        "source_file": "README.md",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_license": "CC-BY-SA-4.0",
+        "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 206483,
+      "name": "maven",
+      "url": "https://github.com/apache/maven",
+      "description": "Public GitHub software project in Other Software.",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:28:48Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 47359,
+      "owner_type": "Organization",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java",
+        "source_file": "README.md",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_license": "CC-BY-SA-4.0",
+        "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 20773773,
+      "name": "bazel",
+      "url": "https://github.com/bazelbuild/bazel",
+      "description": "Public GitHub software project in Other Software.",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:28:48Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 11684617,
+      "owner_type": "Organization",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java",
+        "source_file": "README.md",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_license": "CC-BY-SA-4.0",
+        "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 450625045,
+      "name": "buck2",
+      "url": "https://github.com/meta/buck2",
+      "description": "Public GitHub software project in Other Software.",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:28:48Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 69631,
+      "owner_type": "Organization",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java",
+        "source_file": "README.md",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_license": "CC-BY-SA-4.0",
+        "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 217134508,
+      "name": "dependency-analysis-gradle-plugin",
+      "url": "https://github.com/autonomousapps/dependency-analysis-gradle-plugin",
+      "description": "Public GitHub software project in Mobile Applications.",
+      "category": "Mobile Applications",
+      "topics": [
+        "android",
+        "mobile"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:28:48Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 5402301,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java",
+        "source_file": "README.md",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_license": "CC-BY-SA-4.0",
+        "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 18128548,
+      "name": "docker-maven-plugin",
+      "url": "https://github.com/fabric8io/docker-maven-plugin",
+      "description": "Public GitHub software project in Other Software.",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:28:48Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 6074349,
+      "owner_type": "Organization",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java",
+        "source_file": "README.md",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_license": "CC-BY-SA-4.0",
+        "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 216815773,
+      "name": "jkube",
+      "url": "https://github.com/eclipse-jkube/jkube",
+      "description": "Public GitHub software project in Other Software.",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:28:48Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 55484366,
+      "owner_type": "Organization",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java",
+        "source_file": "README.md",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_license": "CC-BY-SA-4.0",
+        "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 12488647,
+      "name": "frontend-maven-plugin",
+      "url": "https://github.com/eirslett/frontend-maven-plugin",
+      "description": "Public GitHub software project in Web Applications.",
+      "category": "Web Applications",
+      "topics": [
+        "web"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:28:48Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 1872593,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java",
+        "source_file": "README.md",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_license": "CC-BY-SA-4.0",
+        "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 1361792,
+      "name": "git-commit-id-maven-plugin",
+      "url": "https://github.com/git-commit-id/git-commit-id-maven-plugin",
+      "description": "Public GitHub software project in Developer Tools.",
+      "category": "Developer Tools",
+      "topics": [
+        "developer-tools"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:28:48Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 43124426,
+      "owner_type": "Organization",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java",
+        "source_file": "README.md",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_license": "CC-BY-SA-4.0",
+        "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 302322,
+      "name": "gradle",
+      "url": "https://github.com/gradle/gradle",
+      "description": "Public GitHub software project in Other Software.",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:28:48Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 124156,
+      "owner_type": "Organization",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java",
+        "source_file": "README.md",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_license": "CC-BY-SA-4.0",
+        "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 1272946587,
+      "name": "jar-cart",
+      "url": "https://github.com/Sudhanshu-Ambastha/jar-cart",
+      "description": "Public GitHub software project in Developer Tools.",
+      "category": "Developer Tools",
+      "topics": [
+        "cli",
+        "developer-tools"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:28:48Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 135802131,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java",
+        "source_file": "README.md",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_license": "CC-BY-SA-4.0",
+        "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 441722764,
+      "name": "Javadoc-publisher.yml",
+      "url": "https://github.com/MathieuSoysal/Javadoc-publisher.yml",
+      "description": "Public GitHub software project in Other Software.",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:28:48Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 43273304,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java",
+        "source_file": "README.md",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_license": "CC-BY-SA-4.0",
+        "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 118497841,
+      "name": "jib",
+      "url": "https://github.com/GoogleContainerTools/jib",
+      "description": "Public GitHub software project in Other Software.",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:28:48Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 38444003,
+      "owner_type": "Organization",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java",
+        "source_file": "README.md",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_license": "CC-BY-SA-4.0",
+        "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 435136692,
+      "name": "maven-wrapper",
+      "url": "https://github.com/apache/maven-wrapper",
+      "description": "Public GitHub software project in Other Software.",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:28:48Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 47359,
+      "owner_type": "Organization",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java",
+        "source_file": "README.md",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_license": "CC-BY-SA-4.0",
+        "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 5003951,
+      "name": "polyglot-maven",
+      "url": "https://github.com/takari/polyglot-maven",
+      "description": "Public GitHub software project in Other Software.",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:28:48Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 5817845,
+      "owner_type": "Organization",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java",
+        "source_file": "README.md",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_license": "CC-BY-SA-4.0",
+        "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 1164939146,
+      "name": "releaserun-cli",
+      "url": "https://github.com/Releaserun/releaserun-cli",
+      "description": "Public GitHub software project in Security and Privacy.",
+      "category": "Security and Privacy",
+      "topics": [
+        "cli",
+        "developer-tools",
+        "privacy",
+        "security"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:28:48Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 263427953,
+      "owner_type": "Organization",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java",
+        "source_file": "README.md",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_license": "CC-BY-SA-4.0",
+        "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 7243421,
+      "name": "shadow",
+      "url": "https://github.com/GradleUp/shadow",
+      "description": "Public GitHub software project in Other Software.",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:28:48Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 63149399,
+      "owner_type": "Organization",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java",
+        "source_file": "README.md",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_license": "CC-BY-SA-4.0",
+        "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 14696091,
+      "name": "byte-buddy",
+      "url": "https://github.com/raphw/byte-buddy",
+      "description": "Public GitHub software project in Other Software.",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:28:48Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 4489328,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java",
+        "source_file": "README.md",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_license": "CC-BY-SA-4.0",
+        "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 25201361,
+      "name": "bytecode-viewer",
+      "url": "https://github.com/Konloch/bytecode-viewer",
+      "description": "Public GitHub software project in Mobile Applications.",
+      "category": "Mobile Applications",
+      "topics": [
+        "android",
+        "mobile"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:28:48Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 1207403,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java",
+        "source_file": "README.md",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_license": "CC-BY-SA-4.0",
+        "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 2117769,
+      "name": "byteman",
+      "url": "https://github.com/bytemanproject/byteman",
+      "description": "Public GitHub software project in Other Software.",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:28:48Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 966402,
+      "owner_type": "Organization",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java",
+        "source_file": "README.md",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_license": "CC-BY-SA-4.0",
+        "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 10262364,
+      "name": "javassist",
+      "url": "https://github.com/jboss-javassist/javassist",
+      "description": "Public GitHub software project in Other Software.",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:28:48Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 4510638,
+      "owner_type": "Organization",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java",
+        "source_file": "README.md",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_license": "CC-BY-SA-4.0",
+        "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 278917129,
+      "name": "Maker",
+      "url": "https://github.com/cojen/Maker",
+      "description": "Public GitHub software project in Other Software.",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:28:48Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 2992266,
+      "owner_type": "Organization",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java",
+        "source_file": "README.md",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_license": "CC-BY-SA-4.0",
+        "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 98499283,
+      "name": "Recaf",
+      "url": "https://github.com/Col-E/Recaf",
+      "description": "Public GitHub software project in Developer Tools.",
+      "category": "Developer Tools",
+      "topics": [
+        "developer-tools"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:28:48Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 21371686,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java",
+        "source_file": "README.md",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_license": "CC-BY-SA-4.0",
+        "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 15289581,
+      "name": "cache2k",
+      "url": "https://github.com/cache2k/cache2k",
+      "description": "Public GitHub software project in Mobile Applications.",
+      "category": "Mobile Applications",
+      "topics": [
+        "android",
+        "mobile"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:28:48Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 16631321,
+      "owner_type": "Organization",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java",
+        "source_file": "README.md",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_license": "CC-BY-SA-4.0",
+        "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 27954927,
+      "name": "caffeine",
+      "url": "https://github.com/ben-manes/caffeine",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "category": "Libraries and Frameworks",
+      "topics": [
+        "library",
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:28:48Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 378614,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java",
+        "source_file": "README.md",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_license": "CC-BY-SA-4.0",
+        "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 17224514,
+      "name": "ehcache3",
+      "url": "https://github.com/ehcache/ehcache3",
+      "description": "Public GitHub software project in Other Software.",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:28:48Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 5504982,
+      "owner_type": "Organization",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java",
+        "source_file": "README.md",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_license": "CC-BY-SA-4.0",
+        "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 1050944,
+      "name": "infinispan",
+      "url": "https://github.com/infinispan/infinispan",
+      "description": "Public GitHub software project in Data and Databases.",
+      "category": "Data and Databases",
+      "topics": [
+        "database"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:28:48Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 458093,
+      "owner_type": "Organization",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java",
+        "source_file": "README.md",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_license": "CC-BY-SA-4.0",
+        "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 88024517,
+      "name": "jetcache",
+      "url": "https://github.com/alibaba/jetcache",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "category": "Libraries and Frameworks",
+      "topics": [
+        "library",
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:28:48Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 1961952,
+      "owner_type": "Organization",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java",
+        "source_file": "README.md",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_license": "CC-BY-SA-4.0",
+        "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 14363451,
+      "name": "airline",
+      "url": "https://github.com/rvesse/airline",
+      "description": "Public GitHub software project in Developer Tools.",
+      "category": "Developer Tools",
+      "topics": [
+        "cli",
+        "developer-tools",
+        "library",
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:28:48Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 2104864,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java",
+        "source_file": "README.md",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_license": "CC-BY-SA-4.0",
+        "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 88063304,
+      "name": "jbock",
+      "url": "https://github.com/jbock-java/jbock",
+      "description": "Public GitHub software project in Other Software.",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:28:48Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 84903149,
+      "owner_type": "Organization",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java",
+        "source_file": "README.md",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_license": "CC-BY-SA-4.0",
+        "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 771886,
+      "name": "jcommander",
+      "url": "https://github.com/cbeust/jcommander",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "category": "Libraries and Frameworks",
+      "topics": [
+        "library",
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:28:48Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 92322,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java",
+        "source_file": "README.md",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_license": "CC-BY-SA-4.0",
+        "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 60111626,
+      "name": "jline3",
+      "url": "https://github.com/jline/jline3",
+      "description": "Public GitHub software project in Developer Tools.",
+      "category": "Developer Tools",
+      "topics": [
+        "cli",
+        "developer-tools",
+        "library",
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:28:48Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 711075,
+      "owner_type": "Organization",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java",
+        "source_file": "README.md",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_license": "CC-BY-SA-4.0",
+        "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 80640282,
+      "name": "picocli",
+      "url": "https://github.com/remkop/picocli",
+      "description": "Public GitHub software project in Developer Tools.",
+      "category": "Developer Tools",
+      "topics": [
+        "cli",
+        "developer-tools",
+        "library",
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:28:48Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 5917763,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java",
+        "source_file": "README.md",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_license": "CC-BY-SA-4.0",
+        "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 1193962821,
+      "name": "alivejTUI",
+      "url": "https://github.com/yehorsyrin/alivejTUI",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "category": "Libraries and Frameworks",
+      "topics": [
+        "library",
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:28:48Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 23188336,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java",
+        "source_file": "README.md",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_license": "CC-BY-SA-4.0",
+        "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 298328,
+      "name": "jansi",
+      "url": "https://github.com/fusesource/jansi",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "category": "Libraries and Frameworks",
+      "topics": [
+        "library",
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:28:48Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 309484,
+      "owner_type": "Organization",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java",
+        "source_file": "README.md",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_license": "CC-BY-SA-4.0",
+        "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 38230607,
+      "name": "lanterna",
+      "url": "https://github.com/mabe02/lanterna",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "category": "Libraries and Frameworks",
+      "topics": [
+        "library",
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:28:48Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 10136489,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java",
+        "source_file": "README.md",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_license": "CC-BY-SA-4.0",
+        "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 95247959,
+      "name": "aws-sdk-java-v2",
+      "url": "https://github.com/aws/aws-sdk-java-v2",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "category": "Libraries and Frameworks",
+      "topics": [
+        "library"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:28:48Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 2232217,
+      "owner_type": "Organization",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java",
+        "source_file": "README.md",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_license": "CC-BY-SA-4.0",
+        "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 26181278,
+      "name": "google-cloud-java",
+      "url": "https://github.com/googleapis/google-cloud-java",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "category": "Libraries and Frameworks",
+      "topics": [
+        "library",
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:28:48Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 16785467,
+      "owner_type": "Organization",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java",
+        "source_file": "README.md",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_license": "CC-BY-SA-4.0",
+        "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 188592933,
+      "name": "java-operator-sdk",
+      "url": "https://github.com/operator-framework/java-operator-sdk",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "category": "Libraries and Frameworks",
+      "topics": [
+        "library"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:28:48Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 38202270,
+      "owner_type": "Organization",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java",
+        "source_file": "README.md",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_license": "CC-BY-SA-4.0",
+        "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 90675730,
+      "name": "java",
+      "url": "https://github.com/kubernetes-client/java",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "category": "Libraries and Frameworks",
+      "topics": [
+        "library",
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:28:48Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 26615988,
+      "owner_type": "Organization",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java",
+        "source_file": "README.md",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_license": "CC-BY-SA-4.0",
+        "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 38829639,
+      "name": "kubernetes-client",
+      "url": "https://github.com/fabric8io/kubernetes-client",
+      "description": "Public GitHub software project in Other Software.",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:28:48Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 6074349,
+      "owner_type": "Organization",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java",
+        "source_file": "README.md",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_license": "CC-BY-SA-4.0",
+        "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 34966186,
+      "name": "minio-java",
+      "url": "https://github.com/minio/minio-java",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "category": "Libraries and Frameworks",
+      "topics": [
+        "library"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:28:48Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 695951,
+      "owner_type": "Organization",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java",
+        "source_file": "README.md",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_license": "CC-BY-SA-4.0",
+        "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 12499251,
+      "name": "checkstyle",
+      "url": "https://github.com/checkstyle/checkstyle",
+      "description": "Public GitHub software project in Other Software.",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:28:48Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 5179750,
+      "owner_type": "Organization",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java",
+        "source_file": "README.md",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_license": "CC-BY-SA-4.0",
+        "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 23206290,
+      "name": "error-prone",
+      "url": "https://github.com/google/error-prone",
+      "description": "Public GitHub software project in Other Software.",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:28:48Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 1342004,
+      "owner_type": "Organization",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java",
+        "source_file": "README.md",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_license": "CC-BY-SA-4.0",
+        "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 131403312,
+      "name": "error-prone-support",
+      "url": "https://github.com/PicnicSupermarket/error-prone-support",
+      "description": "Public GitHub software project in Other Software.",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:28:48Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 8298269,
+      "owner_type": "Organization",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java",
+        "source_file": "README.md",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_license": "CC-BY-SA-4.0",
+        "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 29857799,
+      "name": "infer",
+      "url": "https://github.com/meta/infer",
+      "description": "Public GitHub software project in Other Software.",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:28:48Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 69631,
+      "owner_type": "Organization",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java",
+        "source_file": "README.md",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_license": "CC-BY-SA-4.0",
+        "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 149152428,
+      "name": "jspecify",
+      "url": "https://github.com/jspecify/jspecify",
+      "description": "Public GitHub software project in Mobile Applications.",
+      "category": "Mobile Applications",
+      "topics": [
+        "android",
+        "mobile"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:28:48Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 62613375,
+      "owner_type": "Organization",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java",
+        "source_file": "README.md",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_license": "CC-BY-SA-4.0",
+        "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 24167016,
+      "name": "modernizer-maven-plugin",
+      "url": "https://github.com/gaul/modernizer-maven-plugin",
+      "description": "Public GitHub software project in Other Software.",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:28:48Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 848247,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java",
+        "source_file": "README.md",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_license": "CC-BY-SA-4.0",
+        "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 6892737,
+      "name": "MutabilityDetector",
+      "url": "https://github.com/MutabilityDetector/MutabilityDetector",
+      "description": "Public GitHub software project in Other Software.",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:28:48Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 2974052,
+      "owner_type": "Organization",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java",
+        "source_file": "README.md",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_license": "CC-BY-SA-4.0",
+        "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 102137661,
+      "name": "nullaway",
+      "url": "https://github.com/apache/nullaway",
+      "description": "Public GitHub software project in Mobile Applications.",
+      "category": "Mobile Applications",
+      "topics": [
+        "android",
+        "mobile"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:28:48Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 47359,
+      "owner_type": "Organization",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java",
+        "source_file": "README.md",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_license": "CC-BY-SA-4.0",
+        "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 263442622,
+      "name": "rewrite",
+      "url": "https://github.com/openrewrite/rewrite",
+      "description": "Public GitHub software project in Other Software.",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:28:48Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 61478321,
+      "owner_type": "Organization",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java",
+        "source_file": "README.md",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_license": "CC-BY-SA-4.0",
+        "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 1067413390,
+      "name": "opentaint",
+      "url": "https://github.com/seqra/opentaint",
+      "description": "Public GitHub software project in Security and Privacy.",
+      "category": "Security and Privacy",
+      "topics": [
+        "privacy",
+        "security"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:28:48Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 198228434,
+      "owner_type": "Organization",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java",
+        "source_file": "README.md",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_license": "CC-BY-SA-4.0",
+        "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 4992906,
+      "name": "pmd",
+      "url": "https://github.com/pmd/pmd",
+      "description": "Public GitHub software project in Other Software.",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:28:48Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 1958157,
+      "owner_type": "Organization",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java",
+        "source_file": "README.md",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_license": "CC-BY-SA-4.0",
+        "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 1340727725,
+      "name": "RealDiff",
+      "url": "https://github.com/issacnitin/RealDiff",
+      "description": "Public GitHub software project in Other Software.",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:28:48Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 4218887,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java",
+        "source_file": "README.md",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_license": "CC-BY-SA-4.0",
+        "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 300295554,
+      "name": "RefactorFirst",
+      "url": "https://github.com/refactorfirst/RefactorFirst",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "category": "Libraries and Frameworks",
+      "topics": [
+        "library"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:28:48Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 146843048,
+      "owner_type": "Organization",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java",
+        "source_file": "README.md",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_license": "CC-BY-SA-4.0",
+        "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 5674787,
+      "name": "sonar-java",
+      "url": "https://github.com/SonarSource/sonar-java",
+      "description": "Public GitHub software project in Security and Privacy.",
+      "category": "Security and Privacy",
+      "topics": [
+        "privacy",
+        "security"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:28:48Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 545988,
+      "owner_type": "Organization",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java",
+        "source_file": "README.md",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_license": "CC-BY-SA-4.0",
+        "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 14176513,
+      "name": "spoon",
+      "url": "https://github.com/INRIA/spoon",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "category": "Libraries and Frameworks",
+      "topics": [
+        "api",
+        "backend",
+        "library",
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:28:48Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 2951919,
+      "owner_type": "Organization",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java",
+        "source_file": "README.md",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_license": "CC-BY-SA-4.0",
+        "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 72889410,
+      "name": "spotbugs",
+      "url": "https://github.com/spotbugs/spotbugs",
+      "description": "Public GitHub software project in Other Software.",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:28:48Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 23269302,
+      "owner_type": "Organization",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java",
+        "source_file": "README.md",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_license": "CC-BY-SA-4.0",
+        "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 1111767197,
+      "name": "toolshref-tools",
+      "url": "https://github.com/toolshref-tools/toolshref-tools",
+      "description": "Public GitHub software project in Other Software.",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:28:48Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 248320780,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java",
+        "source_file": "README.md",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_license": "CC-BY-SA-4.0",
+        "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 614080411,
+      "name": "delta-coverage-plugin",
+      "url": "https://github.com/gw-kit/delta-coverage-plugin",
+      "description": "Public GitHub software project in Developer Tools.",
+      "category": "Developer Tools",
+      "topics": [
+        "cli",
+        "developer-tools"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:28:48Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 169719518,
+      "owner_type": "Organization",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java",
+        "source_file": "README.md",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_license": "CC-BY-SA-4.0",
+        "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 4950187,
+      "name": "jacoco",
+      "url": "https://github.com/jacoco/jacoco",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "category": "Libraries and Frameworks",
+      "topics": [
+        "library",
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:28:48Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 1939631,
+      "owner_type": "Organization",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java",
+        "source_file": "README.md",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_license": "CC-BY-SA-4.0",
+        "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 222008690,
+      "name": "clover",
+      "url": "https://github.com/openclover/clover",
+      "description": "Public GitHub software project in Other Software.",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:28:48Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 57815328,
+      "owner_type": "Organization",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java",
+        "source_file": "README.md",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_license": "CC-BY-SA-4.0",
+        "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 1343957927,
+      "name": "supercov",
+      "url": "https://github.com/supercorp-ai/supercov",
+      "description": "Public GitHub software project in Security and Privacy.",
+      "category": "Security and Privacy",
+      "topics": [
+        "javascript",
+        "privacy",
+        "python",
+        "rust",
+        "security",
+        "typescript"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:28:48Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 152935339,
+      "owner_type": "Organization",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java",
+        "source_file": "README.md",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_license": "CC-BY-SA-4.0",
+        "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 35448780,
+      "name": "google-java-format",
+      "url": "https://github.com/google/google-java-format",
+      "description": "Public GitHub software project in Other Software.",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:28:48Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 1342004,
+      "owner_type": "Organization",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java",
+        "source_file": "README.md",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_license": "CC-BY-SA-4.0",
+        "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 1018474240,
+      "name": "JHarmonizer",
+      "url": "https://github.com/lemon-ant/JHarmonizer",
+      "description": "Public GitHub software project in Developer Tools.",
+      "category": "Developer Tools",
+      "topics": [
+        "developer-tools"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:28:48Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 225088146,
+      "owner_type": "Organization",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java",
+        "source_file": "README.md",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_license": "CC-BY-SA-4.0",
+        "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 214273098,
+      "name": "palantir-java-format",
+      "url": "https://github.com/palantir/palantir-java-format",
+      "description": "Public GitHub software project in Other Software.",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:28:48Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 303157,
+      "owner_type": "Organization",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java",
+        "source_file": "README.md",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_license": "CC-BY-SA-4.0",
+        "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 34685800,
+      "name": "spotless",
+      "url": "https://github.com/diffplug/spotless",
+      "description": "Public GitHub software project in Data and Databases.",
+      "category": "Data and Databases",
+      "topics": [
+        "javascript",
+        "typescript"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:28:48Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 6572898,
+      "owner_type": "Organization",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java",
+        "source_file": "README.md",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_license": "CC-BY-SA-4.0",
+        "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 10230369,
+      "name": "auto",
+      "url": "https://github.com/google/auto",
+      "description": "Public GitHub software project in Other Software.",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:28:48Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 1342004,
+      "owner_type": "Organization",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java",
+        "source_file": "README.md",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_license": "CC-BY-SA-4.0",
+        "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 158065600,
+      "name": "avaje-http",
+      "url": "https://github.com/avaje/avaje-http",
+      "description": "Public GitHub software project in Other Software.",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:28:48Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 19895957,
+      "owner_type": "Organization",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java",
+        "source_file": "README.md",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_license": "CC-BY-SA-4.0",
+        "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 580306209,
+      "name": "chocotea",
+      "url": "https://github.com/cleopatra27/chocotea",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "category": "Libraries and Frameworks",
+      "topics": [
+        "api",
+        "backend",
+        "library",
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:28:48Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 18359815,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java",
+        "source_file": "README.md",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_license": "CC-BY-SA-4.0",
+        "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    }
+  ]
 }

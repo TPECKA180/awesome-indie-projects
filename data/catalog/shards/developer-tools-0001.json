@@ -1,0 +1,220 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-05T15:30:16Z",
+  "category": "Developer Tools",
+  "offset": 0,
+  "count": 8,
+  "projects": [
+    {
+      "repository_id": 14363451,
+      "name": "airline",
+      "url": "https://github.com/rvesse/airline",
+      "description": "Public GitHub software project in Developer Tools.",
+      "category": "Developer Tools",
+      "topics": [
+        "cli",
+        "developer-tools",
+        "library",
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:28:48Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java",
+        "source_file": "README.md",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_license": "CC-BY-SA-4.0",
+        "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 614080411,
+      "name": "delta-coverage-plugin",
+      "url": "https://github.com/gw-kit/delta-coverage-plugin",
+      "description": "Public GitHub software project in Developer Tools.",
+      "category": "Developer Tools",
+      "topics": [
+        "cli",
+        "developer-tools"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:28:48Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java",
+        "source_file": "README.md",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_license": "CC-BY-SA-4.0",
+        "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 1361792,
+      "name": "git-commit-id-maven-plugin",
+      "url": "https://github.com/git-commit-id/git-commit-id-maven-plugin",
+      "description": "Public GitHub software project in Developer Tools.",
+      "category": "Developer Tools",
+      "topics": [
+        "developer-tools"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:28:48Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java",
+        "source_file": "README.md",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_license": "CC-BY-SA-4.0",
+        "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 1272946587,
+      "name": "jar-cart",
+      "url": "https://github.com/Sudhanshu-Ambastha/jar-cart",
+      "description": "Public GitHub software project in Developer Tools.",
+      "category": "Developer Tools",
+      "topics": [
+        "cli",
+        "developer-tools"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:28:48Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java",
+        "source_file": "README.md",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_license": "CC-BY-SA-4.0",
+        "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 1018474240,
+      "name": "JHarmonizer",
+      "url": "https://github.com/lemon-ant/JHarmonizer",
+      "description": "Public GitHub software project in Developer Tools.",
+      "category": "Developer Tools",
+      "topics": [
+        "developer-tools"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:28:48Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java",
+        "source_file": "README.md",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_license": "CC-BY-SA-4.0",
+        "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 60111626,
+      "name": "jline3",
+      "url": "https://github.com/jline/jline3",
+      "description": "Public GitHub software project in Developer Tools.",
+      "category": "Developer Tools",
+      "topics": [
+        "cli",
+        "developer-tools",
+        "library",
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:28:48Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java",
+        "source_file": "README.md",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_license": "CC-BY-SA-4.0",
+        "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 80640282,
+      "name": "picocli",
+      "url": "https://github.com/remkop/picocli",
+      "description": "Public GitHub software project in Developer Tools.",
+      "category": "Developer Tools",
+      "topics": [
+        "cli",
+        "developer-tools",
+        "library",
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:28:48Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java",
+        "source_file": "README.md",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_license": "CC-BY-SA-4.0",
+        "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 98499283,
+      "name": "Recaf",
+      "url": "https://github.com/Col-E/Recaf",
+      "description": "Public GitHub software project in Developer Tools.",
+      "category": "Developer Tools",
+      "topics": [
+        "developer-tools"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:28:48Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java",
+        "source_file": "README.md",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_license": "CC-BY-SA-4.0",
+        "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    }
+  ]
+}

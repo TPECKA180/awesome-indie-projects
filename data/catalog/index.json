@@ -1,14 +1,19 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T10:53:56Z",
-  "count": 0,
+  "generated_at": "2026-12-05T15:30:16Z",
+  "count": 100,
   "shard_size": 500,
   "categories": [
     {
       "category": "Artificial Intelligence",
       "slug": "artificial-intelligence",
-      "count": 0,
-      "shards": []
+      "count": 10,
+      "shards": [
+        {
+          "path": "data/catalog/shards/artificial-intelligence-0001.json",
+          "count": 10
+        }
+      ]
     },
     {
       "category": "Business and Finance",
@@ -25,8 +30,13 @@
     {
       "category": "Data and Databases",
       "slug": "data-and-databases",
-      "count": 0,
-      "shards": []
+      "count": 2,
+      "shards": [
+        {
+          "path": "data/catalog/shards/data-and-databases-0001.json",
+          "count": 2
+        }
+      ]
     },
     {
       "category": "Design",
@@ -37,14 +47,24 @@
     {
       "category": "Desktop Applications",
       "slug": "desktop-applications",
-      "count": 0,
-      "shards": []
+      "count": 2,
+      "shards": [
+        {
+          "path": "data/catalog/shards/desktop-applications-0001.json",
+          "count": 2
+        }
+      ]
     },
     {
       "category": "Developer Tools",
       "slug": "developer-tools",
-      "count": 0,
-      "shards": []
+      "count": 8,
+      "shards": [
+        {
+          "path": "data/catalog/shards/developer-tools-0001.json",
+          "count": 8
+        }
+      ]
     },
     {
       "category": "Education",
@@ -67,8 +87,13 @@
     {
       "category": "Libraries and Frameworks",
       "slug": "libraries-and-frameworks",
-      "count": 0,
-      "shards": []
+      "count": 25,
+      "shards": [
+        {
+          "path": "data/catalog/shards/libraries-and-frameworks-0001.json",
+          "count": 25
+        }
+      ]
     },
     {
       "category": "Lifestyle",
@@ -79,8 +104,13 @@
     {
       "category": "Mobile Applications",
       "slug": "mobile-applications",
-      "count": 0,
-      "shards": []
+      "count": 5,
+      "shards": [
+        {
+          "path": "data/catalog/shards/mobile-applications-0001.json",
+          "count": 5
+        }
+      ]
     },
     {
       "category": "Multimedia",
@@ -97,14 +127,24 @@
     {
       "category": "Other Software",
       "slug": "other-software",
-      "count": 0,
-      "shards": []
+      "count": 42,
+      "shards": [
+        {
+          "path": "data/catalog/shards/other-software-0001.json",
+          "count": 42
+        }
+      ]
     },
     {
       "category": "Productivity",
       "slug": "productivity",
-      "count": 0,
-      "shards": []
+      "count": 1,
+      "shards": [
+        {
+          "path": "data/catalog/shards/productivity-0001.json",
+          "count": 1
+        }
+      ]
     },
     {
       "category": "Science",
@@ -115,14 +155,24 @@
     {
       "category": "Security and Privacy",
       "slug": "security-and-privacy",
-      "count": 0,
-      "shards": []
+      "count": 4,
+      "shards": [
+        {
+          "path": "data/catalog/shards/security-and-privacy-0001.json",
+          "count": 4
+        }
+      ]
     },
     {
       "category": "Web Applications",
       "slug": "web-applications",
-      "count": 0,
-      "shards": []
+      "count": 1,
+      "shards": [
+        {
+          "path": "data/catalog/shards/web-applications-0001.json",
+          "count": 1
+        }
+      ]
     }
   ]
 }
