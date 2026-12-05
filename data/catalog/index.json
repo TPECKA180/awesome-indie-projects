@@ -1,0 +1,128 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-05T10:53:56Z",
+  "count": 0,
+  "shard_size": 500,
+  "categories": [
+    {
+      "category": "Artificial Intelligence",
+      "slug": "artificial-intelligence",
+      "count": 0,
+      "shards": []
+    },
+    {
+      "category": "Business and Finance",
+      "slug": "business-and-finance",
+      "count": 0,
+      "shards": []
+    },
+    {
+      "category": "Communication",
+      "slug": "communication",
+      "count": 0,
+      "shards": []
+    },
+    {
+      "category": "Data and Databases",
+      "slug": "data-and-databases",
+      "count": 0,
+      "shards": []
+    },
+    {
+      "category": "Design",
+      "slug": "design",
+      "count": 0,
+      "shards": []
+    },
+    {
+      "category": "Desktop Applications",
+      "slug": "desktop-applications",
+      "count": 0,
+      "shards": []
+    },
+    {
+      "category": "Developer Tools",
+      "slug": "developer-tools",
+      "count": 0,
+      "shards": []
+    },
+    {
+      "category": "Education",
+      "slug": "education",
+      "count": 0,
+      "shards": []
+    },
+    {
+      "category": "Games",
+      "slug": "games",
+      "count": 0,
+      "shards": []
+    },
+    {
+      "category": "Hardware and Embedded",
+      "slug": "hardware-and-embedded",
+      "count": 0,
+      "shards": []
+    },
+    {
+      "category": "Libraries and Frameworks",
+      "slug": "libraries-and-frameworks",
+      "count": 0,
+      "shards": []
+    },
+    {
+      "category": "Lifestyle",
+      "slug": "lifestyle",
+      "count": 0,
+      "shards": []
+    },
+    {
+      "category": "Mobile Applications",
+      "slug": "mobile-applications",
+      "count": 0,
+      "shards": []
+    },
+    {
+      "category": "Multimedia",
+      "slug": "multimedia",
+      "count": 0,
+      "shards": []
+    },
+    {
+      "category": "Operating Systems",
+      "slug": "operating-systems",
+      "count": 0,
+      "shards": []
+    },
+    {
+      "category": "Other Software",
+      "slug": "other-software",
+      "count": 0,
+      "shards": []
+    },
+    {
+      "category": "Productivity",
+      "slug": "productivity",
+      "count": 0,
+      "shards": []
+    },
+    {
+      "category": "Science",
+      "slug": "science",
+      "count": 0,
+      "shards": []
+    },
+    {
+      "category": "Security and Privacy",
+      "slug": "security-and-privacy",
+      "count": 0,
+      "shards": []
+    },
+    {
+      "category": "Web Applications",
+      "slug": "web-applications",
+      "count": 0,
+      "shards": []
+    }
+  ]
+}

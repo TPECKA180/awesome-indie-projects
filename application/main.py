@@ -64,6 +64,13 @@ RU = {
     "Key import failed": "Не удалось импортировать ключ",
     "Dry Run is the safe inspection mode. Use Moderate to apply decisions in GitHub.": "Пробный запуск только проверяет заявки. Нажмите «Модерировать», чтобы применить решения в GitHub.",
     "Projects": "Проекты", "Submissions": "Заявки", "Accepted": "Принятые", "Rejected": "Отклонённые",
+    "Duplicates": "Дубликаты", "Errors": "Ошибки", "Queue": "В очереди",
+    "Last sync": "Последняя синхронизация",
+    "Never": "Ещё не выполнялась",
+    "issue_id": "Номер заявки", "repository_id": "ID репозитория",
+    "state": "Состояние", "commit_sha": "SHA коммита", "error_code": "Код ошибки",
+    "created_at": "Создано", "updated_at": "Обновлено",
+    "queued": "в очереди", "retry": "повтор", "published": "опубликовано",
     "Connect the GitHub App to inspect and moderate submission issues.":
         "Подключите GitHub App, чтобы просматривать и модерировать заявки.",
     "Author Registry": "Реестр авторов",
@@ -75,6 +82,12 @@ RU = {
     "GitHub API Statistics": "Статистика GitHub API",
     "No GitHub API requests have been made in this session.": "В этом сеансе запросов к GitHub API ещё не было.",
     "not reported by GitHub": "GitHub не сообщил значение",
+    "installation token expires": "Срок действия токена установки",
+    "app permissions": "Разрешения GitHub App",
+    "app rate limit remaining": "Остаток лимита запросов App",
+    "app rate limit reset": "Сброс лимита запросов App",
+    "public rate limit remaining": "Остаток лимита публичного API",
+    "public rate limit reset": "Сброс лимита публичного API",
     "Private local author history keyed by immutable GitHub user ID. Public developer pages contain only published project information.":
         "Закрытая локальная история авторов по неизменяемому ID GitHub. На публичных страницах разработчиков показываются только опубликованные проекты.",
     "New and retryable submission records fetched from the GitHub App issue queue.": "Новые заявки и заявки, ожидающие повторной проверки из очереди GitHub App.",
@@ -87,6 +100,7 @@ RU = {
     "App private key storage uses the Windows keyring backend. Tokens are held in memory and redacted.": "Приватный ключ App хранится в защищённом хранилище Windows. Токены находятся только в памяти и скрываются в журналах.",
     "API usage and rate-limit telemetry will be displayed after a GitHub App connection.": "Статистика API и лимитов запросов появится после подключения GitHub App.",
     "No automated publication has been performed.": "Автоматических публикаций пока не было.",
+    "Local, secret-free catalog publication job history.": "Локальная история задач публикации каталога без секретных данных.",
     "Decision snapshots and reason codes are recorded in the local SQLite database.": "Решения и коды причин записываются в локальную базу SQLite.",
     "Create a consistent SQLite backup in F:\\AIP\\BACKUPS.": "Создание согласованной резервной копии SQLite в F:\\AIP\\BACKUPS.",
     "This view is not implemented yet.": "Этот экран ещё не реализован.",
@@ -146,7 +160,7 @@ RU = {
     "public rate limit reset": "Сброс лимита публичного API",
     "queued": "в очереди", "retry": "повторная проверка", "pending": "ожидание",
     "accepted": "принята", "rejected": "отклонена",
-    "issue_id": "ID заявки", "login": "Имя пользователя", "user_id": "ID пользователя",
+    "issue_id": "Номер заявки", "login": "Имя пользователя", "user_id": "ID пользователя",
     "created_at": "Дата создания", "repository_id": "ID репозитория", "state": "Статус", "status": "Статус",
     "reason_codes": "Коды причин", "details": "Подробности", "name": "Название",
     "url": "Ссылка", "category": "Категория", "topics": "Темы", "author_login": "Автор",
@@ -208,7 +222,7 @@ def translate_text(value: str, language: str) -> str:
         heading, remainder = value.split(": ", 1)
         translated_heading = translate_text(heading, language)
         if translated_heading != heading:
-            return f"{translated_heading}: {remainder}"
+            return f"{translated_heading}: {translate_text(remainder, language)}"
     if value.startswith("GitHub API ") and language == "Русский":
         prefix, separator, message = value.partition(": ")
         if separator:
@@ -341,20 +355,30 @@ class DashboardPanel(QWidget):
         self.status = QLabel("Dry Run is the safe inspection mode. Use Moderate to apply decisions in GitHub.")
         self.status.setObjectName("status")
         layout.addWidget(self.status)
-        self.cards = QHBoxLayout()
-        self.project_count = self.card("Projects", "0")
-        self.submission_count = self.card("Submissions", "0")
-        self.accepted_count = self.card("Accepted", "0")
-        self.rejected_count = self.card("Rejected", "0")
+        self.cards = QVBoxLayout()
+        top_row = QHBoxLayout()
+        bottom_row = QHBoxLayout()
+        self.cards.addLayout(top_row)
+        self.cards.addLayout(bottom_row)
         layout.addLayout(self.cards)
+        self.project_count = self.card("Projects", "0", top_row)
+        self.submission_count = self.card("Submissions", "0", top_row)
+        self.accepted_count = self.card("Accepted", "0", top_row)
+        self.rejected_count = self.card("Rejected", "0", top_row)
+        self.queue_count = self.card("Queue", "0", bottom_row)
+        self.error_count = self.card("Errors", "0", bottom_row)
+        self.duplicate_count = self.card("Duplicates", "0", bottom_row)
         self.detail = QLabel("Connect the GitHub App to inspect and moderate submission issues.")
         self.detail.setWordWrap(True)
         self.detail.setObjectName("muted")
         layout.addWidget(self.detail)
+        self.last_sync = QLabel("Last sync: Never")
+        self.last_sync.setObjectName("muted")
+        layout.addWidget(self.last_sync)
         layout.addStretch(1)
         self.refresh()
 
-    def card(self, label: str, initial: str) -> QLabel:
+    def card(self, label: str, initial: str, row: QHBoxLayout) -> QLabel:
         frame = QFrame()
         frame.setObjectName("card")
         card_layout = QVBoxLayout(frame)
@@ -364,7 +388,7 @@ class DashboardPanel(QWidget):
         name.setObjectName("muted")
         card_layout.addWidget(value)
         card_layout.addWidget(name)
-        self.cards.addWidget(frame)
+        row.addWidget(frame)
         return value
 
     def refresh(self):
@@ -373,6 +397,11 @@ class DashboardPanel(QWidget):
         self.submission_count.setText(str(counts["submissions"]))
         self.accepted_count.setText(str(counts["accepted"]))
         self.rejected_count.setText(str(counts["rejected"]))
+        self.queue_count.setText(str(counts["queued"]))
+        self.error_count.setText(str(counts["errors"]))
+        self.duplicate_count.setText(str(counts["duplicates"]))
+        last_sync = self.main.store.get_sync_state("last_issue_sync_at") or "Never"
+        self.last_sync.setText(f"Last sync: {last_sync}")
 
 
 class InfoPanel(QWidget):
@@ -529,7 +558,7 @@ class MainWindow(QMainWindow):
             "Algorithmic Brain": "Rule set 1.0.0. Deterministic parsing and checks run locally without AI or machine learning.",
             "Security Center": "App private key storage uses the Windows keyring backend. Tokens are held in memory and redacted.",
             "API Statistics": "API usage and rate-limit telemetry will be displayed after a GitHub App connection.",
-            "Publication History": "No automated publication has been performed.",
+            "Publication History": "Local publication job records include project, state, commit, and retryable error code. The controlled live test remains in the GitHub audit history.",
             "Audit Log": "Decision snapshots and reason codes are recorded in the local SQLite database.",
             "Backup and Recovery": "Create a consistent SQLite backup in F:\\AIP\\BACKUPS.",
         }
@@ -581,6 +610,12 @@ class MainWindow(QMainWindow):
                     ["decision_id", "issue_id", "ruleset_version", "status", "reason_codes", "details", "input_sha256", "decided_at"],
                     self.store.audit_entries,
                 )
+            elif key == "Publication History":
+                page = StoreTablePanel(
+                    label, "Local, secret-free catalog publication job history.",
+                    ["issue_id", "repository_id", "state", "commit_sha", "error_code", "created_at", "updated_at"],
+                    self.store.publication_history,
+                )
             elif key == "API Statistics":
                 page = APIStatsPanel(self)
             else:
@@ -605,7 +640,8 @@ class MainWindow(QMainWindow):
         action_row = QHBoxLayout()
         for label, callback in (
             ("Start", self.start), ("Pause", self.pause), ("Stop", self.stop),
-            ("Dry Run", self.run_dry_run), ("Moderate", self.moderate_now), ("Backup", self.backup),
+            ("Process Now", self.run_dry_run), ("Dry Run", self.run_dry_run),
+            ("Synchronize", self.run_dry_run), ("Moderate", self.moderate_now), ("Backup", self.backup),
             ("Restore", self.restore_backup),
             ("Emergency Stop", self.emergency_stop),
         ):

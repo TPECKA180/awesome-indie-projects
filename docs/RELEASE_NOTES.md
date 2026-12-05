@@ -12,9 +12,15 @@
 - A recoverable action journal reconciles uncertain responses and avoids duplicate comments, publications, and closures.
 - SQLite backup and validated restore preserve a pre-restore safety copy.
 - Emergency Stop prevents later actions in the queue; an already in-flight request may still complete.
+- Dashboard metrics include local project/submission totals, accepted/rejected outcomes, queued/retry counts, duplicate count, and last successful issue sync. Publication History displays the bounded local publication journal.
+- The README links to the machine-readable catalog index and category shards. Category shards contain no more than 500 projects and publish in the same commit as the canonical catalog and site.
+- The static-site builder streams large JSON/HTML/XML outputs to reduce peak memory; the full generated-site and shard path was tested through 100,000 synthetic projects.
 
 ### Verification still required
 
-- All automated tests currently pass locally.
-- The packaged Windows application launches and its live GitHub App token check succeeds.
-- A controlled real Issue has not yet been processed. Therefore live comment/label/close, catalog publication, generated site visibility, and cleanup have not been verified. This is a release blocker; do not describe this build as a certified 1.0.0 release yet.
+- Automated tests currently pass locally; see [TEST_REPORT.md](TEST_REPORT.md) for the exact run.
+- The rebuilt Windows release candidate and its live GitHub App connection check were verified. Its read-only Dry Run completed without GitHub writes; the exact candidate checksum is in [TEST_REPORT.md](TEST_REPORT.md).
+- One controlled live acceptance Issue verified ownership recheck, the catalog publication commit, deployed project page, bot comment, `aip:accepted` label, and issue closure. A normal revert removed the temporary listing afterward; the closed test Issue remains as an audit record.
+- The packaged-app backup/restore drill verified SQLite integrity, restored 0/0 project/submission counts, preserved a 1/1 pre-restore safety copy, and retained GitHub connection settings.
+- Synthetic site generation was measured through 100,000 records: the largest run took 169.889 seconds, generated 364.74 MiB of output, and used 74.48 MiB Python-tracked peak memory. See [BENCHMARK_REPORT.md](BENCHMARK_REPORT.md).
+- This build is still not a certified 1.0.0 release. Long-running/failure-injection and clean-profile Windows checks, complete operational screens and modes, final build/source parity, portable package, checksum manifest, and release review remain open.

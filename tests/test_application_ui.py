@@ -16,6 +16,13 @@ def test_control_center_translates_all_static_views_and_switches_back(tmp_path, 
         assert window.language_choice.currentText() == "Русский"
         assert window.pages["Settings"].findChildren(QLabel)[0].text() == "Подключение к GitHub"
         assert window.pages["API Statistics"].findChildren(QLabel)[0].text() == "Статистика GitHub API"
+        publication_history = window.pages["Publication History"].table
+        assert publication_history.rowCount() == 0
+        assert publication_history.horizontalHeaderItem(0).text() == "Номер заявки"
+        assert window.dashboard.queue_count.text() == "0"
+        assert window.dashboard.error_count.text() == "0"
+        assert window.dashboard.duplicate_count.text() == "0"
+        assert window.dashboard.last_sync.text() == "Последняя синхронизация: Ещё не выполнялась"
         assert all(app_main.translate_text(label.text(), "Русский") == label.text()
                    for label in window.findChildren(QLabel))
         assert "status" not in [

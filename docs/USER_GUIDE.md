@@ -4,7 +4,7 @@
 
 ## Current operating boundary
 
-The Windows app connects to the AIP GitHub App and polls submission Issues. **Dry Run** is read-only. **Moderate** requires an explicit confirmation, then applies deterministic decisions: it publishes accepted projects and the generated public site in one fast-forward commit, comments and closes rejected Issues, and leaves organization authorization requests open. The app must remain open for automatic 60-second Dry Runs; it is not a Windows service. At the 2026-12-05 live check, the repository had no open submission Issues, so the live decision-to-publication workflow has not yet been exercised against a real submission.
+The Windows app connects to the AIP GitHub App and polls submission Issues. **Dry Run** is read-only. **Moderate** requires an explicit confirmation, then applies deterministic decisions: it publishes accepted projects and the generated public site in one fast-forward commit, comments and closes rejected Issues, and leaves organization authorization requests open. The app must remain open for automatic 60-second Dry Runs; it is not a Windows service. On 2026-12-05, a controlled live submission exercised the acceptance-to-publication path. The temporary listing was removed by a normal revert; the test Issue remains closed as an audit record. Current live catalog and queue counts are zero.
 
 ## First launch and connection
 
@@ -25,6 +25,8 @@ The Windows app connects to the AIP GitHub App and polls submission Issues. **Dr
 ## Local data and backups
 
 The database is stored at `F:\AIP\DATA\aip-catalog.sqlite3`. **Backup** creates and validates a consistent SQLite copy in `F:\AIP\BACKUPS`. **Restore** checks a selected backup, shows its project and submission counts, asks for confirmation, preserves the current database as a safety copy, and then replaces it. See [RECOVERY_GUIDE.md](RECOVERY_GUIDE.md) for the recovery steps and limits.
+
+The repository README links to the machine-readable catalog index. That index lists bounded category JSON shards under `data/catalog/shards/`; each shard holds at most 500 projects. `data/catalog/projects.json` remains the full snapshot used by the local moderation client.
 
 ## The GitHub App is not a project member
 

@@ -1,6 +1,6 @@
 # Submission and moderation rules
 
-AIP is in pre-release. The Issue Form is open and the local app can read and evaluate submissions in Dry Run, but moderation replies, issue closure, and catalog publication are not enabled. Each submission must refer to one public, existing, non-empty GitHub repository created more than 14 days before evaluation. The age threshold is strict: exactly 14 days does not qualify.
+AIP is in pre-release. The Issue Form is open. The local app can evaluate submissions in Dry Run and can apply decisions to GitHub only after an operator confirms live moderation. Each submission must refer to one public, existing, non-empty GitHub repository created more than 14 days before evaluation. The age threshold is strict: exactly 14 days does not qualify.
 
 Descriptions must be one English text line, 20–200 characters, with no HTML, Markdown markup, or unrelated URLs. The project name must be 2–80 characters. Select one supported category and 1–5 topics from the published taxonomy. The applicant must accept the rules.
 

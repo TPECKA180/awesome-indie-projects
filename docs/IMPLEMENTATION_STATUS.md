@@ -4,23 +4,25 @@ Last checked: 2026-12-05. This is a progress report, not a 1.0.0 certification.
 
 ## Confirmed working
 
-- Public repository `TPECKA180/awesome-indie-projects`; Issues and Discussions enabled, Wiki disabled, Pages enabled, `main` default branch, GitHub Actions absent from the moderation architecture.
-- GitHub App `AIP Algorithmic Brain` installed with access restricted to this repository. Local App and Installation IDs are configured; the private key is in Windows Credential Manager.
-- Live App token checks succeed with `issues: write`, `contents: write`, and `metadata: read`. The real labeled submission queue read returned zero open Issues.
-- Rule engine, strict forms, UTC age checks, rolling 168-hour per-user cooldown, stable-ID ownership verification, organization-pending behavior, duplicate checks, private author history, and public Developers page generation are implemented.
-- AIP Control Center defaults to Russian with an English switch. Dry Run is read-only. The **Moderate** action requires an explicit confirmation before applying GitHub actions.
-- The moderation runner journals remote actions, reconciles uncertain responses, verifies Issue and repository ownership before advancing the ref, and builds the full public site in isolation before one fast-forward catalog commit.
-- SQLite backup/validated restore and the one-file Windows EXE build are available. The newly built EXE launched and its GitHub token check succeeded.
-- Automated suite: 70 passing tests. Synthetic SQLite benchmarks through 100,000 rows are documented in `docs/BENCHMARK_REPORT.md`.
-- The public website is online; its current catalog has zero projects and zero developer records.
+- Public repository `TPECKA180/awesome-indie-projects`; Issues, Discussions, Pages, default `main`, and repository-scoped GitHub App are configured. GitHub Actions are not used for moderation.
+- The GitHub App connection works from the packaged Windows app. The private key remains in Windows Credential Manager; the key itself was never displayed or copied into the repository.
+- The local deterministic engine validates Issue Forms, public/non-empty repositories, strict age greater than 14 days, the rolling 168-hour limit by immutable user ID, repository/owner identity, organization-pending behavior, taxonomy, duplicates, and retryable API failures.
+- The app is Russian-first with an English switch. Dry Run is read-only. Live moderation requires explicit confirmation.
+- A controlled live acceptance run through the packaged app verified the issue queue, ownership recheck, catalog publication commit, deployed project page, GitHub App comment, label, and issue closure. The temporary catalog change was removed with a normal revert commit; the public catalog currently has zero projects. The test issue remains closed with a test title and audit trail.
+- The packaged app's SQLite backup and restore were exercised after that live run. The app preserved a safety copy, restored the pre-test database, and the restored database reported `integrity_check=ok`, zero projects, and zero submissions. The safety copy retained the pre-restore 1/1 counts and also passed integrity check.
+- Automated suite: 72 passing tests. SQLite read and static-site build benchmarks cover 1,000, 10,000, and 100,000 records. The current rebuilt candidate contains the dynamically imported ElementTree dependency required by the site builder; its live App connection check and read-only Dry Run succeeded.
+- Live site checks observed the root returning HTTP 200 after cleanup and the temporary project route returning HTTP 404.
 
 ## Still incomplete or unverified
 
-- No live issue-to-decision-to-publication integration test has been completed. The real queue was empty, so live comments, labels, closures, commit creation, deployed pages, and cleanup remain unverified.
-- AIP cannot verify an organization's representative using the narrow App permissions. Organization submissions therefore stay pending and are never automatically published.
-- The AIP Guardian design has input, permission, retry, and rate-limit safeguards, but no autonomous service, broad operational monitoring, or complete recovery drills. Polling only runs while the Windows app is open.
-- Several dashboard panels are informational/local-data views, not complete management workflows; do not claim every idea in the master prompt is fully implemented.
-- Public release certification, the controlled real Issue test, a full recovery drill, and a static-site render benchmark at 1,000/10,000/100,000 projects remain open.
+- This is not a certified 1.0.0 release. Several navigation panels are informational; there is no complete configurable operating-mode/maintenance console, Windows tray/background service, or startup option. The publication-history screen reads the bounded local publication journal.
+- The app's recurring 60-second task performs Dry Run only. Remote writes are deliberately gated behind the separate confirmed **Moderate** action.
+- Organization authority cannot be confirmed with the narrow App permissions, so organization submissions remain pending and are never automatically published.
+- At 100,000 projects, static-site generation takes 170 seconds, writes 365 MiB (including machine-readable shards), and uses 74.5 MiB Python-tracked peak. All shard rows and per-file size limits were verified. Large-catalog full GitHub publication should not be used without a capacity design and a GitHub-hosted large-site test.
+- The README points to the machine-readable catalog index and category shards. Each category shard is capped at 500 projects; the full canonical JSON remains for compatibility and moderation reads.
+- Additional operational tests are still needed: long-running polling/soak, disk-full and network-loss recovery, broad live rejection/pending cases, and fresh-install execution on a clean Windows profile without development Python.
+- The live success proves one acceptance workflow, not every error/retry interleaving. The test issue is intentionally retained as a transparent closed audit record.
+- The current candidate was rebuilt from the changed UI/site source and its SHA-256 is recorded in [TEST_REPORT.md](TEST_REPORT.md). A portable package, clean-profile install test, and complete checksum manifest remain open. No GitHub Release or tag should be created before all blockers are closed.
 
 ## GitHub App and project membership
 
@@ -28,4 +30,4 @@ GitHub App installation is integration access, not membership as a human account
 
 ## Readiness
 
-**Release candidate only. Do not publish or describe this as a certified 1.0.0 release until the controlled live integration test, recovery drill, and release review pass.**
+**Release candidate only. Do not tag or describe the current build as a certified 1.0.0 release until the remaining implementation, fresh-install, performance, documentation, and release checks pass.**

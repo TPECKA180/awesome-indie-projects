@@ -68,9 +68,10 @@ class SubmissionProcessor:
                 self.store.set_sync_state(f"issues-etag:{page}", new_etag)
             found.extend(items)
             if len(items) < 100:
-                return found
+                break
         else:
             raise RuntimeError(f"Submission queue exceeded the {max_pages * 100} issue safety limit")
+        self.store.set_sync_state("last_issue_sync_at", datetime.now(timezone.utc).isoformat(timespec="seconds"))
         return found
 
     async def evaluate_issue(

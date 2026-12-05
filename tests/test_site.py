@@ -45,6 +45,11 @@ def test_site_builder_creates_stable_project_and_taxonomy_pages(tmp_path, monkey
     assert "rejected_count" not in public_dev and "next_eligible_at" not in public_dev
     assert "https://tpecka180.github.io/awesome-indie-projects/projects/1234/" in (root / "sitemap.xml").read_text(encoding="utf-8")
     assert json.loads((root / "projects.json").read_text(encoding="utf-8"))["count"] == 1
+    index = json.loads((root / "data/catalog/index.json").read_text(encoding="utf-8"))
+    assert index["count"] == 1 and index["shard_size"] == 500
+    shard_ref = next(shard for category in index["categories"] for shard in category["shards"])
+    shard = json.loads((root / shard_ref["path"]).read_text(encoding="utf-8"))
+    assert shard["count"] == 1 and shard["projects"][0]["repository_id"] == 1234
 
 
 def test_catalog_publication_renders_in_isolated_staging_without_touching_checkout(tmp_path):
@@ -66,5 +71,37 @@ def test_catalog_publication_renders_in_isolated_staging_without_touching_checko
     assert "AIP fixture" in files["projects/98765/index.html"]
     assert "alice" in files["developers/7/index.html"]
     assert "98765" in files["sitemap.xml"]
+    index = json.loads(files["data/catalog/index.json"])
+    assert index["count"] == 1 and index["categories"]
+    shard_paths = [
+        shard["path"] for category in index["categories"] for shard in category["shards"]
+    ]
+    assert len(shard_paths) == 1
+    assert json.loads(files[shard_paths[0]])["projects"][0]["repository_id"] == 98765
     assert (SITE_BUILDER.parent.parent / "index.html").read_bytes() == before
     assert all("private" not in path.casefold() for path in files)
+
+
+def test_large_category_catalog_splits_at_500_project_boundary():
+    catalog = {
+        "schema_version": 1,
+        "generated_at": "2026-12-05T00:00:00Z",
+        "projects": [{
+            "repository_id": n, "name": f"Project {n}",
+            "url": f"https://github.com/alice/project-{n}",
+            "description": "A synthetic project for shard boundary verification.",
+            "category": "Developer Tools", "topics": ["python"],
+            "status": "active", "added_at": "2026-12-05T00:00:00Z",
+            "author_user_id": 7, "author_login": "alice",
+            "author_profile_url": "https://github.com/alice",
+        } for n in range(1, 502)],
+    }
+
+    files = build_catalog_publication(catalog)
+    index = json.loads(files["data/catalog/index.json"])
+    category = next(row for row in index["categories"] if row["category"] == "Developer Tools")
+    shards = [json.loads(files[row["path"]]) for row in category["shards"]]
+
+    assert [row["count"] for row in shards] == [500, 1]
+    repository_ids = [p["repository_id"] for shard in shards for p in shard["projects"]]
+    assert sorted(repository_ids) == list(range(1, 502))

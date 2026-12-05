@@ -537,6 +537,16 @@ class CatalogStore:
             ).fetchall()
         return [dict(row) for row in rows]
 
+    def publication_history(self, limit: int = 500) -> list[dict[str, object]]:
+        """Return a bounded, secret-free publication journal for the Control Center."""
+        with self.connect() as db:
+            rows = db.execute(
+                "SELECT issue_id,repository_id,state,commit_sha,error_code,created_at,updated_at "
+                "FROM publication_jobs ORDER BY updated_at DESC,issue_id DESC LIMIT ?",
+                (max(1, min(int(limit), 5000)),),
+            ).fetchall()
+        return [dict(row) for row in rows]
+
     def active_repository_ids(self, *, exclude_issue_id: int | None = None) -> set[int]:
         with self.connect() as db:
             if exclude_issue_id is None:
@@ -605,9 +615,16 @@ class CatalogStore:
             rejected = db.execute("SELECT COUNT(*) FROM submissions WHERE state='rejected'").fetchone()[0]
             projects = db.execute("SELECT COUNT(*) FROM projects WHERE status <> 'removed'").fetchone()[0]
             authors = db.execute("SELECT COUNT(*) FROM authors").fetchone()[0]
+            queued = db.execute("SELECT COUNT(*) FROM submissions WHERE state IN ('queued','retry','pending')").fetchone()[0]
+            errors = db.execute("SELECT COUNT(*) FROM submissions WHERE state='retry'").fetchone()[0]
+            duplicates = db.execute(
+                "SELECT COUNT(*) FROM (SELECT repository_id FROM submissions WHERE repository_id IS NOT NULL "
+                "GROUP BY repository_id HAVING COUNT(*) > 1)"
+            ).fetchone()[0]
         return {
             "projects": int(projects), "submissions": int(submissions),
             "accepted": int(accepted), "rejected": int(rejected), "authors": int(authors),
+            "queued": int(queued), "errors": int(errors), "duplicates": int(duplicates),
         }
 
     def list_authors(self) -> list[dict[str, object]]:

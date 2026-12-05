@@ -168,3 +168,6 @@ def test_dry_run_checks_published_catalog_from_github_before_accepting(tmp_path)
     assert len(result) == 1
     assert result[0][1].status == "rejected"
     assert "duplicate_catalog_repository" in result[0][1].reason_codes
+    last_sync = store.get_sync_state("last_issue_sync_at")
+    assert last_sync is not None
+    datetime.fromisoformat(last_sync)

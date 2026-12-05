@@ -8,7 +8,7 @@ Awesome Indie Projects was created by TPECKA180.
 
 AIP is a free, international directory for independent software projects hosted on GitHub. It is designed to give new and experienced developers the same chance to be discovered.
 
-**Current status: pre-release.** The GitHub App is installed only on this repository and its connection has been verified. AIP Control Center can poll Issues and evaluate submissions locally in Dry Run. It does not yet post moderation replies, close Issues, or publish catalog changes to GitHub. Its 60-second polling runs only while the desktop app is open; it is not a Windows service.
+**Current status: pre-release; not yet certified as 1.0.0.** The GitHub App is installed only on this repository. A controlled end-to-end integration test has verified issue evaluation, ownership recheck, catalog commit, generated site deployment, bot response, labels, and issue closure. The temporary test catalog entry was then removed by a normal revert commit. The live queue and public catalog are currently empty. AIP Control Center keeps decisions local and deterministic; live moderation requires explicit confirmation. Its 60-second polling runs only while the desktop app is open; it is not a Windows service.
 
 | Resource | Link |
 |---|---|
@@ -40,13 +40,15 @@ Developers may choose to display an AIP badge after a listing is live. It is nev
 
 The current public data file lists **0 projects**. The count shown on the site and in the machine-readable JSON is generated from the catalog itself; no popularity estimates are displayed.
 
+Machine-readable catalog files: [catalog index](data/catalog/index.json), [complete catalog JSON](data/catalog/projects.json), [category shards](data/catalog/shards/), and the [public JSON endpoint](https://tpecka180.github.io/awesome-indie-projects/projects.json). The index lists the bounded file parts for each category; projects are not accumulated in this README.
+
 ## Categories and topics
 
 The versioned taxonomy is maintained in [data/taxonomy](data/taxonomy/). Each submission selects one category and one to five approved topics. The catalog is not limited to one programming language, operating system, or software field.
 
 ## Contributing
 
-See [CONTRIBUTING.md](CONTRIBUTING.md). The form accepts Issues, but until the controlled end-to-end test and publication workflow are complete, AIP only reads and evaluates submissions locally; it does not send moderation replies or publish catalog entries.
+See [CONTRIBUTING.md](CONTRIBUTING.md). The form accepts Issues. Live moderation and publication have passed one controlled integration test; the app still requires an explicit confirmation before applying decisions. See [docs/IMPLEMENTATION_STATUS.md](docs/IMPLEMENTATION_STATUS.md) for what remains before release certification.
 
 ## Project relationship and licenses
 
