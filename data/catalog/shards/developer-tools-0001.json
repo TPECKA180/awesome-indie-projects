@@ -1,10 +1,36 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T15:39:32Z",
+  "generated_at": "2026-12-05T15:44:24Z",
   "category": "Developer Tools",
   "offset": 0,
-  "count": 8,
+  "count": 14,
   "projects": [
+    {
+      "repository_id": 1263888224,
+      "name": "agy-mcp",
+      "url": "https://github.com/tphakala/agy-mcp",
+      "description": "Public GitHub software project in Developer Tools.",
+      "category": "Developer Tools",
+      "topics": [
+        "cli",
+        "developer-tools"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
     {
       "repository_id": 14363451,
       "name": "airline",
@@ -81,6 +107,58 @@
         "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
         "source_license": "CC-BY-SA-4.0",
         "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 1015796704,
+      "name": "gocue",
+      "url": "https://github.com/iSerganov/gocue",
+      "description": "Public GitHub software project in Developer Tools.",
+      "category": "Developer Tools",
+      "topics": [
+        "cli",
+        "developer-tools"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 1205273097,
+      "name": "graymatter",
+      "url": "https://github.com/angelnicolasc/graymatter",
+      "description": "Public GitHub software project in Developer Tools.",
+      "category": "Developer Tools",
+      "topics": [
+        "cli",
+        "developer-tools"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
         "classification_version": "1.1.0"
       }
     },
@@ -213,6 +291,84 @@
         "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
         "source_license": "CC-BY-SA-4.0",
         "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 1264922986,
+      "name": "skillreaper",
+      "url": "https://github.com/thousandflowers/skillreaper",
+      "description": "Public GitHub software project in Developer Tools.",
+      "category": "Developer Tools",
+      "topics": [
+        "cli",
+        "developer-tools"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 1162272375,
+      "name": "snip",
+      "url": "https://github.com/edouard-claude/snip",
+      "description": "Public GitHub software project in Developer Tools.",
+      "category": "Developer Tools",
+      "topics": [
+        "cli",
+        "developer-tools"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 1267688522,
+      "name": "thermal",
+      "url": "https://github.com/jadmadi/thermal",
+      "description": "Public GitHub software project in Developer Tools.",
+      "category": "Developer Tools",
+      "topics": [
+        "cli",
+        "developer-tools"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
         "classification_version": "1.1.0"
       }
     }

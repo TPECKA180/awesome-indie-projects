@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T15:39:32Z",
+  "generated_at": "2026-12-05T15:44:24Z",
   "projects": [
     {
       "repository_id": 13191344,
@@ -5419,6 +5419,2812 @@
         "source_commit_sha": "eb504b242be3918cbd46e1a5a6274671f477071f",
         "source_license": "CC0-1.0",
         "discovered_at": "2026-12-05T15:37:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 21540759,
+      "name": "awesome-go",
+      "url": "https://github.com/avelino/awesome-go",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "category": "Libraries and Frameworks",
+      "topics": [
+        "library"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 31996,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 21289110,
+      "name": "awesome-python",
+      "url": "https://github.com/vinta/awesome-python",
+      "description": "Public GitHub software project in Other Software.",
+      "category": "Other Software",
+      "topics": [
+        "python"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 652070,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 741530725,
+      "name": "asyncmachine-go",
+      "url": "https://github.com/pancsta/asyncmachine-go",
+      "description": "Public GitHub software project in Other Software.",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 155631569,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 104307778,
+      "name": "ergo",
+      "url": "https://github.com/ergo-services/ergo",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "category": "Libraries and Frameworks",
+      "topics": [
+        "library",
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 76691249,
+      "owner_type": "Organization",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 562602746,
+      "name": "goakt",
+      "url": "https://github.com/Tochemey/goakt",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "category": "Libraries and Frameworks",
+      "topics": [
+        "library",
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 1633645,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 594072416,
+      "name": "hollywood",
+      "url": "https://github.com/anthdm/hollywood",
+      "description": "Public GitHub software project in Other Software.",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 4670056,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 56453473,
+      "name": "protoactor-go",
+      "url": "https://github.com/asynkron/protoactor-go",
+      "description": "Public GitHub software project in Other Software.",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 21288464,
+      "owner_type": "Organization",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 1191073200,
+      "name": "AegisFlow",
+      "url": "https://github.com/saivedant169/AegisFlow",
+      "description": "Public GitHub software project in Data and Databases.",
+      "category": "Data and Databases",
+      "topics": [
+        "database"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 88630924,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 1151293632,
+      "name": "Aetheris",
+      "url": "https://github.com/Colin4k1024/Aetheris",
+      "description": "Public GitHub software project in Productivity.",
+      "category": "Productivity",
+      "topics": [
+        "productivity"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 33594643,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 1180653673,
+      "name": "agent-sdk-go",
+      "url": "https://github.com/agenticenv/agent-sdk-go",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "category": "Libraries and Frameworks",
+      "topics": [
+        "library",
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 269000276,
+      "owner_type": "Organization",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 1263888224,
+      "name": "agy-mcp",
+      "url": "https://github.com/tphakala/agy-mcp",
+      "description": "Public GitHub software project in Developer Tools.",
+      "category": "Developer Tools",
+      "topics": [
+        "cli",
+        "developer-tools"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 7030001,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 1022994412,
+      "name": "ai",
+      "url": "https://github.com/JoakimCarlsson/ai",
+      "description": "Public GitHub software project in Artificial Intelligence.",
+      "category": "Artificial Intelligence",
+      "topics": [
+        "library",
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 6985685,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 1166416848,
+      "name": "ai-gateway",
+      "url": "https://github.com/ferro-labs/ai-gateway",
+      "description": "Public GitHub software project in Artificial Intelligence.",
+      "category": "Artificial Intelligence",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 263849603,
+      "owner_type": "Organization",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 735283134,
+      "name": "chromem-go",
+      "url": "https://github.com/philippgille/chromem-go",
+      "description": "Public GitHub software project in Artificial Intelligence.",
+      "category": "Artificial Intelligence",
+      "topics": [
+        "database"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 170670,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 766496226,
+      "name": "clai",
+      "url": "https://github.com/baalimago/clai",
+      "description": "Public GitHub software project in Artificial Intelligence.",
+      "category": "Artificial Intelligence",
+      "topics": [
+        "cli",
+        "developer-tools"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 21121209,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 987227254,
+      "name": "claude-code-go",
+      "url": "https://github.com/lancekrogers/claude-code-go",
+      "description": "Public GitHub software project in Artificial Intelligence.",
+      "category": "Artificial Intelligence",
+      "topics": [
+        "cli",
+        "developer-tools"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 12162551,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 1151557572,
+      "name": "codex-sdk-go",
+      "url": "https://github.com/pmenglund/codex-sdk-go",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "category": "Libraries and Frameworks",
+      "topics": [
+        "library"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 32618,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 1323230693,
+      "name": "crewai-go",
+      "url": "https://github.com/rhgs/crewai-go",
+      "description": "Public GitHub software project in Artificial Intelligence.",
+      "category": "Artificial Intelligence",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 15016359,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 1279470595,
+      "name": "cynative",
+      "url": "https://github.com/cynative/cynative",
+      "description": "Public GitHub software project in Artificial Intelligence.",
+      "category": "Artificial Intelligence",
+      "topics": [
+        "library",
+        "open-source",
+        "privacy",
+        "security"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 260118153,
+      "owner_type": "Organization",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 1182256971,
+      "name": "dakera-go",
+      "url": "https://github.com/Dakera-AI/dakera-go",
+      "description": "Public GitHub software project in Artificial Intelligence.",
+      "category": "Artificial Intelligence",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 265375625,
+      "owner_type": "Organization",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 989073503,
+      "name": "genieacs-mcp",
+      "url": "https://github.com/GeiserX/genieacs-mcp",
+      "description": "Public GitHub software project in Other Software.",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 9169332,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 793795224,
+      "name": "genkit",
+      "url": "https://github.com/genkit-ai/genkit",
+      "description": "Public GitHub software project in Artificial Intelligence.",
+      "category": "Artificial Intelligence",
+      "topics": [
+        "javascript",
+        "library",
+        "open-source",
+        "python"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 166032008,
+      "owner_type": "Organization",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 1169335613,
+      "name": "gleann",
+      "url": "https://github.com/tevfik/gleann",
+      "description": "Public GitHub software project in Artificial Intelligence.",
+      "category": "Artificial Intelligence",
+      "topics": [
+        "library",
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 426245,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 1184728602,
+      "name": "goai",
+      "url": "https://github.com/zendev-sh/goai",
+      "description": "Public GitHub software project in Artificial Intelligence.",
+      "category": "Artificial Intelligence",
+      "topics": [
+        "api",
+        "backend"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 261401316,
+      "owner_type": "Organization",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 1335622754,
+      "name": "golem",
+      "url": "https://github.com/abubakarsiddik31/golem",
+      "description": "Public GitHub software project in Artificial Intelligence.",
+      "category": "Artificial Intelligence",
+      "topics": [
+        "library",
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 61455347,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 1110874991,
+      "name": "GoModel",
+      "url": "https://github.com/ENTERPILOT/GoModel",
+      "description": "Public GitHub software project in Artificial Intelligence.",
+      "category": "Artificial Intelligence",
+      "topics": [
+        "api",
+        "backend"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 226084853,
+      "owner_type": "Organization",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 1205273097,
+      "name": "graymatter",
+      "url": "https://github.com/angelnicolasc/graymatter",
+      "description": "Public GitHub software project in Developer Tools.",
+      "category": "Developer Tools",
+      "topics": [
+        "cli",
+        "developer-tools"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 108889887,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 1196122681,
+      "name": "hotplex",
+      "url": "https://github.com/hrygo/hotplex",
+      "description": "Public GitHub software project in Artificial Intelligence.",
+      "category": "Artificial Intelligence",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 26729613,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 1273496145,
+      "name": "jargo",
+      "url": "https://github.com/gojargo/jargo",
+      "description": "Public GitHub software project in Artificial Intelligence.",
+      "category": "Artificial Intelligence",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 294862831,
+      "owner_type": "Organization",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 1159169884,
+      "name": "KafClaw",
+      "url": "https://github.com/KafClaw/KafClaw",
+      "description": "Public GitHub software project in Artificial Intelligence.",
+      "category": "Artificial Intelligence",
+      "topics": [
+        "library",
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 261860522,
+      "owner_type": "Organization",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 1158827208,
+      "name": "keen-code",
+      "url": "https://github.com/mochow13/keen-code",
+      "description": "Public GitHub software project in Other Software.",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 6396792,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 603535454,
+      "name": "langchaingo",
+      "url": "https://github.com/tmc/langchaingo",
+      "description": "Public GitHub software project in Artificial Intelligence.",
+      "category": "Artificial Intelligence",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 3977,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 1102475895,
+      "name": "langgraphgo",
+      "url": "https://github.com/smallnest/langgraphgo",
+      "description": "Public GitHub software project in Artificial Intelligence.",
+      "category": "Artificial Intelligence",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 865763,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 552259791,
+      "name": "aflare",
+      "url": "https://github.com/alib8b8/aflare",
+      "description": "Public GitHub software project in Artificial Intelligence.",
+      "category": "Artificial Intelligence",
+      "topics": [
+        "api",
+        "backend"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 115916856,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 615869301,
+      "name": "LocalAI",
+      "url": "https://github.com/mudler/LocalAI",
+      "description": "Public GitHub software project in Artificial Intelligence.",
+      "category": "Artificial Intelligence",
+      "topics": [
+        "api",
+        "backend"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 2420543,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 1192117157,
+      "name": "localaik",
+      "url": "https://github.com/harshaneel/localaik",
+      "description": "Public GitHub software project in Artificial Intelligence.",
+      "category": "Artificial Intelligence",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 223018240,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 895029087,
+      "name": "mcp-go",
+      "url": "https://github.com/mark3labs/mcp-go",
+      "description": "Public GitHub software project in Artificial Intelligence.",
+      "category": "Artificial Intelligence",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 17607124,
+      "owner_type": "Organization",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 1119840313,
+      "name": "miro-mcp-server",
+      "url": "https://github.com/olgasafonova/miro-mcp-server",
+      "description": "Public GitHub software project in Artificial Intelligence.",
+      "category": "Artificial Intelligence",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 23409189,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 658928958,
+      "name": "ollama",
+      "url": "https://github.com/ollama/ollama",
+      "description": "Public GitHub software project in Artificial Intelligence.",
+      "category": "Artificial Intelligence",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 151674099,
+      "owner_type": "Organization",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 847186601,
+      "name": "ollamafarm",
+      "url": "https://github.com/presbrey/ollamafarm",
+      "description": "Public GitHub software project in Other Software.",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 133399,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 1195584820,
+      "name": "otellix",
+      "url": "https://github.com/oluwajubelo1/otellix",
+      "description": "Public GitHub software project in Artificial Intelligence.",
+      "category": "Artificial Intelligence",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 26884954,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 1192573100,
+      "name": "routex",
+      "url": "https://github.com/Ad3bay0c/routex",
+      "description": "Public GitHub software project in Artificial Intelligence.",
+      "category": "Artificial Intelligence",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 45665848,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 1283852380,
+      "name": "semantic-search",
+      "url": "https://github.com/DavidBelicza/semantic-search",
+      "description": "Public GitHub software project in Data and Databases.",
+      "category": "Data and Databases",
+      "topics": [
+        "database"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 5840286,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 1264922986,
+      "name": "skillreaper",
+      "url": "https://github.com/thousandflowers/skillreaper",
+      "description": "Public GitHub software project in Developer Tools.",
+      "category": "Developer Tools",
+      "topics": [
+        "cli",
+        "developer-tools"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 104426696,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 1169191142,
+      "name": "core",
+      "url": "https://github.com/Smeldr/core",
+      "description": "Public GitHub software project in Artificial Intelligence.",
+      "category": "Artificial Intelligence",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 287727707,
+      "owner_type": "Organization",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 1162272375,
+      "name": "snip",
+      "url": "https://github.com/edouard-claude/snip",
+      "description": "Public GitHub software project in Developer Tools.",
+      "category": "Developer Tools",
+      "topics": [
+        "cli",
+        "developer-tools"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 1480035,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 1267688522,
+      "name": "thermal",
+      "url": "https://github.com/jadmadi/thermal",
+      "description": "Public GitHub software project in Developer Tools.",
+      "category": "Developer Tools",
+      "topics": [
+        "cli",
+        "developer-tools"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 29486218,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 983515771,
+      "name": "trpc-agent-go",
+      "url": "https://github.com/trpc-group/trpc-agent-go",
+      "description": "Public GitHub software project in Artificial Intelligence.",
+      "category": "Artificial Intelligence",
+      "topics": [
+        "library",
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 140800716,
+      "owner_type": "Organization",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 1242551488,
+      "name": "web-researcher-mcp",
+      "url": "https://github.com/zoharbabin/web-researcher-mcp",
+      "description": "Public GitHub software project in Artificial Intelligence.",
+      "category": "Artificial Intelligence",
+      "topics": [
+        "frontend",
+        "web"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 150514,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 1232424106,
+      "name": "zenflow",
+      "url": "https://github.com/zendev-sh/zenflow",
+      "description": "Public GitHub software project in Artificial Intelligence.",
+      "category": "Artificial Intelligence",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 261401316,
+      "owner_type": "Organization",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 701495371,
+      "name": "beep",
+      "url": "https://github.com/gopxl/beep",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "category": "Libraries and Frameworks",
+      "topics": [
+        "library"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 147197133,
+      "owner_type": "Organization",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 6496448,
+      "name": "flac",
+      "url": "https://github.com/mewkiz/flac",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "category": "Libraries and Frameworks",
+      "topics": [
+        "library"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 1418880,
+      "owner_type": "Organization",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 63074202,
+      "name": "gaad",
+      "url": "https://github.com/Comcast/gaad",
+      "description": "Public GitHub software project in Multimedia.",
+      "category": "Multimedia",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 709212,
+      "owner_type": "Organization",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 1302441753,
+      "name": "go-aac",
+      "url": "https://github.com/tphakala/go-aac",
+      "description": "Public GitHub software project in Multimedia.",
+      "category": "Multimedia",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 7030001,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 1103227751,
+      "name": "go-audio-resampler",
+      "url": "https://github.com/tphakala/go-audio-resampler",
+      "description": "Public GitHub software project in Multimedia.",
+      "category": "Multimedia",
+      "topics": [
+        "library",
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 7030001,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 1302549402,
+      "name": "go-flac",
+      "url": "https://github.com/tphakala/go-flac",
+      "description": "Public GitHub software project in Multimedia.",
+      "category": "Multimedia",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 7030001,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 336628482,
+      "name": "go-mpris",
+      "url": "https://github.com/leberKleber/go-mpris",
+      "description": "Public GitHub software project in Other Software.",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 4190961,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 1302488307,
+      "name": "go-opus",
+      "url": "https://github.com/tphakala/go-opus",
+      "description": "Public GitHub software project in Multimedia.",
+      "category": "Multimedia",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 7030001,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 1291003801,
+      "name": "go-resample",
+      "url": "https://github.com/gojargo/go-resample",
+      "description": "Public GitHub software project in Multimedia.",
+      "category": "Multimedia",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 294862831,
+      "owner_type": "Organization",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 1306398081,
+      "name": "go-wav",
+      "url": "https://github.com/tphakala/go-wav",
+      "description": "Public GitHub software project in Multimedia.",
+      "category": "Multimedia",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 7030001,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 277212057,
+      "name": "GoAudio",
+      "url": "https://github.com/DylanMeeus/GoAudio",
+      "description": "Public GitHub software project in Multimedia.",
+      "category": "Multimedia",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 2179051,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 1015796704,
+      "name": "gocue",
+      "url": "https://github.com/iSerganov/gocue",
+      "description": "Public GitHub software project in Developer Tools.",
+      "category": "Developer Tools",
+      "topics": [
+        "cli",
+        "developer-tools"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 41109559,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 74303288,
+      "name": "gosamplerate",
+      "url": "https://github.com/dh1tw/gosamplerate",
+      "description": "Public GitHub software project in Multimedia.",
+      "category": "Multimedia",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 5188703,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 58877778,
+      "name": "id3v2",
+      "url": "https://github.com/n10v/id3v2",
+      "description": "Public GitHub software project in Multimedia.",
+      "category": "Multimedia",
+      "topics": [
+        "library",
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 13235519,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 110151465,
+      "name": "malgo",
+      "url": "https://github.com/gen2brain/malgo",
+      "description": "Public GitHub software project in Multimedia.",
+      "category": "Multimedia",
+      "topics": [
+        "library",
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 17418,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 119030622,
+      "name": "minimp3",
+      "url": "https://github.com/tosone/minimp3",
+      "description": "Public GitHub software project in Other Software.",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 5346506,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 54086876,
+      "name": "music-theory",
+      "url": "https://github.com/go-music-theory/music-theory",
+      "description": "Public GitHub software project in Multimedia.",
+      "category": "Multimedia",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 17894549,
+      "owner_type": "Organization",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 90259571,
+      "name": "oto",
+      "url": "https://github.com/ebitengine/oto",
+      "description": "Public GitHub software project in Multimedia.",
+      "category": "Multimedia",
+      "topics": [
+        "library",
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 106237124,
+      "owner_type": "Organization",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 42573351,
+      "name": "portaudio",
+      "url": "https://github.com/gordonklaus/portaudio",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "category": "Libraries and Frameworks",
+      "topics": [
+        "library",
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 1638352,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 1154619863,
+      "name": "Voxray",
+      "url": "https://github.com/Voxray-AI/Voxray",
+      "description": "Public GitHub software project in Artificial Intelligence.",
+      "category": "Artificial Intelligence",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 264815197,
+      "owner_type": "Organization",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 28735637,
+      "name": "authboss",
+      "url": "https://github.com/aarondl/authboss",
+      "description": "Public GitHub software project in Other Software.",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 699706,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 1079773297,
+      "name": "authula",
+      "url": "https://github.com/Authula/authula",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "category": "Libraries and Frameworks",
+      "topics": [
+        "api",
+        "backend",
+        "library",
+        "open-source",
+        "privacy",
+        "security"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 241496435,
+      "owner_type": "Organization",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 163521841,
+      "name": "branca",
+      "url": "https://github.com/essentialkaos/branca",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "category": "Libraries and Frameworks",
+      "topics": [
+        "api",
+        "backend"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 1436557,
+      "owner_type": "Organization",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 98088195,
+      "name": "branca-spec",
+      "url": "https://github.com/tuupola/branca-spec",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "category": "Libraries and Frameworks",
+      "topics": [
+        "api",
+        "backend"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 21913,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 87617508,
+      "name": "casbin",
+      "url": "https://github.com/apache/casbin",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "category": "Libraries and Frameworks",
+      "topics": [
+        "library",
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 47359,
+      "owner_type": "Organization",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 106274784,
+      "name": "cookiestxt",
+      "url": "https://github.com/mengzhuo/cookiestxt",
+      "description": "Public GitHub software project in Other Software.",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 885662,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 809040130,
+      "name": "go-githubauth",
+      "url": "https://github.com/jferrl/go-githubauth",
+      "description": "Public GitHub software project in Other Software.",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 11947258,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 263906148,
+      "name": "go-guardian",
+      "url": "https://github.com/shaj13/go-guardian",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "category": "Libraries and Frameworks",
+      "topics": [
+        "api",
+        "backend",
+        "frontend",
+        "library",
+        "open-source",
+        "web"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 65346528,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 899767004,
+      "name": "go-iam",
+      "url": "https://github.com/melvinodsa/go-iam",
+      "description": "Public GitHub software project in Other Software.",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 7814072,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 285864234,
+      "name": "go-jose",
+      "url": "https://github.com/go-jose/go-jose",
+      "description": "Public GitHub software project in Other Software.",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 68707210,
+      "owner_type": "Organization",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 1009174412,
+      "name": "go-jwt",
+      "url": "https://github.com/deatil/go-jwt",
+      "description": "Public GitHub software project in Web Applications.",
+      "category": "Web Applications",
+      "topics": [
+        "frontend",
+        "library",
+        "open-source",
+        "web"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 24578855,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 989466496,
+      "name": "go-jwt",
+      "url": "https://github.com/pardnchiu/go-jwt",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "category": "Libraries and Frameworks",
+      "topics": [
+        "library",
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 25631760,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 676199220,
+      "name": "goiabada",
+      "url": "https://github.com/leodip/goiabada",
+      "description": "Public GitHub software project in Security and Privacy.",
+      "category": "Security and Privacy",
+      "topics": [
+        "privacy",
+        "security"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 4070415,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 37897520,
+      "name": "gologin",
+      "url": "https://github.com/dghubble/gologin",
+      "description": "Public GitHub software project in Other Software.",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 2253428,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 15450288,
+      "name": "gorbac",
+      "url": "https://github.com/mikespook/gorbac",
+      "description": "Public GitHub software project in Other Software.",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 675230,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 499598376,
+      "name": "gosession",
+      "url": "https://github.com/Kwynto/gosession",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "category": "Libraries and Frameworks",
+      "topics": [
+        "library"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 31433211,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 25225549,
+      "name": "goth",
+      "url": "https://github.com/markbates/goth",
+      "description": "Public GitHub software project in Web Applications.",
+      "category": "Web Applications",
+      "topics": [
+        "frontend",
+        "web"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 3528,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 143336943,
+      "name": "jeff",
+      "url": "https://github.com/abraithwaite/jeff",
+      "description": "Public GitHub software project in Web Applications.",
+      "category": "Web Applications",
+      "topics": [
+        "frontend",
+        "web"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 3791413,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 126172102,
+      "name": "jwt",
+      "url": "https://github.com/pascaldekloe/jwt",
+      "description": "Public GitHub software project in Web Applications.",
+      "category": "Web Applications",
+      "topics": [
+        "frontend",
+        "library",
+        "open-source",
+        "web"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 4867072,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 197966460,
+      "name": "jwt",
+      "url": "https://github.com/cristalhq/jwt",
+      "description": "Public GitHub software project in Web Applications.",
+      "category": "Web Applications",
+      "topics": [
+        "frontend",
+        "web"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 44873319,
+      "owner_type": "Organization",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 62676285,
+      "name": "jwt-auth",
+      "url": "https://github.com/adam-hanna/jwt-auth",
+      "description": "Public GitHub software project in Web Applications.",
+      "category": "Web Applications",
+      "topics": [
+        "frontend",
+        "web"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 5436950,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 368683828,
+      "name": "jwt",
+      "url": "https://github.com/golang-jwt/jwt",
+      "description": "Public GitHub software project in Security and Privacy.",
+      "category": "Security and Privacy",
+      "topics": [
+        "frontend",
+        "privacy",
+        "security",
+        "web"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 84194169,
+      "owner_type": "Organization",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 45516769,
+      "name": "jwx",
+      "url": "https://github.com/lestrrat-go/jwx",
+      "description": "Public GitHub software project in Security and Privacy.",
+      "category": "Security and Privacy",
+      "topics": [
+        "javascript"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 36653903,
+      "owner_type": "Organization",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 125619154,
+      "name": "keto",
+      "url": "https://github.com/ory/keto",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "category": "Libraries and Frameworks",
+      "topics": [
+        "api",
+        "backend"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 25334553,
+      "owner_type": "Organization",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 73474882,
+      "name": "loginsrv",
+      "url": "https://github.com/qvest-digital/loginsrv",
+      "description": "Public GitHub software project in Other Software.",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 4291396,
+      "owner_type": "Organization",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 1127071770,
+      "name": "melange",
+      "url": "https://github.com/pthm/melange",
+      "description": "Public GitHub software project in Data and Databases.",
+      "category": "Data and Databases",
+      "topics": [
+        "database"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 1657409,
+      "owner_type": "User",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 18765044,
+      "name": "oauth2",
+      "url": "https://github.com/golang/oauth2",
+      "description": "Public GitHub software project in Other Software.",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 4314092,
+      "owner_type": "Organization",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 221917370,
+      "name": "oidc",
+      "url": "https://github.com/zitadel/oidc",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "category": "Libraries and Frameworks",
+      "topics": [
+        "library",
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "source": "discovered",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "owner_id": 70011121,
+      "owner_type": "Organization",
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
         "classification_version": "1.1.0"
       }
     }

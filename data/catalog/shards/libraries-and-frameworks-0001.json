@@ -1,10 +1,36 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T15:39:32Z",
+  "generated_at": "2026-12-05T15:44:24Z",
   "category": "Libraries and Frameworks",
   "offset": 0,
-  "count": 32,
+  "count": 49,
   "projects": [
+    {
+      "repository_id": 1180653673,
+      "name": "agent-sdk-go",
+      "url": "https://github.com/agenticenv/agent-sdk-go",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "category": "Libraries and Frameworks",
+      "topics": [
+        "library",
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
     {
       "repository_id": 1193962821,
       "name": "alivejTUI",
@@ -54,6 +80,61 @@
         "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
         "source_license": "CC-BY-SA-4.0",
         "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 1079773297,
+      "name": "authula",
+      "url": "https://github.com/Authula/authula",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "category": "Libraries and Frameworks",
+      "topics": [
+        "api",
+        "backend",
+        "library",
+        "open-source",
+        "privacy",
+        "security"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 21540759,
+      "name": "awesome-go",
+      "url": "https://github.com/avelino/awesome-go",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "category": "Libraries and Frameworks",
+      "topics": [
+        "library"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
         "classification_version": "1.1.0"
       }
     },
@@ -110,6 +191,83 @@
       }
     },
     {
+      "repository_id": 701495371,
+      "name": "beep",
+      "url": "https://github.com/gopxl/beep",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "category": "Libraries and Frameworks",
+      "topics": [
+        "library"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 163521841,
+      "name": "branca",
+      "url": "https://github.com/essentialkaos/branca",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "category": "Libraries and Frameworks",
+      "topics": [
+        "api",
+        "backend"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 98088195,
+      "name": "branca-spec",
+      "url": "https://github.com/tuupola/branca-spec",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "category": "Libraries and Frameworks",
+      "topics": [
+        "api",
+        "backend"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
       "repository_id": 27954927,
       "name": "caffeine",
       "url": "https://github.com/ben-manes/caffeine",
@@ -132,6 +290,32 @@
         "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
         "source_license": "CC-BY-SA-4.0",
         "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 87617508,
+      "name": "casbin",
+      "url": "https://github.com/apache/casbin",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "category": "Libraries and Frameworks",
+      "topics": [
+        "library",
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
         "classification_version": "1.1.0"
       }
     },
@@ -164,6 +348,164 @@
       }
     },
     {
+      "repository_id": 1151557572,
+      "name": "codex-sdk-go",
+      "url": "https://github.com/pmenglund/codex-sdk-go",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "category": "Libraries and Frameworks",
+      "topics": [
+        "library"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 104307778,
+      "name": "ergo",
+      "url": "https://github.com/ergo-services/ergo",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "category": "Libraries and Frameworks",
+      "topics": [
+        "library",
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 6496448,
+      "name": "flac",
+      "url": "https://github.com/mewkiz/flac",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "category": "Libraries and Frameworks",
+      "topics": [
+        "library"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 263906148,
+      "name": "go-guardian",
+      "url": "https://github.com/shaj13/go-guardian",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "category": "Libraries and Frameworks",
+      "topics": [
+        "api",
+        "backend",
+        "frontend",
+        "library",
+        "open-source",
+        "web"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 989466496,
+      "name": "go-jwt",
+      "url": "https://github.com/pardnchiu/go-jwt",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "category": "Libraries and Frameworks",
+      "topics": [
+        "library",
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 562602746,
+      "name": "goakt",
+      "url": "https://github.com/Tochemey/goakt",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "category": "Libraries and Frameworks",
+      "topics": [
+        "library",
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
       "repository_id": 26181278,
       "name": "google-cloud-java",
       "url": "https://github.com/googleapis/google-cloud-java",
@@ -186,6 +528,31 @@
         "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
         "source_license": "CC-BY-SA-4.0",
         "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 499598376,
+      "name": "gosession",
+      "url": "https://github.com/Kwynto/gosession",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "category": "Libraries and Frameworks",
+      "topics": [
+        "library"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
         "classification_version": "1.1.0"
       }
     },
@@ -421,6 +788,32 @@
       }
     },
     {
+      "repository_id": 125619154,
+      "name": "keto",
+      "url": "https://github.com/ory/keto",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "category": "Libraries and Frameworks",
+      "topics": [
+        "api",
+        "backend"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
       "repository_id": 38230607,
       "name": "lanterna",
       "url": "https://github.com/mabe02/lanterna",
@@ -575,6 +968,58 @@
         "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
         "source_license": "CC-BY-SA-4.0",
         "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 221917370,
+      "name": "oidc",
+      "url": "https://github.com/zitadel/oidc",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "category": "Libraries and Frameworks",
+      "topics": [
+        "library",
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 42573351,
+      "name": "portaudio",
+      "url": "https://github.com/gordonklaus/portaudio",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "category": "Libraries and Frameworks",
+      "topics": [
+        "library",
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
         "classification_version": "1.1.0"
       }
     },

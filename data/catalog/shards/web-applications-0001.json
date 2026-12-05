@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T15:39:32Z",
+  "generated_at": "2026-12-05T15:44:24Z",
   "category": "Web Applications",
   "offset": 0,
-  "count": 3,
+  "count": 9,
   "projects": [
     {
       "repository_id": 71215156,
@@ -78,6 +78,166 @@
         "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
         "source_license": "CC-BY-SA-4.0",
         "discovered_at": "2026-12-05T15:28:48Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 1009174412,
+      "name": "go-jwt",
+      "url": "https://github.com/deatil/go-jwt",
+      "description": "Public GitHub software project in Web Applications.",
+      "category": "Web Applications",
+      "topics": [
+        "frontend",
+        "library",
+        "open-source",
+        "web"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 25225549,
+      "name": "goth",
+      "url": "https://github.com/markbates/goth",
+      "description": "Public GitHub software project in Web Applications.",
+      "category": "Web Applications",
+      "topics": [
+        "frontend",
+        "web"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 143336943,
+      "name": "jeff",
+      "url": "https://github.com/abraithwaite/jeff",
+      "description": "Public GitHub software project in Web Applications.",
+      "category": "Web Applications",
+      "topics": [
+        "frontend",
+        "web"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 126172102,
+      "name": "jwt",
+      "url": "https://github.com/pascaldekloe/jwt",
+      "description": "Public GitHub software project in Web Applications.",
+      "category": "Web Applications",
+      "topics": [
+        "frontend",
+        "library",
+        "open-source",
+        "web"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 197966460,
+      "name": "jwt",
+      "url": "https://github.com/cristalhq/jwt",
+      "description": "Public GitHub software project in Web Applications.",
+      "category": "Web Applications",
+      "topics": [
+        "frontend",
+        "web"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 62676285,
+      "name": "jwt-auth",
+      "url": "https://github.com/adam-hanna/jwt-auth",
+      "description": "Public GitHub software project in Web Applications.",
+      "category": "Web Applications",
+      "topics": [
+        "frontend",
+        "web"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
         "classification_version": "1.1.0"
       }
     }

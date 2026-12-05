@@ -1,0 +1,338 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-05T15:44:24Z",
+  "category": "Multimedia",
+  "offset": 0,
+  "count": 13,
+  "projects": [
+    {
+      "repository_id": 63074202,
+      "name": "gaad",
+      "url": "https://github.com/Comcast/gaad",
+      "description": "Public GitHub software project in Multimedia.",
+      "category": "Multimedia",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 1302441753,
+      "name": "go-aac",
+      "url": "https://github.com/tphakala/go-aac",
+      "description": "Public GitHub software project in Multimedia.",
+      "category": "Multimedia",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 1103227751,
+      "name": "go-audio-resampler",
+      "url": "https://github.com/tphakala/go-audio-resampler",
+      "description": "Public GitHub software project in Multimedia.",
+      "category": "Multimedia",
+      "topics": [
+        "library",
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 1302549402,
+      "name": "go-flac",
+      "url": "https://github.com/tphakala/go-flac",
+      "description": "Public GitHub software project in Multimedia.",
+      "category": "Multimedia",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 1302488307,
+      "name": "go-opus",
+      "url": "https://github.com/tphakala/go-opus",
+      "description": "Public GitHub software project in Multimedia.",
+      "category": "Multimedia",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 1291003801,
+      "name": "go-resample",
+      "url": "https://github.com/gojargo/go-resample",
+      "description": "Public GitHub software project in Multimedia.",
+      "category": "Multimedia",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 1306398081,
+      "name": "go-wav",
+      "url": "https://github.com/tphakala/go-wav",
+      "description": "Public GitHub software project in Multimedia.",
+      "category": "Multimedia",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 277212057,
+      "name": "GoAudio",
+      "url": "https://github.com/DylanMeeus/GoAudio",
+      "description": "Public GitHub software project in Multimedia.",
+      "category": "Multimedia",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 74303288,
+      "name": "gosamplerate",
+      "url": "https://github.com/dh1tw/gosamplerate",
+      "description": "Public GitHub software project in Multimedia.",
+      "category": "Multimedia",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 58877778,
+      "name": "id3v2",
+      "url": "https://github.com/n10v/id3v2",
+      "description": "Public GitHub software project in Multimedia.",
+      "category": "Multimedia",
+      "topics": [
+        "library",
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 110151465,
+      "name": "malgo",
+      "url": "https://github.com/gen2brain/malgo",
+      "description": "Public GitHub software project in Multimedia.",
+      "category": "Multimedia",
+      "topics": [
+        "library",
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 54086876,
+      "name": "music-theory",
+      "url": "https://github.com/go-music-theory/music-theory",
+      "description": "Public GitHub software project in Multimedia.",
+      "category": "Multimedia",
+      "topics": [
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 90259571,
+      "name": "oto",
+      "url": "https://github.com/ebitengine/oto",
+      "description": "Public GitHub software project in Multimedia.",
+      "category": "Multimedia",
+      "topics": [
+        "library",
+        "open-source"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
+        "classification_version": "1.1.0"
+      }
+    }
+  ]
+}

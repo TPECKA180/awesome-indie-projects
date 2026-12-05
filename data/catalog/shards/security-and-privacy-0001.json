@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T15:39:32Z",
+  "generated_at": "2026-12-05T15:44:24Z",
   "category": "Security and Privacy",
   "offset": 0,
-  "count": 44,
+  "count": 47,
   "projects": [
     {
       "repository_id": 31452467,
@@ -414,6 +414,32 @@
       }
     },
     {
+      "repository_id": 676199220,
+      "name": "goiabada",
+      "url": "https://github.com/leodip/goiabada",
+      "description": "Public GitHub software project in Security and Privacy.",
+      "category": "Security and Privacy",
+      "topics": [
+        "privacy",
+        "security"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
       "repository_id": 74905947,
       "name": "juice-shop-ctf",
       "url": "https://github.com/juice-shop/juice-shop-ctf",
@@ -435,6 +461,59 @@
         "source_commit_sha": "eb504b242be3918cbd46e1a5a6274671f477071f",
         "source_license": "CC0-1.0",
         "discovered_at": "2026-12-05T15:37:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 368683828,
+      "name": "jwt",
+      "url": "https://github.com/golang-jwt/jwt",
+      "description": "Public GitHub software project in Security and Privacy.",
+      "category": "Security and Privacy",
+      "topics": [
+        "frontend",
+        "privacy",
+        "security",
+        "web"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 45516769,
+      "name": "jwx",
+      "url": "https://github.com/lestrrat-go/jwx",
+      "description": "Public GitHub software project in Security and Privacy.",
+      "category": "Security and Privacy",
+      "topics": [
+        "javascript"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
         "classification_version": "1.1.0"
       }
     },

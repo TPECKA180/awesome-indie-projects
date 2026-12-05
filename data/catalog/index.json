@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T15:39:32Z",
-  "count": 189,
+  "generated_at": "2026-12-05T15:44:24Z",
+  "count": 287,
   "shard_size": 500,
   "categories": [
     {
       "category": "Artificial Intelligence",
       "slug": "artificial-intelligence",
-      "count": 10,
+      "count": 41,
       "shards": [
         {
           "path": "data/catalog/shards/artificial-intelligence-0001.json",
-          "count": 10
+          "count": 41
         }
       ]
     },
@@ -30,11 +30,11 @@
     {
       "category": "Data and Databases",
       "slug": "data-and-databases",
-      "count": 4,
+      "count": 7,
       "shards": [
         {
           "path": "data/catalog/shards/data-and-databases-0001.json",
-          "count": 4
+          "count": 7
         }
       ]
     },
@@ -63,11 +63,11 @@
     {
       "category": "Developer Tools",
       "slug": "developer-tools",
-      "count": 8,
+      "count": 14,
       "shards": [
         {
           "path": "data/catalog/shards/developer-tools-0001.json",
-          "count": 8
+          "count": 14
         }
       ]
     },
@@ -102,11 +102,11 @@
     {
       "category": "Libraries and Frameworks",
       "slug": "libraries-and-frameworks",
-      "count": 32,
+      "count": 49,
       "shards": [
         {
           "path": "data/catalog/shards/libraries-and-frameworks-0001.json",
-          "count": 32
+          "count": 49
         }
       ]
     },
@@ -130,8 +130,13 @@
     {
       "category": "Multimedia",
       "slug": "multimedia",
-      "count": 0,
-      "shards": []
+      "count": 13,
+      "shards": [
+        {
+          "path": "data/catalog/shards/multimedia-0001.json",
+          "count": 13
+        }
+      ]
     },
     {
       "category": "Operating Systems",
@@ -147,22 +152,22 @@
     {
       "category": "Other Software",
       "slug": "other-software",
-      "count": 71,
+      "count": 89,
       "shards": [
         {
           "path": "data/catalog/shards/other-software-0001.json",
-          "count": 71
+          "count": 89
         }
       ]
     },
     {
       "category": "Productivity",
       "slug": "productivity",
-      "count": 1,
+      "count": 2,
       "shards": [
         {
           "path": "data/catalog/shards/productivity-0001.json",
-          "count": 1
+          "count": 2
         }
       ]
     },
@@ -175,22 +180,22 @@
     {
       "category": "Security and Privacy",
       "slug": "security-and-privacy",
-      "count": 44,
+      "count": 47,
       "shards": [
         {
           "path": "data/catalog/shards/security-and-privacy-0001.json",
-          "count": 44
+          "count": 47
         }
       ]
     },
     {
       "category": "Web Applications",
       "slug": "web-applications",
-      "count": 3,
+      "count": 9,
       "shards": [
         {
           "path": "data/catalog/shards/web-applications-0001.json",
-          "count": 3
+          "count": 9
         }
       ]
     }

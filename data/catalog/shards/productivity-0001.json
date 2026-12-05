@@ -1,10 +1,35 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T15:39:32Z",
+  "generated_at": "2026-12-05T15:44:24Z",
   "category": "Productivity",
   "offset": 0,
-  "count": 1,
+  "count": 2,
   "projects": [
+    {
+      "repository_id": 1151293632,
+      "name": "Aetheris",
+      "url": "https://github.com/Colin4k1024/Aetheris",
+      "description": "Public GitHub software project in Productivity.",
+      "category": "Productivity",
+      "topics": [
+        "productivity"
+      ],
+      "status": "active",
+      "added_at": "2026-12-05T15:42:49Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "source_repository": "avelino/awesome-go",
+        "source_url": "https://github.com/avelino/awesome-go",
+        "source_file": "README.md",
+        "source_commit_sha": "34db070f3f30509fcc130059720daf8e405b7069",
+        "source_license": "MIT",
+        "discovered_at": "2026-12-05T15:42:49Z",
+        "classification_version": "1.1.0"
+      }
+    },
     {
       "repository_id": 854337508,
       "name": "spring-ai-alibaba",
