@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T15:44:24Z",
+  "generated_at": "2026-12-05T18:33:27Z",
   "category": "Desktop Applications",
   "offset": 0,
   "count": 2,
@@ -9,12 +9,48 @@
       "repository_id": 1088150246,
       "name": "anahata-asi",
       "url": "https://github.com/anahata-os/anahata-asi",
-      "description": "Public GitHub software project in Desktop Applications.",
+      "description": "Anahata ASI - Artificial Super Intelligence - Cross-Platform, Modular, Enterprise Ready, Open Source, Pure Java, AGI and ASI Containers. Context Window Garbage Collector, Stateful Toolkits, Flight Recorder.  Autonomous Observable Auditable JVM Agent with JIT java code execution. Anahata ASI SDK, Anahata ASI Desktop, Anahata ASI Studio - NetBeans. ",
+      "github_description": "Anahata ASI - Artificial Super Intelligence - Cross-Platform, Modular, Enterprise Ready, Open Source, Pure Java, AGI and ASI Containers. Context Window Garbage Collector, Stateful Toolkits, Flight Recorder.  Autonomous Observable Auditable JVM Agent with JIT java code execution. Anahata ASI SDK, Anahata ASI Desktop, Anahata ASI Studio - NetBeans. ",
       "category": "Desktop Applications",
       "topics": [
         "cross-platform",
         "desktop"
       ],
+      "github_topics": [
+        "claude",
+        "deepseek-harness",
+        "gemini",
+        "glm",
+        "grok",
+        "happyhorse",
+        "huggingface",
+        "ibm-granite",
+        "intellij",
+        "java",
+        "kimi",
+        "minimax",
+        "mistral",
+        "netbeans",
+        "ollama",
+        "openrouter",
+        "qwen",
+        "seedance",
+        "zhipu"
+      ],
+      "aip_tags": [
+        "cross-platform",
+        "desktop"
+      ],
+      "languages": [
+        "CSS",
+        "HTML",
+        "Java",
+        "JavaScript"
+      ],
+      "license": {
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:28:48Z",
       "author_user_id": null,
@@ -35,12 +71,39 @@
       "repository_id": 12231724,
       "name": "protege",
       "url": "https://github.com/protegeproject/protege",
-      "description": "Public GitHub software project in Desktop Applications.",
+      "description": "Protege Desktop",
+      "github_description": "Protege Desktop",
       "category": "Desktop Applications",
       "topics": [
         "cross-platform",
         "desktop"
       ],
+      "github_topics": [
+        "java",
+        "knowledge-graph",
+        "knowledge-management",
+        "obo",
+        "ontology",
+        "ontology-engineering",
+        "owl",
+        "protege",
+        "protege-desktop",
+        "rdf",
+        "reasoning",
+        "semantics"
+      ],
+      "aip_tags": [
+        "cross-platform",
+        "desktop"
+      ],
+      "languages": [
+        "HTML",
+        "Java"
+      ],
+      "license": {
+        "spdx_id": "NOASSERTION",
+        "name": "Other"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:28:48Z",
       "author_user_id": null,

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T15:44:24Z",
+  "generated_at": "2026-12-05T18:33:27Z",
   "category": "Hardware and Embedded",
   "offset": 0,
   "count": 1,
@@ -9,11 +9,27 @@
       "repository_id": 14434734,
       "name": "binwalk",
       "url": "https://github.com/ReFirmLabs/binwalk",
-      "description": "Public GitHub software project in Hardware and Embedded.",
+      "description": "Firmware Analysis Tool",
+      "github_description": "Firmware Analysis Tool",
       "category": "Hardware and Embedded",
       "topics": [
         "embedded"
       ],
+      "github_topics": [
+        "embedded"
+      ],
+      "aip_tags": [
+        "embedded"
+      ],
+      "languages": [
+        "Dockerfile",
+        "Rust",
+        "Shell"
+      ],
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:37:49Z",
       "author_user_id": null,

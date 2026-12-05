@@ -1,0 +1,91 @@
+# Awesome Indie Projects — compact directory
+
+Generated from `data/catalog/projects.json`.
+
+- [nipe](https://github.com/htrgouvea/nipe) — Security and Privacy — An engine to make Tor network your default gateway
+- [nozzlr](https://github.com/intrd/nozzlr) — Libraries and Frameworks — DEPRECATED, Nozzlr is a bruteforce framework, trully modular and script-friendly
+- [nullaway](https://github.com/apache/nullaway) — Mobile Applications — A tool to help eliminate NullPointerExceptions (NPEs) in your Java code with low build-time overhead
+- [nyagram](https://github.com/Kaleert/nyagram) — Libraries and Frameworks — Modern & Powerful Telegram-bot-api framework/library with custom features!
+- [oauth2](https://github.com/golang/oauth2) — Other Software — Go OAuth2
+- [objection](https://github.com/sensepost/objection) — Mobile Applications — 📱 objection - runtime mobile exploration
+- [oidc](https://github.com/zitadel/oidc) — Libraries and Frameworks — Easy to use OpenID Connect client and server library written for Go and certified by the OpenID Foundation
+- [ollama](https://github.com/ollama/ollama) — Artificial Intelligence — Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.
+- [ollamafarm](https://github.com/presbrey/ollamafarm) — Other Software — Manage and use multiple Ollama instances with automatic offline detection/failover and model availability tracking
+- [one\_gadget](https://github.com/david942j/one_gadget) — Security and Privacy — The best tool for finding one gadget RCE in libc.so.6
+- [opentaint](https://github.com/seqra/opentaint) — Security and Privacy — The open source taint analysis engine. A formal dataflow analysis tool you can customize and self-host, built so AI agents drive your application security analysis without burning tokens on every scan. AI-ready open source alternative to Se
+- [otellix](https://github.com/oluwajubelo1/otellix) — Artificial Intelligence — OpenTelemetry-native LLM cost tracking, per-user budgets and prompt analytics for Go, with a Laravel Go package and Gin, Echo and Fiber middleware.
+- [oto](https://github.com/ebitengine/oto) — Multimedia — ♪ A low-level library to play sound on multiple platforms ♪
+- [padding-oracle-attacker](https://github.com/KishanBagaria/padding-oracle-attacker) — Security and Privacy — 🔓 CLI tool and library to execute padding oracle attacks easily, with support for concurrent network requests and an elegant UI.
+- [palantir-java-format](https://github.com/palantir/palantir-java-format) — Other Software — A modern, lambda-friendly, 120 character Java formatter.
+- [patator](https://github.com/lanjelot/patator) — Design — Patator is a multi-purpose brute-forcer, with a modular design and a flexible usage.
+- [peda](https://github.com/longld/peda) — Other Software — PEDA - Python Exploit Development Assistance for GDB
+- [picocli](https://github.com/remkop/picocli) — Developer Tools — Picocli is a modern framework for building powerful, user-friendly, GraalVM-enabled command line apps with ease. It supports colors, autocompletion, subcommands, and more. In 1 source file so apps can include as source & avoid adding a depe
+- [picoCTF](https://github.com/CyLabAcademy/picoCTF) — Other Software — The platform used to run picoCTF 2019. (deprecated)
+- [PINCE](https://github.com/korcankaraokcu/PINCE) — Other Software — Reverse engineering tool for Linux
+- [PinCTF](https://github.com/ChrisTheCoolHut/PinCTF) — Security and Privacy — Using Intel's PIN tool to solve CTF problems
+- [plasma](https://github.com/plasma-disassembler/plasma) — Other Software — Plasma is an interactive disassembler for x86/ARM/MIPS. It can generates indented pseudo-code with colored syntax.
+- [pmd](https://github.com/pmd/pmd) — Other Software — An extensible multilanguage static code analyzer.
+- [polyglot-maven](https://github.com/takari/polyglot-maven) — Other Software — Support alternative markup for Apache Maven POM files
+- [portaudio](https://github.com/gordonklaus/portaudio) — Libraries and Frameworks — Go bindings for the PortAudio audio I/O library
+- [protege](https://github.com/protegeproject/protege) — Desktop Applications — Protege Desktop
+- [protoactor-go](https://github.com/asynkron/protoactor-go) — Other Software — Proto Actor - Ultra fast distributed actors for Go, C# and Java/Kotlin
+- [pwndbg](https://github.com/pwndbg/pwndbg) — Security and Privacy — Exploit Development and Reverse Engineering with GDB & LLDB Made Easy
+- [pwntools](https://github.com/Gallopsled/pwntools) — Security and Privacy — CTF framework and exploit development library
+- [pwntools-write-ups](https://github.com/Gallopsled/pwntools-write-ups) — Security and Privacy — A colleciton of CTF write-ups all using pwntools
+- [qira](https://github.com/geohot/qira) — Other Software — QEMU Interactive Runtime Analyser
+- [RABCDAsm](https://github.com/CyberShadow/RABCDAsm) — Other Software — Robust ABC (ActionScript Bytecode) \[Dis-\]Assembler
+- [Raccoon](https://github.com/evyatarmeged/Raccoon) — Security and Privacy — A high performance offensive security tool for reconnaissance and vulnerability scanning
+- [radare2](https://github.com/radareorg/radare2) — Security and Privacy — UNIX-like reverse engineering framework and command-line toolset
+- [RealDiff](https://github.com/issacnitin/RealDiff) — Other Software — Runtime behavior diffs for pull requests
+- [Recaf](https://github.com/Col-E/Recaf) — Developer Tools — The modern Java bytecode editor
+- [RefactorFirst](https://github.com/refactorfirst/RefactorFirst) — Libraries and Frameworks — Identifies and prioritizes Class and Package Cycles and Anti-pattens in Java & Kotlin codebases you should refactor first.
+- [regulus](https://github.com/neul-labs/regulus) — Other Software — The EU & UK compliance plane for Google ADK.
+- [releaserun-cli](https://github.com/Releaserun/releaserun-cli) — Security and Privacy — CLI tool that scans dependency files for EOL status, CVE risk, and health grade
+- [remap](https://github.com/remondis-it/remap) — Libraries and Frameworks — A declarative mapping library to simplify testable object mappings.
+- [revapi](https://github.com/revapi/revapi) — Libraries and Frameworks — Revapi is an API analysis and change tracking tool written in Java. Its focus is mainly on Java language itself but it has been specifically designed to not be limited to just Java. API is much more than just java classes - also various con
+- [rewrite](https://github.com/openrewrite/rewrite) — Other Software — Automated mass refactoring of source code.
+- [RootTheBox](https://github.com/moloch--/RootTheBox) — Security and Privacy — A Game of Hackers (CTF Scoreboard & Game Manager)
+- [ROPgadget](https://github.com/JonathanSalwan/ROPgadget) — Other Software — This tool lets you search your gadgets on your binaries to facilitate your ROP exploitation. ROPgadget supports ELF, PE and Mach-O format on x86, x64, ARM, ARM64, PowerPC, SPARC, MIPS, RISC-V 64, and RISC-V Compressed architectures.
+- [roseau](https://github.com/alien-tools/roseau) — Libraries and Frameworks — Fast and accurate API breaking change and compatibility analysis of Java libraries.
+- [routex](https://github.com/Ad3bay0c/routex) — Artificial Intelligence — Lightweight AI agent runtime for Go. Define multi-agent crews in YAML, run them with goroutines and channels, and let the runtime handle scheduling, parallelism, retries, and observability — without leaving the Go ecosystem.
+- [RsaCtfTool](https://github.com/RsaCtfTool/RsaCtfTool) — Security and Privacy — RSA attack tool (mainly for ctf) - retrieve private key from weak public key and/or uncipher data
+- [rsatool](https://github.com/ius/rsatool) — Other Software — rsatool can be used to calculate RSA and RSA-CRT parameters
+- [scorebot](https://github.com/legitbs/scorebot) — Other Software — Public GitHub software project in Other Software.
+- [SecGen](https://github.com/cliffe/SecGen) — Security and Privacy — Create randomly insecure VMs
+- [semantic-search](https://github.com/DavidBelicza/semantic-search) — Data and Databases — 👀 Semantic search over PDF, Markdown, and source code; chunks and indexes files into AI embeddings in a vector database for meaning-based search.
+- [shadow](https://github.com/GradleUp/shadow) — Other Software — Gradle plugin for creating fat/uber JARs, transforming files, relocating packages, and optimizing with R8/ProGuard. The Gradle counterpart to Maven Shade Plugin.
+- [shellbags](https://github.com/williballenthin/shellbags) — Other Software — Cross-platform, open-source shellbag parser
+- [simple-openai](https://github.com/sashirestela/simple-openai) — Artificial Intelligence — A Java library to use the OpenAI Api in the simplest possible way.
+- [skillreaper](https://github.com/thousandflowers/skillreaper) — Developer Tools — Cut context bloat in your AI-agent stack: find and safely prune unused skills, MCP servers and subagents from real transcript evidence
+- [SmartDeblur](https://github.com/Y-Vladimir/SmartDeblur) — Other Software — Restoration of defocused and blurred photos/images
+- [snip](https://github.com/edouard-claude/snip) — Developer Tools — CLI proxy that reduces LLM token usage by 60-90%. Declarative YAML filters for Claude Code, Cursor, Copilot, Gemini. rtk alternative in Go.
+- [sonar-java](https://github.com/SonarSource/sonar-java) — Security and Privacy — :coffee: SonarSource Static Analyzer for Java Code Quality and Security
+- [spoon](https://github.com/INRIA/spoon) — Libraries and Frameworks — Spoon is a metaprogramming library to analyze and transform Java source code. :spoon: is made with :heart:, :beers: and :sparkles:. It parses source files to build a well-designed AST with powerful analysis and transformation API.
+- [spotbugs](https://github.com/spotbugs/spotbugs) — Other Software — SpotBugs is FindBugs' successor. A tool for static analysis to look for bugs in Java code.
+- [spotless](https://github.com/diffplug/spotless) — Data and Databases — Keep your code spotless
+- [spring-ai](https://github.com/spring-projects/spring-ai) — Artificial Intelligence — An Application Framework for AI Engineering
+- [spring-ai-alibaba](https://github.com/alibaba/spring-ai-alibaba) — Productivity — Agentic AI Framework for Java Developers
+- [sqlmap](https://github.com/sqlmapproject/sqlmap) — Data and Databases — Automatic SQL injection and database takeover tool
+- [StegCracker](https://github.com/Paradoxis/StegCracker) — Security and Privacy — Steganography brute-force utility to uncover hidden data inside files
+- [stegextract](https://github.com/evyatarmeged/stegextract) — Security and Privacy — Detect hidden files and text in images
+- [supercov](https://github.com/supercorp-ai/supercov) — Security and Privacy — Coverage for coding agents
+- [taikai](https://github.com/enofex/taikai) — Libraries and Frameworks — Taikai is an extension of the popular ArchUnit library, offering a comprehensive suite of predefined rules and checks tailored for various technologies.🌟 Star if you like it!
+- [TelegramBots](https://github.com/rubenlagus/TelegramBots) — Libraries and Frameworks — Java library to create bots using Telegram Bots API
+- [thermal](https://github.com/jadmadi/thermal) — Developer Tools — Multi-agent terminal heatmap, token FinOps, workload replay, and verifiable receipts for 15+ agents
+- [toolshref-tools](https://github.com/toolshref-tools/toolshref-tools) — Other Software — Whether you’re debugging, formatting, or converting something, our tools help you get it done quickly and without hassle.
+- [Triton](https://github.com/JonathanSalwan/Triton) — Libraries and Frameworks — Triton is a dynamic binary analysis library. Build your own program analysis tools, automate your reverse engineering, perform software verification or just emulate code.
+- [trpc-agent-go](https://github.com/trpc-group/trpc-agent-go) — Artificial Intelligence — A Go framework for building production agent systems with graph workflows, tools, memory, A2A, AG-UI, MCP, evaluation, and observability.
+- [UglifyJS](https://github.com/mishoo/UglifyJS) — Other Software — JavaScript parser / mangler / compressor / beautifier toolkit
+- [uncompyle](https://github.com/gstarnberger/uncompyle) — Other Software — Python decompiler
+- [usbrip](https://github.com/snovvcrash/usbrip) — Security and Privacy — Tracking history of USB events on GNU/Linux
+- [v0lt](https://github.com/P1kachu/v0lt) — Security and Privacy — Security CTF Toolkit (Not maintained anymore)
+- [volatility](https://github.com/volatilityfoundation/volatility) — Libraries and Frameworks — An advanced memory forensics framework
+- [Voxray](https://github.com/Voxray-AI/Voxray) — Artificial Intelligence — Open-source real-time Voice AI infrastructure in Go. Stream audio via WebRTC or WebSocket, connect STT → LLM → TTS pipelines, and build scalable voice agents and conversational AI applications.
+- [w3af](https://github.com/andresriancho/w3af) — Security and Privacy — w3af: web application attack and audit framework, the open source web vulnerability scanner.
+- [web-researcher-mcp](https://github.com/zoharbabin/web-researcher-mcp) — Artificial Intelligence — Search the web and primary sources, read full pages, and check every citation. MCP server for Claude, Cursor, Codex and more. Runs on your machine.
+- [wiredoctor](https://github.com/ddsha441981/wiredoctor) — Other Software — 🩺 Zero-intrusion runtime diagnostic and architectural analyzer for Spring Boot. Automatically detects cyclic dependencies, proxy overheads, and startup bottlenecks with an interactive physics-based HTML dashboard.
+- [xortool](https://github.com/hellman/xortool) — Security and Privacy — A tool to analyze multi-byte xor cipher
+- [yersinia](https://github.com/tomac/yersinia) — Libraries and Frameworks — A framework for layer 2 attacks
+- [z3](https://github.com/Z3Prover/z3) — Other Software — The Z3 Theorem Prover
+- [zenflow](https://github.com/zendev-sh/zenflow) — Artificial Intelligence — Multi-agent orchestration & workflow engine. Declarative YAML workflows, LLM coordinator with hub-and-spoke mailboxes, race-safe delivery. One YAML file, one Go binary. Runs on any goai-supported provider.
+- [zsteg](https://github.com/zed-0xff/zsteg) — Data and Databases — detect stegano-hidden data in PNG & BMP

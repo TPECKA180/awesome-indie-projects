@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T15:44:24Z",
+  "generated_at": "2026-12-05T18:33:27Z",
   "category": "Developer Tools",
   "offset": 0,
   "count": 14,
@@ -9,12 +9,41 @@
       "repository_id": 1263888224,
       "name": "agy-mcp",
       "url": "https://github.com/tphakala/agy-mcp",
-      "description": "Public GitHub software project in Developer Tools.",
+      "description": "agy-mcp: Model Context Protocol (MCP) server for Google Antigravity CLI (agy) with async supervision and completion wakes.",
+      "github_description": "agy-mcp: Model Context Protocol (MCP) server for Google Antigravity CLI (agy) with async supervision and completion wakes.",
       "category": "Developer Tools",
       "topics": [
         "cli",
         "developer-tools"
       ],
+      "github_topics": [
+        "agy",
+        "ai-agents",
+        "antigravity",
+        "awesome-mcp-servers",
+        "claude",
+        "cli",
+        "code-review",
+        "codex",
+        "copilot",
+        "gemini",
+        "golang",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "model-context-protocol-server"
+      ],
+      "aip_tags": [
+        "cli",
+        "developer-tools"
+      ],
+      "languages": [
+        "Go"
+      ],
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:42:49Z",
       "author_user_id": null,
@@ -35,7 +64,8 @@
       "repository_id": 14363451,
       "name": "airline",
       "url": "https://github.com/rvesse/airline",
-      "description": "Public GitHub software project in Developer Tools.",
+      "description": "Java annotation-based framework for parsing Git like command line structures with deep extensibility",
+      "github_description": "Java annotation-based framework for parsing Git like command line structures with deep extensibility",
       "category": "Developer Tools",
       "topics": [
         "cli",
@@ -43,6 +73,28 @@
         "library",
         "open-source"
       ],
+      "github_topics": [
+        "annotations",
+        "cli",
+        "command-line",
+        "java",
+        "library"
+      ],
+      "aip_tags": [
+        "cli",
+        "developer-tools",
+        "library",
+        "open-source"
+      ],
+      "languages": [
+        "Batchfile",
+        "Java",
+        "Shell"
+      ],
+      "license": {
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:28:48Z",
       "author_user_id": null,
@@ -63,12 +115,34 @@
       "repository_id": 614080411,
       "name": "delta-coverage-plugin",
       "url": "https://github.com/gw-kit/delta-coverage-plugin",
-      "description": "Public GitHub software project in Developer Tools.",
+      "description": "Gradle plugin and CLI for computing code coverage of new/modified code based on a diff",
+      "github_description": "Gradle plugin and CLI for computing code coverage of new/modified code based on a diff",
       "category": "Developer Tools",
       "topics": [
         "cli",
         "developer-tools"
       ],
+      "github_topics": [
+        "code-coverage",
+        "diff",
+        "gradle-plugin",
+        "intellij-coverage",
+        "jacoco",
+        "java",
+        "kotlin"
+      ],
+      "aip_tags": [
+        "cli",
+        "developer-tools"
+      ],
+      "languages": [
+        "Java",
+        "Kotlin"
+      ],
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:28:48Z",
       "author_user_id": null,
@@ -89,11 +163,30 @@
       "repository_id": 1361792,
       "name": "git-commit-id-maven-plugin",
       "url": "https://github.com/git-commit-id/git-commit-id-maven-plugin",
-      "description": "Public GitHub software project in Developer Tools.",
+      "description": "Maven plugin which includes build-time git repository information into an POJO / *.properties). Make your apps tell you which version exactly they were built from! Priceless in large distributed deployments... :-)",
+      "github_description": "Maven plugin which includes build-time git repository information into an POJO / *.properties). Make your apps tell you which version exactly they were built from! Priceless in large distributed deployments... :-)",
       "category": "Developer Tools",
       "topics": [
         "developer-tools"
       ],
+      "github_topics": [
+        "build-automation",
+        "continuous-delivery",
+        "git",
+        "maven",
+        "maven-plugin",
+        "versioning"
+      ],
+      "aip_tags": [
+        "developer-tools"
+      ],
+      "languages": [
+        "Java"
+      ],
+      "license": {
+        "spdx_id": "LGPL-3.0",
+        "name": "GNU Lesser General Public License v3.0"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:28:48Z",
       "author_user_id": null,
@@ -114,12 +207,33 @@
       "repository_id": 1015796704,
       "name": "gocue",
       "url": "https://github.com/iSerganov/gocue",
-      "description": "Public GitHub software project in Developer Tools.",
+      "description": "CLI utility for fast calculation of track cue points, crossfade overlay, ReplayGain, loudness and more.",
+      "github_description": "CLI utility for fast calculation of track cue points, crossfade overlay, ReplayGain, loudness and more.",
       "category": "Developer Tools",
       "topics": [
         "cli",
         "developer-tools"
       ],
+      "github_topics": [
+        "cli",
+        "developer-tools"
+      ],
+      "aip_tags": [
+        "cli",
+        "developer-tools"
+      ],
+      "languages": [
+        "C",
+        "Dockerfile",
+        "Go",
+        "Liquidsoap",
+        "Makefile",
+        "Shell"
+      ],
+      "license": {
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:42:49Z",
       "author_user_id": null,
@@ -140,12 +254,38 @@
       "repository_id": 1205273097,
       "name": "graymatter",
       "url": "https://github.com/angelnicolasc/graymatter",
-      "description": "Public GitHub software project in Developer Tools.",
+      "description": "30 sec to give your AI agents persistent memory. Reduce 90% token consumption while also maintaining quality.",
+      "github_description": "30 sec to give your AI agents persistent memory. Reduce 90% token consumption while also maintaining quality.",
       "category": "Developer Tools",
       "topics": [
         "cli",
         "developer-tools"
       ],
+      "github_topics": [
+        "agent-memory",
+        "ai-agents",
+        "ai-tools",
+        "claude-code",
+        "cli",
+        "context-management",
+        "go",
+        "mcp",
+        "offline-first",
+        "persistent-memory",
+        "self-hosted"
+      ],
+      "aip_tags": [
+        "cli",
+        "developer-tools"
+      ],
+      "languages": [
+        "Go",
+        "TypeScript"
+      ],
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:42:49Z",
       "author_user_id": null,
@@ -166,12 +306,38 @@
       "repository_id": 1272946587,
       "name": "jar-cart",
       "url": "https://github.com/Sudhanshu-Ambastha/jar-cart",
-      "description": "Public GitHub software project in Developer Tools.",
+      "description": "jar-cart, a lightning-fast, no-build Java dependency manager and CLI tool written in Go. Fetch, cache, and run .jar files instantly without Maven or Gradle. ",
+      "github_description": "jar-cart, a lightning-fast, no-build Java dependency manager and CLI tool written in Go. Fetch, cache, and run .jar files instantly without Maven or Gradle. ",
       "category": "Developer Tools",
       "topics": [
         "cli",
         "developer-tools"
       ],
+      "github_topics": [
+        "cli-tool",
+        "dependency-manager",
+        "golang",
+        "jar-files",
+        "javalang",
+        "lightweight",
+        "no-build",
+        "open-source",
+        "package-manager",
+        "prototyping"
+      ],
+      "aip_tags": [
+        "cli",
+        "developer-tools"
+      ],
+      "languages": [
+        "Go",
+        "PowerShell",
+        "Shell"
+      ],
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:28:48Z",
       "author_user_id": null,
@@ -192,11 +358,41 @@
       "repository_id": 1018474240,
       "name": "JHarmonizer",
       "url": "https://github.com/lemon-ant/JHarmonizer",
-      "description": "Public GitHub software project in Developer Tools.",
+      "description": "Make Java source layout deterministic: reorder class members safely, keep accessors together, format java-source, and enforce style in CI.",
+      "github_description": "Make Java source layout deterministic: reorder class members safely, keep accessors together, format java-source, and enforce style in CI.",
       "category": "Developer Tools",
       "topics": [
         "developer-tools"
       ],
+      "github_topics": [
+        "ci-cd-automation",
+        "code-formatter",
+        "code-quality",
+        "developer-tools",
+        "development-tools",
+        "formatter",
+        "java",
+        "java-code-audit",
+        "java-code-formatter",
+        "java-code-quality",
+        "java-development",
+        "java-development-tools",
+        "java-formatter",
+        "java-static-analysis",
+        "maven-plugin",
+        "static-analysis"
+      ],
+      "aip_tags": [
+        "developer-tools"
+      ],
+      "languages": [
+        "Groovy",
+        "Java"
+      ],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:28:48Z",
       "author_user_id": null,
@@ -217,7 +413,8 @@
       "repository_id": 60111626,
       "name": "jline3",
       "url": "https://github.com/jline/jline3",
-      "description": "Public GitHub software project in Developer Tools.",
+      "description": "JLine is a Java library for handling console input.",
+      "github_description": "JLine is a Java library for handling console input.",
       "category": "Developer Tools",
       "topics": [
         "cli",
@@ -225,6 +422,32 @@
         "library",
         "open-source"
       ],
+      "github_topics": [
+        "cli",
+        "console",
+        "java"
+      ],
+      "aip_tags": [
+        "cli",
+        "developer-tools",
+        "library",
+        "open-source"
+      ],
+      "languages": [
+        "Batchfile",
+        "C",
+        "CSS",
+        "Groovy",
+        "Java",
+        "JavaScript",
+        "Makefile",
+        "Shell",
+        "TypeScript"
+      ],
+      "license": {
+        "spdx_id": "NOASSERTION",
+        "name": "Other"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:28:48Z",
       "author_user_id": null,
@@ -245,7 +468,8 @@
       "repository_id": 80640282,
       "name": "picocli",
       "url": "https://github.com/remkop/picocli",
-      "description": "Public GitHub software project in Developer Tools.",
+      "description": "Picocli is a modern framework for building powerful, user-friendly, GraalVM-enabled command line apps with ease. It supports colors, autocompletion, subcommands, and more.  In 1 source file so apps can include as source & avoid adding a dependency. Written in Java, usable from Groovy, Kotlin, Scala, etc. ",
+      "github_description": "Picocli is a modern framework for building powerful, user-friendly, GraalVM-enabled command line apps with ease. It supports colors, autocompletion, subcommands, and more.  In 1 source file so apps can include as source & avoid adding a dependency. Written in Java, usable from Groovy, Kotlin, Scala, etc. ",
       "category": "Developer Tools",
       "topics": [
         "cli",
@@ -253,6 +477,46 @@
         "library",
         "open-source"
       ],
+      "github_topics": [
+        "annotations",
+        "ansi",
+        "ansi-colors",
+        "argument-parsing",
+        "autocomplete",
+        "bash-completion",
+        "cli",
+        "cli-framework",
+        "command-line",
+        "command-line-parser",
+        "commandline",
+        "completion",
+        "executable",
+        "git",
+        "graalvm",
+        "java",
+        "native-image",
+        "options-parsing",
+        "parser",
+        "subcommands"
+      ],
+      "aip_tags": [
+        "cli",
+        "developer-tools",
+        "library",
+        "open-source"
+      ],
+      "languages": [
+        "Groovy",
+        "HTML",
+        "Java",
+        "Kotlin",
+        "Scala",
+        "Shell"
+      ],
+      "license": {
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:28:48Z",
       "author_user_id": null,
@@ -273,11 +537,39 @@
       "repository_id": 98499283,
       "name": "Recaf",
       "url": "https://github.com/Col-E/Recaf",
-      "description": "Public GitHub software project in Developer Tools.",
+      "description": "The modern Java bytecode editor",
+      "github_description": "The modern Java bytecode editor",
       "category": "Developer Tools",
       "topics": [
         "developer-tools"
       ],
+      "github_topics": [
+        "agent",
+        "asm",
+        "bytecode",
+        "bytecode-engineering",
+        "bytecode-manipulation",
+        "decompile",
+        "decompiler",
+        "java",
+        "java-decompiler",
+        "javafx",
+        "javafx-application",
+        "jvm-bytecode",
+        "reverse-engineering",
+        "static-analysis"
+      ],
+      "aip_tags": [
+        "developer-tools"
+      ],
+      "languages": [
+        "CSS",
+        "Java"
+      ],
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:28:48Z",
       "author_user_id": null,
@@ -298,12 +590,48 @@
       "repository_id": 1264922986,
       "name": "skillreaper",
       "url": "https://github.com/thousandflowers/skillreaper",
-      "description": "Public GitHub software project in Developer Tools.",
+      "description": "Cut context bloat in your AI-agent stack: find and safely prune unused skills, MCP servers and subagents from real transcript evidence",
+      "github_description": "Cut context bloat in your AI-agent stack: find and safely prune unused skills, MCP servers and subagents from real transcript evidence",
       "category": "Developer Tools",
       "topics": [
         "cli",
         "developer-tools"
       ],
+      "github_topics": [
+        "agent-skills",
+        "ai-agents",
+        "anthropic",
+        "claude-code",
+        "claude-code-plugin",
+        "cli",
+        "codex",
+        "context-engineering",
+        "context-window",
+        "cursor",
+        "developer-tools",
+        "devtools",
+        "golang",
+        "llm",
+        "mcp",
+        "skills",
+        "subagents",
+        "token-optimization"
+      ],
+      "aip_tags": [
+        "cli",
+        "developer-tools"
+      ],
+      "languages": [
+        "Go",
+        "JavaScript",
+        "Makefile",
+        "Python",
+        "Shell"
+      ],
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:42:49Z",
       "author_user_id": null,
@@ -324,12 +652,48 @@
       "repository_id": 1162272375,
       "name": "snip",
       "url": "https://github.com/edouard-claude/snip",
-      "description": "Public GitHub software project in Developer Tools.",
+      "description": "CLI proxy that reduces LLM token usage by 60-90%. Declarative YAML filters for Claude Code, Cursor, Copilot, Gemini. rtk alternative in Go. ",
+      "github_description": "CLI proxy that reduces LLM token usage by 60-90%. Declarative YAML filters for Claude Code, Cursor, Copilot, Gemini. rtk alternative in Go. ",
       "category": "Developer Tools",
       "topics": [
         "cli",
         "developer-tools"
       ],
+      "github_topics": [
+        "ai-coding",
+        "ai-tools",
+        "aider",
+        "claude-code",
+        "cli",
+        "cline",
+        "codex",
+        "context-window",
+        "copilot",
+        "cursor",
+        "developer-tools",
+        "filter",
+        "gemini",
+        "golang",
+        "llm",
+        "rtk-alternative",
+        "token-optimization",
+        "token-reduction",
+        "windsurf",
+        "yaml"
+      ],
+      "aip_tags": [
+        "cli",
+        "developer-tools"
+      ],
+      "languages": [
+        "Go",
+        "Makefile",
+        "Shell"
+      ],
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:42:49Z",
       "author_user_id": null,
@@ -350,12 +714,47 @@
       "repository_id": 1267688522,
       "name": "thermal",
       "url": "https://github.com/jadmadi/thermal",
-      "description": "Public GitHub software project in Developer Tools.",
+      "description": "Multi-agent terminal heatmap, token FinOps, workload replay, and verifiable receipts for 15+ agents",
+      "github_description": "Multi-agent terminal heatmap, token FinOps, workload replay, and verifiable receipts for 15+ agents",
       "category": "Developer Tools",
       "topics": [
         "cli",
         "developer-tools"
       ],
+      "github_topics": [
+        "agy",
+        "ai-agents",
+        "claude-code",
+        "cli",
+        "codex",
+        "contribution-graph",
+        "developer-tools",
+        "devin",
+        "dsh",
+        "finops",
+        "go",
+        "grok",
+        "heatmap",
+        "hermes",
+        "opencode",
+        "receipts",
+        "streak-tracker",
+        "terminal",
+        "tui",
+        "zed"
+      ],
+      "aip_tags": [
+        "cli",
+        "developer-tools"
+      ],
+      "languages": [
+        "Go",
+        "Shell"
+      ],
+      "license": {
+        "spdx_id": "AGPL-3.0",
+        "name": "GNU Affero General Public License v3.0"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:42:49Z",
       "author_user_id": null,

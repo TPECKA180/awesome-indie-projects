@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T15:44:24Z",
+  "generated_at": "2026-12-05T18:33:27Z",
   "category": "Design",
   "offset": 0,
   "count": 1,
@@ -9,11 +9,28 @@
       "repository_id": 23297444,
       "name": "patator",
       "url": "https://github.com/lanjelot/patator",
-      "description": "Public GitHub software project in Design.",
+      "description": "Patator is a multi-purpose brute-forcer, with a modular design and a flexible usage.",
+      "github_description": "Patator is a multi-purpose brute-forcer, with a modular design and a flexible usage.",
       "category": "Design",
       "topics": [
         "open-source"
       ],
+      "github_topics": [
+        "brute-force",
+        "pentest"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [
+        "Dockerfile",
+        "Python",
+        "Shell"
+      ],
+      "license": {
+        "spdx_id": "GPL-2.0",
+        "name": "GNU General Public License v2.0"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:37:49Z",
       "author_user_id": null,

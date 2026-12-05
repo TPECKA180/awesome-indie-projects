@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T15:44:24Z",
+  "generated_at": "2026-12-05T18:33:27Z",
   "category": "Operating Systems",
   "offset": 0,
   "count": 1,
@@ -9,11 +9,34 @@
       "repository_id": 32572504,
       "name": "commix",
       "url": "https://github.com/commixproject/commix",
-      "description": "Public GitHub software project in Operating Systems.",
+      "description": "Automated Αll-in-One OS command injection exploitation tool.",
+      "github_description": "Automated Αll-in-One OS command injection exploitation tool.",
       "category": "Operating Systems",
       "topics": [
         "python"
       ],
+      "github_topics": [
+        "bugbounty",
+        "command-injection",
+        "commix",
+        "detection",
+        "exploitation",
+        "open-source",
+        "pentesting",
+        "python",
+        "takeover",
+        "vulnerability-scanner"
+      ],
+      "aip_tags": [
+        "python"
+      ],
+      "languages": [
+        "Python"
+      ],
+      "license": {
+        "spdx_id": "NOASSERTION",
+        "name": "Other"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:37:49Z",
       "author_user_id": null,

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T15:44:24Z",
+  "generated_at": "2026-12-05T18:33:27Z",
   "category": "Libraries and Frameworks",
   "offset": 0,
   "count": 49,
@@ -9,12 +9,48 @@
       "repository_id": 1180653673,
       "name": "agent-sdk-go",
       "url": "https://github.com/agenticenv/agent-sdk-go",
-      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "description": "Durable execution framework for AI agents in Go. Keeps agent state, tool calls, and execution loops resilient across process crashes.",
+      "github_description": "Durable execution framework for AI agents in Go. Keeps agent state, tool calls, and execution loops resilient across process crashes.",
       "category": "Libraries and Frameworks",
       "topics": [
         "library",
         "open-source"
       ],
+      "github_topics": [
+        "a2a",
+        "ag-ui",
+        "agent-harness",
+        "agent-sdk",
+        "agent-sdk-go",
+        "agentic-ai",
+        "ai",
+        "ai-agents",
+        "ai-agents-framework",
+        "distributed-agents",
+        "durable-agents",
+        "durable-execution",
+        "framework",
+        "golang",
+        "in-process",
+        "mcp",
+        "restate",
+        "restatedotdev",
+        "temporal",
+        "workflow"
+      ],
+      "aip_tags": [
+        "library",
+        "open-source"
+      ],
+      "languages": [
+        "Go",
+        "Python",
+        "Shell"
+      ],
+      "license": {
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:42:49Z",
       "author_user_id": null,
@@ -35,12 +71,28 @@
       "repository_id": 1193962821,
       "name": "alivejTUI",
       "url": "https://github.com/yehorsyrin/alivejTUI",
-      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "description": "Declarative TUI library for Java",
+      "github_description": "Declarative TUI library for Java",
       "category": "Libraries and Frameworks",
       "topics": [
         "library",
         "open-source"
       ],
+      "github_topics": [
+        "library",
+        "open-source"
+      ],
+      "aip_tags": [
+        "library",
+        "open-source"
+      ],
+      "languages": [
+        "Java"
+      ],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:28:48Z",
       "author_user_id": null,
@@ -61,12 +113,29 @@
       "repository_id": 88962042,
       "name": "ArchUnit",
       "url": "https://github.com/TNG/ArchUnit",
-      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "description": "A Java architecture test library, to specify and assert architecture rules in plain Java",
+      "github_description": "A Java architecture test library, to specify and assert architecture rules in plain Java",
       "category": "Libraries and Frameworks",
       "topics": [
         "library",
         "open-source"
       ],
+      "github_topics": [
+        "library",
+        "open-source"
+      ],
+      "aip_tags": [
+        "library",
+        "open-source"
+      ],
+      "languages": [
+        "Java",
+        "Shell"
+      ],
+      "license": {
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:28:48Z",
       "author_user_id": null,
@@ -87,7 +156,8 @@
       "repository_id": 1079773297,
       "name": "authula",
       "url": "https://github.com/Authula/authula",
-      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "description": "An open-source authentication solution that scales with you. Embed it as a library in your Go app, or run it as a standalone auth server with any tech stack.",
+      "github_description": "An open-source authentication solution that scales with you. Embed it as a library in your Go app, or run it as a standalone auth server with any tech stack.",
       "category": "Libraries and Frameworks",
       "topics": [
         "api",
@@ -97,6 +167,36 @@
         "privacy",
         "security"
       ],
+      "github_topics": [
+        "api",
+        "authentication",
+        "authorization",
+        "backend",
+        "go",
+        "golang",
+        "oauth2",
+        "open-source",
+        "security"
+      ],
+      "aip_tags": [
+        "api",
+        "backend",
+        "library",
+        "open-source",
+        "privacy",
+        "security"
+      ],
+      "languages": [
+        "Dockerfile",
+        "Go",
+        "Go Template",
+        "Makefile",
+        "Shell"
+      ],
+      "license": {
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:42:49Z",
       "author_user_id": null,
@@ -117,11 +217,30 @@
       "repository_id": 21540759,
       "name": "awesome-go",
       "url": "https://github.com/avelino/awesome-go",
-      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "description": "A curated list of awesome Go frameworks, libraries and software",
+      "github_description": "A curated list of awesome Go frameworks, libraries and software",
       "category": "Libraries and Frameworks",
       "topics": [
         "library"
       ],
+      "github_topics": [
+        "awesome",
+        "awesome-list",
+        "go",
+        "golang",
+        "golang-library",
+        "hacktoberfest"
+      ],
+      "aip_tags": [
+        "library"
+      ],
+      "languages": [
+        "Go"
+      ],
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:42:49Z",
       "author_user_id": null,
@@ -142,11 +261,36 @@
       "repository_id": 95247959,
       "name": "aws-sdk-java-v2",
       "url": "https://github.com/aws/aws-sdk-java-v2",
-      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "description": "The official AWS SDK for Java - Version 2",
+      "github_description": "The official AWS SDK for Java - Version 2",
       "category": "Libraries and Frameworks",
       "topics": [
         "library"
       ],
+      "github_topics": [
+        "amazon",
+        "aws",
+        "aws-sdk",
+        "hacktoberfest",
+        "java"
+      ],
+      "aip_tags": [
+        "library"
+      ],
+      "languages": [
+        "Batchfile",
+        "CSS",
+        "Gherkin",
+        "HTML",
+        "Java",
+        "Python",
+        "Scilab",
+        "Shell"
+      ],
+      "license": {
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:28:48Z",
       "author_user_id": null,
@@ -167,13 +311,37 @@
       "repository_id": 25641440,
       "name": "barf-project",
       "url": "https://github.com/programa-stic/barf-project",
-      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "description": "BARF : A multiplatform open source Binary Analysis and Reverse engineering Framework",
+      "github_description": "BARF : A multiplatform open source Binary Analysis and Reverse engineering Framework",
       "category": "Libraries and Frameworks",
       "topics": [
         "library",
         "open-source",
         "python"
       ],
+      "github_topics": [
+        "arm",
+        "binary-analysis",
+        "python",
+        "reil",
+        "reverse-engineering",
+        "x86"
+      ],
+      "aip_tags": [
+        "library",
+        "open-source",
+        "python"
+      ],
+      "languages": [
+        "C",
+        "Dockerfile",
+        "Makefile",
+        "Python"
+      ],
+      "license": {
+        "spdx_id": "BSD-2-Clause",
+        "name": "BSD 2-Clause \"Simplified\" License"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:37:49Z",
       "author_user_id": null,
@@ -194,11 +362,25 @@
       "repository_id": 701495371,
       "name": "beep",
       "url": "https://github.com/gopxl/beep",
-      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "description": "A little package that brings sound to any Go application. Suitable for playback and audio-processing.",
+      "github_description": "A little package that brings sound to any Go application. Suitable for playback and audio-processing.",
       "category": "Libraries and Frameworks",
       "topics": [
         "library"
       ],
+      "github_topics": [
+        "library"
+      ],
+      "aip_tags": [
+        "library"
+      ],
+      "languages": [
+        "Go"
+      ],
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:42:49Z",
       "author_user_id": null,
@@ -219,12 +401,31 @@
       "repository_id": 163521841,
       "name": "branca",
       "url": "https://github.com/essentialkaos/branca",
-      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "description": "Authenticated encrypted API tokens (IETF XChaCha20-Poly1305 AEAD) for Golang",
+      "github_description": "Authenticated encrypted API tokens (IETF XChaCha20-Poly1305 AEAD) for Golang",
       "category": "Libraries and Frameworks",
       "topics": [
         "api",
         "backend"
       ],
+      "github_topics": [
+        "branca",
+        "golang",
+        "jwt",
+        "tokens"
+      ],
+      "aip_tags": [
+        "api",
+        "backend"
+      ],
+      "languages": [
+        "Go",
+        "Makefile"
+      ],
+      "license": {
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:42:49Z",
       "author_user_id": null,
@@ -245,12 +446,28 @@
       "repository_id": 98088195,
       "name": "branca-spec",
       "url": "https://github.com/tuupola/branca-spec",
-      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "description": "Authenticated and encrypted API tokens using modern crypto",
+      "github_description": "Authenticated and encrypted API tokens using modern crypto",
       "category": "Libraries and Frameworks",
       "topics": [
         "api",
         "backend"
       ],
+      "github_topics": [
+        "api",
+        "jwt",
+        "token-authentication",
+        "xchacha20-poly1305"
+      ],
+      "aip_tags": [
+        "api",
+        "backend"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:42:49Z",
       "author_user_id": null,
@@ -271,12 +488,32 @@
       "repository_id": 27954927,
       "name": "caffeine",
       "url": "https://github.com/ben-manes/caffeine",
-      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "description": "A high performance caching library for Java",
+      "github_description": "A high performance caching library for Java",
       "category": "Libraries and Frameworks",
       "topics": [
         "library",
         "open-source"
       ],
+      "github_topics": [
+        "library",
+        "open-source"
+      ],
+      "aip_tags": [
+        "library",
+        "open-source"
+      ],
+      "languages": [
+        "HTML",
+        "Java",
+        "Kotlin",
+        "Python",
+        "Shell"
+      ],
+      "license": {
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:28:48Z",
       "author_user_id": null,
@@ -297,12 +534,45 @@
       "repository_id": 87617508,
       "name": "casbin",
       "url": "https://github.com/apache/casbin",
-      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "description": "Apache Casbin: an authorization library that supports access control models like ACL, RBAC, ABAC.",
+      "github_description": "Apache Casbin: an authorization library that supports access control models like ACL, RBAC, ABAC.",
       "category": "Libraries and Frameworks",
       "topics": [
         "library",
         "open-source"
       ],
+      "github_topics": [
+        "abac",
+        "access-control",
+        "acl",
+        "apache",
+        "auth",
+        "authentication",
+        "authn",
+        "authorization",
+        "authz",
+        "cas",
+        "casbin",
+        "iam",
+        "oauth",
+        "oidc",
+        "permission",
+        "rbac",
+        "saml",
+        "sso"
+      ],
+      "aip_tags": [
+        "library",
+        "open-source"
+      ],
+      "languages": [
+        "Go",
+        "Makefile"
+      ],
+      "license": {
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:42:49Z",
       "author_user_id": null,
@@ -323,7 +593,8 @@
       "repository_id": 580306209,
       "name": "chocotea",
       "url": "https://github.com/cleopatra27/chocotea",
-      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "description": "A library that generates postman collection and integration tests from java code",
+      "github_description": "A library that generates postman collection and integration tests from java code",
       "category": "Libraries and Frameworks",
       "topics": [
         "api",
@@ -331,6 +602,29 @@
         "library",
         "open-source"
       ],
+      "github_topics": [
+        "api",
+        "insomnia-collections",
+        "integration-testing",
+        "jakartaee",
+        "postman",
+        "postman-collection",
+        "spring",
+        "spring-boot"
+      ],
+      "aip_tags": [
+        "api",
+        "backend",
+        "library",
+        "open-source"
+      ],
+      "languages": [
+        "Java"
+      ],
+      "license": {
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:28:48Z",
       "author_user_id": null,
@@ -351,11 +645,26 @@
       "repository_id": 1151557572,
       "name": "codex-sdk-go",
       "url": "https://github.com/pmenglund/codex-sdk-go",
-      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "description": "Go SDK for Codex app-server: spawn codex app-server, run threads/turns with streaming, approvals, structured output, and typed JSON-RPC access.",
+      "github_description": "Go SDK for Codex app-server: spawn codex app-server, run threads/turns with streaming, approvals, structured output, and typed JSON-RPC access.",
       "category": "Libraries and Frameworks",
       "topics": [
         "library"
       ],
+      "github_topics": [
+        "library"
+      ],
+      "aip_tags": [
+        "library"
+      ],
+      "languages": [
+        "Go",
+        "Shell"
+      ],
+      "license": {
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:42:49Z",
       "author_user_id": null,
@@ -376,12 +685,47 @@
       "repository_id": 104307778,
       "name": "ergo",
       "url": "https://github.com/ergo-services/ergo",
-      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "description": "An actor-based Framework with network transparency for creating event-driven architecture in Golang. Inspired by Erlang. Zero dependencies. ",
+      "github_description": "An actor-based Framework with network transparency for creating event-driven architecture in Golang. Inspired by Erlang. Zero dependencies. ",
       "category": "Libraries and Frameworks",
       "topics": [
         "library",
         "open-source"
       ],
+      "github_topics": [
+        "actor-model",
+        "actors",
+        "distributed",
+        "distributed-systems",
+        "elixir",
+        "ergo-framework",
+        "erlang",
+        "event-driven",
+        "event-driven-microservices",
+        "framework",
+        "go",
+        "golang",
+        "microservice",
+        "microservices-architecture",
+        "network-transparency",
+        "otp",
+        "otp-applications",
+        "supervisor",
+        "workflow",
+        "workflow-engine"
+      ],
+      "aip_tags": [
+        "library",
+        "open-source"
+      ],
+      "languages": [
+        "Go",
+        "Makefile"
+      ],
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:42:49Z",
       "author_user_id": null,
@@ -402,11 +746,25 @@
       "repository_id": 6496448,
       "name": "flac",
       "url": "https://github.com/mewkiz/flac",
-      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "description": "Package flac provides access to FLAC (Free Lossless Audio Codec) streams.",
+      "github_description": "Package flac provides access to FLAC (Free Lossless Audio Codec) streams.",
       "category": "Libraries and Frameworks",
       "topics": [
         "library"
       ],
+      "github_topics": [
+        "library"
+      ],
+      "aip_tags": [
+        "library"
+      ],
+      "languages": [
+        "Go"
+      ],
+      "license": {
+        "spdx_id": "Unlicense",
+        "name": "The Unlicense"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:42:49Z",
       "author_user_id": null,
@@ -427,7 +785,8 @@
       "repository_id": 263906148,
       "name": "go-guardian",
       "url": "https://github.com/shaj13/go-guardian",
-      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "description": "Go-Guardian is a golang library that provides a simple, clean, and idiomatic way to create powerful modern API and web authentication.",
+      "github_description": "Go-Guardian is a golang library that provides a simple, clean, and idiomatic way to create powerful modern API and web authentication.",
       "category": "Libraries and Frameworks",
       "topics": [
         "api",
@@ -437,6 +796,44 @@
         "open-source",
         "web"
       ],
+      "github_topics": [
+        "2fa",
+        "auth",
+        "authentication",
+        "authenticator",
+        "bearer-tokens",
+        "certificate-authentication",
+        "go",
+        "go-guardian",
+        "go-passport",
+        "golang",
+        "golang-library",
+        "guardian",
+        "hotp",
+        "ldap",
+        "ldap-authentication",
+        "passport",
+        "strategies",
+        "tokens",
+        "totp",
+        "x509"
+      ],
+      "aip_tags": [
+        "api",
+        "backend",
+        "frontend",
+        "library",
+        "open-source",
+        "web"
+      ],
+      "languages": [
+        "Go",
+        "Makefile"
+      ],
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:42:49Z",
       "author_user_id": null,
@@ -457,12 +854,37 @@
       "repository_id": 989466496,
       "name": "go-jwt",
       "url": "https://github.com/pardnchiu/go-jwt",
-      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "description": "(module) A Go JWT authentication library with refresh token rotation, Redis-backed revocation, and Gin middleware",
+      "github_description": "(module) A Go JWT authentication library with refresh token rotation, Redis-backed revocation, and Gin middleware",
       "category": "Libraries and Frameworks",
       "topics": [
         "library",
         "open-source"
       ],
+      "github_topics": [
+        "authentication",
+        "awesome-go",
+        "gin",
+        "go",
+        "golang",
+        "jwt",
+        "jwt-auth",
+        "jwt-authentication",
+        "middleware",
+        "pardnchiu",
+        "redis"
+      ],
+      "aip_tags": [
+        "library",
+        "open-source"
+      ],
+      "languages": [
+        "Go"
+      ],
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:42:49Z",
       "author_user_id": null,
@@ -483,12 +905,50 @@
       "repository_id": 562602746,
       "name": "goakt",
       "url": "https://github.com/Tochemey/goakt",
-      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "description": "[Go]Distributed Actor/Grain framework for Golang with goodies",
+      "github_description": "[Go]Distributed Actor/Grain framework for Golang with goodies",
       "category": "Libraries and Frameworks",
       "topics": [
         "library",
         "open-source"
       ],
+      "github_topics": [
+        "actor-framework",
+        "actor-model",
+        "actors",
+        "actorsystem",
+        "cloud-computing",
+        "concurrent-programming",
+        "distributed",
+        "distributed-system",
+        "distributed-systems",
+        "erlang-otp",
+        "event-sourcing",
+        "go",
+        "golang",
+        "golang-library",
+        "grains",
+        "high-performance",
+        "proto",
+        "protocol-buffers",
+        "virtual-actors"
+      ],
+      "aip_tags": [
+        "library",
+        "open-source"
+      ],
+      "languages": [
+        "Dockerfile",
+        "Go",
+        "JavaScript",
+        "Makefile",
+        "Python",
+        "Shell"
+      ],
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:42:49Z",
       "author_user_id": null,
@@ -509,12 +969,45 @@
       "repository_id": 26181278,
       "name": "google-cloud-java",
       "url": "https://github.com/googleapis/google-cloud-java",
-      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "description": "Google Cloud Client Library for Java",
+      "github_description": "Google Cloud Client Library for Java",
       "category": "Libraries and Frameworks",
       "topics": [
         "library",
         "open-source"
       ],
+      "github_topics": [
+        "artisanal",
+        "cloud-bigquery",
+        "cloud-datastore",
+        "cloud-storage",
+        "gcp",
+        "google-cloud",
+        "java"
+      ],
+      "aip_tags": [
+        "library",
+        "open-source"
+      ],
+      "languages": [
+        "CSS",
+        "Dockerfile",
+        "FreeMarker",
+        "Go Template",
+        "HCL",
+        "Java",
+        "JavaScript",
+        "Makefile",
+        "PLpgSQL",
+        "PureBasic",
+        "Python",
+        "Shell",
+        "Starlark"
+      ],
+      "license": {
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:28:48Z",
       "author_user_id": null,
@@ -535,11 +1028,29 @@
       "repository_id": 499598376,
       "name": "gosession",
       "url": "https://github.com/Kwynto/gosession",
-      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "description": "This is quick session for net/http in golang. This package is perhaps the best implementation of the session mechanism, at least it tries to become one.",
+      "github_description": "This is quick session for net/http in golang. This package is perhaps the best implementation of the session mechanism, at least it tries to become one.",
       "category": "Libraries and Frameworks",
       "topics": [
         "library"
       ],
+      "github_topics": [
+        "go",
+        "golang",
+        "session"
+      ],
+      "aip_tags": [
+        "library"
+      ],
+      "languages": [
+        "CSS",
+        "Go",
+        "JavaScript"
+      ],
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:42:49Z",
       "author_user_id": null,
@@ -560,12 +1071,49 @@
       "repository_id": 4950187,
       "name": "jacoco",
       "url": "https://github.com/jacoco/jacoco",
-      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "description": ":microscope: Java Code Coverage Library",
+      "github_description": ":microscope: Java Code Coverage Library",
       "category": "Libraries and Frameworks",
       "topics": [
         "library",
         "open-source"
       ],
+      "github_topics": [
+        "bytecode",
+        "coverage",
+        "groovy",
+        "instrumentation",
+        "jacoco",
+        "java",
+        "java-agent",
+        "java-virtual-machine",
+        "java11",
+        "java17",
+        "java21",
+        "java25",
+        "java26",
+        "java5",
+        "java8",
+        "kotlin"
+      ],
+      "aip_tags": [
+        "library",
+        "open-source"
+      ],
+      "languages": [
+        "CSS",
+        "Groovy",
+        "HTML",
+        "Java",
+        "JavaScript",
+        "Kotlin",
+        "Scala",
+        "XSLT"
+      ],
+      "license": {
+        "spdx_id": "NOASSERTION",
+        "name": "Other"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:28:48Z",
       "author_user_id": null,
@@ -586,12 +1134,31 @@
       "repository_id": 298328,
       "name": "jansi",
       "url": "https://github.com/fusesource/jansi",
-      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "description": "Jansi is a small java library that allows you to use ANSI escape sequences to format your console output which works even on windows. ",
+      "github_description": "Jansi is a small java library that allows you to use ANSI escape sequences to format your console output which works even on windows. ",
       "category": "Libraries and Frameworks",
       "topics": [
         "library",
         "open-source"
       ],
+      "github_topics": [
+        "library",
+        "open-source"
+      ],
+      "aip_tags": [
+        "library",
+        "open-source"
+      ],
+      "languages": [
+        "C",
+        "Java",
+        "Makefile",
+        "Shell"
+      ],
+      "license": {
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:28:48Z",
       "author_user_id": null,
@@ -612,12 +1179,32 @@
       "repository_id": 90675730,
       "name": "java",
       "url": "https://github.com/kubernetes-client/java",
-      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "description": "Official Java client library for kubernetes",
+      "github_description": "Official Java client library for kubernetes",
       "category": "Libraries and Frameworks",
       "topics": [
         "library",
         "open-source"
       ],
+      "github_topics": [
+        "library",
+        "open-source"
+      ],
+      "aip_tags": [
+        "library",
+        "open-source"
+      ],
+      "languages": [
+        "Dockerfile",
+        "Java",
+        "Python",
+        "Shell",
+        "Starlark"
+      ],
+      "license": {
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:28:48Z",
       "author_user_id": null,
@@ -638,11 +1225,31 @@
       "repository_id": 188592933,
       "name": "java-operator-sdk",
       "url": "https://github.com/operator-framework/java-operator-sdk",
-      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "description": "Java SDK for building Kubernetes Operators",
+      "github_description": "Java SDK for building Kubernetes Operators",
       "category": "Libraries and Frameworks",
       "topics": [
         "library"
       ],
+      "github_topics": [
+        "hacktoberfest",
+        "java",
+        "java-library",
+        "kubernetes-operator"
+      ],
+      "aip_tags": [
+        "library"
+      ],
+      "languages": [
+        "Go Template",
+        "Java",
+        "Kotlin",
+        "Shell"
+      ],
+      "license": {
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:28:48Z",
       "author_user_id": null,
@@ -663,11 +1270,28 @@
       "repository_id": 919609219,
       "name": "java-sdk",
       "url": "https://github.com/modelcontextprotocol/java-sdk",
-      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "description": "The official Java SDK for Model Context Protocol servers and clients. Maintained in collaboration with Spring AI",
+      "github_description": "The official Java SDK for Model Context Protocol servers and clients. Maintained in collaboration with Spring AI",
       "category": "Libraries and Frameworks",
       "topics": [
         "library"
       ],
+      "github_topics": [
+        "java",
+        "mcp",
+        "mcp-client",
+        "mcp-server"
+      ],
+      "aip_tags": [
+        "library"
+      ],
+      "languages": [
+        "Java"
+      ],
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:28:48Z",
       "author_user_id": null,
@@ -688,12 +1312,30 @@
       "repository_id": 771886,
       "name": "jcommander",
       "url": "https://github.com/cbeust/jcommander",
-      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "description": "Command line parsing framework for Java",
+      "github_description": "Command line parsing framework for Java",
       "category": "Libraries and Frameworks",
       "topics": [
         "library",
         "open-source"
       ],
+      "github_topics": [
+        "library",
+        "open-source"
+      ],
+      "aip_tags": [
+        "library",
+        "open-source"
+      ],
+      "languages": [
+        "Java",
+        "Kotlin",
+        "Shell"
+      ],
+      "license": {
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:28:48Z",
       "author_user_id": null,
@@ -714,12 +1356,40 @@
       "repository_id": 47880207,
       "name": "JDA",
       "url": "https://github.com/discord-jda/JDA",
-      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "description": "Java wrapper for the popular chat & VOIP service: Discord https://discord.com",
+      "github_description": "Java wrapper for the popular chat & VOIP service: Discord https://discord.com",
       "category": "Libraries and Frameworks",
       "topics": [
         "api",
         "backend"
       ],
+      "github_topics": [
+        "api",
+        "api-wrapper",
+        "bot",
+        "bot-api",
+        "discord",
+        "discord-api",
+        "java",
+        "javadoc",
+        "jda",
+        "rest",
+        "rest-api",
+        "websocket"
+      ],
+      "aip_tags": [
+        "api",
+        "backend"
+      ],
+      "languages": [
+        "HTML",
+        "Java",
+        "Kotlin"
+      ],
+      "license": {
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:28:48Z",
       "author_user_id": null,
@@ -740,12 +1410,32 @@
       "repository_id": 88024517,
       "name": "jetcache",
       "url": "https://github.com/alibaba/jetcache",
-      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "description": "JetCache is a Java cache framework.",
+      "github_description": "JetCache is a Java cache framework.",
       "category": "Libraries and Frameworks",
       "topics": [
         "library",
         "open-source"
       ],
+      "github_topics": [
+        "cache",
+        "java",
+        "jcache",
+        "redis",
+        "spring",
+        "spring-cache"
+      ],
+      "aip_tags": [
+        "library",
+        "open-source"
+      ],
+      "languages": [
+        "Java"
+      ],
+      "license": {
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:28:48Z",
       "author_user_id": null,
@@ -766,11 +1456,28 @@
       "repository_id": 237967443,
       "name": "jmolecules",
       "url": "https://github.com/xmolecules/jmolecules",
-      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "description": "Libraries to help developers express architectural abstractions in Java code",
+      "github_description": "Libraries to help developers express architectural abstractions in Java code",
       "category": "Libraries and Frameworks",
       "topics": [
         "library"
       ],
+      "github_topics": [
+        "architecture",
+        "domain-driven-design",
+        "java"
+      ],
+      "aip_tags": [
+        "library"
+      ],
+      "languages": [
+        "Java",
+        "Kotlin"
+      ],
+      "license": {
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:28:48Z",
       "author_user_id": null,
@@ -791,12 +1498,50 @@
       "repository_id": 125619154,
       "name": "keto",
       "url": "https://github.com/ory/keto",
-      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "description": "The most scalable and customizable permission server on the market. Fix your slow or broken permission system with Google's proven \"Zanzibar\" approach. Supports ACL, RBAC, and more. Written in Go, cloud native, headless, API-first. Available as a service on Ory Network and for self-hosters.",
+      "github_description": "The most scalable and customizable permission server on the market. Fix your slow or broken permission system with Google's proven \"Zanzibar\" approach. Supports ACL, RBAC, and more. Written in Go, cloud native, headless, API-first. Available as a service on Ory Network and for self-hosters.",
       "category": "Libraries and Frameworks",
       "topics": [
         "api",
         "backend"
       ],
+      "github_topics": [
+        "abac",
+        "access-control",
+        "acl",
+        "authorization",
+        "fine-grained-permissions",
+        "hacktoberfest",
+        "iam",
+        "permission-management",
+        "permissions",
+        "policy-management",
+        "rbac",
+        "rebac",
+        "relation-tuples",
+        "zanzibar"
+      ],
+      "aip_tags": [
+        "api",
+        "backend"
+      ],
+      "languages": [
+        "Dockerfile",
+        "Go",
+        "Go Template",
+        "HTML",
+        "JavaScript",
+        "Jsonnet",
+        "Makefile",
+        "Mustache",
+        "PLpgSQL",
+        "Shell",
+        "TypeScript"
+      ],
+      "license": {
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:42:49Z",
       "author_user_id": null,
@@ -817,12 +1562,28 @@
       "repository_id": 38230607,
       "name": "lanterna",
       "url": "https://github.com/mabe02/lanterna",
-      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "description": "Java library for creating text-based GUIs",
+      "github_description": "Java library for creating text-based GUIs",
       "category": "Libraries and Frameworks",
       "topics": [
         "library",
         "open-source"
       ],
+      "github_topics": [
+        "library",
+        "open-source"
+      ],
+      "aip_tags": [
+        "library",
+        "open-source"
+      ],
+      "languages": [
+        "Java"
+      ],
+      "license": {
+        "spdx_id": "LGPL-3.0",
+        "name": "GNU Lesser General Public License v3.0"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:28:48Z",
       "author_user_id": null,
@@ -843,12 +1604,53 @@
       "repository_id": 2293158,
       "name": "metasploit-framework",
       "url": "https://github.com/rapid7/metasploit-framework",
-      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "description": "Metasploit Framework",
+      "github_description": "Metasploit Framework",
       "category": "Libraries and Frameworks",
       "topics": [
         "library",
         "open-source"
       ],
+      "github_topics": [
+        "hacktoberfest"
+      ],
+      "aip_tags": [
+        "library",
+        "open-source"
+      ],
+      "languages": [
+        "ActionScript",
+        "Assembly",
+        "Batchfile",
+        "C",
+        "C++",
+        "CSS",
+        "DIGITAL Command Language",
+        "Dockerfile",
+        "Emacs Lisp",
+        "Go",
+        "Go Template",
+        "Handlebars",
+        "HTML",
+        "Java",
+        "JavaScript",
+        "Makefile",
+        "Mustache",
+        "Objective-C",
+        "PHP",
+        "PostScript",
+        "PowerShell",
+        "Python",
+        "Rich Text Format",
+        "Ruby",
+        "Shell",
+        "VBScript",
+        "Vim Script"
+      ],
+      "license": {
+        "spdx_id": "NOASSERTION",
+        "name": "Other"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:37:49Z",
       "author_user_id": null,
@@ -869,11 +1671,30 @@
       "repository_id": 34966186,
       "name": "minio-java",
       "url": "https://github.com/minio/minio-java",
-      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "description": "MinIO Client SDK for Java",
+      "github_description": "MinIO Client SDK for Java",
       "category": "Libraries and Frameworks",
       "topics": [
         "library"
       ],
+      "github_topics": [
+        "aws-s3",
+        "client-sdk",
+        "libraries",
+        "minio-java",
+        "s3-bucket",
+        "sdk"
+      ],
+      "aip_tags": [
+        "library"
+      ],
+      "languages": [
+        "Java"
+      ],
+      "license": {
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:28:48Z",
       "author_user_id": null,
@@ -894,12 +1715,31 @@
       "repository_id": 12523931,
       "name": "NightShade",
       "url": "https://github.com/akama/NightShade",
-      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "description": "A simple capture the flag framework.",
+      "github_description": "A simple capture the flag framework.",
       "category": "Libraries and Frameworks",
       "topics": [
         "library",
         "open-source"
       ],
+      "github_topics": [
+        "library",
+        "open-source"
+      ],
+      "aip_tags": [
+        "library",
+        "open-source"
+      ],
+      "languages": [
+        "CSS",
+        "HTML",
+        "JavaScript",
+        "Python"
+      ],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:37:49Z",
       "author_user_id": null,
@@ -920,13 +1760,32 @@
       "repository_id": 84258608,
       "name": "nozzlr",
       "url": "https://github.com/intrd/nozzlr",
-      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "description": "DEPRECATED, Nozzlr is a bruteforce framework, trully modular and script-friendly",
+      "github_description": "DEPRECATED, Nozzlr is a bruteforce framework, trully modular and script-friendly",
       "category": "Libraries and Frameworks",
       "topics": [
         "library",
         "open-source",
         "python"
       ],
+      "github_topics": [
+        "bruteforce",
+        "infosec",
+        "pentesting",
+        "python"
+      ],
+      "aip_tags": [
+        "library",
+        "open-source",
+        "python"
+      ],
+      "languages": [
+        "Python"
+      ],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:37:49Z",
       "author_user_id": null,
@@ -947,7 +1806,8 @@
       "repository_id": 1142043714,
       "name": "nyagram",
       "url": "https://github.com/Kaleert/nyagram",
-      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "description": "Modern & Powerful Telegram-bot-api framework/library with custom features!",
+      "github_description": "Modern & Powerful Telegram-bot-api framework/library with custom features!",
       "category": "Libraries and Frameworks",
       "topics": [
         "api",
@@ -955,6 +1815,31 @@
         "library",
         "open-source"
       ],
+      "github_topics": [
+        "bot-framework",
+        "java",
+        "java17",
+        "java21",
+        "spring",
+        "spring-boot",
+        "starter",
+        "telegram-api",
+        "telegrambots",
+        "virtual-threads"
+      ],
+      "aip_tags": [
+        "api",
+        "backend",
+        "library",
+        "open-source"
+      ],
+      "languages": [
+        "Java"
+      ],
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:28:48Z",
       "author_user_id": null,
@@ -975,12 +1860,48 @@
       "repository_id": 221917370,
       "name": "oidc",
       "url": "https://github.com/zitadel/oidc",
-      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "description": "Easy to use OpenID Connect client and server library written for Go and certified by the OpenID Foundation",
+      "github_description": "Easy to use OpenID Connect client and server library written for Go and certified by the OpenID Foundation",
       "category": "Libraries and Frameworks",
       "topics": [
         "library",
         "open-source"
       ],
+      "github_topics": [
+        "certified",
+        "client",
+        "code-flow",
+        "code-flow-pkce",
+        "discovery",
+        "go",
+        "golang",
+        "jwt",
+        "library",
+        "oauth",
+        "oauth2",
+        "oidc",
+        "openid-connect",
+        "openidconnect",
+        "pkce",
+        "refresh-token",
+        "relying-party",
+        "server",
+        "standard"
+      ],
+      "aip_tags": [
+        "library",
+        "open-source"
+      ],
+      "languages": [
+        "Go",
+        "Go Template",
+        "HTML",
+        "JavaScript"
+      ],
+      "license": {
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:42:49Z",
       "author_user_id": null,
@@ -1001,12 +1922,29 @@
       "repository_id": 42573351,
       "name": "portaudio",
       "url": "https://github.com/gordonklaus/portaudio",
-      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "description": "Go bindings for the PortAudio audio I/O library",
+      "github_description": "Go bindings for the PortAudio audio I/O library",
       "category": "Libraries and Frameworks",
       "topics": [
         "library",
         "open-source"
       ],
+      "github_topics": [
+        "library",
+        "open-source"
+      ],
+      "aip_tags": [
+        "library",
+        "open-source"
+      ],
+      "languages": [
+        "C",
+        "Go"
+      ],
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:42:49Z",
       "author_user_id": null,
@@ -1027,11 +1965,40 @@
       "repository_id": 300295554,
       "name": "RefactorFirst",
       "url": "https://github.com/refactorfirst/RefactorFirst",
-      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "description": "Identifies and prioritizes Class and Package Cycles and Anti-pattens in Java & Kotlin codebases you should refactor first.",
+      "github_description": "Identifies and prioritizes Class and Package Cycles and Anti-pattens in Java & Kotlin codebases you should refactor first.",
       "category": "Libraries and Frameworks",
       "topics": [
         "library"
       ],
+      "github_topics": [
+        "cycle-analysis",
+        "cycle-detection",
+        "java",
+        "kotlin",
+        "maven",
+        "maven-plugin",
+        "refactoring",
+        "refactoring-tools",
+        "report",
+        "static-analysis"
+      ],
+      "aip_tags": [
+        "library"
+      ],
+      "languages": [
+        "C#",
+        "CSS",
+        "HTML",
+        "Java",
+        "JavaScript",
+        "Kotlin",
+        "Mustache"
+      ],
+      "license": {
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:28:48Z",
       "author_user_id": null,
@@ -1052,12 +2019,29 @@
       "repository_id": 102847567,
       "name": "remap",
       "url": "https://github.com/remondis-it/remap",
-      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "description": "A declarative mapping library to simplify testable object mappings.",
+      "github_description": "A declarative mapping library to simplify testable object mappings.",
       "category": "Libraries and Frameworks",
       "topics": [
         "library",
         "open-source"
       ],
+      "github_topics": [
+        "mapper-instance",
+        "remap",
+        "transform-functions"
+      ],
+      "aip_tags": [
+        "library",
+        "open-source"
+      ],
+      "languages": [
+        "Java"
+      ],
+      "license": {
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:28:48Z",
       "author_user_id": null,
@@ -1078,12 +2062,39 @@
       "repository_id": 26486958,
       "name": "revapi",
       "url": "https://github.com/revapi/revapi",
-      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "description": "  Revapi is an API analysis and change tracking tool written in Java.  Its focus is mainly on Java language itself but it has been specifically designed to not be limited to just Java. API is much more than just java classes - also various configuration files, schemas, etc. can contribute to it and users can become reliant on them.",
+      "github_description": "  Revapi is an API analysis and change tracking tool written in Java.  Its focus is mainly on Java language itself but it has been specifically designed to not be limited to just Java. API is much more than just java classes - also various configuration files, schemas, etc. can contribute to it and users can become reliant on them.",
       "category": "Libraries and Frameworks",
       "topics": [
         "api",
         "backend"
       ],
+      "github_topics": [
+        "api",
+        "api-analyzer",
+        "compatibility",
+        "java",
+        "maven-plugin",
+        "revapi"
+      ],
+      "aip_tags": [
+        "api",
+        "backend"
+      ],
+      "languages": [
+        "Batchfile",
+        "CSS",
+        "FreeMarker",
+        "Groovy",
+        "Handlebars",
+        "Java",
+        "JavaScript",
+        "Shell"
+      ],
+      "license": {
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:28:48Z",
       "author_user_id": null,
@@ -1104,12 +2115,33 @@
       "repository_id": 648949016,
       "name": "roseau",
       "url": "https://github.com/alien-tools/roseau",
-      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "description": "Fast and accurate API breaking change and compatibility analysis of Java libraries.",
+      "github_description": "Fast and accurate API breaking change and compatibility analysis of Java libraries.",
       "category": "Libraries and Frameworks",
       "topics": [
         "api",
         "backend"
       ],
+      "github_topics": [
+        "api",
+        "backward-compatibility",
+        "breaking-changes",
+        "diff",
+        "java"
+      ],
+      "aip_tags": [
+        "api",
+        "backend"
+      ],
+      "languages": [
+        "HTML",
+        "Java",
+        "Python"
+      ],
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:28:48Z",
       "author_user_id": null,
@@ -1130,7 +2162,8 @@
       "repository_id": 14176513,
       "name": "spoon",
       "url": "https://github.com/INRIA/spoon",
-      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "description": "Spoon is a metaprogramming library to analyze and transform Java source code. :spoon: is made with :heart:, :beers: and :sparkles:. It parses source files to build a well-designed AST with powerful analysis and transformation API.",
+      "github_description": "Spoon is a metaprogramming library to analyze and transform Java source code. :spoon: is made with :heart:, :beers: and :sparkles:. It parses source files to build a well-designed AST with powerful analysis and transformation API.",
       "category": "Libraries and Frameworks",
       "topics": [
         "api",
@@ -1138,6 +2171,42 @@
         "library",
         "open-source"
       ],
+      "github_topics": [
+        "abstract-syntax-tree",
+        "ast",
+        "code-analysis",
+        "code-generation",
+        "code-transformation",
+        "compile-time-reflection",
+        "hacktoberfest",
+        "inria",
+        "java",
+        "java-module",
+        "java10",
+        "java9",
+        "metaprogramming",
+        "parser",
+        "spoon",
+        "static-analysis"
+      ],
+      "aip_tags": [
+        "api",
+        "backend",
+        "library",
+        "open-source"
+      ],
+      "languages": [
+        "FreeMarker",
+        "HTML",
+        "Java",
+        "Nix",
+        "Python",
+        "Shell"
+      ],
+      "license": {
+        "spdx_id": "NOASSERTION",
+        "name": "Other"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:28:48Z",
       "author_user_id": null,
@@ -1158,12 +2227,37 @@
       "repository_id": 808551634,
       "name": "taikai",
       "url": "https://github.com/enofex/taikai",
-      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "description": "Taikai is an extension of the popular ArchUnit library, offering a comprehensive suite of predefined rules and checks tailored for various technologies.🌟 Star if you like it!",
+      "github_description": "Taikai is an extension of the popular ArchUnit library, offering a comprehensive suite of predefined rules and checks tailored for various technologies.🌟 Star if you like it!",
       "category": "Libraries and Frameworks",
       "topics": [
         "library",
         "open-source"
       ],
+      "github_topics": [
+        "architecture-tests",
+        "archunit",
+        "java",
+        "junit6",
+        "logging",
+        "spring",
+        "spring-boot",
+        "testing"
+      ],
+      "aip_tags": [
+        "library",
+        "open-source"
+      ],
+      "languages": [
+        "HTML",
+        "Java",
+        "Kotlin",
+        "Python"
+      ],
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:28:48Z",
       "author_user_id": null,
@@ -1184,7 +2278,8 @@
       "repository_id": 49610798,
       "name": "TelegramBots",
       "url": "https://github.com/rubenlagus/TelegramBots",
-      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "description": "Java library to create bots using Telegram Bots API",
+      "github_description": "Java library to create bots using Telegram Bots API",
       "category": "Libraries and Frameworks",
       "topics": [
         "api",
@@ -1192,6 +2287,31 @@
         "library",
         "open-source"
       ],
+      "github_topics": [
+        "java",
+        "java-library",
+        "jitpack",
+        "maven",
+        "polling",
+        "spring-boot",
+        "telegram",
+        "telegram-bot",
+        "telegram-bots-api",
+        "webhook"
+      ],
+      "aip_tags": [
+        "api",
+        "backend",
+        "library",
+        "open-source"
+      ],
+      "languages": [
+        "Java"
+      ],
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:28:48Z",
       "author_user_id": null,
@@ -1212,12 +2332,45 @@
       "repository_id": 29811166,
       "name": "Triton",
       "url": "https://github.com/JonathanSalwan/Triton",
-      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "description": "Triton is a dynamic binary analysis library. Build your own program analysis tools, automate your reverse engineering, perform software verification or just emulate code.",
+      "github_description": "Triton is a dynamic binary analysis library. Build your own program analysis tools, automate your reverse engineering, perform software verification or just emulate code.",
       "category": "Libraries and Frameworks",
       "topics": [
         "library",
         "open-source"
       ],
+      "github_topics": [
+        "binary-analysis",
+        "binary-translation",
+        "deobfuscation",
+        "dynamic-analysis",
+        "emulator",
+        "instruction-semantics",
+        "lifter",
+        "program-analysis",
+        "reverse-engineering",
+        "symbolic-execution",
+        "taint-analysis"
+      ],
+      "aip_tags": [
+        "library",
+        "open-source"
+      ],
+      "languages": [
+        "C",
+        "C++",
+        "CMake",
+        "Dockerfile",
+        "Makefile",
+        "Python",
+        "Ruby",
+        "Shell",
+        "SMT"
+      ],
+      "license": {
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:37:49Z",
       "author_user_id": null,
@@ -1238,13 +2391,36 @@
       "repository_id": 19114225,
       "name": "volatility",
       "url": "https://github.com/volatilityfoundation/volatility",
-      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "description": "An advanced memory forensics framework",
+      "github_description": "An advanced memory forensics framework",
       "category": "Libraries and Frameworks",
       "topics": [
         "library",
         "open-source",
         "python"
       ],
+      "github_topics": [
+        "malware",
+        "memory",
+        "python",
+        "ram",
+        "volatility-framework"
+      ],
+      "aip_tags": [
+        "library",
+        "open-source",
+        "python"
+      ],
+      "languages": [
+        "C",
+        "HTML",
+        "Makefile",
+        "Python"
+      ],
+      "license": {
+        "spdx_id": "GPL-2.0",
+        "name": "GNU General Public License v2.0"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:37:49Z",
       "author_user_id": null,
@@ -1265,12 +2441,32 @@
       "repository_id": 10085972,
       "name": "yersinia",
       "url": "https://github.com/tomac/yersinia",
-      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "description": "A framework for layer 2 attacks",
+      "github_description": "A framework for layer 2 attacks",
       "category": "Libraries and Frameworks",
       "topics": [
         "library",
         "open-source"
       ],
+      "github_topics": [
+        "library",
+        "open-source"
+      ],
+      "aip_tags": [
+        "library",
+        "open-source"
+      ],
+      "languages": [
+        "C",
+        "M4",
+        "Makefile",
+        "Roff",
+        "Shell"
+      ],
+      "license": {
+        "spdx_id": "GPL-2.0",
+        "name": "GNU General Public License v2.0"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:37:49Z",
       "author_user_id": null,

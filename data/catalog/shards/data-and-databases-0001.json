@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T15:44:24Z",
+  "generated_at": "2026-12-05T18:33:27Z",
   "category": "Data and Databases",
   "offset": 0,
   "count": 7,
@@ -9,11 +9,50 @@
       "repository_id": 1191073200,
       "name": "AegisFlow",
       "url": "https://github.com/saivedant169/AegisFlow",
-      "description": "Public GitHub software project in Data and Databases.",
+      "description": "Local-first policy gateway for coding agents. Allow, review, or block MCP, shell, SQL, GitHub, and HTTP actions with scoped credentials and signed evidence.",
+      "github_description": "Local-first policy gateway for coding agents. Allow, review, or block MCP, shell, SQL, GitHub, and HTTP actions with scoped credentials and signed evidence.",
       "category": "Data and Databases",
       "topics": [
         "database"
       ],
+      "github_topics": [
+        "agent-governance",
+        "ai-agent-security",
+        "claude-code",
+        "coding-agents",
+        "cursor",
+        "evidence",
+        "github-app",
+        "golang",
+        "human-in-the-loop",
+        "llm-security",
+        "mcp",
+        "mcp-gateway",
+        "model-context-protocol",
+        "observability",
+        "opentelemetry",
+        "policy-engine",
+        "prometheus",
+        "runtime-security"
+      ],
+      "aip_tags": [
+        "database"
+      ],
+      "languages": [
+        "Dockerfile",
+        "Go",
+        "HCL",
+        "HTML",
+        "JavaScript",
+        "Lua",
+        "Makefile",
+        "Python",
+        "Shell"
+      ],
+      "license": {
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:42:49Z",
       "author_user_id": null,
@@ -34,11 +73,45 @@
       "repository_id": 1050944,
       "name": "infinispan",
       "url": "https://github.com/infinispan/infinispan",
-      "description": "Public GitHub software project in Data and Databases.",
+      "description": "Infinispan is an open source data grid platform and highly scalable NoSQL cloud data store.",
+      "github_description": "Infinispan is an open source data grid platform and highly scalable NoSQL cloud data store.",
       "category": "Data and Databases",
       "topics": [
         "database"
       ],
+      "github_topics": [
+        "datagrid",
+        "infinispan",
+        "infinispan-server",
+        "inmemory-cache",
+        "key-value-store",
+        "nosql",
+        "persistent-storage",
+        "search-engine",
+        "semantic-search",
+        "vector-database"
+      ],
+      "aip_tags": [
+        "database"
+      ],
+      "languages": [
+        "ANTLR",
+        "Batchfile",
+        "CSS",
+        "Dockerfile",
+        "Go Template",
+        "Groovy",
+        "HTML",
+        "Java",
+        "JavaScript",
+        "Python",
+        "Shell",
+        "XSLT"
+      ],
+      "license": {
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:28:48Z",
       "author_user_id": null,
@@ -59,11 +132,40 @@
       "repository_id": 1127071770,
       "name": "melange",
       "url": "https://github.com/pthm/melange",
-      "description": "Public GitHub software project in Data and Databases.",
+      "description": "OpenFGA-to-PostgreSQL authorization compiler. Generates specialized SQL functions from .fga schemas that query your existing tables. Zero sync, always consistent.",
+      "github_description": "OpenFGA-to-PostgreSQL authorization compiler. Generates specialized SQL functions from .fga schemas that query your existing tables. Zero sync, always consistent.",
       "category": "Data and Databases",
       "topics": [
         "database"
       ],
+      "github_topics": [
+        "authorization",
+        "database",
+        "fga",
+        "fine-grained-authorization",
+        "openfga",
+        "permissions",
+        "postgresql",
+        "rbac",
+        "rebac",
+        "zanzibar"
+      ],
+      "aip_tags": [
+        "database"
+      ],
+      "languages": [
+        "CSS",
+        "Go",
+        "JavaScript",
+        "Just",
+        "Shell",
+        "templ",
+        "TypeScript"
+      ],
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:42:49Z",
       "author_user_id": null,
@@ -84,11 +186,39 @@
       "repository_id": 1283852380,
       "name": "semantic-search",
       "url": "https://github.com/DavidBelicza/semantic-search",
-      "description": "Public GitHub software project in Data and Databases.",
+      "description": "👀 Semantic search over PDF, Markdown, and source code; chunks and indexes files into AI embeddings in a vector database for meaning-based search.",
+      "github_description": "👀 Semantic search over PDF, Markdown, and source code; chunks and indexes files into AI embeddings in a vector database for meaning-based search.",
       "category": "Data and Databases",
       "topics": [
         "database"
       ],
+      "github_topics": [
+        "ai",
+        "ai-embeddings",
+        "embedding-search",
+        "go",
+        "hnsw",
+        "knn",
+        "markdown",
+        "notebooklm",
+        "pdf",
+        "postgres",
+        "search",
+        "search-engine",
+        "semantic-search",
+        "sqlite"
+      ],
+      "aip_tags": [
+        "database"
+      ],
+      "languages": [
+        "Go",
+        "Makefile"
+      ],
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:42:49Z",
       "author_user_id": null,
@@ -109,12 +239,51 @@
       "repository_id": 34685800,
       "name": "spotless",
       "url": "https://github.com/diffplug/spotless",
-      "description": "Public GitHub software project in Data and Databases.",
+      "description": "Keep your code spotless",
+      "github_description": "Keep your code spotless",
       "category": "Data and Databases",
       "topics": [
         "javascript",
         "typescript"
       ],
+      "github_topics": [
+        "css",
+        "formatter",
+        "gradle",
+        "groovy",
+        "java",
+        "javascript",
+        "kotlin",
+        "maven",
+        "plugin-gradle",
+        "prettier",
+        "sass",
+        "scala",
+        "sql",
+        "typescript"
+      ],
+      "aip_tags": [
+        "javascript",
+        "typescript"
+      ],
+      "languages": [
+        "ANTLR",
+        "C",
+        "C#",
+        "CSS",
+        "Gherkin",
+        "Java",
+        "JavaScript",
+        "Kotlin",
+        "MATLAB",
+        "Mustache",
+        "Shell",
+        "TypeScript"
+      ],
+      "license": {
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:28:48Z",
       "author_user_id": null,
@@ -135,12 +304,49 @@
       "repository_id": 4793392,
       "name": "sqlmap",
       "url": "https://github.com/sqlmapproject/sqlmap",
-      "description": "Public GitHub software project in Data and Databases.",
+      "description": "Automatic SQL injection and database takeover tool",
+      "github_description": "Automatic SQL injection and database takeover tool",
       "category": "Data and Databases",
       "topics": [
         "database",
         "python"
       ],
+      "github_topics": [
+        "api-security",
+        "appsec",
+        "database",
+        "database-security",
+        "dbms",
+        "detection",
+        "exploitation",
+        "pentesting",
+        "python",
+        "security-testing",
+        "security-testing-tool",
+        "sql-injection",
+        "sqlinjection",
+        "webapp-security",
+        "webappsec"
+      ],
+      "aip_tags": [
+        "database",
+        "python"
+      ],
+      "languages": [
+        "C",
+        "C++",
+        "Dockerfile",
+        "Perl",
+        "PLpgSQL",
+        "PLSQL",
+        "Python",
+        "Shell",
+        "TSQL"
+      ],
+      "license": {
+        "spdx_id": "NOASSERTION",
+        "name": "Other"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:37:49Z",
       "author_user_id": null,
@@ -161,11 +367,25 @@
       "repository_id": 7473367,
       "name": "zsteg",
       "url": "https://github.com/zed-0xff/zsteg",
-      "description": "Public GitHub software project in Data and Databases.",
+      "description": "detect stegano-hidden data in PNG & BMP",
+      "github_description": "detect stegano-hidden data in PNG & BMP",
       "category": "Data and Databases",
       "topics": [
         "database"
       ],
+      "github_topics": [
+        "database"
+      ],
+      "aip_tags": [
+        "database"
+      ],
+      "languages": [
+        "Ruby"
+      ],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:37:49Z",
       "author_user_id": null,

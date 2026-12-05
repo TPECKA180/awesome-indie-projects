@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T15:44:24Z",
+  "generated_at": "2026-12-05T18:33:27Z",
   "category": "Security and Privacy",
   "offset": 0,
   "count": 47,
@@ -9,12 +9,30 @@
       "repository_id": 31452467,
       "name": "awesome-ctf",
       "url": "https://github.com/apsdehal/awesome-ctf",
-      "description": "Public GitHub software project in Security and Privacy.",
+      "description": "A curated list of CTF frameworks, libraries, resources and softwares",
+      "github_description": "A curated list of CTF frameworks, libraries, resources and softwares",
       "category": "Security and Privacy",
       "topics": [
         "privacy",
         "security"
       ],
+      "github_topics": [
+        "awesome",
+        "ctf",
+        "penetration",
+        "security"
+      ],
+      "aip_tags": [
+        "privacy",
+        "security"
+      ],
+      "languages": [
+        "JavaScript"
+      ],
+      "license": {
+        "spdx_id": "CC0-1.0",
+        "name": "Creative Commons Zero v1.0 Universal"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:37:49Z",
       "author_user_id": null,
@@ -35,12 +53,50 @@
       "repository_id": 116576783,
       "name": "bettercap",
       "url": "https://github.com/bettercap/bettercap",
-      "description": "Public GitHub software project in Security and Privacy.",
+      "description": "The Swiss Army knife for 802.11, BLE, HID, CAN-bus, IPv4 and IPv6 networks reconnaissance and MITM attacks.",
+      "github_description": "The Swiss Army knife for 802.11, BLE, HID, CAN-bus, IPv4 and IPv6 networks reconnaissance and MITM attacks.",
       "category": "Security and Privacy",
       "topics": [
         "privacy",
         "security"
       ],
+      "github_topics": [
+        "ble",
+        "deauthentication-attack",
+        "dot11",
+        "hacking",
+        "hid",
+        "mitm",
+        "monitoring",
+        "mousejack",
+        "network-attacks",
+        "password-sniffer",
+        "pmkid",
+        "proxy",
+        "redteam",
+        "redteaming",
+        "rogue-ap",
+        "security",
+        "spoofing",
+        "wifi",
+        "wifi-security",
+        "wpa2"
+      ],
+      "aip_tags": [
+        "privacy",
+        "security"
+      ],
+      "languages": [
+        "Go",
+        "HTML",
+        "Makefile",
+        "Objective-C",
+        "Python"
+      ],
+      "license": {
+        "spdx_id": "NOASSERTION",
+        "name": "Other"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:37:49Z",
       "author_user_id": null,
@@ -61,12 +117,30 @@
       "repository_id": 35215245,
       "name": "ctf-tools",
       "url": "https://github.com/zardus/ctf-tools",
-      "description": "Public GitHub software project in Security and Privacy.",
+      "description": "Some setup scripts for security research tools.",
+      "github_description": "Some setup scripts for security research tools.",
       "category": "Security and Privacy",
       "topics": [
         "privacy",
         "security"
       ],
+      "github_topics": [
+        "privacy",
+        "security"
+      ],
+      "aip_tags": [
+        "privacy",
+        "security"
+      ],
+      "languages": [
+        "Nix",
+        "Ruby",
+        "Shell"
+      ],
+      "license": {
+        "spdx_id": "BSD-3-Clause",
+        "name": "BSD 3-Clause \"New\" or \"Revised\" License"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:37:49Z",
       "author_user_id": null,
@@ -87,11 +161,38 @@
       "repository_id": 54710810,
       "name": "CTF-Writeups",
       "url": "https://github.com/HackThisSite/CTF-Writeups",
-      "description": "Public GitHub software project in Security and Privacy.",
+      "description": "Things we learned from Capture The Flag hacking competitions we participated in.",
+      "github_description": "Things we learned from Capture The Flag hacking competitions we participated in.",
       "category": "Security and Privacy",
       "topics": [
         "security"
       ],
+      "github_topics": [
+        "challenges",
+        "ctf",
+        "ctf-writeups",
+        "hacking-competitions"
+      ],
+      "aip_tags": [
+        "security"
+      ],
+      "languages": [
+        "C",
+        "Go",
+        "HTML",
+        "Java",
+        "Perl",
+        "PHP",
+        "Python",
+        "Ruby",
+        "Rust",
+        "Shell",
+        "TypeScript"
+      ],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:37:49Z",
       "author_user_id": null,
@@ -112,11 +213,37 @@
       "repository_id": 138573380,
       "name": "CTF-Writeups",
       "url": "https://github.com/0e85dc6eaf/CTF-Writeups",
-      "description": "Public GitHub software project in Security and Privacy.",
+      "description": "Writeups/solutions",
+      "github_description": "Writeups/solutions",
       "category": "Security and Privacy",
       "topics": [
         "security"
       ],
+      "github_topics": [
+        "ctf",
+        "ctf-solutions",
+        "ctf-writeups"
+      ],
+      "aip_tags": [
+        "security"
+      ],
+      "languages": [
+        "Assembly",
+        "C",
+        "C++",
+        "DIGITAL Command Language",
+        "HTML",
+        "Java",
+        "JavaScript",
+        "PHP",
+        "Python",
+        "Shell",
+        "Smali"
+      ],
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:37:49Z",
       "author_user_id": null,
@@ -137,11 +264,34 @@
       "repository_id": 152884501,
       "name": "ctf-writeups",
       "url": "https://github.com/mzfr/ctf-writeups",
-      "description": "Public GitHub software project in Security and Privacy.",
+      "description": "Writeups of Capture The Flag Competitions",
+      "github_description": "Writeups of Capture The Flag Competitions",
       "category": "Security and Privacy",
       "topics": [
         "security"
       ],
+      "github_topics": [
+        "ctf",
+        "glug",
+        "opentoall",
+        "ota",
+        "picoctf",
+        "writeups"
+      ],
+      "aip_tags": [
+        "security"
+      ],
+      "languages": [
+        "Assembly",
+        "C",
+        "PHP",
+        "Python",
+        "Shell"
+      ],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:37:49Z",
       "author_user_id": null,
@@ -162,11 +312,38 @@
       "repository_id": 211388480,
       "name": "ctf-writeups",
       "url": "https://github.com/SababaSec/ctf-writeups",
-      "description": "Public GitHub software project in Security and Privacy.",
+      "description": "Capture The Flag competition challenge write-ups",
+      "github_description": "Capture The Flag competition challenge write-ups",
       "category": "Security and Privacy",
       "topics": [
         "security"
       ],
+      "github_topics": [
+        "ctf",
+        "ctf-solutions",
+        "ctf-writeups",
+        "cyber-security",
+        "cybersecurity",
+        "hacking",
+        "infosec",
+        "penetration-testing",
+        "pentest",
+        "pentesting",
+        "writeup",
+        "writeups"
+      ],
+      "aip_tags": [
+        "security"
+      ],
+      "languages": [
+        "C",
+        "JavaScript",
+        "Python"
+      ],
+      "license": {
+        "spdx_id": "NOASSERTION",
+        "name": "Other"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:37:49Z",
       "author_user_id": null,
@@ -187,11 +364,25 @@
       "repository_id": 76296765,
       "name": "ctf_import",
       "url": "https://github.com/sciencemanx/ctf_import",
-      "description": "Public GitHub software project in Security and Privacy.",
+      "description": "Run basic functions from stripped binaries cross platform",
+      "github_description": "Run basic functions from stripped binaries cross platform",
       "category": "Security and Privacy",
       "topics": [
         "security"
       ],
+      "github_topics": [
+        "security"
+      ],
+      "aip_tags": [
+        "security"
+      ],
+      "languages": [
+        "C"
+      ],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:37:49Z",
       "author_user_id": null,
@@ -212,11 +403,33 @@
       "repository_id": 32361215,
       "name": "CTF_WRITEUPS",
       "url": "https://github.com/smokeleeteveryday/CTF_WRITEUPS",
-      "description": "Public GitHub software project in Security and Privacy.",
+      "description": "CTF Writeups",
+      "github_description": "CTF Writeups",
       "category": "Security and Privacy",
       "topics": [
         "security"
       ],
+      "github_topics": [
+        "security"
+      ],
+      "aip_tags": [
+        "security"
+      ],
+      "languages": [
+        "C",
+        "HTML",
+        "Java",
+        "JavaScript",
+        "PHP",
+        "Python",
+        "Ruby",
+        "Shell",
+        "Standard ML"
+      ],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:37:49Z",
       "author_user_id": null,
@@ -237,12 +450,41 @@
       "repository_id": 28681142,
       "name": "CTFd",
       "url": "https://github.com/CTFd/CTFd",
-      "description": "Public GitHub software project in Security and Privacy.",
+      "description": "CTFs as you need them",
+      "github_description": "CTFs as you need them",
       "category": "Security and Privacy",
       "topics": [
         "privacy",
         "security"
       ],
+      "github_topics": [
+        "ctf",
+        "ctfd",
+        "education",
+        "flask",
+        "security"
+      ],
+      "aip_tags": [
+        "privacy",
+        "security"
+      ],
+      "languages": [
+        "CSS",
+        "Dockerfile",
+        "HTML",
+        "JavaScript",
+        "Makefile",
+        "Mako",
+        "Nunjucks",
+        "Python",
+        "SCSS",
+        "Shell",
+        "Vue"
+      ],
+      "license": {
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:37:49Z",
       "author_user_id": null,
@@ -263,12 +505,43 @@
       "repository_id": 152072866,
       "name": "cwe_checker",
       "url": "https://github.com/fkie-cad/cwe_checker",
-      "description": "Public GitHub software project in Security and Privacy.",
+      "description": "cwe_checker finds vulnerable patterns in binary executables",
+      "github_description": "cwe_checker finds vulnerable patterns in binary executables",
       "category": "Security and Privacy",
       "topics": [
         "privacy",
         "security"
       ],
+      "github_topics": [
+        "binary-analysis",
+        "cwe",
+        "cwe-checker",
+        "ghidra",
+        "program-analysis",
+        "reverse-engineering",
+        "security",
+        "security-scanner",
+        "static-analyzer",
+        "vulnerability-scanner"
+      ],
+      "aip_tags": [
+        "privacy",
+        "security"
+      ],
+      "languages": [
+        "C",
+        "Dockerfile",
+        "Java",
+        "Makefile",
+        "Nix",
+        "Python",
+        "Rust",
+        "Shell"
+      ],
+      "license": {
+        "spdx_id": "LGPL-3.0",
+        "name": "GNU Lesser General Public License v3.0"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:37:49Z",
       "author_user_id": null,
@@ -289,11 +562,39 @@
       "repository_id": 218938061,
       "name": "echoCTF.RED",
       "url": "https://github.com/echoCTF/echoCTF.RED",
-      "description": "Public GitHub software project in Security and Privacy.",
+      "description": "A platform to develop, run and administer CTF competitions. This is the online echoCTF.RED platform source code",
+      "github_description": "A platform to develop, run and administer CTF competitions. This is the online echoCTF.RED platform source code",
       "category": "Security and Privacy",
       "topics": [
         "security"
       ],
+      "github_topics": [
+        "ctf",
+        "cybersecurity",
+        "echoctf",
+        "hacking"
+      ],
+      "aip_tags": [
+        "security"
+      ],
+      "languages": [
+        "C",
+        "CSS",
+        "Dockerfile",
+        "Hack",
+        "HTML",
+        "JavaScript",
+        "Jinja",
+        "Perl",
+        "PHP",
+        "PLpgSQL",
+        "Python",
+        "Shell"
+      ],
+      "license": {
+        "spdx_id": "BSD-2-Clause",
+        "name": "BSD 2-Clause \"Simplified\" License"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:37:49Z",
       "author_user_id": null,
@@ -314,11 +615,35 @@
       "repository_id": 53877810,
       "name": "fbctf",
       "url": "https://github.com/facebookarchive/fbctf",
-      "description": "Public GitHub software project in Security and Privacy.",
+      "description": "Platform to host Capture the Flag competitions",
+      "github_description": "Platform to host Capture the Flag competitions",
       "category": "Security and Privacy",
       "topics": [
         "security"
       ],
+      "github_topics": [
+        "ctf",
+        "ctf-framework"
+      ],
+      "aip_tags": [
+        "security"
+      ],
+      "languages": [
+        "C",
+        "CSS",
+        "Dockerfile",
+        "Hack",
+        "JavaScript",
+        "Makefile",
+        "PHP",
+        "Python",
+        "Ruby",
+        "Shell"
+      ],
+      "license": {
+        "spdx_id": "NOASSERTION",
+        "name": "Other"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:37:49Z",
       "author_user_id": null,
@@ -339,13 +664,40 @@
       "repository_id": 57991345,
       "name": "featherduster",
       "url": "https://github.com/nccgroup/featherduster",
-      "description": "Public GitHub software project in Security and Privacy.",
+      "description": "An automated, modular cryptanalysis tool; i.e., a Weapon of Math Destruction",
+      "github_description": "An automated, modular cryptanalysis tool; i.e., a Weapon of Math Destruction",
       "category": "Security and Privacy",
       "topics": [
         "privacy",
         "python",
         "security"
       ],
+      "github_topics": [
+        "cryptanalysis",
+        "crypto",
+        "cryptography",
+        "encryption",
+        "exploit",
+        "exploitation",
+        "exploitation-framework",
+        "exploits",
+        "python",
+        "security"
+      ],
+      "aip_tags": [
+        "privacy",
+        "python",
+        "security"
+      ],
+      "languages": [
+        "Dockerfile",
+        "Python",
+        "Shell"
+      ],
+      "license": {
+        "spdx_id": "BSD-3-Clause",
+        "name": "BSD 3-Clause \"New\" or \"Revised\" License"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:37:49Z",
       "author_user_id": null,
@@ -366,12 +718,52 @@
       "repository_id": 54714794,
       "name": "fibratus",
       "url": "https://github.com/rabbitstack/fibratus",
-      "description": "Public GitHub software project in Security and Privacy.",
+      "description": "Security sensor for realtime threat detection and protection",
+      "github_description": "Security sensor for realtime threat detection and protection",
       "category": "Security and Privacy",
       "topics": [
         "privacy",
         "security"
       ],
+      "github_topics": [
+        "blue-team",
+        "detection-engineering",
+        "endpoint-detection-response",
+        "endpoint-security",
+        "etw",
+        "forencics",
+        "instrumentation",
+        "malware-detection",
+        "mitre-attack",
+        "purple-team",
+        "red-team",
+        "security",
+        "security-tools",
+        "threat-detection",
+        "threat-hunting",
+        "windows",
+        "windows-kernel",
+        "windows-security",
+        "yara"
+      ],
+      "aip_tags": [
+        "privacy",
+        "security"
+      ],
+      "languages": [
+        "Batchfile",
+        "C",
+        "Go",
+        "Makefile",
+        "PowerShell",
+        "Python",
+        "Shell",
+        "YARA"
+      ],
+      "license": {
+        "spdx_id": "NOASSERTION",
+        "name": "Other"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:37:49Z",
       "author_user_id": null,
@@ -392,11 +784,47 @@
       "repository_id": 32955140,
       "name": "gef",
       "url": "https://github.com/hugsy/gef",
-      "description": "Public GitHub software project in Security and Privacy.",
+      "description": "GEF (GDB Enhanced Features) - a modern experience for GDB with advanced debugging capabilities for exploit devs & reverse engineers on Linux",
+      "github_description": "GEF (GDB Enhanced Features) - a modern experience for GDB with advanced debugging capabilities for exploit devs & reverse engineers on Linux",
       "category": "Security and Privacy",
       "topics": [
         "python"
       ],
+      "github_topics": [
+        "binary-ninja",
+        "ctf",
+        "debugging",
+        "discord",
+        "exploit",
+        "exploit-development",
+        "gdb",
+        "gef",
+        "ida-pro",
+        "linux",
+        "malware-analysis",
+        "mips",
+        "powerpc",
+        "pwn",
+        "pwntools",
+        "python",
+        "python-api",
+        "reverse-engineering",
+        "sparc"
+      ],
+      "aip_tags": [
+        "python"
+      ],
+      "languages": [
+        "C",
+        "C++",
+        "Makefile",
+        "Python",
+        "Shell"
+      ],
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:37:49Z",
       "author_user_id": null,
@@ -417,12 +845,49 @@
       "repository_id": 676199220,
       "name": "goiabada",
       "url": "https://github.com/leodip/goiabada",
-      "description": "Public GitHub software project in Security and Privacy.",
+      "description": "Goiabada is an OAuth2 / OpenID Connect server written in Go.",
+      "github_description": "Goiabada is an OAuth2 / OpenID Connect server written in Go.",
       "category": "Security and Privacy",
       "topics": [
         "privacy",
         "security"
       ],
+      "github_topics": [
+        "authentication",
+        "authorization",
+        "identity-management",
+        "oauth2",
+        "oauth2-server",
+        "oidc-provider",
+        "oidc-server",
+        "openid-connect",
+        "openid-server",
+        "security",
+        "sso",
+        "sso-authentication",
+        "user-management"
+      ],
+      "aip_tags": [
+        "privacy",
+        "security"
+      ],
+      "languages": [
+        "Astro",
+        "CSS",
+        "Dockerfile",
+        "Go",
+        "HTML",
+        "JavaScript",
+        "Makefile",
+        "MDX",
+        "Shell",
+        "TSQL",
+        "TypeScript"
+      ],
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:42:49Z",
       "author_user_id": null,
@@ -443,11 +908,44 @@
       "repository_id": 74905947,
       "name": "juice-shop-ctf",
       "url": "https://github.com/juice-shop/juice-shop-ctf",
-      "description": "Public GitHub software project in Security and Privacy.",
+      "description": "Tool to export Juice Shop challenges and hints in data format compatible with CTFd, RootTheBox or FBCTF",
+      "github_description": "Tool to export Juice Shop challenges and hints in data format compatible with CTFd, RootTheBox or FBCTF",
       "category": "Security and Privacy",
       "topics": [
         "security"
       ],
+      "github_topics": [
+        "24pullrequests",
+        "application-security",
+        "capture-the-flag",
+        "ctf",
+        "ctf-frameworks",
+        "ctfd",
+        "ctfd-database",
+        "ctfd-setup",
+        "facebook-ctf",
+        "fbctf",
+        "hacking",
+        "hacktoberfest",
+        "owasp",
+        "owasp-juice-shop",
+        "pentesting",
+        "rootthebox",
+        "rtb"
+      ],
+      "aip_tags": [
+        "security"
+      ],
+      "languages": [
+        "Dockerfile",
+        "JavaScript",
+        "Shell",
+        "TypeScript"
+      ],
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:37:49Z",
       "author_user_id": null,
@@ -468,7 +966,8 @@
       "repository_id": 368683828,
       "name": "jwt",
       "url": "https://github.com/golang-jwt/jwt",
-      "description": "Public GitHub software project in Security and Privacy.",
+      "description": "Go implementation of JSON Web Tokens (JWT).",
+      "github_description": "Go implementation of JSON Web Tokens (JWT).",
       "category": "Security and Privacy",
       "topics": [
         "frontend",
@@ -476,6 +975,27 @@
         "security",
         "web"
       ],
+      "github_topics": [
+        "auth",
+        "ed25519",
+        "go",
+        "golang",
+        "jwt",
+        "security"
+      ],
+      "aip_tags": [
+        "frontend",
+        "privacy",
+        "security",
+        "web"
+      ],
+      "languages": [
+        "Go"
+      ],
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:42:49Z",
       "author_user_id": null,
@@ -496,11 +1016,36 @@
       "repository_id": 45516769,
       "name": "jwx",
       "url": "https://github.com/lestrrat-go/jwx",
-      "description": "Public GitHub software project in Security and Privacy.",
+      "description": "Complete implementation of JWx (Javascript Object Signing and Encryption/JOSE) technologies for Go. #golang #jwt #jws #jwk #jwe",
+      "github_description": "Complete implementation of JWx (Javascript Object Signing and Encryption/JOSE) technologies for Go. #golang #jwt #jws #jwk #jwe",
       "category": "Security and Privacy",
       "topics": [
         "javascript"
       ],
+      "github_topics": [
+        "go",
+        "golang",
+        "jwe",
+        "jwk",
+        "jws",
+        "jwt",
+        "oidc"
+      ],
+      "aip_tags": [
+        "javascript"
+      ],
+      "languages": [
+        "Go",
+        "Makefile",
+        "Perl",
+        "Python",
+        "Shell",
+        "Starlark"
+      ],
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:42:49Z",
       "author_user_id": null,
@@ -521,11 +1066,32 @@
       "repository_id": 46539973,
       "name": "librectf",
       "url": "https://github.com/easyctf/librectf",
-      "description": "Public GitHub software project in Security and Privacy.",
+      "description": "CTF in a box. Minimal setup required. (not production-ready yet)",
+      "github_description": "CTF in a box. Minimal setup required. (not production-ready yet)",
       "category": "Security and Privacy",
       "topics": [
         "security"
       ],
+      "github_topics": [
+        "security"
+      ],
+      "aip_tags": [
+        "security"
+      ],
+      "languages": [
+        "CSS",
+        "Dockerfile",
+        "HTML",
+        "JavaScript",
+        "Mako",
+        "Nix",
+        "Python",
+        "Shell"
+      ],
+      "license": {
+        "spdx_id": "GPL-3.0",
+        "name": "GNU General Public License v3.0"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:37:49Z",
       "author_user_id": null,
@@ -546,11 +1112,29 @@
       "repository_id": 11420532,
       "name": "mellivora",
       "url": "https://github.com/Nakiami/mellivora",
-      "description": "Public GitHub software project in Security and Privacy.",
+      "description": "Mellivora is a CTF engine written in PHP",
+      "github_description": "Mellivora is a CTF engine written in PHP",
       "category": "Security and Privacy",
       "topics": [
         "security"
       ],
+      "github_topics": [
+        "security"
+      ],
+      "aip_tags": [
+        "security"
+      ],
+      "languages": [
+        "CSS",
+        "Dockerfile",
+        "JavaScript",
+        "PHP",
+        "Shell"
+      ],
+      "license": {
+        "spdx_id": "GPL-3.0",
+        "name": "GNU General Public License v3.0"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:37:49Z",
       "author_user_id": null,
@@ -571,11 +1155,29 @@
       "repository_id": 25430491,
       "name": "mipt-ctf",
       "url": "https://github.com/xairy/mipt-ctf",
-      "description": "Public GitHub software project in Security and Privacy.",
+      "description": "A small course on CTF (wargames) for beginners [in Russian]",
+      "github_description": "A small course on CTF (wargames) for beginners [in Russian]",
       "category": "Security and Privacy",
       "topics": [
         "security"
       ],
+      "github_topics": [
+        "ctf",
+        "wargames"
+      ],
+      "aip_tags": [
+        "security"
+      ],
+      "languages": [
+        "C",
+        "C++",
+        "HTML",
+        "Python"
+      ],
+      "license": {
+        "spdx_id": "CC-BY-4.0",
+        "name": "Creative Commons Attribution 4.0 International"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:37:49Z",
       "author_user_id": null,
@@ -596,12 +1198,31 @@
       "repository_id": 78870422,
       "name": "mkctf",
       "url": "https://github.com/koromodako/mkctf",
-      "description": "Public GitHub software project in Security and Privacy.",
+      "description": "A CTF framework to create, build, deploy and monitor challenges",
+      "github_description": "A CTF framework to create, build, deploy and monitor challenges",
       "category": "Security and Privacy",
       "topics": [
         "library",
         "open-source"
       ],
+      "github_topics": [
+        "ctf-framework",
+        "ctf-tools"
+      ],
+      "aip_tags": [
+        "library",
+        "open-source"
+      ],
+      "languages": [
+        "Dockerfile",
+        "Jinja",
+        "Python",
+        "Shell"
+      ],
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:37:49Z",
       "author_user_id": null,
@@ -622,11 +1243,26 @@
       "repository_id": 188899038,
       "name": "motherfucking-ctf",
       "url": "https://github.com/andreafioraldi/motherfucking-ctf",
-      "description": "Public GitHub software project in Security and Privacy.",
+      "description": "What do we say to JavaScript? Not today! motherfuckingwebsite.com inspired CTF platform.",
+      "github_description": "What do we say to JavaScript? Not today! motherfuckingwebsite.com inspired CTF platform.",
       "category": "Security and Privacy",
       "topics": [
         "javascript"
       ],
+      "github_topics": [
+        "javascript"
+      ],
+      "aip_tags": [
+        "javascript"
+      ],
+      "languages": [
+        "HTML",
+        "Python"
+      ],
+      "license": {
+        "spdx_id": "BSD-2-Clause",
+        "name": "BSD 2-Clause \"Simplified\" License"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:37:49Z",
       "author_user_id": null,
@@ -647,11 +1283,34 @@
       "repository_id": 42069173,
       "name": "nipe",
       "url": "https://github.com/htrgouvea/nipe",
-      "description": "Public GitHub software project in Security and Privacy.",
+      "description": "An engine to make Tor network your default gateway",
+      "github_description": "An engine to make Tor network your default gateway",
       "category": "Security and Privacy",
       "topics": [
         "security"
       ],
+      "github_topics": [
+        "anonymity",
+        "anonymize",
+        "engine",
+        "iptables",
+        "network",
+        "nipe",
+        "perl",
+        "privacy",
+        "tor"
+      ],
+      "aip_tags": [
+        "security"
+      ],
+      "languages": [
+        "Dockerfile",
+        "Perl"
+      ],
+      "license": {
+        "spdx_id": "NOASSERTION",
+        "name": "Other"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:37:49Z",
       "author_user_id": null,
@@ -672,11 +1331,36 @@
       "repository_id": 81182710,
       "name": "one_gadget",
       "url": "https://github.com/david942j/one_gadget",
-      "description": "Public GitHub software project in Security and Privacy.",
+      "description": "The best tool for finding one gadget RCE in libc.so.6",
+      "github_description": "The best tool for finding one gadget RCE in libc.so.6",
       "category": "Security and Privacy",
       "topics": [
         "security"
       ],
+      "github_topics": [
+        "ctf",
+        "exploit",
+        "gadget",
+        "glibc",
+        "libc",
+        "one-gadget-rce",
+        "pwn",
+        "pwnable",
+        "shell"
+      ],
+      "aip_tags": [
+        "security"
+      ],
+      "languages": [
+        "C",
+        "Python",
+        "Ruby",
+        "Shell"
+      ],
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:37:49Z",
       "author_user_id": null,
@@ -697,12 +1381,56 @@
       "repository_id": 1067413390,
       "name": "opentaint",
       "url": "https://github.com/seqra/opentaint",
-      "description": "Public GitHub software project in Security and Privacy.",
+      "description": "The open source taint analysis engine. A formal dataflow analysis tool you can customize and self-host, built so AI agents drive your application security analysis without burning tokens on every scan. AI-ready open source alternative to Semgrep Pro and CodeQL.",
+      "github_description": "The open source taint analysis engine. A formal dataflow analysis tool you can customize and self-host, built so AI agents drive your application security analysis without burning tokens on every scan. AI-ready open source alternative to Semgrep Pro and CodeQL.",
       "category": "Security and Privacy",
       "topics": [
         "privacy",
         "security"
       ],
+      "github_topics": [
+        "agents",
+        "ai-security",
+        "code-quality",
+        "cybersecurity",
+        "hacking",
+        "java",
+        "kotlin",
+        "sast",
+        "security",
+        "security-automation",
+        "security-tools",
+        "seqra",
+        "skills",
+        "spring",
+        "static-analysis",
+        "taint-analysis",
+        "vulnerabilities",
+        "vulnerability-detection",
+        "vulnerability-scanners"
+      ],
+      "aip_tags": [
+        "privacy",
+        "security"
+      ],
+      "languages": [
+        "ANTLR",
+        "Batchfile",
+        "Dockerfile",
+        "Go",
+        "Java",
+        "JavaScript",
+        "Jinja",
+        "Kotlin",
+        "Makefile",
+        "PowerShell",
+        "Python",
+        "Shell"
+      ],
+      "license": {
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:28:48Z",
       "author_user_id": null,
@@ -723,7 +1451,8 @@
       "repository_id": 184933759,
       "name": "padding-oracle-attacker",
       "url": "https://github.com/KishanBagaria/padding-oracle-attacker",
-      "description": "Public GitHub software project in Security and Privacy.",
+      "description": "🔓 CLI tool and library to execute padding oracle attacks easily, with support for concurrent network requests and an elegant UI.",
+      "github_description": "🔓 CLI tool and library to execute padding oracle attacks easily, with support for concurrent network requests and an elegant UI.",
       "category": "Security and Privacy",
       "topics": [
         "cli",
@@ -731,6 +1460,32 @@
         "library",
         "open-source"
       ],
+      "github_topics": [
+        "aes",
+        "cbc",
+        "cipher-block-chaining",
+        "crypto",
+        "cryptography",
+        "decryption",
+        "encryption",
+        "padding-oracle",
+        "padding-oracle-attack",
+        "padding-oracle-attacks"
+      ],
+      "aip_tags": [
+        "cli",
+        "developer-tools",
+        "library",
+        "open-source"
+      ],
+      "languages": [
+        "JavaScript",
+        "TypeScript"
+      ],
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:37:49Z",
       "author_user_id": null,
@@ -751,11 +1506,29 @@
       "repository_id": 117361066,
       "name": "PinCTF",
       "url": "https://github.com/ChrisTheCoolHut/PinCTF",
-      "description": "Public GitHub software project in Security and Privacy.",
+      "description": "Using Intel's PIN tool to solve CTF problems",
+      "github_description": "Using Intel's PIN tool to solve CTF problems",
       "category": "Security and Privacy",
       "topics": [
         "security"
       ],
+      "github_topics": [
+        "ctf",
+        "instruction-counting",
+        "pin",
+        "reverse-engineering"
+      ],
+      "aip_tags": [
+        "security"
+      ],
+      "languages": [
+        "Python",
+        "Shell"
+      ],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:37:49Z",
       "author_user_id": null,
@@ -776,11 +1549,51 @@
       "repository_id": 31181767,
       "name": "pwndbg",
       "url": "https://github.com/pwndbg/pwndbg",
-      "description": "Public GitHub software project in Security and Privacy.",
+      "description": "Exploit Development and Reverse Engineering with GDB & LLDB Made Easy",
+      "github_description": "Exploit Development and Reverse Engineering with GDB & LLDB Made Easy",
       "category": "Security and Privacy",
       "topics": [
         "python"
       ],
+      "github_topics": [
+        "binary-ninja",
+        "capture-the-flag",
+        "ctf",
+        "debugging",
+        "disassembler",
+        "exploit-development",
+        "gdb",
+        "gef",
+        "hacking-tool",
+        "ida-pro",
+        "linux",
+        "lldb",
+        "low-level",
+        "malware-analysis",
+        "pwnable",
+        "pwndbg",
+        "python",
+        "reverse-engineering"
+      ],
+      "aip_tags": [
+        "python"
+      ],
+      "languages": [
+        "Assembly",
+        "C",
+        "C++",
+        "Dockerfile",
+        "GDB",
+        "Go",
+        "Makefile",
+        "Nix",
+        "Python",
+        "Shell"
+      ],
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:37:49Z",
       "author_user_id": null,
@@ -801,13 +1614,53 @@
       "repository_id": 9750233,
       "name": "pwntools",
       "url": "https://github.com/Gallopsled/pwntools",
-      "description": "Public GitHub software project in Security and Privacy.",
+      "description": "CTF framework and exploit development library",
+      "github_description": "CTF framework and exploit development library",
       "category": "Security and Privacy",
       "topics": [
         "library",
         "open-source",
         "python"
       ],
+      "github_topics": [
+        "assembly",
+        "bsd",
+        "capture-the-flag",
+        "ctf",
+        "ctf-framework",
+        "defcon",
+        "exploit",
+        "hacktoberfest",
+        "linux",
+        "pwnable",
+        "pwntools",
+        "python",
+        "python2",
+        "python3",
+        "rop",
+        "shellcode",
+        "shellcode-development",
+        "shellcoding",
+        "wargame"
+      ],
+      "aip_tags": [
+        "library",
+        "open-source",
+        "python"
+      ],
+      "languages": [
+        "Assembly",
+        "C",
+        "Dockerfile",
+        "Makefile",
+        "Mako",
+        "Python",
+        "Shell"
+      ],
+      "license": {
+        "spdx_id": "NOASSERTION",
+        "name": "Other"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:37:49Z",
       "author_user_id": null,
@@ -828,11 +1681,28 @@
       "repository_id": 22632144,
       "name": "pwntools-write-ups",
       "url": "https://github.com/Gallopsled/pwntools-write-ups",
-      "description": "Public GitHub software project in Security and Privacy.",
+      "description": "A colleciton of CTF write-ups all using pwntools",
+      "github_description": "A colleciton of CTF write-ups all using pwntools",
       "category": "Security and Privacy",
       "topics": [
         "security"
       ],
+      "github_topics": [
+        "security"
+      ],
+      "aip_tags": [
+        "security"
+      ],
+      "languages": [
+        "Assembly",
+        "C",
+        "Python",
+        "Shell"
+      ],
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:37:49Z",
       "author_user_id": null,
@@ -853,12 +1723,43 @@
       "repository_id": 133257682,
       "name": "Raccoon",
       "url": "https://github.com/evyatarmeged/Raccoon",
-      "description": "Public GitHub software project in Security and Privacy.",
+      "description": "A high performance offensive security tool for reconnaissance and vulnerability scanning",
+      "github_description": "A high performance offensive security tool for reconnaissance and vulnerability scanning",
       "category": "Security and Privacy",
       "topics": [
         "privacy",
         "security"
       ],
+      "github_topics": [
+        "enumeration",
+        "fuzzing",
+        "hacking",
+        "hacking-tool",
+        "information-gathering",
+        "offensive-security",
+        "osint",
+        "pentest-tool",
+        "pentesting",
+        "raccoon",
+        "reconnaissance",
+        "scanner",
+        "security-scanner",
+        "vulnerability-assessment",
+        "vulnerability-scanner"
+      ],
+      "aip_tags": [
+        "privacy",
+        "security"
+      ],
+      "languages": [
+        "Dockerfile",
+        "Lua",
+        "Python"
+      ],
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:37:49Z",
       "author_user_id": null,
@@ -879,7 +1780,8 @@
       "repository_id": 4869294,
       "name": "radare2",
       "url": "https://github.com/radareorg/radare2",
-      "description": "Public GitHub software project in Security and Privacy.",
+      "description": "UNIX-like reverse engineering framework and command-line toolset",
+      "github_description": "UNIX-like reverse engineering framework and command-line toolset",
       "category": "Security and Privacy",
       "topics": [
         "library",
@@ -887,6 +1789,57 @@
         "privacy",
         "security"
       ],
+      "github_topics": [
+        "binary-analysis",
+        "c",
+        "commandline",
+        "disassembler",
+        "forensics",
+        "hacktoberfest",
+        "malware-analysis",
+        "radare2",
+        "reverse-engineering",
+        "security"
+      ],
+      "aip_tags": [
+        "library",
+        "open-source",
+        "privacy",
+        "security"
+      ],
+      "languages": [
+        "Assembly",
+        "Batchfile",
+        "C",
+        "C#",
+        "C++",
+        "CSS",
+        "Dart",
+        "Dockerfile",
+        "Gnuplot",
+        "HLASM",
+        "HTML",
+        "JavaScript",
+        "Linker Script",
+        "Makefile",
+        "Meson",
+        "Nix",
+        "Perl",
+        "Python",
+        "R",
+        "Rascal",
+        "Rebol",
+        "Rez",
+        "Roff",
+        "sed",
+        "Shell",
+        "Vala",
+        "Wren"
+      ],
+      "license": {
+        "spdx_id": "NOASSERTION",
+        "name": "Other"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:37:49Z",
       "author_user_id": null,
@@ -907,7 +1860,8 @@
       "repository_id": 1164939146,
       "name": "releaserun-cli",
       "url": "https://github.com/Releaserun/releaserun-cli",
-      "description": "Public GitHub software project in Security and Privacy.",
+      "description": "CLI tool that scans dependency files for EOL status, CVE risk, and health grade",
+      "github_description": "CLI tool that scans dependency files for EOL status, CVE risk, and health grade",
       "category": "Security and Privacy",
       "topics": [
         "cli",
@@ -915,6 +1869,34 @@
         "privacy",
         "security"
       ],
+      "github_topics": [
+        "cli",
+        "dependency-management",
+        "devops",
+        "devsecops",
+        "docker",
+        "eol",
+        "kubernetes",
+        "nodejs",
+        "security",
+        "software-lifecycle"
+      ],
+      "aip_tags": [
+        "cli",
+        "developer-tools",
+        "privacy",
+        "security"
+      ],
+      "languages": [
+        "JavaScript",
+        "PowerShell",
+        "Ruby",
+        "TypeScript"
+      ],
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:28:48Z",
       "author_user_id": null,
@@ -935,7 +1917,8 @@
       "repository_id": 3685111,
       "name": "RootTheBox",
       "url": "https://github.com/moloch--/RootTheBox",
-      "description": "Public GitHub software project in Security and Privacy.",
+      "description": "A Game of Hackers (CTF Scoreboard & Game Manager)",
+      "github_description": "A Game of Hackers (CTF Scoreboard & Game Manager)",
       "category": "Security and Privacy",
       "topics": [
         "game-development",
@@ -943,6 +1926,30 @@
         "privacy",
         "security"
       ],
+      "github_topics": [
+        "ctf",
+        "scoring-engine",
+        "security"
+      ],
+      "aip_tags": [
+        "game-development",
+        "games",
+        "privacy",
+        "security"
+      ],
+      "languages": [
+        "CSS",
+        "Dockerfile",
+        "HTML",
+        "JavaScript",
+        "Mako",
+        "Python",
+        "Shell"
+      ],
+      "license": {
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:37:49Z",
       "author_user_id": null,
@@ -963,11 +1970,29 @@
       "repository_id": 31820613,
       "name": "RsaCtfTool",
       "url": "https://github.com/RsaCtfTool/RsaCtfTool",
-      "description": "Public GitHub software project in Security and Privacy.",
+      "description": "RSA attack tool (mainly for ctf) - retrieve private key from weak public key and/or uncipher data",
+      "github_description": "RSA attack tool (mainly for ctf) - retrieve private key from weak public key and/or uncipher data",
       "category": "Security and Privacy",
       "topics": [
         "security"
       ],
+      "github_topics": [
+        "cryptography",
+        "rsa",
+        "rsa-attack"
+      ],
+      "aip_tags": [
+        "security"
+      ],
+      "languages": [
+        "Dockerfile",
+        "Python",
+        "Sage"
+      ],
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:37:49Z",
       "author_user_id": null,
@@ -988,12 +2013,68 @@
       "repository_id": 30029712,
       "name": "SecGen",
       "url": "https://github.com/cliffe/SecGen",
-      "description": "Public GitHub software project in Security and Privacy.",
+      "description": "Create randomly insecure VMs",
+      "github_description": "Create randomly insecure VMs",
       "category": "Security and Privacy",
       "topics": [
         "privacy",
         "security"
       ],
+      "github_topics": [
+        "ctf-challenges",
+        "cybok",
+        "labs",
+        "provisioning",
+        "randomization",
+        "security",
+        "security-vulnerability",
+        "virtualization"
+      ],
+      "aip_tags": [
+        "privacy",
+        "security"
+      ],
+      "languages": [
+        "Assembly",
+        "Batchfile",
+        "C",
+        "C++",
+        "Classic ASP",
+        "CSS",
+        "Dockerfile",
+        "Erlang",
+        "GDB",
+        "Go",
+        "Hack",
+        "HTML",
+        "Java",
+        "JavaScript",
+        "Jupyter Notebook",
+        "Less",
+        "Lex",
+        "Lua",
+        "Makefile",
+        "METAFONT",
+        "Pascal",
+        "PHP",
+        "PowerShell",
+        "Puppet",
+        "Python",
+        "Rich Text Format",
+        "Ruby",
+        "SCSS",
+        "Shell",
+        "Smalltalk",
+        "SWIG",
+        "Tcl",
+        "TeX",
+        "Vim Script",
+        "Yacc"
+      ],
+      "license": {
+        "spdx_id": "GPL-3.0",
+        "name": "GNU General Public License v3.0"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:37:49Z",
       "author_user_id": null,
@@ -1014,12 +2095,41 @@
       "repository_id": 5674787,
       "name": "sonar-java",
       "url": "https://github.com/SonarSource/sonar-java",
-      "description": "Public GitHub software project in Security and Privacy.",
+      "description": ":coffee: SonarSource Static Analyzer for Java Code Quality and Security",
+      "github_description": ":coffee: SonarSource Static Analyzer for Java Code Quality and Security",
       "category": "Security and Privacy",
       "topics": [
         "privacy",
         "security"
       ],
+      "github_topics": [
+        "analysis",
+        "analyzer",
+        "java",
+        "language-team",
+        "quality",
+        "sonarcloud",
+        "sonarlint",
+        "sonarqube",
+        "static-analysis",
+        "static-analyzer",
+        "static-code-analysis"
+      ],
+      "aip_tags": [
+        "privacy",
+        "security"
+      ],
+      "languages": [
+        "GAP",
+        "HTML",
+        "Java",
+        "Kotlin",
+        "Shell"
+      ],
+      "license": {
+        "spdx_id": "NOASSERTION",
+        "name": "Other"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:28:48Z",
       "author_user_id": null,
@@ -1040,11 +2150,34 @@
       "repository_id": 107186881,
       "name": "StegCracker",
       "url": "https://github.com/Paradoxis/StegCracker",
-      "description": "Public GitHub software project in Security and Privacy.",
+      "description": "Steganography brute-force utility to uncover hidden data inside files",
+      "github_description": "Steganography brute-force utility to uncover hidden data inside files",
       "category": "Security and Privacy",
       "topics": [
         "security"
       ],
+      "github_topics": [
+        "brute-force",
+        "ctf",
+        "ctf-tools",
+        "penetration-testing",
+        "pentesting",
+        "steganography",
+        "stegcracker",
+        "steghide"
+      ],
+      "aip_tags": [
+        "security"
+      ],
+      "languages": [
+        "Dockerfile",
+        "PHP",
+        "Python"
+      ],
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:37:49Z",
       "author_user_id": null,
@@ -1065,11 +2198,35 @@
       "repository_id": 128096556,
       "name": "stegextract",
       "url": "https://github.com/evyatarmeged/stegextract",
-      "description": "Public GitHub software project in Security and Privacy.",
+      "description": "Detect hidden files and text in images",
+      "github_description": "Detect hidden files and text in images",
       "category": "Security and Privacy",
       "topics": [
         "security"
       ],
+      "github_topics": [
+        "bash",
+        "capture-the-flag",
+        "ctf",
+        "extract-images",
+        "extraction",
+        "hidden-files",
+        "images",
+        "penetration-testing",
+        "steg",
+        "steganography",
+        "stego"
+      ],
+      "aip_tags": [
+        "security"
+      ],
+      "languages": [
+        "Shell"
+      ],
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:37:49Z",
       "author_user_id": null,
@@ -1090,7 +2247,8 @@
       "repository_id": 1343957927,
       "name": "supercov",
       "url": "https://github.com/supercorp-ai/supercov",
-      "description": "Public GitHub software project in Security and Privacy.",
+      "description": "Coverage for coding agents",
+      "github_description": "Coverage for coding agents",
       "category": "Security and Privacy",
       "topics": [
         "javascript",
@@ -1100,6 +2258,52 @@
         "security",
         "typescript"
       ],
+      "github_topics": [
+        "agent-skills",
+        "claude-code",
+        "code-coverage",
+        "code-quality",
+        "codex",
+        "coding-agents",
+        "coverage",
+        "gemini-cli-extension",
+        "go",
+        "javascript",
+        "jev",
+        "mcdc",
+        "python",
+        "ruby",
+        "rust",
+        "security",
+        "test-coverage",
+        "testing",
+        "typesafe",
+        "typescript"
+      ],
+      "aip_tags": [
+        "javascript",
+        "privacy",
+        "python",
+        "rust",
+        "security",
+        "typescript"
+      ],
+      "languages": [
+        "Go",
+        "HTML",
+        "Java",
+        "JavaScript",
+        "Kotlin",
+        "Python",
+        "Ruby",
+        "Rust",
+        "Shell",
+        "TypeScript"
+      ],
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:28:48Z",
       "author_user_id": null,
@@ -1120,12 +2324,33 @@
       "repository_id": 126223631,
       "name": "usbrip",
       "url": "https://github.com/snovvcrash/usbrip",
-      "description": "Public GitHub software project in Security and Privacy.",
+      "description": "Tracking history of USB events on GNU/Linux",
+      "github_description": "Tracking history of USB events on GNU/Linux",
       "category": "Security and Privacy",
       "topics": [
         "privacy",
         "security"
       ],
+      "github_topics": [
+        "forensics",
+        "security",
+        "usb-devices",
+        "usb-events",
+        "usb-history"
+      ],
+      "aip_tags": [
+        "privacy",
+        "security"
+      ],
+      "languages": [
+        "Dockerfile",
+        "Python",
+        "Shell"
+      ],
+      "license": {
+        "spdx_id": "GPL-3.0",
+        "name": "GNU General Public License v3.0"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:37:49Z",
       "author_user_id": null,
@@ -1146,12 +2371,30 @@
       "repository_id": 39846418,
       "name": "v0lt",
       "url": "https://github.com/P1kachu/v0lt",
-      "description": "Public GitHub software project in Security and Privacy.",
+      "description": "Security CTF Toolkit (Not maintained anymore)",
+      "github_description": "Security CTF Toolkit (Not maintained anymore)",
       "category": "Security and Privacy",
       "topics": [
         "privacy",
         "security"
       ],
+      "github_topics": [
+        "python3",
+        "security",
+        "security-ctf",
+        "shellcode"
+      ],
+      "aip_tags": [
+        "privacy",
+        "security"
+      ],
+      "languages": [
+        "Python"
+      ],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:37:49Z",
       "author_user_id": null,
@@ -1172,7 +2415,8 @@
       "repository_id": 2304783,
       "name": "w3af",
       "url": "https://github.com/andresriancho/w3af",
-      "description": "Public GitHub software project in Security and Privacy.",
+      "description": "w3af: web application attack and audit framework, the open source web vulnerability scanner.",
+      "github_description": "w3af: web application attack and audit framework, the open source web vulnerability scanner.",
       "category": "Security and Privacy",
       "topics": [
         "frontend",
@@ -1182,6 +2426,45 @@
         "security",
         "web"
       ],
+      "github_topics": [
+        "appsec",
+        "cross-site-scripting",
+        "scanner",
+        "security",
+        "sql-injection"
+      ],
+      "aip_tags": [
+        "frontend",
+        "library",
+        "open-source",
+        "privacy",
+        "security",
+        "web"
+      ],
+      "languages": [
+        "ASP",
+        "Assembly",
+        "C",
+        "C++",
+        "Dockerfile",
+        "Hack",
+        "HTML",
+        "Java",
+        "JavaScript",
+        "Perl",
+        "PHP",
+        "PLpgSQL",
+        "Python",
+        "Rebol",
+        "Roff",
+        "Shell",
+        "Smarty",
+        "TSQL"
+      ],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:37:49Z",
       "author_user_id": null,
@@ -1202,11 +2485,29 @@
       "repository_id": 1267824,
       "name": "xortool",
       "url": "https://github.com/hellman/xortool",
-      "description": "Public GitHub software project in Security and Privacy.",
+      "description": "A tool to analyze multi-byte xor cipher",
+      "github_description": "A tool to analyze multi-byte xor cipher",
       "category": "Security and Privacy",
       "topics": [
         "security"
       ],
+      "github_topics": [
+        "cryptanalysis",
+        "cryptography",
+        "xor-cipher",
+        "xortool"
+      ],
+      "aip_tags": [
+        "security"
+      ],
+      "languages": [
+        "Python",
+        "Shell"
+      ],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:37:49Z",
       "author_user_id": null,

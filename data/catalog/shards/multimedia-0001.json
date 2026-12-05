@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T15:44:24Z",
+  "generated_at": "2026-12-05T18:33:27Z",
   "category": "Multimedia",
   "offset": 0,
   "count": 13,
@@ -9,11 +9,25 @@
       "repository_id": 63074202,
       "name": "gaad",
       "url": "https://github.com/Comcast/gaad",
-      "description": "Public GitHub software project in Multimedia.",
+      "description": "GAAD (Go Advanced Audio Decoder)",
+      "github_description": "GAAD (Go Advanced Audio Decoder)",
       "category": "Multimedia",
       "topics": [
         "open-source"
       ],
+      "github_topics": [
+        "open-source"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [
+        "Go"
+      ],
+      "license": {
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:42:49Z",
       "author_user_id": null,
@@ -34,11 +48,38 @@
       "repository_id": 1302441753,
       "name": "go-aac",
       "url": "https://github.com/tphakala/go-aac",
-      "description": "Public GitHub software project in Multimedia.",
+      "description": "Pure-Go AAC-LC encoder and decoder, ported from FFmpeg. No cgo.",
+      "github_description": "Pure-Go AAC-LC encoder and decoder, ported from FFmpeg. No cgo.",
       "category": "Multimedia",
       "topics": [
         "open-source"
       ],
+      "github_topics": [
+        "aac",
+        "aac-decoder",
+        "aac-encoder",
+        "audio",
+        "audio-codec",
+        "codec",
+        "dsp",
+        "ffmpeg",
+        "golang",
+        "pure-go"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [
+        "Assembly",
+        "C",
+        "Go",
+        "Python",
+        "Shell"
+      ],
+      "license": {
+        "spdx_id": "LGPL-2.1",
+        "name": "GNU Lesser General Public License v2.1"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:42:49Z",
       "author_user_id": null,
@@ -59,12 +100,40 @@
       "repository_id": 1103227751,
       "name": "go-audio-resampler",
       "url": "https://github.com/tphakala/go-audio-resampler",
-      "description": "Public GitHub software project in Multimedia.",
+      "description": "High-quality audio resampling library for Go, based on libsoxr. Polyphase FIR filtering with Kaiser window design, SIMD acceleration, and professional-grade quality.",
+      "github_description": "High-quality audio resampling library for Go, based on libsoxr. Polyphase FIR filtering with Kaiser window design, SIMD acceleration, and professional-grade quality.",
       "category": "Multimedia",
       "topics": [
         "library",
         "open-source"
       ],
+      "github_topics": [
+        "audio",
+        "audio-processing",
+        "dsp",
+        "fir-filter",
+        "golang",
+        "resampling",
+        "sample-rate-conversion",
+        "simd",
+        "soxr"
+      ],
+      "aip_tags": [
+        "library",
+        "open-source"
+      ],
+      "languages": [
+        "Assembly",
+        "C",
+        "Go",
+        "Makefile",
+        "Python",
+        "Shell"
+      ],
+      "license": {
+        "spdx_id": "LGPL-2.1",
+        "name": "GNU Lesser General Public License v2.1"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:42:49Z",
       "author_user_id": null,
@@ -85,11 +154,40 @@
       "repository_id": 1302549402,
       "name": "go-flac",
       "url": "https://github.com/tphakala/go-flac",
-      "description": "Public GitHub software project in Multimedia.",
+      "description": "Native, pure-Go SIMD-accelerated FLAC encoder and decoder",
+      "github_description": "Native, pure-Go SIMD-accelerated FLAC encoder and decoder",
       "category": "Multimedia",
       "topics": [
         "open-source"
       ],
+      "github_topics": [
+        "audio",
+        "audio-codec",
+        "avx2",
+        "cgo-free",
+        "codec",
+        "flac",
+        "flac-decoder",
+        "flac-encoder",
+        "go",
+        "golang",
+        "lossless-audio",
+        "neon",
+        "pcm",
+        "simd"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [
+        "Assembly",
+        "Go",
+        "Shell"
+      ],
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:42:49Z",
       "author_user_id": null,
@@ -110,11 +208,49 @@
       "repository_id": 1302488307,
       "name": "go-opus",
       "url": "https://github.com/tphakala/go-opus",
-      "description": "Public GitHub software project in Multimedia.",
+      "description": "Pure-Go Opus codec (RFC 6716), zero cgo. A bit-exact port of libopus, differential-tested against the C reference: the decoder passes all 12 RFC conformance vectors, and the CELT encoder produces byte-identical packets.",
+      "github_description": "Pure-Go Opus codec (RFC 6716), zero cgo. A bit-exact port of libopus, differential-tested against the C reference: the decoder passes all 12 RFC conformance vectors, and the CELT encoder produces byte-identical packets.",
       "category": "Multimedia",
       "topics": [
         "open-source"
       ],
+      "github_topics": [
+        "audio",
+        "audio-codec",
+        "audio-processing",
+        "bit-exact",
+        "celt",
+        "cgo-free",
+        "codec",
+        "decoder",
+        "dsp",
+        "encoder",
+        "fixed-point",
+        "go",
+        "golang",
+        "libopus",
+        "ogg-opus",
+        "opus",
+        "opus-codec",
+        "pure-go",
+        "rfc6716",
+        "silk"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [
+        "Assembly",
+        "C",
+        "C++",
+        "Go",
+        "Python",
+        "Shell"
+      ],
+      "license": {
+        "spdx_id": "NOASSERTION",
+        "name": "Other"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:42:49Z",
       "author_user_id": null,
@@ -135,11 +271,25 @@
       "repository_id": 1291003801,
       "name": "go-resample",
       "url": "https://github.com/gojargo/go-resample",
-      "description": "Public GitHub software project in Multimedia.",
+      "description": "Pure-Go high-quality audio sample-rate converter",
+      "github_description": "Pure-Go high-quality audio sample-rate converter",
       "category": "Multimedia",
       "topics": [
         "open-source"
       ],
+      "github_topics": [
+        "open-source"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [
+        "Go"
+      ],
+      "license": {
+        "spdx_id": "BSD-2-Clause",
+        "name": "BSD 2-Clause \"Simplified\" License"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:42:49Z",
       "author_user_id": null,
@@ -160,11 +310,39 @@
       "repository_id": 1306398081,
       "name": "go-wav",
       "url": "https://github.com/tphakala/go-wav",
-      "description": "Public GitHub software project in Multimedia.",
+      "description": "Pure-Go WAV/RIFF reader and writer with RF64 and BW64 support for files past 4 GiB",
+      "github_description": "Pure-Go WAV/RIFF reader and writer with RF64 and BW64 support for files past 4 GiB",
       "category": "Multimedia",
       "topics": [
         "open-source"
       ],
+      "github_topics": [
+        "audio",
+        "audio-container",
+        "audio-processing",
+        "broadcast-wave",
+        "bw64",
+        "cgo-free",
+        "go",
+        "golang",
+        "pcm",
+        "pure-go",
+        "rf64",
+        "riff",
+        "wav",
+        "wave"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [
+        "Go",
+        "Shell"
+      ],
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:42:49Z",
       "author_user_id": null,
@@ -185,11 +363,27 @@
       "repository_id": 277212057,
       "name": "GoAudio",
       "url": "https://github.com/DylanMeeus/GoAudio",
-      "description": "Public GitHub software project in Multimedia.",
+      "description": "Go tools for audio processing & creation 🎶",
+      "github_description": "Go tools for audio processing & creation 🎶",
       "category": "Multimedia",
       "topics": [
         "open-source"
       ],
+      "github_topics": [
+        "audio",
+        "go",
+        "golang"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [
+        "Go"
+      ],
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:42:49Z",
       "author_user_id": null,
@@ -210,11 +404,29 @@
       "repository_id": 74303288,
       "name": "gosamplerate",
       "url": "https://github.com/dh1tw/gosamplerate",
-      "description": "Public GitHub software project in Multimedia.",
+      "description": "Go Bindings for libsamplerate",
+      "github_description": "Go Bindings for libsamplerate",
       "category": "Multimedia",
       "topics": [
         "open-source"
       ],
+      "github_topics": [
+        "audio",
+        "audio-library",
+        "audio-processing",
+        "golang",
+        "libsamplerate"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [
+        "Go"
+      ],
+      "license": {
+        "spdx_id": "BSD-2-Clause",
+        "name": "BSD 2-Clause \"Simplified\" License"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:42:49Z",
       "author_user_id": null,
@@ -235,12 +447,31 @@
       "repository_id": 58877778,
       "name": "id3v2",
       "url": "https://github.com/n10v/id3v2",
-      "description": "Public GitHub software project in Multimedia.",
+      "description": "🎵 ID3 decoding and encoding library for Go",
+      "github_description": "🎵 ID3 decoding and encoding library for Go",
       "category": "Multimedia",
       "topics": [
         "library",
         "open-source"
       ],
+      "github_topics": [
+        "go",
+        "golang",
+        "id3",
+        "id3v2",
+        "music"
+      ],
+      "aip_tags": [
+        "library",
+        "open-source"
+      ],
+      "languages": [
+        "Go"
+      ],
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:42:49Z",
       "author_user_id": null,
@@ -261,12 +492,35 @@
       "repository_id": 110151465,
       "name": "malgo",
       "url": "https://github.com/gen2brain/malgo",
-      "description": "Public GitHub software project in Multimedia.",
+      "description": "Mini audio library",
+      "github_description": "Mini audio library",
       "category": "Multimedia",
       "topics": [
         "library",
         "open-source"
       ],
+      "github_topics": [
+        "alsa",
+        "audio",
+        "directsound",
+        "golang",
+        "opensl-es",
+        "opensles",
+        "oss",
+        "wasapi"
+      ],
+      "aip_tags": [
+        "library",
+        "open-source"
+      ],
+      "languages": [
+        "C",
+        "Go"
+      ],
+      "license": {
+        "spdx_id": "Unlicense",
+        "name": "The Unlicense"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:42:49Z",
       "author_user_id": null,
@@ -287,11 +541,27 @@
       "repository_id": 54086876,
       "name": "music-theory",
       "url": "https://github.com/go-music-theory/music-theory",
-      "description": "Public GitHub software project in Multimedia.",
+      "description": "Go models of Note, Scale, Chord and Key",
+      "github_description": "Go models of Note, Scale, Chord and Key",
       "category": "Multimedia",
       "topics": [
         "open-source"
       ],
+      "github_topics": [
+        "open-source"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [
+        "Go",
+        "Makefile",
+        "Shell"
+      ],
+      "license": {
+        "spdx_id": "GPL-3.0",
+        "name": "GNU General Public License v3.0"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:42:49Z",
       "author_user_id": null,
@@ -312,12 +582,31 @@
       "repository_id": 90259571,
       "name": "oto",
       "url": "https://github.com/ebitengine/oto",
-      "description": "Public GitHub software project in Multimedia.",
+      "description": "♪ A low-level library to play sound on multiple platforms ♪",
+      "github_description": "♪ A low-level library to play sound on multiple platforms ♪",
       "category": "Multimedia",
       "topics": [
         "library",
         "open-source"
       ],
+      "github_topics": [
+        "audio",
+        "go",
+        "golang",
+        "sound"
+      ],
+      "aip_tags": [
+        "library",
+        "open-source"
+      ],
+      "languages": [
+        "C++",
+        "Go"
+      ],
+      "license": {
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:42:49Z",
       "author_user_id": null,

@@ -37,9 +37,20 @@ Developers may choose to display an AIP badge after a listing is live. It is nev
 
 ## Live catalog statistics
 
-The current public data file lists **189 project records**. The count shown on the site and in the machine-readable JSON is generated from the catalog itself; no popularity estimates are displayed.
+<!-- AIP:STATS:START -->
+- Projects in the canonical catalog: **287**.
+- Categories represented: **15**.
+- Catalog snapshot timestamp: `2026-12-05T18:33:27Z`.
+- Machine-readable data: [`data/catalog/projects.json`](data/catalog/projects.json), [direct manifest](data/catalog/direct/manifest.json), [search and facet indexes](data/catalog/direct/indexes/).
+<!-- AIP:STATS:END -->
 
-Machine-readable catalog files: [catalog index](data/catalog/index.json), [complete catalog JSON](data/catalog/projects.json), [category shards](data/catalog/shards/), and the [public JSON endpoint](https://tpecka180.github.io/awesome-indie-projects/projects.json). The index lists the bounded file parts for each category; projects are not accumulated in this README.
+## Compact project directory
+
+<!-- AIP:PROJECTS:START -->
+- [part-001.md](README-PROJECTS/part-001.md)
+- [part-002.md](README-PROJECTS/part-002.md)
+- [part-003.md](README-PROJECTS/part-003.md)
+<!-- AIP:PROJECTS:END -->
 
 ## Categories and topics
 

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T15:44:24Z",
+  "generated_at": "2026-12-05T18:33:27Z",
   "category": "Games",
   "offset": 0,
   "count": 2,
@@ -9,12 +9,33 @@
       "repository_id": 30856141,
       "name": "game",
       "url": "https://github.com/xelenonz/game",
-      "description": "Public GitHub software project in Games.",
+      "description": "ROP Wargame repository",
+      "github_description": "ROP Wargame repository",
       "category": "Games",
       "topics": [
         "game-development",
         "games"
       ],
+      "github_topics": [
+        "game-development",
+        "games"
+      ],
+      "aip_tags": [
+        "game-development",
+        "games"
+      ],
+      "languages": [
+        "C",
+        "CSS",
+        "HTML",
+        "JavaScript",
+        "PHP",
+        "Python"
+      ],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:37:49Z",
       "author_user_id": null,
@@ -35,7 +56,8 @@
       "repository_id": 142140375,
       "name": "haaukins",
       "url": "https://github.com/aau-network-security/haaukins",
-      "description": "Public GitHub software project in Games.",
+      "description": "A Highly Accessible and Automated Virtualization Platform for Security Education",
+      "github_description": "A Highly Accessible and Automated Virtualization Platform for Security Education",
       "category": "Games",
       "topics": [
         "cli",
@@ -45,6 +67,46 @@
         "privacy",
         "security"
       ],
+      "github_topics": [
+        "cli",
+        "ctfd",
+        "cybersecurity",
+        "daemon",
+        "docker",
+        "education",
+        "find-vulnerabilities",
+        "game",
+        "go",
+        "golang",
+        "haaukins-platform",
+        "hackthebox",
+        "linux",
+        "macos",
+        "security-education",
+        "virtualbox",
+        "virtualization",
+        "windows"
+      ],
+      "aip_tags": [
+        "cli",
+        "developer-tools",
+        "game-development",
+        "games",
+        "privacy",
+        "security"
+      ],
+      "languages": [
+        "CSS",
+        "Go",
+        "HTML",
+        "JavaScript",
+        "Shell",
+        "Vue"
+      ],
+      "license": {
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:37:49Z",
       "author_user_id": null,

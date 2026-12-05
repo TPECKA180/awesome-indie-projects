@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T15:44:24Z",
+  "generated_at": "2026-12-05T18:33:27Z",
   "category": "Web Applications",
   "offset": 0,
   "count": 9,
@@ -9,11 +9,27 @@
       "repository_id": 71215156,
       "name": "CTFWriteupScrapper",
       "url": "https://github.com/abdilahrf/CTFWriteupScrapper",
-      "description": "Public GitHub software project in Web Applications.",
+      "description": "Website to Scrapping all writeup from http://ctftime.org/ and you can organize which to read first!",
+      "github_description": "Website to Scrapping all writeup from http://ctftime.org/ and you can organize which to read first!",
       "category": "Web Applications",
       "topics": [
         "web"
       ],
+      "github_topics": [
+        "web"
+      ],
+      "aip_tags": [
+        "web"
+      ],
+      "languages": [
+        "HTML",
+        "Mako",
+        "Python"
+      ],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:37:49Z",
       "author_user_id": null,
@@ -34,12 +50,28 @@
       "repository_id": 6347029,
       "name": "dvcs-ripper",
       "url": "https://github.com/kost/dvcs-ripper",
-      "description": "Public GitHub software project in Web Applications.",
+      "description": "Rip web accessible (distributed) version control systems: SVN/GIT/HG...",
+      "github_description": "Rip web accessible (distributed) version control systems: SVN/GIT/HG...",
       "category": "Web Applications",
       "topics": [
         "frontend",
         "web"
       ],
+      "github_topics": [
+        "frontend",
+        "web"
+      ],
+      "aip_tags": [
+        "frontend",
+        "web"
+      ],
+      "languages": [
+        "Perl"
+      ],
+      "license": {
+        "spdx_id": "GPL-2.0",
+        "name": "GNU General Public License v2.0"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:37:49Z",
       "author_user_id": null,
@@ -60,11 +92,30 @@
       "repository_id": 12488647,
       "name": "frontend-maven-plugin",
       "url": "https://github.com/eirslett/frontend-maven-plugin",
-      "description": "Public GitHub software project in Web Applications.",
+      "description": "\"Maven-node-grunt-gulp-npm-node-plugin to end all maven-node-grunt-gulp-npm-plugins.\" A Maven plugin that downloads/installs Node and NPM locally, runs NPM install, Grunt, Gulp and/or Karma.",
+      "github_description": "\"Maven-node-grunt-gulp-npm-node-plugin to end all maven-node-grunt-gulp-npm-plugins.\" A Maven plugin that downloads/installs Node and NPM locally, runs NPM install, Grunt, Gulp and/or Karma.",
       "category": "Web Applications",
       "topics": [
         "web"
       ],
+      "github_topics": [
+        "web"
+      ],
+      "aip_tags": [
+        "web"
+      ],
+      "languages": [
+        "Batchfile",
+        "Groovy",
+        "HTML",
+        "Java",
+        "JavaScript",
+        "Shell"
+      ],
+      "license": {
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:28:48Z",
       "author_user_id": null,
@@ -85,7 +136,8 @@
       "repository_id": 1009174412,
       "name": "go-jwt",
       "url": "https://github.com/deatil/go-jwt",
-      "description": "Public GitHub software project in Web Applications.",
+      "description": "A JWT (JSON Web Token) library for Go.",
+      "github_description": "A JWT (JSON Web Token) library for Go.",
       "category": "Web Applications",
       "topics": [
         "frontend",
@@ -93,6 +145,26 @@
         "open-source",
         "web"
       ],
+      "github_topics": [
+        "go-jwt",
+        "golang-jwt",
+        "jws",
+        "jwt",
+        "jwt-auth"
+      ],
+      "aip_tags": [
+        "frontend",
+        "library",
+        "open-source",
+        "web"
+      ],
+      "languages": [
+        "Go"
+      ],
+      "license": {
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:42:49Z",
       "author_user_id": null,
@@ -113,12 +185,28 @@
       "repository_id": 25225549,
       "name": "goth",
       "url": "https://github.com/markbates/goth",
-      "description": "Public GitHub software project in Web Applications.",
+      "description": "Package goth provides a simple, clean, and idiomatic way to write authentication packages for Go web applications.",
+      "github_description": "Package goth provides a simple, clean, and idiomatic way to write authentication packages for Go web applications.",
       "category": "Web Applications",
       "topics": [
         "frontend",
         "web"
       ],
+      "github_topics": [
+        "frontend",
+        "web"
+      ],
+      "aip_tags": [
+        "frontend",
+        "web"
+      ],
+      "languages": [
+        "Go"
+      ],
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:42:49Z",
       "author_user_id": null,
@@ -139,12 +227,38 @@
       "repository_id": 143336943,
       "name": "jeff",
       "url": "https://github.com/abraithwaite/jeff",
-      "description": "Public GitHub software project in Web Applications.",
+      "description": "🍍Jeff provides the simplest way to manage web sessions in Go.",
+      "github_description": "🍍Jeff provides the simplest way to manage web sessions in Go.",
       "category": "Web Applications",
       "topics": [
         "frontend",
         "web"
       ],
+      "github_topics": [
+        "cookie",
+        "csrf-protection",
+        "go",
+        "golang",
+        "http",
+        "middleware",
+        "session-management",
+        "sessions",
+        "web-framework",
+        "web-sessions"
+      ],
+      "aip_tags": [
+        "frontend",
+        "web"
+      ],
+      "languages": [
+        "Dockerfile",
+        "Go",
+        "Makefile"
+      ],
+      "license": {
+        "spdx_id": "BSD-3-Clause",
+        "name": "BSD 3-Clause \"New\" or \"Revised\" License"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:42:49Z",
       "author_user_id": null,
@@ -165,7 +279,8 @@
       "repository_id": 126172102,
       "name": "jwt",
       "url": "https://github.com/pascaldekloe/jwt",
-      "description": "Public GitHub software project in Web Applications.",
+      "description": "JSON Web Token library",
+      "github_description": "JSON Web Token library",
       "category": "Web Applications",
       "topics": [
         "frontend",
@@ -173,6 +288,35 @@
         "open-source",
         "web"
       ],
+      "github_topics": [
+        "bearer-authentication",
+        "bearer-authorization",
+        "bearer-tokens",
+        "ecdsa",
+        "ed25519",
+        "hmac",
+        "hmac-authentication",
+        "http-authentication",
+        "http-bearer",
+        "json-web-token",
+        "jwk",
+        "jwt",
+        "jwt-bearer-tokens",
+        "rsa-signature"
+      ],
+      "aip_tags": [
+        "frontend",
+        "library",
+        "open-source",
+        "web"
+      ],
+      "languages": [
+        "Go"
+      ],
+      "license": {
+        "spdx_id": "NOASSERTION",
+        "name": "Other"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:42:49Z",
       "author_user_id": null,
@@ -193,12 +337,37 @@
       "repository_id": 197966460,
       "name": "jwt",
       "url": "https://github.com/cristalhq/jwt",
-      "description": "Public GitHub software project in Web Applications.",
+      "description": "Safe, simple and fast JSON Web Tokens for Go",
+      "github_description": "Safe, simple and fast JSON Web Tokens for Go",
       "category": "Web Applications",
       "topics": [
         "frontend",
         "web"
       ],
+      "github_topics": [
+        "dependency-free",
+        "go",
+        "golang",
+        "golang-library",
+        "jose",
+        "jwe",
+        "jwk",
+        "jws",
+        "jwt",
+        "jwt-claims",
+        "jwt-token"
+      ],
+      "aip_tags": [
+        "frontend",
+        "web"
+      ],
+      "languages": [
+        "Go"
+      ],
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:42:49Z",
       "author_user_id": null,
@@ -219,12 +388,28 @@
       "repository_id": 62676285,
       "name": "jwt-auth",
       "url": "https://github.com/adam-hanna/jwt-auth",
-      "description": "Public GitHub software project in Web Applications.",
+      "description": "This package provides json web token (jwt) middleware for goLang http servers",
+      "github_description": "This package provides json web token (jwt) middleware for goLang http servers",
       "category": "Web Applications",
       "topics": [
         "frontend",
         "web"
       ],
+      "github_topics": [
+        "frontend",
+        "web"
+      ],
+      "aip_tags": [
+        "frontend",
+        "web"
+      ],
+      "languages": [
+        "Go"
+      ],
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:42:49Z",
       "author_user_id": null,

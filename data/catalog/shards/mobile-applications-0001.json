@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T15:44:24Z",
+  "generated_at": "2026-12-05T18:33:27Z",
   "category": "Mobile Applications",
   "offset": 0,
   "count": 9,
@@ -9,12 +9,33 @@
       "repository_id": 23953531,
       "name": "androguard",
       "url": "https://github.com/androguard/androguard",
-      "description": "Public GitHub software project in Mobile Applications.",
+      "description": "Reverse engineering and pentesting for Android applications ",
+      "github_description": "Reverse engineering and pentesting for Android applications ",
       "category": "Mobile Applications",
       "topics": [
         "android",
         "mobile"
       ],
+      "github_topics": [
+        "android",
+        "dalvik",
+        "dex",
+        "odex",
+        "pentesting",
+        "reverse-engineering"
+      ],
+      "aip_tags": [
+        "android",
+        "mobile"
+      ],
+      "languages": [
+        "Java",
+        "Python"
+      ],
+      "license": {
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:37:49Z",
       "author_user_id": null,
@@ -35,7 +56,8 @@
       "repository_id": 7741034,
       "name": "apk2gold",
       "url": "https://github.com/lxdvs/apk2gold",
-      "description": "Public GitHub software project in Mobile Applications.",
+      "description": "CLI tool for decompiling Android apps to Java. It does resources! It does Java! Its real easy!",
+      "github_description": "CLI tool for decompiling Android apps to Java. It does resources! It does Java! Its real easy!",
       "category": "Mobile Applications",
       "topics": [
         "android",
@@ -43,6 +65,27 @@
         "developer-tools",
         "mobile"
       ],
+      "github_topics": [
+        "android",
+        "cli",
+        "developer-tools",
+        "mobile"
+      ],
+      "aip_tags": [
+        "android",
+        "cli",
+        "developer-tools",
+        "mobile"
+      ],
+      "languages": [
+        "Batchfile",
+        "Python",
+        "Shell"
+      ],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:37:49Z",
       "author_user_id": null,
@@ -63,12 +106,52 @@
       "repository_id": 25201361,
       "name": "bytecode-viewer",
       "url": "https://github.com/Konloch/bytecode-viewer",
-      "description": "Public GitHub software project in Mobile Applications.",
+      "description": "A Java 8+ Jar & Android APK Reverse Engineering Suite (Decompiler, Editor, Debugger & More)",
+      "github_description": "A Java 8+ Jar & Android APK Reverse Engineering Suite (Decompiler, Editor, Debugger & More)",
       "category": "Mobile Applications",
       "topics": [
         "android",
         "mobile"
       ],
+      "github_topics": [
+        "android",
+        "apk",
+        "baksmali",
+        "bytecode",
+        "bytecode-viewer",
+        "cfr",
+        "compiler",
+        "decompiler",
+        "dex2jar",
+        "fernflower",
+        "hacktoberfest",
+        "java",
+        "java-decompiler",
+        "jsp",
+        "krakatau",
+        "procyon",
+        "recompiler",
+        "smali",
+        "static-analysis",
+        "war"
+      ],
+      "aip_tags": [
+        "android",
+        "mobile"
+      ],
+      "languages": [
+        "Batchfile",
+        "HTML",
+        "Java",
+        "JavaScript",
+        "Lex",
+        "Python",
+        "Ruby"
+      ],
+      "license": {
+        "spdx_id": "GPL-3.0",
+        "name": "GNU General Public License v3.0"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:28:48Z",
       "author_user_id": null,
@@ -89,12 +172,33 @@
       "repository_id": 15289581,
       "name": "cache2k",
       "url": "https://github.com/cache2k/cache2k",
-      "description": "Public GitHub software project in Mobile Applications.",
+      "description": "Lightweight, high performance Java caching",
+      "github_description": "Lightweight, high performance Java caching",
       "category": "Mobile Applications",
       "topics": [
         "android",
         "mobile"
       ],
+      "github_topics": [
+        "android",
+        "android-library",
+        "cache",
+        "java",
+        "java-library"
+      ],
+      "aip_tags": [
+        "android",
+        "mobile"
+      ],
+      "languages": [
+        "Java",
+        "Kotlin",
+        "Shell"
+      ],
+      "license": {
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:28:48Z",
       "author_user_id": null,
@@ -115,12 +219,36 @@
       "repository_id": 217134508,
       "name": "dependency-analysis-gradle-plugin",
       "url": "https://github.com/autonomousapps/dependency-analysis-gradle-plugin",
-      "description": "Public GitHub software project in Mobile Applications.",
+      "description": "Gradle plugin for JVM projects written in Java, Kotlin, Groovy, or Scala; and Android projects written in Java or Kotlin. Provides advice for managing dependencies and other applied plugins",
+      "github_description": "Gradle plugin for JVM projects written in Java, Kotlin, Groovy, or Scala; and Android projects written in Java or Kotlin. Provides advice for managing dependencies and other applied plugins",
       "category": "Mobile Applications",
       "topics": [
         "android",
         "mobile"
       ],
+      "github_topics": [
+        "android",
+        "gradle-plugin",
+        "groovy",
+        "java",
+        "jvm",
+        "kotlin",
+        "scala"
+      ],
+      "aip_tags": [
+        "android",
+        "mobile"
+      ],
+      "languages": [
+        "ANTLR",
+        "Groovy",
+        "Java",
+        "Kotlin"
+      ],
+      "license": {
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:28:48Z",
       "author_user_id": null,
@@ -141,12 +269,34 @@
       "repository_id": 8859474,
       "name": "jadx",
       "url": "https://github.com/skylot/jadx",
-      "description": "Public GitHub software project in Mobile Applications.",
+      "description": "Dex to Java decompiler",
+      "github_description": "Dex to Java decompiler",
       "category": "Mobile Applications",
       "topics": [
         "android",
         "mobile"
       ],
+      "github_topics": [
+        "android",
+        "decompiler",
+        "dex",
+        "java"
+      ],
+      "aip_tags": [
+        "android",
+        "mobile"
+      ],
+      "languages": [
+        "Go Template",
+        "Java",
+        "Kotlin",
+        "Lex",
+        "Smali"
+      ],
+      "license": {
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:37:49Z",
       "author_user_id": null,
@@ -167,12 +317,36 @@
       "repository_id": 149152428,
       "name": "jspecify",
       "url": "https://github.com/jspecify/jspecify",
-      "description": "Public GitHub software project in Mobile Applications.",
+      "description": "An artifact of fully-specified annotations to power static-analysis checks, beginning with nullness analysis.",
+      "github_description": "An artifact of fully-specified annotations to power static-analysis checks, beginning with nullness analysis.",
       "category": "Mobile Applications",
       "topics": [
         "android",
         "mobile"
       ],
+      "github_topics": [
+        "android",
+        "annotations",
+        "bugfinding",
+        "java",
+        "jvm-languages",
+        "kotlin",
+        "null",
+        "nullability-analysis",
+        "standard-library",
+        "static-analysis"
+      ],
+      "aip_tags": [
+        "android",
+        "mobile"
+      ],
+      "languages": [
+        "Java"
+      ],
+      "license": {
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:28:48Z",
       "author_user_id": null,
@@ -193,12 +367,34 @@
       "repository_id": 102137661,
       "name": "nullaway",
       "url": "https://github.com/apache/nullaway",
-      "description": "Public GitHub software project in Mobile Applications.",
+      "description": "A tool to help eliminate NullPointerExceptions (NPEs) in your Java code with low build-time overhead",
+      "github_description": "A tool to help eliminate NullPointerExceptions (NPEs) in your Java code with low build-time overhead",
       "category": "Mobile Applications",
       "topics": [
         "android",
         "mobile"
       ],
+      "github_topics": [
+        "android",
+        "java",
+        "nullability",
+        "nullability-analysis",
+        "static-analysis",
+        "static-code-analysis"
+      ],
+      "aip_tags": [
+        "android",
+        "mobile"
+      ],
+      "languages": [
+        "Java",
+        "Python",
+        "Shell"
+      ],
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:28:48Z",
       "author_user_id": null,
@@ -219,7 +415,8 @@
       "repository_id": 95770373,
       "name": "objection",
       "url": "https://github.com/sensepost/objection",
-      "description": "Public GitHub software project in Mobile Applications.",
+      "description": "📱 objection - runtime mobile exploration",
+      "github_description": "📱 objection - runtime mobile exploration",
       "category": "Mobile Applications",
       "topics": [
         "android",
@@ -230,6 +427,36 @@
         "privacy",
         "security"
       ],
+      "github_topics": [
+        "android",
+        "framework",
+        "frida",
+        "instrumentation",
+        "ios",
+        "mobile",
+        "pentest",
+        "security"
+      ],
+      "aip_tags": [
+        "android",
+        "ios",
+        "library",
+        "mobile",
+        "open-source",
+        "privacy",
+        "security"
+      ],
+      "languages": [
+        "JavaScript",
+        "Makefile",
+        "Objective-C",
+        "Python",
+        "TypeScript"
+      ],
+      "license": {
+        "spdx_id": "GPL-3.0",
+        "name": "GNU General Public License v3.0"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:37:49Z",
       "author_user_id": null,

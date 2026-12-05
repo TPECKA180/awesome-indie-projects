@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T15:44:24Z",
+  "generated_at": "2026-12-05T18:33:27Z",
   "category": "Productivity",
   "offset": 0,
   "count": 2,
@@ -9,11 +9,42 @@
       "repository_id": 1151293632,
       "name": "Aetheris",
       "url": "https://github.com/Colin4k1024/Aetheris",
-      "description": "Public GitHub software project in Productivity.",
+      "description": "Execution runtime for intelligent agents with event-sourced, recoverable task orchestration.",
+      "github_description": "Execution runtime for intelligent agents with event-sourced, recoverable task orchestration.",
       "category": "Productivity",
       "topics": [
         "productivity"
       ],
+      "github_topics": [
+        "agent",
+        "agents",
+        "checkpointing",
+        "dag",
+        "engine",
+        "event-sourcing",
+        "go",
+        "long-running-task",
+        "planner",
+        "runtime",
+        "workflow"
+      ],
+      "aip_tags": [
+        "productivity"
+      ],
+      "languages": [
+        "Dockerfile",
+        "Go",
+        "HTML",
+        "JavaScript",
+        "Makefile",
+        "Python",
+        "Shell",
+        "TypeScript"
+      ],
+      "license": {
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:42:49Z",
       "author_user_id": null,
@@ -34,12 +65,45 @@
       "repository_id": 854337508,
       "name": "spring-ai-alibaba",
       "url": "https://github.com/alibaba/spring-ai-alibaba",
-      "description": "Public GitHub software project in Productivity.",
+      "description": "Agentic AI Framework for Java Developers",
+      "github_description": "Agentic AI Framework for Java Developers",
       "category": "Productivity",
       "topics": [
         "library",
         "open-source"
       ],
+      "github_topics": [
+        "agentic",
+        "artificial-intelligence",
+        "context-engineering",
+        "graph",
+        "java",
+        "multi-agent",
+        "reactagent",
+        "spring-ai",
+        "workflow"
+      ],
+      "aip_tags": [
+        "library",
+        "open-source"
+      ],
+      "languages": [
+        "CSS",
+        "Dockerfile",
+        "HTML",
+        "Java",
+        "JavaScript",
+        "Less",
+        "Makefile",
+        "Mustache",
+        "Python",
+        "Shell",
+        "TypeScript"
+      ],
+      "license": {
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:28:48Z",
       "author_user_id": null,

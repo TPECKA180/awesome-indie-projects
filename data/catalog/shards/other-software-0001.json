@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T15:44:24Z",
+  "generated_at": "2026-12-05T18:33:27Z",
   "category": "Other Software",
   "offset": 0,
   "count": 89,
@@ -9,11 +9,32 @@
       "repository_id": 40328394,
       "name": "angr",
       "url": "https://github.com/angr/angr",
-      "description": "Public GitHub software project in Other Software.",
+      "description": "A powerful and user-friendly binary analysis platform!",
+      "github_description": "A powerful and user-friendly binary analysis platform!",
       "category": "Other Software",
       "topics": [
         "open-source"
       ],
+      "github_topics": [
+        "analysis",
+        "angr",
+        "binary"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [
+        "C",
+        "C++",
+        "Makefile",
+        "Python",
+        "Rust",
+        "Shell"
+      ],
+      "license": {
+        "spdx_id": "BSD-2-Clause",
+        "name": "BSD 2-Clause \"Simplified\" License"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:37:49Z",
       "author_user_id": null,
@@ -34,11 +55,48 @@
       "repository_id": 741530725,
       "name": "asyncmachine-go",
       "url": "https://github.com/pancsta/asyncmachine-go",
-      "description": "Public GitHub software project in Other Software.",
+      "description": "state machine which runs code",
+      "github_description": "state machine which runs code",
       "category": "Other Software",
       "topics": [
         "open-source"
       ],
+      "github_topics": [
+        "actor-model",
+        "aop",
+        "concurrency",
+        "consensus",
+        "control-flow",
+        "declarative",
+        "distributed",
+        "execution",
+        "golang",
+        "graph",
+        "model",
+        "negotiation",
+        "orchestrator",
+        "p2p",
+        "rpc",
+        "state-machine",
+        "sync",
+        "udp",
+        "workflows"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [
+        "D2",
+        "Dockerfile",
+        "Go",
+        "Go Template",
+        "HTML",
+        "Shell"
+      ],
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:42:49Z",
       "author_user_id": null,
@@ -59,11 +117,25 @@
       "repository_id": 28735637,
       "name": "authboss",
       "url": "https://github.com/aarondl/authboss",
-      "description": "Public GitHub software project in Other Software.",
+      "description": "The boss of http auth.",
+      "github_description": "The boss of http auth.",
       "category": "Other Software",
       "topics": [
         "open-source"
       ],
+      "github_topics": [
+        "open-source"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [
+        "Go"
+      ],
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:42:49Z",
       "author_user_id": null,
@@ -84,11 +156,27 @@
       "repository_id": 10230369,
       "name": "auto",
       "url": "https://github.com/google/auto",
-      "description": "Public GitHub software project in Other Software.",
+      "description": "A collection of source code generators for Java.",
+      "github_description": "A collection of source code generators for Java.",
       "category": "Other Software",
       "topics": [
         "open-source"
       ],
+      "github_topics": [
+        "open-source"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [
+        "Java",
+        "Kotlin",
+        "Shell"
+      ],
+      "license": {
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:28:48Z",
       "author_user_id": null,
@@ -109,11 +197,38 @@
       "repository_id": 158065600,
       "name": "avaje-http",
       "url": "https://github.com/avaje/avaje-http",
-      "description": "Public GitHub software project in Other Software.",
+      "description": "Controller generation for Javalin, Jex, and Helidon SE",
+      "github_description": "Controller generation for Javalin, Jex, and Helidon SE",
       "category": "Other Software",
       "topics": [
         "open-source"
       ],
+      "github_topics": [
+        "annotation-processor",
+        "avaje",
+        "code-generation",
+        "controllers",
+        "helidon",
+        "http-client",
+        "http-server",
+        "java",
+        "javalin",
+        "jdk-http-client",
+        "nima",
+        "webroutes"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [
+        "Dockerfile",
+        "Java",
+        "Mustache"
+      ],
+      "license": {
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:28:48Z",
       "author_user_id": null,
@@ -134,11 +249,34 @@
       "repository_id": 21289110,
       "name": "awesome-python",
       "url": "https://github.com/vinta/awesome-python",
-      "description": "Public GitHub software project in Other Software.",
+      "description": "The definitive list that answers \"I want to do X in Python, which tool should I use?\"",
+      "github_description": "The definitive list that answers \"I want to do X in Python, which tool should I use?\"",
       "category": "Other Software",
       "topics": [
         "python"
       ],
+      "github_topics": [
+        "awesome",
+        "awesome-list",
+        "python",
+        "python-frameworks",
+        "python-libraries",
+        "python-tools"
+      ],
+      "aip_tags": [
+        "python"
+      ],
+      "languages": [
+        "CSS",
+        "HTML",
+        "JavaScript",
+        "Makefile",
+        "Python"
+      ],
+      "license": {
+        "spdx_id": "NOASSERTION",
+        "name": "Other"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:42:49Z",
       "author_user_id": null,
@@ -159,11 +297,46 @@
       "repository_id": 20773773,
       "name": "bazel",
       "url": "https://github.com/bazelbuild/bazel",
-      "description": "Public GitHub software project in Other Software.",
+      "description": "a fast, scalable, multi-language and extensible build system",
+      "github_description": "a fast, scalable, multi-language and extensible build system",
       "category": "Other Software",
       "topics": [
         "open-source"
       ],
+      "github_topics": [
+        "bazel",
+        "build",
+        "build-system",
+        "correct",
+        "fast",
+        "multi-language",
+        "scalable",
+        "test"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [
+        "Batchfile",
+        "C",
+        "C++",
+        "Go Template",
+        "HTML",
+        "Java",
+        "jq",
+        "Makefile",
+        "Objective-C",
+        "Objective-C++",
+        "PowerShell",
+        "Python",
+        "Rust",
+        "Shell",
+        "Starlark"
+      ],
+      "license": {
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:28:48Z",
       "author_user_id": null,
@@ -184,11 +357,47 @@
       "repository_id": 7819729,
       "name": "boomerang",
       "url": "https://github.com/BoomerangDecompiler/boomerang",
-      "description": "Public GitHub software project in Other Software.",
+      "description": "Boomerang Decompiler - Fighting the code-rot :)",
+      "github_description": "Boomerang Decompiler - Fighting the code-rot :)",
       "category": "Other Software",
       "topics": [
         "open-source"
       ],
+      "github_topics": [
+        "c-plus-plus",
+        "clang",
+        "cmake",
+        "decompiler",
+        "gcc",
+        "ppc",
+        "qt5",
+        "reverse-engineering",
+        "sparc",
+        "visual-studio",
+        "x86"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [
+        "Assembly",
+        "C",
+        "C++",
+        "CMake",
+        "Fortran",
+        "Haskell",
+        "Lex",
+        "Objective-C",
+        "PowerShell",
+        "Python",
+        "sed",
+        "Shell",
+        "Yacc"
+      ],
+      "license": {
+        "spdx_id": "NOASSERTION",
+        "name": "Other"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:37:49Z",
       "author_user_id": null,
@@ -209,11 +418,50 @@
       "repository_id": 450625045,
       "name": "buck2",
       "url": "https://github.com/meta/buck2",
-      "description": "Public GitHub software project in Other Software.",
+      "description": "Build system, successor to Buck",
+      "github_description": "Build system, successor to Buck",
       "category": "Other Software",
       "topics": [
         "open-source"
       ],
+      "github_topics": [
+        "open-source"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [
+        "Assembly",
+        "Batchfile",
+        "C",
+        "C++",
+        "CSS",
+        "Erlang",
+        "Go",
+        "Go Template",
+        "HTML",
+        "Java",
+        "JavaScript",
+        "Kotlin",
+        "Lean",
+        "Makefile",
+        "Nix",
+        "Objective-C",
+        "OCaml",
+        "PowerShell",
+        "Python",
+        "Raku",
+        "RenderScript",
+        "Rust",
+        "Shell",
+        "Starlark",
+        "Terra",
+        "TypeScript"
+      ],
+      "license": {
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:28:48Z",
       "author_user_id": null,
@@ -234,11 +482,35 @@
       "repository_id": 14696091,
       "name": "byte-buddy",
       "url": "https://github.com/raphw/byte-buddy",
-      "description": "Public GitHub software project in Other Software.",
+      "description": "Runtime code generation for the Java virtual machine.",
+      "github_description": "Runtime code generation for the Java virtual machine.",
       "category": "Other Software",
       "topics": [
         "open-source"
       ],
+      "github_topics": [
+        "byte-code",
+        "dynamic-proxy",
+        "instrumentation",
+        "java",
+        "java-agent",
+        "java-library",
+        "java-virtual-machine"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [
+        "Batchfile",
+        "C",
+        "Dockerfile",
+        "Java",
+        "Shell"
+      ],
+      "license": {
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:28:48Z",
       "author_user_id": null,
@@ -259,11 +531,28 @@
       "repository_id": 2117769,
       "name": "byteman",
       "url": "https://github.com/bytemanproject/byteman",
-      "description": "Public GitHub software project in Other Software.",
+      "description": "Byteman Project main repo",
+      "github_description": "Byteman Project main repo",
       "category": "Other Software",
       "topics": [
         "open-source"
       ],
+      "github_topics": [
+        "open-source"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [
+        "Batchfile",
+        "Java",
+        "Lex",
+        "Shell"
+      ],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:28:48Z",
       "author_user_id": null,
@@ -284,11 +573,40 @@
       "repository_id": 12499251,
       "name": "checkstyle",
       "url": "https://github.com/checkstyle/checkstyle",
-      "description": "Public GitHub software project in Other Software.",
+      "description": "Checkstyle is a development tool to help programmers write Java code that adheres to a coding standard. By default it supports the Google Java Style Guide and Sun Code Conventions, but is highly configurable. It can be invoked with an ANT task and a command line program.",
+      "github_description": "Checkstyle is a development tool to help programmers write Java code that adheres to a coding standard. By default it supports the Google Java Style Guide and Sun Code Conventions, but is highly configurable. It can be invoked with an ANT task and a command line program.",
       "category": "Other Software",
       "topics": [
         "open-source"
       ],
+      "github_topics": [
+        "code-quality",
+        "command-line-tool",
+        "hacktoberfest",
+        "java",
+        "static-analysis",
+        "static-code-analysis"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [
+        "ANTLR",
+        "Batchfile",
+        "C++",
+        "CSS",
+        "Groovy",
+        "HTML",
+        "Java",
+        "JavaScript",
+        "Perl",
+        "Ruby",
+        "Shell"
+      ],
+      "license": {
+        "spdx_id": "LGPL-2.1",
+        "name": "GNU Lesser General Public License v2.1"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:28:48Z",
       "author_user_id": null,
@@ -309,11 +627,33 @@
       "repository_id": 222008690,
       "name": "clover",
       "url": "https://github.com/openclover/clover",
-      "description": "Public GitHub software project in Other Software.",
+      "description": "This repository contains source code of OpenClover Core as well as its integrations: Clover-for-Ant, Clover-for-Eclipse and Clover-for-IDEA plugins. Sources are licensed under Apache 2.0 license.",
+      "github_description": "This repository contains source code of OpenClover Core as well as its integrations: Clover-for-Ant, Clover-for-Eclipse and Clover-for-IDEA plugins. Sources are licensed under Apache 2.0 license.",
       "category": "Other Software",
       "topics": [
         "open-source"
       ],
+      "github_topics": [
+        "open-source"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [
+        "CSS",
+        "GAP",
+        "Groovy",
+        "HTML",
+        "Java",
+        "JavaScript",
+        "Ruby",
+        "Scala",
+        "Shell"
+      ],
+      "license": {
+        "spdx_id": "NOASSERTION",
+        "name": "Other"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:28:48Z",
       "author_user_id": null,
@@ -334,11 +674,25 @@
       "repository_id": 106274784,
       "name": "cookiestxt",
       "url": "https://github.com/mengzhuo/cookiestxt",
-      "description": "Public GitHub software project in Other Software.",
+      "description": "cookiestxt implement parser of cookies txt format",
+      "github_description": "cookiestxt implement parser of cookies txt format",
       "category": "Other Software",
       "topics": [
         "open-source"
       ],
+      "github_topics": [
+        "open-source"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [
+        "Go"
+      ],
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:42:49Z",
       "author_user_id": null,
@@ -359,11 +713,25 @@
       "repository_id": 33460801,
       "name": "creddump",
       "url": "https://github.com/moyix/creddump",
-      "description": "Public GitHub software project in Other Software.",
+      "description": "Automatically exported from code.google.com/p/creddump",
+      "github_description": "Automatically exported from code.google.com/p/creddump",
       "category": "Other Software",
       "topics": [
         "open-source"
       ],
+      "github_topics": [
+        "open-source"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [
+        "Python"
+      ],
+      "license": {
+        "spdx_id": "GPL-3.0",
+        "name": "GNU General Public License v3.0"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:37:49Z",
       "author_user_id": null,
@@ -384,11 +752,28 @@
       "repository_id": 61482236,
       "name": "demovfuscator",
       "url": "https://github.com/leetonidas/demovfuscator",
-      "description": "Public GitHub software project in Other Software.",
+      "description": "A work-in-progress deobfuscator for movfuscated binaries",
+      "github_description": "A work-in-progress deobfuscator for movfuscated binaries",
       "category": "Other Software",
       "topics": [
         "open-source"
       ],
+      "github_topics": [
+        "open-source"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [
+        "C",
+        "C++",
+        "CMake",
+        "Makefile"
+      ],
+      "license": {
+        "spdx_id": "BSD-2-Clause",
+        "name": "BSD 2-Clause \"Simplified\" License"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:37:49Z",
       "author_user_id": null,
@@ -409,11 +794,26 @@
       "repository_id": 7038350,
       "name": "dllinjector",
       "url": "https://github.com/OpenSecurityResearch/dllinjector",
-      "description": "Public GitHub software project in Other Software.",
+      "description": "dll injection tool that implements various methods",
+      "github_description": "dll injection tool that implements various methods",
       "category": "Other Software",
       "topics": [
         "open-source"
       ],
+      "github_topics": [
+        "open-source"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [
+        "C",
+        "C++"
+      ],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:37:49Z",
       "author_user_id": null,
@@ -435,10 +835,31 @@
       "name": "dnscat2",
       "url": "https://github.com/iagox86/dnscat2",
       "description": "Public GitHub software project in Other Software.",
+      "github_description": "",
       "category": "Other Software",
       "topics": [
         "open-source"
       ],
+      "github_topics": [
+        "open-source"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [
+        "C",
+        "C++",
+        "Dockerfile",
+        "Makefile",
+        "PHP",
+        "Python",
+        "Ruby",
+        "Shell"
+      ],
+      "license": {
+        "spdx_id": "BSD-3-Clause",
+        "name": "BSD 3-Clause \"New\" or \"Revised\" License"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:37:49Z",
       "author_user_id": null,
@@ -459,11 +880,33 @@
       "repository_id": 18128548,
       "name": "docker-maven-plugin",
       "url": "https://github.com/fabric8io/docker-maven-plugin",
-      "description": "Public GitHub software project in Other Software.",
+      "description": "Maven plugin for running and creating Docker images",
+      "github_description": "Maven plugin for running and creating Docker images",
       "category": "Other Software",
       "topics": [
         "open-source"
       ],
+      "github_topics": [
+        "docker",
+        "fabric8",
+        "java",
+        "maven"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [
+        "C",
+        "CMake",
+        "Dockerfile",
+        "Groovy",
+        "Java",
+        "Shell"
+      ],
+      "license": {
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:28:48Z",
       "author_user_id": null,
@@ -484,11 +927,27 @@
       "repository_id": 17224514,
       "name": "ehcache3",
       "url": "https://github.com/ehcache/ehcache3",
-      "description": "Public GitHub software project in Other Software.",
+      "description": "Ehcache 3.x line ",
+      "github_description": "Ehcache 3.x line ",
       "category": "Other Software",
       "topics": [
         "open-source"
       ],
+      "github_topics": [
+        "open-source"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [
+        "Dockerfile",
+        "Java",
+        "Shell"
+      ],
+      "license": {
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:28:48Z",
       "author_user_id": null,
@@ -509,11 +968,29 @@
       "repository_id": 23206290,
       "name": "error-prone",
       "url": "https://github.com/google/error-prone",
-      "description": "Public GitHub software project in Other Software.",
+      "description": "Catch common Java mistakes as compile-time errors",
+      "github_description": "Catch common Java mistakes as compile-time errors",
       "category": "Other Software",
       "topics": [
         "open-source"
       ],
+      "github_topics": [
+        "java",
+        "static-analysis"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [
+        "Java",
+        "Mustache",
+        "Shell",
+        "Starlark"
+      ],
+      "license": {
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:28:48Z",
       "author_user_id": null,
@@ -534,11 +1011,41 @@
       "repository_id": 131403312,
       "name": "error-prone-support",
       "url": "https://github.com/PicnicSupermarket/error-prone-support",
-      "description": "Public GitHub software project in Other Software.",
+      "description": "Error Prone extensions: extra bug checkers and a large battery of Refaster rules.",
+      "github_description": "Error Prone extensions: extra bug checkers and a large battery of Refaster rules.",
       "category": "Other Software",
       "topics": [
         "open-source"
       ],
+      "github_topics": [
+        "abstract-syntax-tree",
+        "ast",
+        "automatic-refactoring",
+        "code-quality",
+        "code-style",
+        "code-transformation",
+        "error-prone",
+        "hacktoberfest",
+        "java",
+        "refactoring",
+        "refactoring-tools",
+        "refaster",
+        "static-analysis"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [
+        "HTML",
+        "Java",
+        "Ruby",
+        "SCSS",
+        "Shell"
+      ],
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:28:48Z",
       "author_user_id": null,
@@ -559,11 +1066,29 @@
       "repository_id": 96361940,
       "name": "flare-vm",
       "url": "https://github.com/mandiant/flare-vm",
-      "description": "Public GitHub software project in Other Software.",
+      "description": "A collection of software installations scripts for Windows systems that allows you to easily setup and maintain a reverse engineering environment on a VM.",
+      "github_description": "A collection of software installations scripts for Windows systems that allows you to easily setup and maintain a reverse engineering environment on a VM.",
       "category": "Other Software",
       "topics": [
         "open-source"
       ],
+      "github_topics": [
+        "flare",
+        "malware-analysis",
+        "reverse-engineering"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [
+        "PowerShell",
+        "Python",
+        "Shell"
+      ],
+      "license": {
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:37:49Z",
       "author_user_id": null,
@@ -584,11 +1109,48 @@
       "repository_id": 989073503,
       "name": "genieacs-mcp",
       "url": "https://github.com/GeiserX/genieacs-mcp",
-      "description": "Public GitHub software project in Other Software.",
+      "description": "MCP Server for GenieACS written in Go",
+      "github_description": "MCP Server for GenieACS written in Go",
       "category": "Other Software",
       "topics": [
         "open-source"
       ],
+      "github_topics": [
+        "acs",
+        "broadband",
+        "claude-desktop",
+        "cpe",
+        "cwmp",
+        "device-management",
+        "genieacs",
+        "internet-service-provider",
+        "isp",
+        "json-rpc",
+        "llm-tools",
+        "mcp-server",
+        "mcp-tools",
+        "model-context-protocol",
+        "network-management",
+        "router",
+        "router-management",
+        "self-hosted",
+        "tr-069",
+        "tr-181"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [
+        "Dockerfile",
+        "Go",
+        "HTML",
+        "JavaScript",
+        "Shell"
+      ],
+      "license": {
+        "spdx_id": "GPL-3.0",
+        "name": "GNU General Public License v3.0"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:42:49Z",
       "author_user_id": null,
@@ -609,11 +1171,37 @@
       "repository_id": 809040130,
       "name": "go-githubauth",
       "url": "https://github.com/jferrl/go-githubauth",
-      "description": "Public GitHub software project in Other Software.",
+      "description": "GitHub App authentication for Go: installation tokens, JWTs and PATs as oauth2.TokenSource, plus webhook signature verification and KMS/HSM signing",
+      "github_description": "GitHub App authentication for Go: installation tokens, JWTs and PATs as oauth2.TokenSource, plus webhook signature verification and KMS/HSM signing",
       "category": "Other Software",
       "topics": [
         "open-source"
       ],
+      "github_topics": [
+        "authentication",
+        "crypto-signer",
+        "github",
+        "github-api",
+        "github-apps",
+        "github-authentication",
+        "go",
+        "golang",
+        "installation-token",
+        "jwt",
+        "kms",
+        "oauth2",
+        "webhook"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [
+        "Go"
+      ],
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:42:49Z",
       "author_user_id": null,
@@ -634,11 +1222,27 @@
       "repository_id": 899767004,
       "name": "go-iam",
       "url": "https://github.com/melvinodsa/go-iam",
-      "description": "Public GitHub software project in Other Software.",
+      "description": "iam platform written in golang",
+      "github_description": "iam platform written in golang",
       "category": "Other Software",
       "topics": [
         "open-source"
       ],
+      "github_topics": [
+        "open-source"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [
+        "Bru",
+        "Dockerfile",
+        "Go"
+      ],
+      "license": {
+        "spdx_id": "NOASSERTION",
+        "name": "Other"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:42:49Z",
       "author_user_id": null,
@@ -659,11 +1263,27 @@
       "repository_id": 285864234,
       "name": "go-jose",
       "url": "https://github.com/go-jose/go-jose",
-      "description": "Public GitHub software project in Other Software.",
+      "description": "An implementation of JOSE standards (JWE, JWS, JWT) in Go",
+      "github_description": "An implementation of JOSE standards (JWE, JWS, JWT) in Go",
       "category": "Other Software",
       "topics": [
         "open-source"
       ],
+      "github_topics": [
+        "open-source"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [
+        "Dockerfile",
+        "Go",
+        "Raku"
+      ],
+      "license": {
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:42:49Z",
       "author_user_id": null,
@@ -684,11 +1304,29 @@
       "repository_id": 336628482,
       "name": "go-mpris",
       "url": "https://github.com/leberKleber/go-mpris",
-      "description": "Public GitHub software project in Other Software.",
+      "description": "go mpris implementation ",
+      "github_description": "go mpris implementation ",
       "category": "Other Software",
       "topics": [
         "open-source"
       ],
+      "github_topics": [
+        "go",
+        "golang",
+        "golang-library",
+        "mpris",
+        "mpris2"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [
+        "Go"
+      ],
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:42:49Z",
       "author_user_id": null,
@@ -709,11 +1347,26 @@
       "repository_id": 37897520,
       "name": "gologin",
       "url": "https://github.com/dghubble/gologin",
-      "description": "Public GitHub software project in Other Software.",
+      "description": "Go login handlers for authentication providers (OAuth1, OAuth2)",
+      "github_description": "Go login handlers for authentication providers (OAuth1, OAuth2)",
       "category": "Other Software",
       "topics": [
         "open-source"
       ],
+      "github_topics": [
+        "open-source"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [
+        "Go",
+        "Makefile"
+      ],
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:42:49Z",
       "author_user_id": null,
@@ -734,11 +1387,30 @@
       "repository_id": 35448780,
       "name": "google-java-format",
       "url": "https://github.com/google/google-java-format",
-      "description": "Public GitHub software project in Other Software.",
+      "description": "Reformats Java source code to comply with Google Java Style.",
+      "github_description": "Reformats Java source code to comply with Google Java Style.",
       "category": "Other Software",
       "topics": [
         "open-source"
       ],
+      "github_topics": [
+        "formatter",
+        "java"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [
+        "Emacs Lisp",
+        "Java",
+        "Kotlin",
+        "Python",
+        "Shell"
+      ],
+      "license": {
+        "spdx_id": "NOASSERTION",
+        "name": "Other"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:28:48Z",
       "author_user_id": null,
@@ -759,11 +1431,27 @@
       "repository_id": 15450288,
       "name": "gorbac",
       "url": "https://github.com/mikespook/gorbac",
-      "description": "Public GitHub software project in Other Software.",
+      "description": "goRBAC provides a lightweight role-based access control (RBAC) implementation in Golang.",
+      "github_description": "goRBAC provides a lightweight role-based access control (RBAC) implementation in Golang.",
       "category": "Other Software",
       "topics": [
         "open-source"
       ],
+      "github_topics": [
+        "go",
+        "rbac"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [
+        "Go",
+        "Makefile"
+      ],
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:42:49Z",
       "author_user_id": null,
@@ -784,11 +1472,26 @@
       "repository_id": 2524532,
       "name": "gracker",
       "url": "https://github.com/Samuirai/gracker",
-      "description": "Public GitHub software project in Other Software.",
+      "description": "WebEngineering Project",
+      "github_description": "WebEngineering Project",
       "category": "Other Software",
       "topics": [
         "open-source"
       ],
+      "github_topics": [
+        "open-source"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [
+        "Groovy",
+        "JavaScript"
+      ],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:37:49Z",
       "author_user_id": null,
@@ -809,11 +1512,45 @@
       "repository_id": 302322,
       "name": "gradle",
       "url": "https://github.com/gradle/gradle",
-      "description": "Public GitHub software project in Other Software.",
+      "description": "Adaptable, fast automation for all",
+      "github_description": "Adaptable, fast automation for all",
       "category": "Other Software",
       "topics": [
         "open-source"
       ],
+      "github_topics": [
+        "build-tool",
+        "good-first-issue",
+        "gradle",
+        "gradle-bt",
+        "groovy",
+        "java",
+        "kotlin"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [
+        "B",
+        "Brainfuck",
+        "C",
+        "C++",
+        "CSS",
+        "Gherkin",
+        "Groovy",
+        "HTML",
+        "Java",
+        "JavaScript",
+        "Kotlin",
+        "Python",
+        "Scala",
+        "Shell",
+        "XSLT"
+      ],
+      "license": {
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:28:48Z",
       "author_user_id": null,
@@ -834,11 +1571,36 @@
       "repository_id": 39899904,
       "name": "hack-the-arch",
       "url": "https://github.com/mcpa-stlouis/hack-the-arch",
-      "description": "Public GitHub software project in Other Software.",
+      "description": "Welcome to HackTheArch!  A free open source scoring server for cyber Capture the Flag competitions! ",
+      "github_description": "Welcome to HackTheArch!  A free open source scoring server for cyber Capture the Flag competitions! ",
       "category": "Other Software",
       "topics": [
         "open-source"
       ],
+      "github_topics": [
+        "ctf-events",
+        "ctf-framework",
+        "ctf-platform",
+        "ctf-scoreboard"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [
+        "CoffeeScript",
+        "Dockerfile",
+        "Go",
+        "HCL",
+        "HTML",
+        "JavaScript",
+        "Ruby",
+        "SCSS",
+        "Shell"
+      ],
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:37:49Z",
       "author_user_id": null,
@@ -860,10 +1622,25 @@
       "name": "hash_extender",
       "url": "https://github.com/iagox86/hash_extender",
       "description": "Public GitHub software project in Other Software.",
+      "github_description": "",
       "category": "Other Software",
       "topics": [
         "open-source"
       ],
+      "github_topics": [
+        "open-source"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [
+        "C",
+        "Makefile"
+      ],
+      "license": {
+        "spdx_id": "BSD-3-Clause",
+        "name": "BSD 3-Clause \"New\" or \"Revised\" License"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:37:49Z",
       "author_user_id": null,
@@ -884,11 +1661,31 @@
       "repository_id": 594072416,
       "name": "hollywood",
       "url": "https://github.com/anthdm/hollywood",
-      "description": "Public GitHub software project in Other Software.",
+      "description": "Blazingly fast and light-weight Actor engine written in Golang",
+      "github_description": "Blazingly fast and light-weight Actor engine written in Golang",
       "category": "Other Software",
       "topics": [
         "open-source"
       ],
+      "github_topics": [
+        "actor-model",
+        "distributed-systems",
+        "fault-tolerance",
+        "golang",
+        "microservices"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [
+        "Go",
+        "Makefile",
+        "Shell"
+      ],
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:42:49Z",
       "author_user_id": null,
@@ -909,11 +1706,40 @@
       "repository_id": 1245479240,
       "name": "immuto",
       "url": "https://github.com/karunarathnad/immuto",
-      "description": "Public GitHub software project in Other Software.",
+      "description": "Immuto - Java Records-first object mapper.An annotation processor generates type-safe mapper implementations at compile time; the generated code calls each target record's canonical constructor directly - zero runtime reflection, sealed class support, full Java 21+ idioms.",
+      "github_description": "Immuto - Java Records-first object mapper.An annotation processor generates type-safe mapper implementations at compile time; the generated code calls each target record's canonical constructor directly - zero runtime reflection, sealed class support, full Java 21+ idioms.",
       "category": "Other Software",
       "topics": [
         "open-source"
       ],
+      "github_topics": [
+        "annotation-processor",
+        "bean-mapper",
+        "canonical-constructor",
+        "code-generation",
+        "dto-mapper",
+        "immutable",
+        "java",
+        "java-records",
+        "mapstruct-alternative",
+        "modelmapper-alternative",
+        "object-mapper",
+        "open-source",
+        "record-mapper",
+        "sealed-classes",
+        "type-safe",
+        "zero-reflection"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [
+        "Java"
+      ],
+      "license": {
+        "spdx_id": "NOASSERTION",
+        "name": "Other"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:28:48Z",
       "author_user_id": null,
@@ -934,11 +1760,58 @@
       "repository_id": 29857799,
       "name": "infer",
       "url": "https://github.com/meta/infer",
-      "description": "Public GitHub software project in Other Software.",
+      "description": "A static analyzer for Java, C, C++, and Objective-C",
+      "github_description": "A static analyzer for Java, C, C++, and Objective-C",
       "category": "Other Software",
       "topics": [
         "open-source"
       ],
+      "github_topics": [
+        "c",
+        "code-quality",
+        "cpp",
+        "java",
+        "objective-c",
+        "static-analysis",
+        "static-code-analysis"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [
+        "Assembly",
+        "C",
+        "C++",
+        "CMake",
+        "Common Lisp",
+        "Dockerfile",
+        "Dune",
+        "Emacs Lisp",
+        "Erlang",
+        "Gnuplot",
+        "Hack",
+        "Java",
+        "Kotlin",
+        "LLVM",
+        "M",
+        "M4",
+        "Makefile",
+        "MATLAB",
+        "Objective-C",
+        "Objective-C++",
+        "OCaml",
+        "OpenEdge ABL",
+        "Python",
+        "Rust",
+        "Shell",
+        "Starlark",
+        "Swift",
+        "Wolfram Language"
+      ],
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:28:48Z",
       "author_user_id": null,
@@ -959,11 +1832,35 @@
       "repository_id": 13191344,
       "name": "japicmp",
       "url": "https://github.com/siom79/japicmp",
-      "description": "Public GitHub software project in Other Software.",
+      "description": "Comparison of two versions of a jar archive",
+      "github_description": "Comparison of two versions of a jar archive",
       "category": "Other Software",
       "topics": [
         "open-source"
       ],
+      "github_topics": [
+        "api-documentation",
+        "api-management",
+        "change-management",
+        "change-tracker",
+        "comparison",
+        "java"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [
+        "CSS",
+        "Groovy",
+        "HTML",
+        "Java",
+        "Python",
+        "Shell"
+      ],
+      "license": {
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:28:48Z",
       "author_user_id": null,
@@ -984,11 +1881,39 @@
       "repository_id": 441722764,
       "name": "Javadoc-publisher.yml",
       "url": "https://github.com/MathieuSoysal/Javadoc-publisher.yml",
-      "description": "Public GitHub software project in Other Software.",
+      "description": "Generate Javadoc from your maven/gradle project and deploy it with GitHub Page.",
+      "github_description": "Generate Javadoc from your maven/gradle project and deploy it with GitHub Page.",
       "category": "Other Software",
       "topics": [
         "open-source"
       ],
+      "github_topics": [
+        "collaborate",
+        "github",
+        "github-page",
+        "github-pages",
+        "gradle",
+        "hacktoberfest",
+        "java",
+        "java11",
+        "java16",
+        "java17",
+        "java18",
+        "java8",
+        "javadoc",
+        "javadoc-publish",
+        "maven"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [
+        "Java"
+      ],
+      "license": {
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:28:48Z",
       "author_user_id": null,
@@ -1009,11 +1934,28 @@
       "repository_id": 10262364,
       "name": "javassist",
       "url": "https://github.com/jboss-javassist/javassist",
-      "description": "Public GitHub software project in Other Software.",
+      "description": "Java bytecode engineering toolkit",
+      "github_description": "Java bytecode engineering toolkit",
       "category": "Other Software",
       "topics": [
         "open-source"
       ],
+      "github_topics": [
+        "java",
+        "java-bytecode"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [
+        "CSS",
+        "HTML",
+        "Java"
+      ],
+      "license": {
+        "spdx_id": "NOASSERTION",
+        "name": "Other"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:28:48Z",
       "author_user_id": null,
@@ -1034,11 +1976,29 @@
       "repository_id": 88063304,
       "name": "jbock",
       "url": "https://github.com/jbock-java/jbock",
-      "description": "Public GitHub software project in Other Software.",
+      "description": "Reflectionless command line parser",
+      "github_description": "Reflectionless command line parser",
       "category": "Other Software",
       "topics": [
         "open-source"
       ],
+      "github_topics": [
+        "annotation-processing",
+        "command-line-parser",
+        "java"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [
+        "Java",
+        "Makefile",
+        "Shell"
+      ],
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:28:48Z",
       "author_user_id": null,
@@ -1059,11 +2019,41 @@
       "repository_id": 60470713,
       "name": "jbot",
       "url": "https://github.com/rampatra/jbot",
-      "description": "Public GitHub software project in Other Software.",
+      "description": "Make Slack and Facebook Bots in Java.",
+      "github_description": "Make Slack and Facebook Bots in Java.",
       "category": "Other Software",
       "topics": [
         "open-source"
       ],
+      "github_topics": [
+        "bot",
+        "bot-framework",
+        "conversation",
+        "facebook",
+        "facebook-bot",
+        "java",
+        "java8",
+        "jbot",
+        "messenger-bot",
+        "messenger-bot-boilerplate",
+        "slack",
+        "slack-bot",
+        "slack-webhooks",
+        "slackbot",
+        "slash-commands",
+        "spring-boot"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [
+        "Java",
+        "Procfile"
+      ],
+      "license": {
+        "spdx_id": "GPL-3.0",
+        "name": "GNU General Public License v3.0"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:28:48Z",
       "author_user_id": null,
@@ -1084,11 +2074,40 @@
       "repository_id": 118497841,
       "name": "jib",
       "url": "https://github.com/GoogleContainerTools/jib",
-      "description": "Public GitHub software project in Other Software.",
+      "description": "🏗 Build container images for your Java applications.",
+      "github_description": "🏗 Build container images for your Java applications.",
       "category": "Other Software",
       "topics": [
         "open-source"
       ],
+      "github_topics": [
+        "containers",
+        "docker",
+        "docker-registry",
+        "gradle",
+        "gradle-plugin",
+        "java",
+        "jib",
+        "kubernetes",
+        "maven",
+        "maven-plugin",
+        "microservices",
+        "oci"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [
+        "Batchfile",
+        "HTML",
+        "Java",
+        "JavaScript",
+        "Shell"
+      ],
+      "license": {
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:28:48Z",
       "author_user_id": null,
@@ -1109,11 +2128,37 @@
       "repository_id": 216815773,
       "name": "jkube",
       "url": "https://github.com/eclipse-jkube/jkube",
-      "description": "Public GitHub software project in Other Software.",
+      "description": "Build and Deploy java applications on Kubernetes",
+      "github_description": "Build and Deploy java applications on Kubernetes",
       "category": "Other Software",
       "topics": [
         "open-source"
       ],
+      "github_topics": [
+        "cloud-native-java",
+        "docker",
+        "gradle-plugin",
+        "hacktoberfest",
+        "java",
+        "kubernetes",
+        "maven-plugin",
+        "openshift"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [
+        "Batchfile",
+        "Dockerfile",
+        "Groovy",
+        "HTML",
+        "Java",
+        "Shell"
+      ],
+      "license": {
+        "spdx_id": "EPL-2.0",
+        "name": "Eclipse Public License 2.0"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:28:48Z",
       "author_user_id": null,
@@ -1134,11 +2179,54 @@
       "repository_id": 2997204,
       "name": "john",
       "url": "https://github.com/openwall/john",
-      "description": "Public GitHub software project in Other Software.",
+      "description": "John the Ripper jumbo - advanced offline password cracker, which supports hundreds of hash and cipher types, and runs on many operating systems, CPUs, GPUs, and even some FPGAs",
+      "github_description": "John the Ripper jumbo - advanced offline password cracker, which supports hundreds of hash and cipher types, and runs on many operating systems, CPUs, GPUs, and even some FPGAs",
       "category": "Other Software",
       "topics": [
         "open-source"
       ],
+      "github_topics": [
+        "assembler",
+        "c",
+        "cracker",
+        "crypt",
+        "fpga",
+        "gpgpu",
+        "gpu",
+        "hash",
+        "john",
+        "jtr",
+        "mpi",
+        "opencl",
+        "openmp",
+        "password",
+        "ripper",
+        "simd"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [
+        "Assembly",
+        "C",
+        "Dockerfile",
+        "HTML",
+        "JavaScript",
+        "Lua",
+        "M4",
+        "Makefile",
+        "Nix",
+        "Perl",
+        "Python",
+        "Ruby",
+        "Shell",
+        "SystemVerilog",
+        "Verilog"
+      ],
+      "license": {
+        "spdx_id": "NOASSERTION",
+        "name": "Other"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:37:49Z",
       "author_user_id": null,
@@ -1159,11 +2247,31 @@
       "repository_id": 8880675,
       "name": "jqassistant",
       "url": "https://github.com/jQAssistant/jqassistant",
-      "description": "Public GitHub software project in Other Software.",
+      "description": "Your Software. Your Structures. Your Rules.",
+      "github_description": "Your Software. Your Structures. Your Rules.",
       "category": "Other Software",
       "topics": [
         "open-source"
       ],
+      "github_topics": [
+        "open-source"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [
+        "Batchfile",
+        "CSS",
+        "Groovy",
+        "HTML",
+        "Java",
+        "Shell",
+        "XSLT"
+      ],
+      "license": {
+        "spdx_id": "GPL-3.0",
+        "name": "GNU General Public License v3.0"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:28:48Z",
       "author_user_id": null,
@@ -1184,11 +2292,39 @@
       "repository_id": 1158827208,
       "name": "keen-code",
       "url": "https://github.com/mochow13/keen-code",
-      "description": "Public GitHub software project in Other Software.",
+      "description": "A context-aware terminal-based coding agent written in Go. Supports multiple-providers, MCPs, Subagents, Agent Skills, controllable tool output retention, hashline edits, and more.",
+      "github_description": "A context-aware terminal-based coding agent written in Go. Supports multiple-providers, MCPs, Subagents, Agent Skills, controllable tool output retention, hashline edits, and more.",
       "category": "Other Software",
       "topics": [
         "open-source"
       ],
+      "github_topics": [
+        "agentic-ai",
+        "ai-agent",
+        "ai-agents",
+        "ai-assistant",
+        "ai-coding",
+        "ai-coding-agent",
+        "ai-coding-tool",
+        "ai-tools",
+        "coding-agent",
+        "coding-assistant",
+        "terminal-based",
+        "terminal-ui"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [
+        "Go",
+        "JavaScript",
+        "Python",
+        "Shell"
+      ],
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:42:49Z",
       "author_user_id": null,
@@ -1209,11 +2345,27 @@
       "repository_id": 6304196,
       "name": "Krakatau",
       "url": "https://github.com/Storyyeller/Krakatau",
-      "description": "Public GitHub software project in Other Software.",
+      "description": "Java decompiler, assembler, and disassembler",
+      "github_description": "Java decompiler, assembler, and disassembler",
       "category": "Other Software",
       "topics": [
         "open-source"
       ],
+      "github_topics": [
+        "open-source"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [
+        "Jasmin",
+        "Java",
+        "Rust"
+      ],
+      "license": {
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:37:49Z",
       "author_user_id": null,
@@ -1234,11 +2386,41 @@
       "repository_id": 38829639,
       "name": "kubernetes-client",
       "url": "https://github.com/fabric8io/kubernetes-client",
-      "description": "Public GitHub software project in Other Software.",
+      "description": "Java client for Kubernetes & OpenShift ",
+      "github_description": "Java client for Kubernetes & OpenShift ",
       "category": "Other Software",
       "topics": [
         "open-source"
       ],
+      "github_topics": [
+        "dsl",
+        "java",
+        "java-client",
+        "kubernetes",
+        "kubernetes-client",
+        "kubernetes-model",
+        "mock-server",
+        "mocking-kubernetes",
+        "openshift",
+        "openshift-client"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [
+        "Batchfile",
+        "FreeMarker",
+        "Go",
+        "Groovy",
+        "Java",
+        "Makefile",
+        "Mustache",
+        "Shell"
+      ],
+      "license": {
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:28:48Z",
       "author_user_id": null,
@@ -1259,11 +2441,25 @@
       "repository_id": 66726332,
       "name": "lazykali",
       "url": "https://github.com/jlevitsk/lazykali",
-      "description": "Public GitHub software project in Other Software.",
+      "description": "A refresh of LazyKali which simplifies install of tools and configuration. Original author appears missing.",
+      "github_description": "A refresh of LazyKali which simplifies install of tools and configuration. Original author appears missing.",
       "category": "Other Software",
       "topics": [
         "open-source"
       ],
+      "github_topics": [
+        "open-source"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [
+        "Shell"
+      ],
+      "license": {
+        "spdx_id": "GPL-3.0",
+        "name": "GNU General Public License v3.0"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:37:49Z",
       "author_user_id": null,
@@ -1284,11 +2480,27 @@
       "repository_id": 3213035,
       "name": "libformatstr",
       "url": "https://github.com/hellman/libformatstr",
-      "description": "Public GitHub software project in Other Software.",
+      "description": "Simplify format string exploitation.",
+      "github_description": "Simplify format string exploitation.",
       "category": "Other Software",
       "topics": [
         "open-source"
       ],
+      "github_topics": [
+        "open-source"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [
+        "C",
+        "Makefile",
+        "Python"
+      ],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:37:49Z",
       "author_user_id": null,
@@ -1309,11 +2521,36 @@
       "repository_id": 73474882,
       "name": "loginsrv",
       "url": "https://github.com/qvest-digital/loginsrv",
-      "description": "Public GitHub software project in Other Software.",
+      "description": "JWT login microservice with plugable backends such as OAuth2, Google, Github, htpasswd, osiam, ..",
+      "github_description": "JWT login microservice with plugable backends such as OAuth2, Google, Github, htpasswd, osiam, ..",
       "category": "Other Software",
       "topics": [
         "open-source"
       ],
+      "github_topics": [
+        "caddy",
+        "caddyserver",
+        "github",
+        "golang",
+        "htpasswd",
+        "jwt",
+        "login",
+        "oauth2",
+        "service"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [
+        "Dockerfile",
+        "Go",
+        "HTML",
+        "Shell"
+      ],
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:42:49Z",
       "author_user_id": null,
@@ -1334,11 +2571,33 @@
       "repository_id": 278917129,
       "name": "Maker",
       "url": "https://github.com/cojen/Maker",
-      "description": "Public GitHub software project in Other Software.",
+      "description": "Cojen/Maker is a lightweight, full-featured, low-level dynamic Java class generator designed for ease of use.",
+      "github_description": "Cojen/Maker is a lightweight, full-featured, low-level dynamic Java class generator designed for ease of use.",
       "category": "Other Software",
       "topics": [
         "open-source"
       ],
+      "github_topics": [
+        "bytecode",
+        "code-generation",
+        "invokedynamic",
+        "java",
+        "java-bytecode",
+        "jvm",
+        "jvm-bytecode"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [
+        "ANTLR",
+        "Java",
+        "Monkey C"
+      ],
+      "license": {
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:28:48Z",
       "author_user_id": null,
@@ -1359,11 +2618,34 @@
       "repository_id": 4470435,
       "name": "mapstruct",
       "url": "https://github.com/mapstruct/mapstruct",
-      "description": "Public GitHub software project in Other Software.",
+      "description": "An annotation processor for generating type-safe bean mappers",
+      "github_description": "An annotation processor for generating type-safe bean mappers",
       "category": "Other Software",
       "topics": [
         "open-source"
       ],
+      "github_topics": [
+        "annotation-processor",
+        "bean-mapping",
+        "java",
+        "javabeans",
+        "mapping",
+        "mapstruct",
+        "no-reflection",
+        "records"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [
+        "FreeMarker",
+        "Java",
+        "Kotlin"
+      ],
+      "license": {
+        "spdx_id": "NOASSERTION",
+        "name": "Other"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:28:48Z",
       "author_user_id": null,
@@ -1384,11 +2666,26 @@
       "repository_id": 11715753,
       "name": "masscan",
       "url": "https://github.com/robertdavidgraham/masscan",
-      "description": "Public GitHub software project in Other Software.",
+      "description": "TCP port scanner, spews SYN packets asynchronously, scanning entire Internet in under 5 minutes.",
+      "github_description": "TCP port scanner, spews SYN packets asynchronously, scanning entire Internet in under 5 minutes.",
       "category": "Other Software",
       "topics": [
         "open-source"
       ],
+      "github_topics": [
+        "open-source"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [
+        "C",
+        "Makefile"
+      ],
+      "license": {
+        "spdx_id": "AGPL-3.0",
+        "name": "GNU Affero General Public License v3.0"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:37:49Z",
       "author_user_id": null,
@@ -1409,11 +2706,35 @@
       "repository_id": 206483,
       "name": "maven",
       "url": "https://github.com/apache/maven",
-      "description": "Public GitHub software project in Other Software.",
+      "description": "Apache Maven core",
+      "github_description": "Apache Maven core",
       "category": "Other Software",
       "topics": [
         "open-source"
       ],
+      "github_topics": [
+        "apache-maven",
+        "build-management",
+        "hacktoberfest",
+        "java",
+        "maven"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [
+        "Batchfile",
+        "Dockerfile",
+        "Groovy",
+        "HTML",
+        "Java",
+        "Makefile",
+        "Shell"
+      ],
+      "license": {
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:28:48Z",
       "author_user_id": null,
@@ -1434,11 +2755,31 @@
       "repository_id": 435136692,
       "name": "maven-wrapper",
       "url": "https://github.com/apache/maven-wrapper",
-      "description": "Public GitHub software project in Other Software.",
+      "description": "Apache Maven Wrapper",
+      "github_description": "Apache Maven Wrapper",
       "category": "Other Software",
       "topics": [
         "open-source"
       ],
+      "github_topics": [
+        "apache-maven",
+        "build-management",
+        "java",
+        "maven"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [
+        "Batchfile",
+        "Groovy",
+        "Java",
+        "Shell"
+      ],
+      "license": {
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:28:48Z",
       "author_user_id": null,
@@ -1459,11 +2800,29 @@
       "repository_id": 119030622,
       "name": "minimp3",
       "url": "https://github.com/tosone/minimp3",
-      "description": "Public GitHub software project in Other Software.",
+      "description": "Decode mp3 base on https://github.com/lieff/minimp3",
+      "github_description": "Decode mp3 base on https://github.com/lieff/minimp3",
       "category": "Other Software",
       "topics": [
         "open-source"
       ],
+      "github_topics": [
+        "decoder",
+        "golang",
+        "mp3"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [
+        "C",
+        "Go",
+        "Makefile"
+      ],
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:42:49Z",
       "author_user_id": null,
@@ -1484,11 +2843,27 @@
       "repository_id": 1020601,
       "name": "modelmapper",
       "url": "https://github.com/modelmapper/modelmapper",
-      "description": "Public GitHub software project in Other Software.",
+      "description": "Intelligent object mapping",
+      "github_description": "Intelligent object mapping",
       "category": "Other Software",
       "topics": [
         "open-source"
       ],
+      "github_topics": [
+        "open-source"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [
+        "Groovy",
+        "Java",
+        "Shell"
+      ],
+      "license": {
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:28:48Z",
       "author_user_id": null,
@@ -1509,11 +2884,30 @@
       "repository_id": 24167016,
       "name": "modernizer-maven-plugin",
       "url": "https://github.com/gaul/modernizer-maven-plugin",
-      "description": "Public GitHub software project in Other Software.",
+      "description": "Detect uses of legacy Java APIs",
+      "github_description": "Detect uses of legacy Java APIs",
       "category": "Other Software",
       "topics": [
         "open-source"
       ],
+      "github_topics": [
+        "apache-commons",
+        "guava",
+        "java",
+        "joda-time",
+        "maven-plugin",
+        "static-analysis"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [
+        "Java"
+      ],
+      "license": {
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:28:48Z",
       "author_user_id": null,
@@ -1534,11 +2928,26 @@
       "repository_id": 6892737,
       "name": "MutabilityDetector",
       "url": "https://github.com/MutabilityDetector/MutabilityDetector",
-      "description": "Public GitHub software project in Other Software.",
+      "description": "Lightweight analysis tool for detecting mutability in Java classes",
+      "github_description": "Lightweight analysis tool for detecting mutability in Java classes",
       "category": "Other Software",
       "topics": [
         "open-source"
       ],
+      "github_topics": [
+        "open-source"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [
+        "Java",
+        "Shell"
+      ],
+      "license": {
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:28:48Z",
       "author_user_id": null,
@@ -1559,11 +2968,28 @@
       "repository_id": 18765044,
       "name": "oauth2",
       "url": "https://github.com/golang/oauth2",
-      "description": "Public GitHub software project in Other Software.",
+      "description": "Go OAuth2",
+      "github_description": "Go OAuth2",
       "category": "Other Software",
       "topics": [
         "open-source"
       ],
+      "github_topics": [
+        "go",
+        "golang",
+        "oauth2",
+        "oauth2-client"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [
+        "Go"
+      ],
+      "license": {
+        "spdx_id": "BSD-3-Clause",
+        "name": "BSD 3-Clause \"New\" or \"Revised\" License"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:42:49Z",
       "author_user_id": null,
@@ -1584,11 +3010,25 @@
       "repository_id": 847186601,
       "name": "ollamafarm",
       "url": "https://github.com/presbrey/ollamafarm",
-      "description": "Public GitHub software project in Other Software.",
+      "description": "Manage and use multiple Ollama instances with automatic offline detection/failover and model availability tracking",
+      "github_description": "Manage and use multiple Ollama instances with automatic offline detection/failover and model availability tracking",
       "category": "Other Software",
       "topics": [
         "open-source"
       ],
+      "github_topics": [
+        "open-source"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [
+        "Go"
+      ],
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:42:49Z",
       "author_user_id": null,
@@ -1609,11 +3049,34 @@
       "repository_id": 214273098,
       "name": "palantir-java-format",
       "url": "https://github.com/palantir/palantir-java-format",
-      "description": "Public GitHub software project in Other Software.",
+      "description": "A modern, lambda-friendly, 120 character Java formatter.",
+      "github_description": "A modern, lambda-friendly, 120 character Java formatter.",
       "category": "Other Software",
       "topics": [
         "open-source"
       ],
+      "github_topics": [
+        "codeformatter",
+        "formatter",
+        "gofmt",
+        "java",
+        "octo-correct-managed"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [
+        "CSS",
+        "Groovy",
+        "HTML",
+        "Java",
+        "Shell",
+        "TypeScript"
+      ],
+      "license": {
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:28:48Z",
       "author_user_id": null,
@@ -1634,11 +3097,25 @@
       "repository_id": 5282021,
       "name": "peda",
       "url": "https://github.com/longld/peda",
-      "description": "Public GitHub software project in Other Software.",
+      "description": "PEDA - Python Exploit Development Assistance for GDB",
+      "github_description": "PEDA - Python Exploit Development Assistance for GDB",
       "category": "Other Software",
       "topics": [
         "python"
       ],
+      "github_topics": [
+        "python"
+      ],
+      "aip_tags": [
+        "python"
+      ],
+      "languages": [
+        "Python"
+      ],
+      "license": {
+        "spdx_id": "NOASSERTION",
+        "name": "Other"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:37:49Z",
       "author_user_id": null,
@@ -1659,11 +3136,35 @@
       "repository_id": 53499652,
       "name": "picoCTF",
       "url": "https://github.com/CyLabAcademy/picoCTF",
-      "description": "Public GitHub software project in Other Software.",
+      "description": "The platform used to run picoCTF 2019. (deprecated)",
+      "github_description": "The platform used to run picoCTF 2019. (deprecated)",
       "category": "Other Software",
       "topics": [
         "open-source"
       ],
+      "github_topics": [
+        "open-source"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [
+        "C",
+        "CSS",
+        "Dockerfile",
+        "HCL",
+        "HTML",
+        "JavaScript",
+        "Jinja",
+        "Makefile",
+        "PHP",
+        "Python",
+        "Shell"
+      ],
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:37:49Z",
       "author_user_id": null,
@@ -1684,11 +3185,42 @@
       "repository_id": 52111486,
       "name": "PINCE",
       "url": "https://github.com/korcankaraokcu/PINCE",
-      "description": "Public GitHub software project in Other Software.",
+      "description": "Reverse engineering tool for Linux",
+      "github_description": "Reverse engineering tool for Linux",
       "category": "Other Software",
       "topics": [
         "open-source"
       ],
+      "github_topics": [
+        "assembler",
+        "cheat-engine",
+        "debugging-tool",
+        "disassembler",
+        "dissect-code",
+        "game-hacking",
+        "gdb",
+        "gdb-python-scripts",
+        "hex-editor",
+        "injection",
+        "memory-hacking",
+        "opcode-searcher",
+        "patcher",
+        "python3",
+        "reverse-engineering",
+        "tracer"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [
+        "Python",
+        "Shell",
+        "Zig"
+      ],
+      "license": {
+        "spdx_id": "NOASSERTION",
+        "name": "Other"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:37:49Z",
       "author_user_id": null,
@@ -1709,11 +3241,36 @@
       "repository_id": 31923165,
       "name": "plasma",
       "url": "https://github.com/plasma-disassembler/plasma",
-      "description": "Public GitHub software project in Other Software.",
+      "description": "Plasma is an interactive disassembler for x86/ARM/MIPS. It can generates indented pseudo-code with colored syntax.",
+      "github_description": "Plasma is an interactive disassembler for x86/ARM/MIPS. It can generates indented pseudo-code with colored syntax.",
       "category": "Other Software",
       "topics": [
         "open-source"
       ],
+      "github_topics": [
+        "arm",
+        "capstone",
+        "disassembler",
+        "mips",
+        "reverse-engineering",
+        "x86",
+        "x86-64"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [
+        "Assembly",
+        "C",
+        "Dockerfile",
+        "Makefile",
+        "Python",
+        "Shell"
+      ],
+      "license": {
+        "spdx_id": "GPL-3.0",
+        "name": "GNU General Public License v3.0"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:37:49Z",
       "author_user_id": null,
@@ -1734,11 +3291,49 @@
       "repository_id": 4992906,
       "name": "pmd",
       "url": "https://github.com/pmd/pmd",
-      "description": "Public GitHub software project in Other Software.",
+      "description": "An extensible multilanguage static code analyzer.",
+      "github_description": "An extensible multilanguage static code analyzer.",
       "category": "Other Software",
       "topics": [
         "open-source"
       ],
+      "github_topics": [
+        "apex",
+        "code-analysis",
+        "code-quality",
+        "hacktoberfest",
+        "java",
+        "linter",
+        "plsql",
+        "static-analysis",
+        "static-code-analysis",
+        "swift"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [
+        "ANTLR",
+        "Apex",
+        "Batchfile",
+        "C++",
+        "CSS",
+        "HTML",
+        "Java",
+        "JavaScript",
+        "Kotlin",
+        "Modelica",
+        "PLSQL",
+        "Ruby",
+        "Scala",
+        "Shell",
+        "TypeScript",
+        "XSLT"
+      ],
+      "license": {
+        "spdx_id": "NOASSERTION",
+        "name": "Other"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:28:48Z",
       "author_user_id": null,
@@ -1759,11 +3354,30 @@
       "repository_id": 5003951,
       "name": "polyglot-maven",
       "url": "https://github.com/takari/polyglot-maven",
-      "description": "Public GitHub software project in Other Software.",
+      "description": "Support alternative markup for Apache Maven POM files",
+      "github_description": "Support alternative markup for Apache Maven POM files",
       "category": "Other Software",
       "topics": [
         "open-source"
       ],
+      "github_topics": [
+        "open-source"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [
+        "Clojure",
+        "Groovy",
+        "Java",
+        "Kotlin",
+        "Ruby",
+        "Scala"
+      ],
+      "license": {
+        "spdx_id": "EPL-1.0",
+        "name": "Eclipse Public License 1.0"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:28:48Z",
       "author_user_id": null,
@@ -1784,11 +3398,39 @@
       "repository_id": 56453473,
       "name": "protoactor-go",
       "url": "https://github.com/asynkron/protoactor-go",
-      "description": "Public GitHub software project in Other Software.",
+      "description": "Proto Actor - Ultra fast distributed actors for Go, C# and Java/Kotlin",
+      "github_description": "Proto Actor - Ultra fast distributed actors for Go, C# and Java/Kotlin",
       "category": "Other Software",
       "topics": [
         "open-source"
       ],
+      "github_topics": [
+        "actor-model",
+        "actors",
+        "akka",
+        "clustering",
+        "cross-platform",
+        "distributed-computing",
+        "distributed-systems",
+        "go",
+        "golang",
+        "grpc",
+        "protobuf"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [
+        "Batchfile",
+        "Go",
+        "Go Template",
+        "Makefile",
+        "Shell"
+      ],
+      "license": {
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:42:49Z",
       "author_user_id": null,
@@ -1809,11 +3451,40 @@
       "repository_id": 23707362,
       "name": "qira",
       "url": "https://github.com/geohot/qira",
-      "description": "Public GitHub software project in Other Software.",
+      "description": "QEMU Interactive Runtime Analyser",
+      "github_description": "QEMU Interactive Runtime Analyser",
       "category": "Other Software",
       "topics": [
         "open-source"
       ],
+      "github_topics": [
+        "open-source"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [
+        "Assembly",
+        "Batchfile",
+        "C",
+        "C++",
+        "CSS",
+        "Cython",
+        "Dockerfile",
+        "Haskell",
+        "HTML",
+        "JavaScript",
+        "Makefile",
+        "OCaml",
+        "PHP",
+        "Python",
+        "Shell",
+        "Vim Script"
+      ],
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:37:49Z",
       "author_user_id": null,
@@ -1834,11 +3505,25 @@
       "repository_id": 647944,
       "name": "RABCDAsm",
       "url": "https://github.com/CyberShadow/RABCDAsm",
-      "description": "Public GitHub software project in Other Software.",
+      "description": "Robust ABC (ActionScript Bytecode) [Dis-]Assembler",
+      "github_description": "Robust ABC (ActionScript Bytecode) [Dis-]Assembler",
       "category": "Other Software",
       "topics": [
         "open-source"
       ],
+      "github_topics": [
+        "open-source"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [
+        "D"
+      ],
+      "license": {
+        "spdx_id": "GPL-3.0",
+        "name": "GNU General Public License v3.0"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:37:49Z",
       "author_user_id": null,
@@ -1859,11 +3544,40 @@
       "repository_id": 1340727725,
       "name": "RealDiff",
       "url": "https://github.com/issacnitin/RealDiff",
-      "description": "Public GitHub software project in Other Software.",
+      "description": "Runtime behavior diffs for pull requests",
+      "github_description": "Runtime behavior diffs for pull requests",
       "category": "Other Software",
       "topics": [
         "open-source"
       ],
+      "github_topics": [
+        "azure-devops",
+        "code-review",
+        "dotnet",
+        "github-actions",
+        "observability",
+        "regression-testing",
+        "testing",
+        "xunit"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [
+        "C#",
+        "Dockerfile",
+        "Go",
+        "Java",
+        "JavaScript",
+        "PowerShell",
+        "Python",
+        "Rust",
+        "Shell"
+      ],
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:28:48Z",
       "author_user_id": null,
@@ -1884,11 +3598,48 @@
       "repository_id": 1091357873,
       "name": "regulus",
       "url": "https://github.com/neul-labs/regulus",
-      "description": "Public GitHub software project in Other Software.",
+      "description": "The EU & UK compliance plane for Google ADK.",
+      "github_description": "The EU & UK compliance plane for Google ADK.",
       "category": "Other Software",
       "topics": [
         "open-source"
       ],
+      "github_topics": [
+        "adk",
+        "agent",
+        "agent-framework",
+        "ai-compliance",
+        "ai-governance",
+        "audit-logging",
+        "compliance",
+        "dora",
+        "eu-ai-act",
+        "fca",
+        "fintech",
+        "gdpr",
+        "google-adk",
+        "google-cloud",
+        "java",
+        "maven",
+        "model-context-protocol",
+        "pra",
+        "regtech",
+        "vertex-ai"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [
+        "Go Template",
+        "Java",
+        "Kotlin",
+        "Makefile",
+        "Shell"
+      ],
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:28:48Z",
       "author_user_id": null,
@@ -1909,11 +3660,44 @@
       "repository_id": 263442622,
       "name": "rewrite",
       "url": "https://github.com/openrewrite/rewrite",
-      "description": "Public GitHub software project in Other Software.",
+      "description": "Automated mass refactoring of source code.",
+      "github_description": "Automated mass refactoring of source code.",
       "category": "Other Software",
       "topics": [
         "open-source"
       ],
+      "github_topics": [
+        "abstract-syntax-tree",
+        "ast",
+        "code-search",
+        "java",
+        "refactoring",
+        "refactoring-tools"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [
+        "ANTLR",
+        "Batchfile",
+        "C#",
+        "Go",
+        "Groovy",
+        "HTML",
+        "Java",
+        "JavaScript",
+        "Kotlin",
+        "Makefile",
+        "Python",
+        "Scala",
+        "Shell",
+        "TypeScript",
+        "XSLT"
+      ],
+      "license": {
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:28:48Z",
       "author_user_id": null,
@@ -1934,11 +3718,30 @@
       "repository_id": 2234715,
       "name": "ROPgadget",
       "url": "https://github.com/JonathanSalwan/ROPgadget",
-      "description": "Public GitHub software project in Other Software.",
+      "description": "This tool lets you search your gadgets on your binaries to facilitate your ROP exploitation. ROPgadget supports ELF, PE and Mach-O format on x86, x64, ARM, ARM64, PowerPC, SPARC, MIPS, RISC-V 64, and RISC-V Compressed architectures. ",
+      "github_description": "This tool lets you search your gadgets on your binaries to facilitate your ROP exploitation. ROPgadget supports ELF, PE and Mach-O format on x86, x64, ARM, ARM64, PowerPC, SPARC, MIPS, RISC-V 64, and RISC-V Compressed architectures. ",
       "category": "Other Software",
       "topics": [
         "open-source"
       ],
+      "github_topics": [
+        "binary-exploitation",
+        "reverse-engineering",
+        "rop",
+        "rop-exploitation",
+        "rop-gadgets"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [
+        "Python",
+        "Shell"
+      ],
+      "license": {
+        "spdx_id": "NOASSERTION",
+        "name": "Other"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:37:49Z",
       "author_user_id": null,
@@ -1959,11 +3762,25 @@
       "repository_id": 3088326,
       "name": "rsatool",
       "url": "https://github.com/ius/rsatool",
-      "description": "Public GitHub software project in Other Software.",
+      "description": "rsatool can be used to calculate RSA and RSA-CRT parameters",
+      "github_description": "rsatool can be used to calculate RSA and RSA-CRT parameters",
       "category": "Other Software",
       "topics": [
         "open-source"
       ],
+      "github_topics": [
+        "open-source"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [
+        "Python"
+      ],
+      "license": {
+        "spdx_id": "BSD-2-Clause",
+        "name": "BSD 2-Clause \"Simplified\" License"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:37:49Z",
       "author_user_id": null,
@@ -1985,10 +3802,31 @@
       "name": "scorebot",
       "url": "https://github.com/legitbs/scorebot",
       "description": "Public GitHub software project in Other Software.",
+      "github_description": "",
       "category": "Other Software",
       "topics": [
         "open-source"
       ],
+      "github_topics": [
+        "open-source"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [
+        "CoffeeScript",
+        "CSS",
+        "HTML",
+        "JavaScript",
+        "Perl",
+        "Python",
+        "Ruby",
+        "Shell"
+      ],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:37:49Z",
       "author_user_id": null,
@@ -2009,11 +3847,42 @@
       "repository_id": 7243421,
       "name": "shadow",
       "url": "https://github.com/GradleUp/shadow",
-      "description": "Public GitHub software project in Other Software.",
+      "description": "Gradle plugin for creating fat/uber JARs, transforming files, relocating packages, and optimizing with R8/ProGuard. The Gradle counterpart to Maven Shade Plugin.",
+      "github_description": "Gradle plugin for creating fat/uber JARs, transforming files, relocating packages, and optimizing with R8/ProGuard. The Gradle counterpart to Maven Shade Plugin.",
       "category": "Other Software",
       "topics": [
         "open-source"
       ],
+      "github_topics": [
+        "fat-jar",
+        "fatjar",
+        "gradle",
+        "gradle-plugin",
+        "groovy",
+        "jar",
+        "java",
+        "jvm",
+        "kotlin",
+        "packaging",
+        "proguard",
+        "r8",
+        "relocation",
+        "shade",
+        "shading",
+        "shadowjar",
+        "uber-jar",
+        "uberjar"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [
+        "Kotlin"
+      ],
+      "license": {
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:28:48Z",
       "author_user_id": null,
@@ -2034,11 +3903,25 @@
       "repository_id": 2832673,
       "name": "shellbags",
       "url": "https://github.com/williballenthin/shellbags",
-      "description": "Public GitHub software project in Other Software.",
+      "description": "Cross-platform, open-source shellbag parser",
+      "github_description": "Cross-platform, open-source shellbag parser",
       "category": "Other Software",
       "topics": [
         "open-source"
       ],
+      "github_topics": [
+        "open-source"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [
+        "Python"
+      ],
+      "license": {
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:37:49Z",
       "author_user_id": null,
@@ -2059,11 +3942,28 @@
       "repository_id": 4799391,
       "name": "SmartDeblur",
       "url": "https://github.com/Y-Vladimir/SmartDeblur",
-      "description": "Public GitHub software project in Other Software.",
+      "description": "Restoration of defocused and blurred photos/images",
+      "github_description": "Restoration of defocused and blurred photos/images",
       "category": "Other Software",
       "topics": [
         "open-source"
       ],
+      "github_topics": [
+        "open-source"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [
+        "C",
+        "C++",
+        "CMake",
+        "QMake"
+      ],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:37:49Z",
       "author_user_id": null,
@@ -2084,11 +3984,41 @@
       "repository_id": 72889410,
       "name": "spotbugs",
       "url": "https://github.com/spotbugs/spotbugs",
-      "description": "Public GitHub software project in Other Software.",
+      "description": "SpotBugs is FindBugs' successor. A tool for static analysis to look for bugs in Java code.",
+      "github_description": "SpotBugs is FindBugs' successor. A tool for static analysis to look for bugs in Java code.",
       "category": "Other Software",
       "topics": [
         "open-source"
       ],
+      "github_topics": [
+        "code-analysis",
+        "findbugs",
+        "hacktoberfest",
+        "linter",
+        "static-analysis",
+        "static-code-analysis"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [
+        "Batchfile",
+        "CSS",
+        "Groovy",
+        "HTML",
+        "Java",
+        "Kotlin",
+        "Makefile",
+        "Perl",
+        "Python",
+        "Shell",
+        "TeX",
+        "XSLT"
+      ],
+      "license": {
+        "spdx_id": "LGPL-2.1",
+        "name": "GNU Lesser General Public License v2.1"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:28:48Z",
       "author_user_id": null,
@@ -2109,11 +4039,23 @@
       "repository_id": 1111767197,
       "name": "toolshref-tools",
       "url": "https://github.com/toolshref-tools/toolshref-tools",
-      "description": "Public GitHub software project in Other Software.",
+      "description": "Whether you’re debugging, formatting, or converting something, our tools help you get it done quickly and without hassle.",
+      "github_description": "Whether you’re debugging, formatting, or converting something, our tools help you get it done quickly and without hassle.",
       "category": "Other Software",
       "topics": [
         "open-source"
       ],
+      "github_topics": [
+        "open-source"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:28:48Z",
       "author_user_id": null,
@@ -2134,11 +4076,27 @@
       "repository_id": 5569059,
       "name": "UglifyJS",
       "url": "https://github.com/mishoo/UglifyJS",
-      "description": "Public GitHub software project in Other Software.",
+      "description": " JavaScript parser / mangler / compressor / beautifier toolkit",
+      "github_description": " JavaScript parser / mangler / compressor / beautifier toolkit",
       "category": "Other Software",
       "topics": [
         "javascript"
       ],
+      "github_topics": [
+        "javascript"
+      ],
+      "aip_tags": [
+        "javascript"
+      ],
+      "languages": [
+        "HTML",
+        "JavaScript",
+        "Shell"
+      ],
+      "license": {
+        "spdx_id": "NOASSERTION",
+        "name": "Other"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:37:49Z",
       "author_user_id": null,
@@ -2159,11 +4117,26 @@
       "repository_id": 943700,
       "name": "uncompyle",
       "url": "https://github.com/gstarnberger/uncompyle",
-      "description": "Public GitHub software project in Other Software.",
+      "description": "Python decompiler",
+      "github_description": "Python decompiler",
       "category": "Other Software",
       "topics": [
         "python"
       ],
+      "github_topics": [
+        "python"
+      ],
+      "aip_tags": [
+        "python"
+      ],
+      "languages": [
+        "Python",
+        "Shell"
+      ],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:37:49Z",
       "author_user_id": null,
@@ -2184,11 +4157,35 @@
       "repository_id": 1276201770,
       "name": "wiredoctor",
       "url": "https://github.com/ddsha441981/wiredoctor",
-      "description": "Public GitHub software project in Other Software.",
+      "description": "🩺 Zero-intrusion runtime diagnostic and architectural analyzer for Spring Boot. Automatically detects cyclic dependencies, proxy overheads, and startup bottlenecks with an interactive physics-based HTML dashboard.",
+      "github_description": "🩺 Zero-intrusion runtime diagnostic and architectural analyzer for Spring Boot. Automatically detects cyclic dependencies, proxy overheads, and startup bottlenecks with an interactive physics-based HTML dashboard.",
       "category": "Other Software",
       "topics": [
         "open-source"
       ],
+      "github_topics": [
+        "architecture",
+        "dependency-injection",
+        "diagnostic-tool",
+        "java",
+        "performance-monitoring",
+        "spring-boot",
+        "spring-boot-starter",
+        "static-analysis",
+        "visjs"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [
+        "HTML",
+        "Java",
+        "JavaScript"
+      ],
+      "license": {
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:28:48Z",
       "author_user_id": null,
@@ -2209,11 +4206,46 @@
       "repository_id": 32944298,
       "name": "z3",
       "url": "https://github.com/Z3Prover/z3",
-      "description": "Public GitHub software project in Other Software.",
+      "description": "The Z3 Theorem Prover",
+      "github_description": "The Z3 Theorem Prover",
       "category": "Other Software",
       "topics": [
         "open-source"
       ],
+      "github_topics": [
+        "open-source"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [
+        "Batchfile",
+        "C",
+        "C#",
+        "C++",
+        "CMake",
+        "CodeQL",
+        "D",
+        "Dockerfile",
+        "F*",
+        "Go",
+        "Java",
+        "JavaScript",
+        "Lean",
+        "Makefile",
+        "OCaml",
+        "PowerShell",
+        "Python",
+        "Shell",
+        "SMT",
+        "Starlark",
+        "TeX",
+        "TypeScript"
+      ],
+      "license": {
+        "spdx_id": "NOASSERTION",
+        "name": "Other"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:37:49Z",
       "author_user_id": null,

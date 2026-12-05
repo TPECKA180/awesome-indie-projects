@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T15:44:24Z",
+  "generated_at": "2026-12-05T18:33:27Z",
   "category": "Artificial Intelligence",
   "offset": 0,
   "count": 41,
@@ -9,11 +9,35 @@
       "repository_id": 976661020,
       "name": "a2a-java",
       "url": "https://github.com/a2aproject/a2a-java",
-      "description": "Public GitHub software project in Artificial Intelligence.",
+      "description": "Official Java SDK for the Agent2Agent (A2A) Protocol",
+      "github_description": "Official Java SDK for the Agent2Agent (A2A) Protocol",
       "category": "Artificial Intelligence",
       "topics": [
         "open-source"
       ],
+      "github_topics": [
+        "a2a",
+        "a2a-client",
+        "a2a-server",
+        "agent2agent",
+        "ai",
+        "ai-agents",
+        "hacktoberfest",
+        "java"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [
+        "Dockerfile",
+        "Groovy",
+        "Java",
+        "Shell"
+      ],
+      "license": {
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:28:48Z",
       "author_user_id": null,
@@ -34,12 +58,53 @@
       "repository_id": 552259791,
       "name": "aflare",
       "url": "https://github.com/alib8b8/aflare",
-      "description": "Public GitHub software project in Artificial Intelligence.",
+      "description": "Local-first automation Agent & deterministic workflow engine — the secure control layer between AI and your data. Data stays local. Connect your own LLM / files / notes / databases via Connector API. ReAct reasoning · DAG/WAL/Saga/idempotent execution · MCP · offline-capable.",
+      "github_description": "Local-first automation Agent & deterministic workflow engine — the secure control layer between AI and your data. Data stays local. Connect your own LLM / files / notes / databases via Connector API. ReAct reasoning · DAG/WAL/Saga/idempotent execution · MCP · offline-capable.",
       "category": "Artificial Intelligence",
       "topics": [
         "api",
         "backend"
       ],
+      "github_topics": [
+        "agent",
+        "automation",
+        "connector",
+        "dag",
+        "data-protection",
+        "dsh",
+        "dsh-plugin",
+        "files",
+        "go",
+        "llm",
+        "local-first",
+        "mcp",
+        "notes",
+        "offline",
+        "ollama",
+        "personal-data",
+        "privacy",
+        "rag",
+        "saga",
+        "sqlite"
+      ],
+      "aip_tags": [
+        "api",
+        "backend"
+      ],
+      "languages": [
+        "Dockerfile",
+        "Go",
+        "Makefile",
+        "PowerShell",
+        "Python",
+        "Shell",
+        "TLA",
+        "TypeScript"
+      ],
+      "license": {
+        "spdx_id": "NOASSERTION",
+        "name": "Other"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:42:49Z",
       "author_user_id": null,
@@ -60,11 +125,41 @@
       "repository_id": 1062297179,
       "name": "agentscope-java",
       "url": "https://github.com/agentscope-ai/agentscope-java",
-      "description": "Public GitHub software project in Artificial Intelligence.",
+      "description": "Build distributed, production-grade, long-running agents.",
+      "github_description": "Build distributed, production-grade, long-running agents.",
       "category": "Artificial Intelligence",
       "topics": [
         "open-source"
       ],
+      "github_topics": [
+        "adk",
+        "agent",
+        "agent-framework",
+        "agentic",
+        "agentic-ai",
+        "agentscope",
+        "ai",
+        "harness",
+        "llm"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [
+        "CSS",
+        "Dockerfile",
+        "HTML",
+        "Java",
+        "JavaScript",
+        "Makefile",
+        "Python",
+        "Shell",
+        "TypeScript"
+      ],
+      "license": {
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:28:48Z",
       "author_user_id": null,
@@ -85,12 +180,43 @@
       "repository_id": 1022994412,
       "name": "ai",
       "url": "https://github.com/JoakimCarlsson/ai",
-      "description": "Public GitHub software project in Artificial Intelligence.",
+      "description": "A Go toolkit for building AI agents and applications across multiple providers. Unified LLM client, agent framework with handoffs, tool calling, streaming, structured output, MCP integration, and cost tracking.",
+      "github_description": "A Go toolkit for building AI agents and applications across multiple providers. Unified LLM client, agent framework with handoffs, tool calling, streaming, structured output, MCP integration, and cost tracking.",
       "category": "Artificial Intelligence",
       "topics": [
         "library",
         "open-source"
       ],
+      "github_topics": [
+        "agent-framework",
+        "ai",
+        "ai-agents",
+        "anthropic",
+        "aws-bedrock",
+        "golang",
+        "google-gemini",
+        "llm",
+        "mcp",
+        "multimodal",
+        "openai",
+        "streaming",
+        "structured-output",
+        "tool-calling"
+      ],
+      "aip_tags": [
+        "library",
+        "open-source"
+      ],
+      "languages": [
+        "Go",
+        "HTML",
+        "Makefile",
+        "Shell"
+      ],
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:42:49Z",
       "author_user_id": null,
@@ -111,11 +237,49 @@
       "repository_id": 1166416848,
       "name": "ai-gateway",
       "url": "https://github.com/ferro-labs/ai-gateway",
-      "description": "Public GitHub software project in Artificial Intelligence.",
+      "description": "Unified AI Gateway for 30+ LLMs (OpenAI, Anthropic, Bedrock, Azure etc) with Caching, Guardrails, A/B test & cost controls. Go-native Fastest & Scalable AI Gateway LiteLLM & Kong AI Gateway alternative.",
+      "github_description": "Unified AI Gateway for 30+ LLMs (OpenAI, Anthropic, Bedrock, Azure etc) with Caching, Guardrails, A/B test & cost controls. Go-native Fastest & Scalable AI Gateway LiteLLM & Kong AI Gateway alternative.",
       "category": "Artificial Intelligence",
       "topics": [
         "open-source"
       ],
+      "github_topics": [
+        "ai-gateway",
+        "ai-infrastructure",
+        "guardrails",
+        "litellm",
+        "llm",
+        "llm-cost",
+        "llm-gateway",
+        "llm-proxy",
+        "llm-strategy",
+        "llmops",
+        "mcp",
+        "openai-compatible",
+        "pii-detection",
+        "prompt-management",
+        "semantic-cache",
+        "token-saver"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [
+        "CSS",
+        "Dockerfile",
+        "Go",
+        "HTML",
+        "JavaScript",
+        "Makefile",
+        "PowerShell",
+        "Python",
+        "Shell",
+        "TypeScript"
+      ],
+      "license": {
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:42:49Z",
       "author_user_id": null,
@@ -136,12 +300,45 @@
       "repository_id": 1330746459,
       "name": "ara",
       "url": "https://github.com/xmor/ara",
-      "description": "Public GitHub software project in Artificial Intelligence.",
+      "description": "ARA — Agent Runtime Architecture: Java 21 framework for building autonomous AI agents and multi-agent systems. LLM integration, tool calling, deterministic I/O contracts, RAG and human-in-the-loop. On Maven Central (io.github.xmor).",
+      "github_description": "ARA — Agent Runtime Architecture: Java 21 framework for building autonomous AI agents and multi-agent systems. LLM integration, tool calling, deterministic I/O contracts, RAG and human-in-the-loop. On Maven Central (io.github.xmor).",
       "category": "Artificial Intelligence",
       "topics": [
         "library",
         "open-source"
       ],
+      "github_topics": [
+        "agent-framework",
+        "ai",
+        "ai-agent",
+        "autonomous-agents",
+        "human-in-the-loop",
+        "java",
+        "java21",
+        "langchain",
+        "langchain4j",
+        "llm",
+        "llm-agents",
+        "maven-central",
+        "multi-agent-system",
+        "openai",
+        "rag",
+        "react-pattern",
+        "tool-calling",
+        "virtual-threads"
+      ],
+      "aip_tags": [
+        "library",
+        "open-source"
+      ],
+      "languages": [
+        "HTML",
+        "Java"
+      ],
+      "license": {
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:28:48Z",
       "author_user_id": null,
@@ -162,11 +359,39 @@
       "repository_id": 735283134,
       "name": "chromem-go",
       "url": "https://github.com/philippgille/chromem-go",
-      "description": "Public GitHub software project in Artificial Intelligence.",
+      "description": "Embeddable vector database for Go with Chroma-like interface and zero third-party dependencies. In-memory with optional persistence.",
+      "github_description": "Embeddable vector database for Go with Chroma-like interface and zero third-party dependencies. In-memory with optional persistence.",
       "category": "Artificial Intelligence",
       "topics": [
         "database"
       ],
+      "github_topics": [
+        "chroma",
+        "chromadb",
+        "cosine-similarity",
+        "embedded",
+        "embeddings",
+        "go",
+        "golang",
+        "in-memory",
+        "llm",
+        "llms",
+        "nearest-neighbor",
+        "rag",
+        "retrieval-augmented-generation",
+        "vector-database",
+        "vector-search"
+      ],
+      "aip_tags": [
+        "database"
+      ],
+      "languages": [
+        "Go"
+      ],
+      "license": {
+        "spdx_id": "MPL-2.0",
+        "name": "Mozilla Public License 2.0"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:42:49Z",
       "author_user_id": null,
@@ -187,12 +412,36 @@
       "repository_id": 766496226,
       "name": "clai",
       "url": "https://github.com/baalimago/clai",
-      "description": "Public GitHub software project in Artificial Intelligence.",
+      "description": "Command line artificial intelligence - Context engineering for terminal powerusers",
+      "github_description": "Command line artificial intelligence - Context engineering for terminal powerusers",
       "category": "Artificial Intelligence",
       "topics": [
         "cli",
         "developer-tools"
       ],
+      "github_topics": [
+        "ai",
+        "cli",
+        "context-feeder",
+        "go",
+        "golang-tools",
+        "llm"
+      ],
+      "aip_tags": [
+        "cli",
+        "developer-tools"
+      ],
+      "languages": [
+        "Go",
+        "Makefile",
+        "Nix",
+        "Shell",
+        "Tape"
+      ],
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:42:49Z",
       "author_user_id": null,
@@ -213,12 +462,41 @@
       "repository_id": 987227254,
       "name": "claude-code-go",
       "url": "https://github.com/lancekrogers/claude-code-go",
-      "description": "Public GitHub software project in Artificial Intelligence.",
+      "description": "Go SDK for Anthropic Claude Code CLI – unofficial Claude Code Go agent SDK",
+      "github_description": "Go SDK for Anthropic Claude Code CLI – unofficial Claude Code Go agent SDK",
       "category": "Artificial Intelligence",
       "topics": [
         "cli",
         "developer-tools"
       ],
+      "github_topics": [
+        "agents",
+        "ai",
+        "ai-agents",
+        "ai-tools",
+        "anthropic",
+        "claude",
+        "claude-code",
+        "cli",
+        "go",
+        "golang",
+        "mcp",
+        "sdk-go"
+      ],
+      "aip_tags": [
+        "cli",
+        "developer-tools"
+      ],
+      "languages": [
+        "Go",
+        "Just",
+        "Shell",
+        "Tape"
+      ],
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:42:49Z",
       "author_user_id": null,
@@ -239,11 +517,41 @@
       "repository_id": 1169191142,
       "name": "core",
       "url": "https://github.com/Smeldr/core",
-      "description": "Public GitHub software project in Artificial Intelligence.",
+      "description": "Keeps decisions coherent when people and AI agents move fast. A searchable graph of your decisions: who decided, what is in force, what builds on what. Rights set per domain and area, MCP-native, optional merge gates. Self-hosted and open source, with nothing to install beside it.",
+      "github_description": "Keeps decisions coherent when people and AI agents move fast. A searchable graph of your decisions: who decided, what is in force, what builds on what. Rights set per domain and area, MCP-native, optional merge gates. Self-hosted and open source, with nothing to install beside it.",
       "category": "Artificial Intelligence",
       "topics": [
         "open-source"
       ],
+      "github_topics": [
+        "ai-agents",
+        "audit-trail",
+        "decision-records",
+        "decisions",
+        "go",
+        "golang",
+        "governance",
+        "mcp",
+        "model-context-protocol",
+        "open-source",
+        "self-hosted",
+        "smeldr",
+        "state-machine",
+        "traceability"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [
+        "Go",
+        "HTML",
+        "PowerShell",
+        "Shell"
+      ],
+      "license": {
+        "spdx_id": "AGPL-3.0",
+        "name": "GNU Affero General Public License v3.0"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:42:49Z",
       "author_user_id": null,
@@ -264,11 +572,35 @@
       "repository_id": 1323230693,
       "name": "crewai-go",
       "url": "https://github.com/rhgs/crewai-go",
-      "description": "Public GitHub software project in Artificial Intelligence.",
+      "description": "Orchestration of autonomous, collaborative AI agents in Go — an idiomatic Go port of CrewAI.",
+      "github_description": "Orchestration of autonomous, collaborative AI agents in Go — an idiomatic Go port of CrewAI.",
       "category": "Artificial Intelligence",
       "topics": [
         "open-source"
       ],
+      "github_topics": [
+        "agents",
+        "ai",
+        "crewai",
+        "go",
+        "golang",
+        "llm",
+        "multi-agent",
+        "ollama",
+        "openai",
+        "orchestration"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [
+        "Go",
+        "Shell"
+      ],
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:42:49Z",
       "author_user_id": null,
@@ -289,7 +621,8 @@
       "repository_id": 1279470595,
       "name": "cynative",
       "url": "https://github.com/cynative/cynative",
-      "description": "Public GitHub software project in Artificial Intelligence.",
+      "description": "Open-source AI agent framework for security engineering across AWS, GCP, Azure, Kubernetes, GitHub & GitLab: AI-powered security review, findings triage, detection and response.",
+      "github_description": "Open-source AI agent framework for security engineering across AWS, GCP, Azure, Kubernetes, GitHub & GitLab: AI-powered security review, findings triage, detection and response.",
       "category": "Artificial Intelligence",
       "topics": [
         "library",
@@ -297,6 +630,36 @@
         "privacy",
         "security"
       ],
+      "github_topics": [
+        "agentic-security",
+        "aws-security",
+        "azure-security",
+        "cloud-security",
+        "container-security",
+        "devsecops",
+        "gcp-security",
+        "multi-cloud",
+        "security-automation"
+      ],
+      "aip_tags": [
+        "library",
+        "open-source",
+        "privacy",
+        "security"
+      ],
+      "languages": [
+        "Go",
+        "Go Template",
+        "Makefile",
+        "PowerShell",
+        "Python",
+        "Rust",
+        "Shell"
+      ],
+      "license": {
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:42:49Z",
       "author_user_id": null,
@@ -317,11 +680,43 @@
       "repository_id": 1182256971,
       "name": "dakera-go",
       "url": "https://github.com/Dakera-AI/dakera-go",
-      "description": "Public GitHub software project in Artificial Intelligence.",
+      "description": "Go SDK for Dakera AI agent memory — self-hosted, 88.2% LoCoMo. Vectors, hybrid search, knowledge graphs, sessions.",
+      "github_description": "Go SDK for Dakera AI agent memory — self-hosted, 88.2% LoCoMo. Vectors, hybrid search, knowledge graphs, sessions.",
       "category": "Artificial Intelligence",
       "topics": [
         "open-source"
       ],
+      "github_topics": [
+        "agent-memory",
+        "agentic-ai",
+        "ai-agent",
+        "ai-agents",
+        "ai-memory",
+        "dakera",
+        "go",
+        "golang",
+        "knowledge-graph",
+        "llm",
+        "long-term-memory",
+        "mcp",
+        "memory-server",
+        "model-context-protocol",
+        "open-core",
+        "rag",
+        "sdk",
+        "vector-database",
+        "vector-search"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [
+        "Go"
+      ],
+      "license": {
+        "spdx_id": "NOASSERTION",
+        "name": "Other"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:42:49Z",
       "author_user_id": null,
@@ -342,11 +737,53 @@
       "repository_id": 1115936312,
       "name": "dokimos",
       "url": "https://github.com/dokimos-dev/dokimos",
-      "description": "Public GitHub software project in Artificial Intelligence.",
+      "description": "LLM and agent evaluation for Java & Kotlin. Runs in JUnit and CI. Spring AI, LangChain4j, Koog, Embabel, and any LLM client.",
+      "github_description": "LLM and agent evaluation for Java & Kotlin. Runs in JUnit and CI. Spring AI, LangChain4j, Koog, Embabel, and any LLM client.",
       "category": "Artificial Intelligence",
       "topics": [
         "open-source"
       ],
+      "github_topics": [
+        "agent-evaluation",
+        "agentic-ai",
+        "embabel",
+        "evaluation",
+        "evaluation-framework",
+        "evaluation-metrics",
+        "java",
+        "junit",
+        "koog",
+        "kotlin",
+        "langchain4j",
+        "llm",
+        "llm-as-judge",
+        "llm-evaluation",
+        "rag",
+        "rag-evaluation",
+        "retrieval-augmented-generation",
+        "spring-ai",
+        "spring-ai-alibaba",
+        "spring-ai-evaluation"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [
+        "CSS",
+        "Dockerfile",
+        "HTML",
+        "Java",
+        "JavaScript",
+        "Kotlin",
+        "Makefile",
+        "PLpgSQL",
+        "Shell",
+        "TypeScript"
+      ],
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:28:48Z",
       "author_user_id": null,
@@ -367,7 +804,8 @@
       "repository_id": 793795224,
       "name": "genkit",
       "url": "https://github.com/genkit-ai/genkit",
-      "description": "Public GitHub software project in Artificial Intelligence.",
+      "description": "Open-source framework for building agentic apps in JavaScript, Go, Dart, and Python, built and used in production by Google",
+      "github_description": "Open-source framework for building agentic apps in JavaScript, Go, Dart, and Python, built and used in production by Google",
       "category": "Artificial Intelligence",
       "topics": [
         "javascript",
@@ -375,6 +813,36 @@
         "open-source",
         "python"
       ],
+      "github_topics": [
+        "agents",
+        "ai",
+        "embedders",
+        "genkit",
+        "llm",
+        "multimodal",
+        "rag",
+        "vector-database"
+      ],
+      "aip_tags": [
+        "javascript",
+        "library",
+        "open-source",
+        "python"
+      ],
+      "languages": [
+        "CSS",
+        "Go",
+        "HTML",
+        "JavaScript",
+        "Just",
+        "Python",
+        "Shell",
+        "TypeScript"
+      ],
+      "license": {
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:42:49Z",
       "author_user_id": null,
@@ -395,12 +863,51 @@
       "repository_id": 1169335613,
       "name": "gleann",
       "url": "https://github.com/tevfik/gleann",
-      "description": "Public GitHub software project in Artificial Intelligence.",
+      "description": "A lightweight, high-performance AI/RAG workspace and autonomous agent framework implemented in Go. Inspired by the Leann RAG backend architecture",
+      "github_description": "A lightweight, high-performance AI/RAG workspace and autonomous agent framework implemented in Go. Inspired by the Leann RAG backend architecture",
       "category": "Artificial Intelligence",
       "topics": [
         "library",
         "open-source"
       ],
+      "github_topics": [
+        "ai",
+        "ai-agents",
+        "golang",
+        "knowledge-base",
+        "leann",
+        "local-ai",
+        "memgpt",
+        "memory",
+        "ollama",
+        "privacy-first",
+        "rag",
+        "rag-chatbot",
+        "rag-pipeline"
+      ],
+      "aip_tags": [
+        "library",
+        "open-source"
+      ],
+      "languages": [
+        "C",
+        "C++",
+        "CSS",
+        "Cypher",
+        "Dockerfile",
+        "Go",
+        "HTML",
+        "Makefile",
+        "Python",
+        "Rust",
+        "Shell",
+        "Tape",
+        "TypeScript"
+      ],
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:42:49Z",
       "author_user_id": null,
@@ -421,12 +928,49 @@
       "repository_id": 1184728602,
       "name": "goai",
       "url": "https://github.com/zendev-sh/goai",
-      "description": "Public GitHub software project in Artificial Intelligence.",
+      "description": "Go AI SDK, the Go way.  One unified API across 21+ providers. Streaming, structured output, MCP support, stdlib only. Go AI SDK for AI applications inspired by Vercel AI SDK.",
+      "github_description": "Go AI SDK, the Go way.  One unified API across 21+ providers. Streaming, structured output, MCP support, stdlib only. Go AI SDK for AI applications inspired by Vercel AI SDK.",
       "category": "Artificial Intelligence",
       "topics": [
         "api",
         "backend"
       ],
+      "github_topics": [
+        "ai",
+        "ai-agents",
+        "ai-sdk",
+        "ai-tools",
+        "anthropic",
+        "azure-op",
+        "bedro",
+        "cerebra",
+        "gemini",
+        "go-ai-sdk",
+        "goai",
+        "llm",
+        "minimax",
+        "openai",
+        "openrouter",
+        "sdk-go",
+        "vercel",
+        "vertex-ai",
+        "zenflow"
+      ],
+      "aip_tags": [
+        "api",
+        "backend"
+      ],
+      "languages": [
+        "Go",
+        "HTML",
+        "Makefile",
+        "Shell",
+        "TypeScript"
+      ],
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:42:49Z",
       "author_user_id": null,
@@ -447,12 +991,35 @@
       "repository_id": 1335622754,
       "name": "golem",
       "url": "https://github.com/abubakarsiddik31/golem",
-      "description": "Public GitHub software project in Artificial Intelligence.",
+      "description": "Go-first framework for dependable AI agents: typed dependencies and outputs, explicit tools, composable models, observable runs",
+      "github_description": "Go-first framework for dependable AI agents: typed dependencies and outputs, explicit tools, composable models, observable runs",
       "category": "Artificial Intelligence",
       "topics": [
         "library",
         "open-source"
       ],
+      "github_topics": [
+        "agent-framework",
+        "ai-agents",
+        "anthropic",
+        "gemini",
+        "go",
+        "llm",
+        "openai"
+      ],
+      "aip_tags": [
+        "library",
+        "open-source"
+      ],
+      "languages": [
+        "Go",
+        "HTML",
+        "Shell"
+      ],
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:42:49Z",
       "author_user_id": null,
@@ -473,12 +1040,50 @@
       "repository_id": 1110874991,
       "name": "GoModel",
       "url": "https://github.com/ENTERPILOT/GoModel",
-      "description": "Public GitHub software project in Artificial Intelligence.",
+      "description": "AI gateway / AI control plane / AI proxy written in Go. Unified OpenAI-compatible and Anthropic-compatible API for OpenAI, Anthropic, Gemini, Groq, xAI, Ollama, vLLM and more. A LiteLLM alternative with observability, guardrails, streaming, cost tracking, intelligent routing, sticky sessions, failover, real-time logs and usage tracking. Prod ready.",
+      "github_description": "AI gateway / AI control plane / AI proxy written in Go. Unified OpenAI-compatible and Anthropic-compatible API for OpenAI, Anthropic, Gemini, Groq, xAI, Ollama, vLLM and more. A LiteLLM alternative with observability, guardrails, streaming, cost tracking, intelligent routing, sticky sessions, failover, real-time logs and usage tracking. Prod ready.",
       "category": "Artificial Intelligence",
       "topics": [
         "api",
         "backend"
       ],
+      "github_topics": [
+        "ai-gateway",
+        "anthropic",
+        "go",
+        "golang",
+        "groq",
+        "litellm",
+        "litellm-alternative",
+        "llm",
+        "llm-gateway",
+        "observability",
+        "ollama",
+        "openai",
+        "openai-compatible",
+        "openai-compatible-api",
+        "openai-compatible-proxy-server",
+        "proxy"
+      ],
+      "aip_tags": [
+        "api",
+        "backend"
+      ],
+      "languages": [
+        "CSS",
+        "Dockerfile",
+        "Go",
+        "Go Template",
+        "HTML",
+        "JavaScript",
+        "Makefile",
+        "Shell",
+        "Svelte"
+      ],
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:42:49Z",
       "author_user_id": null,
@@ -499,11 +1104,44 @@
       "repository_id": 1196122681,
       "name": "hotplex",
       "url": "https://github.com/hrygo/hotplex",
-      "description": "Public GitHub software project in Artificial Intelligence.",
+      "description": "HotPlex — Unified access layer for AI Coding Agent.",
+      "github_description": "HotPlex — Unified access layer for AI Coding Agent.",
       "category": "Artificial Intelligence",
       "topics": [
         "open-source"
       ],
+      "github_topics": [
+        "ai-agent",
+        "claude-code",
+        "codex",
+        "gateway",
+        "go",
+        "harness",
+        "hermes",
+        "openclaw",
+        "opencode",
+        "websocket"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [
+        "CSS",
+        "Dockerfile",
+        "Go",
+        "HTML",
+        "JavaScript",
+        "Makefile",
+        "PLpgSQL",
+        "PowerShell",
+        "Python",
+        "Shell",
+        "TypeScript"
+      ],
+      "license": {
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:42:49Z",
       "author_user_id": null,
@@ -524,12 +1162,55 @@
       "repository_id": 1175352818,
       "name": "jamjet",
       "url": "https://github.com/jamjet-labs/jamjet",
-      "description": "Public GitHub software project in Artificial Intelligence.",
+      "description": "The open-source safety layer for AI agents — block unsafe tool calls, require approval, enforce budgets, audit, replay.",
+      "github_description": "The open-source safety layer for AI agents — block unsafe tool calls, require approval, enforce budgets, audit, replay.",
       "category": "Artificial Intelligence",
       "topics": [
         "python",
         "rust"
       ],
+      "github_topics": [
+        "a2a",
+        "agent-memory",
+        "agent-safety",
+        "agentic-ai",
+        "ai-agents",
+        "ai-governance",
+        "ai-safety",
+        "approval-workflows",
+        "audit-log",
+        "human-in-the-loop",
+        "java",
+        "llm",
+        "llmops",
+        "mcp",
+        "model-context-protocol",
+        "production-ai",
+        "python",
+        "rust",
+        "workflow"
+      ],
+      "aip_tags": [
+        "python",
+        "rust"
+      ],
+      "languages": [
+        "CSS",
+        "Dockerfile",
+        "HTML",
+        "Java",
+        "JavaScript",
+        "Just",
+        "Python",
+        "Rust",
+        "Shell",
+        "Tape",
+        "TypeScript"
+      ],
+      "license": {
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:28:48Z",
       "author_user_id": null,
@@ -550,11 +1231,47 @@
       "repository_id": 1273496145,
       "name": "jargo",
       "url": "https://github.com/gojargo/jargo",
-      "description": "Public GitHub software project in Artificial Intelligence.",
+      "description": "Real-time voice AI agents in Go: WebRTC, phone and LiveKit, STT → LLM → TTS or speech-to-speech, with turn-taking and barge-in. A Go port of Pipecat.",
+      "github_description": "Real-time voice AI agents in Go: WebRTC, phone and LiveKit, STT → LLM → TTS or speech-to-speech, with turn-taking and barge-in. A Go port of Pipecat.",
       "category": "Artificial Intelligence",
       "topics": [
         "open-source"
       ],
+      "github_topics": [
+        "ai-agents",
+        "audio",
+        "conversational-ai",
+        "go",
+        "golang",
+        "llm",
+        "openai-realtime",
+        "pion",
+        "pipecat",
+        "realtime",
+        "speech-recognition",
+        "speech-to-speech",
+        "speech-to-text",
+        "stt",
+        "text-to-speech",
+        "tts",
+        "voice-agent",
+        "voice-ai",
+        "voice-assistant",
+        "webrtc"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [
+        "Dockerfile",
+        "Go",
+        "Makefile",
+        "Python"
+      ],
+      "license": {
+        "spdx_id": "BSD-2-Clause",
+        "name": "BSD 2-Clause \"Simplified\" License"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:42:49Z",
       "author_user_id": null,
@@ -575,11 +1292,25 @@
       "repository_id": 899744537,
       "name": "java-genai",
       "url": "https://github.com/googleapis/java-genai",
-      "description": "Public GitHub software project in Artificial Intelligence.",
+      "description": "Google Gen AI Java SDK provides an interface for developers to integrate Google's generative models into their Java applications.",
+      "github_description": "Google Gen AI Java SDK provides an interface for developers to integrate Google's generative models into their Java applications.",
       "category": "Artificial Intelligence",
       "topics": [
         "open-source"
       ],
+      "github_topics": [
+        "open-source"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [
+        "Java"
+      ],
+      "license": {
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:28:48Z",
       "author_user_id": null,
@@ -600,12 +1331,47 @@
       "repository_id": 1159169884,
       "name": "KafClaw",
       "url": "https://github.com/KafClaw/KafClaw",
-      "description": "Public GitHub software project in Artificial Intelligence.",
+      "description": "🦾 Ultra-compact agent framework for Kafka in Go. Operate a distributed swarm.",
+      "github_description": "🦾 Ultra-compact agent framework for Kafka in Go. Operate a distributed swarm.",
       "category": "Artificial Intelligence",
       "topics": [
         "library",
         "open-source"
       ],
+      "github_topics": [
+        "ai",
+        "ai-agents",
+        "ai-assistant",
+        "amazon-msk",
+        "confluent-kafka",
+        "golang",
+        "kafka",
+        "kafscale",
+        "multi-agent",
+        "openclaw",
+        "own-your-data",
+        "redpanda"
+      ],
+      "aip_tags": [
+        "library",
+        "open-source"
+      ],
+      "languages": [
+        "Dockerfile",
+        "Go",
+        "Go Template",
+        "HTML",
+        "JavaScript",
+        "Makefile",
+        "Python",
+        "Shell",
+        "TypeScript",
+        "Vue"
+      ],
+      "license": {
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:42:49Z",
       "author_user_id": null,
@@ -626,7 +1392,8 @@
       "repository_id": 656264456,
       "name": "langchain4j",
       "url": "https://github.com/langchain4j/langchain4j",
-      "description": "Public GitHub software project in Artificial Intelligence.",
+      "description": "LangChain4j is an idiomatic, open-source Java library for building LLM-powered applications on the JVM. It offers a unified API over popular LLM providers and vector stores, and makes implementing tool calling (including MCP support), agents and RAG easy. It integrates seamlessly with enterprise Java frameworks like Quarkus and Spring Boot.",
+      "github_description": "LangChain4j is an idiomatic, open-source Java library for building LLM-powered applications on the JVM. It offers a unified API over popular LLM providers and vector stores, and makes implementing tool calling (including MCP support), agents and RAG easy. It integrates seamlessly with enterprise Java frameworks like Quarkus and Spring Boot.",
       "category": "Artificial Intelligence",
       "topics": [
         "api",
@@ -634,6 +1401,45 @@
         "library",
         "open-source"
       ],
+      "github_topics": [
+        "agentic-ai",
+        "agents",
+        "ai-agents",
+        "anthropic",
+        "embeddings",
+        "function-calling",
+        "gemini",
+        "generative-ai",
+        "java",
+        "jvm",
+        "langchain",
+        "llm",
+        "mcp",
+        "ollama",
+        "openai",
+        "quarkus",
+        "rag",
+        "spring-boot",
+        "tool-calling",
+        "vector-database"
+      ],
+      "aip_tags": [
+        "api",
+        "backend",
+        "library",
+        "open-source"
+      ],
+      "languages": [
+        "Java",
+        "Kotlin",
+        "Makefile",
+        "Python",
+        "Shell"
+      ],
+      "license": {
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:28:48Z",
       "author_user_id": null,
@@ -654,11 +1460,30 @@
       "repository_id": 603535454,
       "name": "langchaingo",
       "url": "https://github.com/tmc/langchaingo",
-      "description": "Public GitHub software project in Artificial Intelligence.",
+      "description": "LangChain for Go, the easiest way to write LLM-based programs in Go",
+      "github_description": "LangChain for Go, the easiest way to write LLM-based programs in Go",
       "category": "Artificial Intelligence",
       "topics": [
         "open-source"
       ],
+      "github_topics": [
+        "ai",
+        "go",
+        "golang",
+        "langchain"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [
+        "Go",
+        "Makefile",
+        "Shell"
+      ],
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:42:49Z",
       "author_user_id": null,
@@ -679,11 +1504,31 @@
       "repository_id": 1102475895,
       "name": "langgraphgo",
       "url": "https://github.com/smallnest/langgraphgo",
-      "description": "Public GitHub software project in Artificial Intelligence.",
+      "description": "功能那么强大，代码如此简单",
+      "github_description": "功能那么强大，代码如此简单",
       "category": "Artificial Intelligence",
       "topics": [
         "open-source"
       ],
+      "github_topics": [
+        "agent",
+        "agentic",
+        "ai",
+        "langchain",
+        "langgraph"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [
+        "Go",
+        "Makefile",
+        "Python"
+      ],
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:42:49Z",
       "author_user_id": null,
@@ -704,7 +1549,8 @@
       "repository_id": 1191384809,
       "name": "liter-llm",
       "url": "https://github.com/xberg-io/liter-llm",
-      "description": "Public GitHub software project in Artificial Intelligence.",
+      "description": "One API for every LLM: 170+ providers through one client, with a Rust core and native bindings for every major language.",
+      "github_description": "One API for every LLM: 170+ providers through one client, with a Rust core and native bindings for every major language.",
       "category": "Artificial Intelligence",
       "topics": [
         "api",
@@ -713,6 +1559,46 @@
         "rust",
         "typescript"
       ],
+      "github_topics": [
+        "anthropic",
+        "api-client",
+        "llm",
+        "machine-learning",
+        "openai",
+        "polyglot",
+        "python",
+        "rust",
+        "streaming",
+        "typescript",
+        "xberg"
+      ],
+      "aip_tags": [
+        "api",
+        "backend",
+        "python",
+        "rust",
+        "typescript"
+      ],
+      "languages": [
+        "Dockerfile",
+        "Go Template",
+        "HTML",
+        "JavaScript",
+        "Jinja",
+        "M4",
+        "MDX",
+        "PHP",
+        "Python",
+        "Ruby",
+        "Rust",
+        "Shell",
+        "Swift",
+        "TypeScript"
+      ],
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:28:48Z",
       "author_user_id": null,
@@ -733,12 +1619,60 @@
       "repository_id": 615869301,
       "name": "LocalAI",
       "url": "https://github.com/mudler/LocalAI",
-      "description": "Public GitHub software project in Artificial Intelligence.",
+      "description": "LocalAI is the open-source AI engine. Run any model - LLMs, vision, voice, image, video - on any hardware. No GPU required.",
+      "github_description": "LocalAI is the open-source AI engine. Run any model - LLMs, vision, voice, image, video - on any hardware. No GPU required.",
       "category": "Artificial Intelligence",
       "topics": [
         "api",
         "backend"
       ],
+      "github_topics": [
+        "agents",
+        "ai",
+        "api",
+        "audio-generation",
+        "decentralized",
+        "distributed",
+        "image-generation",
+        "libp2p",
+        "llama",
+        "llm",
+        "mcp",
+        "musicgen",
+        "object-detection",
+        "rerank",
+        "stable-diffusion",
+        "text-generation",
+        "tts"
+      ],
+      "aip_tags": [
+        "api",
+        "backend"
+      ],
+      "languages": [
+        "BitBake",
+        "C",
+        "C++",
+        "CMake",
+        "CSS",
+        "Dockerfile",
+        "Go",
+        "Go Template",
+        "HTML",
+        "JavaScript",
+        "Kotlin",
+        "Makefile",
+        "Nix",
+        "PowerShell",
+        "Python",
+        "Rust",
+        "Shell",
+        "TypeScript"
+      ],
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:42:49Z",
       "author_user_id": null,
@@ -759,11 +1693,35 @@
       "repository_id": 1192117157,
       "name": "localaik",
       "url": "https://github.com/harshaneel/localaik",
-      "description": "Public GitHub software project in Artificial Intelligence.",
+      "description": "localaik is a local compatibility server for a subset of the Gemini and OpenAI APIs. Run one container locally, point your SDK to it, and the proxy serves both protocol shapes on the same port for tests and development.",
+      "github_description": "localaik is a local compatibility server for a subset of the Gemini and OpenAI APIs. Run one container locally, point your SDK to it, and the proxy serves both protocol shapes on the same port for tests and development.",
       "category": "Artificial Intelligence",
       "topics": [
         "open-source"
       ],
+      "github_topics": [
+        "docker",
+        "gemini",
+        "golang",
+        "llama-cpp",
+        "llm",
+        "local-llm",
+        "openai",
+        "testing"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [
+        "Dockerfile",
+        "Go",
+        "Makefile",
+        "Shell"
+      ],
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:42:49Z",
       "author_user_id": null,
@@ -784,11 +1742,30 @@
       "repository_id": 895029087,
       "name": "mcp-go",
       "url": "https://github.com/mark3labs/mcp-go",
-      "description": "Public GitHub software project in Artificial Intelligence.",
+      "description": "A Go implementation of the Model Context Protocol (MCP), enabling seamless integration between LLM applications and external data sources and tools.",
+      "github_description": "A Go implementation of the Model Context Protocol (MCP), enabling seamless integration between LLM applications and external data sources and tools.",
       "category": "Artificial Intelligence",
       "topics": [
         "open-source"
       ],
+      "github_topics": [
+        "open-source"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [
+        "CSS",
+        "Go",
+        "Go Template",
+        "MDX",
+        "Python",
+        "TypeScript"
+      ],
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:42:49Z",
       "author_user_id": null,
@@ -809,11 +1786,40 @@
       "repository_id": 1119840313,
       "name": "miro-mcp-server",
       "url": "https://github.com/olgasafonova/miro-mcp-server",
-      "description": "Public GitHub software project in Artificial Intelligence.",
+      "description": "MCP server for controlling Miro whiteboards with AI assistants",
+      "github_description": "MCP server for controlling Miro whiteboards with AI assistants",
       "category": "Artificial Intelligence",
       "topics": [
         "open-source"
       ],
+      "github_topics": [
+        "anthropic",
+        "claude",
+        "collaboration",
+        "go",
+        "golang",
+        "mcp",
+        "mcp-server",
+        "miro",
+        "miro-api",
+        "model-context-protocol",
+        "whiteboard"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [
+        "Dockerfile",
+        "Go",
+        "Makefile",
+        "PowerShell",
+        "Python",
+        "Shell"
+      ],
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:42:49Z",
       "author_user_id": null,
@@ -834,11 +1840,52 @@
       "repository_id": 658928958,
       "name": "ollama",
       "url": "https://github.com/ollama/ollama",
-      "description": "Public GitHub software project in Artificial Intelligence.",
+      "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
+      "github_description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
       "category": "Artificial Intelligence",
       "topics": [
         "open-source"
       ],
+      "github_topics": [
+        "deepseek",
+        "gemma",
+        "glm",
+        "go",
+        "golang",
+        "gpt-oss",
+        "llama",
+        "llm",
+        "llms",
+        "minimax",
+        "mistral",
+        "muse",
+        "ollama",
+        "qwen"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [
+        "AppleScript",
+        "C",
+        "C++",
+        "CMake",
+        "CSS",
+        "Dockerfile",
+        "Go",
+        "Go Template",
+        "HTML",
+        "Inno Setup",
+        "JavaScript",
+        "Objective-C",
+        "PowerShell",
+        "Shell",
+        "TypeScript"
+      ],
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:42:49Z",
       "author_user_id": null,
@@ -859,11 +1906,39 @@
       "repository_id": 1195584820,
       "name": "otellix",
       "url": "https://github.com/oluwajubelo1/otellix",
-      "description": "Public GitHub software project in Artificial Intelligence.",
+      "description": "OpenTelemetry-native LLM cost tracking, per-user budgets and prompt analytics for Go, with a Laravel Go package and Gin, Echo and Fiber middleware.",
+      "github_description": "OpenTelemetry-native LLM cost tracking, per-user budgets and prompt analytics for Go, with a Laravel Go package and Gin, Echo and Fiber middleware.",
       "category": "Artificial Intelligence",
       "topics": [
         "open-source"
       ],
+      "github_topics": [
+        "anthropic",
+        "cost-tracking",
+        "gemini",
+        "go",
+        "golang",
+        "laravel",
+        "laravel-go",
+        "llm",
+        "llm-observability",
+        "observability",
+        "ollama",
+        "openai",
+        "opentelemetry"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [
+        "Go",
+        "Shell",
+        "Tape"
+      ],
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:42:49Z",
       "author_user_id": null,
@@ -884,11 +1959,29 @@
       "repository_id": 1192573100,
       "name": "routex",
       "url": "https://github.com/Ad3bay0c/routex",
-      "description": "Public GitHub software project in Artificial Intelligence.",
+      "description": "Lightweight AI agent runtime for Go. Define multi-agent crews in YAML, run them with goroutines and channels, and let the runtime handle scheduling, parallelism, retries, and observability — without leaving the Go ecosystem.",
+      "github_description": "Lightweight AI agent runtime for Go. Define multi-agent crews in YAML, run them with goroutines and channels, and let the runtime handle scheduling, parallelism, retries, and observability — without leaving the Go ecosystem.",
       "category": "Artificial Intelligence",
       "topics": [
         "open-source"
       ],
+      "github_topics": [
+        "ai-agents",
+        "golang",
+        "llm",
+        "mcp",
+        "multi-agent"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [
+        "Go"
+      ],
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:42:49Z",
       "author_user_id": null,
@@ -909,7 +2002,8 @@
       "repository_id": 671751674,
       "name": "simple-openai",
       "url": "https://github.com/sashirestela/simple-openai",
-      "description": "Public GitHub software project in Artificial Intelligence.",
+      "description": "A Java library to use the OpenAI Api in the simplest possible way.",
+      "github_description": "A Java library to use the OpenAI Api in the simplest possible way.",
       "category": "Artificial Intelligence",
       "topics": [
         "api",
@@ -917,6 +2011,42 @@
         "library",
         "open-source"
       ],
+      "github_topics": [
+        "ai",
+        "api",
+        "awesome",
+        "azure-openai",
+        "chatgpt",
+        "client",
+        "deepseek",
+        "gemini",
+        "gen-ai",
+        "generative-ai",
+        "gpt",
+        "httpclient",
+        "java",
+        "llm",
+        "mistral",
+        "okhttp",
+        "openai",
+        "realtime",
+        "simple",
+        "websocket"
+      ],
+      "aip_tags": [
+        "api",
+        "backend",
+        "library",
+        "open-source"
+      ],
+      "languages": [
+        "Java",
+        "Shell"
+      ],
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:28:48Z",
       "author_user_id": null,
@@ -937,12 +2067,34 @@
       "repository_id": 659402878,
       "name": "spring-ai",
       "url": "https://github.com/spring-projects/spring-ai",
-      "description": "Public GitHub software project in Artificial Intelligence.",
+      "description": "An Application Framework for AI Engineering",
+      "github_description": "An Application Framework for AI Engineering",
       "category": "Artificial Intelligence",
       "topics": [
         "library",
         "open-source"
       ],
+      "github_topics": [
+        "artificial-intelligence",
+        "java",
+        "spring-ai"
+      ],
+      "aip_tags": [
+        "library",
+        "open-source"
+      ],
+      "languages": [
+        "ANTLR",
+        "CQL",
+        "HTML",
+        "Java",
+        "Kotlin",
+        "Smalltalk"
+      ],
+      "license": {
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:28:48Z",
       "author_user_id": null,
@@ -963,12 +2115,49 @@
       "repository_id": 983515771,
       "name": "trpc-agent-go",
       "url": "https://github.com/trpc-group/trpc-agent-go",
-      "description": "Public GitHub software project in Artificial Intelligence.",
+      "description": "A Go framework for building production agent systems with graph workflows, tools, memory, A2A, AG-UI, MCP, evaluation, and observability.",
+      "github_description": "A Go framework for building production agent systems with graph workflows, tools, memory, A2A, AG-UI, MCP, evaluation, and observability.",
       "category": "Artificial Intelligence",
       "topics": [
         "library",
         "open-source"
       ],
+      "github_topics": [
+        "a2a",
+        "a2a-protocol",
+        "ag-ui",
+        "agent",
+        "agent-framework",
+        "ai",
+        "ai-agents",
+        "evaluation",
+        "go",
+        "golang",
+        "graph-workflows",
+        "llm",
+        "mcp",
+        "model-context-protocol",
+        "multi-agent",
+        "observability",
+        "opentelemetry",
+        "rag"
+      ],
+      "aip_tags": [
+        "library",
+        "open-source"
+      ],
+      "languages": [
+        "Dockerfile",
+        "Go",
+        "HTML",
+        "JavaScript",
+        "Python",
+        "Shell"
+      ],
+      "license": {
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:42:49Z",
       "author_user_id": null,
@@ -989,11 +2178,51 @@
       "repository_id": 1154619863,
       "name": "Voxray",
       "url": "https://github.com/Voxray-AI/Voxray",
-      "description": "Public GitHub software project in Artificial Intelligence.",
+      "description": "Open-source real-time Voice AI infrastructure in Go. Stream audio via WebRTC or WebSocket, connect STT → LLM → TTS pipelines, and build scalable voice agents and conversational AI applications.",
+      "github_description": "Open-source real-time Voice AI infrastructure in Go. Stream audio via WebRTC or WebSocket, connect STT → LLM → TTS pipelines, and build scalable voice agents and conversational AI applications.",
       "category": "Artificial Intelligence",
       "topics": [
         "open-source"
       ],
+      "github_topics": [
+        "ai-ivr",
+        "audio-streaming",
+        "conversational-ai",
+        "generative-ai",
+        "ivr-application",
+        "ivr-system",
+        "llm",
+        "real-time",
+        "real-time-audio",
+        "sdp",
+        "speech-ai",
+        "speech-recognition",
+        "speech-to-text",
+        "text-to-speech",
+        "turn-server",
+        "voice-agent",
+        "voice-agents",
+        "voice-ai",
+        "webrtc",
+        "websocket"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [
+        "Dockerfile",
+        "Go",
+        "HTML",
+        "JavaScript",
+        "Makefile",
+        "MDX",
+        "PowerShell",
+        "Shell"
+      ],
+      "license": {
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:42:49Z",
       "author_user_id": null,
@@ -1014,12 +2243,54 @@
       "repository_id": 1242551488,
       "name": "web-researcher-mcp",
       "url": "https://github.com/zoharbabin/web-researcher-mcp",
-      "description": "Public GitHub software project in Artificial Intelligence.",
+      "description": "Search the web and primary sources, read full pages, and check every citation. MCP server for Claude, Cursor, Codex and more. Runs on your machine.",
+      "github_description": "Search the web and primary sources, read full pages, and check every citation. MCP server for Claude, Cursor, Codex and more. Runs on your machine.",
       "category": "Artificial Intelligence",
       "topics": [
         "frontend",
         "web"
       ],
+      "github_topics": [
+        "ai",
+        "ai-agent",
+        "anti-hallucination",
+        "bibliography",
+        "citation-verification",
+        "claude",
+        "claude-code",
+        "claude-desktop",
+        "content-extraction",
+        "cursor",
+        "deep-research",
+        "fact-checking",
+        "go",
+        "llm",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "research",
+        "web-scraping",
+        "web-search"
+      ],
+      "aip_tags": [
+        "frontend",
+        "web"
+      ],
+      "languages": [
+        "CSS",
+        "Dockerfile",
+        "Go",
+        "HTML",
+        "Makefile",
+        "Nix",
+        "PowerShell",
+        "Python",
+        "Shell"
+      ],
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:42:49Z",
       "author_user_id": null,
@@ -1040,11 +2311,46 @@
       "repository_id": 1232424106,
       "name": "zenflow",
       "url": "https://github.com/zendev-sh/zenflow",
-      "description": "Public GitHub software project in Artificial Intelligence.",
+      "description": "Multi-agent orchestration & workflow engine. Declarative YAML workflows, LLM coordinator with hub-and-spoke mailboxes, race-safe delivery. One YAML file, one Go binary. Runs on any goai-supported provider.",
+      "github_description": "Multi-agent orchestration & workflow engine. Declarative YAML workflows, LLM coordinator with hub-and-spoke mailboxes, race-safe delivery. One YAML file, one Go binary. Runs on any goai-supported provider.",
       "category": "Artificial Intelligence",
       "topics": [
         "open-source"
       ],
+      "github_topics": [
+        "agent-orchestration",
+        "ai-agent",
+        "ai-agents",
+        "ci-cd",
+        "dag",
+        "declarative",
+        "embedded",
+        "go",
+        "goai",
+        "golang",
+        "infrastructure",
+        "llm",
+        "llmops",
+        "mcp",
+        "multi-agent",
+        "workflow",
+        "workflow-orchestration",
+        "yaml",
+        "zenflow"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [
+        "Dockerfile",
+        "Go",
+        "JavaScript",
+        "Shell"
+      ],
+      "license": {
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
+      },
       "status": "active",
       "added_at": "2026-12-05T15:42:49Z",
       "author_user_id": null,
