@@ -1,0 +1,68 @@
+name: GitFlic Auto Mirror
+
+on:
+  push:
+    branches:
+      - main
+    tags:
+      - '**'
+  workflow_dispatch:
+  schedule:
+    - cron: '17 */6 * * *'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: gitflic-mirror
+  cancel-in-progress: false
+
+jobs:
+  mirror:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+
+    steps:
+      - name: Synchronize GitFlic
+        env:
+          GITFLIC_TOKEN: ${{ secrets.GITFLIC_TOKEN }}
+          GIT_TERMINAL_PROMPT: '0'
+        run: |
+          set -euo pipefail
+
+          test -n "$GITFLIC_TOKEN"
+
+          git clone --bare \
+            https://github.com/TPECKA180/awesome-indie-projects.git \
+            aip.git
+
+          cd aip.git
+
+          ASKPASS="$(mktemp)"
+          trap 'rm -f "$ASKPASS"' EXIT
+
+          cat > "$ASKPASS" <<'EOF'
+          #!/bin/sh
+          case "$1" in
+            *Username*) printf '%s\n' 'tpecka180' ;;
+            *Password*) printf '%s\n' "$GITFLIC_TOKEN" ;;
+            *) exit 1 ;;
+          esac
+          EOF
+
+          chmod 700 "$ASKPASS"
+          export GIT_ASKPASS="$ASKPASS"
+
+          git remote add gitflic \
+            https://gitflic.ru/project/tpecka180/awesome-indie-projects.git
+
+          git push gitflic refs/heads/main:refs/heads/main
+          git push gitflic --tags
+
+          LOCAL_SHA="$(git rev-parse refs/heads/main)"
+          REMOTE_SHA="$(git ls-remote gitflic refs/heads/main | cut -f1)"
+
+          test "$LOCAL_SHA" = "$REMOTE_SHA"
+
+          echo "Mirror synchronized successfully."
+          echo "Verified commit: $LOCAL_SHA"
