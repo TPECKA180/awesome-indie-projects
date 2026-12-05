@@ -27,7 +27,7 @@ Last checked: 2026-12-05. This is a progress report, not a 1.0.0 readiness claim
 
 ## GitHub App and project membership
 
-GitHub App installation is integration access, not membership as a human account. Installing it on this repository does not add a person to **People/Collaborators** or create a contributor entry. Those are different GitHub concepts. Verify the app under Installed GitHub Apps/integrations settings. An App bot identity is attributed to actions the app performs; the current build has not posted or committed anything. Do not grant it access to more repositories or invent a maintainer account just to change that display.
+GitHub App installation is integration access, not membership as a human account. The repository's **Settings → Collaborators** page was checked: GitHub reports 0 collaborators and says only the owner can contribute. The separate **Settings → GitHub Apps** page lists **AIP Algorithmic Brain** as installed. Installing it does not add a person to **People/Collaborators** or create a contributor entry. An App bot identity is attributed to actions the app performs; the current build has not posted or committed anything. Do not grant it access to more repositories or invent a maintainer account just to change that display.
 
 ## Readiness
 
