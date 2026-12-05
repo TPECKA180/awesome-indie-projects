@@ -15,6 +15,7 @@ API_BASE = "https://api.github.com"
 API_VERSION = "2026-03-10"
 KEYRING_SERVICE = "AIP Control Center / GitHub App"
 KEYRING_USERNAME = "private-key-pem"
+KEYRING_CHUNK_SIZE = 1000
 REQUIRED_PERMISSIONS = {"metadata": "read", "issues": "write", "contents": "write"}
 
 
@@ -65,12 +66,32 @@ def store_private_key_in_keyring(pem: str) -> None:
         isinstance(backend, NullKeyring) or "Windows" not in type(backend).__module__
     ):
         raise GitHubAuthError("A protected Windows Credential Manager keyring is unavailable")
-    keyring.set_password(KEYRING_SERVICE, KEYRING_USERNAME, pem)
+    # Windows Credential Manager caps each generic credential blob at 2,560
+    # bytes. python-keyring passes strings through the Windows Unicode API, so
+    # keep each chunk below 1,000 characters (about 2,000 UTF-16 bytes).
+    chunks = [pem[pos:pos + KEYRING_CHUNK_SIZE] for pos in range(0, len(pem), KEYRING_CHUNK_SIZE)]
+    for index, chunk in enumerate(chunks):
+        keyring.set_password(KEYRING_SERVICE, f"{KEYRING_USERNAME}:{index}", chunk)
+    # Write the count last so a partial import is never treated as complete.
+    keyring.set_password(KEYRING_SERVICE, f"{KEYRING_USERNAME}:count", str(len(chunks)))
 
 
 def _read_private_key() -> str:
     import keyring
 
+    count_text = keyring.get_password(KEYRING_SERVICE, f"{KEYRING_USERNAME}:count")
+    if count_text:
+        try:
+            count = int(count_text)
+        except ValueError as exc:
+            raise GitHubAuthError("GitHub App private key record is incomplete") from exc
+        if not 1 <= count <= 8:
+            raise GitHubAuthError("GitHub App private key record is incomplete")
+        chunks = [keyring.get_password(KEYRING_SERVICE, f"{KEYRING_USERNAME}:{index}") for index in range(count)]
+        if any(chunk is None for chunk in chunks):
+            raise GitHubAuthError("GitHub App private key record is incomplete")
+        return "".join(chunks)
+    # Read older single-item records for compatibility.
     pem = keyring.get_password(KEYRING_SERVICE, KEYRING_USERNAME)
     if not pem:
         raise GitHubAuthError("GitHub App private key is not configured in Windows Credential Manager")
