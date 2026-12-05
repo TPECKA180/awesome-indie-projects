@@ -57,10 +57,19 @@ def test_control_center_translates_all_static_views_and_switches_back(tmp_path, 
         assert queue.item(0, 5).text() == "accepted"
         assert "Issue #12: rejected" in window.dashboard.detail.text()
 
+        window._task_finished(
+            {"decisions": [(13, Decision("retry", ("remote_action_retry",), details=("module_not_found_qt_plugin",)))]},
+            "Moderation completed. Review the issue results and GitHub audit log.", mode="moderation",
+        )
+        assert window.dashboard.status.text() == "Moderation finished with retryable items. Review the issue results before retrying."
+        assert "module_not_found_qt_plugin" in window.dashboard.detail.text()
+
         window.change_language("Русский")
+        assert window.dashboard.status.text() == "Модерация завершилась с заявками для повтора. Перед повторным запуском проверьте результаты."
+        assert "Не найден модуль Python: qt_plugin" in window.dashboard.detail.text()
         assert window.pages["Settings"].findChildren(QLabel)[0].text() == "Подключение к GitHub"
         assert next(button for key, button in window.nav_buttons if key == "Dashboard").text() == "Обзор"
-        assert "Заявка #12: отклонена" in window.dashboard.detail.text()
+        assert "Заявка #13: повторная проверка" in window.dashboard.detail.text()
     finally:
         window.close()
         app.processEvents()

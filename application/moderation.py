@@ -65,6 +65,10 @@ class ModerationRunner:
         status = getattr(exc, "status_code", None)
         if isinstance(status, int):
             return f"github_{status}"
+        if isinstance(exc, ModuleNotFoundError):
+            missing = getattr(exc, "name", None)
+            safe_name = str(missing) if missing and all(char.isalnum() or char in "._-" for char in str(missing)) else "unknown"
+            return f"module_not_found_{safe_name}"
         return type(exc).__name__
 
     @staticmethod

@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import asyncio
 import json
+import re
 import shutil
 import sys
 import threading
@@ -93,6 +94,7 @@ RU = {
     "A task is already running.": "Задача уже выполняется.",
     "Connected · Dry Run": "Подключено · пробный запуск",
     "all rules passed": "все правила пройдены", "No open submissions found.": "Открытых заявок нет.",
+    "remote_action_retry": "повтор действия после сбоя",
     "Connection unavailable": "Нет подключения",
     "Dry Run stopped. No GitHub writes were made.": "Пробный запуск остановлен. Изменений в GitHub не было.",
     "AIP task failed": "Ошибка задачи AIP", "GitHub connection": "Подключение к GitHub",
@@ -101,6 +103,7 @@ RU = {
     "Configure the GitHub App to run a Dry Run.": "Настройте GitHub App, чтобы запустить пробную проверку.",
     "Dry Run completed. No GitHub writes were made.": "Пробная проверка завершена. Изменений в GitHub не было.",
     "Moderation completed. Review the issue results and GitHub audit log.": "Модерация завершена. Проверьте результаты заявок и журнал GitHub.",
+    "Moderation finished with retryable items. Review the issue results before retrying.": "Модерация завершилась с заявками для повтора. Перед повторным запуском проверьте результаты.",
     "Moderation writes to the AIP GitHub repository. Accepted projects are published; rejected issues receive a reason and are closed; organization authorization requests remain open. Continue?": "Модерация изменит репозиторий AIP на GitHub. Принятые проекты будут опубликованы, отклонённые заявки получат причину и будут закрыты, заявки на подтверждение организации останутся открытыми. Продолжить?",
     "Confirm GitHub moderation": "Подтвердите модерацию GitHub",
     "Moderation stopped. Check the GitHub issue and catalog before retrying; some actions may already have completed.": "Модерация остановлена. Перед повтором проверьте заявку и каталог в GitHub: часть действий уже могла завершиться.",
@@ -176,6 +179,11 @@ RU = {
 
 def translate_text(value: str, language: str) -> str:
     """Translate known application text while leaving user data and identifiers intact."""
+    if language == "Русский":
+        value = re.sub(
+            r"module_not_found_([A-Za-z0-9._-]+)",
+            lambda match: "Не найден модуль Python: " + match.group(1), value,
+        ).replace("remote_action_retry", "повтор действия после сбоя")
     if language == "Русский":
         prefixes = {
             "Backup is missing required tables: ": "В резервной копии отсутствуют обязательные таблицы: ",
@@ -684,6 +692,10 @@ class MainWindow(QMainWindow):
             if isinstance(page, (AuthorsPanel, StoreTablePanel)):
                 page.refresh()
         self.footer_status.setText("Connected · GitHub moderation" if mode == "moderation" else "Connected · Dry Run")
+        if mode == "moderation" and isinstance(result, dict):
+            decisions = result.get("decisions", [])
+            if any(decision.status == "retry" for _, decision in decisions):
+                message = "Moderation finished with retryable items. Review the issue results before retrying."
         self.dashboard.status.setText(message)
         if mode == "connection":
             self.settings.message.setText(message)
@@ -699,8 +711,8 @@ class MainWindow(QMainWindow):
             self.dashboard.detail.setText(
                 "\n".join(f"{translate_text('Issue #', self.language)}{number}: "
                           f"{translate_text(decision.status, self.language)} — "
-                          f"{', '.join(decision.reason_codes) or translate_text('all rules passed', self.language)}"
-                          f"{'; ' + ', '.join(decision.details) if decision.details else ''}"
+                          f"{', '.join(translate_text(code, self.language) for code in decision.reason_codes) or translate_text('all rules passed', self.language)}"
+                          f"{'; ' + ', '.join(translate_text(detail, self.language) for detail in decision.details) if decision.details else ''}"
                           for number, decision in result) or "No open submissions found."
             )
         self.apply_translations()

@@ -11,7 +11,9 @@ a = Analysis(
         (str(ROOT / "data"), "data"),
         (str(ROOT / "site" / "build_site.py"), "site"),
     ],
-    hiddenimports=[],
+    # The static-site builder is loaded at runtime from bundled source, so
+    # PyInstaller cannot discover its ElementTree dependency by static analysis.
+    hiddenimports=["xml.etree.ElementTree"],
     hookspath=[],
     hooksconfig={},
     runtime_hooks=[],

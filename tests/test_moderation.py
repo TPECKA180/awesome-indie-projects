@@ -259,3 +259,9 @@ def test_process_queue_honors_emergency_stop_before_any_github_write(tmp_path):
 
     assert app.commit_count == 0
     assert app.events == []
+
+
+def test_module_not_found_retry_code_exposes_only_safe_module_name():
+    error = ModuleNotFoundError("missing module details")
+    error.name = "example.missing_module"
+    assert ModerationRunner._retry_code(error) == "module_not_found_example.missing_module"
