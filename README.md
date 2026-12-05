@@ -8,7 +8,7 @@ Awesome Indie Projects was created by TPECKA180.
 
 AIP is a free, international directory for independent software projects hosted on GitHub. It is designed to give new and experienced developers the same chance to be discovered.
 
-**Current status: pre-release; not yet certified as 1.0.0.** The GitHub App is installed only on this repository. A controlled end-to-end integration test has verified issue evaluation, ownership recheck, catalog commit, generated site deployment, bot response, labels, and issue closure. The temporary test catalog entry was then removed by a normal revert commit. The live queue and public catalog are currently empty. AIP Control Center keeps decisions local and deterministic; live moderation requires explicit confirmation. Its 60-second polling runs only while the desktop app is open; it is not a Windows service.
+**Current status: pre-release; not yet certified as 1.0.0.** The GitHub App is installed only on this repository. A controlled end-to-end integration test has verified issue evaluation, ownership recheck, catalog commit, generated site deployment, bot response, labels, and issue closure. The temporary test catalog entry was then removed by a normal revert commit. The live queue and public catalog are currently empty. AIP Control Center keeps decisions local and deterministic. Starting automatic moderation requires one explicit confirmation; while running, it processes new submissions every 60 seconds until paused or stopped. The app must remain open.
 
 | Resource | Link |
 |---|---|

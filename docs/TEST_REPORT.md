@@ -4,7 +4,7 @@ Verification performed on 2026-12-05 from the repository's pinned Windows Python
 
 ## Automated checks
 
-- `.venv\Scripts\python.exe -m pytest -q`: **72 passed**.
+- `.venv\Scripts\python.exe -m pytest -q`: **73 passed**.
 - `.venv\Scripts\python.exe -m compileall -q application engine site tests benchmarks`: passed.
 - `git diff --check`: passed.
 - Coverage includes deterministic rule boundaries, strict Issue Forms, 168-hour quotas, ownership/transfer checks, organization-pending behavior, duplicate catalog IDs, author history, backup/restore and schema migration, idempotent GitHub comments and labels, non-blind retries, fast-forward publication, recoverable remote action journals, edit/retry behavior, emergency stop, Russian UI text and confirmation cancellation, isolated site output, and packaged-dependency retry diagnostics.
@@ -12,11 +12,11 @@ Verification performed on 2026-12-05 from the repository's pinned Windows Python
 
 ## Packaged Windows app
 
-- Built one-file windowed executable from `packaging/AIP_Control_Center.spec` using PyInstaller 6.22.3 and launched the current candidate from `F:\\AIP\\BUILD\\AIP-1.0.0-RC\\AIP_Control_Center.exe`.
+- Built one-file windowed executable from `packaging/AIP_Control_Center.spec` using PyInstaller 6.22.3 and launched the current candidate from `F:\\AIP\\BUILD\\AIP-1.0.0-RC4\\AIP_Control_Center.exe`.
 - Verified the Russian dashboard, GitHub connection test, live moderation confirmation, successful moderation completion, backup, restore confirmation, and post-restore dashboard counts.
 - First packaged integration attempt failed safely before publication because the dynamically loaded site builder could not import `xml.etree.ElementTree`. Added the hidden import, rebuilt, confirmed the archive contains ElementTree and its runtime modules, and reran the controlled workflow successfully.
-- A separate Dry Run returned an empty open queue and made no GitHub writes. The current candidate displayed the Russian UI, verified its GitHub App connection, and completed a read-only Dry Run with an empty queue, zero projects/submissions, and a recorded sync time.
-- Current candidate SHA-256: `58E5B92FA3A7E7E8766D73919A1DA23460D03E7186B006C3B4C2E09D9E6AAC52` (57,492,321 bytes). This is a release candidate, not a certified 1.0.0 package.
+- A separate Dry Run returned an empty open queue and made no GitHub writes. RC4 launched and displayed the Russian dashboard, updated status explanation, and zero metrics. The new scheduled-moderation confirmation/cancel/start behavior is covered by the UI test. A new live connection check could not be completed through RC4's UI in this session; the previous candidate's packaged token check and Dry Run had succeeded.
+- Current RC4 EXE SHA-256: `E01C049F54AEC5BC6E5251EBCD0FAFBA623E875881CDF8ED1733B48B009A8D56` (57,492,543 bytes). Portable ZIP SHA-256: `4251A983BC5A155F188C4F51D65BBF8F55E9456C7B8F8AB79C00F509D25623EF` (57,120,578 bytes). Package contents were inspected. Both artifacts are release candidates, not a certified 1.0.0 release.
 - Cancelling the live-moderation confirmation started no moderation task.
 
 ## Controlled live GitHub/site integration

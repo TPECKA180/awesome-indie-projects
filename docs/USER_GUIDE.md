@@ -4,7 +4,7 @@
 
 ## Current operating boundary
 
-The Windows app connects to the AIP GitHub App and polls submission Issues. **Dry Run** is read-only. **Moderate** requires an explicit confirmation, then applies deterministic decisions: it publishes accepted projects and the generated public site in one fast-forward commit, comments and closes rejected Issues, and leaves organization authorization requests open. The app must remain open for automatic 60-second Dry Runs; it is not a Windows service. On 2026-12-05, a controlled live submission exercised the acceptance-to-publication path. The temporary listing was removed by a normal revert; the test Issue remains closed as an audit record. Current live catalog and queue counts are zero.
+The Windows app connects to the AIP GitHub App and reads submission Issues. **Dry Run** is read-only. **Moderate** requires an explicit confirmation, then applies deterministic decisions: it publishes accepted projects and the generated public site in one fast-forward commit, comments and closes rejected Issues, and leaves organization authorization requests open. **Start** enables automatic moderation after one confirmation and processes new submissions every 60 seconds until paused or stopped. The app must remain open. On 2026-12-05, a controlled live submission exercised the acceptance-to-publication path. The temporary listing was removed by a normal revert; the test Issue remains closed as an audit record. Current live catalog and queue counts are zero.
 
 ## First launch and connection
 
@@ -18,8 +18,8 @@ The Windows app connects to the AIP GitHub App and polls submission Issues. **Dr
 
 - **Dry Run** reads the labeled issue queue and evaluates its current submissions locally. It never writes to GitHub.
 - **Moderate** requires an explicit confirmation, then applies decisions to GitHub. Review every issue result and GitHub's audit history afterward.
-- **Start** enables repeated Dry Runs every 60 seconds while the app remains open.
-- **Pause** pauses automatic polling; **Stop** stops it. **Emergency Stop** cancels later moderation steps; a request already in flight may still finish.
+- **Start** asks once for confirmation, then enables automatic moderation every 60 seconds while the app remains open.
+- **Pause** prevents future scheduled runs; an in-progress request may finish. **Stop** disables the schedule and asks the current moderation queue to stop before its next action. **Emergency Stop** does the same immediately; a request already in flight may still finish.
 - Decisions and author history are stored in the local SQLite database. Live moderation also posts decision comments, workflow labels, issue closure, and accepted public catalog data to GitHub.
 
 ## Local data and backups

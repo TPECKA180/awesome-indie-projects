@@ -6,7 +6,8 @@
 
 - Russian is the default interface language; English remains available.
 - Read-only Dry Run inspects GitHub submissions and the published catalog.
-- Explicitly confirmed moderation applies local deterministic decisions to Issues.
+- **Process Now** applies a one-time moderation run after confirmation. **Start** enables automatic moderation every 60 seconds after one confirmation; Pause and Stop disable future scheduled runs.
+- Moderation decisions use the local deterministic engine and are journaled before GitHub actions.
 - Accepted projects and generated catalog, project, category, topic, developer, sitemap, and feed files are prepared in isolation and published in one fast-forward Git commit.
 - Rejected submissions receive rule-specific explanations and are closed. Organization projects remain open pending verifiable authorization.
 - A recoverable action journal reconciles uncertain responses and avoids duplicate comments, publications, and closures.
@@ -19,7 +20,7 @@
 ### Verification still required
 
 - Automated tests currently pass locally; see [TEST_REPORT.md](TEST_REPORT.md) for the exact run.
-- The rebuilt Windows release candidate and its live GitHub App connection check were verified. Its read-only Dry Run completed without GitHub writes; the exact candidate checksum is in [TEST_REPORT.md](TEST_REPORT.md).
+- RC4 was rebuilt and launched. The earlier packaged candidate's GitHub App connection check and read-only Dry Run passed. RC4's live connection check remains unverified; its EXE and portable ZIP checksums are listed in [TEST_REPORT.md](TEST_REPORT.md).
 - One controlled live acceptance Issue verified ownership recheck, the catalog publication commit, deployed project page, bot comment, `aip:accepted` label, and issue closure. A normal revert removed the temporary listing afterward; the closed test Issue remains as an audit record.
 - The packaged-app backup/restore drill verified SQLite integrity, restored 0/0 project/submission counts, preserved a 1/1 pre-restore safety copy, and retained GitHub connection settings.
 - Synthetic site generation was measured through 100,000 records: the largest run took 169.889 seconds, generated 364.74 MiB of output, and used 74.48 MiB Python-tracked peak memory. See [BENCHMARK_REPORT.md](BENCHMARK_REPORT.md).

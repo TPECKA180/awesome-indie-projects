@@ -10,19 +10,19 @@ Last checked: 2026-12-05. This is a progress report, not a 1.0.0 certification.
 - The app is Russian-first with an English switch. Dry Run is read-only. Live moderation requires explicit confirmation.
 - A controlled live acceptance run through the packaged app verified the issue queue, ownership recheck, catalog publication commit, deployed project page, GitHub App comment, label, and issue closure. The temporary catalog change was removed with a normal revert commit; the public catalog currently has zero projects. The test issue remains closed with a test title and audit trail.
 - The packaged app's SQLite backup and restore were exercised after that live run. The app preserved a safety copy, restored the pre-test database, and the restored database reported `integrity_check=ok`, zero projects, and zero submissions. The safety copy retained the pre-restore 1/1 counts and also passed integrity check.
-- Automated suite: 72 passing tests. SQLite read and static-site build benchmarks cover 1,000, 10,000, and 100,000 records. The current rebuilt candidate contains the dynamically imported ElementTree dependency required by the site builder; its live App connection check and read-only Dry Run succeeded.
+- Automated suite: 73 passing tests. SQLite read and static-site build benchmarks cover 1,000, 10,000, and 100,000 records. RC4 was rebuilt and launched with the dynamically imported ElementTree dependency and Russian dashboard. The previous candidate's App connection check and read-only Dry Run succeeded; RC4's live connection check remains unverified.
 - Live site checks observed the root returning HTTP 200 after cleanup and the temporary project route returning HTTP 404.
 
 ## Still incomplete or unverified
 
 - This is not a certified 1.0.0 release. Several navigation panels are informational; there is no complete configurable operating-mode/maintenance console, Windows tray/background service, or startup option. The publication-history screen reads the bounded local publication journal.
-- The app's recurring 60-second task performs Dry Run only. Remote writes are deliberately gated behind the separate confirmed **Moderate** action.
+- **Start** now enables automatic queue moderation every 60 seconds after one explicit confirmation. **Pause** stops later scheduled runs; **Stop** and Emergency Stop also request cancellation of later actions in the active queue. One-shot **Moderate** and scheduled moderation share the same journaled runner. The updated source still needs a fresh package build and packaged scheduler check.
 - Organization authority cannot be confirmed with the narrow App permissions, so organization submissions remain pending and are never automatically published.
 - At 100,000 projects, static-site generation takes 170 seconds, writes 365 MiB (including machine-readable shards), and uses 74.5 MiB Python-tracked peak. All shard rows and per-file size limits were verified. Large-catalog full GitHub publication should not be used without a capacity design and a GitHub-hosted large-site test.
 - The README points to the machine-readable catalog index and category shards. Each category shard is capped at 500 projects; the full canonical JSON remains for compatibility and moderation reads.
 - Additional operational tests are still needed: long-running polling/soak, disk-full and network-loss recovery, broad live rejection/pending cases, and fresh-install execution on a clean Windows profile without development Python.
 - The live success proves one acceptance workflow, not every error/retry interleaving. The test issue is intentionally retained as a transparent closed audit record.
-- The current candidate was rebuilt from the changed UI/site source and its SHA-256 is recorded in [TEST_REPORT.md](TEST_REPORT.md). A portable package, clean-profile install test, and complete checksum manifest remain open. No GitHub Release or tag should be created before all blockers are closed.
+- The RC4 one-file EXE and portable ZIP are in `F:\\AIP\\BUILD\\AIP-1.0.0-RC4`; their SHA-256 values are recorded in [TEST_REPORT.md](TEST_REPORT.md). The archive was inspected, but a clean-profile launch without Python, long-running polling soak, and live RC4 connection check remain open. No GitHub Release or tag should be created before all blockers are closed.
 
 ## GitHub App and project membership
 

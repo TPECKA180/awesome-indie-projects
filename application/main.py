@@ -43,7 +43,7 @@ RU = {
     "Algorithmic Brain": "Алгоритмическое ядро", "Security Center": "Безопасность",
     "API Statistics": "Статистика API", "Publication History": "История публикаций",
     "Audit Log": "Журнал аудита", "Settings": "Настройки", "Backup and Recovery": "Резервные копии",
-    "Start": "Запуск", "Pause": "Пауза", "Stop": "Стоп", "Process Now": "Проверить сейчас",
+    "Start": "Запуск", "Pause": "Пауза", "Stop": "Стоп", "Process Now": "Обработать сейчас",
     "Dry Run": "Пробный запуск", "Synchronize": "Синхронизация", "Moderate": "Модерировать",
     "Backup": "Резервная копия",
     "Emergency Stop": "Аварийная остановка",
@@ -62,7 +62,7 @@ RU = {
     "Private key imported into Windows Credential Manager. Remove the downloaded key file from Downloads.":
         "Приватный ключ импортирован в Диспетчер учётных данных Windows. Удалите загруженный файл ключа из папки «Загрузки».",
     "Key import failed": "Не удалось импортировать ключ",
-    "Dry Run is the safe inspection mode. Use Moderate to apply decisions in GitHub.": "Пробный запуск только проверяет заявки. Нажмите «Модерировать», чтобы применить решения в GitHub.",
+    "Dry Run is read-only. Moderate applies one confirmed run; Start enables scheduled moderation.": "Пробный запуск работает без изменений. «Модерировать» запускает одну подтверждённую обработку, а «Запуск» включает автоматическую модерацию по расписанию.",
     "Projects": "Проекты", "Submissions": "Заявки", "Accepted": "Принятые", "Rejected": "Отклонённые",
     "Duplicates": "Дубликаты", "Errors": "Ошибки", "Queue": "В очереди",
     "Last sync": "Последняя синхронизация",
@@ -124,10 +124,11 @@ RU = {
     "Moderation cancelled.": "Модерация отменена.",
     "Connected · GitHub moderation": "Подключено · модерация GitHub",
     "Polling stopped. Further moderation steps are cancelled; an in-flight GitHub request may still finish.": "Проверка остановлена. Следующие действия отменены, но уже отправленный запрос GitHub ещё может завершиться.",
-    "Automatic Dry Run · 60 seconds": "Автопроверка без изменений · 60 секунд",
-    "Paused · Dry Run": "Приостановлено · пробный режим", "Stopped · Dry Run": "Остановлено · пробный режим",
+    "Automatic moderation · 60 seconds": "Автомодерация · 60 секунд",
+    "Paused · automatic moderation": "Приостановлено · автомодерация",
+    "Stopped · automatic moderation": "Остановлено · автомодерация",
+    "Starting automatic moderation will apply deterministic decisions to new issues, publish accepted projects, and close rejected issues every 60 seconds while this app is running. Continue?": "Запуск автомодерации будет каждые 60 секунд применять детерминированные решения к новым заявкам, публиковать принятые проекты и закрывать отклонённые, пока приложение работает. Продолжить?",
     "Emergency stop · stopping": "Аварийная остановка · остановка",
-    "Automatic polling is stopped. This build performs no remote writes.": "Автоматический пробный запуск остановлен; удалённые изменения не выполнялись.",
     "Emergency stop": "Аварийная остановка", "Backup complete": "Резервная копия создана",
     "Database backup saved to:\n": "Резервная копия базы сохранена:\n",
     "Backup failed": "Не удалось создать резервную копию",
@@ -352,7 +353,7 @@ class DashboardPanel(QWidget):
         self.title = QLabel("AIP Control Center")
         self.title.setObjectName("pageTitle")
         layout.addWidget(self.title)
-        self.status = QLabel("Dry Run is the safe inspection mode. Use Moderate to apply decisions in GitHub.")
+        self.status = QLabel("Dry Run is read-only. Moderate applies one confirmed run; Start enables scheduled moderation.")
         self.status.setObjectName("status")
         layout.addWidget(self.status)
         self.cards = QVBoxLayout()
@@ -522,10 +523,11 @@ class MainWindow(QMainWindow):
         self.thread_pool = QThreadPool.globalInstance()
         self.timer = QTimer(self)
         self.timer.setInterval(60_000)
-        self.timer.timeout.connect(self.run_dry_run)
+        self.timer.timeout.connect(self.run_scheduled_moderation)
         self.language = "English"
         self.current_task = None
         self.moderation_stop = None
+        self.scheduled_mode_state: str | None = None
         self.api_stats: dict[str, object] = {}
 
         shell = QWidget()
@@ -640,7 +642,7 @@ class MainWindow(QMainWindow):
         action_row = QHBoxLayout()
         for label, callback in (
             ("Start", self.start), ("Pause", self.pause), ("Stop", self.stop),
-            ("Process Now", self.run_dry_run), ("Dry Run", self.run_dry_run),
+            ("Process Now", self.moderate_now), ("Dry Run", self.run_dry_run),
             ("Synchronize", self.run_dry_run), ("Moderate", self.moderate_now), ("Backup", self.backup),
             ("Restore", self.restore_backup),
             ("Emergency Stop", self.emergency_stop),
@@ -727,7 +729,15 @@ class MainWindow(QMainWindow):
         for page in self.pages.values():
             if isinstance(page, (AuthorsPanel, StoreTablePanel)):
                 page.refresh()
-        self.footer_status.setText("Connected · GitHub moderation" if mode == "moderation" else "Connected · Dry Run")
+        if mode == "moderation" and self.scheduled_mode_state == "running" and self.timer.isActive():
+            footer = "Automatic moderation · 60 seconds"
+        elif mode == "moderation" and self.scheduled_mode_state == "paused":
+            footer = "Paused · automatic moderation"
+        elif mode == "moderation" and self.scheduled_mode_state == "stopped":
+            footer = "Stopped · automatic moderation"
+        else:
+            footer = "Connected · GitHub moderation" if mode == "moderation" else "Connected · Dry Run"
+        self.footer_status.setText(footer)
         if mode == "moderation" and isinstance(result, dict):
             decisions = result.get("decisions", [])
             if any(decision.status == "retry" for _, decision in decisions):
@@ -826,6 +836,11 @@ class MainWindow(QMainWindow):
 
     @Slot()
     def moderate_now(self):
+        if self.current_task is not None:
+            QMessageBox.information(
+                self, "AIP", translate_text("A task is already running.", self.language),
+            )
+            return
         cfg = self._config()
         if cfg is None:
             self.dashboard.status.setText("Configure the GitHub App to run a Dry Run.")
@@ -842,6 +857,10 @@ class MainWindow(QMainWindow):
             self.dashboard.status.setText("Moderation cancelled.")
             self.apply_translations()
             return
+
+        self._run_moderation(cfg)
+
+    def _run_moderation(self, cfg: AppConfig):
 
         stop_event = threading.Event()
         self.moderation_stop = stop_event
@@ -866,31 +885,63 @@ class MainWindow(QMainWindow):
         self._launch(task, "Moderation completed. Review the issue results and GitHub audit log.", mode="moderation")
 
     @Slot()
+    def run_scheduled_moderation(self):
+        if self.current_task is not None:
+            return
+        cfg = self._config()
+        if cfg is None:
+            self.timer.stop()
+            self.footer_status.setText("Offline · Dry Run")
+            self.select_page("Settings")
+            self.apply_translations()
+            return
+        self._run_moderation(cfg)
+
+    @Slot()
     def start(self):
         cfg = self._config()
         if cfg is None:
             self.select_page("Settings")
             return
+        choice = QMessageBox.warning(
+            self, translate_text("Confirm GitHub moderation", self.language),
+            translate_text("Starting automatic moderation will apply deterministic decisions to new issues, publish accepted projects, and close rejected issues every 60 seconds while this app is running. Continue?", self.language),
+            QMessageBox.StandardButton.Yes | QMessageBox.StandardButton.Cancel,
+            QMessageBox.StandardButton.Cancel,
+        )
+        if choice != QMessageBox.StandardButton.Yes:
+            self.dashboard.status.setText("Moderation cancelled.")
+            self.apply_translations()
+            return
         self.timer.start()
-        self.footer_status.setText("Automatic Dry Run · 60 seconds")
+        self.scheduled_mode_state = "running"
+        self.footer_status.setText("Automatic moderation · 60 seconds")
         self.apply_translations()
-        self.run_dry_run()
+        self.run_scheduled_moderation()
 
     @Slot()
     def pause(self):
         self.timer.stop()
-        self.footer_status.setText("Paused · Dry Run")
+        if self.scheduled_mode_state is not None:
+            self.scheduled_mode_state = "paused"
+        self.footer_status.setText("Paused · automatic moderation")
         self.apply_translations()
 
     @Slot()
     def stop(self):
         self.timer.stop()
-        self.footer_status.setText("Stopped · Dry Run")
+        if self.scheduled_mode_state is not None:
+            self.scheduled_mode_state = "stopped"
+        if self.moderation_stop is not None:
+            self.moderation_stop.set()
+        self.footer_status.setText("Stopped · automatic moderation")
         self.apply_translations()
 
     @Slot()
     def emergency_stop(self):
         self.timer.stop()
+        if self.scheduled_mode_state is not None:
+            self.scheduled_mode_state = "stopped"
         if self.moderation_stop is not None:
             self.moderation_stop.set()
         self.footer_status.setText("Emergency stop · stopping")

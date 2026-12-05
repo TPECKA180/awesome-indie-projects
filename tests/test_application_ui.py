@@ -103,3 +103,41 @@ def test_live_moderation_requires_confirmation_and_cancel_does_not_start(tmp_pat
     finally:
         window.close()
         app.processEvents()
+
+
+def test_automatic_moderation_start_requires_confirmation_and_runs_scheduled_mode(tmp_path, monkeypatch):
+    app = QApplication.instance() or QApplication([])
+    monkeypatch.setattr(app_main, "database_path", lambda: tmp_path / "catalog.sqlite3")
+    monkeypatch.setattr(app_main, "load_config", lambda: {"app_id": "34", "installation_id": "12"})
+    prompts = []
+    result = {"answer": app_main.QMessageBox.StandardButton.Cancel}
+    monkeypatch.setattr(
+        app_main.QMessageBox, "warning",
+        lambda *args: prompts.append(args) or result["answer"],
+    )
+    window = app_main.MainWindow()
+    scheduled = []
+    monkeypatch.setattr(window, "_run_moderation", lambda cfg: scheduled.append(cfg))
+    try:
+        window.start()
+        assert not window.timer.isActive()
+        assert scheduled == []
+        assert "каждые 60 секунд" in prompts[0][2]
+
+        result["answer"] = app_main.QMessageBox.StandardButton.Yes
+        window.start()
+        assert window.timer.isActive()
+        assert len(scheduled) == 1
+        assert window.footer_status.text() == "Автомодерация · 60 секунд"
+        window._task_finished(
+            {"decisions": []}, "Moderation completed. Review the issue results and GitHub audit log.",
+            mode="moderation",
+        )
+        assert window.footer_status.text() == "Автомодерация · 60 секунд"
+        window.pause()
+        assert not window.timer.isActive()
+        assert window.footer_status.text() == "Приостановлено · автомодерация"
+    finally:
+        window.timer.stop()
+        window.close()
+        app.processEvents()
