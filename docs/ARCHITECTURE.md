@@ -16,4 +16,6 @@ SQLite stores authors by stable user ID, current profile, first and last submiss
 
 ## Current state
 
-The local rule engine, initial SQLite store, GitHub App token client, anonymous public metadata client, issue dry-run processor, PySide6 dashboard, and static website generator exist. Live remote writes and catalog publication are not enabled. The GitHub App has not yet been registered or installed.
+The local rule engine, SQLite store, GitHub App token client, public metadata client, read-only issue polling and Dry Run processor, PySide6 dashboard, and static website generator exist. As of 2026-12-05, the GitHub App is registered and installed only on `TPECKA180/awesome-indie-projects`; a live token request and issue-queue read succeeded. There were no open submission Issues at verification time. Remote moderation writes and catalog publication are not implemented/enabled. The desktop app can poll every 60 seconds while it is running; closing the app stops polling.
+
+The GitHub App is an installed integration, not a human GitHub user or repository collaborator. It will not appear as a project member or contributor merely because it was installed. Its installation and selected-repository access are visible in GitHub App settings. This build performs no remote writes.

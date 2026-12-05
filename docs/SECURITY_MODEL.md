@@ -1,3 +1,5 @@
 # Security model
 
-The current core engine has no credentials or network access. The future GitHub App client must use narrowly scoped installation access and Windows protected credential storage. Logs must redact tokens and private key material. Write operations must stop when authorization or permission checks fail.
+The pure rule engine has no credentials or network access. The desktop transport uses a GitHub App installation restricted to the AIP repository and reads its private key from Windows Credential Manager. App ID and Installation ID are non-secret local settings; tokens are kept in memory and key material is not written to logs or the repository. Public metadata for applicant repositories is fetched separately without assuming installation access.
+
+The App currently has Issues and Contents write permissions because the intended release will need them, but the checked-in client exposes no remote mutation workflow. The live build is read-only and Dry Run only; authorization failures stop processing. Before enabling writes, add explicit safeguards and permission/error handling for every mutation, idempotency keys, pre-publication ownership rechecks, backup/restore, and a controlled integration test. The installation is not a collaborator/member identity and should not be granted access to other repositories to change how GitHub displays it.

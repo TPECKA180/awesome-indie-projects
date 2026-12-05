@@ -1,6 +1,6 @@
 # GitHub App setup
 
-The local client is ready to use an installation token once an App has been registered. An owner action is still required: GitHub requires a human to create the App and its private key in the account settings. Do not send the private key in chat or commit it to Git.
+The App registration and installation steps below are complete. The owner created the App and key in GitHub settings. The private key is stored locally in Windows Credential Manager; do not send it in chat or commit it to Git.
 
 ## Register the app
 
@@ -24,11 +24,13 @@ The local client is ready to use an installation token once an App has been regi
 4. Complete installation. Do not grant the App access to any other repository.
 5. Record the numeric **App ID** from the App settings. The installation ID can be read from the installation page URL or fetched from GET /repos/TPECKA180/awesome-indie-projects/installation.
 
-The application requests an installation token restricted to awesome-indie-projects, checks the returned permissions, and disables writes if authorization fails. GitHub App installation tokens expire after one hour; the client refreshes them before expiry. Public project metadata is fetched separately without assuming this installation can read other repositories.
+Verified on 2026-12-05: App ID and Installation ID are configured locally; the installation is restricted to this repository; a live installation-token request succeeded with `issues: write`, `contents: write`, and `metadata: read`. The local client checks token scope and permissions and refreshes tokens before expiry. Public project metadata is fetched separately without assuming this installation can read other repositories. A live issue-queue read returned zero open submissions. Although the installation has write permissions, this application build contains no GitHub write workflow and does not post comments, close Issues, or publish catalog files.
+
+The GitHub App installation is not a collaborator or a human project member, so it will not appear in the repository's ordinary **People/Collaborators** or **Contributors** lists just because it is installed. Check the App under the account's **Settings → Applications → Installed GitHub Apps** or the repository's integrations settings. GitHub attributes actions to an App bot identity only when the App performs supported actions. Do not add a separate user or widen repository access to try to make the installation look like a person.
 
 ## Import the private key
 
-Open **AIP Control Center → Settings → GitHub Connection**, enter the App ID and Installation ID, and select the downloaded PEM private key. The app reads the file into Windows Credential Manager through the Windows keyring backend; it does not copy the key into the repository, configuration JSON, logs, or backups. After import is verified, remove the downloaded file from the Downloads folder.
+The App ID and Installation ID are already saved in **AIP Control Center → Settings → GitHub Connection**. The private key was imported into Windows Credential Manager and read back successfully; its file was moved to the Recycle Bin after import. The app does not copy the key into the repository, configuration JSON, logs, or backups.
 
 Do not send the key to the maintainer or paste it into a terminal command. The import action validates the PEM key and refuses to store it unless the Windows Credential Manager backend is available.
 

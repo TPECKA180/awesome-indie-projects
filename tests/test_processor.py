@@ -39,15 +39,17 @@ class FakeAppClient:
 
 
 class FakePublicClient:
-    def __init__(self, facts=None, *, user_id=7, error=None):
+    def __init__(self, facts=None, *, user_id=7, current_login=None, error=None):
         self.facts = facts
         self.user_id = user_id
+        self.current_login = current_login
         self.error = error
 
     async def user_snapshot(self, login):
         if self.error:
             raise self.error
-        return {"user_id": self.user_id, "login": login, "profile_url": f"https://github.com/{login}"}
+        current_login = self.current_login or login
+        return {"user_id": self.user_id, "login": current_login, "profile_url": f"https://github.com/{current_login}"}
 
     async def repository_facts(self, url):
         if self.error:
@@ -126,6 +128,20 @@ def test_user_id_mismatch_does_not_trust_login_name(tmp_path):
     assert result.status == "retry"
     assert result.reason_codes == ("E015",)
     assert store.list_projects() == []
+
+
+def test_author_rename_keeps_stable_identity_and_registry_history(tmp_path):
+    store = CatalogStore(tmp_path / "db.sqlite3")
+    processor = SubmissionProcessor(
+        store, FakeAppClient(), FakePublicClient(facts(owner_id=7), current_login="alice-new")
+    )
+    result = asyncio.run(processor.evaluate_issue(issue(login="alice-old"), now=NOW))
+    assert result.status == "accepted"
+    author = store.list_authors()[0]
+    assert author["user_id"] == 7 and author["login"] == "alice-new"
+    with store.connect() as db:
+        names = db.execute("SELECT login FROM author_usernames WHERE user_id=? ORDER BY login", (7,)).fetchall()
+    assert [row["login"] for row in names] == ["alice-new", "alice-old"]
 
 
 def test_temporary_identity_api_failure_is_retryable(tmp_path):

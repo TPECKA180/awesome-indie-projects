@@ -82,6 +82,16 @@ def test_at_168_hour_boundary_quota_is_available():
     prior = PriorSubmission(7, BASE-timedelta(hours=168), 99, 50)
     assert "user_submission_cooldown_168h" not in decision(prior_submissions=(prior,)).reason_codes
 
+def test_rejected_prior_issue_still_counts_toward_quota():
+    prior = PriorSubmission(7, BASE-timedelta(hours=167), 99, 50, active=False)
+    assert "user_submission_cooldown_168h" in decision(prior_submissions=(prior,)).reason_codes
+
+def test_quota_applies_across_different_projects_but_not_to_other_users():
+    prior = PriorSubmission(7, BASE-timedelta(hours=24), 9876, 50)
+    assert "user_submission_cooldown_168h" in decision(prior_submissions=(prior,)).reason_codes
+    other_user = PriorSubmission(8, BASE-timedelta(hours=24), 9876, 50)
+    assert "user_submission_cooldown_168h" not in decision(prior_submissions=(other_user,)).reason_codes
+
 def test_missing_repository_facts_retry_instead_of_accepting():
     assert decision(repository=None).status == "retry"
 

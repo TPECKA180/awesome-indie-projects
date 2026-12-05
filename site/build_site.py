@@ -229,7 +229,7 @@ def main() -> None:
 <p class="lead">A free, global catalog for independent software creators. Discover projects across tools, games, science, productivity, and more.</p>
 <div class="actions"><a class="button primary" href="https://github.com/TPECKA180/awesome-indie-projects/issues/new/choose">Submit a project</a><a class="button" href="catalog.html">Browse the catalog</a></div>
 <section class="stats"><div><strong>{count}</strong><span>projects listed</span></div><div><strong>0</strong><span>minimum stars</span></div><div><strong>Free</strong><span>submissions</span></div></section>
-<section><h2>Transparent by design</h2><p>Submissions are intended to be checked using published, deterministic rules on the maintainer’s local computer. Popularity does not influence admission. The automated review system is still under development; submitted issues are not yet automatically processed.</p><p><a href="rules.html">Read the submission rules →</a></p></section>
+<section><h2>Transparent by design</h2><p>Submissions are checked using published, deterministic rules on the maintainer’s local computer. Popularity does not influence admission. The desktop app can poll the issue queue and evaluate submissions in Dry Run. It does not yet post moderation replies, close issues, or publish catalog entries.</p><p><a href="rules.html">Read the submission rules →</a></p></section>
 <section><h2>Explore by category</h2><ul class="categories">{category_list}</ul></section>
 <section><h2>For developers</h2><p>When the catalog is live, each listing will have a permanent page and an optional badge. A backlink, star, or subscription will never be required.</p><p>Created by <a href="https://tpecka180.github.io/TPECKA180/">TPECKA180</a>.</p></section></main>
 <footer><span>Awesome Indie Projects · {generated[:4]}</span><a href="https://github.com/TPECKA180/awesome-indie-projects">Source and updates</a><a href="feed.xml">RSS</a><a href="projects.json">JSON</a></footer></body></html>"""
@@ -254,7 +254,7 @@ def main() -> None:
 <link rel="canonical" href="{BASE}rules.html"><link rel="stylesheet" href="style.css"></head>
 <body><header><nav><a class="brand" href="./">AIP</a><a href="catalog.html">Catalog</a><a href="rules.html">Rules</a></nav></header>
 <main><p class="eyebrow">FAIR AND PREDICTABLE</p><h1>Submission rules</h1>
-<p>Submissions are not yet being processed automatically. These are the intended version 1.0 rules.</p>
+<p>The desktop app can read and evaluate submissions locally in Dry Run. It does not yet post decisions or catalog entries to GitHub. These are the version 1.0 admission rules.</p>
 <ol><li>Submit one existing, public, non-empty GitHub repository.</li><li>The repository must be strictly more than 14 days old at review time.</li>
 <li>Use one English description between 20 and 200 characters.</li><li>Choose one supported category and 1–5 approved topics.</li>
 <li>Accept the submission rules.</li><li>One new submission per GitHub user ID in any rolling 168-hour period.</li>

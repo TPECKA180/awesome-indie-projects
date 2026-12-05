@@ -1,0 +1,34 @@
+# Implementation status against the AIP prompts
+
+Last checked: 2026-12-05. This is a progress report, not a 1.0.0 readiness claim.
+
+## Confirmed working
+
+- Public repository `TPECKA180/awesome-indie-projects`; Issues and Discussions enabled, Wiki disabled, Pages enabled, `main` default branch, GitHub Actions absent from the repository workflow directory.
+- GitHub App `AIP Algorithmic Brain` installed with selected-repository access limited to this repository. App/Installation IDs are saved locally; the private key is in Windows Credential Manager.
+- Live App token request succeeded with `issues: write`, `contents: write`, and `metadata: read`. A read-only queue check succeeded and found zero labeled open submission Issues. No GitHub writes were made.
+- Issue Forms, deterministic local rules, rolling 168-hour quota, personal-repository owner-ID checks, organization-pending behavior, duplicate checks, SQLite author/ownership history, and public Developers page generation are present.
+- AIP Control Center launches from the internal Windows EXE, has 15 navigation screens, runs local Dry Runs, can poll every 60 seconds while open, and creates a SQLite backup.
+- The static site is online and the homepage returned HTTP 200. The public catalog currently has zero projects and zero developer records.
+- The current automated suite has 37 passing tests, including rejected-issue quota persistence, per-user limits across different repositories, and author rename history. The internal EXE hash is recorded in `F:\AIP\BUILD\AIP_Control_Center.sha256`.
+
+## Still incomplete
+
+- No live moderation comments, labels, issue closure, catalog commits, or publication are implemented. The App has write permissions, but this build exposes no remote write path.
+- No real submission Issue was available for an end-to-end test. The complete issue-to-decision-to-publication flow has not been verified.
+- Organization authority is fail-closed and remains pending; no affirmative verification mechanism exists.
+- AIP Guardian controls are partial. Rate limits and input checks exist, but abuse controls, operational monitoring, recovery drills, and mutation safeguards are not complete.
+- Static-site SEO and generated pages exist, but there is no populated public directory, no live publication pipeline, and no search-index submission evidence.
+- Backup creation exists; restore validation and complete recovery are unfinished.
+- The desktop polling loop runs only while the UI is open; no Windows startup/service or unattended operation is configured.
+- The supplement's personal ownership, author rename, 167/168-hour boundary, organization-pending, and no-popularity checks are partly covered; organization representative verification, broad transfer/edit race cases, several-project sequences, and full load tests remain outstanding.
+- No performance benchmarks, signed/public release, portable package, release certification, or promotion campaign have been completed.
+- Several interface panels are informational placeholders rather than fully interactive features. User-facing setup and status documentation now distinguishes the tested Dry Run from the missing write/publish workflow.
+
+## GitHub App and project membership
+
+GitHub App installation is integration access, not membership as a human account. Installing it on this repository does not add a person to **People/Collaborators** or create a contributor entry. Those are different GitHub concepts. Verify the app under Installed GitHub Apps/integrations settings. An App bot identity is attributed to actions the app performs; the current build has not posted or committed anything. Do not grant it access to more repositories or invent a maintainer account just to change that display.
+
+## Readiness
+
+**Not ready for public automated moderation or a 1.0.0 release.** Keep the app in Dry Run until mutation handling, a controlled test issue with a cleanup plan, complete regression coverage, restore verification, and release review are done.

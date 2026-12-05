@@ -8,12 +8,12 @@ Awesome Indie Projects was created by TPECKA180.
 
 AIP is a free, international directory for independent software projects hosted on GitHub. It is designed to give new and experienced developers the same chance to be discovered.
 
-**Current status: early development.** The public catalog and preview submission form are online. The local review workflow is still being built, so submitted issues are not yet automatically processed.
+**Current status: pre-release.** The GitHub App is installed only on this repository and its connection has been verified. AIP Control Center can poll Issues and evaluate submissions locally in Dry Run. It does not yet post moderation replies, close Issues, or publish catalog changes to GitHub. Its 60-second polling runs only while the desktop app is open; it is not a Windows service.
 
 | Resource | Link |
 |---|---|
 | Public catalog | [awesome-indie-projects site](https://tpecka180.github.io/awesome-indie-projects/) |
-| Preview submission form | [Submit a project](https://github.com/TPECKA180/awesome-indie-projects/issues/new?template=submit-project.yml) |
+| Submission form | [Submit a project](https://github.com/TPECKA180/awesome-indie-projects/issues/new?template=submit-project.yml) |
 | Moderation rules | [MODERATION.md](MODERATION.md) |
 | Application source | [AIP Control Center and engine](application/) |
 | Developer | [TPECKA180 official website](https://tpecka180.github.io/TPECKA180/) |
@@ -30,7 +30,7 @@ The moderation engine is a local, deterministic Python component. The same rule 
 
 The initial rule set validates the Issue Form, repository visibility and contents, strict age greater than 14 days, the rolling 168-hour user limit, stable repository and owner IDs, category and topic values, and duplicate submissions. A personal repository must be submitted by the account whose immutable GitHub user ID owns it. Organization repositories remain pending until representative authority can be verified. No decision uses project stars, author followers, or stars given to AIP.
 
-The local Author Registry tracks stable user IDs, renamed usernames, submission counts, next eligible times, and private violation history. The public Developers directory shows only profile details and published projects.
+The local Author Registry tracks stable user IDs, renamed usernames, submission counts, next eligible times, and private violation history. The public Developers directory shows only profile details and published projects. Current behavior and unfinished requirements are tracked in [docs/IMPLEMENTATION_STATUS.md](docs/IMPLEMENTATION_STATUS.md).
 
 ## Optional project badge
 
@@ -46,7 +46,7 @@ The versioned taxonomy is maintained in [data/taxonomy](data/taxonomy/). Each su
 
 ## Contributing
 
-See [CONTRIBUTING.md](CONTRIBUTING.md). The submission form is a preview until the GitHub App integration and controlled end-to-end test are complete.
+See [CONTRIBUTING.md](CONTRIBUTING.md). The form accepts Issues, but until the controlled end-to-end test and publication workflow are complete, AIP only reads and evaluates submissions locally; it does not send moderation replies or publish catalog entries.
 
 ## Project relationship and licenses
 

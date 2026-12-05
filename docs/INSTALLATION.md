@@ -8,8 +8,8 @@
 - The local database is stored at F:\AIP\DATA\aip-catalog.sqlite3.
 - App ID and Installation ID are stored under the Windows local application data directory. The private key belongs in Windows Credential Manager, imported from Settings in AIP Control Center.
 
-The current internal build artifact is F:\AIP\BUILD\AIP_Control_Center.exe, built from `run_aip.py` with PyInstaller on 2026-12-04. Its SHA-256 digest is recorded in F:\AIP\BUILD\AIP_Control_Center.sha256. It is not a public release; standalone launch validation is still pending.
+The internal build artifact is F:\AIP\BUILD\AIP_Control_Center.exe. It was launched and its GitHub connection was verified on 2026-12-05. Its SHA-256 digest is recorded in F:\AIP\BUILD\AIP_Control_Center.sha256. This remains an internal build, not a public release.
 
 ## GitHub setup
 
-Follow GITHUB_APP_SETUP.md to register an App with access to only TPECKA180/awesome-indie-projects. Until it is registered and installed, the app cannot connect. The default processing path is Dry Run and never writes to GitHub.
+The AIP Algorithmic Brain GitHub App is registered, privately installed with access to only `TPECKA180/awesome-indie-projects`, and connected in the local app. The App ID and Installation ID are stored in the user's local application data; the PEM key is stored in Windows Credential Manager. See [GITHUB_APP_SETUP.md](GITHUB_APP_SETUP.md) for the verified scope and key-handling notes. The processing path is Dry Run and never writes to GitHub.
