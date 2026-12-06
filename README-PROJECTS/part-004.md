@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [Recaf](https://github.com/Col-E/Recaf) — Developer Tools — The modern Java bytecode editor
 - [record-builder](https://github.com/Randgalt/record-builder) — Other Software — Public GitHub software project in Other Software.
 - [RefactorFirst](https://github.com/refactorfirst/RefactorFirst) — Libraries and Frameworks — Identifies and prioritizes Class and Package Cycles and Anti-pattens in Java & Kotlin codebases you should refactor first.
 - [regulus](https://github.com/neul-labs/regulus) — Other Software — The EU & UK compliance plane for Google ADK.
@@ -15,6 +16,7 @@ Generated from `data/catalog/projects.json`.
 - [routex](https://github.com/Ad3bay0c/routex) — Artificial Intelligence — Lightweight AI agent runtime for Go. Define multi-agent crews in YAML, run them with goroutines and channels, and let the runtime handle scheduling, parallelism, retries, and observability — without leaving the Go ecosystem.
 - [RsaCtfTool](https://github.com/RsaCtfTool/RsaCtfTool) — Security and Privacy — RSA attack tool (mainly for ctf) - retrieve private key from weak public key and/or uncipher data
 - [rsatool](https://github.com/ius/rsatool) — Other Software — rsatool can be used to calculate RSA and RSA-CRT parameters
+- [run-book-template](https://github.com/SkeltonThatcher/run-book-template) — Other Software — Public GitHub software project in Other Software.
 - [scorebot](https://github.com/legitbs/scorebot) — Other Software — Public GitHub software project in Other Software.
 - [SecGen](https://github.com/cliffe/SecGen) — Security and Privacy — Create randomly insecure VMs
 - [semantic-search](https://github.com/DavidBelicza/semantic-search) — Data and Databases — 👀 Semantic search over PDF, Markdown, and source code; chunks and indexes files into AI embeddings in a vector database for meaning-based search.

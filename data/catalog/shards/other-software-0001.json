@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T13:13:36Z",
+  "generated_at": "2026-12-06T13:57:36Z",
   "category": "Other Software",
   "offset": 0,
-  "count": 118,
+  "count": 120,
   "projects": [
     {
       "repository_id": 40328394,
@@ -3237,6 +3237,55 @@
       }
     },
     {
+      "repository_id": 166535378,
+      "name": "kubernetes-failure-stories",
+      "url": "https://github.com/hjacobs/kubernetes-failure-stories",
+      "description": "Public GitHub software project in Other Software.",
+      "github_description": "",
+      "category": "Other Software",
+      "topics": [
+        "failures",
+        "incidents",
+        "kubernetes",
+        "post-mortem",
+        "postmortem"
+      ],
+      "github_topics": [
+        "failures",
+        "incidents",
+        "kubernetes",
+        "post-mortem",
+        "postmortem"
+      ],
+      "aip_tags": [
+        "failures",
+        "incidents",
+        "kubernetes",
+        "post-mortem",
+        "postmortem"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T13:22:39Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T13:22:39Z",
+        "source_commit_sha": "e91ef69aa52129662164e54cc22272bc90e9b636",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "dastergon/awesome-sre",
+        "source_url": "https://github.com/dastergon/awesome-sre"
+      }
+    },
+    {
       "repository_id": 66726332,
       "name": "lazykali",
       "url": "https://github.com/jlevitsk/lazykali",
@@ -4754,6 +4803,43 @@
         "source_license": "CC0-1.0",
         "discovered_at": "2026-12-05T15:37:49Z",
         "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 62965545,
+      "name": "run-book-template",
+      "url": "https://github.com/SkeltonThatcher/run-book-template",
+      "description": "Public GitHub software project in Other Software.",
+      "github_description": "",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "github_topics": [
+        "open-source"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T13:22:39Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T13:22:39Z",
+        "source_commit_sha": "e91ef69aa52129662164e54cc22272bc90e9b636",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "dastergon/awesome-sre",
+        "source_url": "https://github.com/dastergon/awesome-sre"
       }
     },
     {

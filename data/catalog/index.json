@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T13:13:36Z",
-  "count": 362,
+  "generated_at": "2026-12-06T13:57:36Z",
+  "count": 364,
   "shard_size": 500,
   "categories": [
     {
@@ -152,11 +152,11 @@
     {
       "category": "Other Software",
       "slug": "other-software",
-      "count": 118,
+      "count": 120,
       "shards": [
         {
           "path": "data/catalog/shards/other-software-0001.json",
-          "count": 118
+          "count": 120
         }
       ]
     },
