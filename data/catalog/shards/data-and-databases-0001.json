@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T18:40:31Z",
+  "generated_at": "2026-12-06T18:42:14Z",
   "category": "Data and Databases",
   "offset": 0,
-  "count": 52,
+  "count": 56,
   "projects": [
     {
       "repository_id": 1275391149,
@@ -1242,6 +1242,89 @@
       }
     },
     {
+      "repository_id": 108050,
+      "name": "mongo-java-driver",
+      "url": "https://github.com/mongodb/mongo-java-driver",
+      "description": "Public GitHub software project in Data and Databases.",
+      "github_description": "",
+      "category": "Data and Databases",
+      "topics": [
+        "database"
+      ],
+      "github_topics": [
+        "database"
+      ],
+      "aip_tags": [
+        "database"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T08:17:25Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.0",
+        "discovered_at": "2026-12-06T08:17:25Z",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_file": "README.md",
+        "source_license": "CC-BY-SA-4.0",
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java"
+      }
+    },
+    {
+      "repository_id": 79901405,
+      "name": "objectbox-java",
+      "url": "https://github.com/objectbox/objectbox-java",
+      "description": "Public GitHub software project in Data and Databases.",
+      "github_description": "",
+      "category": "Data and Databases",
+      "topics": [
+        "android",
+        "database",
+        "ios",
+        "mobile"
+      ],
+      "github_topics": [
+        "android",
+        "database",
+        "ios",
+        "mobile"
+      ],
+      "aip_tags": [
+        "android",
+        "database",
+        "ios",
+        "mobile"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T08:17:25Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.0",
+        "discovered_at": "2026-12-06T08:17:25Z",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_file": "README.md",
+        "source_license": "CC-BY-SA-4.0",
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java"
+      }
+    },
+    {
       "repository_id": 124584593,
       "name": "opencrud",
       "url": "https://github.com/opencrud/opencrud",
@@ -1702,6 +1785,80 @@
         "source_license": "CC0-1.0",
         "source_repository": "dhamaniasad/awesome-postgres",
         "source_url": "https://github.com/dhamaniasad/awesome-postgres"
+      }
+    },
+    {
+      "repository_id": 5349565,
+      "name": "presto",
+      "url": "https://github.com/prestodb/presto",
+      "description": "Public GitHub software project in Data and Databases.",
+      "github_description": "",
+      "category": "Data and Databases",
+      "topics": [
+        "database"
+      ],
+      "github_topics": [
+        "database"
+      ],
+      "aip_tags": [
+        "database"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T08:17:25Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.0",
+        "discovered_at": "2026-12-06T08:17:25Z",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_file": "README.md",
+        "source_license": "CC-BY-SA-4.0",
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java"
+      }
+    },
+    {
+      "repository_id": 19257422,
+      "name": "questdb",
+      "url": "https://github.com/questdb/questdb",
+      "description": "Public GitHub software project in Data and Databases.",
+      "github_description": "",
+      "category": "Data and Databases",
+      "topics": [
+        "database"
+      ],
+      "github_topics": [
+        "database"
+      ],
+      "aip_tags": [
+        "database"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T08:17:25Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.0",
+        "discovered_at": "2026-12-06T08:17:25Z",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_file": "README.md",
+        "source_license": "CC-BY-SA-4.0",
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java"
       }
     },
     {

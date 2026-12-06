@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T18:40:31Z",
+  "generated_at": "2026-12-06T18:42:14Z",
   "projects": [
     {
       "repository_id": 976661020,
@@ -28882,6 +28882,290 @@
         "vue"
       ],
       "url": "https://github.com/vuejs/vue",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T08:17:25Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Hardware and Embedded",
+      "description": "Public GitHub software project in Hardware and Embedded.",
+      "name": "MariaDB4j",
+      "owner_id": 298598,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.0",
+        "discovered_at": "2026-12-06T08:17:25Z",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_file": "README.md",
+        "source_license": "CC-BY-SA-4.0",
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java"
+      },
+      "repository_id": 695859627,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "embedded"
+      ],
+      "url": "https://github.com/vorburger/MariaDB4j",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T08:17:25Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Web Applications",
+      "description": "Public GitHub software project in Web Applications.",
+      "name": "modality",
+      "owner_id": 475277,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.0",
+        "discovered_at": "2026-12-06T08:17:25Z",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_file": "README.md",
+        "source_license": "CC-BY-SA-4.0",
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java"
+      },
+      "repository_id": 183214896,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "web"
+      ],
+      "url": "https://github.com/arkanovicz/modality",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T08:17:25Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Data and Databases",
+      "description": "Public GitHub software project in Data and Databases.",
+      "name": "mongo-java-driver",
+      "owner_id": 45120,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.0",
+        "discovered_at": "2026-12-06T08:17:25Z",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_file": "README.md",
+        "source_license": "CC-BY-SA-4.0",
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java"
+      },
+      "repository_id": 108050,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "database"
+      ],
+      "url": "https://github.com/mongodb/mongo-java-driver",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T08:17:25Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Data and Databases",
+      "description": "Public GitHub software project in Data and Databases.",
+      "name": "objectbox-java",
+      "owner_id": 22327943,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.0",
+        "discovered_at": "2026-12-06T08:17:25Z",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_file": "README.md",
+        "source_license": "CC-BY-SA-4.0",
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java"
+      },
+      "repository_id": 79901405,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "android",
+        "database",
+        "ios",
+        "mobile"
+      ],
+      "url": "https://github.com/objectbox/objectbox-java",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T08:17:25Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "ojp",
+      "owner_id": 219259873,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.0",
+        "discovered_at": "2026-12-06T08:17:25Z",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_file": "README.md",
+        "source_license": "CC-BY-SA-4.0",
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java"
+      },
+      "repository_id": 1013651082,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "open-source"
+      ],
+      "url": "https://github.com/Open-J-Proxy/ojp",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T08:17:25Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "OpenDJ",
+      "owner_id": 30845478,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.0",
+        "discovered_at": "2026-12-06T08:17:25Z",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_file": "README.md",
+        "source_license": "CC-BY-SA-4.0",
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java"
+      },
+      "repository_id": 106611094,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "open-source"
+      ],
+      "url": "https://github.com/OpenIdentityPlatform/OpenDJ",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T08:17:25Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Data and Databases",
+      "description": "Public GitHub software project in Data and Databases.",
+      "name": "presto",
+      "owner_id": 6882181,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.0",
+        "discovered_at": "2026-12-06T08:17:25Z",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_file": "README.md",
+        "source_license": "CC-BY-SA-4.0",
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java"
+      },
+      "repository_id": 5349565,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "database"
+      ],
+      "url": "https://github.com/prestodb/presto",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T08:17:25Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "querydsl",
+      "owner_id": 7044479,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.0",
+        "discovered_at": "2026-12-06T08:17:25Z",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_file": "README.md",
+        "source_license": "CC-BY-SA-4.0",
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java"
+      },
+      "repository_id": 2158982,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "open-source"
+      ],
+      "url": "https://github.com/querydsl/querydsl",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T08:17:25Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Libraries and Frameworks",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "name": "querystream",
+      "owner_id": 36162847,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.0",
+        "discovered_at": "2026-12-06T08:17:25Z",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_file": "README.md",
+        "source_license": "CC-BY-SA-4.0",
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java"
+      },
+      "repository_id": 118291728,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "api",
+        "backend"
+      ],
+      "url": "https://github.com/querystream/querystream",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T08:17:25Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Data and Databases",
+      "description": "Public GitHub software project in Data and Databases.",
+      "name": "questdb",
+      "owner_id": 52297642,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.0",
+        "discovered_at": "2026-12-06T08:17:25Z",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_file": "README.md",
+        "source_license": "CC-BY-SA-4.0",
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java"
+      },
+      "repository_id": 19257422,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "database"
+      ],
+      "url": "https://github.com/questdb/questdb",
       "verification_status": "Discovered"
     }
   ]

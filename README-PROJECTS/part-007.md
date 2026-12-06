@@ -2,6 +2,16 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) — Science — Public GitHub software project in Science.
+- [scorebot](https://github.com/legitbs/scorebot) — Other Software — Public GitHub software project in Other Software.
+- [scriptella-etl](https://github.com/scriptella/scriptella-etl) — Data and Databases — Public GitHub software project in Data and Databases.
+- [sealed-env](https://github.com/davidalmeidac/sealed-env) — Security and Privacy — Public GitHub software project in Security and Privacy.
+- [SecGen](https://github.com/cliffe/SecGen) — Security and Privacy — Create randomly insecure VMs
+- [semantic-search](https://github.com/DavidBelicza/semantic-search) — Data and Databases — 👀 Semantic search over PDF, Markdown, and source code; chunks and indexes files into AI embeddings in a vector database for meaning-based search.
+- [seq2seq-signal-prediction](https://github.com/guillaume-chevalier/seq2seq-signal-prediction) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
+- [setup-go](https://github.com/actions/setup-go) — Productivity — Public GitHub software project in Productivity.
+- [setup-node](https://github.com/actions/setup-node) — Productivity — Public GitHub software project in Productivity.
+- [setup-python](https://github.com/actions/setup-python) — Productivity — Public GitHub software project in Productivity.
 - [shadow](https://github.com/GradleUp/shadow) — Other Software — Gradle plugin for creating fat/uber JARs, transforming files, relocating packages, and optimizing with R8/ProGuard. The Gradle counterpart to Maven Shade Plugin.
 - [shardingsphere](https://github.com/apache/shardingsphere) — Data and Databases — Public GitHub software project in Data and Databases.
 - [shell-plus-plus](https://github.com/alexst07/shell-plus-plus) — Developer Tools — Public GitHub software project in Developer Tools.
@@ -92,13 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [use-omz](https://github.com/getantidote/use-omz) — Other Software — Public GitHub software project in Other Software.
 - [uSockets](https://github.com/uNetworking/uSockets) — Other Software — Public GitHub software project in Other Software.
 - [uWebSockets](https://github.com/uNetworking/uWebSockets) — Web Applications — Public GitHub software project in Web Applications.
-- [v0lt](https://github.com/P1kachu/v0lt) — Security and Privacy — Security CTF Toolkit (Not maintained anymore)
-- [veewee](https://github.com/jedi4ever/veewee) — Other Software — Public GitHub software project in Other Software.
-- [vertx-service-discovery](https://github.com/vert-x3/vertx-service-discovery) — Other Software — Public GitHub software project in Other Software.
-- [vico](https://github.com/patrykandpatrick/vico) — Mobile Applications — Public GitHub software project in Mobile Applications.
-- [vim-colors-solarized](https://github.com/altercation/vim-colors-solarized) — Developer Tools — Public GitHub software project in Developer Tools.
-- [vim-hybrid](https://github.com/w0ng/vim-hybrid) — Other Software — Public GitHub software project in Other Software.
-- [vim-monochrome](https://github.com/fxn/vim-monochrome) — Other Software — Public GitHub software project in Other Software.
-- [vim-polyglot](https://github.com/vim-polyglot/vim-polyglot) — Other Software — Public GitHub software project in Other Software.
-- [vim-tomorrow-theme](https://github.com/chriskempson/vim-tomorrow-theme) — Other Software — Public GitHub software project in Other Software.
-- [volatility](https://github.com/volatilityfoundation/volatility) — Libraries and Frameworks — An advanced memory forensics framework

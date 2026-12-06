@@ -36,6 +36,7 @@ Generated from `data/catalog/projects.json`.
 - [malgo](https://github.com/gen2brain/malgo) — Multimedia — Mini audio library
 - [mapdb](https://github.com/jankotek/mapdb) — Data and Databases — Public GitHub software project in Data and Databases.
 - [mapstruct](https://github.com/mapstruct/mapstruct) — Other Software — An annotation processor for generating type-safe bean mappers
+- [MariaDB4j](https://github.com/vorburger/MariaDB4j) — Hardware and Embedded — Public GitHub software project in Hardware and Embedded.
 - [markdownlint](https://github.com/DavidAnson/markdownlint) — Other Software — Public GitHub software project in Other Software.
 - [marker](https://github.com/pindexis/marker) — Other Software — Public GitHub software project in Other Software.
 - [masscan](https://github.com/robertdavidgraham/masscan) — Other Software — TCP port scanner, spews SYN packets asynchronously, scanning entire Internet in under 5 minutes.
@@ -61,9 +62,11 @@ Generated from `data/catalog/projects.json`.
 - [miro-mcp-server](https://github.com/olgasafonova/miro-mcp-server) — Artificial Intelligence — MCP server for controlling Miro whiteboards with AI assistants
 - [mkctf](https://github.com/koromodako/mkctf) — Security and Privacy — A CTF framework to create, build, deploy and monitor challenges
 - [mksh-cvs2git](https://github.com/mirabilos/mksh-cvs2git) — Mobile Applications — Public GitHub software project in Mobile Applications.
+- [modality](https://github.com/arkanovicz/modality) — Web Applications — Public GitHub software project in Web Applications.
 - [modelmapper](https://github.com/modelmapper/modelmapper) — Other Software — Intelligent object mapping
 - [modernizer-maven-plugin](https://github.com/gaul/modernizer-maven-plugin) — Other Software — Detect uses of legacy Java APIs
 - [molecule](https://github.com/cashapp/molecule) — Other Software — Public GitHub software project in Other Software.
+- [mongo-java-driver](https://github.com/mongodb/mongo-java-driver) — Data and Databases — Public GitHub software project in Data and Databases.
 - [motherfucking-ctf](https://github.com/andreafioraldi/motherfucking-ctf) — Security and Privacy — What do we say to JavaScript? Not today! motherfuckingwebsite.com inspired CTF platform.
 - [MPAndroidChart](https://github.com/PhilJay/MPAndroidChart) — Mobile Applications — Public GitHub software project in Mobile Applications.
 - [mst-gql](https://github.com/mobxjs/mst-gql) — Other Software — Public GitHub software project in Other Software.
@@ -87,18 +90,15 @@ Generated from `data/catalog/projects.json`.
 - [nvim-plug](https://github.com/wsdjeg/nvim-plug) — Developer Tools — Public GitHub software project in Developer Tools.
 - [nyagram](https://github.com/Kaleert/nyagram) — Libraries and Frameworks — Modern & Powerful Telegram-bot-api framework/library with custom features!
 - [oauth2](https://github.com/golang/oauth2) — Other Software — Go OAuth2
+- [objectbox-java](https://github.com/objectbox/objectbox-java) — Data and Databases — Public GitHub software project in Data and Databases.
 - [objection](https://github.com/sensepost/objection) — Mobile Applications — 📱 objection - runtime mobile exploration
 - [oceanic-next-color-scheme](https://github.com/voronianski/oceanic-next-color-scheme) — Other Software — Public GitHub software project in Other Software.
 - [og-aws](https://github.com/open-guides/og-aws) — Web Applications — Public GitHub software project in Web Applications.
 - [oidc](https://github.com/zitadel/oidc) — Libraries and Frameworks — Easy to use OpenID Connect client and server library written for Go and certified by the OpenID Foundation
+- [ojp](https://github.com/Open-J-Proxy/ojp) — Other Software — Public GitHub software project in Other Software.
 - [ok-bash](https://github.com/secretGeek/ok-bash) — Other Software — Public GitHub software project in Other Software.
 - [oksh](https://github.com/ibara/oksh) — Developer Tools — Public GitHub software project in Developer Tools.
 - [ollama](https://github.com/ollama/ollama) — Artificial Intelligence — Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.
 - [ollamafarm](https://github.com/presbrey/ollamafarm) — Other Software — Manage and use multiple Ollama instances with automatic offline detection/failover and model availability tracking
 - [omnipitr](https://github.com/omniti-labs/omnipitr) — Other Software — Public GitHub software project in Other Software.
 - [one-dark-syntax](https://github.com/atom/one-dark-syntax) — Other Software — Public GitHub software project in Other Software.
-- [one-light-syntax](https://github.com/atom/one-light-syntax) — Other Software — Public GitHub software project in Other Software.
-- [one\_gadget](https://github.com/david942j/one_gadget) — Security and Privacy — The best tool for finding one gadget RCE in libc.so.6
-- [opencrud](https://github.com/opencrud/opencrud) — Data and Databases — Public GitHub software project in Data and Databases.
-- [OpenRefine](https://github.com/OpenRefine/OpenRefine) — Data and Databases — Public GitHub software project in Data and Databases.
-- [opentaint](https://github.com/seqra/opentaint) — Security and Privacy — The open source taint analysis engine. A formal dataflow analysis tool you can customize and self-host, built so AI agents drive your application security analysis without burning tokens on every scan. AI-ready open source alternative to Se
