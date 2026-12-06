@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T17:15:06Z",
-  "count": 523,
+  "generated_at": "2026-12-06T17:17:05Z",
+  "count": 528,
   "shard_size": 500,
   "categories": [
     {
@@ -52,11 +52,11 @@
     {
       "category": "Desktop Applications",
       "slug": "desktop-applications",
-      "count": 5,
+      "count": 6,
       "shards": [
         {
           "path": "data/catalog/shards/desktop-applications-0001.json",
-          "count": 5
+          "count": 6
         }
       ]
     },
@@ -119,11 +119,11 @@
     {
       "category": "Mobile Applications",
       "slug": "mobile-applications",
-      "count": 17,
+      "count": 19,
       "shards": [
         {
           "path": "data/catalog/shards/mobile-applications-0001.json",
-          "count": 17
+          "count": 19
         }
       ]
     },
@@ -152,11 +152,11 @@
     {
       "category": "Other Software",
       "slug": "other-software",
-      "count": 177,
+      "count": 179,
       "shards": [
         {
           "path": "data/catalog/shards/other-software-0001.json",
-          "count": 177
+          "count": 179
         }
       ]
     },

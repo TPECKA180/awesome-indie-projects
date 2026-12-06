@@ -1,10 +1,84 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T17:15:06Z",
+  "generated_at": "2026-12-06T17:17:05Z",
   "category": "Other Software",
   "offset": 0,
-  "count": 177,
+  "count": 179,
   "projects": [
+    {
+      "repository_id": 51648174,
+      "name": "30DaysofSwift",
+      "url": "https://github.com/allenwong/30DaysofSwift",
+      "description": "Public GitHub software project in Other Software.",
+      "github_description": "",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "github_topics": [
+        "open-source"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T17:16:47Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T17:16:47Z",
+        "source_commit_sha": "c18cbf89da283178c038b39f7eb402e0b144b9ec",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "matteocrippa/awesome-swift",
+        "source_url": "https://github.com/matteocrippa/awesome-swift"
+      }
+    },
+    {
+      "repository_id": 55898686,
+      "name": "about-swift",
+      "url": "https://github.com/NicolaLancellotti/about-swift",
+      "description": "Public GitHub software project in Other Software.",
+      "github_description": "",
+      "category": "Other Software",
+      "topics": [
+        "swift"
+      ],
+      "github_topics": [
+        "swift"
+      ],
+      "aip_tags": [
+        "swift"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T17:16:47Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T17:16:47Z",
+        "source_commit_sha": "c18cbf89da283178c038b39f7eb402e0b144b9ec",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "matteocrippa/awesome-swift",
+        "source_url": "https://github.com/matteocrippa/awesome-swift"
+      }
+    },
     {
       "repository_id": 40328394,
       "name": "angr",

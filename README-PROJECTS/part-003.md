@@ -2,6 +2,10 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [go-jose](https://github.com/go-jose/go-jose) — Other Software — An implementation of JOSE standards (JWE, JWS, JWT) in Go
+- [go-jwt](https://github.com/pardnchiu/go-jwt) — Libraries and Frameworks — (module) A Go JWT authentication library with refresh token rotation, Redis-backed revocation, and Gin middleware
+- [go-jwt](https://github.com/deatil/go-jwt) — Web Applications — A JWT (JSON Web Token) library for Go.
+- [go-mpris](https://github.com/leberKleber/go-mpris) — Other Software — go mpris implementation
 - [go-opus](https://github.com/tphakala/go-opus) — Multimedia — Pure-Go Opus codec (RFC 6716), zero cgo. A bit-exact port of libopus, differential-tested against the C reference: the decoder passes all 12 RFC conformance vectors, and the CELT encoder produces byte-identical packets.
 - [go-resample](https://github.com/gojargo/go-resample) — Multimedia — Pure-Go high-quality audio sample-rate converter
 - [go-wav](https://github.com/tphakala/go-wav) — Multimedia — Pure-Go WAV/RIFF reader and writer with RF64 and BW64 support for files past 4 GiB
@@ -98,7 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [jline3](https://github.com/jline/jline3) — Developer Tools — JLine is a Java library for handling console input.
 - [jmolecules](https://github.com/xmolecules/jmolecules) — Libraries and Frameworks — Libraries to help developers express architectural abstractions in Java code
 - [joda-beans](https://github.com/JodaOrg/joda-beans) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
-- [john](https://github.com/openwall/john) — Other Software — John the Ripper jumbo - advanced offline password cracker, which supports hundreds of hash and cipher types, and runs on many operating systems, CPUs, GPUs, and even some FPGAs
-- [jqassistant](https://github.com/jQAssistant/jqassistant) — Other Software — Your Software. Your Structures. Your Rules.
-- [jsonschema2pojo](https://github.com/joelittlejohn/jsonschema2pojo) — Data and Databases — Public GitHub software project in Data and Databases.
-- [jspecify](https://github.com/jspecify/jspecify) — Mobile Applications — An artifact of fully-specified annotations to power static-analysis checks, beginning with nullness analysis.

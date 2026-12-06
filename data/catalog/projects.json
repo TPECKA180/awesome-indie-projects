@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T17:15:06Z",
+  "generated_at": "2026-12-06T17:17:05Z",
   "projects": [
     {
       "repository_id": 976661020,
@@ -22829,6 +22829,158 @@
         "tensorflow-tutorials"
       ],
       "url": "https://github.com/guillaume-chevalier/seq2seq-signal-prediction",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T17:16:47Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Mobile Applications",
+      "description": "Public GitHub software project in Mobile Applications.",
+      "name": "awesome-swift",
+      "owner_id": 475463,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T17:16:47Z",
+        "source_commit_sha": "c18cbf89da283178c038b39f7eb402e0b144b9ec",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "matteocrippa/awesome-swift",
+        "source_url": "https://github.com/matteocrippa/awesome-swift"
+      },
+      "repository_id": 21696302,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "awesome-swift",
+        "ios"
+      ],
+      "url": "https://github.com/matteocrippa/awesome-swift",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T17:16:47Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Mobile Applications",
+      "description": "Public GitHub software project in Mobile Applications.",
+      "name": "swift",
+      "owner_id": 698437,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T17:16:47Z",
+        "source_commit_sha": "c18cbf89da283178c038b39f7eb402e0b144b9ec",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "matteocrippa/awesome-swift",
+        "source_url": "https://github.com/matteocrippa/awesome-swift"
+      },
+      "repository_id": 63729462,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "ios",
+        "naming-conventions",
+        "style-guide",
+        "styleguide",
+        "swift"
+      ],
+      "url": "https://github.com/airbnb/swift",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T17:16:47Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "30DaysofSwift",
+      "owner_id": 698982,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T17:16:47Z",
+        "source_commit_sha": "c18cbf89da283178c038b39f7eb402e0b144b9ec",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "matteocrippa/awesome-swift",
+        "source_url": "https://github.com/matteocrippa/awesome-swift"
+      },
+      "repository_id": 51648174,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "open-source"
+      ],
+      "url": "https://github.com/allenwong/30DaysofSwift",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T17:16:47Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "about-swift",
+      "owner_id": 12295275,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T17:16:47Z",
+        "source_commit_sha": "c18cbf89da283178c038b39f7eb402e0b144b9ec",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "matteocrippa/awesome-swift",
+        "source_url": "https://github.com/matteocrippa/awesome-swift"
+      },
+      "repository_id": 55898686,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "swift"
+      ],
+      "url": "https://github.com/NicolaLancellotti/about-swift",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T17:16:47Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Desktop Applications",
+      "description": "Public GitHub software project in Desktop Applications.",
+      "name": "Conferences.digital",
+      "owner_id": 42553066,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T17:16:47Z",
+        "source_commit_sha": "c18cbf89da283178c038b39f7eb402e0b144b9ec",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "matteocrippa/awesome-swift",
+        "source_url": "https://github.com/matteocrippa/awesome-swift"
+      },
+      "repository_id": 170032698,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "conferences-talk",
+        "developer-experience",
+        "developer-tools",
+        "learning",
+        "macos"
+      ],
+      "url": "https://github.com/zagahr/Conferences.digital",
       "verification_status": "Discovered"
     }
   ]

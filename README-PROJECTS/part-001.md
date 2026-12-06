@@ -2,7 +2,9 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [30DaysofSwift](https://github.com/allenwong/30DaysofSwift) — Other Software — Public GitHub software project in Other Software.
 - [a2a-java](https://github.com/a2aproject/a2a-java) — Artificial Intelligence — Official Java SDK for the Agent2Agent (A2A) Protocol
+- [about-swift](https://github.com/NicolaLancellotti/about-swift) — Other Software — Public GitHub software project in Other Software.
 - [actual-schema-gradle-plugin](https://github.com/YRashid/actual-schema-gradle-plugin) — Data and Databases — Public GitHub software project in Data and Databases.
 - [AegisFlow](https://github.com/saivedant169/AegisFlow) — Data and Databases — Local-first policy gateway for coding agents. Allow, review, or block MCP, shell, SQL, GitHub, and HTTP actions with scoped credentials and signed evidence.
 - [Aetheris](https://github.com/Colin4k1024/Aetheris) — Productivity — Execution runtime for intelligent agents with event-sourced, recoverable task orchestration.
@@ -53,6 +55,7 @@ Generated from `data/catalog/projects.json`.
 - [awesome-postgres](https://github.com/dhamaniasad/awesome-postgres) — Data and Databases — Public GitHub software project in Data and Databases.
 - [awesome-python](https://github.com/vinta/awesome-python) — Other Software — The definitive list that answers "I want to do X in Python, which tool should I use?"
 - [awesome-sre-tools](https://github.com/SquadcastHub/awesome-sre-tools) — Other Software — Public GitHub software project in Other Software.
+- [awesome-swift](https://github.com/matteocrippa/awesome-swift) — Mobile Applications — Public GitHub software project in Mobile Applications.
 - [awesomecicd](https://github.com/awsomecicd/awesomecicd) — Other Software — Public GitHub software project in Other Software.
 - [aws-sdk-java-v2](https://github.com/aws/aws-sdk-java-v2) — Libraries and Frameworks — The official AWS SDK for Java - Version 2
 - [barf-project](https://github.com/programa-stic/barf-project) — Libraries and Frameworks — BARF : A multiplatform open source Binary Analysis and Reverse engineering Framework
@@ -99,6 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [codex-sdk-go](https://github.com/pmenglund/codex-sdk-go) — Libraries and Frameworks — Go SDK for Codex app-server: spawn codex app-server, run threads/turns with streaming, approvals, structured output, and typed JSON-RPC access.
 - [colors](https://github.com/IBM-Design/colors) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [commix](https://github.com/commixproject/commix) — Operating Systems — Automated Αll-in-One OS command injection exploitation tool.
-- [config](https://github.com/lightbend/config) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
-- [Configurate](https://github.com/SpongePowered/Configurate) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
-- [cookiestxt](https://github.com/mengzhuo/cookiestxt) — Other Software — cookiestxt implement parser of cookies txt format

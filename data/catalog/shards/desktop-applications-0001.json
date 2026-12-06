@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T17:15:06Z",
+  "generated_at": "2026-12-06T17:17:05Z",
   "category": "Desktop Applications",
   "offset": 0,
-  "count": 5,
+  "count": 6,
   "projects": [
     {
       "repository_id": 1088150246,
@@ -65,6 +65,55 @@
         "source_license": "CC-BY-SA-4.0",
         "discovered_at": "2026-12-05T15:28:48Z",
         "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 170032698,
+      "name": "Conferences.digital",
+      "url": "https://github.com/zagahr/Conferences.digital",
+      "description": "Public GitHub software project in Desktop Applications.",
+      "github_description": "",
+      "category": "Desktop Applications",
+      "topics": [
+        "conferences-talk",
+        "developer-experience",
+        "developer-tools",
+        "learning",
+        "macos"
+      ],
+      "github_topics": [
+        "conferences-talk",
+        "developer-experience",
+        "developer-tools",
+        "learning",
+        "macos"
+      ],
+      "aip_tags": [
+        "conferences-talk",
+        "developer-experience",
+        "developer-tools",
+        "learning",
+        "macos"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T17:16:47Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T17:16:47Z",
+        "source_commit_sha": "c18cbf89da283178c038b39f7eb402e0b144b9ec",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "matteocrippa/awesome-swift",
+        "source_url": "https://github.com/matteocrippa/awesome-swift"
       }
     },
     {
