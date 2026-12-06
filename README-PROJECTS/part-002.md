@@ -52,6 +52,7 @@ Generated from `data/catalog/projects.json`.
 - [do.sh](https://github.com/8gears/do.sh) — Developer Tools — Public GitHub software project in Developer Tools.
 - [docker-maven-plugin](https://github.com/fabric8io/docker-maven-plugin) — Other Software — Maven plugin for running and creating Docker images
 - [dokimos](https://github.com/dokimos-dev/dokimos) — Artificial Intelligence — LLM and agent evaluation for Java & Kotlin. Runs in JUnit and CI. Spring AI, LangChain4j, Koog, Embabel, and any LLM client.
+- [domain-transfer-network](https://github.com/yunjey/domain-transfer-network) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
 - [doris](https://github.com/apache/doris) — Data and Databases — Public GitHub software project in Data and Databases.
 - [dotenv](https://github.com/shyiko/dotenv) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [download-artifact](https://github.com/actions/download-artifact) — Other Software — Public GitHub software project in Other Software.
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [Gameboy-MBC5-MBC1-Hybrid](https://github.com/insidegadgets/Gameboy-MBC5-MBC1-Hybrid) — Other Software — Public GitHub software project in Other Software.
 - [gb-hardware](https://github.com/Gekkio/gb-hardware) — Hardware and Embedded — Public GitHub software project in Hardware and Embedded.
 - [gbcam-rev-engineer](https://github.com/AntonioND/gbcam-rev-engineer) — Hardware and Embedded — Public GitHub software project in Hardware and Embedded.
-- [gbe-plus](https://github.com/shonumi/gbe-plus) — Other Software — Public GitHub software project in Other Software.

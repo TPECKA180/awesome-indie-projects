@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [japicmp](https://github.com/siom79/japicmp) — Other Software — Comparison of two versions of a jar archive
 - [jar-cart](https://github.com/Sudhanshu-Ambastha/jar-cart) — Developer Tools — jar-cart, a lightning-fast, no-build Java dependency manager and CLI tool written in Go. Fetch, cache, and run .jar files instantly without Maven or Gradle.
 - [jargo](https://github.com/gojargo/jargo) — Artificial Intelligence — Real-time voice AI agents in Go: WebRTC, phone and LiveKit, STT → LLM → TTS or speech-to-speech, with turn-taking and barge-in. A Go port of Pipecat.
 - [java](https://github.com/kubernetes-client/java) — Libraries and Frameworks — Official Java client library for kubernetes
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [metasploit-framework](https://github.com/rapid7/metasploit-framework) — Libraries and Frameworks — Metasploit Framework
 - [micro-graphql-react](https://github.com/arackaf/micro-graphql-react) — Other Software — Public GitHub software project in Other Software.
 - [microconfig](https://github.com/microconfig/microconfig) — Other Software — Public GitHub software project in Other Software.
-- [mini.nvim](https://github.com/nvim-mini/mini.nvim) — Developer Tools — Public GitHub software project in Developer Tools.

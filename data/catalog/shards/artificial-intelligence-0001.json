@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T18:14:29Z",
+  "generated_at": "2026-12-06T18:16:32Z",
   "category": "Artificial Intelligence",
   "offset": 0,
-  "count": 55,
+  "count": 64,
   "projects": [
     {
       "repository_id": 110535597,
@@ -847,6 +847,52 @@
         "source_license": "CC-BY-SA-4.0",
         "discovered_at": "2026-12-05T15:28:48Z",
         "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 77671238,
+      "name": "domain-transfer-network",
+      "url": "https://github.com/yunjey/domain-transfer-network",
+      "description": "Public GitHub software project in Artificial Intelligence.",
+      "github_description": "",
+      "category": "Artificial Intelligence",
+      "topics": [
+        "domain-transfer",
+        "image-generation",
+        "tensorflow",
+        "unsupervised-learning"
+      ],
+      "github_topics": [
+        "domain-transfer",
+        "image-generation",
+        "tensorflow",
+        "unsupervised-learning"
+      ],
+      "aip_tags": [
+        "domain-transfer",
+        "image-generation",
+        "tensorflow",
+        "unsupervised-learning"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T18:16:13Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:16:13Z",
+        "source_commit_sha": "2c1780ae4ce541d5abb9b8a3bd5976a9ab3bfb29",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "jtoy/awesome-tensorflow",
+        "source_url": "https://github.com/jtoy/awesome-tensorflow"
       }
     },
     {
@@ -2019,6 +2065,89 @@
       }
     },
     {
+      "repository_id": 46638669,
+      "name": "neural-style",
+      "url": "https://github.com/anishathalye/neural-style",
+      "description": "Public GitHub software project in Artificial Intelligence.",
+      "github_description": "",
+      "category": "Artificial Intelligence",
+      "topics": [
+        "open-source"
+      ],
+      "github_topics": [
+        "open-source"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T18:16:13Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:16:13Z",
+        "source_commit_sha": "2c1780ae4ce541d5abb9b8a3bd5976a9ab3bfb29",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "jtoy/awesome-tensorflow",
+        "source_url": "https://github.com/jtoy/awesome-tensorflow"
+      }
+    },
+    {
+      "repository_id": 70356386,
+      "name": "neural-style-tf",
+      "url": "https://github.com/cysmith/neural-style-tf",
+      "description": "Public GitHub software project in Artificial Intelligence.",
+      "github_description": "",
+      "category": "Artificial Intelligence",
+      "topics": [
+        "convolutional-neural-network",
+        "deep-learning",
+        "style-transfer",
+        "tensorflow"
+      ],
+      "github_topics": [
+        "convolutional-neural-network",
+        "deep-learning",
+        "style-transfer",
+        "tensorflow"
+      ],
+      "aip_tags": [
+        "convolutional-neural-network",
+        "deep-learning",
+        "style-transfer",
+        "tensorflow"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T18:16:13Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:16:13Z",
+        "source_commit_sha": "2c1780ae4ce541d5abb9b8a3bd5976a9ab3bfb29",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "jtoy/awesome-tensorflow",
+        "source_url": "https://github.com/jtoy/awesome-tensorflow"
+      }
+    },
+    {
       "repository_id": 658928958,
       "name": "ollama",
       "url": "https://github.com/ollama/ollama",
@@ -2138,6 +2267,43 @@
       }
     },
     {
+      "repository_id": 45413084,
+      "name": "prettytensor",
+      "url": "https://github.com/google/prettytensor",
+      "description": "Public GitHub software project in Artificial Intelligence.",
+      "github_description": "",
+      "category": "Artificial Intelligence",
+      "topics": [
+        "open-source"
+      ],
+      "github_topics": [
+        "open-source"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T18:16:13Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:16:13Z",
+        "source_commit_sha": "2c1780ae4ce541d5abb9b8a3bd5976a9ab3bfb29",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "jtoy/awesome-tensorflow",
+        "source_url": "https://github.com/jtoy/awesome-tensorflow"
+      }
+    },
+    {
       "repository_id": 1192573100,
       "name": "routex",
       "url": "https://github.com/Ad3bay0c/routex",
@@ -2219,6 +2385,55 @@
       "provenance": {
         "classification_version": "1.1.7",
         "discovered_at": "2026-12-06T17:14:48Z",
+        "source_commit_sha": "2c1780ae4ce541d5abb9b8a3bd5976a9ab3bfb29",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "jtoy/awesome-tensorflow",
+        "source_url": "https://github.com/jtoy/awesome-tensorflow"
+      }
+    },
+    {
+      "repository_id": 67860365,
+      "name": "show-attend-and-tell",
+      "url": "https://github.com/yunjey/show-attend-and-tell",
+      "description": "Public GitHub software project in Artificial Intelligence.",
+      "github_description": "",
+      "category": "Artificial Intelligence",
+      "topics": [
+        "attention-mechanism",
+        "image-captioning",
+        "mscoco-image-dataset",
+        "show-attend-and-tell",
+        "tensorflow"
+      ],
+      "github_topics": [
+        "attention-mechanism",
+        "image-captioning",
+        "mscoco-image-dataset",
+        "show-attend-and-tell",
+        "tensorflow"
+      ],
+      "aip_tags": [
+        "attention-mechanism",
+        "image-captioning",
+        "mscoco-image-dataset",
+        "show-attend-and-tell",
+        "tensorflow"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T18:16:13Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:16:13Z",
         "source_commit_sha": "2c1780ae4ce541d5abb9b8a3bd5976a9ab3bfb29",
         "source_file": "README.md",
         "source_license": "CC0-1.0",
@@ -2337,6 +2552,55 @@
         "source_license": "CC-BY-SA-4.0",
         "discovered_at": "2026-12-05T15:28:48Z",
         "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 88890801,
+      "name": "SRGAN",
+      "url": "https://github.com/tensorlayer/SRGAN",
+      "description": "Public GitHub software project in Artificial Intelligence.",
+      "github_description": "",
+      "category": "Artificial Intelligence",
+      "topics": [
+        "cnn",
+        "gan",
+        "srgan",
+        "super-resolution",
+        "tensorflow"
+      ],
+      "github_topics": [
+        "cnn",
+        "gan",
+        "srgan",
+        "super-resolution",
+        "tensorflow"
+      ],
+      "aip_tags": [
+        "cnn",
+        "gan",
+        "srgan",
+        "super-resolution",
+        "tensorflow"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T18:16:13Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:16:13Z",
+        "source_commit_sha": "2c1780ae4ce541d5abb9b8a3bd5976a9ab3bfb29",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "jtoy/awesome-tensorflow",
+        "source_url": "https://github.com/jtoy/awesome-tensorflow"
       }
     },
     {
@@ -2515,6 +2779,104 @@
       }
     },
     {
+      "repository_id": 118365403,
+      "name": "Tensorflow-Project-Template",
+      "url": "https://github.com/mgsalem/Tensorflow-Project-Template",
+      "description": "Public GitHub software project in Artificial Intelligence.",
+      "github_description": "",
+      "category": "Artificial Intelligence",
+      "topics": [
+        "best-practices",
+        "convolutional-neural-networks",
+        "deep-learning",
+        "deep-learning-tutorial",
+        "neural-network"
+      ],
+      "github_topics": [
+        "best-practices",
+        "convolutional-neural-networks",
+        "deep-learning",
+        "deep-learning-tutorial",
+        "neural-network"
+      ],
+      "aip_tags": [
+        "best-practices",
+        "convolutional-neural-networks",
+        "deep-learning",
+        "deep-learning-tutorial",
+        "neural-network"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T18:16:13Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:16:13Z",
+        "source_commit_sha": "2c1780ae4ce541d5abb9b8a3bd5976a9ab3bfb29",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "jtoy/awesome-tensorflow",
+        "source_url": "https://github.com/jtoy/awesome-tensorflow"
+      }
+    },
+    {
+      "repository_id": 84766419,
+      "name": "TensorFlow-SIRDS",
+      "url": "https://github.com/Mazecreator/TensorFlow-SIRDS",
+      "description": "Public GitHub software project in Artificial Intelligence.",
+      "github_description": "",
+      "category": "Artificial Intelligence",
+      "topics": [
+        "3d-reconstruction",
+        "jupyter-notebook",
+        "python",
+        "stereogram-creator",
+        "stereogram-generator"
+      ],
+      "github_topics": [
+        "3d-reconstruction",
+        "jupyter-notebook",
+        "python",
+        "stereogram-creator",
+        "stereogram-generator"
+      ],
+      "aip_tags": [
+        "3d-reconstruction",
+        "jupyter-notebook",
+        "python",
+        "stereogram-creator",
+        "stereogram-generator"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T18:16:13Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:16:13Z",
+        "source_commit_sha": "2c1780ae4ce541d5abb9b8a3bd5976a9ab3bfb29",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "jtoy/awesome-tensorflow",
+        "source_url": "https://github.com/jtoy/awesome-tensorflow"
+      }
+    },
+    {
       "repository_id": 45946078,
       "name": "TensorFlow-Tutorials",
       "url": "https://github.com/nlintz/TensorFlow-Tutorials",
@@ -2593,6 +2955,55 @@
       "provenance": {
         "classification_version": "1.1.7",
         "discovered_at": "2026-12-06T17:14:48Z",
+        "source_commit_sha": "2c1780ae4ce541d5abb9b8a3bd5976a9ab3bfb29",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "jtoy/awesome-tensorflow",
+        "source_url": "https://github.com/jtoy/awesome-tensorflow"
+      }
+    },
+    {
+      "repository_id": 86115145,
+      "name": "TensorFlow-World",
+      "url": "https://github.com/astorfi/TensorFlow-World",
+      "description": "Public GitHub software project in Artificial Intelligence.",
+      "github_description": "",
+      "category": "Artificial Intelligence",
+      "topics": [
+        "computer-vision",
+        "deep-learning",
+        "machine-learning",
+        "neural-network",
+        "python"
+      ],
+      "github_topics": [
+        "computer-vision",
+        "deep-learning",
+        "machine-learning",
+        "neural-network",
+        "python"
+      ],
+      "aip_tags": [
+        "computer-vision",
+        "deep-learning",
+        "machine-learning",
+        "neural-network",
+        "python"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T18:16:13Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:16:13Z",
         "source_commit_sha": "2c1780ae4ce541d5abb9b8a3bd5976a9ab3bfb29",
         "source_file": "README.md",
         "source_license": "CC0-1.0",
