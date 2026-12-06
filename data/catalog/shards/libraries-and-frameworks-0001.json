@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T18:44:33Z",
+  "generated_at": "2026-12-06T18:50:30Z",
   "category": "Libraries and Frameworks",
   "offset": 0,
-  "count": 89,
+  "count": 91,
   "projects": [
     {
       "repository_id": 1180653673,
@@ -2021,6 +2021,55 @@
       }
     },
     {
+      "repository_id": 110819939,
+      "name": "graphql-yoga",
+      "url": "https://github.com/graphql-hive/graphql-yoga",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "github_description": "",
+      "category": "Libraries and Frameworks",
+      "topics": [
+        "bun",
+        "deno",
+        "fetch",
+        "graphql",
+        "graphql-server"
+      ],
+      "github_topics": [
+        "bun",
+        "deno",
+        "fetch",
+        "graphql",
+        "graphql-server"
+      ],
+      "aip_tags": [
+        "bun",
+        "deno",
+        "fetch",
+        "graphql",
+        "graphql-server"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T18:50:13Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:50:13Z",
+        "source_commit_sha": "7a8db79cd27fa0a29fa58398ef8bc7d675331732",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "chentsulin/awesome-graphql",
+        "source_url": "https://github.com/chentsulin/awesome-graphql"
+      }
+    },
+    {
       "repository_id": 197209898,
       "name": "graphql-zeus",
       "url": "https://github.com/graphql-editor/graphql-zeus",
@@ -3570,6 +3619,55 @@
         "source_license": "CC0-1.0",
         "source_repository": "mfornos/awesome-microservices",
         "source_url": "https://github.com/mfornos/awesome-microservices"
+      }
+    },
+    {
+      "repository_id": 85720242,
+      "name": "server",
+      "url": "https://github.com/graphitejs/server",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "github_description": "",
+      "category": "Libraries and Frameworks",
+      "topics": [
+        "framework",
+        "graphql",
+        "graphql-server",
+        "javascript",
+        "nodejs"
+      ],
+      "github_topics": [
+        "framework",
+        "graphql",
+        "graphql-server",
+        "javascript",
+        "nodejs"
+      ],
+      "aip_tags": [
+        "framework",
+        "graphql",
+        "graphql-server",
+        "javascript",
+        "nodejs"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T18:50:13Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:50:13Z",
+        "source_commit_sha": "7a8db79cd27fa0a29fa58398ef8bc7d675331732",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "chentsulin/awesome-graphql",
+        "source_url": "https://github.com/chentsulin/awesome-graphql"
       }
     },
     {

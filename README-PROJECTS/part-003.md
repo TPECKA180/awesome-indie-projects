@@ -83,12 +83,15 @@ Generated from `data/catalog/projects.json`.
 - [gosession](https://github.com/Kwynto/gosession) — Libraries and Frameworks — This is quick session for net/http in golang. This package is perhaps the best implementation of the session mechanism, at least it tries to become one.
 - [goth](https://github.com/markbates/goth) — Web Applications — Package goth provides a simple, clean, and idiomatic way to write authentication packages for Go web applications.
 - [GPU Shield](https://github.com/TPECKA180/gpu-shield) — Desktop Applications — A free Windows utility that monitors NVIDIA GPU temperatures and automatically shuts down the computer when a user-defined temperature threshold is reached.
+- [gql](https://github.com/deno-libs/gql) — Other Software — Public GitHub software project in Other Software.
 - [gqty](https://github.com/gqty-dev/gqty) — Other Software — Public GitHub software project in Other Software.
 - [gracker](https://github.com/Samuirai/gracker) — Other Software — WebEngineering Project
 - [gradle](https://github.com/gradle/gradle) — Other Software — Adaptable, fast automation for all
 - [graffle](https://github.com/graffle-js/graffle) — Other Software — Public GitHub software project in Other Software.
 - [graphql-api-koa](https://github.com/jaydenseric/graphql-api-koa) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [graphql-apis](https://github.com/APIs-guru/graphql-apis) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
+- [graphql-bookshelf](https://github.com/brysgo/graphql-bookshelf) — Other Software — Public GitHub software project in Other Software.
+- [graphql-helix](https://github.com/contra/graphql-helix) — Other Software — Public GitHub software project in Other Software.
 - [graphql-hooks](https://github.com/nearform/graphql-hooks) — Other Software — Public GitHub software project in Other Software.
 - [graphql-java-kickstart-federation-example](https://github.com/setchy/graphql-java-kickstart-federation-example) — Other Software — Public GitHub software project in Other Software.
 - [graphql-jit](https://github.com/zalando-incubator/graphql-jit) — Other Software — Public GitHub software project in Other Software.
@@ -97,8 +100,5 @@ Generated from `data/catalog/projects.json`.
 - [graphql-mesh](https://github.com/ardatan/graphql-mesh) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [graphql-orchestrator-java](https://github.com/graph-quilt/graphql-orchestrator-java) — Other Software — Public GitHub software project in Other Software.
 - [graphql-over-http](https://github.com/graphql/graphql-over-http) — Other Software — Public GitHub software project in Other Software.
+- [graphql-sequelize](https://github.com/mickhansen/graphql-sequelize) — Data and Databases — Public GitHub software project in Data and Databases.
 - [graphql-spec](https://github.com/graphql/graphql-spec) — Web Applications — Public GitHub software project in Web Applications.
-- [graphql-zeus](https://github.com/graphql-editor/graphql-zeus) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
-- [graphqurl](https://github.com/hasura/graphqurl) — Developer Tools — Public GitHub software project in Developer Tools.
-- [graymatter](https://github.com/angelnicolasc/graymatter) — Developer Tools — 30 sec to give your AI agents persistent memory. Reduce 90% token consumption while also maintaining quality.
-- [grok-1](https://github.com/xai-org/grok-1) — Other Software — Public GitHub software project in Other Software.

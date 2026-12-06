@@ -2,6 +2,11 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [graphql-yoga](https://github.com/graphql-hive/graphql-yoga) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
+- [graphql-zeus](https://github.com/graphql-editor/graphql-zeus) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
+- [graphqurl](https://github.com/hasura/graphqurl) — Developer Tools — Public GitHub software project in Developer Tools.
+- [graymatter](https://github.com/angelnicolasc/graymatter) — Developer Tools — 30 sec to give your AI agents persistent memory. Reduce 90% token consumption while also maintaining quality.
+- [grok-1](https://github.com/xai-org/grok-1) — Other Software — Public GitHub software project in Other Software.
 - [gruvbox](https://github.com/morhetz/gruvbox) — Other Software — Public GitHub software project in Other Software.
 - [h2database](https://github.com/h2database/h2database) — Data and Databases — Public GitHub software project in Data and Databases.
 - [haaukins](https://github.com/aau-network-security/haaukins) — Games — A Highly Accessible and Automated Virtualization Platform for Security Education
@@ -76,6 +81,7 @@ Generated from `data/catalog/projects.json`.
 - [jmolecules](https://github.com/xmolecules/jmolecules) — Libraries and Frameworks — Libraries to help developers express architectural abstractions in Java code
 - [joda-beans](https://github.com/JodaOrg/joda-beans) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [john](https://github.com/openwall/john) — Other Software — John the Ripper jumbo - advanced offline password cracker, which supports hundreds of hash and cipher types, and runs on many operating systems, CPUs, GPUs, and even some FPGAs
+- [join-monster](https://github.com/join-monster/join-monster) — Data and Databases — Public GitHub software project in Data and Databases.
 - [jOOQ](https://github.com/jOOQ/jOOQ) — Data and Databases — Public GitHub software project in Data and Databases.
 - [jqassistant](https://github.com/jQAssistant/jqassistant) — Other Software — Your Software. Your Structures. Your Rules.
 - [jquick-sql](https://github.com/paohaijiao/jquick-sql) — Data and Databases — Public GitHub software project in Data and Databases.
@@ -96,9 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [keen-code](https://github.com/mochow13/keen-code) — Other Software — A context-aware terminal-based coding agent written in Go. Supports multiple-providers, MCPs, Subagents, Agent Skills, controllable tool output retention, hashline edits, and more.
 - [keto](https://github.com/ory/keto) — Libraries and Frameworks — The most scalable and customizable permission server on the market. Fix your slow or broken permission system with Google's proven "Zanzibar" approach. Supports ACL, RBAC, and more. Written in Go, cloud native, headless, API-first. Availabl
 - [kitql](https://github.com/jycouet/kitql) — Other Software — Public GitHub software project in Other Software.
-- [koa-graphql](https://github.com/graphql-community/koa-graphql) — Other Software — Public GitHub software project in Other Software.
-- [Krakatau](https://github.com/Storyyeller/Krakatau) — Other Software — Java decompiler, assembler, and disassembler
-- [kubernetes-client](https://github.com/fabric8io/kubernetes-client) — Other Software — Java client for Kubernetes & OpenShift
-- [kubernetes-failure-stories](https://github.com/hjacobs/kubernetes-failure-stories) — Other Software — Public GitHub software project in Other Software.
-- [labeler](https://github.com/actions/labeler) — Other Software — Public GitHub software project in Other Software.
-- [langchain](https://github.com/langchain-ai/langchain) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.

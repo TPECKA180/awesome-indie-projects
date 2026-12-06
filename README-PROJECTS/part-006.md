@@ -2,6 +2,13 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [ojp](https://github.com/Open-J-Proxy/ojp) — Other Software — Public GitHub software project in Other Software.
+- [ok-bash](https://github.com/secretGeek/ok-bash) — Other Software — Public GitHub software project in Other Software.
+- [oksh](https://github.com/ibara/oksh) — Developer Tools — Public GitHub software project in Developer Tools.
+- [ollama](https://github.com/ollama/ollama) — Artificial Intelligence — Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.
+- [ollamafarm](https://github.com/presbrey/ollamafarm) — Other Software — Manage and use multiple Ollama instances with automatic offline detection/failover and model availability tracking
+- [omnipitr](https://github.com/omniti-labs/omnipitr) — Other Software — Public GitHub software project in Other Software.
+- [one-dark-syntax](https://github.com/atom/one-dark-syntax) — Other Software — Public GitHub software project in Other Software.
 - [one-light-syntax](https://github.com/atom/one-light-syntax) — Other Software — Public GitHub software project in Other Software.
 - [one\_gadget](https://github.com/david942j/one_gadget) — Security and Privacy — The best tool for finding one gadget RCE in libc.so.6
 - [opencrud](https://github.com/opencrud/opencrud) — Data and Databases — Public GitHub software project in Data and Databases.
@@ -63,6 +70,7 @@ Generated from `data/catalog/projects.json`.
 - [pwntools-write-ups](https://github.com/Gallopsled/pwntools-write-ups) — Security and Privacy — A colleciton of CTF write-ups all using pwntools
 - [PyBoy](https://github.com/Baekalfen/PyBoy) — Games — Public GitHub software project in Games.
 - [pydantic-ai](https://github.com/pydantic/pydantic-ai) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
+- [pylon](https://github.com/getcronit/pylon) — Other Software — Public GitHub software project in Other Software.
 - [q](https://github.com/cal2195/q) — Developer Tools — Public GitHub software project in Developer Tools.
 - [qfc](https://github.com/pindexis/qfc) — Other Software — Public GitHub software project in Other Software.
 - [qira](https://github.com/geohot/qira) — Other Software — QEMU Interactive Runtime Analyser
@@ -94,11 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [ROPgadget](https://github.com/JonathanSalwan/ROPgadget) — Other Software — This tool lets you search your gadgets on your binaries to facilitate your ROP exploitation. ROPgadget supports ELF, PE and Mach-O format on x86, x64, ARM, ARM64, PowerPC, SPARC, MIPS, RISC-V 64, and RISC-V Compressed architectures.
 - [roseau](https://github.com/alien-tools/roseau) — Libraries and Frameworks — Fast and accurate API breaking change and compatibility analysis of Java libraries.
 - [routex](https://github.com/Ad3bay0c/routex) — Artificial Intelligence — Lightweight AI agent runtime for Go. Define multi-agent crews in YAML, run them with goroutines and channels, and let the runtime handle scheduling, parallelism, retries, and observability — without leaving the Go ecosystem.
-- [RsaCtfTool](https://github.com/RsaCtfTool/RsaCtfTool) — Security and Privacy — RSA attack tool (mainly for ctf) - retrieve private key from weak public key and/or uncipher data
-- [rsatool](https://github.com/ius/rsatool) — Other Software — rsatool can be used to calculate RSA and RSA-CRT parameters
-- [rtc3test](https://github.com/aaaaaa123456789/rtc3test) — Games — Public GitHub software project in Games.
-- [run-book-template](https://github.com/SkeltonThatcher/run-book-template) — Other Software — Public GitHub software project in Other Software.
-- [runner](https://github.com/actions/runner) — Other Software — Public GitHub software project in Other Software.
-- [runner-images](https://github.com/actions/runner-images) — Other Software — Public GitHub software project in Other Software.
-- [SameSuite](https://github.com/LIJI32/SameSuite) — Games — Public GitHub software project in Games.
-- [scalecube-services](https://github.com/scalecube/scalecube-services) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.

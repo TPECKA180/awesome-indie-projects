@@ -2,6 +2,12 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [koa-graphql](https://github.com/graphql-community/koa-graphql) — Other Software — Public GitHub software project in Other Software.
+- [Krakatau](https://github.com/Storyyeller/Krakatau) — Other Software — Java decompiler, assembler, and disassembler
+- [kubernetes-client](https://github.com/fabric8io/kubernetes-client) — Other Software — Java client for Kubernetes & OpenShift
+- [kubernetes-failure-stories](https://github.com/hjacobs/kubernetes-failure-stories) — Other Software — Public GitHub software project in Other Software.
+- [labeler](https://github.com/actions/labeler) — Other Software — Public GitHub software project in Other Software.
+- [langchain](https://github.com/langchain-ai/langchain) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
 - [langchain4j](https://github.com/langchain4j/langchain4j) — Artificial Intelligence — LangChain4j is an idiomatic, open-source Java library for building LLM-powered applications on the JVM. It offers a unified API over popular LLM providers and vector stores, and makes implementing tool calling (including MCP support), agent
 - [langchaingo](https://github.com/tmc/langchaingo) — Artificial Intelligence — LangChain for Go, the easiest way to write LLM-based programs in Go
 - [langgraph](https://github.com/langchain-ai/langgraph) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
@@ -51,6 +57,7 @@ Generated from `data/catalog/projects.json`.
 - [medis](https://github.com/luin/medis) — Desktop Applications — Public GitHub software project in Desktop Applications.
 - [melange](https://github.com/pthm/melange) — Data and Databases — OpenFGA-to-PostgreSQL authorization compiler. Generates specialized SQL functions from .fga schemas that query your existing tables. Zero sync, always consistent.
 - [mellivora](https://github.com/Nakiami/mellivora) — Security and Privacy — Mellivora is a CTF engine written in PHP
+- [mercurius](https://github.com/mercurius-js/mercurius) — Other Software — Public GitHub software project in Other Software.
 - [metasploit-framework](https://github.com/rapid7/metasploit-framework) — Libraries and Frameworks — Metasploit Framework
 - [micro-graphql-react](https://github.com/arackaf/micro-graphql-react) — Other Software — Public GitHub software project in Other Software.
 - [microconfig](https://github.com/microconfig/microconfig) — Other Software — Public GitHub software project in Other Software.
@@ -95,10 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [oceanic-next-color-scheme](https://github.com/voronianski/oceanic-next-color-scheme) — Other Software — Public GitHub software project in Other Software.
 - [og-aws](https://github.com/open-guides/og-aws) — Web Applications — Public GitHub software project in Web Applications.
 - [oidc](https://github.com/zitadel/oidc) — Libraries and Frameworks — Easy to use OpenID Connect client and server library written for Go and certified by the OpenID Foundation
-- [ojp](https://github.com/Open-J-Proxy/ojp) — Other Software — Public GitHub software project in Other Software.
-- [ok-bash](https://github.com/secretGeek/ok-bash) — Other Software — Public GitHub software project in Other Software.
-- [oksh](https://github.com/ibara/oksh) — Developer Tools — Public GitHub software project in Developer Tools.
-- [ollama](https://github.com/ollama/ollama) — Artificial Intelligence — Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.
-- [ollamafarm](https://github.com/presbrey/ollamafarm) — Other Software — Manage and use multiple Ollama instances with automatic offline detection/failover and model availability tracking
-- [omnipitr](https://github.com/omniti-labs/omnipitr) — Other Software — Public GitHub software project in Other Software.
-- [one-dark-syntax](https://github.com/atom/one-dark-syntax) — Other Software — Public GitHub software project in Other Software.

@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T18:44:33Z",
+  "generated_at": "2026-12-06T18:50:30Z",
   "category": "Web Applications",
   "offset": 0,
-  "count": 24,
+  "count": 25,
   "projects": [
     {
       "repository_id": 399171157,
@@ -882,6 +882,55 @@
         "source_license": "CC0-1.0",
         "source_repository": "alebcay/awesome-shell",
         "source_url": "https://github.com/alebcay/awesome-shell"
+      }
+    },
+    {
+      "repository_id": 283595147,
+      "name": "simfinity.js",
+      "url": "https://github.com/simtlix/simfinity.js",
+      "description": "Public GitHub software project in Web Applications.",
+      "github_description": "",
+      "category": "Web Applications",
+      "topics": [
+        "ai-agents",
+        "api-generator",
+        "backend",
+        "crud",
+        "developer-tools"
+      ],
+      "github_topics": [
+        "ai-agents",
+        "api-generator",
+        "backend",
+        "crud",
+        "developer-tools"
+      ],
+      "aip_tags": [
+        "ai-agents",
+        "api-generator",
+        "backend",
+        "crud",
+        "developer-tools"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T18:50:13Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:50:13Z",
+        "source_commit_sha": "7a8db79cd27fa0a29fa58398ef8bc7d675331732",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "chentsulin/awesome-graphql",
+        "source_url": "https://github.com/chentsulin/awesome-graphql"
       }
     },
     {
