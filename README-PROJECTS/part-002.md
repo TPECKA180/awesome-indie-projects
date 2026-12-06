@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [claude-code-go](https://github.com/lancekrogers/claude-code-go) — Artificial Intelligence — Go SDK for Anthropic Claude Code CLI – unofficial Claude Code Go agent SDK
 - [clear-config-java](https://github.com/japgolly/clear-config-java) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [clickhouse-java](https://github.com/ClickHouse/clickhouse-java) — Other Software — Public GitHub software project in Other Software.
 - [CloudClip](https://github.com/skywind3000/CloudClip) — Other Software — Public GitHub software project in Other Software.
@@ -81,6 +82,13 @@ Generated from `data/catalog/projects.json`.
 - [fastapi-amis-admin](https://github.com/amisadmin/fastapi-amis-admin) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [fastapi-auth](https://github.com/dmontagu/fastapi-auth) — Other Software — Public GitHub software project in Other Software.
 - [fastapi-azure-auth](https://github.com/vibber-ai/fastapi-azure-auth) — Security and Privacy — Public GitHub software project in Security and Privacy.
+- [fastapi-cloudauth](https://github.com/tokusumi/fastapi-cloudauth) — Other Software — Public GitHub software project in Other Software.
+- [fastapi-jwt-auth](https://github.com/IndominusByte/fastapi-jwt-auth) — Other Software — Public GitHub software project in Other Software.
+- [fastapi-permissions](https://github.com/holgi/fastapi-permissions) — Security and Privacy — Public GitHub software project in Security and Privacy.
+- [fastapi-security](https://github.com/jacobsvante/fastapi-security) — Security and Privacy — Public GitHub software project in Security and Privacy.
+- [fastapi-users](https://github.com/fastapi-users/fastapi-users) — Other Software — Public GitHub software project in Other Software.
+- [fastapi\_login](https://github.com/maxrdu/fastapi_login) — Other Software — Public GitHub software project in Other Software.
+- [fastapi\_simple\_security](https://github.com/mrtolkien/fastapi_simple_security) — Security and Privacy — Public GitHub software project in Security and Privacy.
 - [FastCSV](https://github.com/osiegmar/FastCSV) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [fbctf](https://github.com/facebookarchive/fbctf) — Security and Privacy — Platform to host Capture the Flag competitions
 - [fd](https://github.com/sharkdp/fd) — Developer Tools — Public GitHub software project in Developer Tools.
@@ -89,16 +97,8 @@ Generated from `data/catalog/projects.json`.
 - [fibratus](https://github.com/rabbitstack/fibratus) — Security and Privacy — Security sensor for realtime threat detection and protection
 - [flac](https://github.com/mewkiz/flac) — Libraries and Frameworks — Package flac provides access to FLAC (Free Lossless Audio Codec) streams.
 - [flare-vm](https://github.com/mandiant/flare-vm) — Other Software — A collection of software installations scripts for Windows systems that allows you to easily setup and maintain a reverse engineering environment on a VM.
+- [flask-jwt-extended](https://github.com/vimalloc/flask-jwt-extended) — Other Software — Public GitHub software project in Other Software.
+- [flask-login](https://github.com/maxcountryman/flask-login) — Other Software — Public GitHub software project in Other Software.
 - [flexy-pool](https://github.com/vladmihalcea/flexy-pool) — Data and Databases — Public GitHub software project in Data and Databases.
 - [flink](https://github.com/apache/flink) — Data and Databases — Public GitHub software project in Data and Databases.
 - [flyway](https://github.com/flyway/flyway) — Data and Databases — Public GitHub software project in Data and Databases.
-- [foxy](https://github.com/s-p-k/foxy) — Developer Tools — Public GitHub software project in Developer Tools.
-- [fpm](https://github.com/jordansissel/fpm) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
-- [frontend-maven-plugin](https://github.com/eirslett/frontend-maven-plugin) — Web Applications — "Maven-node-grunt-gulp-npm-node-plugin to end all maven-node-grunt-gulp-npm-plugins." A Maven plugin that downloads/installs Node and NPM locally, runs NPM install, Grunt, Gulp and/or Karma.
-- [fselect](https://github.com/jhspetersson/fselect) — Data and Databases — Public GitHub software project in Data and Databases.
-- [funky](https://github.com/bbugyi200/funky) — Developer Tools — Public GitHub software project in Developer Tools.
-- [fz.sh](https://github.com/johannjahng/fz.sh) — Developer Tools — Public GitHub software project in Developer Tools.
-- [fzf](https://github.com/junegunn/fzf) — Developer Tools — Public GitHub software project in Developer Tools.
-- [gaad](https://github.com/Comcast/gaad) — Multimedia — GAAD (Go Advanced Audio Decoder)
-- [game](https://github.com/xelenonz/game) — Games — ROP Wargame repository
-- [gameboy-doctor](https://github.com/robert/gameboy-doctor) — Other Software — Public GitHub software project in Other Software.

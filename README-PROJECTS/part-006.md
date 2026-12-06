@@ -2,6 +2,16 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [plugin-addict.nvim](https://github.com/piersolenski/plugin-addict.nvim) — Developer Tools — Public GitHub software project in Developer Tools.
+- [pmd](https://github.com/pmd/pmd) — Other Software — An extensible multilanguage static code analyzer.
+- [polyglot-maven](https://github.com/takari/polyglot-maven) — Other Software — Support alternative markup for Apache Maven POM files
+- [portabase](https://github.com/Portabase/portabase) — Data and Databases — Public GitHub software project in Data and Databases.
+- [portaudio](https://github.com/gordonklaus/portaudio) — Libraries and Frameworks — Go bindings for the PortAudio audio I/O library
+- [prettytensor](https://github.com/google/prettytensor) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
+- [protege](https://github.com/protegeproject/protege) — Desktop Applications — Protege Desktop
+- [protoactor-go](https://github.com/asynkron/protoactor-go) — Other Software — Proto Actor - Ultra fast distributed actors for Go, C# and Java/Kotlin
+- [pushpin](https://github.com/bwhitman/pushpin) — Games — Public GitHub software project in Games.
+- [pwndbg](https://github.com/pwndbg/pwndbg) — Security and Privacy — Exploit Development and Reverse Engineering with GDB & LLDB Made Easy
 - [pwntools](https://github.com/Gallopsled/pwntools) — Security and Privacy — CTF framework and exploit development library
 - [pwntools-write-ups](https://github.com/Gallopsled/pwntools-write-ups) — Security and Privacy — A colleciton of CTF write-ups all using pwntools
 - [PyBoy](https://github.com/Baekalfen/PyBoy) — Games — Public GitHub software project in Games.
@@ -92,13 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [swift-colab](https://github.com/philipturner/swift-colab) — Operating Systems — Public GitHub software project in Operating Systems.
 - [swift-mode](https://github.com/swift-emacs/swift-mode) — Other Software — Public GitHub software project in Other Software.
 - [swift-module-template](https://github.com/fulldecent/swift-module-template) — Mobile Applications — Public GitHub software project in Mobile Applications.
-- [swift-tips](https://github.com/vincent-pradeilles/swift-tips) — Other Software — Public GitHub software project in Other Software.
-- [swift.vim](https://github.com/keith/swift.vim) — Other Software — Public GitHub software project in Other Software.
-- [SwiftGuide](https://github.com/ipader/SwiftGuide) — Other Software — Public GitHub software project in Other Software.
-- [tablesaw](https://github.com/jtablesaw/tablesaw) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
-- [tads-boilerplate](https://github.com/thomvaill/tads-boilerplate) — Other Software — Public GitHub software project in Other Software.
-- [taikai](https://github.com/enofex/taikai) — Libraries and Frameworks — Taikai is an extension of the popular ArchUnit library, offering a comprehensive suite of predefined rules and checks tailored for various technologies.🌟 Star if you like it!
-- [TapTargetView](https://github.com/KeepSafe/TapTargetView) — Design — Public GitHub software project in Design.
-- [TelegramBots](https://github.com/rubenlagus/TelegramBots) — Libraries and Frameworks — Java library to create bots using Telegram Bots API
-- [Tensorflow-101](https://github.com/sjchoi86/Tensorflow-101) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
-- [TensorFlow-Examples](https://github.com/aymericdamien/TensorFlow-Examples) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.

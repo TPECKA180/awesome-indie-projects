@@ -2,6 +2,16 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [marker](https://github.com/pindexis/marker) — Other Software — Public GitHub software project in Other Software.
+- [masscan](https://github.com/robertdavidgraham/masscan) — Other Software — TCP port scanner, spews SYN packets asynchronously, scanning entire Internet in under 5 minutes.
+- [material-components-android](https://github.com/material-components/material-components-android) — Mobile Applications — Public GitHub software project in Mobile Applications.
+- [MaterialDrawer](https://github.com/mikepenz/MaterialDrawer) — Mobile Applications — Public GitHub software project in Mobile Applications.
+- [materialshell](https://github.com/carloscuesta/materialshell) — Developer Tools — Public GitHub software project in Developer Tools.
+- [maven](https://github.com/apache/maven) — Other Software — Apache Maven core
+- [maven-wrapper](https://github.com/apache/maven-wrapper) — Other Software — Apache Maven Wrapper
+- [mcfly](https://github.com/cantino/mcfly) — Developer Tools — Public GitHub software project in Developer Tools.
+- [mcp-go](https://github.com/mark3labs/mcp-go) — Artificial Intelligence — A Go implementation of the Model Context Protocol (MCP), enabling seamless integration between LLM applications and external data sources and tools.
+- [mealybug-tearoom-tests](https://github.com/mattcurrie/mealybug-tearoom-tests) — Games — Public GitHub software project in Games.
 - [melange](https://github.com/pthm/melange) — Data and Databases — OpenFGA-to-PostgreSQL authorization compiler. Generates specialized SQL functions from .fga schemas that query your existing tables. Zero sync, always consistent.
 - [mellivora](https://github.com/Nakiami/mellivora) — Security and Privacy — Mellivora is a CTF engine written in PHP
 - [metasploit-framework](https://github.com/rapid7/metasploit-framework) — Libraries and Frameworks — Metasploit Framework
@@ -92,13 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [pistache](https://github.com/pistacheio/pistache) — Other Software — Public GitHub software project in Other Software.
 - [plasma](https://github.com/plasma-disassembler/plasma) — Other Software — Plasma is an interactive disassembler for x86/ARM/MIPS. It can generates indented pseudo-code with colored syntax.
 - [plug](https://github.com/elixir-plug/plug) — Web Applications — Public GitHub software project in Web Applications.
-- [plugin-addict.nvim](https://github.com/piersolenski/plugin-addict.nvim) — Developer Tools — Public GitHub software project in Developer Tools.
-- [pmd](https://github.com/pmd/pmd) — Other Software — An extensible multilanguage static code analyzer.
-- [polyglot-maven](https://github.com/takari/polyglot-maven) — Other Software — Support alternative markup for Apache Maven POM files
-- [portabase](https://github.com/Portabase/portabase) — Data and Databases — Public GitHub software project in Data and Databases.
-- [portaudio](https://github.com/gordonklaus/portaudio) — Libraries and Frameworks — Go bindings for the PortAudio audio I/O library
-- [prettytensor](https://github.com/google/prettytensor) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
-- [protege](https://github.com/protegeproject/protege) — Desktop Applications — Protege Desktop
-- [protoactor-go](https://github.com/asynkron/protoactor-go) — Other Software — Proto Actor - Ultra fast distributed actors for Go, C# and Java/Kotlin
-- [pushpin](https://github.com/bwhitman/pushpin) — Games — Public GitHub software project in Games.
-- [pwndbg](https://github.com/pwndbg/pwndbg) — Security and Privacy — Exploit Development and Reverse Engineering with GDB & LLDB Made Easy

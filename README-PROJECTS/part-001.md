@@ -91,6 +91,7 @@ Generated from `data/catalog/projects.json`.
 - [caffeine](https://github.com/ben-manes/caffeine) — Libraries and Frameworks — A high performance caching library for Java
 - [calcite](https://github.com/apache/calcite) — Data and Databases — Public GitHub software project in Data and Databases.
 - [casbin](https://github.com/apache/casbin) — Libraries and Frameworks — Apache Casbin: an authorization library that supports access control models like ACL, RBAC, ABAC.
+- [casbin-python-fastapi-casbin-auth](https://github.com/apache/casbin-python-fastapi-casbin-auth) — Web Applications — Public GitHub software project in Web Applications.
 - [cassandra](https://github.com/apache/cassandra) — Data and Databases — Public GitHub software project in Data and Databases.
 - [centraldogma](https://github.com/line/centraldogma) — Developer Tools — Public GitHub software project in Developer Tools.
 - [checkout](https://github.com/actions/checkout) — Other Software — Public GitHub software project in Other Software.
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [Chronicle-Map](https://github.com/OpenHFT/Chronicle-Map) — Other Software — Public GitHub software project in Other Software.
 - [circuit](https://github.com/slackhq/circuit) — Mobile Applications — Public GitHub software project in Mobile Applications.
 - [clai](https://github.com/baalimago/clai) — Artificial Intelligence — Command line artificial intelligence - Context engineering for terminal powerusers
-- [claude-code-go](https://github.com/lancekrogers/claude-code-go) — Artificial Intelligence — Go SDK for Anthropic Claude Code CLI – unofficial Claude Code Go agent SDK

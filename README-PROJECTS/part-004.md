@@ -2,6 +2,16 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [immuto](https://github.com/karunarathnad/immuto) — Other Software — Immuto - Java Records-first object mapper.An annotation processor generates type-safe mapper implementations at compile time; the generated code calls each target record's canonical constructor directly - zero runtime reflection, sealed cla
+- [infer](https://github.com/meta/infer) — Other Software — A static analyzer for Java, C, C++, and Objective-C
+- [infinispan](https://github.com/infinispan/infinispan) — Data and Databases — Infinispan is an open source data grid platform and highly scalable NoSQL cloud data store.
+- [ion](https://github.com/redox-os/ion) — Operating Systems — Public GitHub software project in Operating Systems.
+- [ios-mvp-template](https://github.com/onl1ner/ios-mvp-template) — Mobile Applications — Public GitHub software project in Mobile Applications.
+- [ios-project-template](https://github.com/messeb/ios-project-template) — Mobile Applications — Public GitHub software project in Mobile Applications.
+- [iTerm2-Color-Schemes](https://github.com/mbadolato/iTerm2-Color-Schemes) — Other Software — Public GitHub software project in Other Software.
+- [j2objc](https://github.com/google/j2objc) — Mobile Applications — Public GitHub software project in Mobile Applications.
+- [jackson-dataformats-text](https://github.com/FasterXML/jackson-dataformats-text) — Other Software — Public GitHub software project in Other Software.
+- [jacoco](https://github.com/jacoco/jacoco) — Libraries and Frameworks — :microscope: Java Code Coverage Library
 - [jacop](https://github.com/radsz/jacop) — Other Software — Public GitHub software project in Other Software.
 - [jadx](https://github.com/skylot/jadx) — Mobile Applications — Dex to Java decompiler
 - [jamjet](https://github.com/jamjet-labs/jamjet) — Artificial Intelligence — The open-source safety layer for AI agents — block unsafe tool calls, require approval, enforce budgets, audit, replay.
@@ -92,13 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [malgo](https://github.com/gen2brain/malgo) — Multimedia — Mini audio library
 - [mapdb](https://github.com/jankotek/mapdb) — Data and Databases — Public GitHub software project in Data and Databases.
 - [mapstruct](https://github.com/mapstruct/mapstruct) — Other Software — An annotation processor for generating type-safe bean mappers
-- [marker](https://github.com/pindexis/marker) — Other Software — Public GitHub software project in Other Software.
-- [masscan](https://github.com/robertdavidgraham/masscan) — Other Software — TCP port scanner, spews SYN packets asynchronously, scanning entire Internet in under 5 minutes.
-- [material-components-android](https://github.com/material-components/material-components-android) — Mobile Applications — Public GitHub software project in Mobile Applications.
-- [MaterialDrawer](https://github.com/mikepenz/MaterialDrawer) — Mobile Applications — Public GitHub software project in Mobile Applications.
-- [materialshell](https://github.com/carloscuesta/materialshell) — Developer Tools — Public GitHub software project in Developer Tools.
-- [maven](https://github.com/apache/maven) — Other Software — Apache Maven core
-- [maven-wrapper](https://github.com/apache/maven-wrapper) — Other Software — Apache Maven Wrapper
-- [mcfly](https://github.com/cantino/mcfly) — Developer Tools — Public GitHub software project in Developer Tools.
-- [mcp-go](https://github.com/mark3labs/mcp-go) — Artificial Intelligence — A Go implementation of the Model Context Protocol (MCP), enabling seamless integration between LLM applications and external data sources and tools.
-- [mealybug-tearoom-tests](https://github.com/mattcurrie/mealybug-tearoom-tests) — Games — Public GitHub software project in Games.

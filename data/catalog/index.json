@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T18:20:49Z",
-  "count": 650,
+  "generated_at": "2026-12-06T18:22:30Z",
+  "count": 660,
   "shard_size": 500,
   "categories": [
     {
@@ -152,11 +152,11 @@
     {
       "category": "Other Software",
       "slug": "other-software",
-      "count": 229,
+      "count": 235,
       "shards": [
         {
           "path": "data/catalog/shards/other-software-0001.json",
-          "count": 229
+          "count": 235
         }
       ]
     },
@@ -185,22 +185,22 @@
     {
       "category": "Security and Privacy",
       "slug": "security-and-privacy",
-      "count": 50,
+      "count": 53,
       "shards": [
         {
           "path": "data/catalog/shards/security-and-privacy-0001.json",
-          "count": 50
+          "count": 53
         }
       ]
     },
     {
       "category": "Web Applications",
       "slug": "web-applications",
-      "count": 20,
+      "count": 21,
       "shards": [
         {
           "path": "data/catalog/shards/web-applications-0001.json",
-          "count": 20
+          "count": 21
         }
       ]
     }

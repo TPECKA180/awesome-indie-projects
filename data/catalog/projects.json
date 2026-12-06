@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T18:20:49Z",
+  "generated_at": "2026-12-06T18:22:30Z",
   "projects": [
     {
       "repository_id": 976661020,
@@ -26668,6 +26668,309 @@
         "web"
       ],
       "url": "https://github.com/elixir-plug/plug",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:22:12Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Web Applications",
+      "description": "Public GitHub software project in Web Applications.",
+      "name": "casbin-python-fastapi-casbin-auth",
+      "owner_id": 47359,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:22:12Z",
+        "source_commit_sha": "2e59a429d2f5cb81d1c689961f725a78e0370667",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "mjhea0/awesome-fastapi",
+        "source_url": "https://github.com/mjhea0/awesome-fastapi"
+      },
+      "repository_id": 887007417,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "abac",
+        "acl",
+        "auth",
+        "authorization",
+        "casbin"
+      ],
+      "url": "https://github.com/apache/casbin-python-fastapi-casbin-auth",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:22:12Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "fastapi-cloudauth",
+      "owner_id": 41147016,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:22:12Z",
+        "source_commit_sha": "2e59a429d2f5cb81d1c689961f725a78e0370667",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "mjhea0/awesome-fastapi",
+        "source_url": "https://github.com/mjhea0/awesome-fastapi"
+      },
+      "repository_id": 283286373,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "auth0",
+        "aws-cognito",
+        "fastapi",
+        "fastapi-cloudauth",
+        "firebase-authentication"
+      ],
+      "url": "https://github.com/tokusumi/fastapi-cloudauth",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:22:12Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "fastapi_login",
+      "owner_id": 28159111,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:22:12Z",
+        "source_commit_sha": "2e59a429d2f5cb81d1c689961f725a78e0370667",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "mjhea0/awesome-fastapi",
+        "source_url": "https://github.com/mjhea0/awesome-fastapi"
+      },
+      "repository_id": 216593146,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "fastapi",
+        "plugin",
+        "python3"
+      ],
+      "url": "https://github.com/maxrdu/fastapi_login",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:22:12Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "flask-login",
+      "owner_id": 74351,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:22:12Z",
+        "source_commit_sha": "2e59a429d2f5cb81d1c689961f725a78e0370667",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "mjhea0/awesome-fastapi",
+        "source_url": "https://github.com/mjhea0/awesome-fastapi"
+      },
+      "repository_id": 3687291,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "authentication",
+        "login-system",
+        "session-management"
+      ],
+      "url": "https://github.com/maxcountryman/flask-login",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:22:12Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "fastapi-jwt-auth",
+      "owner_id": 33957651,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:22:12Z",
+        "source_commit_sha": "2e59a429d2f5cb81d1c689961f725a78e0370667",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "mjhea0/awesome-fastapi",
+        "source_url": "https://github.com/mjhea0/awesome-fastapi"
+      },
+      "repository_id": 281911261,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "authorization",
+        "fastapi",
+        "fastapi-extension",
+        "fastapi-jwt",
+        "jwt"
+      ],
+      "url": "https://github.com/IndominusByte/fastapi-jwt-auth",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:22:12Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "flask-jwt-extended",
+      "owner_id": 238933,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:22:12Z",
+        "source_commit_sha": "2e59a429d2f5cb81d1c689961f725a78e0370667",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "mjhea0/awesome-fastapi",
+        "source_url": "https://github.com/mjhea0/awesome-fastapi"
+      },
+      "repository_id": 68146968,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "flask",
+        "flask-jwt",
+        "flask-jwt-extended",
+        "jwt"
+      ],
+      "url": "https://github.com/vimalloc/flask-jwt-extended",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:22:12Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Security and Privacy",
+      "description": "Public GitHub software project in Security and Privacy.",
+      "name": "fastapi-permissions",
+      "owner_id": 1139075,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:22:12Z",
+        "source_commit_sha": "2e59a429d2f5cb81d1c689961f725a78e0370667",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "mjhea0/awesome-fastapi",
+        "source_url": "https://github.com/mjhea0/awesome-fastapi"
+      },
+      "repository_id": 197850677,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "security"
+      ],
+      "url": "https://github.com/holgi/fastapi-permissions",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:22:12Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Security and Privacy",
+      "description": "Public GitHub software project in Security and Privacy.",
+      "name": "fastapi-security",
+      "owner_id": 190835,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:22:12Z",
+        "source_commit_sha": "2e59a429d2f5cb81d1c689961f725a78e0370667",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "mjhea0/awesome-fastapi",
+        "source_url": "https://github.com/mjhea0/awesome-fastapi"
+      },
+      "repository_id": 238951091,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "security"
+      ],
+      "url": "https://github.com/jacobsvante/fastapi-security",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:22:12Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Security and Privacy",
+      "description": "Public GitHub software project in Security and Privacy.",
+      "name": "fastapi_simple_security",
+      "owner_id": 8489650,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:22:12Z",
+        "source_commit_sha": "2e59a429d2f5cb81d1c689961f725a78e0370667",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "mjhea0/awesome-fastapi",
+        "source_url": "https://github.com/mjhea0/awesome-fastapi"
+      },
+      "repository_id": 290704924,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "security"
+      ],
+      "url": "https://github.com/mrtolkien/fastapi_simple_security",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:22:12Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "fastapi-users",
+      "owner_id": 89578248,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:22:12Z",
+        "source_commit_sha": "2e59a429d2f5cb81d1c689961f725a78e0370667",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "mjhea0/awesome-fastapi",
+        "source_url": "https://github.com/mjhea0/awesome-fastapi"
+      },
+      "repository_id": 213025388,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "async",
+        "asyncio",
+        "fastapi",
+        "fastapi-users",
+        "python"
+      ],
+      "url": "https://github.com/fastapi-users/fastapi-users",
       "verification_status": "Discovered"
     }
   ]
