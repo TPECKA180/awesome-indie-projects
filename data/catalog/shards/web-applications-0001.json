@@ -1,10 +1,47 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T17:05:57Z",
+  "generated_at": "2026-12-06T17:08:09Z",
   "category": "Web Applications",
   "offset": 0,
-  "count": 13,
+  "count": 14,
   "projects": [
+    {
+      "repository_id": 31722200,
+      "name": "bdr",
+      "url": "https://github.com/2ndQuadrant/bdr",
+      "description": "Public GitHub software project in Web Applications.",
+      "github_description": "",
+      "category": "Web Applications",
+      "topics": [
+        "web"
+      ],
+      "github_topics": [
+        "web"
+      ],
+      "aip_tags": [
+        "web"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T17:07:47Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T17:07:47Z",
+        "source_commit_sha": "cf91cac12b21903949f054107a6c7b559765764d",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "dhamaniasad/awesome-postgres",
+        "source_url": "https://github.com/dhamaniasad/awesome-postgres"
+      }
+    },
     {
       "repository_id": 71215156,
       "name": "CTFWriteupScrapper",

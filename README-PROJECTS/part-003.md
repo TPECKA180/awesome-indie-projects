@@ -2,6 +2,9 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [gologin](https://github.com/dghubble/gologin) — Other Software — Go login handlers for authentication providers (OAuth1, OAuth2)
+- [GoModel](https://github.com/ENTERPILOT/GoModel) — Artificial Intelligence — AI gateway / AI control plane / AI proxy written in Go. Unified OpenAI-compatible and Anthropic-compatible API for OpenAI, Anthropic, Gemini, Groq, xAI, Ollama, vLLM and more. A LiteLLM alternative with observability, guardrails, streaming,
+- [google-cloud-java](https://github.com/googleapis/google-cloud-java) — Libraries and Frameworks — Google Cloud Client Library for Java
 - [google-java-format](https://github.com/google/google-java-format) — Other Software — Reformats Java source code to comply with Google Java Style.
 - [googler](https://github.com/jarun/googler) — Developer Tools — Public GitHub software project in Developer Tools.
 - [googlr](https://github.com/Astranno/googlr) — Desktop Applications — Public GitHub software project in Desktop Applications.
@@ -99,6 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [k](https://github.com/lingtalfi/k) — Other Software — Public GitHub software project in Other Software.
 - [kaconf](https://github.com/mariomac/kaconf) — Other Software — Public GitHub software project in Other Software.
 - [KafClaw](https://github.com/KafClaw/KafClaw) — Artificial Intelligence — 🦾 Ultra-compact agent framework for Kafka in Go. Operate a distributed swarm.
-- [keen-code](https://github.com/mochow13/keen-code) — Other Software — A context-aware terminal-based coding agent written in Go. Supports multiple-providers, MCPs, Subagents, Agent Skills, controllable tool output retention, hashline edits, and more.
-- [keto](https://github.com/ory/keto) — Libraries and Frameworks — The most scalable and customizable permission server on the market. Fix your slow or broken permission system with Google's proven "Zanzibar" approach. Supports ACL, RBAC, and more. Written in Go, cloud native, headless, API-first. Availabl
-- [kitql](https://github.com/jycouet/kitql) — Other Software — Public GitHub software project in Other Software.

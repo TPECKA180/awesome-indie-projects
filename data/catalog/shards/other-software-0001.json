@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T17:05:57Z",
+  "generated_at": "2026-12-06T17:08:09Z",
   "category": "Other Software",
   "offset": 0,
-  "count": 169,
+  "count": 173,
   "projects": [
     {
       "repository_id": 40328394,
@@ -5710,6 +5710,55 @@
       }
     },
     {
+      "repository_id": 38744670,
+      "name": "patroni",
+      "url": "https://github.com/patroni/patroni",
+      "description": "Public GitHub software project in Other Software.",
+      "github_description": "",
+      "category": "Other Software",
+      "topics": [
+        "consul",
+        "etcd",
+        "failover",
+        "haproxy",
+        "high-availability"
+      ],
+      "github_topics": [
+        "consul",
+        "etcd",
+        "failover",
+        "haproxy",
+        "high-availability"
+      ],
+      "aip_tags": [
+        "consul",
+        "etcd",
+        "failover",
+        "haproxy",
+        "high-availability"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T17:07:47Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T17:07:47Z",
+        "source_commit_sha": "cf91cac12b21903949f054107a6c7b559765764d",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "dhamaniasad/awesome-postgres",
+        "source_url": "https://github.com/dhamaniasad/awesome-postgres"
+      }
+    },
+    {
       "repository_id": 5282021,
       "name": "peda",
       "url": "https://github.com/longld/peda",
@@ -5746,6 +5795,43 @@
         "source_license": "CC0-1.0",
         "discovered_at": "2026-12-05T15:37:49Z",
         "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 28002343,
+      "name": "pglookout",
+      "url": "https://github.com/Aiven-Open/pglookout",
+      "description": "Public GitHub software project in Other Software.",
+      "github_description": "",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "github_topics": [
+        "open-source"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T17:07:47Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T17:07:47Z",
+        "source_commit_sha": "cf91cac12b21903949f054107a6c7b559765764d",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "dhamaniasad/awesome-postgres",
+        "source_url": "https://github.com/dhamaniasad/awesome-postgres"
       }
     },
     {
@@ -6803,6 +6889,43 @@
       }
     },
     {
+      "repository_id": 583373845,
+      "name": "spock",
+      "url": "https://github.com/pgEdge/spock",
+      "description": "Public GitHub software project in Other Software.",
+      "github_description": "",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "github_topics": [
+        "open-source"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T17:07:47Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T17:07:47Z",
+        "source_commit_sha": "cf91cac12b21903949f054107a6c7b559765764d",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "dhamaniasad/awesome-postgres",
+        "source_url": "https://github.com/dhamaniasad/awesome-postgres"
+      }
+    },
+    {
       "repository_id": 72889410,
       "name": "spotbugs",
       "url": "https://github.com/spotbugs/spotbugs",
@@ -6855,6 +6978,55 @@
         "source_license": "CC-BY-SA-4.0",
         "discovered_at": "2026-12-05T15:28:48Z",
         "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 43884372,
+      "name": "stolon",
+      "url": "https://github.com/sorintlab/stolon",
+      "description": "Public GitHub software project in Other Software.",
+      "github_description": "",
+      "category": "Other Software",
+      "topics": [
+        "cloud-native",
+        "consul",
+        "data-consistency",
+        "declarative-config",
+        "disaster-recovery"
+      ],
+      "github_topics": [
+        "cloud-native",
+        "consul",
+        "data-consistency",
+        "declarative-config",
+        "disaster-recovery"
+      ],
+      "aip_tags": [
+        "cloud-native",
+        "consul",
+        "data-consistency",
+        "declarative-config",
+        "disaster-recovery"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T17:07:47Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T17:07:47Z",
+        "source_commit_sha": "cf91cac12b21903949f054107a6c7b559765764d",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "dhamaniasad/awesome-postgres",
+        "source_url": "https://github.com/dhamaniasad/awesome-postgres"
       }
     },
     {

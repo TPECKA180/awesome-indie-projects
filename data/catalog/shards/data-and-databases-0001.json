@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T17:05:57Z",
+  "generated_at": "2026-12-06T17:08:09Z",
   "category": "Data and Databases",
   "offset": 0,
-  "count": 34,
+  "count": 38,
   "projects": [
     {
       "repository_id": 1275391149,
@@ -227,6 +227,98 @@
         "source_license": "CC-BY-SA-4.0",
         "source_repository": "akullpp/awesome-java",
         "source_url": "https://github.com/akullpp/awesome-java"
+      }
+    },
+    {
+      "repository_id": 190206784,
+      "name": "autobase",
+      "url": "https://github.com/autobase-tech/autobase",
+      "description": "Public GitHub software project in Data and Databases.",
+      "github_description": "",
+      "category": "Data and Databases",
+      "topics": [
+        "auto-failover",
+        "autobase",
+        "automation",
+        "cluster",
+        "database"
+      ],
+      "github_topics": [
+        "auto-failover",
+        "autobase",
+        "automation",
+        "cluster",
+        "database"
+      ],
+      "aip_tags": [
+        "auto-failover",
+        "autobase",
+        "automation",
+        "cluster",
+        "database"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T17:07:47Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T17:07:47Z",
+        "source_commit_sha": "cf91cac12b21903949f054107a6c7b559765764d",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "dhamaniasad/awesome-postgres",
+        "source_url": "https://github.com/dhamaniasad/awesome-postgres"
+      }
+    },
+    {
+      "repository_id": 40072159,
+      "name": "awesome-postgres",
+      "url": "https://github.com/dhamaniasad/awesome-postgres",
+      "description": "Public GitHub software project in Data and Databases.",
+      "github_description": "",
+      "category": "Data and Databases",
+      "topics": [
+        "database",
+        "postgres",
+        "postgresql"
+      ],
+      "github_topics": [
+        "database",
+        "postgres",
+        "postgresql"
+      ],
+      "aip_tags": [
+        "database",
+        "postgres",
+        "postgresql"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T17:07:47Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T17:07:47Z",
+        "source_commit_sha": "cf91cac12b21903949f054107a6c7b559765764d",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "dhamaniasad/awesome-postgres",
+        "source_url": "https://github.com/dhamaniasad/awesome-postgres"
       }
     },
     {
@@ -1005,6 +1097,55 @@
       }
     },
     {
+      "repository_id": 51014260,
+      "name": "PAF",
+      "url": "https://github.com/ClusterLabs/PAF",
+      "description": "Public GitHub software project in Data and Databases.",
+      "github_description": "",
+      "category": "Data and Databases",
+      "topics": [
+        "failover",
+        "high-availability",
+        "pacemaker",
+        "paf",
+        "postgres"
+      ],
+      "github_topics": [
+        "failover",
+        "high-availability",
+        "pacemaker",
+        "paf",
+        "postgres"
+      ],
+      "aip_tags": [
+        "failover",
+        "high-availability",
+        "pacemaker",
+        "paf",
+        "postgres"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T17:07:47Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T17:07:47Z",
+        "source_commit_sha": "cf91cac12b21903949f054107a6c7b559765764d",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "dhamaniasad/awesome-postgres",
+        "source_url": "https://github.com/dhamaniasad/awesome-postgres"
+      }
+    },
+    {
       "repository_id": 20473418,
       "name": "phoenix",
       "url": "https://github.com/apache/phoenix",
@@ -1076,6 +1217,55 @@
         "source_license": "CC0-1.0",
         "source_repository": "chentsulin/awesome-graphql",
         "source_url": "https://github.com/chentsulin/awesome-graphql"
+      }
+    },
+    {
+      "repository_id": 2180048,
+      "name": "repmgr",
+      "url": "https://github.com/EnterpriseDB/repmgr",
+      "description": "Public GitHub software project in Data and Databases.",
+      "github_description": "",
+      "category": "Data and Databases",
+      "topics": [
+        "autofailover",
+        "cluster",
+        "failover",
+        "ha",
+        "postgres"
+      ],
+      "github_topics": [
+        "autofailover",
+        "cluster",
+        "failover",
+        "ha",
+        "postgres"
+      ],
+      "aip_tags": [
+        "autofailover",
+        "cluster",
+        "failover",
+        "ha",
+        "postgres"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T17:07:47Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T17:07:47Z",
+        "source_commit_sha": "cf91cac12b21903949f054107a6c7b559765764d",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "dhamaniasad/awesome-postgres",
+        "source_url": "https://github.com/dhamaniasad/awesome-postgres"
       }
     },
     {

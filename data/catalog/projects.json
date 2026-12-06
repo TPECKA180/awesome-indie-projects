@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T17:05:57Z",
+  "generated_at": "2026-12-06T17:08:09Z",
   "projects": [
     {
       "repository_id": 976661020,
@@ -21794,6 +21794,280 @@
         "devops-tools"
       ],
       "url": "https://github.com/SquadcastHub/awesome-sre-tools",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T17:07:47Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Data and Databases",
+      "description": "Public GitHub software project in Data and Databases.",
+      "name": "awesome-postgres",
+      "owner_id": 4560482,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T17:07:47Z",
+        "source_commit_sha": "cf91cac12b21903949f054107a6c7b559765764d",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "dhamaniasad/awesome-postgres",
+        "source_url": "https://github.com/dhamaniasad/awesome-postgres"
+      },
+      "repository_id": 40072159,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "database",
+        "postgres",
+        "postgresql"
+      ],
+      "url": "https://github.com/dhamaniasad/awesome-postgres",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T17:07:47Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Data and Databases",
+      "description": "Public GitHub software project in Data and Databases.",
+      "name": "autobase",
+      "owner_id": 271059185,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T17:07:47Z",
+        "source_commit_sha": "cf91cac12b21903949f054107a6c7b559765764d",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "dhamaniasad/awesome-postgres",
+        "source_url": "https://github.com/dhamaniasad/awesome-postgres"
+      },
+      "repository_id": 190206784,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "auto-failover",
+        "autobase",
+        "automation",
+        "cluster",
+        "database"
+      ],
+      "url": "https://github.com/autobase-tech/autobase",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T17:07:47Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Web Applications",
+      "description": "Public GitHub software project in Web Applications.",
+      "name": "bdr",
+      "owner_id": 898233,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T17:07:47Z",
+        "source_commit_sha": "cf91cac12b21903949f054107a6c7b559765764d",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "dhamaniasad/awesome-postgres",
+        "source_url": "https://github.com/dhamaniasad/awesome-postgres"
+      },
+      "repository_id": 31722200,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "web"
+      ],
+      "url": "https://github.com/2ndQuadrant/bdr",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T17:07:47Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "patroni",
+      "owner_id": 141222901,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T17:07:47Z",
+        "source_commit_sha": "cf91cac12b21903949f054107a6c7b559765764d",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "dhamaniasad/awesome-postgres",
+        "source_url": "https://github.com/dhamaniasad/awesome-postgres"
+      },
+      "repository_id": 38744670,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "consul",
+        "etcd",
+        "failover",
+        "haproxy",
+        "high-availability"
+      ],
+      "url": "https://github.com/patroni/patroni",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T17:07:47Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "spock",
+      "owner_id": 112007662,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T17:07:47Z",
+        "source_commit_sha": "cf91cac12b21903949f054107a6c7b559765764d",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "dhamaniasad/awesome-postgres",
+        "source_url": "https://github.com/dhamaniasad/awesome-postgres"
+      },
+      "repository_id": 583373845,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "open-source"
+      ],
+      "url": "https://github.com/pgEdge/spock",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T17:07:47Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "stolon",
+      "owner_id": 13370318,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T17:07:47Z",
+        "source_commit_sha": "cf91cac12b21903949f054107a6c7b559765764d",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "dhamaniasad/awesome-postgres",
+        "source_url": "https://github.com/dhamaniasad/awesome-postgres"
+      },
+      "repository_id": 43884372,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "cloud-native",
+        "consul",
+        "data-consistency",
+        "declarative-config",
+        "disaster-recovery"
+      ],
+      "url": "https://github.com/sorintlab/stolon",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T17:07:47Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "pglookout",
+      "owner_id": 137087830,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T17:07:47Z",
+        "source_commit_sha": "cf91cac12b21903949f054107a6c7b559765764d",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "dhamaniasad/awesome-postgres",
+        "source_url": "https://github.com/dhamaniasad/awesome-postgres"
+      },
+      "repository_id": 28002343,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "open-source"
+      ],
+      "url": "https://github.com/Aiven-Open/pglookout",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T17:07:47Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Data and Databases",
+      "description": "Public GitHub software project in Data and Databases.",
+      "name": "repmgr",
+      "owner_id": 7386129,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T17:07:47Z",
+        "source_commit_sha": "cf91cac12b21903949f054107a6c7b559765764d",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "dhamaniasad/awesome-postgres",
+        "source_url": "https://github.com/dhamaniasad/awesome-postgres"
+      },
+      "repository_id": 2180048,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "autofailover",
+        "cluster",
+        "failover",
+        "ha",
+        "postgres"
+      ],
+      "url": "https://github.com/EnterpriseDB/repmgr",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T17:07:47Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Data and Databases",
+      "description": "Public GitHub software project in Data and Databases.",
+      "name": "PAF",
+      "owner_id": 574912,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T17:07:47Z",
+        "source_commit_sha": "cf91cac12b21903949f054107a6c7b559765764d",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "dhamaniasad/awesome-postgres",
+        "source_url": "https://github.com/dhamaniasad/awesome-postgres"
+      },
+      "repository_id": 51014260,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "failover",
+        "high-availability",
+        "pacemaker",
+        "paf",
+        "postgres"
+      ],
+      "url": "https://github.com/ClusterLabs/PAF",
       "verification_status": "Discovered"
     }
   ]

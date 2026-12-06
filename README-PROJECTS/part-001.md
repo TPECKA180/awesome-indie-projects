@@ -37,6 +37,7 @@ Generated from `data/catalog/projects.json`.
 - [authboss](https://github.com/aarondl/authboss) — Other Software — The boss of http auth.
 - [authula](https://github.com/Authula/authula) — Libraries and Frameworks — An open-source authentication solution that scales with you. Embed it as a library in your Go app, or run it as a standalone auth server with any tech stack.
 - [auto](https://github.com/google/auto) — Other Software — A collection of source code generators for Java.
+- [autobase](https://github.com/autobase-tech/autobase) — Data and Databases — Public GitHub software project in Data and Databases.
 - [autoenv](https://github.com/hyperupcall/autoenv) — Developer Tools — Public GitHub software project in Developer Tools.
 - [avaje-config](https://github.com/avaje/avaje-config) — Other Software — Public GitHub software project in Other Software.
 - [avaje-http](https://github.com/avaje/avaje-http) — Other Software — Controller generation for Javalin, Jex, and Helidon SE
@@ -47,6 +48,7 @@ Generated from `data/catalog/projects.json`.
 - [awesome-docker](https://github.com/veggiemonk/awesome-docker) — Other Software — Public GitHub software project in Other Software.
 - [awesome-go](https://github.com/avelino/awesome-go) — Libraries and Frameworks — A curated list of awesome Go frameworks, libraries and software
 - [awesome-perl](https://github.com/hachiojipm/awesome-perl) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
+- [awesome-postgres](https://github.com/dhamaniasad/awesome-postgres) — Data and Databases — Public GitHub software project in Data and Databases.
 - [awesome-python](https://github.com/vinta/awesome-python) — Other Software — The definitive list that answers "I want to do X in Python, which tool should I use?"
 - [awesome-sre-tools](https://github.com/SquadcastHub/awesome-sre-tools) — Other Software — Public GitHub software project in Other Software.
 - [awesomecicd](https://github.com/awsomecicd/awesomecicd) — Other Software — Public GitHub software project in Other Software.
@@ -55,6 +57,7 @@ Generated from `data/catalog/projects.json`.
 - [bartib](https://github.com/nikolassv/bartib) — Developer Tools — Public GitHub software project in Developer Tools.
 - [bashhub-client](https://github.com/rcaloras/bashhub-client) — Developer Tools — Public GitHub software project in Developer Tools.
 - [bazel](https://github.com/bazelbuild/bazel) — Other Software — a fast, scalable, multi-language and extensible build system
+- [bdr](https://github.com/2ndQuadrant/bdr) — Web Applications — Public GitHub software project in Web Applications.
 - [beep](https://github.com/gopxl/beep) — Libraries and Frameworks — A little package that brings sound to any Go application. Suitable for playback and audio-processing.
 - [bettercap](https://github.com/bettercap/bettercap) — Security and Privacy — The Swiss Army knife for 802.11, BLE, HID, CAN-bus, IPv4 and IPv6 networks reconnaissance and MITM attacks.
 - [binwalk](https://github.com/ReFirmLabs/binwalk) — Hardware and Embedded — Firmware Analysis Tool
@@ -99,6 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [cool-retro-term](https://github.com/Swordfish90/cool-retro-term) — Desktop Applications — Public GitHub software project in Desktop Applications.
 - [core](https://github.com/Smeldr/core) — Artificial Intelligence — Keeps decisions coherent when people and AI agents move fast. A searchable graph of your decisions: who decided, what is in force, what builds on what. Rights set per domain and area, MCP-native, optional merge gates. Self-hosted and open s
 - [CosId](https://github.com/Ahoo-Wang/CosId) — Other Software — Public GitHub software project in Other Software.
-- [cosmo](https://github.com/wundergraph/cosmo) — Other Software — Public GitHub software project in Other Software.
-- [cqengine-next](https://github.com/MSaifAsif/cqengine-next) — Other Software — Public GitHub software project in Other Software.
-- [creddump](https://github.com/moyix/creddump) — Other Software — Automatically exported from code.google.com/p/creddump
