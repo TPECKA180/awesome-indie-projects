@@ -16,6 +16,7 @@ Generated from `data/catalog/projects.json`.
 - [anahata-asi](https://github.com/anahata-os/anahata-asi) — Desktop Applications — Anahata ASI - Artificial Super Intelligence - Cross-Platform, Modular, Enterprise Ready, Open Source, Pure Java, AGI and ASI Containers. Context Window Garbage Collector, Stateful Toolkits, Flight Recorder. Autonomous Observable Auditable J
 - [androguard](https://github.com/androguard/androguard) — Mobile Applications — Reverse engineering and pentesting for Android applications
 - [angr](https://github.com/angr/angr) — Other Software — A powerful and user-friendly binary analysis platform!
+- [antlr4](https://github.com/antlr/antlr4) — Other Software — Public GitHub software project in Other Software.
 - [apk2gold](https://github.com/lxdvs/apk2gold) — Mobile Applications — CLI tool for decompiling Android apps to Java. It does resources! It does Java! Its real easy!
 - [ara](https://github.com/xmor/ara) — Artificial Intelligence — ARA — Agent Runtime Architecture: Java 21 framework for building autonomous AI agents and multi-agent systems. LLM integration, tool calling, deterministic I/O contracts, RAG and human-in-the-loop. On Maven Central (io.github.xmor).
 - [ArchUnit](https://github.com/TNG/ArchUnit) — Libraries and Frameworks — A Java architecture test library, to specify and assert architecture rules in plain Java
@@ -23,6 +24,7 @@ Generated from `data/catalog/projects.json`.
 - [authboss](https://github.com/aarondl/authboss) — Other Software — The boss of http auth.
 - [authula](https://github.com/Authula/authula) — Libraries and Frameworks — An open-source authentication solution that scales with you. Embed it as a library in your Go app, or run it as a standalone auth server with any tech stack.
 - [auto](https://github.com/google/auto) — Other Software — A collection of source code generators for Java.
+- [avaje-config](https://github.com/avaje/avaje-config) — Other Software — Public GitHub software project in Other Software.
 - [avaje-http](https://github.com/avaje/avaje-http) — Other Software — Controller generation for Javalin, Jex, and Helidon SE
 - [awesome-ctf](https://github.com/apsdehal/awesome-ctf) — Security and Privacy — A curated list of CTF frameworks, libraries, resources and softwares
 - [awesome-go](https://github.com/avelino/awesome-go) — Libraries and Frameworks — A curated list of awesome Go frameworks, libraries and software
@@ -33,6 +35,7 @@ Generated from `data/catalog/projects.json`.
 - [beep](https://github.com/gopxl/beep) — Libraries and Frameworks — A little package that brings sound to any Go application. Suitable for playback and audio-processing.
 - [bettercap](https://github.com/bettercap/bettercap) — Security and Privacy — The Swiss Army knife for 802.11, BLE, HID, CAN-bus, IPv4 and IPv6 networks reconnaissance and MITM attacks.
 - [binwalk](https://github.com/ReFirmLabs/binwalk) — Hardware and Embedded — Firmware Analysis Tool
+- [BoofCV](https://github.com/lessthanoptimal/BoofCV) — Mobile Applications — Public GitHub software project in Mobile Applications.
 - [boomerang](https://github.com/BoomerangDecompiler/boomerang) — Other Software — Boomerang Decompiler - Fighting the code-rot :)
 - [branca](https://github.com/essentialkaos/branca) — Libraries and Frameworks — Authenticated encrypted API tokens (IETF XChaCha20-Poly1305 AEAD) for Golang
 - [branca-spec](https://github.com/tuupola/branca-spec) — Libraries and Frameworks — Authenticated and encrypted API tokens using modern crypto
@@ -55,6 +58,7 @@ Generated from `data/catalog/projects.json`.
 - [core](https://github.com/Smeldr/core) — Artificial Intelligence — Keeps decisions coherent when people and AI agents move fast. A searchable graph of your decisions: who decided, what is in force, what builds on what. Rights set per domain and area, MCP-native, optional merge gates. Self-hosted and open s
 - [creddump](https://github.com/moyix/creddump) — Other Software — Automatically exported from code.google.com/p/creddump
 - [crewai-go](https://github.com/rhgs/crewai-go) — Artificial Intelligence — Orchestration of autonomous, collaborative AI agents in Go — an idiomatic Go port of CrewAI.
+- [CRUDGen](https://github.com/bariskokulu/CRUDGen) — Other Software — Public GitHub software project in Other Software.
 - [ctf-tools](https://github.com/zardus/ctf-tools) — Security and Privacy — Some setup scripts for security research tools.
 - [CTF-Writeups](https://github.com/HackThisSite/CTF-Writeups) — Security and Privacy — Things we learned from Capture The Flag hacking competitions we participated in.
 - [CTF-Writeups](https://github.com/0e85dc6eaf/CTF-Writeups) — Security and Privacy — Writeups/solutions
@@ -70,11 +74,13 @@ Generated from `data/catalog/projects.json`.
 - [delta-coverage-plugin](https://github.com/gw-kit/delta-coverage-plugin) — Developer Tools — Gradle plugin and CLI for computing code coverage of new/modified code based on a diff
 - [demovfuscator](https://github.com/leetonidas/demovfuscator) — Other Software — A work-in-progress deobfuscator for movfuscated binaries
 - [dependency-analysis-gradle-plugin](https://github.com/autonomousapps/dependency-analysis-gradle-plugin) — Mobile Applications — Gradle plugin for JVM projects written in Java, Kotlin, Groovy, or Scala; and Android projects written in Java or Kotlin. Provides advice for managing dependencies and other applied plugins
+- [devops-config-generator](https://github.com/Gohar01/devops-config-generator) — Other Software — Public GitHub software project in Other Software.
 - [dllinjector](https://github.com/OpenSecurityResearch/dllinjector) — Other Software — dll injection tool that implements various methods
 - [dnscat2](https://github.com/iagox86/dnscat2) — Other Software — Public GitHub software project in Other Software.
 - [docker-maven-plugin](https://github.com/fabric8io/docker-maven-plugin) — Other Software — Maven plugin for running and creating Docker images
 - [dokimos](https://github.com/dokimos-dev/dokimos) — Artificial Intelligence — LLM and agent evaluation for Java & Kotlin. Runs in JUnit and CI. Spring AI, LangChain4j, Koog, Embabel, and any LLM client.
 - [dvcs-ripper](https://github.com/kost/dvcs-ripper) — Web Applications — Rip web accessible (distributed) version control systems: SVN/GIT/HG...
+- [EasyEntityToDTO](https://github.com/Marcel091004/EasyEntityToDTO) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [echoCTF.RED](https://github.com/echoCTF/echoCTF.RED) — Security and Privacy — A platform to develop, run and administer CTF competitions. This is the online echoCTF.RED platform source code
 - [ehcache3](https://github.com/ehcache/ehcache3) — Other Software — Ehcache 3.x line
 - [ergo](https://github.com/ergo-services/ergo) — Libraries and Frameworks — An actor-based Framework with network transparency for creating event-driven architecture in Golang. Inspired by Erlang. Zero dependencies.
@@ -89,16 +95,10 @@ Generated from `data/catalog/projects.json`.
 - [gaad](https://github.com/Comcast/gaad) — Multimedia — GAAD (Go Advanced Audio Decoder)
 - [game](https://github.com/xelenonz/game) — Games — ROP Wargame repository
 - [gef](https://github.com/hugsy/gef) — Security and Privacy — GEF (GDB Enhanced Features) - a modern experience for GDB with advanced debugging capabilities for exploit devs & reverse engineers on Linux
+- [generator-jhipster](https://github.com/jhipster/generator-jhipster) — Web Applications — Public GitHub software project in Web Applications.
 - [genieacs-mcp](https://github.com/GeiserX/genieacs-mcp) — Other Software — MCP Server for GenieACS written in Go
 - [genkit](https://github.com/genkit-ai/genkit) — Artificial Intelligence — Open-source framework for building agentic apps in JavaScript, Go, Dart, and Python, built and used in production by Google
 - [git-commit-id-maven-plugin](https://github.com/git-commit-id/git-commit-id-maven-plugin) — Developer Tools — Maven plugin which includes build-time git repository information into an POJO / \*.properties). Make your apps tell you which version exactly they were built from! Priceless in large distributed deployments... :-)
 - [gleann](https://github.com/tevfik/gleann) — Artificial Intelligence — A lightweight, high-performance AI/RAG workspace and autonomous agent framework implemented in Go. Inspired by the Leann RAG backend architecture
 - [go-aac](https://github.com/tphakala/go-aac) — Multimedia — Pure-Go AAC-LC encoder and decoder, ported from FFmpeg. No cgo.
 - [go-audio-resampler](https://github.com/tphakala/go-audio-resampler) — Multimedia — High-quality audio resampling library for Go, based on libsoxr. Polyphase FIR filtering with Kaiser window design, SIMD acceleration, and professional-grade quality.
-- [go-flac](https://github.com/tphakala/go-flac) — Multimedia — Native, pure-Go SIMD-accelerated FLAC encoder and decoder
-- [go-githubauth](https://github.com/jferrl/go-githubauth) — Other Software — GitHub App authentication for Go: installation tokens, JWTs and PATs as oauth2.TokenSource, plus webhook signature verification and KMS/HSM signing
-- [go-guardian](https://github.com/shaj13/go-guardian) — Libraries and Frameworks — Go-Guardian is a golang library that provides a simple, clean, and idiomatic way to create powerful modern API and web authentication.
-- [go-iam](https://github.com/melvinodsa/go-iam) — Other Software — iam platform written in golang
-- [go-jose](https://github.com/go-jose/go-jose) — Other Software — An implementation of JOSE standards (JWE, JWS, JWT) in Go
-- [go-jwt](https://github.com/pardnchiu/go-jwt) — Libraries and Frameworks — (module) A Go JWT authentication library with refresh token rotation, Redis-backed revocation, and Gin middleware
-- [go-jwt](https://github.com/deatil/go-jwt) — Web Applications — A JWT (JSON Web Token) library for Go.

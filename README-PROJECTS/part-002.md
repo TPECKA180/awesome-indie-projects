@@ -2,6 +2,13 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [go-flac](https://github.com/tphakala/go-flac) — Multimedia — Native, pure-Go SIMD-accelerated FLAC encoder and decoder
+- [go-githubauth](https://github.com/jferrl/go-githubauth) — Other Software — GitHub App authentication for Go: installation tokens, JWTs and PATs as oauth2.TokenSource, plus webhook signature verification and KMS/HSM signing
+- [go-guardian](https://github.com/shaj13/go-guardian) — Libraries and Frameworks — Go-Guardian is a golang library that provides a simple, clean, and idiomatic way to create powerful modern API and web authentication.
+- [go-iam](https://github.com/melvinodsa/go-iam) — Other Software — iam platform written in golang
+- [go-jose](https://github.com/go-jose/go-jose) — Other Software — An implementation of JOSE standards (JWE, JWS, JWT) in Go
+- [go-jwt](https://github.com/pardnchiu/go-jwt) — Libraries and Frameworks — (module) A Go JWT authentication library with refresh token rotation, Redis-backed revocation, and Gin middleware
+- [go-jwt](https://github.com/deatil/go-jwt) — Web Applications — A JWT (JSON Web Token) library for Go.
 - [go-mpris](https://github.com/leberKleber/go-mpris) — Other Software — go mpris implementation
 - [go-opus](https://github.com/tphakala/go-opus) — Multimedia — Pure-Go Opus codec (RFC 6716), zero cgo. A bit-exact port of libopus, differential-tested against the C reference: the decoder passes all 12 RFC conformance vectors, and the CELT encoder produces byte-identical packets.
 - [go-resample](https://github.com/gojargo/go-resample) — Multimedia — Pure-Go high-quality audio sample-rate converter
@@ -29,9 +36,12 @@ Generated from `data/catalog/projects.json`.
 - [hollywood](https://github.com/anthdm/hollywood) — Other Software — Blazingly fast and light-weight Actor engine written in Golang
 - [hotplex](https://github.com/hrygo/hotplex) — Artificial Intelligence — HotPlex — Unified access layer for AI Coding Agent.
 - [id3v2](https://github.com/n10v/id3v2) — Multimedia — 🎵 ID3 decoding and encoding library for Go
+- [ImageJ](https://github.com/imagej/ImageJ) — Science — Public GitHub software project in Science.
+- [immutables](https://github.com/immutables/immutables) — Other Software — Public GitHub software project in Other Software.
 - [immuto](https://github.com/karunarathnad/immuto) — Other Software — Immuto - Java Records-first object mapper.An annotation processor generates type-safe mapper implementations at compile time; the generated code calls each target record's canonical constructor directly - zero runtime reflection, sealed cla
 - [infer](https://github.com/meta/infer) — Other Software — A static analyzer for Java, C, C++, and Objective-C
 - [infinispan](https://github.com/infinispan/infinispan) — Data and Databases — Infinispan is an open source data grid platform and highly scalable NoSQL cloud data store.
+- [j2objc](https://github.com/google/j2objc) — Mobile Applications — Public GitHub software project in Mobile Applications.
 - [jacoco](https://github.com/jacoco/jacoco) — Libraries and Frameworks — :microscope: Java Code Coverage Library
 - [jadx](https://github.com/skylot/jadx) — Mobile Applications — Dex to Java decompiler
 - [jamjet](https://github.com/jamjet-labs/jamjet) — Artificial Intelligence — The open-source safety layer for AI agents — block unsafe tool calls, require approval, enforce budgets, audit, replay.
@@ -43,7 +53,10 @@ Generated from `data/catalog/projects.json`.
 - [java-genai](https://github.com/googleapis/java-genai) — Artificial Intelligence — Google Gen AI Java SDK provides an interface for developers to integrate Google's generative models into their Java applications.
 - [java-operator-sdk](https://github.com/operator-framework/java-operator-sdk) — Libraries and Frameworks — Java SDK for building Kubernetes Operators
 - [java-sdk](https://github.com/modelcontextprotocol/java-sdk) — Libraries and Frameworks — The official Java SDK for Model Context Protocol servers and clients. Maintained in collaboration with Spring AI
+- [javacc](https://github.com/javacc/javacc) — Other Software — Public GitHub software project in Other Software.
+- [javacv](https://github.com/bytedeco/javacv) — Other Software — Public GitHub software project in Other Software.
 - [Javadoc-publisher.yml](https://github.com/MathieuSoysal/Javadoc-publisher.yml) — Other Software — Generate Javadoc from your maven/gradle project and deploy it with GitHub Page.
+- [javageci](https://github.com/verhas/javageci) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [javassist](https://github.com/jboss-javassist/javassist) — Other Software — Java bytecode engineering toolkit
 - [jbock](https://github.com/jbock-java/jbock) — Other Software — Reflectionless command line parser
 - [jbot](https://github.com/rampatra/jbot) — Other Software — Make Slack and Facebook Bots in Java.
@@ -51,14 +64,18 @@ Generated from `data/catalog/projects.json`.
 - [JDA](https://github.com/discord-jda/JDA) — Libraries and Frameworks — Java wrapper for the popular chat & VOIP service: Discord https://discord.com
 - [jeff](https://github.com/abraithwaite/jeff) — Web Applications — 🍍Jeff provides the simplest way to manage web sessions in Go.
 - [jetcache](https://github.com/alibaba/jetcache) — Libraries and Frameworks — JetCache is a Java cache framework.
+- [jflex](https://github.com/jflex-de/jflex) — Other Software — Public GitHub software project in Other Software.
 - [JHarmonizer](https://github.com/lemon-ant/JHarmonizer) — Developer Tools — Make Java source layout deterministic: reorder class members safely, keep accessors together, format java-source, and enforce style in CI.
 - [jib](https://github.com/GoogleContainerTools/jib) — Other Software — 🏗 Build container images for your Java applications.
 - [jkube](https://github.com/eclipse-jkube/jkube) — Other Software — Build and Deploy java applications on Kubernetes
 - [jline3](https://github.com/jline/jline3) — Developer Tools — JLine is a Java library for handling console input.
 - [jmolecules](https://github.com/xmolecules/jmolecules) — Libraries and Frameworks — Libraries to help developers express architectural abstractions in Java code
+- [joda-beans](https://github.com/JodaOrg/joda-beans) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [john](https://github.com/openwall/john) — Other Software — John the Ripper jumbo - advanced offline password cracker, which supports hundreds of hash and cipher types, and runs on many operating systems, CPUs, GPUs, and even some FPGAs
 - [jqassistant](https://github.com/jQAssistant/jqassistant) — Other Software — Your Software. Your Structures. Your Rules.
+- [jsonschema2pojo](https://github.com/joelittlejohn/jsonschema2pojo) — Data and Databases — Public GitHub software project in Data and Databases.
 - [jspecify](https://github.com/jspecify/jspecify) — Mobile Applications — An artifact of fully-specified annotations to power static-analysis checks, beginning with nullness analysis.
+- [jspecify-packageinfo-generator](https://github.com/bcaillard/jspecify-packageinfo-generator) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [juice-shop-ctf](https://github.com/juice-shop/juice-shop-ctf) — Security and Privacy — Tool to export Juice Shop challenges and hints in data format compatible with CTFd, RootTheBox or FBCTF
 - [jwt](https://github.com/pascaldekloe/jwt) — Web Applications — JSON Web Token library
 - [jwt](https://github.com/cristalhq/jwt) — Web Applications — Safe, simple and fast JSON Web Tokens for Go
@@ -82,23 +99,6 @@ Generated from `data/catalog/projects.json`.
 - [LocalAI](https://github.com/mudler/LocalAI) — Artificial Intelligence — LocalAI is the open-source AI engine. Run any model - LLMs, vision, voice, image, video - on any hardware. No GPU required.
 - [localaik](https://github.com/harshaneel/localaik) — Artificial Intelligence — localaik is a local compatibility server for a subset of the Gemini and OpenAI APIs. Run one container locally, point your SDK to it, and the proxy serves both protocol shapes on the same port for tests and development.
 - [loginsrv](https://github.com/qvest-digital/loginsrv) — Other Software — JWT login microservice with plugable backends such as OAuth2, Google, Github, htpasswd, osiam, ..
+- [lombok](https://github.com/projectlombok/lombok) — Other Software — Public GitHub software project in Other Software.
 - [Maker](https://github.com/cojen/Maker) — Other Software — Cojen/Maker is a lightweight, full-featured, low-level dynamic Java class generator designed for ease of use.
 - [malgo](https://github.com/gen2brain/malgo) — Multimedia — Mini audio library
-- [mapstruct](https://github.com/mapstruct/mapstruct) — Other Software — An annotation processor for generating type-safe bean mappers
-- [masscan](https://github.com/robertdavidgraham/masscan) — Other Software — TCP port scanner, spews SYN packets asynchronously, scanning entire Internet in under 5 minutes.
-- [maven](https://github.com/apache/maven) — Other Software — Apache Maven core
-- [maven-wrapper](https://github.com/apache/maven-wrapper) — Other Software — Apache Maven Wrapper
-- [mcp-go](https://github.com/mark3labs/mcp-go) — Artificial Intelligence — A Go implementation of the Model Context Protocol (MCP), enabling seamless integration between LLM applications and external data sources and tools.
-- [melange](https://github.com/pthm/melange) — Data and Databases — OpenFGA-to-PostgreSQL authorization compiler. Generates specialized SQL functions from .fga schemas that query your existing tables. Zero sync, always consistent.
-- [mellivora](https://github.com/Nakiami/mellivora) — Security and Privacy — Mellivora is a CTF engine written in PHP
-- [metasploit-framework](https://github.com/rapid7/metasploit-framework) — Libraries and Frameworks — Metasploit Framework
-- [minimp3](https://github.com/tosone/minimp3) — Other Software — Decode mp3 base on https://github.com/lieff/minimp3
-- [minio-java](https://github.com/minio/minio-java) — Libraries and Frameworks — MinIO Client SDK for Java
-- [mipt-ctf](https://github.com/xairy/mipt-ctf) — Security and Privacy — A small course on CTF (wargames) for beginners \[in Russian\]
-- [miro-mcp-server](https://github.com/olgasafonova/miro-mcp-server) — Artificial Intelligence — MCP server for controlling Miro whiteboards with AI assistants
-- [mkctf](https://github.com/koromodako/mkctf) — Security and Privacy — A CTF framework to create, build, deploy and monitor challenges
-- [modelmapper](https://github.com/modelmapper/modelmapper) — Other Software — Intelligent object mapping
-- [modernizer-maven-plugin](https://github.com/gaul/modernizer-maven-plugin) — Other Software — Detect uses of legacy Java APIs
-- [motherfucking-ctf](https://github.com/andreafioraldi/motherfucking-ctf) — Security and Privacy — What do we say to JavaScript? Not today! motherfuckingwebsite.com inspired CTF platform.
-- [music-theory](https://github.com/go-music-theory/music-theory) — Multimedia — Go models of Note, Scale, Chord and Key
-- [MutabilityDetector](https://github.com/MutabilityDetector/MutabilityDetector) — Other Software — Lightweight analysis tool for detecting mutability in Java classes

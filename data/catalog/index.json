@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T10:16:25Z",
-  "count": 298,
+  "generated_at": "2026-12-06T11:05:04Z",
+  "count": 308,
   "shard_size": 500,
   "categories": [
     {
@@ -30,11 +30,11 @@
     {
       "category": "Data and Databases",
       "slug": "data-and-databases",
-      "count": 8,
+      "count": 9,
       "shards": [
         {
           "path": "data/catalog/shards/data-and-databases-0001.json",
-          "count": 8
+          "count": 9
         }
       ]
     },
@@ -119,11 +119,11 @@
     {
       "category": "Mobile Applications",
       "slug": "mobile-applications",
-      "count": 10,
+      "count": 11,
       "shards": [
         {
           "path": "data/catalog/shards/mobile-applications-0001.json",
-          "count": 10
+          "count": 11
         }
       ]
     },
@@ -152,11 +152,11 @@
     {
       "category": "Other Software",
       "slug": "other-software",
-      "count": 92,
+      "count": 99,
       "shards": [
         {
           "path": "data/catalog/shards/other-software-0001.json",
-          "count": 92
+          "count": 99
         }
       ]
     },
@@ -174,8 +174,13 @@
     {
       "category": "Science",
       "slug": "science",
-      "count": 0,
-      "shards": []
+      "count": 1,
+      "shards": [
+        {
+          "path": "data/catalog/shards/science-0001.json",
+          "count": 1
+        }
+      ]
     },
     {
       "category": "Security and Privacy",
