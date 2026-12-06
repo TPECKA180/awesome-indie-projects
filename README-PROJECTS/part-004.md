@@ -2,6 +2,13 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [jwt](https://github.com/golang-jwt/jwt) — Security and Privacy — Go implementation of JSON Web Tokens (JWT).
+- [jwt-auth](https://github.com/adam-hanna/jwt-auth) — Web Applications — This package provides json web token (jwt) middleware for goLang http servers
+- [jwx](https://github.com/lestrrat-go/jwx) — Security and Privacy — Complete implementation of JWx (Javascript Object Signing and Encryption/JOSE) technologies for Go. #golang #jwt #jws #jwk #jwe
+- [k](https://github.com/supercrabtree/k) — Other Software — Public GitHub software project in Other Software.
+- [k](https://github.com/lingtalfi/k) — Other Software — Public GitHub software project in Other Software.
+- [kaconf](https://github.com/mariomac/kaconf) — Other Software — Public GitHub software project in Other Software.
+- [KafClaw](https://github.com/KafClaw/KafClaw) — Artificial Intelligence — 🦾 Ultra-compact agent framework for Kafka in Go. Operate a distributed swarm.
 - [keen-code](https://github.com/mochow13/keen-code) — Other Software — A context-aware terminal-based coding agent written in Go. Supports multiple-providers, MCPs, Subagents, Agent Skills, controllable tool output retention, hashline edits, and more.
 - [keto](https://github.com/ory/keto) — Libraries and Frameworks — The most scalable and customizable permission server on the market. Fix your slow or broken permission system with Google's proven "Zanzibar" approach. Supports ACL, RBAC, and more. Written in Go, cloud native, headless, API-first. Availabl
 - [kitql](https://github.com/jycouet/kitql) — Other Software — Public GitHub software project in Other Software.
@@ -95,10 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [pglookout](https://github.com/Aiven-Open/pglookout) — Other Software — Public GitHub software project in Other Software.
 - [phoenix](https://github.com/apache/phoenix) — Data and Databases — Public GitHub software project in Data and Databases.
 - [php-censor](https://github.com/php-censor/php-censor) — Other Software — Public GitHub software project in Other Software.
-- [picocli](https://github.com/remkop/picocli) — Developer Tools — Picocli is a modern framework for building powerful, user-friendly, GraalVM-enabled command line apps with ease. It supports colors, autocompletion, subcommands, and more. In 1 source file so apps can include as source & avoid adding a depe
-- [picoCTF](https://github.com/CyLabAcademy/picoCTF) — Other Software — The platform used to run picoCTF 2019. (deprecated)
-- [PINCE](https://github.com/korcankaraokcu/PINCE) — Other Software — Reverse engineering tool for Linux
-- [PinCTF](https://github.com/ChrisTheCoolHut/PinCTF) — Security and Privacy — Using Intel's PIN tool to solve CTF problems
-- [plasma](https://github.com/plasma-disassembler/plasma) — Other Software — Plasma is an interactive disassembler for x86/ARM/MIPS. It can generates indented pseudo-code with colored syntax.
-- [pmd](https://github.com/pmd/pmd) — Other Software — An extensible multilanguage static code analyzer.
-- [polyglot-maven](https://github.com/takari/polyglot-maven) — Other Software — Support alternative markup for Apache Maven POM files

@@ -46,6 +46,7 @@ Generated from `data/catalog/projects.json`.
 - [awesome-ci](https://github.com/ligurio/awesome-ci) — Developer Tools — Public GitHub software project in Developer Tools.
 - [awesome-ctf](https://github.com/apsdehal/awesome-ctf) — Security and Privacy — A curated list of CTF frameworks, libraries, resources and softwares
 - [awesome-docker](https://github.com/veggiemonk/awesome-docker) — Other Software — Public GitHub software project in Other Software.
+- [awesome-gbadev](https://github.com/gbadev-org/awesome-gbadev) — Games — Public GitHub software project in Games.
 - [awesome-go](https://github.com/avelino/awesome-go) — Libraries and Frameworks — A curated list of awesome Go frameworks, libraries and software
 - [awesome-perl](https://github.com/hachiojipm/awesome-perl) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [awesome-postgres](https://github.com/dhamaniasad/awesome-postgres) — Data and Databases — Public GitHub software project in Data and Databases.
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [cookiestxt](https://github.com/mengzhuo/cookiestxt) — Other Software — cookiestxt implement parser of cookies txt format
 - [cool-retro-term](https://github.com/Swordfish90/cool-retro-term) — Desktop Applications — Public GitHub software project in Desktop Applications.
 - [core](https://github.com/Smeldr/core) — Artificial Intelligence — Keeps decisions coherent when people and AI agents move fast. A searchable graph of your decisions: who decided, what is in force, what builds on what. Rights set per domain and area, MCP-native, optional merge gates. Self-hosted and open s
-- [CosId](https://github.com/Ahoo-Wang/CosId) — Other Software — Public GitHub software project in Other Software.

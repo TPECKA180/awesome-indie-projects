@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T17:08:09Z",
+  "generated_at": "2026-12-06T17:10:05Z",
   "category": "Other Software",
   "offset": 0,
-  "count": 173,
+  "count": 175,
   "projects": [
     {
       "repository_id": 40328394,
@@ -2224,6 +2224,43 @@
       }
     },
     {
+      "repository_id": 24279033,
+      "name": "gbe-plus",
+      "url": "https://github.com/shonumi/gbe-plus",
+      "description": "Public GitHub software project in Other Software.",
+      "github_description": "",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "github_topics": [
+        "open-source"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T17:09:47Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T17:09:47Z",
+        "source_commit_sha": "ce51ba2f7c6e44d8e4018379e07b205e3bfcd023",
+        "source_file": "README.md",
+        "source_license": "GPL-3.0",
+        "source_repository": "gbdev/awesome-gbdev",
+        "source_url": "https://github.com/gbdev/awesome-gbdev"
+      }
+    },
+    {
       "repository_id": 989073503,
       "name": "genieacs-mcp",
       "url": "https://github.com/GeiserX/genieacs-mcp",
@@ -2283,6 +2320,55 @@
         "source_license": "MIT",
         "discovered_at": "2026-12-05T15:42:49Z",
         "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 17496285,
+      "name": "giibiiadvance",
+      "url": "https://github.com/AntonioND/giibiiadvance",
+      "description": "Public GitHub software project in Other Software.",
+      "github_description": "",
+      "category": "Other Software",
+      "topics": [
+        "c",
+        "gameboy",
+        "gameboy-advance",
+        "gameboy-advance-emulator",
+        "gameboy-color"
+      ],
+      "github_topics": [
+        "c",
+        "gameboy",
+        "gameboy-advance",
+        "gameboy-advance-emulator",
+        "gameboy-color"
+      ],
+      "aip_tags": [
+        "c",
+        "gameboy",
+        "gameboy-advance",
+        "gameboy-advance-emulator",
+        "gameboy-color"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T17:09:47Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T17:09:47Z",
+        "source_commit_sha": "ce51ba2f7c6e44d8e4018379e07b205e3bfcd023",
+        "source_file": "README.md",
+        "source_license": "GPL-3.0",
+        "source_repository": "gbdev/awesome-gbdev",
+        "source_url": "https://github.com/gbdev/awesome-gbdev"
       }
     },
     {

@@ -1,10 +1,108 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T17:08:09Z",
+  "generated_at": "2026-12-06T17:10:05Z",
   "category": "Games",
   "offset": 0,
-  "count": 2,
+  "count": 5,
   "projects": [
+    {
+      "repository_id": 161929146,
+      "name": "awesome-gbadev",
+      "url": "https://github.com/gbadev-org/awesome-gbadev",
+      "description": "Public GitHub software project in Games.",
+      "github_description": "",
+      "category": "Games",
+      "topics": [
+        "awesome-list",
+        "emulator-development",
+        "game-boy-advance",
+        "gameboy-advance",
+        "gba"
+      ],
+      "github_topics": [
+        "awesome-list",
+        "emulator-development",
+        "game-boy-advance",
+        "gameboy-advance",
+        "gba"
+      ],
+      "aip_tags": [
+        "awesome-list",
+        "emulator-development",
+        "game-boy-advance",
+        "gameboy-advance",
+        "gba"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T17:09:47Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T17:09:47Z",
+        "source_commit_sha": "ce51ba2f7c6e44d8e4018379e07b205e3bfcd023",
+        "source_file": "README.md",
+        "source_license": "GPL-3.0",
+        "source_repository": "gbdev/awesome-gbdev",
+        "source_url": "https://github.com/gbdev/awesome-gbdev"
+      }
+    },
+    {
+      "repository_id": 453395661,
+      "name": "dmg-schematics",
+      "url": "https://github.com/msinger/dmg-schematics",
+      "description": "Public GitHub software project in Games.",
+      "github_description": "",
+      "category": "Games",
+      "topics": [
+        "asic",
+        "chip",
+        "dmg-001",
+        "dmg-cpu",
+        "electronics"
+      ],
+      "github_topics": [
+        "asic",
+        "chip",
+        "dmg-001",
+        "dmg-cpu",
+        "electronics"
+      ],
+      "aip_tags": [
+        "asic",
+        "chip",
+        "dmg-001",
+        "dmg-cpu",
+        "electronics"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T17:09:47Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T17:09:47Z",
+        "source_commit_sha": "ce51ba2f7c6e44d8e4018379e07b205e3bfcd023",
+        "source_file": "README.md",
+        "source_license": "GPL-3.0",
+        "source_repository": "gbdev/awesome-gbdev",
+        "source_url": "https://github.com/gbdev/awesome-gbdev"
+      }
+    },
     {
       "repository_id": 30856141,
       "name": "game",
@@ -121,6 +219,43 @@
         "source_license": "CC0-1.0",
         "discovered_at": "2026-12-05T15:37:49Z",
         "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 201984962,
+      "name": "SVGameBoy",
+      "url": "https://github.com/kitsuneh/SVGameBoy",
+      "description": "Public GitHub software project in Games.",
+      "github_description": "",
+      "category": "Games",
+      "topics": [
+        "games"
+      ],
+      "github_topics": [
+        "games"
+      ],
+      "aip_tags": [
+        "games"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T17:09:47Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T17:09:47Z",
+        "source_commit_sha": "ce51ba2f7c6e44d8e4018379e07b205e3bfcd023",
+        "source_file": "README.md",
+        "source_license": "GPL-3.0",
+        "source_repository": "gbdev/awesome-gbdev",
+        "source_url": "https://github.com/gbdev/awesome-gbdev"
       }
     }
   ]

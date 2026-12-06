@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T17:08:09Z",
+  "generated_at": "2026-12-06T17:10:05Z",
   "projects": [
     {
       "repository_id": 976661020,
@@ -22068,6 +22068,249 @@
         "postgres"
       ],
       "url": "https://github.com/ClusterLabs/PAF",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T17:09:47Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Games",
+      "description": "Public GitHub software project in Games.",
+      "name": "awesome-gbadev",
+      "owner_id": 98290260,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T17:09:47Z",
+        "source_commit_sha": "ce51ba2f7c6e44d8e4018379e07b205e3bfcd023",
+        "source_file": "README.md",
+        "source_license": "GPL-3.0",
+        "source_repository": "gbdev/awesome-gbdev",
+        "source_url": "https://github.com/gbdev/awesome-gbdev"
+      },
+      "repository_id": 161929146,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "awesome-list",
+        "emulator-development",
+        "game-boy-advance",
+        "gameboy-advance",
+        "gba"
+      ],
+      "url": "https://github.com/gbadev-org/awesome-gbadev",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T17:09:47Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "giibiiadvance",
+      "owner_id": 6632664,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T17:09:47Z",
+        "source_commit_sha": "ce51ba2f7c6e44d8e4018379e07b205e3bfcd023",
+        "source_file": "README.md",
+        "source_license": "GPL-3.0",
+        "source_repository": "gbdev/awesome-gbdev",
+        "source_url": "https://github.com/gbdev/awesome-gbdev"
+      },
+      "repository_id": 17496285,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "c",
+        "gameboy",
+        "gameboy-advance",
+        "gameboy-advance-emulator",
+        "gameboy-color"
+      ],
+      "url": "https://github.com/AntonioND/giibiiadvance",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T17:09:47Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Games",
+      "description": "Public GitHub software project in Games.",
+      "name": "SVGameBoy",
+      "owner_id": 6557647,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T17:09:47Z",
+        "source_commit_sha": "ce51ba2f7c6e44d8e4018379e07b205e3bfcd023",
+        "source_file": "README.md",
+        "source_license": "GPL-3.0",
+        "source_repository": "gbdev/awesome-gbdev",
+        "source_url": "https://github.com/gbdev/awesome-gbdev"
+      },
+      "repository_id": 201984962,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "games"
+      ],
+      "url": "https://github.com/kitsuneh/SVGameBoy",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T17:09:47Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Hardware and Embedded",
+      "description": "Public GitHub software project in Hardware and Embedded.",
+      "name": "gb-hardware",
+      "owner_id": 94033,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T17:09:47Z",
+        "source_commit_sha": "ce51ba2f7c6e44d8e4018379e07b205e3bfcd023",
+        "source_file": "README.md",
+        "source_license": "GPL-3.0",
+        "source_repository": "gbdev/awesome-gbdev",
+        "source_url": "https://github.com/gbdev/awesome-gbdev"
+      },
+      "repository_id": 40675321,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "game-boy-hardware",
+        "gameboy",
+        "hardware-designs",
+        "kicad",
+        "kicad-schematics"
+      ],
+      "url": "https://github.com/Gekkio/gb-hardware",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T17:09:47Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Games",
+      "description": "Public GitHub software project in Games.",
+      "name": "dmg-schematics",
+      "owner_id": 186443,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T17:09:47Z",
+        "source_commit_sha": "ce51ba2f7c6e44d8e4018379e07b205e3bfcd023",
+        "source_file": "README.md",
+        "source_license": "GPL-3.0",
+        "source_repository": "gbdev/awesome-gbdev",
+        "source_url": "https://github.com/gbdev/awesome-gbdev"
+      },
+      "repository_id": 453395661,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "asic",
+        "chip",
+        "dmg-001",
+        "dmg-cpu",
+        "electronics"
+      ],
+      "url": "https://github.com/msinger/dmg-schematics",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T17:09:47Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "gbe-plus",
+      "owner_id": 7418176,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T17:09:47Z",
+        "source_commit_sha": "ce51ba2f7c6e44d8e4018379e07b205e3bfcd023",
+        "source_file": "README.md",
+        "source_license": "GPL-3.0",
+        "source_repository": "gbdev/awesome-gbdev",
+        "source_url": "https://github.com/gbdev/awesome-gbdev"
+      },
+      "repository_id": 24279033,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "open-source"
+      ],
+      "url": "https://github.com/shonumi/gbe-plus",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T17:09:47Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Hardware and Embedded",
+      "description": "Public GitHub software project in Hardware and Embedded.",
+      "name": "gbcam-rev-engineer",
+      "owner_id": 6632664,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T17:09:47Z",
+        "source_commit_sha": "ce51ba2f7c6e44d8e4018379e07b205e3bfcd023",
+        "source_file": "README.md",
+        "source_license": "GPL-3.0",
+        "source_repository": "gbdev/awesome-gbdev",
+        "source_url": "https://github.com/gbdev/awesome-gbdev"
+      },
+      "repository_id": 31287112,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "arduino",
+        "gameboy",
+        "gameboy-camera",
+        "reverse-engineering"
+      ],
+      "url": "https://github.com/AntonioND/gbcam-rev-engineer",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T17:09:47Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Libraries and Frameworks",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "name": "Homebrew-Gameboy-Cartridge",
+      "owner_id": 1299430,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T17:09:47Z",
+        "source_commit_sha": "ce51ba2f7c6e44d8e4018379e07b205e3bfcd023",
+        "source_file": "README.md",
+        "source_license": "GPL-3.0",
+        "source_repository": "gbdev/awesome-gbdev",
+        "source_url": "https://github.com/gbdev/awesome-gbdev"
+      },
+      "repository_id": 3436093,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "library"
+      ],
+      "url": "https://github.com/dwaq/Homebrew-Gameboy-Cartridge",
       "verification_status": "Discovered"
     }
   ]
