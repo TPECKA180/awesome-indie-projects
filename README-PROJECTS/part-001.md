@@ -21,7 +21,10 @@ Generated from `data/catalog/projects.json`.
 - [angr](https://github.com/angr/angr) — Other Software — A powerful and user-friendly binary analysis platform!
 - [antlr4](https://github.com/antlr/antlr4) — Other Software — Public GitHub software project in Other Software.
 - [apk2gold](https://github.com/lxdvs/apk2gold) — Mobile Applications — CLI tool for decompiling Android apps to Java. It does resources! It does Java! Its real easy!
+- [apollo](https://github.com/vuejs/apollo) — Other Software — Public GitHub software project in Other Software.
+- [apollo-angular](https://github.com/the-guild-org/apollo-angular) — Other Software — Public GitHub software project in Other Software.
 - [apollo-client](https://github.com/apollographql/apollo-client) — Other Software — Public GitHub software project in Other Software.
+- [apollo-elements](https://github.com/apollo-elements/apollo-elements) — Other Software — Public GitHub software project in Other Software.
 - [apollo-server-3-mocked-federation](https://github.com/setchy/apollo-server-3-mocked-federation) — Other Software — Public GitHub software project in Other Software.
 - [apollo-server-4-mocked-federation](https://github.com/setchy/apollo-server-4-mocked-federation) — Other Software — Public GitHub software project in Other Software.
 - [ara](https://github.com/xmor/ara) — Artificial Intelligence — ARA — Agent Runtime Architecture: Java 21 framework for building autonomous AI agents and multi-agent systems. LLM integration, tool calling, deterministic I/O contracts, RAG and human-in-the-loop. On Maven Central (io.github.xmor).
@@ -99,6 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [CRUDGen](https://github.com/bariskokulu/CRUDGen) — Other Software — Public GitHub software project in Other Software.
 - [ctf-tools](https://github.com/zardus/ctf-tools) — Security and Privacy — Some setup scripts for security research tools.
 - [CTF-Writeups](https://github.com/HackThisSite/CTF-Writeups) — Security and Privacy — Things we learned from Capture The Flag hacking competitions we participated in.
-- [CTF-Writeups](https://github.com/0e85dc6eaf/CTF-Writeups) — Security and Privacy — Writeups/solutions
-- [ctf-writeups](https://github.com/mzfr/ctf-writeups) — Security and Privacy — Writeups of Capture The Flag Competitions
-- [ctf-writeups](https://github.com/SababaSec/ctf-writeups) — Security and Privacy — Capture The Flag competition challenge write-ups

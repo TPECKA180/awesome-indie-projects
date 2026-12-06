@@ -2,6 +2,9 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [CTF-Writeups](https://github.com/0e85dc6eaf/CTF-Writeups) — Security and Privacy — Writeups/solutions
+- [ctf-writeups](https://github.com/mzfr/ctf-writeups) — Security and Privacy — Writeups of Capture The Flag Competitions
+- [ctf-writeups](https://github.com/SababaSec/ctf-writeups) — Security and Privacy — Capture The Flag competition challenge write-ups
 - [ctf\_import](https://github.com/sciencemanx/ctf_import) — Security and Privacy — Run basic functions from stripped binaries cross platform
 - [CTF\_WRITEUPS](https://github.com/smokeleeteveryday/CTF_WRITEUPS) — Security and Privacy — CTF Writeups
 - [CTFd](https://github.com/CTFd/CTFd) — Security and Privacy — CTFs as you need them
@@ -34,6 +37,7 @@ Generated from `data/catalog/projects.json`.
 - [EasyEntityToDTO](https://github.com/Marcel091004/EasyEntityToDTO) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [echoCTF.RED](https://github.com/echoCTF/echoCTF.RED) — Security and Privacy — A platform to develop, run and administer CTF competitions. This is the online echoCTF.RED platform source code
 - [ehcache3](https://github.com/ehcache/ehcache3) — Other Software — Ehcache 3.x line
+- [ember-apollo-client](https://github.com/ember-graphql/ember-apollo-client) — Developer Tools — Public GitHub software project in Developer Tools.
 - [embulk](https://github.com/embulk/embulk) — Data and Databases — Public GitHub software project in Data and Databases.
 - [ergo](https://github.com/ergo-services/ergo) — Libraries and Frameworks — An actor-based Framework with network transparency for creating event-driven architecture in Golang. Inspired by Erlang. Zero dependencies.
 - [error-prone](https://github.com/google/error-prone) — Other Software — Catch common Java mistakes as compile-time errors
@@ -66,6 +70,7 @@ Generated from `data/catalog/projects.json`.
 - [generator-jhipster](https://github.com/jhipster/generator-jhipster) — Web Applications — Public GitHub software project in Web Applications.
 - [genieacs-mcp](https://github.com/GeiserX/genieacs-mcp) — Other Software — MCP Server for GenieACS written in Go
 - [genkit](https://github.com/genkit-ai/genkit) — Artificial Intelligence — Open-source framework for building agentic apps in JavaScript, Go, Dart, and Python, built and used in production by Google
+- [genql](https://github.com/remorses/genql) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [gestalt](https://github.com/gestalt-config/gestalt) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [git-commit-id-maven-plugin](https://github.com/git-commit-id/git-commit-id-maven-plugin) — Developer Tools — Maven plugin which includes build-time git repository information into an POJO / \*.properties). Make your apps tell you which version exactly they were built from! Priceless in large distributed deployments... :-)
 - [github-vscode-theme](https://github.com/primer/github-vscode-theme) — Developer Tools — Public GitHub software project in Developer Tools.
@@ -97,8 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [googler](https://github.com/jarun/googler) — Developer Tools — Public GitHub software project in Developer Tools.
 - [googlr](https://github.com/Astranno/googlr) — Desktop Applications — Public GitHub software project in Desktop Applications.
 - [gorbac](https://github.com/mikespook/gorbac) — Other Software — goRBAC provides a lightweight role-based access control (RBAC) implementation in Golang.
-- [gosamplerate](https://github.com/dh1tw/gosamplerate) — Multimedia — Go Bindings for libsamplerate
-- [gosession](https://github.com/Kwynto/gosession) — Libraries and Frameworks — This is quick session for net/http in golang. This package is perhaps the best implementation of the session mechanism, at least it tries to become one.
-- [goth](https://github.com/markbates/goth) — Web Applications — Package goth provides a simple, clean, and idiomatic way to write authentication packages for Go web applications.
-- [GPU Shield](https://github.com/TPECKA180/gpu-shield) — Desktop Applications — A free Windows utility that monitors NVIDIA GPU temperatures and automatically shuts down the computer when a user-defined temperature threshold is reached.
-- [gqty](https://github.com/gqty-dev/gqty) — Other Software — Public GitHub software project in Other Software.

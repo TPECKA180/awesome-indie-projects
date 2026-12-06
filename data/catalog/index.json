@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T16:56:05Z",
-  "count": 474,
+  "generated_at": "2026-12-06T17:02:07Z",
+  "count": 484,
   "shard_size": 500,
   "categories": [
     {
@@ -30,11 +30,11 @@
     {
       "category": "Data and Databases",
       "slug": "data-and-databases",
-      "count": 32,
+      "count": 34,
       "shards": [
         {
           "path": "data/catalog/shards/data-and-databases-0001.json",
-          "count": 32
+          "count": 34
         }
       ]
     },
@@ -63,11 +63,11 @@
     {
       "category": "Developer Tools",
       "slug": "developer-tools",
-      "count": 61,
+      "count": 62,
       "shards": [
         {
           "path": "data/catalog/shards/developer-tools-0001.json",
-          "count": 61
+          "count": 62
         }
       ]
     },
@@ -102,11 +102,11 @@
     {
       "category": "Libraries and Frameworks",
       "slug": "libraries-and-frameworks",
-      "count": 71,
+      "count": 73,
       "shards": [
         {
           "path": "data/catalog/shards/libraries-and-frameworks-0001.json",
-          "count": 71
+          "count": 73
         }
       ]
     },
@@ -152,11 +152,11 @@
     {
       "category": "Other Software",
       "slug": "other-software",
-      "count": 161,
+      "count": 166,
       "shards": [
         {
           "path": "data/catalog/shards/other-software-0001.json",
-          "count": 161
+          "count": 166
         }
       ]
     },

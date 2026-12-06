@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T16:56:05Z",
+  "generated_at": "2026-12-06T17:02:07Z",
   "category": "Other Software",
   "offset": 0,
-  "count": 161,
+  "count": 166,
   "projects": [
     {
       "repository_id": 40328394,
@@ -92,6 +92,104 @@
       }
     },
     {
+      "repository_id": 68540295,
+      "name": "apollo",
+      "url": "https://github.com/vuejs/apollo",
+      "description": "Public GitHub software project in Other Software.",
+      "github_description": "",
+      "category": "Other Software",
+      "topics": [
+        "apollographql",
+        "graphql",
+        "vue",
+        "vue2",
+        "vuejs"
+      ],
+      "github_topics": [
+        "apollographql",
+        "graphql",
+        "vue",
+        "vue2",
+        "vuejs"
+      ],
+      "aip_tags": [
+        "apollographql",
+        "graphql",
+        "vue",
+        "vue2",
+        "vuejs"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T17:01:48Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T17:01:48Z",
+        "source_commit_sha": "7a8db79cd27fa0a29fa58398ef8bc7d675331732",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "chentsulin/awesome-graphql",
+        "source_url": "https://github.com/chentsulin/awesome-graphql"
+      }
+    },
+    {
+      "repository_id": 56356706,
+      "name": "apollo-angular",
+      "url": "https://github.com/the-guild-org/apollo-angular",
+      "description": "Public GitHub software project in Other Software.",
+      "github_description": "",
+      "category": "Other Software",
+      "topics": [
+        "angular",
+        "apollo-client",
+        "apollographql",
+        "graphql",
+        "graphql-client"
+      ],
+      "github_topics": [
+        "angular",
+        "apollo-client",
+        "apollographql",
+        "graphql",
+        "graphql-client"
+      ],
+      "aip_tags": [
+        "angular",
+        "apollo-client",
+        "apollographql",
+        "graphql",
+        "graphql-client"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T17:01:48Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T17:01:48Z",
+        "source_commit_sha": "7a8db79cd27fa0a29fa58398ef8bc7d675331732",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "chentsulin/awesome-graphql",
+        "source_url": "https://github.com/chentsulin/awesome-graphql"
+      }
+    },
+    {
       "repository_id": 52630616,
       "name": "apollo-client",
       "url": "https://github.com/apollographql/apollo-client",
@@ -133,6 +231,55 @@
       "provenance": {
         "classification_version": "1.1.7",
         "discovered_at": "2026-12-06T16:30:56Z",
+        "source_commit_sha": "7a8db79cd27fa0a29fa58398ef8bc7d675331732",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "chentsulin/awesome-graphql",
+        "source_url": "https://github.com/chentsulin/awesome-graphql"
+      }
+    },
+    {
+      "repository_id": 135019046,
+      "name": "apollo-elements",
+      "url": "https://github.com/apollo-elements/apollo-elements",
+      "description": "Public GitHub software project in Other Software.",
+      "github_description": "",
+      "category": "Other Software",
+      "topics": [
+        "apollo-elements",
+        "gluon",
+        "graphql",
+        "hacktoberfest",
+        "hybrids"
+      ],
+      "github_topics": [
+        "apollo-elements",
+        "gluon",
+        "graphql",
+        "hacktoberfest",
+        "hybrids"
+      ],
+      "aip_tags": [
+        "apollo-elements",
+        "gluon",
+        "graphql",
+        "hacktoberfest",
+        "hybrids"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T17:01:48Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T17:01:48Z",
         "source_commit_sha": "7a8db79cd27fa0a29fa58398ef8bc7d675331732",
         "source_file": "README.md",
         "source_license": "CC0-1.0",
@@ -4113,6 +4260,52 @@
       }
     },
     {
+      "repository_id": 451914608,
+      "name": "kitql",
+      "url": "https://github.com/jycouet/kitql",
+      "description": "Public GitHub software project in Other Software.",
+      "github_description": "",
+      "category": "Other Software",
+      "topics": [
+        "graphql",
+        "svelte",
+        "sveltekit",
+        "vite"
+      ],
+      "github_topics": [
+        "graphql",
+        "svelte",
+        "sveltekit",
+        "vite"
+      ],
+      "aip_tags": [
+        "graphql",
+        "svelte",
+        "sveltekit",
+        "vite"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T17:01:48Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T17:01:48Z",
+        "source_commit_sha": "7a8db79cd27fa0a29fa58398ef8bc7d675331732",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "chentsulin/awesome-graphql",
+        "source_url": "https://github.com/chentsulin/awesome-graphql"
+      }
+    },
+    {
       "repository_id": 6304196,
       "name": "Krakatau",
       "url": "https://github.com/Storyyeller/Krakatau",
@@ -6564,6 +6757,43 @@
         "source_license": "CC-BY-SA-4.0",
         "source_repository": "akullpp/awesome-java",
         "source_url": "https://github.com/akullpp/awesome-java"
+      }
+    },
+    {
+      "repository_id": 112877039,
+      "name": "svelte-apollo",
+      "url": "https://github.com/timhall/svelte-apollo",
+      "description": "Public GitHub software project in Other Software.",
+      "github_description": "",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "github_topics": [
+        "open-source"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T17:01:48Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T17:01:48Z",
+        "source_commit_sha": "7a8db79cd27fa0a29fa58398ef8bc7d675331732",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "chentsulin/awesome-graphql",
+        "source_url": "https://github.com/chentsulin/awesome-graphql"
       }
     },
     {
