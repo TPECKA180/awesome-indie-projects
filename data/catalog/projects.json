@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T11:05:04Z",
+  "generated_at": "2026-12-06T11:20:30Z",
   "projects": [
     {
       "repository_id": 976661020,
@@ -16367,6 +16367,312 @@
         "open-source"
       ],
       "url": "https://github.com/avaje/avaje-config",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T10:11:16Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Developer Tools",
+      "description": "Public GitHub software project in Developer Tools.",
+      "name": "rc",
+      "owner_id": 5665770,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T10:11:16Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      },
+      "repository_id": 16213024,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "developer-tools"
+      ],
+      "url": "https://github.com/rakitzis/rc",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T10:11:16Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Operating Systems",
+      "description": "Public GitHub software project in Operating Systems.",
+      "name": "ion",
+      "owner_id": 14909902,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T10:11:16Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      },
+      "repository_id": 43815123,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "linux"
+      ],
+      "url": "https://github.com/redox-os/ion",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T10:11:16Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Developer Tools",
+      "description": "Public GitHub software project in Developer Tools.",
+      "name": "ast",
+      "owner_id": 3477066,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T10:11:16Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      },
+      "repository_id": 8364396,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "kornshell",
+        "ksh",
+        "ksh93",
+        "linux",
+        "shell"
+      ],
+      "url": "https://github.com/att/ast",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T10:11:16Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Mobile Applications",
+      "description": "Public GitHub software project in Mobile Applications.",
+      "name": "mksh-cvs2git",
+      "owner_id": 861078,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T10:11:16Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      },
+      "repository_id": 20704929,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "aix",
+        "android",
+        "bsd",
+        "c",
+        "haiku"
+      ],
+      "url": "https://github.com/mirabilos/mksh-cvs2git",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T10:11:16Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Developer Tools",
+      "description": "Public GitHub software project in Developer Tools.",
+      "name": "murex",
+      "owner_id": 12153701,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T10:11:16Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      },
+      "repository_id": 86249374,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "bash",
+        "console",
+        "csv",
+        "developer-tools",
+        "devops"
+      ],
+      "url": "https://github.com/lmorg/murex",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T10:11:16Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Developer Tools",
+      "description": "Public GitHub software project in Developer Tools.",
+      "name": "ngs",
+      "owner_id": 39838741,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T10:11:16Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      },
+      "repository_id": 13143215,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "programming-language",
+        "shell"
+      ],
+      "url": "https://github.com/ngs-lang/ngs",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T10:11:16Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Developer Tools",
+      "description": "Public GitHub software project in Developer Tools.",
+      "name": "nushell",
+      "owner_id": 50749515,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T10:11:16Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      },
+      "repository_id": 186024298,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "nushell",
+        "rust",
+        "shell"
+      ],
+      "url": "https://github.com/nushell/nushell",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T10:11:16Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Developer Tools",
+      "description": "Public GitHub software project in Developer Tools.",
+      "name": "oksh",
+      "owner_id": 3883351,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T10:11:16Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      },
+      "repository_id": 28838598,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "bsd",
+        "c",
+        "kornshell",
+        "ksh",
+        "openbsd"
+      ],
+      "url": "https://github.com/ibara/oksh",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T10:11:16Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Developer Tools",
+      "description": "Public GitHub software project in Developer Tools.",
+      "name": "shell-plus-plus",
+      "owner_id": 3915143,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T10:11:16Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      },
+      "repository_id": 67890747,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "command-line",
+        "glob",
+        "glob-pattern",
+        "language",
+        "programming-language"
+      ],
+      "url": "https://github.com/alexst07/shell-plus-plus",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T10:11:16Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Developer Tools",
+      "description": "Public GitHub software project in Developer Tools.",
+      "name": "shenv",
+      "owner_id": 34514349,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T10:11:16Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      },
+      "repository_id": 114133530,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "environment",
+        "management",
+        "shell",
+        "version"
+      ],
+      "url": "https://github.com/shenv/shenv",
       "verification_status": "Discovered"
     }
   ]

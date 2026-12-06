@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T11:05:04Z",
+  "generated_at": "2026-12-06T11:20:30Z",
   "category": "Developer Tools",
   "offset": 0,
-  "count": 14,
+  "count": 22,
   "projects": [
     {
       "repository_id": 1263888224,
@@ -109,6 +109,55 @@
         "source_license": "CC-BY-SA-4.0",
         "discovered_at": "2026-12-05T15:28:48Z",
         "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 8364396,
+      "name": "ast",
+      "url": "https://github.com/att/ast",
+      "description": "Public GitHub software project in Developer Tools.",
+      "github_description": "",
+      "category": "Developer Tools",
+      "topics": [
+        "kornshell",
+        "ksh",
+        "ksh93",
+        "linux",
+        "shell"
+      ],
+      "github_topics": [
+        "kornshell",
+        "ksh",
+        "ksh93",
+        "linux",
+        "shell"
+      ],
+      "aip_tags": [
+        "kornshell",
+        "ksh",
+        "ksh93",
+        "linux",
+        "shell"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T10:11:16Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T10:11:16Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
       }
     },
     {
@@ -465,6 +514,187 @@
       }
     },
     {
+      "repository_id": 86249374,
+      "name": "murex",
+      "url": "https://github.com/lmorg/murex",
+      "description": "Public GitHub software project in Developer Tools.",
+      "github_description": "",
+      "category": "Developer Tools",
+      "topics": [
+        "bash",
+        "console",
+        "csv",
+        "developer-tools",
+        "devops"
+      ],
+      "github_topics": [
+        "bash",
+        "console",
+        "csv",
+        "developer-tools",
+        "devops"
+      ],
+      "aip_tags": [
+        "bash",
+        "console",
+        "csv",
+        "developer-tools",
+        "devops"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T10:11:16Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T10:11:16Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      }
+    },
+    {
+      "repository_id": 13143215,
+      "name": "ngs",
+      "url": "https://github.com/ngs-lang/ngs",
+      "description": "Public GitHub software project in Developer Tools.",
+      "github_description": "",
+      "category": "Developer Tools",
+      "topics": [
+        "programming-language",
+        "shell"
+      ],
+      "github_topics": [
+        "programming-language",
+        "shell"
+      ],
+      "aip_tags": [
+        "programming-language",
+        "shell"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T10:11:16Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T10:11:16Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      }
+    },
+    {
+      "repository_id": 186024298,
+      "name": "nushell",
+      "url": "https://github.com/nushell/nushell",
+      "description": "Public GitHub software project in Developer Tools.",
+      "github_description": "",
+      "category": "Developer Tools",
+      "topics": [
+        "nushell",
+        "rust",
+        "shell"
+      ],
+      "github_topics": [
+        "nushell",
+        "rust",
+        "shell"
+      ],
+      "aip_tags": [
+        "nushell",
+        "rust",
+        "shell"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T10:11:16Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T10:11:16Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      }
+    },
+    {
+      "repository_id": 28838598,
+      "name": "oksh",
+      "url": "https://github.com/ibara/oksh",
+      "description": "Public GitHub software project in Developer Tools.",
+      "github_description": "",
+      "category": "Developer Tools",
+      "topics": [
+        "bsd",
+        "c",
+        "kornshell",
+        "ksh",
+        "openbsd"
+      ],
+      "github_topics": [
+        "bsd",
+        "c",
+        "kornshell",
+        "ksh",
+        "openbsd"
+      ],
+      "aip_tags": [
+        "bsd",
+        "c",
+        "kornshell",
+        "ksh",
+        "openbsd"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T10:11:16Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T10:11:16Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      }
+    },
+    {
       "repository_id": 80640282,
       "name": "picocli",
       "url": "https://github.com/remkop/picocli",
@@ -534,6 +764,43 @@
       }
     },
     {
+      "repository_id": 16213024,
+      "name": "rc",
+      "url": "https://github.com/rakitzis/rc",
+      "description": "Public GitHub software project in Developer Tools.",
+      "github_description": "",
+      "category": "Developer Tools",
+      "topics": [
+        "developer-tools"
+      ],
+      "github_topics": [
+        "developer-tools"
+      ],
+      "aip_tags": [
+        "developer-tools"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T10:11:16Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T10:11:16Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      }
+    },
+    {
       "repository_id": 98499283,
       "name": "Recaf",
       "url": "https://github.com/Col-E/Recaf",
@@ -584,6 +851,101 @@
         "source_license": "CC-BY-SA-4.0",
         "discovered_at": "2026-12-05T15:28:48Z",
         "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 67890747,
+      "name": "shell-plus-plus",
+      "url": "https://github.com/alexst07/shell-plus-plus",
+      "description": "Public GitHub software project in Developer Tools.",
+      "github_description": "",
+      "category": "Developer Tools",
+      "topics": [
+        "command-line",
+        "glob",
+        "glob-pattern",
+        "language",
+        "programming-language"
+      ],
+      "github_topics": [
+        "command-line",
+        "glob",
+        "glob-pattern",
+        "language",
+        "programming-language"
+      ],
+      "aip_tags": [
+        "command-line",
+        "glob",
+        "glob-pattern",
+        "language",
+        "programming-language"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T10:11:16Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T10:11:16Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      }
+    },
+    {
+      "repository_id": 114133530,
+      "name": "shenv",
+      "url": "https://github.com/shenv/shenv",
+      "description": "Public GitHub software project in Developer Tools.",
+      "github_description": "",
+      "category": "Developer Tools",
+      "topics": [
+        "environment",
+        "management",
+        "shell",
+        "version"
+      ],
+      "github_topics": [
+        "environment",
+        "management",
+        "shell",
+        "version"
+      ],
+      "aip_tags": [
+        "environment",
+        "management",
+        "shell",
+        "version"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T10:11:16Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T10:11:16Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
       }
     },
     {
