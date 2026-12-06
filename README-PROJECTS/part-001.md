@@ -82,12 +82,14 @@ Generated from `data/catalog/projects.json`.
 - [byte-buddy](https://github.com/raphw/byte-buddy) — Other Software — Runtime code generation for the Java virtual machine.
 - [bytecode-viewer](https://github.com/Konloch/bytecode-viewer) — Mobile Applications — A Java 8+ Jar & Android APK Reverse Engineering Suite (Decompiler, Editor, Debugger & More)
 - [byteman](https://github.com/bytemanproject/byteman) — Other Software — Byteman Project main repo
+- [cache](https://github.com/actions/cache) — Other Software — Public GitHub software project in Other Software.
 - [cache2k](https://github.com/cache2k/cache2k) — Mobile Applications — Lightweight, high performance Java caching
 - [caffeine](https://github.com/ben-manes/caffeine) — Libraries and Frameworks — A high performance caching library for Java
 - [calcite](https://github.com/apache/calcite) — Data and Databases — Public GitHub software project in Data and Databases.
 - [casbin](https://github.com/apache/casbin) — Libraries and Frameworks — Apache Casbin: an authorization library that supports access control models like ACL, RBAC, ABAC.
 - [cassandra](https://github.com/apache/cassandra) — Data and Databases — Public GitHub software project in Data and Databases.
 - [centraldogma](https://github.com/line/centraldogma) — Developer Tools — Public GitHub software project in Developer Tools.
+- [checkout](https://github.com/actions/checkout) — Other Software — Public GitHub software project in Other Software.
 - [checkstyle](https://github.com/checkstyle/checkstyle) — Other Software — Checkstyle is a development tool to help programmers write Java code that adheres to a coding standard. By default it supports the Google Java Style Guide and Sun Code Conventions, but is highly configurable. It can be invoked with an ANT t
 - [choco-solver](https://github.com/chocoteam/choco-solver) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [chocotea](https://github.com/cleopatra27/chocotea) — Libraries and Frameworks — A library that generates postman collection and integration tests from java code
@@ -100,5 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [clickhouse-java](https://github.com/ClickHouse/clickhouse-java) — Other Software — Public GitHub software project in Other Software.
 - [CloudClip](https://github.com/skywind3000/CloudClip) — Other Software — Public GitHub software project in Other Software.
 - [clover](https://github.com/openclover/clover) — Other Software — This repository contains source code of OpenClover Core as well as its integrations: Clover-for-Ant, Clover-for-Eclipse and Clover-for-IDEA plugins. Sources are licensed under Apache 2.0 license.
-- [cod](https://github.com/dim-an/cod) — Developer Tools — Public GitHub software project in Developer Tools.
-- [codex-sdk-go](https://github.com/pmenglund/codex-sdk-go) — Libraries and Frameworks — Go SDK for Codex app-server: spawn codex app-server, run threads/turns with streaming, approvals, structured output, and typed JSON-RPC access.
