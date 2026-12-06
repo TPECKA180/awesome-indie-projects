@@ -2,6 +2,11 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [john](https://github.com/openwall/john) — Other Software — John the Ripper jumbo - advanced offline password cracker, which supports hundreds of hash and cipher types, and runs on many operating systems, CPUs, GPUs, and even some FPGAs
+- [join-monster](https://github.com/join-monster/join-monster) — Data and Databases — Public GitHub software project in Data and Databases.
+- [jOOQ](https://github.com/jOOQ/jOOQ) — Data and Databases — Public GitHub software project in Data and Databases.
+- [jqassistant](https://github.com/jQAssistant/jqassistant) — Other Software — Your Software. Your Structures. Your Rules.
+- [jquick-sql](https://github.com/paohaijiao/jquick-sql) — Data and Databases — Public GitHub software project in Data and Databases.
 - [jsonschema2pojo](https://github.com/joelittlejohn/jsonschema2pojo) — Data and Databases — Public GitHub software project in Data and Databases.
 - [jspecify](https://github.com/jspecify/jspecify) — Mobile Applications — An artifact of fully-specified annotations to power static-analysis checks, beginning with nullness analysis.
 - [jspecify-packageinfo-generator](https://github.com/bcaillard/jspecify-packageinfo-generator) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
@@ -97,8 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [molecule](https://github.com/cashapp/molecule) — Other Software — Public GitHub software project in Other Software.
 - [mongo-java-driver](https://github.com/mongodb/mongo-java-driver) — Data and Databases — Public GitHub software project in Data and Databases.
 - [motherfucking-ctf](https://github.com/andreafioraldi/motherfucking-ctf) — Security and Privacy — What do we say to JavaScript? Not today! motherfuckingwebsite.com inspired CTF platform.
-- [MPAndroidChart](https://github.com/PhilJay/MPAndroidChart) — Mobile Applications — Public GitHub software project in Mobile Applications.
-- [mst-gql](https://github.com/mobxjs/mst-gql) — Other Software — Public GitHub software project in Other Software.
-- [murder](https://github.com/lg/murder) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
-- [murex](https://github.com/lmorg/murex) — Developer Tools — Public GitHub software project in Developer Tools.
-- [music-theory](https://github.com/go-music-theory/music-theory) — Multimedia — Go models of Note, Scale, Chord and Key

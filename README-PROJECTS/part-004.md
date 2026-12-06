@@ -2,6 +2,11 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [goth](https://github.com/markbates/goth) — Web Applications — Package goth provides a simple, clean, and idiomatic way to write authentication packages for Go web applications.
+- [GPU Shield](https://github.com/TPECKA180/gpu-shield) — Desktop Applications — A free Windows utility that monitors NVIDIA GPU temperatures and automatically shuts down the computer when a user-defined temperature threshold is reached.
+- [gql](https://github.com/deno-libs/gql) — Other Software — Public GitHub software project in Other Software.
+- [gqty](https://github.com/gqty-dev/gqty) — Other Software — Public GitHub software project in Other Software.
+- [gracker](https://github.com/Samuirai/gracker) — Other Software — WebEngineering Project
 - [gradle](https://github.com/gradle/gradle) — Other Software — Adaptable, fast automation for all
 - [graffle](https://github.com/graffle-js/graffle) — Other Software — Public GitHub software project in Other Software.
 - [graphql-api-koa](https://github.com/jaydenseric/graphql-api-koa) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
@@ -97,8 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [jline3](https://github.com/jline/jline3) — Developer Tools — JLine is a Java library for handling console input.
 - [jmolecules](https://github.com/xmolecules/jmolecules) — Libraries and Frameworks — Libraries to help developers express architectural abstractions in Java code
 - [joda-beans](https://github.com/JodaOrg/joda-beans) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
-- [john](https://github.com/openwall/john) — Other Software — John the Ripper jumbo - advanced offline password cracker, which supports hundreds of hash and cipher types, and runs on many operating systems, CPUs, GPUs, and even some FPGAs
-- [join-monster](https://github.com/join-monster/join-monster) — Data and Databases — Public GitHub software project in Data and Databases.
-- [jOOQ](https://github.com/jOOQ/jOOQ) — Data and Databases — Public GitHub software project in Data and Databases.
-- [jqassistant](https://github.com/jQAssistant/jqassistant) — Other Software — Your Software. Your Structures. Your Rules.
-- [jquick-sql](https://github.com/paohaijiao/jquick-sql) — Data and Databases — Public GitHub software project in Data and Databases.

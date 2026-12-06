@@ -2,6 +2,14 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [sshfs](https://github.com/osxfuse/sshfs) — Other Software — Public GitHub software project in Other Software.
+- [stale](https://github.com/actions/stale) — Other Software — Public GitHub software project in Other Software.
+- [starlette-admin](https://github.com/jowilf/starlette-admin) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
+- [starter-workflows](https://github.com/actions/starter-workflows) — Other Software — Public GitHub software project in Other Software.
+- [StegCracker](https://github.com/Paradoxis/StegCracker) — Security and Privacy — Steganography brute-force utility to uncover hidden data inside files
+- [stegextract](https://github.com/evyatarmeged/stegextract) — Security and Privacy — Detect hidden files and text in images
+- [stolon](https://github.com/sorintlab/stolon) — Other Software — Public GitHub software project in Other Software.
+- [Store](https://github.com/MobileNativeFoundation/Store) — Data and Databases — Public GitHub software project in Data and Databases.
 - [store.nvim](https://github.com/alex-popov-tech/store.nvim) — Developer Tools — Public GitHub software project in Developer Tools.
 - [storm](https://github.com/apache/storm) — Other Software — Public GitHub software project in Other Software.
 - [Sudocabulary](https://github.com/badarsh2/Sudocabulary) — Other Software — Public GitHub software project in Other Software.
@@ -85,6 +93,7 @@ Generated from `data/catalog/projects.json`.
 - [workflow](https://github.com/sogou/workflow) — Data and Databases — Public GitHub software project in Data and Databases.
 - [wormhole4j](https://github.com/komamitsu/wormhole4j) — Other Software — Public GitHub software project in Other Software.
 - [write-rnn-tensorflow](https://github.com/hardmaru/write-rnn-tensorflow) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
+- [xcprofiler](https://github.com/giginet/xcprofiler) — Developer Tools — Public GitHub software project in Developer Tools.
 - [xo](https://github.com/xojs/xo) — Other Software — Public GitHub software project in Other Software.
 - [xortool](https://github.com/hellman/xortool) — Security and Privacy — A tool to analyze multi-byte xor cipher
 - [yash](https://github.com/magicant/yash) — Developer Tools — Public GitHub software project in Developer Tools.
@@ -92,4 +101,4 @@ Generated from `data/catalog/projects.json`.
 - [z3](https://github.com/Z3Prover/z3) — Other Software — The Z3 Theorem Prover
 - [zenflow](https://github.com/zendev-sh/zenflow) — Artificial Intelligence — Multi-agent orchestration & workflow engine. Declarative YAML workflows, LLM coordinator with hub-and-spoke mailboxes, race-safe delivery. One YAML file, one Go binary. Runs on any goai-supported provider.
 - [zodql](https://github.com/mattiasahlsen/zodql) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
-- [zsteg](https://github.com/zed-0xff/zsteg) — Data and Databases — detect stegano-hidden data in PNG & BMP
+- [Zolang](https://github.com/Zolang/Zolang) — Other Software — Public GitHub software project in Other Software.

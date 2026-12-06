@@ -1,10 +1,47 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T19:02:03Z",
+  "generated_at": "2026-12-06T19:04:33Z",
   "category": "Mobile Applications",
   "offset": 0,
-  "count": 36,
+  "count": 40,
   "projects": [
+    {
+      "repository_id": 173737635,
+      "name": "Accio",
+      "url": "https://github.com/JamitLabs/Accio",
+      "description": "Public GitHub software project in Mobile Applications.",
+      "github_description": "",
+      "category": "Mobile Applications",
+      "topics": [
+        "mobile"
+      ],
+      "github_topics": [
+        "mobile"
+      ],
+      "aip_tags": [
+        "mobile"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T19:04:14Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T19:04:14Z",
+        "source_commit_sha": "c18cbf89da283178c038b39f7eb402e0b144b9ec",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "matteocrippa/awesome-swift",
+        "source_url": "https://github.com/matteocrippa/awesome-swift"
+      }
+    },
     {
       "repository_id": 23953531,
       "name": "androguard",
@@ -149,6 +186,55 @@
         "source_license": "CC0-1.0",
         "source_repository": "JStumpp/awesome-android",
         "source_url": "https://github.com/JStumpp/awesome-android"
+      }
+    },
+    {
+      "repository_id": 94635017,
+      "name": "awesome-ios-interview",
+      "url": "https://github.com/dashvlas/awesome-ios-interview",
+      "description": "Public GitHub software project in Mobile Applications.",
+      "github_description": "",
+      "category": "Mobile Applications",
+      "topics": [
+        "awesome-ios",
+        "awesome-list",
+        "developer-tools",
+        "interview",
+        "interview-answers"
+      ],
+      "github_topics": [
+        "awesome-ios",
+        "awesome-list",
+        "developer-tools",
+        "interview",
+        "interview-answers"
+      ],
+      "aip_tags": [
+        "awesome-ios",
+        "awesome-list",
+        "developer-tools",
+        "interview",
+        "interview-answers"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T19:04:14Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T19:04:14Z",
+        "source_commit_sha": "c18cbf89da283178c038b39f7eb402e0b144b9ec",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "matteocrippa/awesome-swift",
+        "source_url": "https://github.com/matteocrippa/awesome-swift"
       }
     },
     {
@@ -689,6 +775,55 @@
         "source_license": "CC0-1.0",
         "source_repository": "JStumpp/awesome-android",
         "source_url": "https://github.com/JStumpp/awesome-android"
+      }
+    },
+    {
+      "repository_id": 99233177,
+      "name": "example-ios-apps",
+      "url": "https://github.com/jogendra/example-ios-apps",
+      "description": "Public GitHub software project in Mobile Applications.",
+      "github_description": "",
+      "category": "Mobile Applications",
+      "topics": [
+        "apple",
+        "applications",
+        "example-app",
+        "example-project",
+        "example-repo"
+      ],
+      "github_topics": [
+        "apple",
+        "applications",
+        "example-app",
+        "example-project",
+        "example-repo"
+      ],
+      "aip_tags": [
+        "apple",
+        "applications",
+        "example-app",
+        "example-project",
+        "example-repo"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T19:04:14Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T19:04:14Z",
+        "source_commit_sha": "c18cbf89da283178c038b39f7eb402e0b144b9ec",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "matteocrippa/awesome-swift",
+        "source_url": "https://github.com/matteocrippa/awesome-swift"
       }
     },
     {
@@ -1532,6 +1667,55 @@
         "source_license": "CC0-1.0",
         "discovered_at": "2026-12-05T15:37:49Z",
         "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 29887499,
+      "name": "open-source-ios-apps",
+      "url": "https://github.com/dkhamsing/open-source-ios-apps",
+      "description": "Public GitHub software project in Mobile Applications.",
+      "github_description": "",
+      "category": "Mobile Applications",
+      "topics": [
+        "app",
+        "apple",
+        "apple-tv",
+        "apple-vision-pro",
+        "awesome"
+      ],
+      "github_topics": [
+        "app",
+        "apple",
+        "apple-tv",
+        "apple-vision-pro",
+        "awesome"
+      ],
+      "aip_tags": [
+        "app",
+        "apple",
+        "apple-tv",
+        "apple-vision-pro",
+        "awesome"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T19:04:14Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T19:04:14Z",
+        "source_commit_sha": "c18cbf89da283178c038b39f7eb402e0b144b9ec",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "matteocrippa/awesome-swift",
+        "source_url": "https://github.com/matteocrippa/awesome-swift"
       }
     },
     {

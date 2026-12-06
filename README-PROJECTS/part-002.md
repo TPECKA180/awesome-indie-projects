@@ -2,9 +2,13 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [byteman](https://github.com/bytemanproject/byteman) — Other Software — Byteman Project main repo
+- [cache](https://github.com/actions/cache) — Other Software — Public GitHub software project in Other Software.
+- [cache2k](https://github.com/cache2k/cache2k) — Mobile Applications — Lightweight, high performance Java caching
 - [caffeine](https://github.com/ben-manes/caffeine) — Libraries and Frameworks — A high performance caching library for Java
 - [calcite](https://github.com/apache/calcite) — Data and Databases — Public GitHub software project in Data and Databases.
 - [caprine](https://github.com/sindresorhus/caprine) — Desktop Applications — Public GitHub software project in Desktop Applications.
+- [Carthage](https://github.com/Carthage/Carthage) — Other Software — Public GitHub software project in Other Software.
 - [casbin](https://github.com/apache/casbin) — Libraries and Frameworks — Apache Casbin: an authorization library that supports access control models like ACL, RBAC, ABAC.
 - [casbin-python-fastapi-casbin-auth](https://github.com/apache/casbin-python-fastapi-casbin-auth) — Web Applications — Public GitHub software project in Web Applications.
 - [cassandra](https://github.com/apache/cassandra) — Data and Databases — Public GitHub software project in Data and Databases.
@@ -98,7 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [EasyEntityToDTO](https://github.com/Marcel091004/EasyEntityToDTO) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [echoCTF.RED](https://github.com/echoCTF/echoCTF.RED) — Security and Privacy — A platform to develop, run and administer CTF competitions. This is the online echoCTF.RED platform source code
 - [ehcache3](https://github.com/ehcache/ehcache3) — Other Software — Ehcache 3.x line
-- [ember-apollo-client](https://github.com/ember-graphql/ember-apollo-client) — Developer Tools — Public GitHub software project in Developer Tools.
-- [embulk](https://github.com/embulk/embulk) — Data and Databases — Public GitHub software project in Data and Databases.
-- [endurox](https://github.com/endurox-dev/endurox) — Other Software — Public GitHub software project in Other Software.
-- [ergo](https://github.com/ergo-services/ergo) — Libraries and Frameworks — An actor-based Framework with network transparency for creating event-driven architecture in Golang. Inspired by Erlang. Zero dependencies.

@@ -8,6 +8,7 @@ Generated from `data/catalog/projects.json`.
 - [a2a-java](https://github.com/a2aproject/a2a-java) — Artificial Intelligence — Official Java SDK for the Agent2Agent (A2A) Protocol
 - [about-swift](https://github.com/NicolaLancellotti/about-swift) — Other Software — Public GitHub software project in Other Software.
 - [abricotine](https://github.com/brrd/abricotine) — Developer Tools — Public GitHub software project in Developer Tools.
+- [Accio](https://github.com/JamitLabs/Accio) — Mobile Applications — Public GitHub software project in Mobile Applications.
 - [actual-schema-gradle-plugin](https://github.com/YRashid/actual-schema-gradle-plugin) — Data and Databases — Public GitHub software project in Data and Databases.
 - [AegisFlow](https://github.com/saivedant169/AegisFlow) — Data and Databases — Local-first policy gateway for coding agents. Allow, review, or block MCP, shell, SQL, GitHub, and HTTP actions with scoped credentials and signed evidence.
 - [Aetheris](https://github.com/Colin4k1024/Aetheris) — Productivity — Execution runtime for intelligent agents with event-sourced, recoverable task orchestration.
@@ -66,7 +67,9 @@ Generated from `data/catalog/projects.json`.
 - [awesome-docker](https://github.com/veggiemonk/awesome-docker) — Other Software — Public GitHub software project in Other Software.
 - [awesome-gbadev](https://github.com/gbadev-org/awesome-gbadev) — Games — Public GitHub software project in Games.
 - [awesome-go](https://github.com/avelino/awesome-go) — Libraries and Frameworks — A curated list of awesome Go frameworks, libraries and software
+- [awesome-ios-interview](https://github.com/dashvlas/awesome-ios-interview) — Mobile Applications — Public GitHub software project in Mobile Applications.
 - [awesome-java](https://github.com/akullpp/awesome-java) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
+- [awesome-macOS](https://github.com/iCHAIT/awesome-macOS) — Desktop Applications — Public GitHub software project in Desktop Applications.
 - [Awesome-Microservices-DotNet](https://github.com/mjebrahimi/Awesome-Microservices-DotNet) — Other Software — Public GitHub software project in Other Software.
 - [awesome-perl](https://github.com/hachiojipm/awesome-perl) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [awesome-postgres](https://github.com/dhamaniasad/awesome-postgres) — Data and Databases — Public GitHub software project in Data and Databases.
@@ -99,6 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [buku](https://github.com/jarun/buku) — Developer Tools — Public GitHub software project in Developer Tools.
 - [byte-buddy](https://github.com/raphw/byte-buddy) — Other Software — Runtime code generation for the Java virtual machine.
 - [bytecode-viewer](https://github.com/Konloch/bytecode-viewer) — Mobile Applications — A Java 8+ Jar & Android APK Reverse Engineering Suite (Decompiler, Editor, Debugger & More)
-- [byteman](https://github.com/bytemanproject/byteman) — Other Software — Byteman Project main repo
-- [cache](https://github.com/actions/cache) — Other Software — Public GitHub software project in Other Software.
-- [cache2k](https://github.com/cache2k/cache2k) — Mobile Applications — Lightweight, high performance Java caching

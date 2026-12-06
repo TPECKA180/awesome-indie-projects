@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T19:02:03Z",
+  "generated_at": "2026-12-06T19:04:33Z",
   "category": "Desktop Applications",
   "offset": 0,
-  "count": 14,
+  "count": 16,
   "projects": [
     {
       "repository_id": 1088150246,
@@ -65,6 +65,55 @@
         "source_license": "CC-BY-SA-4.0",
         "discovered_at": "2026-12-05T15:28:48Z",
         "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 36241619,
+      "name": "awesome-macOS",
+      "url": "https://github.com/iCHAIT/awesome-macOS",
+      "description": "Public GitHub software project in Desktop Applications.",
+      "github_description": "",
+      "category": "Desktop Applications",
+      "topics": [
+        "apple",
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "list"
+      ],
+      "github_topics": [
+        "apple",
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "list"
+      ],
+      "aip_tags": [
+        "apple",
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "list"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T19:04:14Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T19:04:14Z",
+        "source_commit_sha": "c18cbf89da283178c038b39f7eb402e0b144b9ec",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "matteocrippa/awesome-swift",
+        "source_url": "https://github.com/matteocrippa/awesome-swift"
       }
     },
     {
@@ -488,6 +537,55 @@
         "source_license": "CC0-1.0",
         "source_repository": "sindresorhus/awesome-electron",
         "source_url": "https://github.com/sindresorhus/awesome-electron"
+      }
+    },
+    {
+      "repository_id": 109343098,
+      "name": "open-source-mac-os-apps",
+      "url": "https://github.com/serhii-londar/open-source-mac-os-apps",
+      "description": "Public GitHub software project in Desktop Applications.",
+      "github_description": "",
+      "category": "Desktop Applications",
+      "topics": [
+        "applications",
+        "apps",
+        "awesome",
+        "awesome-list",
+        "c"
+      ],
+      "github_topics": [
+        "applications",
+        "apps",
+        "awesome",
+        "awesome-list",
+        "c"
+      ],
+      "aip_tags": [
+        "applications",
+        "apps",
+        "awesome",
+        "awesome-list",
+        "c"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T19:04:14Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T19:04:14Z",
+        "source_commit_sha": "c18cbf89da283178c038b39f7eb402e0b144b9ec",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "matteocrippa/awesome-swift",
+        "source_url": "https://github.com/matteocrippa/awesome-swift"
       }
     },
     {

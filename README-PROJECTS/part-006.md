@@ -2,6 +2,12 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [MotionBook](https://github.com/younatics/MotionBook) — Design — Public GitHub software project in Design.
+- [MPAndroidChart](https://github.com/PhilJay/MPAndroidChart) — Mobile Applications — Public GitHub software project in Mobile Applications.
+- [mst-gql](https://github.com/mobxjs/mst-gql) — Other Software — Public GitHub software project in Other Software.
+- [murder](https://github.com/lg/murder) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
+- [murex](https://github.com/lmorg/murex) — Developer Tools — Public GitHub software project in Developer Tools.
+- [music-theory](https://github.com/go-music-theory/music-theory) — Multimedia — Go models of Note, Scale, Chord and Key
 - [MutabilityDetector](https://github.com/MutabilityDetector/MutabilityDetector) — Other Software — Lightweight analysis tool for detecting mutability in Java classes
 - [navi](https://github.com/denisidoro/navi) — Developer Tools — Public GitHub software project in Developer Tools.
 - [NekoCart-GB](https://github.com/zephray/NekoCart-GB) — Other Software — Public GitHub software project in Other Software.
@@ -35,6 +41,8 @@ Generated from `data/catalog/projects.json`.
 - [one-dark-syntax](https://github.com/atom/one-dark-syntax) — Other Software — Public GitHub software project in Other Software.
 - [one-light-syntax](https://github.com/atom/one-light-syntax) — Other Software — Public GitHub software project in Other Software.
 - [one\_gadget](https://github.com/david942j/one_gadget) — Security and Privacy — The best tool for finding one gadget RCE in libc.so.6
+- [open-source-ios-apps](https://github.com/dkhamsing/open-source-ios-apps) — Mobile Applications — Public GitHub software project in Mobile Applications.
+- [open-source-mac-os-apps](https://github.com/serhii-londar/open-source-mac-os-apps) — Desktop Applications — Public GitHub software project in Desktop Applications.
 - [opencrud](https://github.com/opencrud/opencrud) — Data and Databases — Public GitHub software project in Data and Databases.
 - [OpenDJ](https://github.com/OpenIdentityPlatform/OpenDJ) — Other Software — Public GitHub software project in Other Software.
 - [OpenRefine](https://github.com/OpenRefine/OpenRefine) — Data and Databases — Public GitHub software project in Data and Databases.
@@ -94,11 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [protoactor-go](https://github.com/asynkron/protoactor-go) — Other Software — Proto Actor - Ultra fast distributed actors for Go, C# and Java/Kotlin
 - [pushpin](https://github.com/bwhitman/pushpin) — Games — Public GitHub software project in Games.
 - [pwndbg](https://github.com/pwndbg/pwndbg) — Security and Privacy — Exploit Development and Reverse Engineering with GDB & LLDB Made Easy
-- [pwntools](https://github.com/Gallopsled/pwntools) — Security and Privacy — CTF framework and exploit development library
-- [pwntools-write-ups](https://github.com/Gallopsled/pwntools-write-ups) — Security and Privacy — A colleciton of CTF write-ups all using pwntools
-- [PyBoy](https://github.com/Baekalfen/PyBoy) — Games — Public GitHub software project in Games.
-- [pydantic-ai](https://github.com/pydantic/pydantic-ai) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
-- [pylon](https://github.com/getcronit/pylon) — Other Software — Public GitHub software project in Other Software.
-- [q](https://github.com/cal2195/q) — Developer Tools — Public GitHub software project in Developer Tools.
-- [qfc](https://github.com/pindexis/qfc) — Other Software — Public GitHub software project in Other Software.
-- [qira](https://github.com/geohot/qira) — Other Software — QEMU Interactive Runtime Analyser

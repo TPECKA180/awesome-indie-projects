@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T19:02:03Z",
+  "generated_at": "2026-12-06T19:04:33Z",
   "category": "Other Software",
   "offset": 0,
-  "count": 274,
+  "count": 276,
   "projects": [
     {
       "repository_id": 132848090,
@@ -1675,6 +1675,52 @@
         "source_license": "CC0-1.0",
         "source_repository": "sdras/awesome-actions",
         "source_url": "https://github.com/sdras/awesome-actions"
+      }
+    },
+    {
+      "repository_id": 25050844,
+      "name": "Carthage",
+      "url": "https://github.com/Carthage/Carthage",
+      "description": "Public GitHub software project in Other Software.",
+      "github_description": "",
+      "category": "Other Software",
+      "topics": [
+        "carthage",
+        "cocoa",
+        "package-manager",
+        "swift"
+      ],
+      "github_topics": [
+        "carthage",
+        "cocoa",
+        "package-manager",
+        "swift"
+      ],
+      "aip_tags": [
+        "carthage",
+        "cocoa",
+        "package-manager",
+        "swift"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T19:04:14Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T19:04:14Z",
+        "source_commit_sha": "c18cbf89da283178c038b39f7eb402e0b144b9ec",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "matteocrippa/awesome-swift",
+        "source_url": "https://github.com/matteocrippa/awesome-swift"
       }
     },
     {
@@ -11960,6 +12006,43 @@
         "source_license": "CC0-1.0",
         "discovered_at": "2026-12-05T15:37:49Z",
         "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 150035879,
+      "name": "Zolang",
+      "url": "https://github.com/Zolang/Zolang",
+      "description": "Public GitHub software project in Other Software.",
+      "github_description": "",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "github_topics": [
+        "open-source"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T19:04:14Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T19:04:14Z",
+        "source_commit_sha": "c18cbf89da283178c038b39f7eb402e0b144b9ec",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "matteocrippa/awesome-swift",
+        "source_url": "https://github.com/matteocrippa/awesome-swift"
       }
     }
   ]

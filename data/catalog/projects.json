@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T19:02:03Z",
+  "generated_at": "2026-12-06T19:04:33Z",
   "projects": [
     {
       "repository_id": 976661020,
@@ -30911,6 +30911,313 @@
         "tensorlayerx"
       ],
       "url": "https://github.com/tensorlayer/DCGAN",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T19:04:14Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Developer Tools",
+      "description": "Public GitHub software project in Developer Tools.",
+      "name": "xcprofiler",
+      "owner_id": 147051,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T19:04:14Z",
+        "source_commit_sha": "c18cbf89da283178c038b39f7eb402e0b144b9ec",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "matteocrippa/awesome-swift",
+        "source_url": "https://github.com/matteocrippa/awesome-swift"
+      },
+      "repository_id": 77032655,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "developer-tools"
+      ],
+      "url": "https://github.com/giginet/xcprofiler",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T19:04:14Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "Zolang",
+      "owner_id": 43526826,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T19:04:14Z",
+        "source_commit_sha": "c18cbf89da283178c038b39f7eb402e0b144b9ec",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "matteocrippa/awesome-swift",
+        "source_url": "https://github.com/matteocrippa/awesome-swift"
+      },
+      "repository_id": 150035879,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "open-source"
+      ],
+      "url": "https://github.com/Zolang/Zolang",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T19:04:14Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Mobile Applications",
+      "description": "Public GitHub software project in Mobile Applications.",
+      "name": "awesome-ios-interview",
+      "owner_id": 20304226,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T19:04:14Z",
+        "source_commit_sha": "c18cbf89da283178c038b39f7eb402e0b144b9ec",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "matteocrippa/awesome-swift",
+        "source_url": "https://github.com/matteocrippa/awesome-swift"
+      },
+      "repository_id": 94635017,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "awesome-ios",
+        "awesome-list",
+        "developer-tools",
+        "interview",
+        "interview-answers"
+      ],
+      "url": "https://github.com/dashvlas/awesome-ios-interview",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T19:04:14Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Desktop Applications",
+      "description": "Public GitHub software project in Desktop Applications.",
+      "name": "awesome-macOS",
+      "owner_id": 8472314,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T19:04:14Z",
+        "source_commit_sha": "c18cbf89da283178c038b39f7eb402e0b144b9ec",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "matteocrippa/awesome-swift",
+        "source_url": "https://github.com/matteocrippa/awesome-swift"
+      },
+      "repository_id": 36241619,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "apple",
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "list"
+      ],
+      "url": "https://github.com/iCHAIT/awesome-macOS",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T19:04:14Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Mobile Applications",
+      "description": "Public GitHub software project in Mobile Applications.",
+      "name": "example-ios-apps",
+      "owner_id": 20956124,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T19:04:14Z",
+        "source_commit_sha": "c18cbf89da283178c038b39f7eb402e0b144b9ec",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "matteocrippa/awesome-swift",
+        "source_url": "https://github.com/matteocrippa/awesome-swift"
+      },
+      "repository_id": 99233177,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "apple",
+        "applications",
+        "example-app",
+        "example-project",
+        "example-repo"
+      ],
+      "url": "https://github.com/jogendra/example-ios-apps",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T19:04:14Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Design",
+      "description": "Public GitHub software project in Design.",
+      "name": "MotionBook",
+      "owner_id": 6335975,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T19:04:14Z",
+        "source_commit_sha": "c18cbf89da283178c038b39f7eb402e0b144b9ec",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "matteocrippa/awesome-swift",
+        "source_url": "https://github.com/matteocrippa/awesome-swift"
+      },
+      "repository_id": 81450548,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "animation",
+        "catalog",
+        "ios-animation",
+        "llms-txt",
+        "motion"
+      ],
+      "url": "https://github.com/younatics/MotionBook",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T19:04:14Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Mobile Applications",
+      "description": "Public GitHub software project in Mobile Applications.",
+      "name": "open-source-ios-apps",
+      "owner_id": 4723115,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T19:04:14Z",
+        "source_commit_sha": "c18cbf89da283178c038b39f7eb402e0b144b9ec",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "matteocrippa/awesome-swift",
+        "source_url": "https://github.com/matteocrippa/awesome-swift"
+      },
+      "repository_id": 29887499,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "app",
+        "apple",
+        "apple-tv",
+        "apple-vision-pro",
+        "awesome"
+      ],
+      "url": "https://github.com/dkhamsing/open-source-ios-apps",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T19:04:14Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Desktop Applications",
+      "description": "Public GitHub software project in Desktop Applications.",
+      "name": "open-source-mac-os-apps",
+      "owner_id": 15808174,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T19:04:14Z",
+        "source_commit_sha": "c18cbf89da283178c038b39f7eb402e0b144b9ec",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "matteocrippa/awesome-swift",
+        "source_url": "https://github.com/matteocrippa/awesome-swift"
+      },
+      "repository_id": 109343098,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "applications",
+        "apps",
+        "awesome",
+        "awesome-list",
+        "c"
+      ],
+      "url": "https://github.com/serhii-londar/open-source-mac-os-apps",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T19:04:14Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Mobile Applications",
+      "description": "Public GitHub software project in Mobile Applications.",
+      "name": "Accio",
+      "owner_id": 2905163,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T19:04:14Z",
+        "source_commit_sha": "c18cbf89da283178c038b39f7eb402e0b144b9ec",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "matteocrippa/awesome-swift",
+        "source_url": "https://github.com/matteocrippa/awesome-swift"
+      },
+      "repository_id": 173737635,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "mobile"
+      ],
+      "url": "https://github.com/JamitLabs/Accio",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T19:04:14Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "Carthage",
+      "owner_id": 9146792,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T19:04:14Z",
+        "source_commit_sha": "c18cbf89da283178c038b39f7eb402e0b144b9ec",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "matteocrippa/awesome-swift",
+        "source_url": "https://github.com/matteocrippa/awesome-swift"
+      },
+      "repository_id": 25050844,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "carthage",
+        "cocoa",
+        "package-manager",
+        "swift"
+      ],
+      "url": "https://github.com/Carthage/Carthage",
       "verification_status": "Discovered"
     }
   ]

@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T19:02:03Z",
+  "generated_at": "2026-12-06T19:04:33Z",
   "category": "Design",
   "offset": 0,
-  "count": 5,
+  "count": 6,
   "projects": [
     {
       "repository_id": 612640604,
@@ -89,6 +89,55 @@
         "source_license": "CC0-1.0",
         "source_repository": "mjhea0/awesome-fastapi",
         "source_url": "https://github.com/mjhea0/awesome-fastapi"
+      }
+    },
+    {
+      "repository_id": 81450548,
+      "name": "MotionBook",
+      "url": "https://github.com/younatics/MotionBook",
+      "description": "Public GitHub software project in Design.",
+      "github_description": "",
+      "category": "Design",
+      "topics": [
+        "animation",
+        "catalog",
+        "ios-animation",
+        "llms-txt",
+        "motion"
+      ],
+      "github_topics": [
+        "animation",
+        "catalog",
+        "ios-animation",
+        "llms-txt",
+        "motion"
+      ],
+      "aip_tags": [
+        "animation",
+        "catalog",
+        "ios-animation",
+        "llms-txt",
+        "motion"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T19:04:14Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T19:04:14Z",
+        "source_commit_sha": "c18cbf89da283178c038b39f7eb402e0b144b9ec",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "matteocrippa/awesome-swift",
+        "source_url": "https://github.com/matteocrippa/awesome-swift"
       }
     },
     {

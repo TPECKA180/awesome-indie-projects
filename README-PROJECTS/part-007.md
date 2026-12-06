@@ -2,6 +2,14 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [pwntools](https://github.com/Gallopsled/pwntools) — Security and Privacy — CTF framework and exploit development library
+- [pwntools-write-ups](https://github.com/Gallopsled/pwntools-write-ups) — Security and Privacy — A colleciton of CTF write-ups all using pwntools
+- [PyBoy](https://github.com/Baekalfen/PyBoy) — Games — Public GitHub software project in Games.
+- [pydantic-ai](https://github.com/pydantic/pydantic-ai) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
+- [pylon](https://github.com/getcronit/pylon) — Other Software — Public GitHub software project in Other Software.
+- [q](https://github.com/cal2195/q) — Developer Tools — Public GitHub software project in Developer Tools.
+- [qfc](https://github.com/pindexis/qfc) — Other Software — Public GitHub software project in Other Software.
+- [qira](https://github.com/geohot/qira) — Other Software — QEMU Interactive Runtime Analyser
 - [querydsl](https://github.com/querydsl/querydsl) — Other Software — Public GitHub software project in Other Software.
 - [querystream](https://github.com/querystream/querystream) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [questdb](https://github.com/questdb/questdb) — Data and Databases — Public GitHub software project in Data and Databases.
@@ -94,11 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [sqlline](https://github.com/julianhyde/sqlline) — Data and Databases — Public GitHub software project in Data and Databases.
 - [sqlmap](https://github.com/sqlmapproject/sqlmap) — Data and Databases — Automatic SQL injection and database takeover tool
 - [SRGAN](https://github.com/tensorlayer/SRGAN) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
-- [sshfs](https://github.com/osxfuse/sshfs) — Other Software — Public GitHub software project in Other Software.
-- [stale](https://github.com/actions/stale) — Other Software — Public GitHub software project in Other Software.
-- [starlette-admin](https://github.com/jowilf/starlette-admin) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
-- [starter-workflows](https://github.com/actions/starter-workflows) — Other Software — Public GitHub software project in Other Software.
-- [StegCracker](https://github.com/Paradoxis/StegCracker) — Security and Privacy — Steganography brute-force utility to uncover hidden data inside files
-- [stegextract](https://github.com/evyatarmeged/stegextract) — Security and Privacy — Detect hidden files and text in images
-- [stolon](https://github.com/sorintlab/stolon) — Other Software — Public GitHub software project in Other Software.
-- [Store](https://github.com/MobileNativeFoundation/Store) — Data and Databases — Public GitHub software project in Data and Databases.

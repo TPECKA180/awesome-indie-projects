@@ -2,9 +2,14 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [ember-apollo-client](https://github.com/ember-graphql/ember-apollo-client) — Developer Tools — Public GitHub software project in Developer Tools.
+- [embulk](https://github.com/embulk/embulk) — Data and Databases — Public GitHub software project in Data and Databases.
+- [endurox](https://github.com/endurox-dev/endurox) — Other Software — Public GitHub software project in Other Software.
+- [ergo](https://github.com/ergo-services/ergo) — Libraries and Frameworks — An actor-based Framework with network transparency for creating event-driven architecture in Golang. Inspired by Erlang. Zero dependencies.
 - [error-prone](https://github.com/google/error-prone) — Other Software — Catch common Java mistakes as compile-time errors
 - [error-prone-support](https://github.com/PicnicSupermarket/error-prone-support) — Other Software — Error Prone extensions: extra bug checkers and a large battery of Refaster rules.
 - [eureka](https://github.com/simeg/eureka) — Developer Tools — Public GitHub software project in Developer Tools.
+- [example-ios-apps](https://github.com/jogendra/example-ios-apps) — Mobile Applications — Public GitHub software project in Mobile Applications.
 - [example-services](https://github.com/actions/example-services) — Other Software — Public GitHub software project in Other Software.
 - [exist](https://github.com/eXist-db/exist) — Data and Databases — Public GitHub software project in Data and Databases.
 - [externalized-properties](https://github.com/joel-jeremy/externalized-properties) — Developer Tools — Public GitHub software project in Developer Tools.
@@ -97,8 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [gorbac](https://github.com/mikespook/gorbac) — Other Software — goRBAC provides a lightweight role-based access control (RBAC) implementation in Golang.
 - [gosamplerate](https://github.com/dh1tw/gosamplerate) — Multimedia — Go Bindings for libsamplerate
 - [gosession](https://github.com/Kwynto/gosession) — Libraries and Frameworks — This is quick session for net/http in golang. This package is perhaps the best implementation of the session mechanism, at least it tries to become one.
-- [goth](https://github.com/markbates/goth) — Web Applications — Package goth provides a simple, clean, and idiomatic way to write authentication packages for Go web applications.
-- [GPU Shield](https://github.com/TPECKA180/gpu-shield) — Desktop Applications — A free Windows utility that monitors NVIDIA GPU temperatures and automatically shuts down the computer when a user-defined temperature threshold is reached.
-- [gql](https://github.com/deno-libs/gql) — Other Software — Public GitHub software project in Other Software.
-- [gqty](https://github.com/gqty-dev/gqty) — Other Software — Public GitHub software project in Other Software.
-- [gracker](https://github.com/Samuirai/gracker) — Other Software — WebEngineering Project
