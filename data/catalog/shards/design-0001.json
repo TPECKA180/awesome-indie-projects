@@ -1,10 +1,47 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T18:29:25Z",
+  "generated_at": "2026-12-06T18:31:31Z",
   "category": "Design",
   "offset": 0,
-  "count": 4,
+  "count": 5,
   "projects": [
+    {
+      "repository_id": 612640604,
+      "name": "chatbot-ui",
+      "url": "https://github.com/mckaywrigley/chatbot-ui",
+      "description": "Public GitHub software project in Design.",
+      "github_description": "",
+      "category": "Design",
+      "topics": [
+        "open-source"
+      ],
+      "github_topics": [
+        "open-source"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T18:31:12Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:31:12Z",
+        "source_commit_sha": "6ecae18e55cff91512071ab55a9e9e902d3789b6",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "steven2358/awesome-generative-ai",
+        "source_url": "https://github.com/steven2358/awesome-generative-ai"
+      }
+    },
     {
       "repository_id": 253400556,
       "name": "fastapi-admin",

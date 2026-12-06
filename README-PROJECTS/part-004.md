@@ -2,8 +2,11 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [how2](https://github.com/santinic/how2) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
+- [hr](https://github.com/LuRsT/hr) — Developer Tools — Public GitHub software project in Developer Tools.
 - [hss](https://github.com/six-ddc/hss) — Other Software — Public GitHub software project in Other Software.
 - [hstr](https://github.com/dvorka/hstr) — Developer Tools — Public GitHub software project in Developer Tools.
+- [humanize-text](https://github.com/lynote-ai/humanize-text) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
 - [hyper](https://github.com/vercel/hyper) — Desktop Applications — Public GitHub software project in Desktop Applications.
 - [hyper-fetch](https://github.com/BetterTyped/hyper-fetch) — Data and Databases — Public GitHub software project in Data and Databases.
 - [ice](https://github.com/zeroc-ice/ice) — Other Software — Public GitHub software project in Other Software.
@@ -92,13 +95,10 @@ Generated from `data/catalog/projects.json`.
 - [lf.sh](https://github.com/suewonjp/lf.sh) — Other Software — Public GitHub software project in Other Software.
 - [libformatstr](https://github.com/hellman/libformatstr) — Other Software — Simplify format string exploitation.
 - [libgdx](https://github.com/libgdx/libgdx) — Games — Public GitHub software project in Games.
+- [LibreChat](https://github.com/LibreChat-AI/LibreChat) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
 - [librectf](https://github.com/easyctf/librectf) — Security and Privacy — CTF in a box. Minimal setup required. (not production-ready yet)
 - [light-4j](https://github.com/networknt/light-4j) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [liquibase](https://github.com/liquibase/liquibase) — Data and Databases — Public GitHub software project in Data and Databases.
 - [liter-llm](https://github.com/xberg-io/liter-llm) — Artificial Intelligence — One API for every LLM: 170+ providers through one client, with a Rust core and native bindings for every major language.
 - [litho](https://github.com/meta/litho) — Mobile Applications — Public GitHub software project in Mobile Applications.
 - [Living Planet](https://github.com/TPECKA180/living-planet) — Artificial Intelligence — Живая планета — локальная AI-стратегия: государства, экономика, дипломатия и войны через подключение модели в папке models. Сайт с трансляцией : https://living-planet-global-observatory.branchingdragonfly2.chatgpt.site/
-- [LocalAI](https://github.com/mudler/LocalAI) — Artificial Intelligence — LocalAI is the open-source AI engine. Run any model - LLMs, vision, voice, image, video - on any hardware. No GPU required.
-- [localaik](https://github.com/harshaneel/localaik) — Artificial Intelligence — localaik is a local compatibility server for a subset of the Gemini and OpenAI APIs. Run one container locally, point your SDK to it, and the proxy serves both protocol shapes on the same port for tests and development.
-- [loginsrv](https://github.com/qvest-digital/loginsrv) — Other Software — JWT login microservice with plugable backends such as OAuth2, Google, Github, htpasswd, osiam, ..
-- [lombok](https://github.com/projectlombok/lombok) — Other Software — Public GitHub software project in Other Software.

@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T18:29:25Z",
-  "count": 680,
+  "generated_at": "2026-12-06T18:31:31Z",
+  "count": 687,
   "shard_size": 500,
   "categories": [
     {
       "category": "Artificial Intelligence",
       "slug": "artificial-intelligence",
-      "count": 64,
+      "count": 69,
       "shards": [
         {
           "path": "data/catalog/shards/artificial-intelligence-0001.json",
-          "count": 64
+          "count": 69
         }
       ]
     },
@@ -41,11 +41,11 @@
     {
       "category": "Design",
       "slug": "design",
-      "count": 4,
+      "count": 5,
       "shards": [
         {
           "path": "data/catalog/shards/design-0001.json",
-          "count": 4
+          "count": 5
         }
       ]
     },
@@ -152,11 +152,11 @@
     {
       "category": "Other Software",
       "slug": "other-software",
-      "count": 238,
+      "count": 239,
       "shards": [
         {
           "path": "data/catalog/shards/other-software-0001.json",
-          "count": 238
+          "count": 239
         }
       ]
     },

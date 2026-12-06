@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T18:29:25Z",
+  "generated_at": "2026-12-06T18:31:31Z",
   "category": "Other Software",
   "offset": 0,
-  "count": 238,
+  "count": 239,
   "projects": [
     {
       "repository_id": 132848090,
@@ -4108,6 +4108,43 @@
         "source_license": "CC0-1.0",
         "source_repository": "chentsulin/awesome-graphql",
         "source_url": "https://github.com/chentsulin/awesome-graphql"
+      }
+    },
+    {
+      "repository_id": 773286980,
+      "name": "grok-1",
+      "url": "https://github.com/xai-org/grok-1",
+      "description": "Public GitHub software project in Other Software.",
+      "github_description": "",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "github_topics": [
+        "open-source"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T18:31:12Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:31:12Z",
+        "source_commit_sha": "6ecae18e55cff91512071ab55a9e9e902d3789b6",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "steven2358/awesome-generative-ai",
+        "source_url": "https://github.com/steven2358/awesome-generative-ai"
       }
     },
     {

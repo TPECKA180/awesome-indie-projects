@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [flare-vm](https://github.com/mandiant/flare-vm) — Other Software — A collection of software installations scripts for Windows systems that allows you to easily setup and maintain a reverse engineering environment on a VM.
 - [flask-jwt-extended](https://github.com/vimalloc/flask-jwt-extended) — Other Software — Public GitHub software project in Other Software.
 - [flask-login](https://github.com/maxcountryman/flask-login) — Other Software — Public GitHub software project in Other Software.
 - [flexy-pool](https://github.com/vladmihalcea/flexy-pool) — Data and Databases — Public GitHub software project in Data and Databases.
@@ -83,6 +84,7 @@ Generated from `data/catalog/projects.json`.
 - [graphql-zeus](https://github.com/graphql-editor/graphql-zeus) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [graphqurl](https://github.com/hasura/graphqurl) — Developer Tools — Public GitHub software project in Developer Tools.
 - [graymatter](https://github.com/angelnicolasc/graymatter) — Developer Tools — 30 sec to give your AI agents persistent memory. Reduce 90% token consumption while also maintaining quality.
+- [grok-1](https://github.com/xai-org/grok-1) — Other Software — Public GitHub software project in Other Software.
 - [gruvbox](https://github.com/morhetz/gruvbox) — Other Software — Public GitHub software project in Other Software.
 - [h2database](https://github.com/h2database/h2database) — Data and Databases — Public GitHub software project in Data and Databases.
 - [haaukins](https://github.com/aau-network-security/haaukins) — Games — A Highly Accessible and Automated Virtualization Platform for Security Education
@@ -100,5 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [Homebrew-Gameboy-Cartridge](https://github.com/dwaq/Homebrew-Gameboy-Cartridge) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [horizon-theme-vscode](https://github.com/jolaleye/horizon-theme-vscode) — Developer Tools — Public GitHub software project in Developer Tools.
 - [hotplex](https://github.com/hrygo/hotplex) — Artificial Intelligence — HotPlex — Unified access layer for AI Coding Agent.
-- [how2](https://github.com/santinic/how2) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
-- [hr](https://github.com/LuRsT/hr) — Developer Tools — Public GitHub software project in Developer Tools.

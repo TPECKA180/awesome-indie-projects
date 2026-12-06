@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T18:29:25Z",
+  "generated_at": "2026-12-06T18:31:31Z",
   "projects": [
     {
       "repository_id": 976661020,
@@ -27569,6 +27569,220 @@
         "redis-cluster"
       ],
       "url": "https://github.com/luin/medis",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:31:12Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "grok-1",
+      "owner_id": 130314967,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:31:12Z",
+        "source_commit_sha": "6ecae18e55cff91512071ab55a9e9e902d3789b6",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "steven2358/awesome-generative-ai",
+        "source_url": "https://github.com/steven2358/awesome-generative-ai"
+      },
+      "repository_id": 773286980,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "open-source"
+      ],
+      "url": "https://github.com/xai-org/grok-1",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:31:12Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Artificial Intelligence",
+      "description": "Public GitHub software project in Artificial Intelligence.",
+      "name": "Qwen",
+      "owner_id": 141221163,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:31:12Z",
+        "source_commit_sha": "6ecae18e55cff91512071ab55a9e9e902d3789b6",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "steven2358/awesome-generative-ai",
+        "source_url": "https://github.com/steven2358/awesome-generative-ai"
+      },
+      "repository_id": 674075444,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "chinese",
+        "flash-attention",
+        "large-language-models",
+        "llm",
+        "natural-language-processing"
+      ],
+      "url": "https://github.com/QwenLM/Qwen",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:31:12Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Artificial Intelligence",
+      "description": "Public GitHub software project in Artificial Intelligence.",
+      "name": "LibreChat",
+      "owner_id": 169401942,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:31:12Z",
+        "source_commit_sha": "6ecae18e55cff91512071ab55a9e9e902d3789b6",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "steven2358/awesome-generative-ai",
+        "source_url": "https://github.com/steven2358/awesome-generative-ai"
+      },
+      "repository_id": 600596928,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "agentic-ai",
+        "ai",
+        "ai-agents",
+        "anthropic",
+        "artificial-intelligence"
+      ],
+      "url": "https://github.com/LibreChat-AI/LibreChat",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:31:12Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Design",
+      "description": "Public GitHub software project in Design.",
+      "name": "chatbot-ui",
+      "owner_id": 29221284,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:31:12Z",
+        "source_commit_sha": "6ecae18e55cff91512071ab55a9e9e902d3789b6",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "steven2358/awesome-generative-ai",
+        "source_url": "https://github.com/steven2358/awesome-generative-ai"
+      },
+      "repository_id": 612640604,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "open-source"
+      ],
+      "url": "https://github.com/mckaywrigley/chatbot-ui",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:31:12Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Artificial Intelligence",
+      "description": "Public GitHub software project in Artificial Intelligence.",
+      "name": "private-gpt",
+      "owner_id": 143802295,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:31:12Z",
+        "source_commit_sha": "6ecae18e55cff91512071ab55a9e9e902d3789b6",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "steven2358/awesome-generative-ai",
+        "source_url": "https://github.com/steven2358/awesome-generative-ai"
+      },
+      "repository_id": 635240594,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "ai",
+        "ai-tools",
+        "on-premise"
+      ],
+      "url": "https://github.com/zylon-ai/private-gpt",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:31:12Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Artificial Intelligence",
+      "description": "Public GitHub software project in Artificial Intelligence.",
+      "name": "quivr",
+      "owner_id": 252322352,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:31:12Z",
+        "source_commit_sha": "6ecae18e55cff91512071ab55a9e9e902d3789b6",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "steven2358/awesome-generative-ai",
+        "source_url": "https://github.com/steven2358/awesome-generative-ai"
+      },
+      "repository_id": 640079149,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "ai",
+        "api",
+        "chatbot",
+        "chatgpt",
+        "database"
+      ],
+      "url": "https://github.com/The-Vibe-Company/quivr",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:31:12Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Artificial Intelligence",
+      "description": "Public GitHub software project in Artificial Intelligence.",
+      "name": "humanize-text",
+      "owner_id": 285635790,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:31:12Z",
+        "source_commit_sha": "6ecae18e55cff91512071ab55a9e9e902d3789b6",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "steven2358/awesome-generative-ai",
+        "source_url": "https://github.com/steven2358/awesome-generative-ai"
+      },
+      "repository_id": 1242316635,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "ai-humanizer",
+        "ai-humanizer-api",
+        "ai-rewriter",
+        "ai-text-humanizer",
+        "ai-tools"
+      ],
+      "url": "https://github.com/lynote-ai/humanize-text",
       "verification_status": "Discovered"
     }
   ]

@@ -2,6 +2,10 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [LocalAI](https://github.com/mudler/LocalAI) — Artificial Intelligence — LocalAI is the open-source AI engine. Run any model - LLMs, vision, voice, image, video - on any hardware. No GPU required.
+- [localaik](https://github.com/harshaneel/localaik) — Artificial Intelligence — localaik is a local compatibility server for a subset of the Gemini and OpenAI APIs. Run one container locally, point your SDK to it, and the proxy serves both protocol shapes on the same port for tests and development.
+- [loginsrv](https://github.com/qvest-digital/loginsrv) — Other Software — JWT login microservice with plugable backends such as OAuth2, Google, Github, htpasswd, osiam, ..
+- [lombok](https://github.com/projectlombok/lombok) — Other Software — Public GitHub software project in Other Software.
 - [Loop](https://github.com/Miserlou/Loop) — Other Software — Public GitHub software project in Other Software.
 - [lowcharts](https://github.com/juan-leon/lowcharts) — Developer Tools — Public GitHub software project in Developer Tools.
 - [LSTM-Human-Activity-Recognition](https://github.com/guillaume-chevalier/LSTM-Human-Activity-Recognition) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
@@ -98,7 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [percol](https://github.com/mooz/percol) — Developer Tools — Public GitHub software project in Developer Tools.
 - [pg-status](https://github.com/krylosov-aa/pg-status) — Data and Databases — Public GitHub software project in Data and Databases.
 - [pg\_auto\_failover](https://github.com/hapostgres/pg_auto_failover) — Data and Databases — Public GitHub software project in Data and Databases.
-- [pg\_back](https://github.com/orgrim/pg_back) — Other Software — Public GitHub software project in Other Software.
-- [pg\_probackup](https://github.com/postgrespro/pg_probackup) — Other Software — Public GitHub software project in Other Software.
-- [pgbackweb](https://github.com/eduardolat/pgbackweb) — Data and Databases — Public GitHub software project in Data and Databases.
-- [pghoard](https://github.com/Aiven-Open/pghoard) — Other Software — Public GitHub software project in Other Software.

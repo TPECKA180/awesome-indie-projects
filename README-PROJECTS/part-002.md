@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [Chronicle-Map](https://github.com/OpenHFT/Chronicle-Map) — Other Software — Public GitHub software project in Other Software.
 - [circuit](https://github.com/slackhq/circuit) — Mobile Applications — Public GitHub software project in Mobile Applications.
 - [clai](https://github.com/baalimago/clai) — Artificial Intelligence — Command line artificial intelligence - Context engineering for terminal powerusers
 - [claude-code-go](https://github.com/lancekrogers/claude-code-go) — Artificial Intelligence — Go SDK for Anthropic Claude Code CLI – unofficial Claude Code Go agent SDK
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [fibratus](https://github.com/rabbitstack/fibratus) — Security and Privacy — Security sensor for realtime threat detection and protection
 - [first-interaction](https://github.com/actions/first-interaction) — Other Software — Public GitHub software project in Other Software.
 - [flac](https://github.com/mewkiz/flac) — Libraries and Frameworks — Package flac provides access to FLAC (Free Lossless Audio Codec) streams.
-- [flare-vm](https://github.com/mandiant/flare-vm) — Other Software — A collection of software installations scripts for Windows systems that allows you to easily setup and maintain a reverse engineering environment on a VM.
