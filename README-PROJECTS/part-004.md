@@ -2,6 +2,13 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [simple-openai](https://github.com/sashirestela/simple-openai) — Artificial Intelligence — A Java library to use the OpenAI Api in the simplest possible way.
+- [skillreaper](https://github.com/thousandflowers/skillreaper) — Developer Tools — Cut context bloat in your AI-agent stack: find and safely prune unused skills, MCP servers and subagents from real transcript evidence
+- [SmartDeblur](https://github.com/Y-Vladimir/SmartDeblur) — Other Software — Restoration of defocused and blurred photos/images
+- [snip](https://github.com/edouard-claude/snip) — Developer Tools — CLI proxy that reduces LLM token usage by 60-90%. Declarative YAML filters for Claude Code, Cursor, Copilot, Gemini. rtk alternative in Go.
+- [sonar-java](https://github.com/SonarSource/sonar-java) — Security and Privacy — :coffee: SonarSource Static Analyzer for Java Code Quality and Security
+- [spoon](https://github.com/INRIA/spoon) — Libraries and Frameworks — Spoon is a metaprogramming library to analyze and transform Java source code. :spoon: is made with :heart:, :beers: and :sparkles:. It parses source files to build a well-designed AST with powerful analysis and transformation API.
+- [spotbugs](https://github.com/spotbugs/spotbugs) — Other Software — SpotBugs is FindBugs' successor. A tool for static analysis to look for bugs in Java code.
 - [spotless](https://github.com/diffplug/spotless) — Data and Databases — Keep your code spotless
 - [spring-ai](https://github.com/spring-projects/spring-ai) — Artificial Intelligence — An Application Framework for AI Engineering
 - [spring-ai-alibaba](https://github.com/alibaba/spring-ai-alibaba) — Productivity — Agentic AI Framework for Java Developers
@@ -12,6 +19,8 @@ Generated from `data/catalog/projects.json`.
 - [supercov](https://github.com/supercorp-ai/supercov) — Security and Privacy — Coverage for coding agents
 - [taikai](https://github.com/enofex/taikai) — Libraries and Frameworks — Taikai is an extension of the popular ArchUnit library, offering a comprehensive suite of predefined rules and checks tailored for various technologies.🌟 Star if you like it!
 - [TelegramBots](https://github.com/rubenlagus/TelegramBots) — Libraries and Frameworks — Java library to create bots using Telegram Bots API
+- [terminal-AdvancedNewFile](https://github.com/tanrax/terminal-AdvancedNewFile) — Other Software — Public GitHub software project in Other Software.
+- [the\_silver\_searcher](https://github.com/ggreer/the_silver_searcher) — Other Software — Public GitHub software project in Other Software.
 - [thermal](https://github.com/jadmadi/thermal) — Developer Tools — Multi-agent terminal heatmap, token FinOps, workload replay, and verifiable receipts for 15+ agents
 - [toolshref-tools](https://github.com/toolshref-tools/toolshref-tools) — Other Software — Whether you’re debugging, formatting, or converting something, our tools help you get it done quickly and without hassle.
 - [Triton](https://github.com/JonathanSalwan/Triton) — Libraries and Frameworks — Triton is a dynamic binary analysis library. Build your own program analysis tools, automate your reverse engineering, perform software verification or just emulate code.
@@ -26,6 +35,7 @@ Generated from `data/catalog/projects.json`.
 - [web-researcher-mcp](https://github.com/zoharbabin/web-researcher-mcp) — Artificial Intelligence — Search the web and primary sources, read full pages, and check every citation. MCP server for Claude, Cursor, Codex and more. Runs on your machine.
 - [wiredoctor](https://github.com/ddsha441981/wiredoctor) — Other Software — 🩺 Zero-intrusion runtime diagnostic and architectural analyzer for Spring Boot. Automatically detects cyclic dependencies, proxy overheads, and startup bottlenecks with an interactive physics-based HTML dashboard.
 - [xortool](https://github.com/hellman/xortool) — Security and Privacy — A tool to analyze multi-byte xor cipher
+- [yash](https://github.com/magicant/yash) — Developer Tools — Public GitHub software project in Developer Tools.
 - [yersinia](https://github.com/tomac/yersinia) — Libraries and Frameworks — A framework for layer 2 attacks
 - [z3](https://github.com/Z3Prover/z3) — Other Software — The Z3 Theorem Prover
 - [zenflow](https://github.com/zendev-sh/zenflow) — Artificial Intelligence — Multi-agent orchestration & workflow engine. Declarative YAML workflows, LLM coordinator with hub-and-spoke mailboxes, race-safe delivery. One YAML file, one Go binary. Runs on any goai-supported provider.

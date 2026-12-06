@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T11:30:09Z",
+  "generated_at": "2026-12-06T11:38:24Z",
   "category": "Other Software",
   "offset": 0,
-  "count": 101,
+  "count": 103,
   "projects": [
     {
       "repository_id": 40328394,
@@ -4480,6 +4480,104 @@
         "source_license": "CC-BY-SA-4.0",
         "discovered_at": "2026-12-05T15:28:48Z",
         "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 105024127,
+      "name": "terminal-AdvancedNewFile",
+      "url": "https://github.com/tanrax/terminal-AdvancedNewFile",
+      "description": "Public GitHub software project in Other Software.",
+      "github_description": "",
+      "category": "Other Software",
+      "topics": [
+        "advancednewfile",
+        "mkdir",
+        "python",
+        "terminal",
+        "touch"
+      ],
+      "github_topics": [
+        "advancednewfile",
+        "mkdir",
+        "python",
+        "terminal",
+        "touch"
+      ],
+      "aip_tags": [
+        "advancednewfile",
+        "mkdir",
+        "python",
+        "terminal",
+        "touch"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T11:38:08Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T11:38:08Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      }
+    },
+    {
+      "repository_id": 2810455,
+      "name": "the_silver_searcher",
+      "url": "https://github.com/ggreer/the_silver_searcher",
+      "description": "Public GitHub software project in Other Software.",
+      "github_description": "",
+      "category": "Other Software",
+      "topics": [
+        "ag",
+        "c",
+        "command-line-tool",
+        "pcre",
+        "search-in-text"
+      ],
+      "github_topics": [
+        "ag",
+        "c",
+        "command-line-tool",
+        "pcre",
+        "search-in-text"
+      ],
+      "aip_tags": [
+        "ag",
+        "c",
+        "command-line-tool",
+        "pcre",
+        "search-in-text"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T11:38:08Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T11:38:08Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
       }
     },
     {

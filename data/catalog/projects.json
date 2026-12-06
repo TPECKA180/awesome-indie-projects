@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T11:30:09Z",
+  "generated_at": "2026-12-06T11:38:24Z",
   "projects": [
     {
       "repository_id": 976661020,
@@ -16960,6 +16960,320 @@
         "open-source"
       ],
       "url": "https://github.com/TheElectronWill/night-config",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T11:38:08Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Developer Tools",
+      "description": "Public GitHub software project in Developer Tools.",
+      "name": "yash",
+      "owner_id": 884175,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T11:38:08Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      },
+      "repository_id": 6836837,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "c",
+        "posix-sh",
+        "shell"
+      ],
+      "url": "https://github.com/magicant/yash",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T11:38:08Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "terminal-AdvancedNewFile",
+      "owner_id": 4553672,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T11:38:08Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      },
+      "repository_id": 105024127,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "advancednewfile",
+        "mkdir",
+        "python",
+        "terminal",
+        "touch"
+      ],
+      "url": "https://github.com/tanrax/terminal-AdvancedNewFile",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T11:38:08Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "the_silver_searcher",
+      "owner_id": 200121,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T11:38:08Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      },
+      "repository_id": 2810455,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "ag",
+        "c",
+        "command-line-tool",
+        "pcre",
+        "search-in-text"
+      ],
+      "url": "https://github.com/ggreer/the_silver_searcher",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T11:38:08Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Developer Tools",
+      "description": "Public GitHub software project in Developer Tools.",
+      "name": "aliases",
+      "owner_id": 1514530,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T11:38:08Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      },
+      "repository_id": 49164741,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "developer-tools"
+      ],
+      "url": "https://github.com/sebglazebrook/aliases",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T11:38:08Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Developer Tools",
+      "description": "Public GitHub software project in Developer Tools.",
+      "name": "arttime",
+      "owner_id": 71736629,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T11:38:08Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      },
+      "repository_id": 494321512,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "ansi",
+        "ansi-art",
+        "ascii",
+        "ascii-art",
+        "cli"
+      ],
+      "url": "https://github.com/poetaman/arttime",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T11:38:08Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Developer Tools",
+      "description": "Public GitHub software project in Developer Tools.",
+      "name": "autoenv",
+      "owner_id": 24364012,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T11:38:08Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      },
+      "repository_id": 3421292,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "bash",
+        "cd",
+        "environment",
+        "shell",
+        "shell-extension"
+      ],
+      "url": "https://github.com/hyperupcall/autoenv",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T11:38:08Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Developer Tools",
+      "description": "Public GitHub software project in Developer Tools.",
+      "name": "await",
+      "owner_id": 1011721,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T11:38:08Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      },
+      "repository_id": 324334605,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "async",
+        "bash",
+        "ci",
+        "cli",
+        "command-line-tool"
+      ],
+      "url": "https://github.com/slavaGanzin/await",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T11:38:08Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Developer Tools",
+      "description": "Public GitHub software project in Developer Tools.",
+      "name": "bartib",
+      "owner_id": 1006908,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T11:38:08Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      },
+      "repository_id": 336082137,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "cli",
+        "cli-app",
+        "cli-apps",
+        "command-line",
+        "command-line-app"
+      ],
+      "url": "https://github.com/nikolassv/bartib",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T11:38:08Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Developer Tools",
+      "description": "Public GitHub software project in Developer Tools.",
+      "name": "bashhub-client",
+      "owner_id": 149818,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T11:38:08Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      },
+      "repository_id": 12858849,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "bash",
+        "cloud",
+        "history",
+        "shell",
+        "shell-extension"
+      ],
+      "url": "https://github.com/rcaloras/bashhub-client",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T11:38:08Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Developer Tools",
+      "description": "Public GitHub software project in Developer Tools.",
+      "name": "boilr",
+      "owner_id": 5067495,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T11:38:08Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      },
+      "repository_id": 48290019,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "boilerplate",
+        "boilerplate-template",
+        "cli",
+        "go",
+        "golang"
+      ],
+      "url": "https://github.com/tmrts/boilr",
       "verification_status": "Discovered"
     }
   ]
