@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [featherduster](https://github.com/nccgroup/featherduster) — Security and Privacy — An automated, modular cryptanalysis tool; i.e., a Weapon of Math Destruction
 - [fibratus](https://github.com/rabbitstack/fibratus) — Security and Privacy — Security sensor for realtime threat detection and protection
 - [flac](https://github.com/mewkiz/flac) — Libraries and Frameworks — Package flac provides access to FLAC (Free Lossless Audio Codec) streams.
 - [flare-vm](https://github.com/mandiant/flare-vm) — Other Software — A collection of software installations scripts for Windows systems that allows you to easily setup and maintain a reverse engineering environment on a VM.
@@ -14,6 +15,7 @@ Generated from `data/catalog/projects.json`.
 - [genkit](https://github.com/genkit-ai/genkit) — Artificial Intelligence — Open-source framework for building agentic apps in JavaScript, Go, Dart, and Python, built and used in production by Google
 - [gestalt](https://github.com/gestalt-config/gestalt) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [git-commit-id-maven-plugin](https://github.com/git-commit-id/git-commit-id-maven-plugin) — Developer Tools — Maven plugin which includes build-time git repository information into an POJO / \*.properties). Make your apps tell you which version exactly they were built from! Priceless in large distributed deployments... :-)
+- [github-vscode-theme](https://github.com/primer/github-vscode-theme) — Developer Tools — Public GitHub software project in Developer Tools.
 - [gleann](https://github.com/tevfik/gleann) — Artificial Intelligence — A lightweight, high-performance AI/RAG workspace and autonomous agent framework implemented in Go. Inspired by the Leann RAG backend architecture
 - [go-aac](https://github.com/tphakala/go-aac) — Multimedia — Pure-Go AAC-LC encoder and decoder, ported from FFmpeg. No cgo.
 - [go-audio-resampler](https://github.com/tphakala/go-audio-resampler) — Multimedia — High-quality audio resampling library for Go, based on libsoxr. Polyphase FIR filtering with Kaiser window design, SIMD acceleration, and professional-grade quality.
@@ -45,6 +47,7 @@ Generated from `data/catalog/projects.json`.
 - [gracker](https://github.com/Samuirai/gracker) — Other Software — WebEngineering Project
 - [gradle](https://github.com/gradle/gradle) — Other Software — Adaptable, fast automation for all
 - [graymatter](https://github.com/angelnicolasc/graymatter) — Developer Tools — 30 sec to give your AI agents persistent memory. Reduce 90% token consumption while also maintaining quality.
+- [gruvbox](https://github.com/morhetz/gruvbox) — Other Software — Public GitHub software project in Other Software.
 - [haaukins](https://github.com/aau-network-security/haaukins) — Games — A Highly Accessible and Automated Virtualization Platform for Security Education
 - [hack-the-arch](https://github.com/mcpa-stlouis/hack-the-arch) — Other Software — Welcome to HackTheArch! A free open source scoring server for cyber Capture the Flag competitions!
 - [hash\_extender](https://github.com/iagox86/hash_extender) — Other Software — Public GitHub software project in Other Software.
@@ -57,6 +60,7 @@ Generated from `data/catalog/projects.json`.
 - [infer](https://github.com/meta/infer) — Other Software — A static analyzer for Java, C, C++, and Objective-C
 - [infinispan](https://github.com/infinispan/infinispan) — Data and Databases — Infinispan is an open source data grid platform and highly scalable NoSQL cloud data store.
 - [ion](https://github.com/redox-os/ion) — Operating Systems — Public GitHub software project in Operating Systems.
+- [iTerm2-Color-Schemes](https://github.com/mbadolato/iTerm2-Color-Schemes) — Other Software — Public GitHub software project in Other Software.
 - [j2objc](https://github.com/google/j2objc) — Mobile Applications — Public GitHub software project in Mobile Applications.
 - [jacoco](https://github.com/jacoco/jacoco) — Libraries and Frameworks — :microscope: Java Code Coverage Library
 - [jadx](https://github.com/skylot/jadx) — Mobile Applications — Dex to Java decompiler
@@ -98,7 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [jwt](https://github.com/golang-jwt/jwt) — Security and Privacy — Go implementation of JSON Web Tokens (JWT).
 - [jwt-auth](https://github.com/adam-hanna/jwt-auth) — Web Applications — This package provides json web token (jwt) middleware for goLang http servers
 - [jwx](https://github.com/lestrrat-go/jwx) — Security and Privacy — Complete implementation of JWx (Javascript Object Signing and Encryption/JOSE) technologies for Go. #golang #jwt #jws #jwk #jwe
-- [kaconf](https://github.com/mariomac/kaconf) — Other Software — Public GitHub software project in Other Software.
-- [KafClaw](https://github.com/KafClaw/KafClaw) — Artificial Intelligence — 🦾 Ultra-compact agent framework for Kafka in Go. Operate a distributed swarm.
-- [keen-code](https://github.com/mochow13/keen-code) — Other Software — A context-aware terminal-based coding agent written in Go. Supports multiple-providers, MCPs, Subagents, Agent Skills, controllable tool output retention, hashline edits, and more.
-- [keto](https://github.com/ory/keto) — Libraries and Frameworks — The most scalable and customizable permission server on the market. Fix your slow or broken permission system with Google's proven "Zanzibar" approach. Supports ACL, RBAC, and more. Written in Go, cloud native, headless, API-first. Availabl

@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T11:38:24Z",
+  "generated_at": "2026-12-06T12:48:50Z",
   "category": "Libraries and Frameworks",
   "offset": 0,
-  "count": 59,
+  "count": 60,
   "projects": [
     {
       "repository_id": 1180653673,
@@ -719,6 +719,43 @@
         "source_license": "MIT",
         "discovered_at": "2026-12-05T15:42:49Z",
         "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 31617693,
+      "name": "colors",
+      "url": "https://github.com/IBM-Design/colors",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "github_description": "",
+      "category": "Libraries and Frameworks",
+      "topics": [
+        "library"
+      ],
+      "github_topics": [
+        "library"
+      ],
+      "aip_tags": [
+        "library"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T11:50:08Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T11:50:08Z",
+        "source_commit_sha": "6b9f209da885e047f4dafa35e21f51655e388d91",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "bnb/awesome-hyper",
+        "source_url": "https://github.com/bnb/awesome-hyper"
       }
     },
     {

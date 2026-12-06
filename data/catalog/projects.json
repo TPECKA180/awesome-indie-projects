@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T11:38:24Z",
+  "generated_at": "2026-12-06T12:48:50Z",
   "projects": [
     {
       "repository_id": 976661020,
@@ -17274,6 +17274,157 @@
         "golang"
       ],
       "url": "https://github.com/tmrts/boilr",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T11:50:08Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "wal",
+      "owner_id": 6799467,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T11:50:08Z",
+        "source_commit_sha": "6b9f209da885e047f4dafa35e21f51655e388d91",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "bnb/awesome-hyper",
+        "source_url": "https://github.com/bnb/awesome-hyper"
+      },
+      "repository_id": 75848188,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "changing-colorschemes",
+        "colorscheme",
+        "terminal-emulators",
+        "wal"
+      ],
+      "url": "https://github.com/dylanaraps/wal",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T11:50:08Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "iTerm2-Color-Schemes",
+      "owner_id": 164615,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T11:50:08Z",
+        "source_commit_sha": "6b9f209da885e047f4dafa35e21f51655e388d91",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "bnb/awesome-hyper",
+        "source_url": "https://github.com/bnb/awesome-hyper"
+      },
+      "repository_id": 1554093,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "color-scheme",
+        "freebsd-vt",
+        "iterm",
+        "iterm2",
+        "konsole"
+      ],
+      "url": "https://github.com/mbadolato/iTerm2-Color-Schemes",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T11:50:08Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Libraries and Frameworks",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "name": "colors",
+      "owner_id": 11959626,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T11:50:08Z",
+        "source_commit_sha": "6b9f209da885e047f4dafa35e21f51655e388d91",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "bnb/awesome-hyper",
+        "source_url": "https://github.com/bnb/awesome-hyper"
+      },
+      "repository_id": 31617693,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "library"
+      ],
+      "url": "https://github.com/IBM-Design/colors",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T11:50:08Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Developer Tools",
+      "description": "Public GitHub software project in Developer Tools.",
+      "name": "github-vscode-theme",
+      "owner_id": 7143434,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T11:50:08Z",
+        "source_commit_sha": "6b9f209da885e047f4dafa35e21f51655e388d91",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "bnb/awesome-hyper",
+        "source_url": "https://github.com/bnb/awesome-hyper"
+      },
+      "repository_id": 249617978,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "dark",
+        "github",
+        "light",
+        "theme",
+        "vscode"
+      ],
+      "url": "https://github.com/primer/github-vscode-theme",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T11:50:08Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "gruvbox",
+      "owner_id": 554231,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T11:50:08Z",
+        "source_commit_sha": "6b9f209da885e047f4dafa35e21f51655e388d91",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "bnb/awesome-hyper",
+        "source_url": "https://github.com/bnb/awesome-hyper"
+      },
+      "repository_id": 6893638,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "open-source"
+      ],
+      "url": "https://github.com/morhetz/gruvbox",
       "verification_status": "Discovered"
     }
   ]
