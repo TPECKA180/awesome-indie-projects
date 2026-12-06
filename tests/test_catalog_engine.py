@@ -68,9 +68,10 @@ const blocks = {projects:[
 ]};
 const data = {
   'https://raw.test/rev/data/catalog/direct/manifest.json': {schema_version:1,count:2,block_size:100,block_count:1,segments:{
-    search:{}, tags:{py:{path:'indexes/tags/py.json'},cl:{path:'indexes/tags/cl.json'},ja:{path:'indexes/tags/ja.json'}},
+    search:{py:{path:'indexes/search/py.json'}}, tags:{py:{path:'indexes/tags/py.json'},cl:{path:'indexes/tags/cl.json'},ja:{path:'indexes/tags/ja.json'}},
     languages:{py:{path:'indexes/languages/py.json'}}, categories:{}, licenses:{},
   }},
+  'https://raw.test/rev/data/catalog/direct/indexes/search/py.json':{python:[[0,0],[0,1]]},
   'https://raw.test/rev/data/catalog/direct/indexes/tags/py.json':{python:[[0,0],[0,1]]},
   'https://raw.test/rev/data/catalog/direct/indexes/tags/cl.json':{cli:[[0,0]]},
   'https://raw.test/rev/data/catalog/direct/indexes/tags/ja.json':{javascript:[[0,1]]},
@@ -81,6 +82,10 @@ global.document = {
   getElementById:(id)=>elements[id],
   createElement:()=>new Element(),
   createTextNode:(text)=>{const e=new Element();e.textContent=text;return e;},
+};
+global.window = {
+  location:{search:'?q=python',href:'https://tpecka180.github.io/awesome-indie-projects/catalog.html?q=python'},
+  history:{replaceState(_state,_title,url){this.lastUrl=String(url);}},
 };
 global.fetch = async (url)=> {
   if (url === 'catalog-pointer.json') return {ok:true,headers:{get:()=>null},json:async()=>({revision:'a'.repeat(40)})};
@@ -93,12 +98,14 @@ vm.runInThisContext(fs.readFileSync(process.argv[1], 'utf8'));
 const pause=()=>new Promise((resolve)=>setTimeout(resolve,300));
 (async()=>{
   await pause();
+  assert.equal(elements.search.value, 'python', 'SearchAction q parameter should preload the catalog query');
   elements.language.value='P'; elements.language.dispatch('input'); await pause();
   assert(elements['language-options'].children.some((option)=>option.value==='python'), 'one-character language suggestions should appear');
   elements.language.value='Python'; elements.language.dispatch('input'); await pause();
   elements.topic.value='python cli'; elements['add-tag'].dispatch('click'); await pause();
   assert.equal(elements['selected-tags'].children.length, 2, 'space-separated tags should become two selectable chips');
   elements['match-mode'].checked=false; elements.catalogFilters.dispatch('submit'); await pause();
+  assert(window.history.lastUrl.includes('q=python'), 'query parameter should remain shareable after search');
   assert(elements.projects.children.some((row)=>row.textContent.includes('Python CLI')), 'AND should keep the project matching both tags');
   assert(!elements.projects.children.some((row)=>row.textContent.includes('JavaScript UI')), 'AND should exclude projects missing either tag');
   process.stdout.write('language suggestions and multiple-tag AND search passed');

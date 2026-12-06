@@ -15,6 +15,7 @@
   let debounce;
 
   const byId = (id) => document.getElementById(id);
+  const initialQuery = new URLSearchParams(window.location.search).get("q") || "";
   const normalize = (value) => String(value || "").normalize("NFKC").toLocaleLowerCase().trim();
   const terms = (value) => normalize(value).match(/[\p{L}\p{N}_+#.]{2,}/gu) || [];
   const segment = (value) => {
@@ -209,6 +210,7 @@
   }
   async function start() {
     try {
+      byId("search").value = initialQuery;
       const pointerResponse = await fetch("catalog-pointer.json", { cache: "no-store" });
       let revision = "";
       if (pointerResponse.ok) {
@@ -237,7 +239,15 @@
       byId("search-status").textContent = `Catalog could not load: ${error.message}. Try again later.`;
     }
   }
-  byId("catalogFilters").addEventListener("submit", (event) => { event.preventDefault(); runSearch(); });
+  byId("catalogFilters").addEventListener("submit", (event) => {
+    event.preventDefault();
+    const url = new URL(window.location.href);
+    const query = byId("search").value.trim();
+    if (query) url.searchParams.set("q", query);
+    else url.searchParams.delete("q");
+    window.history.replaceState(null, "", url);
+    runSearch();
+  });
   byId("previous-page").addEventListener("click", () => { if (page > 0) { page--; renderPage(controller.signal).catch(() => {}); } });
   byId("next-page").addEventListener("click", () => { if ((page + 1) * PAGE_SIZE < totalMatches) { page++; renderPage(controller.signal).catch(() => {}); } });
   byId("topic").addEventListener("input", () => { clearTimeout(debounce); debounce = setTimeout(() => suggest("topic", "tags", "tag-options"), 180); });

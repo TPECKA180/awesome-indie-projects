@@ -24,6 +24,95 @@ def esc(value: object) -> str:
     return html.escape(str(value), quote=True)
 
 
+def _schema_json(value: object) -> str:
+    return json.dumps(value, ensure_ascii=False, separators=(",", ":")).replace("&", "\\u0026").replace("<", "\\u003c").replace(">", "\\u003e")
+
+
+def _page_schema(canonical: str, *, base: str, count: int) -> dict[str, object]:
+    person_id = "https://tpecka180.github.io/TPECKA180/#person"
+    website_id = base
+    page_id = canonical + ("#webpage" if canonical.endswith("/") else "#webpage")
+    home_page = canonical.rstrip("/") == base.rstrip("/")
+    page: dict[str, object] = {
+        "@type": "CollectionPage" if home_page else "WebPage",
+        "@id": page_id,
+        "url": canonical,
+        "isPartOf": {"@id": website_id},
+        "name": "Awesome Indie Projects" if home_page else canonical,
+    }
+    if home_page:
+        page["description"] = "A global catalog giving independent GitHub projects equal discovery opportunities without a star threshold, using deterministic moderation."
+        page["mainEntity"] = {"@type": "ItemList", "numberOfItems": count}
+    return {
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": "Person",
+                "@id": person_id,
+                "name": "TPECKA180",
+                "alternateName": ["ТРЕСКА180", "TPECKA180 (ТРЕСКА180)"],
+                "url": "https://tpecka180.github.io/TPECKA180/",
+                "mainEntityOfPage": "https://tpecka180.github.io/TPECKA180/",
+                "sameAs": ["https://github.com/TPECKA180"],
+            },
+            {
+                "@type": ["WebSite", "DataCatalog"],
+                "@id": website_id,
+                "name": "Awesome Indie Projects",
+                "alternateName": "AIP",
+                "url": base,
+                "description": "A free global catalog that gives independent GitHub projects equal discovery opportunities without a minimum star threshold, using transparent deterministic moderation.",
+                "abstract": "Help independent open-source software creators on GitHub get discovered regardless of star count or popularity through a catalog moderated by the deterministic AIP Algorithmic Brain.",
+                "inLanguage": "en",
+                "author": {"@id": person_id},
+                "creator": {"@id": person_id},
+                "publisher": {"@id": person_id},
+                "potentialAction": {
+                    "@type": "SearchAction",
+                    "target": {
+                        "@type": "EntryPoint",
+                        "urlTemplate": f"{base}catalog.html?q={{search_term_string}}",
+                    },
+                    "query-input": "required name=search_term_string",
+                },
+            },
+            page,
+        ],
+    }
+
+
+def inject_sitewide_jsonld(root: Path, *, base: str, count: int) -> int:
+    """Attach the canonical author, catalog, and page entities to each HTML page."""
+    script = re.compile(
+        r"<script\b(?=[^>]*\btype\s*=\s*['\"]application/ld\+json['\"])[^>]*>.*?</script\s*>",
+        re.IGNORECASE | re.DOTALL,
+    )
+    canonical_link = re.compile(
+        r"<link\b(?=[^>]*\brel\s*=\s*['\"]canonical['\"])[^>]*\bhref\s*=\s*['\"]([^'\"]+)['\"][^>]*>",
+        re.IGNORECASE,
+    )
+    updated = 0
+    for path in root.rglob("*.html"):
+        content = path.read_text(encoding="utf-8")
+        if not re.search(r"</head\s*>", content, re.IGNORECASE):
+            continue  # e.g. a search-engine verification payload, not a site page
+        match = canonical_link.search(content)
+        if match:
+            canonical = html.unescape(match.group(1))
+        else:
+            relative = path.relative_to(root).as_posix()
+            canonical = base if relative == "index.html" else base + relative.removesuffix("index.html")
+        graph = _schema_json(_page_schema(canonical, base=base, count=count))
+        content = script.sub("", content)
+        tag = f'<script type="application/ld+json">{graph}</script>'
+        content, replacements = re.subn(r"</head\s*>", lambda _: tag + "</head>", content, count=1, flags=re.IGNORECASE)
+        if replacements != 1:
+            raise ValueError(f"HTML page has no closing head element: {path}")
+        path.write_text(content, encoding="utf-8", newline="\n")
+        updated += 1
+    return updated
+
+
 def slug(value: str) -> str:
     return re.sub(r"-+", "-", re.sub(r"[^a-z0-9]+", "-", value.casefold())).strip("-") or "other"
 
@@ -470,6 +559,7 @@ def main(
     client_script = ROOT / "site/catalog_engine.js"
     if client_script.is_file():
         (root / "catalog_engine.js").write_bytes(client_script.read_bytes())
+    inject_sitewide_jsonld(root, base=base, count=count)
     return {"project_count": count, "developer_count": len(developers), "generated_at": generated}
 
 

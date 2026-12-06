@@ -1,5 +1,6 @@
 import importlib.util
 import json
+import re
 from pathlib import Path
 from application.publication import build_catalog_publication
 
@@ -31,6 +32,24 @@ def test_site_builder_creates_stable_project_and_taxonomy_pages(tmp_path, monkey
     monkeypatch.setattr(builder, "CATEGORIES", taxonomy)
 
     builder.main()
+
+    html_pages = list(root.rglob("*.html"))
+    assert html_pages
+    for html_page in html_pages:
+        markup = html_page.read_text(encoding="utf-8")
+        blocks = re.findall(r'<script type="application/ld\+json">(.*?)</script>', markup, re.DOTALL)
+        assert len(blocks) == 1, html_page
+        graph = json.loads(blocks[0])
+        nodes = graph["@graph"]
+        person = next(node for node in nodes if node.get("@type") == "Person")
+        catalog_node = next(node for node in nodes if isinstance(node.get("@type"), list))
+        assert person["@id"] == "https://tpecka180.github.io/TPECKA180/#person"
+        assert "WebSite" in catalog_node["@type"] and "DataCatalog" in catalog_node["@type"]
+        assert catalog_node["url"] == "https://tpecka180.github.io/awesome-indie-projects/"
+        assert catalog_node["potentialAction"]["target"]["urlTemplate"].endswith("catalog.html?q={search_term_string}")
+
+    homepage = (root / "index.html").read_text(encoding="utf-8")
+    assert 'Created by <a href="https://tpecka180.github.io/TPECKA180/">TPECKA180</a>' in homepage
 
     project_page = (root / "projects/1234/index.html").read_text(encoding="utf-8")
     assert "&lt;script&gt;unsafe&lt;/script&gt;" in project_page
@@ -94,6 +113,8 @@ def test_catalog_publication_renders_in_isolated_staging_without_touching_checko
     engine = files["catalog_engine.js"]
     assert "const selectedTags = new Set()" in engine
     assert "totalMatches" in engine and "matches.length" not in engine.split('byId("next-page")', 1)[1].split("));", 1)[0]
+    assert 'new URLSearchParams(window.location.search).get("q")' in engine
+    assert 'url.searchParams.set("q", query)' in engine
     assert (SITE_BUILDER.parent.parent / "index.html").read_bytes() == before
     assert all("private" not in path.casefold() for path in files)
 
