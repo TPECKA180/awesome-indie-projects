@@ -2,6 +2,10 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [ice](https://github.com/zeroc-ice/ice) — Other Software — Public GitHub software project in Other Software.
+- [id3v2](https://github.com/n10v/id3v2) — Multimedia — 🎵 ID3 decoding and encoding library for Go
+- [ImageJ](https://github.com/imagej/ImageJ) — Science — Public GitHub software project in Science.
+- [immutables](https://github.com/immutables/immutables) — Other Software — Public GitHub software project in Other Software.
 - [immuto](https://github.com/karunarathnad/immuto) — Other Software — Immuto - Java Records-first object mapper.An annotation processor generates type-safe mapper implementations at compile time; the generated code calls each target record's canonical constructor directly - zero runtime reflection, sealed cla
 - [infer](https://github.com/meta/infer) — Other Software — A static analyzer for Java, C, C++, and Objective-C
 - [infinispan](https://github.com/infinispan/infinispan) — Data and Databases — Infinispan is an open source data grid platform and highly scalable NoSQL cloud data store.
@@ -71,6 +75,7 @@ Generated from `data/catalog/projects.json`.
 - [Krakatau](https://github.com/Storyyeller/Krakatau) — Other Software — Java decompiler, assembler, and disassembler
 - [kubernetes-client](https://github.com/fabric8io/kubernetes-client) — Other Software — Java client for Kubernetes & OpenShift
 - [kubernetes-failure-stories](https://github.com/hjacobs/kubernetes-failure-stories) — Other Software — Public GitHub software project in Other Software.
+- [labeler](https://github.com/actions/labeler) — Other Software — Public GitHub software project in Other Software.
 - [langchain4j](https://github.com/langchain4j/langchain4j) — Artificial Intelligence — LangChain4j is an idiomatic, open-source Java library for building LLM-powered applications on the JVM. It offers a unified API over popular LLM providers and vector stores, and makes implementing tool calling (including MCP support), agent
 - [langchaingo](https://github.com/tmc/langchaingo) — Artificial Intelligence — LangChain for Go, the easiest way to write LLM-based programs in Go
 - [langgraphgo](https://github.com/smallnest/langgraphgo) — Artificial Intelligence — 功能那么强大，代码如此简单
@@ -97,8 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [LSTM-Human-Activity-Recognition](https://github.com/guillaume-chevalier/LSTM-Human-Activity-Recognition) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
 - [luigi](https://github.com/spotify/luigi) — Productivity — Public GitHub software project in Productivity.
 - [macaca](https://github.com/alibaba/macaca) — Mobile Applications — Public GitHub software project in Mobile Applications.
-- [mackup](https://github.com/lra/mackup) — Other Software — Public GitHub software project in Other Software.
-- [Maker](https://github.com/cojen/Maker) — Other Software — Cojen/Maker is a lightweight, full-featured, low-level dynamic Java class generator designed for ease of use.
-- [malgo](https://github.com/gen2brain/malgo) — Multimedia — Mini audio library
-- [mapdb](https://github.com/jankotek/mapdb) — Data and Databases — Public GitHub software project in Data and Databases.
-- [mapstruct](https://github.com/mapstruct/mapstruct) — Other Software — An annotation processor for generating type-safe bean mappers

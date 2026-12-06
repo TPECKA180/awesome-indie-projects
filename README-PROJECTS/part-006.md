@@ -2,6 +2,11 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [PINCE](https://github.com/korcankaraokcu/PINCE) — Other Software — Reverse engineering tool for Linux
+- [PinCTF](https://github.com/ChrisTheCoolHut/PinCTF) — Security and Privacy — Using Intel's PIN tool to solve CTF problems
+- [pistache](https://github.com/pistacheio/pistache) — Other Software — Public GitHub software project in Other Software.
+- [plasma](https://github.com/plasma-disassembler/plasma) — Other Software — Plasma is an interactive disassembler for x86/ARM/MIPS. It can generates indented pseudo-code with colored syntax.
+- [plug](https://github.com/elixir-plug/plug) — Web Applications — Public GitHub software project in Web Applications.
 - [plugin-addict.nvim](https://github.com/piersolenski/plugin-addict.nvim) — Developer Tools — Public GitHub software project in Developer Tools.
 - [pmd](https://github.com/pmd/pmd) — Other Software — An extensible multilanguage static code analyzer.
 - [polyglot-maven](https://github.com/takari/polyglot-maven) — Other Software — Support alternative markup for Apache Maven POM files
@@ -55,6 +60,9 @@ Generated from `data/catalog/projects.json`.
 - [SecGen](https://github.com/cliffe/SecGen) — Security and Privacy — Create randomly insecure VMs
 - [semantic-search](https://github.com/DavidBelicza/semantic-search) — Data and Databases — 👀 Semantic search over PDF, Markdown, and source code; chunks and indexes files into AI embeddings in a vector database for meaning-based search.
 - [seq2seq-signal-prediction](https://github.com/guillaume-chevalier/seq2seq-signal-prediction) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
+- [setup-go](https://github.com/actions/setup-go) — Productivity — Public GitHub software project in Productivity.
+- [setup-node](https://github.com/actions/setup-node) — Productivity — Public GitHub software project in Productivity.
+- [setup-python](https://github.com/actions/setup-python) — Productivity — Public GitHub software project in Productivity.
 - [shadow](https://github.com/GradleUp/shadow) — Other Software — Gradle plugin for creating fat/uber JARs, transforming files, relocating packages, and optimizing with R8/ProGuard. The Gradle counterpart to Maven Shade Plugin.
 - [shardingsphere](https://github.com/apache/shardingsphere) — Data and Databases — Public GitHub software project in Data and Databases.
 - [shell-plus-plus](https://github.com/alexst07/shell-plus-plus) — Developer Tools — Public GitHub software project in Developer Tools.
@@ -86,6 +94,7 @@ Generated from `data/catalog/projects.json`.
 - [sqladmin](https://github.com/smithyhq/sqladmin) — Web Applications — Public GitHub software project in Web Applications.
 - [sqlmap](https://github.com/sqlmapproject/sqlmap) — Data and Databases — Automatic SQL injection and database takeover tool
 - [SRGAN](https://github.com/tensorlayer/SRGAN) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
+- [stale](https://github.com/actions/stale) — Other Software — Public GitHub software project in Other Software.
 - [starlette-admin](https://github.com/jowilf/starlette-admin) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [starter-workflows](https://github.com/actions/starter-workflows) — Other Software — Public GitHub software project in Other Software.
 - [StegCracker](https://github.com/Paradoxis/StegCracker) — Security and Privacy — Steganography brute-force utility to uncover hidden data inside files
@@ -93,12 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [stolon](https://github.com/sorintlab/stolon) — Other Software — Public GitHub software project in Other Software.
 - [Store](https://github.com/MobileNativeFoundation/Store) — Data and Databases — Public GitHub software project in Data and Databases.
 - [store.nvim](https://github.com/alex-popov-tech/store.nvim) — Developer Tools — Public GitHub software project in Developer Tools.
-- [storm](https://github.com/apache/storm) — Other Software — Public GitHub software project in Other Software.
-- [super\_lazy.nvim](https://github.com/cosmicbuffalo/super_lazy.nvim) — Other Software — Public GitHub software project in Other Software.
-- [supercov](https://github.com/supercorp-ai/supercov) — Security and Privacy — Coverage for coding agents
-- [svelte-apollo](https://github.com/timhall/svelte-apollo) — Other Software — Public GitHub software project in Other Software.
-- [SVGameBoy](https://github.com/kitsuneh/SVGameBoy) — Games — Public GitHub software project in Games.
-- [swift](https://github.com/airbnb/swift) — Mobile Applications — Public GitHub software project in Mobile Applications.
-- [swift-colab](https://github.com/philipturner/swift-colab) — Operating Systems — Public GitHub software project in Operating Systems.
-- [swift-mode](https://github.com/swift-emacs/swift-mode) — Other Software — Public GitHub software project in Other Software.
-- [swift-module-template](https://github.com/fulldecent/swift-module-template) — Mobile Applications — Public GitHub software project in Mobile Applications.

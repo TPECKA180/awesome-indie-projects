@@ -2,6 +2,15 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [storm](https://github.com/apache/storm) — Other Software — Public GitHub software project in Other Software.
+- [super\_lazy.nvim](https://github.com/cosmicbuffalo/super_lazy.nvim) — Other Software — Public GitHub software project in Other Software.
+- [supercov](https://github.com/supercorp-ai/supercov) — Security and Privacy — Coverage for coding agents
+- [svelte-apollo](https://github.com/timhall/svelte-apollo) — Other Software — Public GitHub software project in Other Software.
+- [SVGameBoy](https://github.com/kitsuneh/SVGameBoy) — Games — Public GitHub software project in Games.
+- [swift](https://github.com/airbnb/swift) — Mobile Applications — Public GitHub software project in Mobile Applications.
+- [swift-colab](https://github.com/philipturner/swift-colab) — Operating Systems — Public GitHub software project in Operating Systems.
+- [swift-mode](https://github.com/swift-emacs/swift-mode) — Other Software — Public GitHub software project in Other Software.
+- [swift-module-template](https://github.com/fulldecent/swift-module-template) — Mobile Applications — Public GitHub software project in Mobile Applications.
 - [swift-tips](https://github.com/vincent-pradeilles/swift-tips) — Other Software — Public GitHub software project in Other Software.
 - [swift.vim](https://github.com/keith/swift.vim) — Other Software — Public GitHub software project in Other Software.
 - [SwiftGuide](https://github.com/ipader/SwiftGuide) — Other Software — Public GitHub software project in Other Software.
@@ -33,6 +42,7 @@ Generated from `data/catalog/projects.json`.
 - [UglifyJS](https://github.com/mishoo/UglifyJS) — Other Software — JavaScript parser / mangler / compressor / beautifier toolkit
 - [uncompyle](https://github.com/gstarnberger/uncompyle) — Other Software — Python decompiler
 - [upload-artifact](https://github.com/actions/upload-artifact) — Other Software — Public GitHub software project in Other Software.
+- [upload-release-asset](https://github.com/actions/upload-release-asset) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [urql](https://github.com/urql-graphql/urql) — Other Software — Public GitHub software project in Other Software.
 - [usbrip](https://github.com/snovvcrash/usbrip) — Security and Privacy — Tracking history of USB events on GNU/Linux
 - [uSockets](https://github.com/uNetworking/uSockets) — Other Software — Public GitHub software project in Other Software.

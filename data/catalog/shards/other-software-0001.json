@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T18:22:30Z",
+  "generated_at": "2026-12-06T18:26:31Z",
   "category": "Other Software",
   "offset": 0,
-  "count": 235,
+  "count": 238,
   "projects": [
     {
       "repository_id": 132848090,
@@ -2912,6 +2912,43 @@
         "source_license": "CC0-1.0",
         "source_repository": "chentsulin/awesome-graphql",
         "source_url": "https://github.com/chentsulin/awesome-graphql"
+      }
+    },
+    {
+      "repository_id": 200271950,
+      "name": "first-interaction",
+      "url": "https://github.com/actions/first-interaction",
+      "description": "Public GitHub software project in Other Software.",
+      "github_description": "",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "github_topics": [
+        "open-source"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T18:26:13Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:26:13Z",
+        "source_commit_sha": "0edccf33480b95bf7547b90187c31e9ab2cb070d",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "sdras/awesome-actions",
+        "source_url": "https://github.com/sdras/awesome-actions"
       }
     },
     {
@@ -5996,6 +6033,43 @@
       }
     },
     {
+      "repository_id": 177139928,
+      "name": "labeler",
+      "url": "https://github.com/actions/labeler",
+      "description": "Public GitHub software project in Other Software.",
+      "github_description": "",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "github_topics": [
+        "open-source"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T18:26:13Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:26:13Z",
+        "source_commit_sha": "0edccf33480b95bf7547b90187c31e9ab2cb070d",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "sdras/awesome-actions",
+        "source_url": "https://github.com/sdras/awesome-actions"
+      }
+    },
+    {
       "repository_id": 66726332,
       "name": "lazykali",
       "url": "https://github.com/jlevitsk/lazykali",
@@ -9062,6 +9136,43 @@
         "source_license": "CC-BY-SA-4.0",
         "discovered_at": "2026-12-05T15:28:48Z",
         "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 200437066,
+      "name": "stale",
+      "url": "https://github.com/actions/stale",
+      "description": "Public GitHub software project in Other Software.",
+      "github_description": "",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "github_topics": [
+        "open-source"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T18:26:13Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:26:13Z",
+        "source_commit_sha": "0edccf33480b95bf7547b90187c31e9ab2cb070d",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "sdras/awesome-actions",
+        "source_url": "https://github.com/sdras/awesome-actions"
       }
     },
     {

@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T18:22:30Z",
+  "generated_at": "2026-12-06T18:26:31Z",
   "category": "Productivity",
   "offset": 0,
-  "count": 4,
+  "count": 7,
   "projects": [
     {
       "repository_id": 1151293632,
@@ -145,6 +145,117 @@
         "source_license": "GPL-2.0",
         "source_repository": "cicdops/awesome-ciandcd",
         "source_url": "https://github.com/cicdops/awesome-ciandcd"
+      }
+    },
+    {
+      "repository_id": 192624594,
+      "name": "setup-go",
+      "url": "https://github.com/actions/setup-go",
+      "description": "Public GitHub software project in Productivity.",
+      "github_description": "",
+      "category": "Productivity",
+      "topics": [
+        "productivity"
+      ],
+      "github_topics": [
+        "productivity"
+      ],
+      "aip_tags": [
+        "productivity"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T18:26:13Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:26:13Z",
+        "source_commit_sha": "0edccf33480b95bf7547b90187c31e9ab2cb070d",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "sdras/awesome-actions",
+        "source_url": "https://github.com/sdras/awesome-actions"
+      }
+    },
+    {
+      "repository_id": 189476904,
+      "name": "setup-node",
+      "url": "https://github.com/actions/setup-node",
+      "description": "Public GitHub software project in Productivity.",
+      "github_description": "",
+      "category": "Productivity",
+      "topics": [
+        "productivity"
+      ],
+      "github_topics": [
+        "productivity"
+      ],
+      "aip_tags": [
+        "productivity"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T18:26:13Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:26:13Z",
+        "source_commit_sha": "0edccf33480b95bf7547b90187c31e9ab2cb070d",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "sdras/awesome-actions",
+        "source_url": "https://github.com/sdras/awesome-actions"
+      }
+    },
+    {
+      "repository_id": 192625525,
+      "name": "setup-python",
+      "url": "https://github.com/actions/setup-python",
+      "description": "Public GitHub software project in Productivity.",
+      "github_description": "",
+      "category": "Productivity",
+      "topics": [
+        "productivity"
+      ],
+      "github_topics": [
+        "productivity"
+      ],
+      "aip_tags": [
+        "productivity"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T18:26:13Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:26:13Z",
+        "source_commit_sha": "0edccf33480b95bf7547b90187c31e9ab2cb070d",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "sdras/awesome-actions",
+        "source_url": "https://github.com/sdras/awesome-actions"
       }
     },
     {

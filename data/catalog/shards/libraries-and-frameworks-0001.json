@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T18:22:30Z",
+  "generated_at": "2026-12-06T18:26:31Z",
   "category": "Libraries and Frameworks",
   "offset": 0,
-  "count": 81,
+  "count": 85,
   "projects": [
     {
       "repository_id": 1180653673,
@@ -956,6 +956,92 @@
       }
     },
     {
+      "repository_id": 208154123,
+      "name": "create-release",
+      "url": "https://github.com/actions/create-release",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "github_description": "",
+      "category": "Libraries and Frameworks",
+      "topics": [
+        "actions",
+        "github",
+        "github-actions",
+        "release",
+        "release-automation"
+      ],
+      "github_topics": [
+        "actions",
+        "github",
+        "github-actions",
+        "release",
+        "release-automation"
+      ],
+      "aip_tags": [
+        "actions",
+        "github",
+        "github-actions",
+        "release",
+        "release-automation"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T18:26:13Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:26:13Z",
+        "source_commit_sha": "0edccf33480b95bf7547b90187c31e9ab2cb070d",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "sdras/awesome-actions",
+        "source_url": "https://github.com/sdras/awesome-actions"
+      }
+    },
+    {
+      "repository_id": 237012274,
+      "name": "delete-package-versions",
+      "url": "https://github.com/actions/delete-package-versions",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "github_description": "",
+      "category": "Libraries and Frameworks",
+      "topics": [
+        "library"
+      ],
+      "github_topics": [
+        "library"
+      ],
+      "aip_tags": [
+        "library"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T18:26:13Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:26:13Z",
+        "source_commit_sha": "0edccf33480b95bf7547b90187c31e9ab2cb070d",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "sdras/awesome-actions",
+        "source_url": "https://github.com/sdras/awesome-actions"
+      }
+    },
+    {
       "repository_id": 97261581,
       "name": "dotenv",
       "url": "https://github.com/shyiko/dotenv",
@@ -1382,6 +1468,49 @@
         "source_license": "CC-BY-SA-4.0",
         "source_repository": "akullpp/awesome-java",
         "source_url": "https://github.com/akullpp/awesome-java"
+      }
+    },
+    {
+      "repository_id": 205262760,
+      "name": "github-script",
+      "url": "https://github.com/actions/github-script",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "github_description": "",
+      "category": "Libraries and Frameworks",
+      "topics": [
+        "actions",
+        "github-api",
+        "javascript"
+      ],
+      "github_topics": [
+        "actions",
+        "github-api",
+        "javascript"
+      ],
+      "aip_tags": [
+        "actions",
+        "github-api",
+        "javascript"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T18:26:13Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:26:13Z",
+        "source_commit_sha": "0edccf33480b95bf7547b90187c31e9ab2cb070d",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "sdras/awesome-actions",
+        "source_url": "https://github.com/sdras/awesome-actions"
       }
     },
     {
@@ -3645,6 +3774,55 @@
         "source_license": "CC0-1.0",
         "discovered_at": "2026-12-05T15:37:49Z",
         "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 208154141,
+      "name": "upload-release-asset",
+      "url": "https://github.com/actions/upload-release-asset",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "github_description": "",
+      "category": "Libraries and Frameworks",
+      "topics": [
+        "actions",
+        "github",
+        "github-actions",
+        "release",
+        "release-automation"
+      ],
+      "github_topics": [
+        "actions",
+        "github",
+        "github-actions",
+        "release",
+        "release-automation"
+      ],
+      "aip_tags": [
+        "actions",
+        "github",
+        "github-actions",
+        "release",
+        "release-automation"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T18:26:13Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:26:13Z",
+        "source_commit_sha": "0edccf33480b95bf7547b90187c31e9ab2cb070d",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "sdras/awesome-actions",
+        "source_url": "https://github.com/sdras/awesome-actions"
       }
     },
     {

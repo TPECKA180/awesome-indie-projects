@@ -2,6 +2,9 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [flexy-pool](https://github.com/vladmihalcea/flexy-pool) — Data and Databases — Public GitHub software project in Data and Databases.
+- [flink](https://github.com/apache/flink) — Data and Databases — Public GitHub software project in Data and Databases.
+- [flyway](https://github.com/flyway/flyway) — Data and Databases — Public GitHub software project in Data and Databases.
 - [foxy](https://github.com/s-p-k/foxy) — Developer Tools — Public GitHub software project in Developer Tools.
 - [fpm](https://github.com/jordansissel/fpm) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [frontend-maven-plugin](https://github.com/eirslett/frontend-maven-plugin) — Web Applications — "Maven-node-grunt-gulp-npm-node-plugin to end all maven-node-grunt-gulp-npm-plugins." A Maven plugin that downloads/installs Node and NPM locally, runs NPM install, Grunt, Gulp and/or Karma.
@@ -24,6 +27,7 @@ Generated from `data/catalog/projects.json`.
 - [gestalt](https://github.com/gestalt-config/gestalt) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [giibiiadvance](https://github.com/AntonioND/giibiiadvance) — Other Software — Public GitHub software project in Other Software.
 - [git-commit-id-maven-plugin](https://github.com/git-commit-id/git-commit-id-maven-plugin) — Developer Tools — Maven plugin which includes build-time git repository information into an POJO / \*.properties). Make your apps tell you which version exactly they were built from! Priceless in large distributed deployments... :-)
+- [github-script](https://github.com/actions/github-script) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [github-vscode-theme](https://github.com/primer/github-vscode-theme) — Developer Tools — Public GitHub software project in Developer Tools.
 - [gitmux](https://github.com/arl/gitmux) — Developer Tools — Public GitHub software project in Developer Tools.
 - [gleann](https://github.com/tevfik/gleann) — Artificial Intelligence — A lightweight, high-performance AI/RAG workspace and autonomous agent framework implemented in Go. Inspired by the Leann RAG backend architecture
@@ -98,7 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [hss](https://github.com/six-ddc/hss) — Other Software — Public GitHub software project in Other Software.
 - [hstr](https://github.com/dvorka/hstr) — Developer Tools — Public GitHub software project in Developer Tools.
 - [hyper-fetch](https://github.com/BetterTyped/hyper-fetch) — Data and Databases — Public GitHub software project in Data and Databases.
-- [ice](https://github.com/zeroc-ice/ice) — Other Software — Public GitHub software project in Other Software.
-- [id3v2](https://github.com/n10v/id3v2) — Multimedia — 🎵 ID3 decoding and encoding library for Go
-- [ImageJ](https://github.com/imagej/ImageJ) — Science — Public GitHub software project in Science.
-- [immutables](https://github.com/immutables/immutables) — Other Software — Public GitHub software project in Other Software.

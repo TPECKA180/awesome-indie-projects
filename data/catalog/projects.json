@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T18:22:30Z",
+  "generated_at": "2026-12-06T18:26:31Z",
   "projects": [
     {
       "repository_id": 976661020,
@@ -26971,6 +26971,296 @@
         "python"
       ],
       "url": "https://github.com/fastapi-users/fastapi-users",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:26:13Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Libraries and Frameworks",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "name": "github-script",
+      "owner_id": 44036562,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:26:13Z",
+        "source_commit_sha": "0edccf33480b95bf7547b90187c31e9ab2cb070d",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "sdras/awesome-actions",
+        "source_url": "https://github.com/sdras/awesome-actions"
+      },
+      "repository_id": 205262760,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "actions",
+        "github-api",
+        "javascript"
+      ],
+      "url": "https://github.com/actions/github-script",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:26:13Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Libraries and Frameworks",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "name": "create-release",
+      "owner_id": 44036562,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:26:13Z",
+        "source_commit_sha": "0edccf33480b95bf7547b90187c31e9ab2cb070d",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "sdras/awesome-actions",
+        "source_url": "https://github.com/sdras/awesome-actions"
+      },
+      "repository_id": 208154123,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "actions",
+        "github",
+        "github-actions",
+        "release",
+        "release-automation"
+      ],
+      "url": "https://github.com/actions/create-release",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:26:13Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Libraries and Frameworks",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "name": "upload-release-asset",
+      "owner_id": 44036562,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:26:13Z",
+        "source_commit_sha": "0edccf33480b95bf7547b90187c31e9ab2cb070d",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "sdras/awesome-actions",
+        "source_url": "https://github.com/sdras/awesome-actions"
+      },
+      "repository_id": 208154141,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "actions",
+        "github",
+        "github-actions",
+        "release",
+        "release-automation"
+      ],
+      "url": "https://github.com/actions/upload-release-asset",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:26:13Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "first-interaction",
+      "owner_id": 44036562,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:26:13Z",
+        "source_commit_sha": "0edccf33480b95bf7547b90187c31e9ab2cb070d",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "sdras/awesome-actions",
+        "source_url": "https://github.com/sdras/awesome-actions"
+      },
+      "repository_id": 200271950,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "open-source"
+      ],
+      "url": "https://github.com/actions/first-interaction",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:26:13Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "stale",
+      "owner_id": 44036562,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:26:13Z",
+        "source_commit_sha": "0edccf33480b95bf7547b90187c31e9ab2cb070d",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "sdras/awesome-actions",
+        "source_url": "https://github.com/sdras/awesome-actions"
+      },
+      "repository_id": 200437066,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "open-source"
+      ],
+      "url": "https://github.com/actions/stale",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:26:13Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "labeler",
+      "owner_id": 44036562,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:26:13Z",
+        "source_commit_sha": "0edccf33480b95bf7547b90187c31e9ab2cb070d",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "sdras/awesome-actions",
+        "source_url": "https://github.com/sdras/awesome-actions"
+      },
+      "repository_id": 177139928,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "open-source"
+      ],
+      "url": "https://github.com/actions/labeler",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:26:13Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Libraries and Frameworks",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "name": "delete-package-versions",
+      "owner_id": 44036562,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:26:13Z",
+        "source_commit_sha": "0edccf33480b95bf7547b90187c31e9ab2cb070d",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "sdras/awesome-actions",
+        "source_url": "https://github.com/sdras/awesome-actions"
+      },
+      "repository_id": 237012274,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "library"
+      ],
+      "url": "https://github.com/actions/delete-package-versions",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:26:13Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Productivity",
+      "description": "Public GitHub software project in Productivity.",
+      "name": "setup-node",
+      "owner_id": 44036562,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:26:13Z",
+        "source_commit_sha": "0edccf33480b95bf7547b90187c31e9ab2cb070d",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "sdras/awesome-actions",
+        "source_url": "https://github.com/sdras/awesome-actions"
+      },
+      "repository_id": 189476904,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "productivity"
+      ],
+      "url": "https://github.com/actions/setup-node",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:26:13Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Productivity",
+      "description": "Public GitHub software project in Productivity.",
+      "name": "setup-python",
+      "owner_id": 44036562,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:26:13Z",
+        "source_commit_sha": "0edccf33480b95bf7547b90187c31e9ab2cb070d",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "sdras/awesome-actions",
+        "source_url": "https://github.com/sdras/awesome-actions"
+      },
+      "repository_id": 192625525,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "productivity"
+      ],
+      "url": "https://github.com/actions/setup-python",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:26:13Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Productivity",
+      "description": "Public GitHub software project in Productivity.",
+      "name": "setup-go",
+      "owner_id": 44036562,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:26:13Z",
+        "source_commit_sha": "0edccf33480b95bf7547b90187c31e9ab2cb070d",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "sdras/awesome-actions",
+        "source_url": "https://github.com/sdras/awesome-actions"
+      },
+      "repository_id": 192624594,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "productivity"
+      ],
+      "url": "https://github.com/actions/setup-go",
       "verification_status": "Discovered"
     }
   ]

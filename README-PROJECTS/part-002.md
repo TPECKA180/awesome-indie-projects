@@ -21,6 +21,7 @@ Generated from `data/catalog/projects.json`.
 - [cosmo](https://github.com/wundergraph/cosmo) — Other Software — Public GitHub software project in Other Software.
 - [CppMicroServices](https://github.com/CppMicroServices/CppMicroServices) — Other Software — Public GitHub software project in Other Software.
 - [cqengine-next](https://github.com/MSaifAsif/cqengine-next) — Other Software — Public GitHub software project in Other Software.
+- [create-release](https://github.com/actions/create-release) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [creddump](https://github.com/moyix/creddump) — Other Software — Automatically exported from code.google.com/p/creddump
 - [crewai-go](https://github.com/rhgs/crewai-go) — Artificial Intelligence — Orchestration of autonomous, collaborative AI agents in Go — an idiomatic Go port of CrewAI.
 - [CRUDGen](https://github.com/bariskokulu/CRUDGen) — Other Software — Public GitHub software project in Other Software.
@@ -40,6 +41,7 @@ Generated from `data/catalog/projects.json`.
 - [ddgr](https://github.com/jarun/ddgr) — Developer Tools — Public GitHub software project in Developer Tools.
 - [debezium](https://github.com/debezium/debezium) — Data and Databases — Public GitHub software project in Data and Databases.
 - [Decompose](https://github.com/arkivanov/Decompose) — Mobile Applications — Public GitHub software project in Mobile Applications.
+- [delete-package-versions](https://github.com/actions/delete-package-versions) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [delta-coverage-plugin](https://github.com/gw-kit/delta-coverage-plugin) — Developer Tools — Gradle plugin and CLI for computing code coverage of new/modified code based on a diff
 - [demovfuscator](https://github.com/leetonidas/demovfuscator) — Other Software — A work-in-progress deobfuscator for movfuscated binaries
 - [dependency-analysis-gradle-plugin](https://github.com/autonomousapps/dependency-analysis-gradle-plugin) — Mobile Applications — Gradle plugin for JVM projects written in Java, Kotlin, Groovy, or Scala; and Android projects written in Java or Kotlin. Provides advice for managing dependencies and other applied plugins
@@ -95,10 +97,8 @@ Generated from `data/catalog/projects.json`.
 - [featherduster](https://github.com/nccgroup/featherduster) — Security and Privacy — An automated, modular cryptanalysis tool; i.e., a Weapon of Math Destruction
 - [federation-jvm](https://github.com/apollographql/federation-jvm) — Other Software — Public GitHub software project in Other Software.
 - [fibratus](https://github.com/rabbitstack/fibratus) — Security and Privacy — Security sensor for realtime threat detection and protection
+- [first-interaction](https://github.com/actions/first-interaction) — Other Software — Public GitHub software project in Other Software.
 - [flac](https://github.com/mewkiz/flac) — Libraries and Frameworks — Package flac provides access to FLAC (Free Lossless Audio Codec) streams.
 - [flare-vm](https://github.com/mandiant/flare-vm) — Other Software — A collection of software installations scripts for Windows systems that allows you to easily setup and maintain a reverse engineering environment on a VM.
 - [flask-jwt-extended](https://github.com/vimalloc/flask-jwt-extended) — Other Software — Public GitHub software project in Other Software.
 - [flask-login](https://github.com/maxcountryman/flask-login) — Other Software — Public GitHub software project in Other Software.
-- [flexy-pool](https://github.com/vladmihalcea/flexy-pool) — Data and Databases — Public GitHub software project in Data and Databases.
-- [flink](https://github.com/apache/flink) — Data and Databases — Public GitHub software project in Data and Databases.
-- [flyway](https://github.com/flyway/flyway) — Data and Databases — Public GitHub software project in Data and Databases.

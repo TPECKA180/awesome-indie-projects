@@ -2,6 +2,11 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [mackup](https://github.com/lra/mackup) — Other Software — Public GitHub software project in Other Software.
+- [Maker](https://github.com/cojen/Maker) — Other Software — Cojen/Maker is a lightweight, full-featured, low-level dynamic Java class generator designed for ease of use.
+- [malgo](https://github.com/gen2brain/malgo) — Multimedia — Mini audio library
+- [mapdb](https://github.com/jankotek/mapdb) — Data and Databases — Public GitHub software project in Data and Databases.
+- [mapstruct](https://github.com/mapstruct/mapstruct) — Other Software — An annotation processor for generating type-safe bean mappers
 - [marker](https://github.com/pindexis/marker) — Other Software — Public GitHub software project in Other Software.
 - [masscan](https://github.com/robertdavidgraham/masscan) — Other Software — TCP port scanner, spews SYN packets asynchronously, scanning entire Internet in under 5 minutes.
 - [material-components-android](https://github.com/material-components/material-components-android) — Mobile Applications — Public GitHub software project in Mobile Applications.
@@ -97,8 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [piccolo\_admin](https://github.com/piccolo-orm/piccolo_admin) — Data and Databases — Public GitHub software project in Data and Databases.
 - [picocli](https://github.com/remkop/picocli) — Developer Tools — Picocli is a modern framework for building powerful, user-friendly, GraalVM-enabled command line apps with ease. It supports colors, autocompletion, subcommands, and more. In 1 source file so apps can include as source & avoid adding a depe
 - [picoCTF](https://github.com/CyLabAcademy/picoCTF) — Other Software — The platform used to run picoCTF 2019. (deprecated)
-- [PINCE](https://github.com/korcankaraokcu/PINCE) — Other Software — Reverse engineering tool for Linux
-- [PinCTF](https://github.com/ChrisTheCoolHut/PinCTF) — Security and Privacy — Using Intel's PIN tool to solve CTF problems
-- [pistache](https://github.com/pistacheio/pistache) — Other Software — Public GitHub software project in Other Software.
-- [plasma](https://github.com/plasma-disassembler/plasma) — Other Software — Plasma is an interactive disassembler for x86/ARM/MIPS. It can generates indented pseudo-code with colored syntax.
-- [plug](https://github.com/elixir-plug/plug) — Web Applications — Public GitHub software project in Web Applications.
