@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T11:20:30Z",
+  "generated_at": "2026-12-06T11:30:09Z",
   "category": "Libraries and Frameworks",
   "offset": 0,
-  "count": 53,
+  "count": 59,
   "projects": [
     {
       "repository_id": 1180653673,
@@ -642,6 +642,46 @@
       }
     },
     {
+      "repository_id": 1189091963,
+      "name": "clear-config-java",
+      "url": "https://github.com/japgolly/clear-config-java",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "github_description": "",
+      "category": "Libraries and Frameworks",
+      "topics": [
+        "library",
+        "open-source"
+      ],
+      "github_topics": [
+        "library",
+        "open-source"
+      ],
+      "aip_tags": [
+        "library",
+        "open-source"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T08:17:25Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.0",
+        "discovered_at": "2026-12-06T08:17:25Z",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_file": "README.md",
+        "source_license": "CC-BY-SA-4.0",
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java"
+      }
+    },
+    {
       "repository_id": 1151557572,
       "name": "codex-sdk-go",
       "url": "https://github.com/pmenglund/codex-sdk-go",
@@ -679,6 +719,126 @@
         "source_license": "MIT",
         "discovered_at": "2026-12-05T15:42:49Z",
         "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 2923236,
+      "name": "config",
+      "url": "https://github.com/lightbend/config",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "github_description": "",
+      "category": "Libraries and Frameworks",
+      "topics": [
+        "library",
+        "open-source"
+      ],
+      "github_topics": [
+        "library",
+        "open-source"
+      ],
+      "aip_tags": [
+        "library",
+        "open-source"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T08:17:25Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.0",
+        "discovered_at": "2026-12-06T08:17:25Z",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_file": "README.md",
+        "source_license": "CC-BY-SA-4.0",
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java"
+      }
+    },
+    {
+      "repository_id": 28556746,
+      "name": "Configurate",
+      "url": "https://github.com/SpongePowered/Configurate",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "github_description": "",
+      "category": "Libraries and Frameworks",
+      "topics": [
+        "library",
+        "open-source"
+      ],
+      "github_topics": [
+        "library",
+        "open-source"
+      ],
+      "aip_tags": [
+        "library",
+        "open-source"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T08:17:25Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.0",
+        "discovered_at": "2026-12-06T08:17:25Z",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_file": "README.md",
+        "source_license": "CC-BY-SA-4.0",
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java"
+      }
+    },
+    {
+      "repository_id": 97261581,
+      "name": "dotenv",
+      "url": "https://github.com/shyiko/dotenv",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "github_description": "",
+      "category": "Libraries and Frameworks",
+      "topics": [
+        "library",
+        "open-source"
+      ],
+      "github_topics": [
+        "library",
+        "open-source"
+      ],
+      "aip_tags": [
+        "library",
+        "open-source"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T08:17:25Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.0",
+        "discovered_at": "2026-12-06T08:17:25Z",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_file": "README.md",
+        "source_license": "CC-BY-SA-4.0",
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java"
       }
     },
     {
@@ -825,6 +985,46 @@
         "source_license": "MIT",
         "discovered_at": "2026-12-05T15:42:49Z",
         "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 324226039,
+      "name": "gestalt",
+      "url": "https://github.com/gestalt-config/gestalt",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "github_description": "",
+      "category": "Libraries and Frameworks",
+      "topics": [
+        "library",
+        "open-source"
+      ],
+      "github_topics": [
+        "library",
+        "open-source"
+      ],
+      "aip_tags": [
+        "library",
+        "open-source"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T08:17:25Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.0",
+        "discovered_at": "2026-12-06T08:17:25Z",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_file": "README.md",
+        "source_license": "CC-BY-SA-4.0",
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java"
       }
     },
     {
@@ -1878,6 +2078,46 @@
         "source_license": "CC-BY-SA-4.0",
         "discovered_at": "2026-12-05T15:28:48Z",
         "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 74285105,
+      "name": "night-config",
+      "url": "https://github.com/TheElectronWill/night-config",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "github_description": "",
+      "category": "Libraries and Frameworks",
+      "topics": [
+        "library",
+        "open-source"
+      ],
+      "github_topics": [
+        "library",
+        "open-source"
+      ],
+      "aip_tags": [
+        "library",
+        "open-source"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T08:17:25Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.0",
+        "discovered_at": "2026-12-06T08:17:25Z",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_file": "README.md",
+        "source_license": "CC-BY-SA-4.0",
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java"
       }
     },
     {
