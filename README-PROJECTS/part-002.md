@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [caffeine](https://github.com/ben-manes/caffeine) — Libraries and Frameworks — A high performance caching library for Java
 - [calcite](https://github.com/apache/calcite) — Data and Databases — Public GitHub software project in Data and Databases.
 - [caprine](https://github.com/sindresorhus/caprine) — Desktop Applications — Public GitHub software project in Desktop Applications.
 - [casbin](https://github.com/apache/casbin) — Libraries and Frameworks — Apache Casbin: an authorization library that supports access control models like ACL, RBAC, ABAC.
@@ -60,9 +61,11 @@ Generated from `data/catalog/projects.json`.
 - [cynative](https://github.com/cynative/cynative) — Artificial Intelligence — Open-source AI agent framework for security engineering across AWS, GCP, Azure, Kubernetes, GitHub & GitLab: AI-powered security review, findings triage, detection and response.
 - [dagger](https://github.com/google/dagger) — Mobile Applications — Public GitHub software project in Mobile Applications.
 - [dakera-go](https://github.com/Dakera-AI/dakera-go) — Artificial Intelligence — Go SDK for Dakera AI agent memory — self-hosted, 88.2% LoCoMo. Vectors, hybrid search, knowledge graphs, sessions.
+- [DCGAN](https://github.com/tensorlayer/DCGAN) — Other Software — Public GitHub software project in Other Software.
 - [ddgr](https://github.com/jarun/ddgr) — Developer Tools — Public GitHub software project in Developer Tools.
 - [debezium](https://github.com/debezium/debezium) — Data and Databases — Public GitHub software project in Data and Databases.
 - [Decompose](https://github.com/arkivanov/Decompose) — Mobile Applications — Public GitHub software project in Mobile Applications.
+- [DeepQA](https://github.com/Conchylicultor/DeepQA) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
 - [dekart](https://github.com/dekart-xyz/dekart) — Data and Databases — Public GitHub software project in Data and Databases.
 - [delete-package-versions](https://github.com/actions/delete-package-versions) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [delta-coverage-plugin](https://github.com/gw-kit/delta-coverage-plugin) — Developer Tools — Gradle plugin and CLI for computing code coverage of new/modified code based on a diff
@@ -99,6 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [embulk](https://github.com/embulk/embulk) — Data and Databases — Public GitHub software project in Data and Databases.
 - [endurox](https://github.com/endurox-dev/endurox) — Other Software — Public GitHub software project in Other Software.
 - [ergo](https://github.com/ergo-services/ergo) — Libraries and Frameworks — An actor-based Framework with network transparency for creating event-driven architecture in Golang. Inspired by Erlang. Zero dependencies.
-- [error-prone](https://github.com/google/error-prone) — Other Software — Catch common Java mistakes as compile-time errors
-- [error-prone-support](https://github.com/PicnicSupermarket/error-prone-support) — Other Software — Error Prone extensions: extra bug checkers and a large battery of Refaster rules.
-- [eureka](https://github.com/simeg/eureka) — Developer Tools — Public GitHub software project in Developer Tools.

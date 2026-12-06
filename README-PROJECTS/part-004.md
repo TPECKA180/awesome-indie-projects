@@ -2,6 +2,9 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [gradle](https://github.com/gradle/gradle) — Other Software — Adaptable, fast automation for all
+- [graffle](https://github.com/graffle-js/graffle) — Other Software — Public GitHub software project in Other Software.
+- [graphql-api-koa](https://github.com/jaydenseric/graphql-api-koa) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [graphql-apis](https://github.com/APIs-guru/graphql-apis) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [graphql-bookshelf](https://github.com/brysgo/graphql-bookshelf) — Other Software — Public GitHub software project in Other Software.
 - [graphql-helix](https://github.com/contra/graphql-helix) — Other Software — Public GitHub software project in Other Software.
@@ -99,6 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [jOOQ](https://github.com/jOOQ/jOOQ) — Data and Databases — Public GitHub software project in Data and Databases.
 - [jqassistant](https://github.com/jQAssistant/jqassistant) — Other Software — Your Software. Your Structures. Your Rules.
 - [jquick-sql](https://github.com/paohaijiao/jquick-sql) — Data and Databases — Public GitHub software project in Data and Databases.
-- [jsonschema2pojo](https://github.com/joelittlejohn/jsonschema2pojo) — Data and Databases — Public GitHub software project in Data and Databases.
-- [jspecify](https://github.com/jspecify/jspecify) — Mobile Applications — An artifact of fully-specified annotations to power static-analysis checks, beginning with nullness analysis.
-- [jspecify-packageinfo-generator](https://github.com/bcaillard/jspecify-packageinfo-generator) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.

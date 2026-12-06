@@ -2,6 +2,9 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [jsonschema2pojo](https://github.com/joelittlejohn/jsonschema2pojo) — Data and Databases — Public GitHub software project in Data and Databases.
+- [jspecify](https://github.com/jspecify/jspecify) — Mobile Applications — An artifact of fully-specified annotations to power static-analysis checks, beginning with nullness analysis.
+- [jspecify-packageinfo-generator](https://github.com/bcaillard/jspecify-packageinfo-generator) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [juice-shop-ctf](https://github.com/juice-shop/juice-shop-ctf) — Security and Privacy — Tool to export Juice Shop challenges and hints in data format compatible with CTFd, RootTheBox or FBCTF
 - [jwt](https://github.com/pascaldekloe/jwt) — Web Applications — JSON Web Token library
 - [jwt](https://github.com/cristalhq/jwt) — Web Applications — Safe, simple and fast JSON Web Tokens for Go
@@ -99,6 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [murder](https://github.com/lg/murder) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [murex](https://github.com/lmorg/murex) — Developer Tools — Public GitHub software project in Developer Tools.
 - [music-theory](https://github.com/go-music-theory/music-theory) — Multimedia — Go models of Note, Scale, Chord and Key
-- [MutabilityDetector](https://github.com/MutabilityDetector/MutabilityDetector) — Other Software — Lightweight analysis tool for detecting mutability in Java classes
-- [navi](https://github.com/denisidoro/navi) — Developer Tools — Public GitHub software project in Developer Tools.
-- [NekoCart-GB](https://github.com/zephray/NekoCart-GB) — Other Software — Public GitHub software project in Other Software.

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T18:59:36Z",
+  "generated_at": "2026-12-06T19:02:03Z",
   "projects": [
     {
       "repository_id": 976661020,
@@ -30644,6 +30644,273 @@
         "library"
       ],
       "url": "https://github.com/google/gson",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T19:01:20Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Artificial Intelligence",
+      "description": "Public GitHub software project in Artificial Intelligence.",
+      "name": "AlexNet3D",
+      "owner_id": 1257669,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T19:01:20Z",
+        "source_commit_sha": "2c1780ae4ce541d5abb9b8a3bd5976a9ab3bfb29",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "jtoy/awesome-tensorflow",
+        "source_url": "https://github.com/jtoy/awesome-tensorflow"
+      },
+      "repository_id": 80007899,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "open-source"
+      ],
+      "url": "https://github.com/denti/AlexNet3D",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T19:01:20Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Artificial Intelligence",
+      "description": "Public GitHub software project in Artificial Intelligence.",
+      "name": "neuralart_tensorflow",
+      "owner_id": 3319364,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T19:01:20Z",
+        "source_commit_sha": "2c1780ae4ce541d5abb9b8a3bd5976a9ab3bfb29",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "jtoy/awesome-tensorflow",
+        "source_url": "https://github.com/jtoy/awesome-tensorflow"
+      },
+      "repository_id": 47232918,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "open-source"
+      ],
+      "url": "https://github.com/ckmarkoh/neuralart_tensorflow",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T19:01:20Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Artificial Intelligence",
+      "description": "Public GitHub software project in Artificial Intelligence.",
+      "name": "write-rnn-tensorflow",
+      "owner_id": 6318110,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T19:01:20Z",
+        "source_commit_sha": "2c1780ae4ce541d5abb9b8a3bd5976a9ab3bfb29",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "jtoy/awesome-tensorflow",
+        "source_url": "https://github.com/jtoy/awesome-tensorflow"
+      },
+      "repository_id": 47870132,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "open-source"
+      ],
+      "url": "https://github.com/hardmaru/write-rnn-tensorflow",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T19:01:20Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Artificial Intelligence",
+      "description": "Public GitHub software project in Artificial Intelligence.",
+      "name": "NTM-tensorflow",
+      "owner_id": 3346407,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T19:01:20Z",
+        "source_commit_sha": "2c1780ae4ce541d5abb9b8a3bd5976a9ab3bfb29",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "jtoy/awesome-tensorflow",
+        "source_url": "https://github.com/jtoy/awesome-tensorflow"
+      },
+      "repository_id": 47695867,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "neural-turing-machines",
+        "tensorflow"
+      ],
+      "url": "https://github.com/carpedm20/NTM-tensorflow",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T19:01:20Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "thingscoop",
+      "owner_id": 600956,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T19:01:20Z",
+        "source_commit_sha": "2c1780ae4ce541d5abb9b8a3bd5976a9ab3bfb29",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "jtoy/awesome-tensorflow",
+        "source_url": "https://github.com/jtoy/awesome-tensorflow"
+      },
+      "repository_id": 39863341,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "open-source"
+      ],
+      "url": "https://github.com/agermanidis/thingscoop",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T19:01:20Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Artificial Intelligence",
+      "description": "Public GitHub software project in Artificial Intelligence.",
+      "name": "tensorflow-shakespeare",
+      "owner_id": 4722119,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T19:01:20Z",
+        "source_commit_sha": "2c1780ae4ce541d5abb9b8a3bd5976a9ab3bfb29",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "jtoy/awesome-tensorflow",
+        "source_url": "https://github.com/jtoy/awesome-tensorflow"
+      },
+      "repository_id": 46326434,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "neural-machine-translation",
+        "seq2seq",
+        "shakespeare",
+        "tensorflow"
+      ],
+      "url": "https://github.com/tokestermw/tensorflow-shakespeare",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T19:01:20Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Artificial Intelligence",
+      "description": "Public GitHub software project in Artificial Intelligence.",
+      "name": "DeepQA",
+      "owner_id": 9047355,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T19:01:20Z",
+        "source_commit_sha": "2c1780ae4ce541d5abb9b8a3bd5976a9ab3bfb29",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "jtoy/awesome-tensorflow",
+        "source_url": "https://github.com/jtoy/awesome-tensorflow"
+      },
+      "repository_id": 62824998,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "chatbot",
+        "deep-learning",
+        "seq2seq",
+        "tensorflow"
+      ],
+      "url": "https://github.com/Conchylicultor/DeepQA",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T19:01:20Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Artificial Intelligence",
+      "description": "Public GitHub software project in Artificial Intelligence.",
+      "name": "seq2seq-chatbot",
+      "owner_id": 32261543,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T19:01:20Z",
+        "source_commit_sha": "2c1780ae4ce541d5abb9b8a3bd5976a9ab3bfb29",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "jtoy/awesome-tensorflow",
+        "source_url": "https://github.com/jtoy/awesome-tensorflow"
+      },
+      "repository_id": 102538419,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "bot",
+        "chat",
+        "chatbot",
+        "corpus",
+        "lstm"
+      ],
+      "url": "https://github.com/tensorlayer/seq2seq-chatbot",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T19:01:20Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "DCGAN",
+      "owner_id": 32261543,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T19:01:20Z",
+        "source_commit_sha": "2c1780ae4ce541d5abb9b8a3bd5976a9ab3bfb29",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "jtoy/awesome-tensorflow",
+        "source_url": "https://github.com/jtoy/awesome-tensorflow"
+      },
+      "repository_id": 73939903,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "dcgan",
+        "gan",
+        "generative-adversarial-network",
+        "tensorlayer",
+        "tensorlayerx"
+      ],
+      "url": "https://github.com/tensorlayer/DCGAN",
       "verification_status": "Discovered"
     }
   ]

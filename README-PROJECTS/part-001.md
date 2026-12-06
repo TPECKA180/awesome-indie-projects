@@ -19,6 +19,7 @@ Generated from `data/catalog/projects.json`.
 - [ai](https://github.com/JoakimCarlsson/ai) — Artificial Intelligence — A Go toolkit for building AI agents and applications across multiple providers. Unified LLM client, agent framework with handoffs, tool calling, streaming, structured output, MCP integration, and cost tracking.
 - [ai-gateway](https://github.com/ferro-labs/ai-gateway) — Artificial Intelligence — Unified AI Gateway for 30+ LLMs (OpenAI, Anthropic, Bedrock, Azure etc) with Caching, Guardrails, A/B test & cost controls. Go-native Fastest & Scalable AI Gateway LiteLLM & Kong AI Gateway alternative.
 - [airline](https://github.com/rvesse/airline) — Developer Tools — Java annotation-based framework for parsing Git like command line structures with deep extensibility
+- [AlexNet3D](https://github.com/denti/AlexNet3D) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
 - [alf](https://github.com/psyrendust/alf) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [aliases](https://github.com/sebglazebrook/aliases) — Developer Tools — Public GitHub software project in Developer Tools.
 - [alivejTUI](https://github.com/yehorsyrin/alivejTUI) — Libraries and Frameworks — Declarative TUI library for Java
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [byteman](https://github.com/bytemanproject/byteman) — Other Software — Byteman Project main repo
 - [cache](https://github.com/actions/cache) — Other Software — Public GitHub software project in Other Software.
 - [cache2k](https://github.com/cache2k/cache2k) — Mobile Applications — Lightweight, high performance Java caching
-- [caffeine](https://github.com/ben-manes/caffeine) — Libraries and Frameworks — A high performance caching library for Java

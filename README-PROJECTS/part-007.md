@@ -2,6 +2,11 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [querydsl](https://github.com/querydsl/querydsl) — Other Software — Public GitHub software project in Other Software.
+- [querystream](https://github.com/querystream/querystream) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
+- [questdb](https://github.com/questdb/questdb) — Data and Databases — Public GitHub software project in Data and Databases.
+- [quivr](https://github.com/The-Vibe-Company/quivr) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
+- [Qwen](https://github.com/QwenLM/Qwen) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
 - [RABCDAsm](https://github.com/CyberShadow/RABCDAsm) — Other Software — Robust ABC (ActionScript Bytecode) \[Dis-\]Assembler
 - [Raccoon](https://github.com/evyatarmeged/Raccoon) — Security and Privacy — A high performance offensive security tool for reconnaissance and vulnerability scanning
 - [radare2](https://github.com/radareorg/radare2) — Security and Privacy — UNIX-like reverse engineering framework and command-line toolset
@@ -41,6 +46,7 @@ Generated from `data/catalog/projects.json`.
 - [sealed-env](https://github.com/davidalmeidac/sealed-env) — Security and Privacy — Public GitHub software project in Security and Privacy.
 - [SecGen](https://github.com/cliffe/SecGen) — Security and Privacy — Create randomly insecure VMs
 - [semantic-search](https://github.com/DavidBelicza/semantic-search) — Data and Databases — 👀 Semantic search over PDF, Markdown, and source code; chunks and indexes files into AI embeddings in a vector database for meaning-based search.
+- [seq2seq-chatbot](https://github.com/tensorlayer/seq2seq-chatbot) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
 - [seq2seq-signal-prediction](https://github.com/guillaume-chevalier/seq2seq-signal-prediction) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
 - [server](https://github.com/graphitejs/server) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [setup-go](https://github.com/actions/setup-go) — Productivity — Public GitHub software project in Productivity.
@@ -96,9 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [stegextract](https://github.com/evyatarmeged/stegextract) — Security and Privacy — Detect hidden files and text in images
 - [stolon](https://github.com/sorintlab/stolon) — Other Software — Public GitHub software project in Other Software.
 - [Store](https://github.com/MobileNativeFoundation/Store) — Data and Databases — Public GitHub software project in Data and Databases.
-- [store.nvim](https://github.com/alex-popov-tech/store.nvim) — Developer Tools — Public GitHub software project in Developer Tools.
-- [storm](https://github.com/apache/storm) — Other Software — Public GitHub software project in Other Software.
-- [Sudocabulary](https://github.com/badarsh2/Sudocabulary) — Other Software — Public GitHub software project in Other Software.
-- [super\_lazy.nvim](https://github.com/cosmicbuffalo/super_lazy.nvim) — Other Software — Public GitHub software project in Other Software.
-- [supercov](https://github.com/supercorp-ai/supercov) — Security and Privacy — Coverage for coding agents
-- [svelte-apollo](https://github.com/timhall/svelte-apollo) — Other Software — Public GitHub software project in Other Software.

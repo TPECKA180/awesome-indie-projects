@@ -1,1 +1,1 @@
-{"build-management":[[0,3],[6,11]],"build-tool":[[0,7],[4,76]],"build-automation":[[0,26],[4,76]],"build":[[1,72],[4,76]],"build-system":[[1,72],[4,76]],"bugbounty":[[2,37]],"bun":[[4,44],[5,93]],"build-script":[[4,76]],"bugfinding":[[4,86]],"builder":[[6,2]],"bunjs":[[6,60]]}
+{"build-management":[[0,3],[6,20]],"build-tool":[[0,7],[4,85]],"build-automation":[[0,26],[4,85]],"build":[[1,72],[4,85]],"build-system":[[1,72],[4,85]],"bugbounty":[[2,37]],"bun":[[4,53],[6,2]],"build-script":[[4,85]],"bugfinding":[[4,95]],"builder":[[6,11]],"bunjs":[[6,69]]}

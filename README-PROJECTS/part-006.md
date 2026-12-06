@@ -2,8 +2,12 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [MutabilityDetector](https://github.com/MutabilityDetector/MutabilityDetector) — Other Software — Lightweight analysis tool for detecting mutability in Java classes
+- [navi](https://github.com/denisidoro/navi) — Developer Tools — Public GitHub software project in Developer Tools.
+- [NekoCart-GB](https://github.com/zephray/NekoCart-GB) — Other Software — Public GitHub software project in Other Software.
 - [neural-style](https://github.com/anishathalye/neural-style) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
 - [neural-style-tf](https://github.com/cysmith/neural-style-tf) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
+- [neuralart\_tensorflow](https://github.com/ckmarkoh/neuralart_tensorflow) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
 - [new-moon](https://github.com/taniarascia/new-moon) — Web Applications — Public GitHub software project in Web Applications.
 - [ngs](https://github.com/ngs-lang/ngs) — Developer Tools — Public GitHub software project in Developer Tools.
 - [night-config](https://github.com/TheElectronWill/night-config) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
@@ -11,6 +15,7 @@ Generated from `data/catalog/projects.json`.
 - [nipe](https://github.com/htrgouvea/nipe) — Security and Privacy — An engine to make Tor network your default gateway
 - [nnn](https://github.com/jarun/nnn) — Developer Tools — Public GitHub software project in Developer Tools.
 - [nozzlr](https://github.com/intrd/nozzlr) — Libraries and Frameworks — DEPRECATED, Nozzlr is a bruteforce framework, trully modular and script-friendly
+- [NTM-tensorflow](https://github.com/carpedm20/NTM-tensorflow) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
 - [nullaway](https://github.com/apache/nullaway) — Mobile Applications — A tool to help eliminate NullPointerExceptions (NPEs) in your Java code with low build-time overhead
 - [nushell](https://github.com/nushell/nushell) — Developer Tools — Public GitHub software project in Developer Tools.
 - [nvim-plug](https://github.com/wsdjeg/nvim-plug) — Developer Tools — Public GitHub software project in Developer Tools.
@@ -97,8 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [q](https://github.com/cal2195/q) — Developer Tools — Public GitHub software project in Developer Tools.
 - [qfc](https://github.com/pindexis/qfc) — Other Software — Public GitHub software project in Other Software.
 - [qira](https://github.com/geohot/qira) — Other Software — QEMU Interactive Runtime Analyser
-- [querydsl](https://github.com/querydsl/querydsl) — Other Software — Public GitHub software project in Other Software.
-- [querystream](https://github.com/querystream/querystream) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
-- [questdb](https://github.com/questdb/questdb) — Data and Databases — Public GitHub software project in Data and Databases.
-- [quivr](https://github.com/The-Vibe-Company/quivr) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
-- [Qwen](https://github.com/QwenLM/Qwen) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.

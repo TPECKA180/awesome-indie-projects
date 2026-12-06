@@ -2,6 +2,9 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [error-prone](https://github.com/google/error-prone) — Other Software — Catch common Java mistakes as compile-time errors
+- [error-prone-support](https://github.com/PicnicSupermarket/error-prone-support) — Other Software — Error Prone extensions: extra bug checkers and a large battery of Refaster rules.
+- [eureka](https://github.com/simeg/eureka) — Developer Tools — Public GitHub software project in Developer Tools.
 - [example-services](https://github.com/actions/example-services) — Other Software — Public GitHub software project in Other Software.
 - [exist](https://github.com/eXist-db/exist) — Data and Databases — Public GitHub software project in Data and Databases.
 - [externalized-properties](https://github.com/joel-jeremy/externalized-properties) — Developer Tools — Public GitHub software project in Developer Tools.
@@ -99,6 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [gql](https://github.com/deno-libs/gql) — Other Software — Public GitHub software project in Other Software.
 - [gqty](https://github.com/gqty-dev/gqty) — Other Software — Public GitHub software project in Other Software.
 - [gracker](https://github.com/Samuirai/gracker) — Other Software — WebEngineering Project
-- [gradle](https://github.com/gradle/gradle) — Other Software — Adaptable, fast automation for all
-- [graffle](https://github.com/graffle-js/graffle) — Other Software — Public GitHub software project in Other Software.
-- [graphql-api-koa](https://github.com/jaydenseric/graphql-api-koa) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.

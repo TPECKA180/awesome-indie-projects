@@ -186,6 +186,7 @@
 <url><loc>https://tpecka180.github.io/awesome-indie-projects/topics/bookmark-manager/</loc></url>
 <url><loc>https://tpecka180.github.io/awesome-indie-projects/topics/bookmarks/</loc></url>
 <url><loc>https://tpecka180.github.io/awesome-indie-projects/topics/boost/</loc></url>
+<url><loc>https://tpecka180.github.io/awesome-indie-projects/topics/bot/</loc></url>
 <url><loc>https://tpecka180.github.io/awesome-indie-projects/topics/brackets-extension/</loc></url>
 <url><loc>https://tpecka180.github.io/awesome-indie-projects/topics/bsd/</loc></url>
 <url><loc>https://tpecka180.github.io/awesome-indie-projects/topics/build/</loc></url>
@@ -283,6 +284,7 @@
 <url><loc>https://tpecka180.github.io/awesome-indie-projects/topics/convolutional-neural-network/</loc></url>
 <url><loc>https://tpecka180.github.io/awesome-indie-projects/topics/convolutional-neural-networks/</loc></url>
 <url><loc>https://tpecka180.github.io/awesome-indie-projects/topics/coroutines/</loc></url>
+<url><loc>https://tpecka180.github.io/awesome-indie-projects/topics/corpus/</loc></url>
 <url><loc>https://tpecka180.github.io/awesome-indie-projects/topics/countdown-timer/</loc></url>
 <url><loc>https://tpecka180.github.io/awesome-indie-projects/topics/cplusplus/</loc></url>
 <url><loc>https://tpecka180.github.io/awesome-indie-projects/topics/cpp/</loc></url>
@@ -311,6 +313,7 @@
 <url><loc>https://tpecka180.github.io/awesome-indie-projects/topics/datatables/</loc></url>
 <url><loc>https://tpecka180.github.io/awesome-indie-projects/topics/dba-roadmap/</loc></url>
 <url><loc>https://tpecka180.github.io/awesome-indie-projects/topics/dbms/</loc></url>
+<url><loc>https://tpecka180.github.io/awesome-indie-projects/topics/dcgan/</loc></url>
 <url><loc>https://tpecka180.github.io/awesome-indie-projects/topics/deck-gl/</loc></url>
 <url><loc>https://tpecka180.github.io/awesome-indie-projects/topics/declarative-config/</loc></url>
 <url><loc>https://tpecka180.github.io/awesome-indie-projects/topics/deep-learning/</loc></url>
@@ -428,6 +431,7 @@
 <url><loc>https://tpecka180.github.io/awesome-indie-projects/topics/gbdk/</loc></url>
 <url><loc>https://tpecka180.github.io/awesome-indie-projects/topics/genai/</loc></url>
 <url><loc>https://tpecka180.github.io/awesome-indie-projects/topics/generation/</loc></url>
+<url><loc>https://tpecka180.github.io/awesome-indie-projects/topics/generative-adversarial-network/</loc></url>
 <url><loc>https://tpecka180.github.io/awesome-indie-projects/topics/gfm/</loc></url>
 <url><loc>https://tpecka180.github.io/awesome-indie-projects/topics/gis-platform/</loc></url>
 <url><loc>https://tpecka180.github.io/awesome-indie-projects/topics/git/</loc></url>
@@ -593,7 +597,9 @@
 <url><loc>https://tpecka180.github.io/awesome-indie-projects/topics/neovim/</loc></url>
 <url><loc>https://tpecka180.github.io/awesome-indie-projects/topics/neovim-plugin/</loc></url>
 <url><loc>https://tpecka180.github.io/awesome-indie-projects/topics/nes/</loc></url>
+<url><loc>https://tpecka180.github.io/awesome-indie-projects/topics/neural-machine-translation/</loc></url>
 <url><loc>https://tpecka180.github.io/awesome-indie-projects/topics/neural-network/</loc></url>
+<url><loc>https://tpecka180.github.io/awesome-indie-projects/topics/neural-turing-machines/</loc></url>
 <url><loc>https://tpecka180.github.io/awesome-indie-projects/topics/node/</loc></url>
 <url><loc>https://tpecka180.github.io/awesome-indie-projects/topics/node-js/</loc></url>
 <url><loc>https://tpecka180.github.io/awesome-indie-projects/topics/nodejs/</loc></url>
@@ -671,6 +677,7 @@
 <url><loc>https://tpecka180.github.io/awesome-indie-projects/topics/server/</loc></url>
 <url><loc>https://tpecka180.github.io/awesome-indie-projects/topics/serverless/</loc></url>
 <url><loc>https://tpecka180.github.io/awesome-indie-projects/topics/session-management/</loc></url>
+<url><loc>https://tpecka180.github.io/awesome-indie-projects/topics/shakespeare/</loc></url>
 <url><loc>https://tpecka180.github.io/awesome-indie-projects/topics/shell/</loc></url>
 <url><loc>https://tpecka180.github.io/awesome-indie-projects/topics/shell-extension/</loc></url>
 <url><loc>https://tpecka180.github.io/awesome-indie-projects/topics/shell-script/</loc></url>
@@ -704,6 +711,8 @@
 <url><loc>https://tpecka180.github.io/awesome-indie-projects/topics/tcp/</loc></url>
 <url><loc>https://tpecka180.github.io/awesome-indie-projects/topics/tensorflow/</loc></url>
 <url><loc>https://tpecka180.github.io/awesome-indie-projects/topics/tensorflow-tutorials/</loc></url>
+<url><loc>https://tpecka180.github.io/awesome-indie-projects/topics/tensorlayer/</loc></url>
+<url><loc>https://tpecka180.github.io/awesome-indie-projects/topics/tensorlayerx/</loc></url>
 <url><loc>https://tpecka180.github.io/awesome-indie-projects/topics/terminal/</loc></url>
 <url><loc>https://tpecka180.github.io/awesome-indie-projects/topics/terminal-colors/</loc></url>
 <url><loc>https://tpecka180.github.io/awesome-indie-projects/topics/terminal-emulators/</loc></url>
@@ -759,6 +768,7 @@
 <url><loc>https://tpecka180.github.io/awesome-indie-projects/projects/1022994412/</loc></url>
 <url><loc>https://tpecka180.github.io/awesome-indie-projects/projects/1166416848/</loc></url>
 <url><loc>https://tpecka180.github.io/awesome-indie-projects/projects/14363451/</loc></url>
+<url><loc>https://tpecka180.github.io/awesome-indie-projects/projects/80007899/</loc></url>
 <url><loc>https://tpecka180.github.io/awesome-indie-projects/projects/17676010/</loc></url>
 <url><loc>https://tpecka180.github.io/awesome-indie-projects/projects/49164741/</loc></url>
 <url><loc>https://tpecka180.github.io/awesome-indie-projects/projects/1193962821/</loc></url>
@@ -900,9 +910,11 @@
 <url><loc>https://tpecka180.github.io/awesome-indie-projects/projects/1279470595/</loc></url>
 <url><loc>https://tpecka180.github.io/awesome-indie-projects/projects/7968417/</loc></url>
 <url><loc>https://tpecka180.github.io/awesome-indie-projects/projects/1182256971/</loc></url>
+<url><loc>https://tpecka180.github.io/awesome-indie-projects/projects/73939903/</loc></url>
 <url><loc>https://tpecka180.github.io/awesome-indie-projects/projects/62723181/</loc></url>
 <url><loc>https://tpecka180.github.io/awesome-indie-projects/projects/50205233/</loc></url>
 <url><loc>https://tpecka180.github.io/awesome-indie-projects/projects/437015897/</loc></url>
+<url><loc>https://tpecka180.github.io/awesome-indie-projects/projects/62824998/</loc></url>
 <url><loc>https://tpecka180.github.io/awesome-indie-projects/projects/325733195/</loc></url>
 <url><loc>https://tpecka180.github.io/awesome-indie-projects/projects/237012274/</loc></url>
 <url><loc>https://tpecka180.github.io/awesome-indie-projects/projects/614080411/</loc></url>
@@ -1244,6 +1256,7 @@
 <url><loc>https://tpecka180.github.io/awesome-indie-projects/projects/76132269/</loc></url>
 <url><loc>https://tpecka180.github.io/awesome-indie-projects/projects/46638669/</loc></url>
 <url><loc>https://tpecka180.github.io/awesome-indie-projects/projects/70356386/</loc></url>
+<url><loc>https://tpecka180.github.io/awesome-indie-projects/projects/47232918/</loc></url>
 <url><loc>https://tpecka180.github.io/awesome-indie-projects/projects/39651569/</loc></url>
 <url><loc>https://tpecka180.github.io/awesome-indie-projects/projects/13143215/</loc></url>
 <url><loc>https://tpecka180.github.io/awesome-indie-projects/projects/74285105/</loc></url>
@@ -1251,6 +1264,7 @@
 <url><loc>https://tpecka180.github.io/awesome-indie-projects/projects/42069173/</loc></url>
 <url><loc>https://tpecka180.github.io/awesome-indie-projects/projects/66150122/</loc></url>
 <url><loc>https://tpecka180.github.io/awesome-indie-projects/projects/84258608/</loc></url>
+<url><loc>https://tpecka180.github.io/awesome-indie-projects/projects/47695867/</loc></url>
 <url><loc>https://tpecka180.github.io/awesome-indie-projects/projects/102137661/</loc></url>
 <url><loc>https://tpecka180.github.io/awesome-indie-projects/projects/186024298/</loc></url>
 <url><loc>https://tpecka180.github.io/awesome-indie-projects/projects/926948796/</loc></url>
@@ -1381,6 +1395,7 @@
 <url><loc>https://tpecka180.github.io/awesome-indie-projects/projects/1230448692/</loc></url>
 <url><loc>https://tpecka180.github.io/awesome-indie-projects/projects/30029712/</loc></url>
 <url><loc>https://tpecka180.github.io/awesome-indie-projects/projects/1283852380/</loc></url>
+<url><loc>https://tpecka180.github.io/awesome-indie-projects/projects/102538419/</loc></url>
 <url><loc>https://tpecka180.github.io/awesome-indie-projects/projects/86853350/</loc></url>
 <url><loc>https://tpecka180.github.io/awesome-indie-projects/projects/85720242/</loc></url>
 <url><loc>https://tpecka180.github.io/awesome-indie-projects/projects/192624594/</loc></url>
@@ -1460,6 +1475,7 @@
 <url><loc>https://tpecka180.github.io/awesome-indie-projects/projects/45986162/</loc></url>
 <url><loc>https://tpecka180.github.io/awesome-indie-projects/projects/53717060/</loc></url>
 <url><loc>https://tpecka180.github.io/awesome-indie-projects/projects/118365403/</loc></url>
+<url><loc>https://tpecka180.github.io/awesome-indie-projects/projects/46326434/</loc></url>
 <url><loc>https://tpecka180.github.io/awesome-indie-projects/projects/84766419/</loc></url>
 <url><loc>https://tpecka180.github.io/awesome-indie-projects/projects/45946078/</loc></url>
 <url><loc>https://tpecka180.github.io/awesome-indie-projects/projects/61993351/</loc></url>
@@ -1469,6 +1485,7 @@
 <url><loc>https://tpecka180.github.io/awesome-indie-projects/projects/105024127/</loc></url>
 <url><loc>https://tpecka180.github.io/awesome-indie-projects/projects/2810455/</loc></url>
 <url><loc>https://tpecka180.github.io/awesome-indie-projects/projects/1267688522/</loc></url>
+<url><loc>https://tpecka180.github.io/awesome-indie-projects/projects/39863341/</loc></url>
 <url><loc>https://tpecka180.github.io/awesome-indie-projects/projects/238662977/</loc></url>
 <url><loc>https://tpecka180.github.io/awesome-indie-projects/projects/620363420/</loc></url>
 <url><loc>https://tpecka180.github.io/awesome-indie-projects/projects/494471755/</loc></url>
@@ -1516,6 +1533,7 @@
 <url><loc>https://tpecka180.github.io/awesome-indie-projects/projects/15962445/</loc></url>
 <url><loc>https://tpecka180.github.io/awesome-indie-projects/projects/283410102/</loc></url>
 <url><loc>https://tpecka180.github.io/awesome-indie-projects/projects/990115626/</loc></url>
+<url><loc>https://tpecka180.github.io/awesome-indie-projects/projects/47870132/</loc></url>
 <url><loc>https://tpecka180.github.io/awesome-indie-projects/projects/40053602/</loc></url>
 <url><loc>https://tpecka180.github.io/awesome-indie-projects/projects/1267824/</loc></url>
 <url><loc>https://tpecka180.github.io/awesome-indie-projects/projects/6836837/</loc></url>

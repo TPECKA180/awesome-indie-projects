@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T18:59:36Z",
-  "count": 782,
+  "generated_at": "2026-12-06T19:02:03Z",
+  "count": 791,
   "shard_size": 500,
   "categories": [
     {
       "category": "Artificial Intelligence",
       "slug": "artificial-intelligence",
-      "count": 74,
+      "count": 81,
       "shards": [
         {
           "path": "data/catalog/shards/artificial-intelligence-0001.json",
-          "count": 74
+          "count": 81
         }
       ]
     },
@@ -152,11 +152,11 @@
     {
       "category": "Other Software",
       "slug": "other-software",
-      "count": 272,
+      "count": 274,
       "shards": [
         {
           "path": "data/catalog/shards/other-software-0001.json",
-          "count": 272
+          "count": 274
         }
       ]
     },
