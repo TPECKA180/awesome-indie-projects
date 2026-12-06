@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T18:56:33Z",
+  "generated_at": "2026-12-06T18:59:36Z",
   "category": "Libraries and Frameworks",
   "offset": 0,
-  "count": 93,
+  "count": 94,
   "projects": [
     {
       "repository_id": 1180653673,
@@ -2162,6 +2162,43 @@
         "source_license": "CC0-1.0",
         "source_repository": "chentsulin/awesome-graphql",
         "source_url": "https://github.com/chentsulin/awesome-graphql"
+      }
+    },
+    {
+      "repository_id": 32538871,
+      "name": "gson",
+      "url": "https://github.com/google/gson",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "github_description": "",
+      "category": "Libraries and Frameworks",
+      "topics": [
+        "library"
+      ],
+      "github_topics": [
+        "library"
+      ],
+      "aip_tags": [
+        "library"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T18:59:13Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:59:13Z",
+        "source_commit_sha": "664b3d499f135b5200c0c786b945701c0309acda",
+        "source_file": "readme.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "JStumpp/awesome-android",
+        "source_url": "https://github.com/JStumpp/awesome-android"
       }
     },
     {

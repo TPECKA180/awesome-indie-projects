@@ -2,6 +2,16 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [RABCDAsm](https://github.com/CyberShadow/RABCDAsm) — Other Software — Robust ABC (ActionScript Bytecode) \[Dis-\]Assembler
+- [Raccoon](https://github.com/evyatarmeged/Raccoon) — Security and Privacy — A high performance offensive security tool for reconnaissance and vulnerability scanning
+- [radare2](https://github.com/radareorg/radare2) — Security and Privacy — UNIX-like reverse engineering framework and command-line toolset
+- [rc](https://github.com/rakitzis/rc) — Developer Tools — Public GitHub software project in Developer Tools.
+- [RealDiff](https://github.com/issacnitin/RealDiff) — Other Software — Runtime behavior diffs for pull requests
+- [Recaf](https://github.com/Col-E/Recaf) — Developer Tools — The modern Java bytecode editor
+- [record-builder](https://github.com/Randgalt/record-builder) — Other Software — Public GitHub software project in Other Software.
+- [RefactorFirst](https://github.com/refactorfirst/RefactorFirst) — Libraries and Frameworks — Identifies and prioritizes Class and Package Cycles and Anti-pattens in Java & Kotlin codebases you should refactor first.
+- [regulus](https://github.com/neul-labs/regulus) — Other Software — The EU & UK compliance plane for Google ADK.
+- [relay](https://github.com/meta/relay) — Data and Databases — Public GitHub software project in Data and Databases.
 - [releaserun-cli](https://github.com/Releaserun/releaserun-cli) — Security and Privacy — CLI tool that scans dependency files for EOL status, CVE risk, and health grade
 - [remap](https://github.com/remondis-it/remap) — Libraries and Frameworks — A declarative mapping library to simplify testable object mappings.
 - [repmgr](https://github.com/EnterpriseDB/repmgr) — Data and Databases — Public GitHub software project in Data and Databases.
@@ -92,13 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [super\_lazy.nvim](https://github.com/cosmicbuffalo/super_lazy.nvim) — Other Software — Public GitHub software project in Other Software.
 - [supercov](https://github.com/supercorp-ai/supercov) — Security and Privacy — Coverage for coding agents
 - [svelte-apollo](https://github.com/timhall/svelte-apollo) — Other Software — Public GitHub software project in Other Software.
-- [SVGameBoy](https://github.com/kitsuneh/SVGameBoy) — Games — Public GitHub software project in Games.
-- [swift](https://github.com/airbnb/swift) — Mobile Applications — Public GitHub software project in Mobile Applications.
-- [swift-colab](https://github.com/philipturner/swift-colab) — Operating Systems — Public GitHub software project in Operating Systems.
-- [swift-mode](https://github.com/swift-emacs/swift-mode) — Other Software — Public GitHub software project in Other Software.
-- [swift-module-template](https://github.com/fulldecent/swift-module-template) — Mobile Applications — Public GitHub software project in Mobile Applications.
-- [swift-tips](https://github.com/vincent-pradeilles/swift-tips) — Other Software — Public GitHub software project in Other Software.
-- [swift.vim](https://github.com/keith/swift.vim) — Other Software — Public GitHub software project in Other Software.
-- [SwiftGuide](https://github.com/ipader/SwiftGuide) — Other Software — Public GitHub software project in Other Software.
-- [tablesaw](https://github.com/jtablesaw/tablesaw) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
-- [tads-boilerplate](https://github.com/thomvaill/tads-boilerplate) — Other Software — Public GitHub software project in Other Software.

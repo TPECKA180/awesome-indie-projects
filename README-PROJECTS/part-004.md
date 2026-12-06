@@ -2,6 +2,11 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [graphql-apis](https://github.com/APIs-guru/graphql-apis) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
+- [graphql-bookshelf](https://github.com/brysgo/graphql-bookshelf) — Other Software — Public GitHub software project in Other Software.
+- [graphql-helix](https://github.com/contra/graphql-helix) — Other Software — Public GitHub software project in Other Software.
+- [graphql-hooks](https://github.com/nearform/graphql-hooks) — Other Software — Public GitHub software project in Other Software.
+- [graphql-java-kickstart-federation-example](https://github.com/setchy/graphql-java-kickstart-federation-example) — Other Software — Public GitHub software project in Other Software.
 - [graphql-jit](https://github.com/zalando-incubator/graphql-jit) — Other Software — Public GitHub software project in Other Software.
 - [graphql-js](https://github.com/graphql/graphql-js) — Other Software — Public GitHub software project in Other Software.
 - [graphql-koa-scripts](https://github.com/ryanhs/graphql-koa-scripts) — Other Software — Public GitHub software project in Other Software.
@@ -16,6 +21,7 @@ Generated from `data/catalog/projects.json`.
 - [graymatter](https://github.com/angelnicolasc/graymatter) — Developer Tools — 30 sec to give your AI agents persistent memory. Reduce 90% token consumption while also maintaining quality.
 - [grok-1](https://github.com/xai-org/grok-1) — Other Software — Public GitHub software project in Other Software.
 - [gruvbox](https://github.com/morhetz/gruvbox) — Other Software — Public GitHub software project in Other Software.
+- [gson](https://github.com/google/gson) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [h2database](https://github.com/h2database/h2database) — Data and Databases — Public GitHub software project in Data and Databases.
 - [haaukins](https://github.com/aau-network-security/haaukins) — Games — A Highly Accessible and Automated Virtualization Platform for Security Education
 - [hack-the-arch](https://github.com/mcpa-stlouis/hack-the-arch) — Other Software — Welcome to HackTheArch! A free open source scoring server for cyber Capture the Flag competitions!
@@ -96,9 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [jsonschema2pojo](https://github.com/joelittlejohn/jsonschema2pojo) — Data and Databases — Public GitHub software project in Data and Databases.
 - [jspecify](https://github.com/jspecify/jspecify) — Mobile Applications — An artifact of fully-specified annotations to power static-analysis checks, beginning with nullness analysis.
 - [jspecify-packageinfo-generator](https://github.com/bcaillard/jspecify-packageinfo-generator) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
-- [juice-shop-ctf](https://github.com/juice-shop/juice-shop-ctf) — Security and Privacy — Tool to export Juice Shop challenges and hints in data format compatible with CTFd, RootTheBox or FBCTF
-- [jwt](https://github.com/pascaldekloe/jwt) — Web Applications — JSON Web Token library
-- [jwt](https://github.com/cristalhq/jwt) — Web Applications — Safe, simple and fast JSON Web Tokens for Go
-- [jwt](https://github.com/golang-jwt/jwt) — Security and Privacy — Go implementation of JSON Web Tokens (JWT).
-- [jwt-auth](https://github.com/adam-hanna/jwt-auth) — Web Applications — This package provides json web token (jwt) middleware for goLang http servers
-- [jwx](https://github.com/lestrrat-go/jwx) — Security and Privacy — Complete implementation of JWx (Javascript Object Signing and Encryption/JOSE) technologies for Go. #golang #jwt #jws #jwk #jwe

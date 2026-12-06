@@ -2,6 +2,12 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [juice-shop-ctf](https://github.com/juice-shop/juice-shop-ctf) — Security and Privacy — Tool to export Juice Shop challenges and hints in data format compatible with CTFd, RootTheBox or FBCTF
+- [jwt](https://github.com/pascaldekloe/jwt) — Web Applications — JSON Web Token library
+- [jwt](https://github.com/cristalhq/jwt) — Web Applications — Safe, simple and fast JSON Web Tokens for Go
+- [jwt](https://github.com/golang-jwt/jwt) — Security and Privacy — Go implementation of JSON Web Tokens (JWT).
+- [jwt-auth](https://github.com/adam-hanna/jwt-auth) — Web Applications — This package provides json web token (jwt) middleware for goLang http servers
+- [jwx](https://github.com/lestrrat-go/jwx) — Security and Privacy — Complete implementation of JWx (Javascript Object Signing and Encryption/JOSE) technologies for Go. #golang #jwt #jws #jwk #jwe
 - [k](https://github.com/supercrabtree/k) — Other Software — Public GitHub software project in Other Software.
 - [k](https://github.com/lingtalfi/k) — Other Software — Public GitHub software project in Other Software.
 - [kaconf](https://github.com/mariomac/kaconf) — Other Software — Public GitHub software project in Other Software.
@@ -11,10 +17,12 @@ Generated from `data/catalog/projects.json`.
 - [keto](https://github.com/ory/keto) — Libraries and Frameworks — The most scalable and customizable permission server on the market. Fix your slow or broken permission system with Google's proven "Zanzibar" approach. Supports ACL, RBAC, and more. Written in Go, cloud native, headless, API-first. Availabl
 - [kitql](https://github.com/jycouet/kitql) — Other Software — Public GitHub software project in Other Software.
 - [koa-graphql](https://github.com/graphql-community/koa-graphql) — Other Software — Public GitHub software project in Other Software.
+- [kotlinx.serialization](https://github.com/Kotlin/kotlinx.serialization) — Other Software — Public GitHub software project in Other Software.
 - [Krakatau](https://github.com/Storyyeller/Krakatau) — Other Software — Java decompiler, assembler, and disassembler
 - [kubernetes-client](https://github.com/fabric8io/kubernetes-client) — Other Software — Java client for Kubernetes & OpenShift
 - [kubernetes-failure-stories](https://github.com/hjacobs/kubernetes-failure-stories) — Other Software — Public GitHub software project in Other Software.
 - [labeler](https://github.com/actions/labeler) — Other Software — Public GitHub software project in Other Software.
+- [landscapist](https://github.com/skydoves/landscapist) — Mobile Applications — Public GitHub software project in Mobile Applications.
 - [langchain](https://github.com/langchain-ai/langchain) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
 - [langchain4j](https://github.com/langchain4j/langchain4j) — Artificial Intelligence — LangChain4j is an idiomatic, open-source Java library for building LLM-powered applications on the JVM. It offers a unified API over popular LLM providers and vector stores, and makes implementing tool calling (including MCP support), agent
 - [langchaingo](https://github.com/tmc/langchaingo) — Artificial Intelligence — LangChain for Go, the easiest way to write LLM-based programs in Go
@@ -42,6 +50,7 @@ Generated from `data/catalog/projects.json`.
 - [loginsrv](https://github.com/qvest-digital/loginsrv) — Other Software — JWT login microservice with plugable backends such as OAuth2, Google, Github, htpasswd, osiam, ..
 - [lombok](https://github.com/projectlombok/lombok) — Other Software — Public GitHub software project in Other Software.
 - [Loop](https://github.com/Miserlou/Loop) — Other Software — Public GitHub software project in Other Software.
+- [lottie-android](https://github.com/airbnb/lottie-android) — Mobile Applications — Public GitHub software project in Mobile Applications.
 - [lowcharts](https://github.com/juan-leon/lowcharts) — Developer Tools — Public GitHub software project in Developer Tools.
 - [LSTM-Human-Activity-Recognition](https://github.com/guillaume-chevalier/LSTM-Human-Activity-Recognition) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
 - [luigi](https://github.com/spotify/luigi) — Productivity — Public GitHub software project in Productivity.
@@ -63,6 +72,7 @@ Generated from `data/catalog/projects.json`.
 - [mcfly](https://github.com/cantino/mcfly) — Developer Tools — Public GitHub software project in Developer Tools.
 - [mcp-go](https://github.com/mark3labs/mcp-go) — Artificial Intelligence — A Go implementation of the Model Context Protocol (MCP), enabling seamless integration between LLM applications and external data sources and tools.
 - [mealybug-tearoom-tests](https://github.com/mattcurrie/mealybug-tearoom-tests) — Games — Public GitHub software project in Games.
+- [media](https://github.com/androidx/media) — Mobile Applications — Public GitHub software project in Mobile Applications.
 - [medis](https://github.com/luin/medis) — Desktop Applications — Public GitHub software project in Desktop Applications.
 - [melange](https://github.com/pthm/melange) — Data and Databases — OpenFGA-to-PostgreSQL authorization compiler. Generates specialized SQL functions from .fga schemas that query your existing tables. Zero sync, always consistent.
 - [mellivora](https://github.com/Nakiami/mellivora) — Security and Privacy — Mellivora is a CTF engine written in PHP
@@ -92,13 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [MutabilityDetector](https://github.com/MutabilityDetector/MutabilityDetector) — Other Software — Lightweight analysis tool for detecting mutability in Java classes
 - [navi](https://github.com/denisidoro/navi) — Developer Tools — Public GitHub software project in Developer Tools.
 - [NekoCart-GB](https://github.com/zephray/NekoCart-GB) — Other Software — Public GitHub software project in Other Software.
-- [neural-style](https://github.com/anishathalye/neural-style) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
-- [neural-style-tf](https://github.com/cysmith/neural-style-tf) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
-- [new-moon](https://github.com/taniarascia/new-moon) — Web Applications — Public GitHub software project in Web Applications.
-- [ngs](https://github.com/ngs-lang/ngs) — Developer Tools — Public GitHub software project in Developer Tools.
-- [night-config](https://github.com/TheElectronWill/night-config) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
-- [NightShade](https://github.com/akama/NightShade) — Libraries and Frameworks — A simple capture the flag framework.
-- [nipe](https://github.com/htrgouvea/nipe) — Security and Privacy — An engine to make Tor network your default gateway
-- [nnn](https://github.com/jarun/nnn) — Developer Tools — Public GitHub software project in Developer Tools.
-- [nozzlr](https://github.com/intrd/nozzlr) — Libraries and Frameworks — DEPRECATED, Nozzlr is a bruteforce framework, trully modular and script-friendly
-- [nullaway](https://github.com/apache/nullaway) — Mobile Applications — A tool to help eliminate NullPointerExceptions (NPEs) in your Java code with low build-time overhead

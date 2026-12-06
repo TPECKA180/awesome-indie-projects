@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T18:56:33Z",
+  "generated_at": "2026-12-06T18:59:36Z",
   "projects": [
     {
       "repository_id": 976661020,
@@ -30336,6 +30336,314 @@
         "open-source"
       ],
       "url": "https://github.com/wiz-lang/wiz",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:59:13Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Mobile Applications",
+      "description": "Public GitHub software project in Mobile Applications.",
+      "name": "lottie-android",
+      "owner_id": 698437,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:59:13Z",
+        "source_commit_sha": "664b3d499f135b5200c0c786b945701c0309acda",
+        "source_file": "readme.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "JStumpp/awesome-android",
+        "source_url": "https://github.com/JStumpp/awesome-android"
+      },
+      "repository_id": 70198875,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "after-effects",
+        "airbnb",
+        "android",
+        "animation",
+        "lottie"
+      ],
+      "url": "https://github.com/airbnb/lottie-android",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:59:13Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Mobile Applications",
+      "description": "Public GitHub software project in Mobile Applications.",
+      "name": "Compressor",
+      "owner_id": 10556814,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:59:13Z",
+        "source_commit_sha": "664b3d499f135b5200c0c786b945701c0309acda",
+        "source_file": "readme.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "JStumpp/awesome-android",
+        "source_url": "https://github.com/JStumpp/awesome-android"
+      },
+      "repository_id": 61435800,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "android",
+        "android-library",
+        "compress-images",
+        "compression",
+        "compressor"
+      ],
+      "url": "https://github.com/zetbaitsu/Compressor",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:59:13Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Mobile Applications",
+      "description": "Public GitHub software project in Mobile Applications.",
+      "name": "dotsindicator",
+      "owner_id": 15737675,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:59:13Z",
+        "source_commit_sha": "664b3d499f135b5200c0c786b945701c0309acda",
+        "source_file": "readme.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "JStumpp/awesome-android",
+        "source_url": "https://github.com/JStumpp/awesome-android"
+      },
+      "repository_id": 96710053,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "android",
+        "android-library",
+        "compose",
+        "dots",
+        "dots-indicator"
+      ],
+      "url": "https://github.com/tommybuonomo/dotsindicator",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:59:13Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Mobile Applications",
+      "description": "Public GitHub software project in Mobile Applications.",
+      "name": "glide",
+      "owner_id": 423539,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:59:13Z",
+        "source_commit_sha": "664b3d499f135b5200c0c786b945701c0309acda",
+        "source_file": "readme.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "JStumpp/awesome-android",
+        "source_url": "https://github.com/JStumpp/awesome-android"
+      },
+      "repository_id": 11267509,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "mobile"
+      ],
+      "url": "https://github.com/bumptech/glide",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:59:13Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Mobile Applications",
+      "description": "Public GitHub software project in Mobile Applications.",
+      "name": "fresco",
+      "owner_id": 69631,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:59:13Z",
+        "source_commit_sha": "664b3d499f135b5200c0c786b945701c0309acda",
+        "source_file": "readme.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "JStumpp/awesome-android",
+        "source_url": "https://github.com/JStumpp/awesome-android"
+      },
+      "repository_id": 31533997,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "mobile"
+      ],
+      "url": "https://github.com/meta/fresco",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:59:13Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Mobile Applications",
+      "description": "Public GitHub software project in Mobile Applications.",
+      "name": "coil",
+      "owner_id": 52722434,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:59:13Z",
+        "source_commit_sha": "664b3d499f135b5200c0c786b945701c0309acda",
+        "source_file": "readme.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "JStumpp/awesome-android",
+        "source_url": "https://github.com/JStumpp/awesome-android"
+      },
+      "repository_id": 201684760,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "android",
+        "androidx",
+        "compose",
+        "compose-multiplatform",
+        "coroutines"
+      ],
+      "url": "https://github.com/coil-kt/coil",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:59:13Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Mobile Applications",
+      "description": "Public GitHub software project in Mobile Applications.",
+      "name": "landscapist",
+      "owner_id": 24237865,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:59:13Z",
+        "source_commit_sha": "664b3d499f135b5200c0c786b945701c0309acda",
+        "source_file": "readme.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "JStumpp/awesome-android",
+        "source_url": "https://github.com/JStumpp/awesome-android"
+      },
+      "repository_id": 298332340,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "android",
+        "compose",
+        "compose-coil",
+        "compose-fresco",
+        "compose-glide"
+      ],
+      "url": "https://github.com/skydoves/landscapist",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:59:13Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Mobile Applications",
+      "description": "Public GitHub software project in Mobile Applications.",
+      "name": "media",
+      "owner_id": 6955922,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:59:13Z",
+        "source_commit_sha": "664b3d499f135b5200c0c786b945701c0309acda",
+        "source_file": "readme.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "JStumpp/awesome-android",
+        "source_url": "https://github.com/JStumpp/awesome-android"
+      },
+      "repository_id": 402527443,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "android",
+        "exoplayer",
+        "java",
+        "media3",
+        "media3-exoplayer"
+      ],
+      "url": "https://github.com/androidx/media",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:59:13Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "kotlinx.serialization",
+      "owner_id": 1446536,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:59:13Z",
+        "source_commit_sha": "664b3d499f135b5200c0c786b945701c0309acda",
+        "source_file": "readme.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "JStumpp/awesome-android",
+        "source_url": "https://github.com/JStumpp/awesome-android"
+      },
+      "repository_id": 97827246,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "cbor",
+        "json",
+        "kotlin",
+        "protobuf",
+        "serialization"
+      ],
+      "url": "https://github.com/Kotlin/kotlinx.serialization",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:59:13Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Libraries and Frameworks",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "name": "gson",
+      "owner_id": 1342004,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:59:13Z",
+        "source_commit_sha": "664b3d499f135b5200c0c786b945701c0309acda",
+        "source_file": "readme.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "JStumpp/awesome-android",
+        "source_url": "https://github.com/JStumpp/awesome-android"
+      },
+      "repository_id": 32538871,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "library"
+      ],
+      "url": "https://github.com/google/gson",
       "verification_status": "Discovered"
     }
   ]

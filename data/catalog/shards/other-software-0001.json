@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T18:56:33Z",
+  "generated_at": "2026-12-06T18:59:36Z",
   "category": "Other Software",
   "offset": 0,
-  "count": 271,
+  "count": 272,
   "projects": [
     {
       "repository_id": 132848090,
@@ -6367,6 +6367,55 @@
         "source_license": "CC0-1.0",
         "source_repository": "chentsulin/awesome-graphql",
         "source_url": "https://github.com/chentsulin/awesome-graphql"
+      }
+    },
+    {
+      "repository_id": 97827246,
+      "name": "kotlinx.serialization",
+      "url": "https://github.com/Kotlin/kotlinx.serialization",
+      "description": "Public GitHub software project in Other Software.",
+      "github_description": "",
+      "category": "Other Software",
+      "topics": [
+        "cbor",
+        "json",
+        "kotlin",
+        "protobuf",
+        "serialization"
+      ],
+      "github_topics": [
+        "cbor",
+        "json",
+        "kotlin",
+        "protobuf",
+        "serialization"
+      ],
+      "aip_tags": [
+        "cbor",
+        "json",
+        "kotlin",
+        "protobuf",
+        "serialization"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T18:59:13Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:59:13Z",
+        "source_commit_sha": "664b3d499f135b5200c0c786b945701c0309acda",
+        "source_file": "readme.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "JStumpp/awesome-android",
+        "source_url": "https://github.com/JStumpp/awesome-android"
       }
     },
     {

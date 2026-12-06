@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T18:56:33Z",
+  "generated_at": "2026-12-06T18:59:36Z",
   "category": "Mobile Applications",
   "offset": 0,
-  "count": 28,
+  "count": 36,
   "projects": [
     {
       "repository_id": 23953531,
@@ -409,6 +409,104 @@
       }
     },
     {
+      "repository_id": 201684760,
+      "name": "coil",
+      "url": "https://github.com/coil-kt/coil",
+      "description": "Public GitHub software project in Mobile Applications.",
+      "github_description": "",
+      "category": "Mobile Applications",
+      "topics": [
+        "android",
+        "androidx",
+        "compose",
+        "compose-multiplatform",
+        "coroutines"
+      ],
+      "github_topics": [
+        "android",
+        "androidx",
+        "compose",
+        "compose-multiplatform",
+        "coroutines"
+      ],
+      "aip_tags": [
+        "android",
+        "androidx",
+        "compose",
+        "compose-multiplatform",
+        "coroutines"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T18:59:13Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:59:13Z",
+        "source_commit_sha": "664b3d499f135b5200c0c786b945701c0309acda",
+        "source_file": "readme.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "JStumpp/awesome-android",
+        "source_url": "https://github.com/JStumpp/awesome-android"
+      }
+    },
+    {
+      "repository_id": 61435800,
+      "name": "Compressor",
+      "url": "https://github.com/zetbaitsu/Compressor",
+      "description": "Public GitHub software project in Mobile Applications.",
+      "github_description": "",
+      "category": "Mobile Applications",
+      "topics": [
+        "android",
+        "android-library",
+        "compress-images",
+        "compression",
+        "compressor"
+      ],
+      "github_topics": [
+        "android",
+        "android-library",
+        "compress-images",
+        "compression",
+        "compressor"
+      ],
+      "aip_tags": [
+        "android",
+        "android-library",
+        "compress-images",
+        "compression",
+        "compressor"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T18:59:13Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:59:13Z",
+        "source_commit_sha": "664b3d499f135b5200c0c786b945701c0309acda",
+        "source_file": "readme.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "JStumpp/awesome-android",
+        "source_url": "https://github.com/JStumpp/awesome-android"
+      }
+    },
+    {
       "repository_id": 7968417,
       "name": "dagger",
       "url": "https://github.com/google/dagger",
@@ -542,6 +640,129 @@
         "source_license": "CC-BY-SA-4.0",
         "discovered_at": "2026-12-05T15:28:48Z",
         "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 96710053,
+      "name": "dotsindicator",
+      "url": "https://github.com/tommybuonomo/dotsindicator",
+      "description": "Public GitHub software project in Mobile Applications.",
+      "github_description": "",
+      "category": "Mobile Applications",
+      "topics": [
+        "android",
+        "android-library",
+        "compose",
+        "dots",
+        "dots-indicator"
+      ],
+      "github_topics": [
+        "android",
+        "android-library",
+        "compose",
+        "dots",
+        "dots-indicator"
+      ],
+      "aip_tags": [
+        "android",
+        "android-library",
+        "compose",
+        "dots",
+        "dots-indicator"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T18:59:13Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:59:13Z",
+        "source_commit_sha": "664b3d499f135b5200c0c786b945701c0309acda",
+        "source_file": "readme.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "JStumpp/awesome-android",
+        "source_url": "https://github.com/JStumpp/awesome-android"
+      }
+    },
+    {
+      "repository_id": 31533997,
+      "name": "fresco",
+      "url": "https://github.com/meta/fresco",
+      "description": "Public GitHub software project in Mobile Applications.",
+      "github_description": "",
+      "category": "Mobile Applications",
+      "topics": [
+        "mobile"
+      ],
+      "github_topics": [
+        "mobile"
+      ],
+      "aip_tags": [
+        "mobile"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T18:59:13Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:59:13Z",
+        "source_commit_sha": "664b3d499f135b5200c0c786b945701c0309acda",
+        "source_file": "readme.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "JStumpp/awesome-android",
+        "source_url": "https://github.com/JStumpp/awesome-android"
+      }
+    },
+    {
+      "repository_id": 11267509,
+      "name": "glide",
+      "url": "https://github.com/bumptech/glide",
+      "description": "Public GitHub software project in Mobile Applications.",
+      "github_description": "",
+      "category": "Mobile Applications",
+      "topics": [
+        "mobile"
+      ],
+      "github_topics": [
+        "mobile"
+      ],
+      "aip_tags": [
+        "mobile"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T18:59:13Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:59:13Z",
+        "source_commit_sha": "664b3d499f135b5200c0c786b945701c0309acda",
+        "source_file": "readme.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "JStumpp/awesome-android",
+        "source_url": "https://github.com/JStumpp/awesome-android"
       }
     },
     {
@@ -781,6 +1002,55 @@
       }
     },
     {
+      "repository_id": 298332340,
+      "name": "landscapist",
+      "url": "https://github.com/skydoves/landscapist",
+      "description": "Public GitHub software project in Mobile Applications.",
+      "github_description": "",
+      "category": "Mobile Applications",
+      "topics": [
+        "android",
+        "compose",
+        "compose-coil",
+        "compose-fresco",
+        "compose-glide"
+      ],
+      "github_topics": [
+        "android",
+        "compose",
+        "compose-coil",
+        "compose-fresco",
+        "compose-glide"
+      ],
+      "aip_tags": [
+        "android",
+        "compose",
+        "compose-coil",
+        "compose-fresco",
+        "compose-glide"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T18:59:13Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:59:13Z",
+        "source_commit_sha": "664b3d499f135b5200c0c786b945701c0309acda",
+        "source_file": "readme.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "JStumpp/awesome-android",
+        "source_url": "https://github.com/JStumpp/awesome-android"
+      }
+    },
+    {
       "repository_id": 80179724,
       "name": "litho",
       "url": "https://github.com/meta/litho",
@@ -810,6 +1080,55 @@
       "provenance": {
         "classification_version": "1.1.7",
         "discovered_at": "2026-12-06T18:14:13Z",
+        "source_commit_sha": "664b3d499f135b5200c0c786b945701c0309acda",
+        "source_file": "readme.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "JStumpp/awesome-android",
+        "source_url": "https://github.com/JStumpp/awesome-android"
+      }
+    },
+    {
+      "repository_id": 70198875,
+      "name": "lottie-android",
+      "url": "https://github.com/airbnb/lottie-android",
+      "description": "Public GitHub software project in Mobile Applications.",
+      "github_description": "",
+      "category": "Mobile Applications",
+      "topics": [
+        "after-effects",
+        "airbnb",
+        "android",
+        "animation",
+        "lottie"
+      ],
+      "github_topics": [
+        "after-effects",
+        "airbnb",
+        "android",
+        "animation",
+        "lottie"
+      ],
+      "aip_tags": [
+        "after-effects",
+        "airbnb",
+        "android",
+        "animation",
+        "lottie"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T18:59:13Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:59:13Z",
         "source_commit_sha": "664b3d499f135b5200c0c786b945701c0309acda",
         "source_file": "readme.md",
         "source_license": "CC0-1.0",
@@ -951,6 +1270,55 @@
       "provenance": {
         "classification_version": "1.1.7",
         "discovered_at": "2026-12-06T18:14:13Z",
+        "source_commit_sha": "664b3d499f135b5200c0c786b945701c0309acda",
+        "source_file": "readme.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "JStumpp/awesome-android",
+        "source_url": "https://github.com/JStumpp/awesome-android"
+      }
+    },
+    {
+      "repository_id": 402527443,
+      "name": "media",
+      "url": "https://github.com/androidx/media",
+      "description": "Public GitHub software project in Mobile Applications.",
+      "github_description": "",
+      "category": "Mobile Applications",
+      "topics": [
+        "android",
+        "exoplayer",
+        "java",
+        "media3",
+        "media3-exoplayer"
+      ],
+      "github_topics": [
+        "android",
+        "exoplayer",
+        "java",
+        "media3",
+        "media3-exoplayer"
+      ],
+      "aip_tags": [
+        "android",
+        "exoplayer",
+        "java",
+        "media3",
+        "media3-exoplayer"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T18:59:13Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:59:13Z",
         "source_commit_sha": "664b3d499f135b5200c0c786b945701c0309acda",
         "source_file": "readme.md",
         "source_license": "CC0-1.0",

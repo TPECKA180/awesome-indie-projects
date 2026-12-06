@@ -2,6 +2,9 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [example-services](https://github.com/actions/example-services) — Other Software — Public GitHub software project in Other Software.
+- [exist](https://github.com/eXist-db/exist) — Data and Databases — Public GitHub software project in Data and Databases.
+- [externalized-properties](https://github.com/joel-jeremy/externalized-properties) — Developer Tools — Public GitHub software project in Developer Tools.
 - [fasd](https://github.com/clvv/fasd) — Productivity — Public GitHub software project in Productivity.
 - [fastadmin](https://github.com/vsdudakov/fastadmin) — Other Software — Public GitHub software project in Other Software.
 - [fastapi-admin](https://github.com/fastapi-admin/fastapi-admin) — Design — Public GitHub software project in Design.
@@ -31,6 +34,7 @@ Generated from `data/catalog/projects.json`.
 - [flyway](https://github.com/flyway/flyway) — Data and Databases — Public GitHub software project in Data and Databases.
 - [foxy](https://github.com/s-p-k/foxy) — Developer Tools — Public GitHub software project in Developer Tools.
 - [fpm](https://github.com/jordansissel/fpm) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
+- [fresco](https://github.com/meta/fresco) — Mobile Applications — Public GitHub software project in Mobile Applications.
 - [frontend-maven-plugin](https://github.com/eirslett/frontend-maven-plugin) — Web Applications — "Maven-node-grunt-gulp-npm-node-plugin to end all maven-node-grunt-gulp-npm-plugins." A Maven plugin that downloads/installs Node and NPM locally, runs NPM install, Grunt, Gulp and/or Karma.
 - [fselect](https://github.com/jhspetersson/fselect) — Data and Databases — Public GitHub software project in Data and Databases.
 - [funky](https://github.com/bbugyi200/funky) — Developer Tools — Public GitHub software project in Developer Tools.
@@ -60,6 +64,7 @@ Generated from `data/catalog/projects.json`.
 - [github-vscode-theme](https://github.com/primer/github-vscode-theme) — Developer Tools — Public GitHub software project in Developer Tools.
 - [gitmux](https://github.com/arl/gitmux) — Developer Tools — Public GitHub software project in Developer Tools.
 - [gleann](https://github.com/tevfik/gleann) — Artificial Intelligence — A lightweight, high-performance AI/RAG workspace and autonomous agent framework implemented in Go. Inspired by the Leann RAG backend architecture
+- [glide](https://github.com/bumptech/glide) — Mobile Applications — Public GitHub software project in Mobile Applications.
 - [go-aac](https://github.com/tphakala/go-aac) — Multimedia — Pure-Go AAC-LC encoder and decoder, ported from FFmpeg. No cgo.
 - [go-audio-resampler](https://github.com/tphakala/go-audio-resampler) — Multimedia — High-quality audio resampling library for Go, based on libsoxr. Polyphase FIR filtering with Kaiser window design, SIMD acceleration, and professional-grade quality.
 - [go-flac](https://github.com/tphakala/go-flac) — Multimedia — Native, pure-Go SIMD-accelerated FLAC encoder and decoder
@@ -97,8 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [gradle](https://github.com/gradle/gradle) — Other Software — Adaptable, fast automation for all
 - [graffle](https://github.com/graffle-js/graffle) — Other Software — Public GitHub software project in Other Software.
 - [graphql-api-koa](https://github.com/jaydenseric/graphql-api-koa) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
-- [graphql-apis](https://github.com/APIs-guru/graphql-apis) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
-- [graphql-bookshelf](https://github.com/brysgo/graphql-bookshelf) — Other Software — Public GitHub software project in Other Software.
-- [graphql-helix](https://github.com/contra/graphql-helix) — Other Software — Public GitHub software project in Other Software.
-- [graphql-hooks](https://github.com/nearform/graphql-hooks) — Other Software — Public GitHub software project in Other Software.
-- [graphql-java-kickstart-federation-example](https://github.com/setchy/graphql-java-kickstart-federation-example) — Other Software — Public GitHub software project in Other Software.

@@ -2,6 +2,16 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [neural-style](https://github.com/anishathalye/neural-style) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
+- [neural-style-tf](https://github.com/cysmith/neural-style-tf) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
+- [new-moon](https://github.com/taniarascia/new-moon) — Web Applications — Public GitHub software project in Web Applications.
+- [ngs](https://github.com/ngs-lang/ngs) — Developer Tools — Public GitHub software project in Developer Tools.
+- [night-config](https://github.com/TheElectronWill/night-config) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
+- [NightShade](https://github.com/akama/NightShade) — Libraries and Frameworks — A simple capture the flag framework.
+- [nipe](https://github.com/htrgouvea/nipe) — Security and Privacy — An engine to make Tor network your default gateway
+- [nnn](https://github.com/jarun/nnn) — Developer Tools — Public GitHub software project in Developer Tools.
+- [nozzlr](https://github.com/intrd/nozzlr) — Libraries and Frameworks — DEPRECATED, Nozzlr is a bruteforce framework, trully modular and script-friendly
+- [nullaway](https://github.com/apache/nullaway) — Mobile Applications — A tool to help eliminate NullPointerExceptions (NPEs) in your Java code with low build-time overhead
 - [nushell](https://github.com/nushell/nushell) — Developer Tools — Public GitHub software project in Developer Tools.
 - [nvim-plug](https://github.com/wsdjeg/nvim-plug) — Developer Tools — Public GitHub software project in Developer Tools.
 - [nyagram](https://github.com/Kaleert/nyagram) — Libraries and Frameworks — Modern & Powerful Telegram-bot-api framework/library with custom features!
@@ -92,13 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [questdb](https://github.com/questdb/questdb) — Data and Databases — Public GitHub software project in Data and Databases.
 - [quivr](https://github.com/The-Vibe-Company/quivr) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
 - [Qwen](https://github.com/QwenLM/Qwen) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
-- [RABCDAsm](https://github.com/CyberShadow/RABCDAsm) — Other Software — Robust ABC (ActionScript Bytecode) \[Dis-\]Assembler
-- [Raccoon](https://github.com/evyatarmeged/Raccoon) — Security and Privacy — A high performance offensive security tool for reconnaissance and vulnerability scanning
-- [radare2](https://github.com/radareorg/radare2) — Security and Privacy — UNIX-like reverse engineering framework and command-line toolset
-- [rc](https://github.com/rakitzis/rc) — Developer Tools — Public GitHub software project in Developer Tools.
-- [RealDiff](https://github.com/issacnitin/RealDiff) — Other Software — Runtime behavior diffs for pull requests
-- [Recaf](https://github.com/Col-E/Recaf) — Developer Tools — The modern Java bytecode editor
-- [record-builder](https://github.com/Randgalt/record-builder) — Other Software — Public GitHub software project in Other Software.
-- [RefactorFirst](https://github.com/refactorfirst/RefactorFirst) — Libraries and Frameworks — Identifies and prioritizes Class and Package Cycles and Anti-pattens in Java & Kotlin codebases you should refactor first.
-- [regulus](https://github.com/neul-labs/regulus) — Other Software — The EU & UK compliance plane for Google ADK.
-- [relay](https://github.com/meta/relay) — Data and Databases — Public GitHub software project in Data and Databases.

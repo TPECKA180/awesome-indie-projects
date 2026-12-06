@@ -26,8 +26,10 @@ Generated from `data/catalog/projects.json`.
 - [clover](https://github.com/openclover/clover) — Other Software — This repository contains source code of OpenClover Core as well as its integrations: Clover-for-Ant, Clover-for-Eclipse and Clover-for-IDEA plugins. Sources are licensed under Apache 2.0 license.
 - [cod](https://github.com/dim-an/cod) — Developer Tools — Public GitHub software project in Developer Tools.
 - [codex-sdk-go](https://github.com/pmenglund/codex-sdk-go) — Libraries and Frameworks — Go SDK for Codex app-server: spawn codex app-server, run threads/turns with streaming, approvals, structured output, and typed JSON-RPC access.
+- [coil](https://github.com/coil-kt/coil) — Mobile Applications — Public GitHub software project in Mobile Applications.
 - [colors](https://github.com/IBM-Design/colors) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [commix](https://github.com/commixproject/commix) — Operating Systems — Automated Αll-in-One OS command injection exploitation tool.
+- [Compressor](https://github.com/zetbaitsu/Compressor) — Mobile Applications — Public GitHub software project in Mobile Applications.
 - [Conferences.digital](https://github.com/zagahr/Conferences.digital) — Desktop Applications — Public GitHub software project in Desktop Applications.
 - [config](https://github.com/lightbend/config) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [Configurate](https://github.com/SpongePowered/Configurate) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
@@ -84,6 +86,7 @@ Generated from `data/catalog/projects.json`.
 - [domain-transfer-network](https://github.com/yunjey/domain-transfer-network) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
 - [doris](https://github.com/apache/doris) — Data and Databases — Public GitHub software project in Data and Databases.
 - [dotenv](https://github.com/shyiko/dotenv) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
+- [dotsindicator](https://github.com/tommybuonomo/dotsindicator) — Mobile Applications — Public GitHub software project in Mobile Applications.
 - [download-artifact](https://github.com/actions/download-artifact) — Other Software — Public GitHub software project in Other Software.
 - [drill](https://github.com/apache/drill) — Data and Databases — Public GitHub software project in Data and Databases.
 - [druid](https://github.com/apache/druid) — Data and Databases — Public GitHub software project in Data and Databases.
@@ -99,6 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [error-prone](https://github.com/google/error-prone) — Other Software — Catch common Java mistakes as compile-time errors
 - [error-prone-support](https://github.com/PicnicSupermarket/error-prone-support) — Other Software — Error Prone extensions: extra bug checkers and a large battery of Refaster rules.
 - [eureka](https://github.com/simeg/eureka) — Developer Tools — Public GitHub software project in Developer Tools.
-- [example-services](https://github.com/actions/example-services) — Other Software — Public GitHub software project in Other Software.
-- [exist](https://github.com/eXist-db/exist) — Data and Databases — Public GitHub software project in Data and Databases.
-- [externalized-properties](https://github.com/joel-jeremy/externalized-properties) — Developer Tools — Public GitHub software project in Developer Tools.
