@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T18:31:31Z",
+  "generated_at": "2026-12-06T18:33:36Z",
   "category": "Developer Tools",
   "offset": 0,
-  "count": 80,
+  "count": 83,
   "projects": [
     {
       "repository_id": 46560339,
@@ -195,6 +195,98 @@
         "source_license": "CC0-1.0",
         "source_repository": "alebcay/awesome-shell",
         "source_url": "https://github.com/alebcay/awesome-shell"
+      }
+    },
+    {
+      "repository_id": 36897199,
+      "name": "antibody",
+      "url": "https://github.com/getantibody/antibody",
+      "description": "Public GitHub software project in Developer Tools.",
+      "github_description": "",
+      "category": "Developer Tools",
+      "topics": [
+        "antibody",
+        "dotfiles",
+        "golang",
+        "zsh"
+      ],
+      "github_topics": [
+        "antibody",
+        "dotfiles",
+        "golang",
+        "zsh"
+      ],
+      "aip_tags": [
+        "antibody",
+        "dotfiles",
+        "golang",
+        "zsh"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T18:33:16Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:33:16Z",
+        "source_commit_sha": "346440824361abd13c2cab60f4d08c0ea5f63c88",
+        "source_file": "README.md",
+        "source_license": "BSD-3-Clause",
+        "source_repository": "unixorn/awesome-zsh-plugins",
+        "source_url": "https://github.com/unixorn/awesome-zsh-plugins"
+      }
+    },
+    {
+      "repository_id": 4445324,
+      "name": "antigen",
+      "url": "https://github.com/zsh-users/antigen",
+      "description": "Public GitHub software project in Developer Tools.",
+      "github_description": "",
+      "category": "Developer Tools",
+      "topics": [
+        "package-manager",
+        "plugin-manager",
+        "shell",
+        "zsh"
+      ],
+      "github_topics": [
+        "package-manager",
+        "plugin-manager",
+        "shell",
+        "zsh"
+      ],
+      "aip_tags": [
+        "package-manager",
+        "plugin-manager",
+        "shell",
+        "zsh"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T18:33:16Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:33:16Z",
+        "source_commit_sha": "346440824361abd13c2cab60f4d08c0ea5f63c88",
+        "source_file": "README.md",
+        "source_license": "BSD-3-Clause",
+        "source_repository": "unixorn/awesome-zsh-plugins",
+        "source_url": "https://github.com/unixorn/awesome-zsh-plugins"
       }
     },
     {
@@ -3048,6 +3140,55 @@
         "source_license": "CC0-1.0",
         "source_repository": "rockerBOO/awesome-neovim",
         "source_url": "https://github.com/rockerBOO/awesome-neovim"
+      }
+    },
+    {
+      "repository_id": 1173522,
+      "name": "prezto",
+      "url": "https://github.com/sorin-ionescu/prezto",
+      "description": "Public GitHub software project in Developer Tools.",
+      "github_description": "",
+      "category": "Developer Tools",
+      "topics": [
+        "cli",
+        "framework",
+        "plugin-framewoek",
+        "plugin-manager",
+        "prezto"
+      ],
+      "github_topics": [
+        "cli",
+        "framework",
+        "plugin-framewoek",
+        "plugin-manager",
+        "prezto"
+      ],
+      "aip_tags": [
+        "cli",
+        "framework",
+        "plugin-framewoek",
+        "plugin-manager",
+        "prezto"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T18:33:16Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:33:16Z",
+        "source_commit_sha": "346440824361abd13c2cab60f4d08c0ea5f63c88",
+        "source_file": "README.md",
+        "source_license": "BSD-3-Clause",
+        "source_repository": "unixorn/awesome-zsh-plugins",
+        "source_url": "https://github.com/unixorn/awesome-zsh-plugins"
       }
     },
     {

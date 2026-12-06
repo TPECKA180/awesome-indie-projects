@@ -2,6 +2,15 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [SmartDeblur](https://github.com/Y-Vladimir/SmartDeblur) — Other Software — Restoration of defocused and blurred photos/images
+- [smooks](https://github.com/smooks/smooks) — Data and Databases — Public GitHub software project in Data and Databases.
+- [snip](https://github.com/edouard-claude/snip) — Developer Tools — CLI proxy that reduces LLM token usage by 60-90%. Declarative YAML filters for Claude Code, Cursor, Copilot, Gemini. rtk alternative in Go.
+- [sonar-java](https://github.com/SonarSource/sonar-java) — Security and Privacy — :coffee: SonarSource Static Analyzer for Java Code Quality and Security
+- [sourcerer](https://github.com/xero/sourcerer) — Developer Tools — Public GitHub software project in Developer Tools.
+- [spin](https://github.com/spinframework/spin) — Other Software — Public GitHub software project in Other Software.
+- [spock](https://github.com/pgEdge/spock) — Other Software — Public GitHub software project in Other Software.
+- [spoon](https://github.com/INRIA/spoon) — Libraries and Frameworks — Spoon is a metaprogramming library to analyze and transform Java source code. :spoon: is made with :heart:, :beers: and :sparkles:. It parses source files to build a well-designed AST with powerful analysis and transformation API.
+- [spotbugs](https://github.com/spotbugs/spotbugs) — Other Software — SpotBugs is FindBugs' successor. A tool for static analysis to look for bugs in Java code.
 - [spotless](https://github.com/diffplug/spotless) — Data and Databases — Keep your code spotless
 - [spring-ai](https://github.com/spring-projects/spring-ai) — Artificial Intelligence — An Application Framework for AI Engineering
 - [spring-ai-alibaba](https://github.com/alibaba/spring-ai-alibaba) — Productivity — Agentic AI Framework for Java Developers
@@ -60,6 +69,7 @@ Generated from `data/catalog/projects.json`.
 - [upload-release-asset](https://github.com/actions/upload-release-asset) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [urql](https://github.com/urql-graphql/urql) — Other Software — Public GitHub software project in Other Software.
 - [usbrip](https://github.com/snovvcrash/usbrip) — Security and Privacy — Tracking history of USB events on GNU/Linux
+- [use-omz](https://github.com/getantidote/use-omz) — Other Software — Public GitHub software project in Other Software.
 - [uSockets](https://github.com/uNetworking/uSockets) — Other Software — Public GitHub software project in Other Software.
 - [uWebSockets](https://github.com/uNetworking/uWebSockets) — Web Applications — Public GitHub software project in Web Applications.
 - [v0lt](https://github.com/P1kachu/v0lt) — Security and Privacy — Security CTF Toolkit (Not maintained anymore)

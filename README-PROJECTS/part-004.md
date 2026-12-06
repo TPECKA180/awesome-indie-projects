@@ -2,6 +2,14 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [haze](https://github.com/chrisbanes/haze) — Other Software — Public GitHub software project in Other Software.
+- [Herd](https://github.com/russss/Herd) — Operating Systems — Public GitHub software project in Operating Systems.
+- [hhighlighter](https://github.com/paoloantinori/hhighlighter) — Other Software — Public GitHub software project in Other Software.
+- [HikariCP](https://github.com/brettwooldridge/HikariCP) — Other Software — Public GitHub software project in Other Software.
+- [hollywood](https://github.com/anthdm/hollywood) — Other Software — Blazingly fast and light-weight Actor engine written in Golang
+- [Homebrew-Gameboy-Cartridge](https://github.com/dwaq/Homebrew-Gameboy-Cartridge) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
+- [horizon-theme-vscode](https://github.com/jolaleye/horizon-theme-vscode) — Developer Tools — Public GitHub software project in Developer Tools.
+- [hotplex](https://github.com/hrygo/hotplex) — Artificial Intelligence — HotPlex — Unified access layer for AI Coding Agent.
 - [how2](https://github.com/santinic/how2) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
 - [hr](https://github.com/LuRsT/hr) — Developer Tools — Public GitHub software project in Developer Tools.
 - [hss](https://github.com/six-ddc/hss) — Other Software — Public GitHub software project in Other Software.
@@ -94,11 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [lf](https://github.com/gokcehan/lf) — Other Software — Public GitHub software project in Other Software.
 - [lf.sh](https://github.com/suewonjp/lf.sh) — Other Software — Public GitHub software project in Other Software.
 - [libformatstr](https://github.com/hellman/libformatstr) — Other Software — Simplify format string exploitation.
-- [libgdx](https://github.com/libgdx/libgdx) — Games — Public GitHub software project in Games.
-- [LibreChat](https://github.com/LibreChat-AI/LibreChat) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
-- [librectf](https://github.com/easyctf/librectf) — Security and Privacy — CTF in a box. Minimal setup required. (not production-ready yet)
-- [light-4j](https://github.com/networknt/light-4j) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
-- [liquibase](https://github.com/liquibase/liquibase) — Data and Databases — Public GitHub software project in Data and Databases.
-- [liter-llm](https://github.com/xberg-io/liter-llm) — Artificial Intelligence — One API for every LLM: 170+ providers through one client, with a Rust core and native bindings for every major language.
-- [litho](https://github.com/meta/litho) — Mobile Applications — Public GitHub software project in Mobile Applications.
-- [Living Planet](https://github.com/TPECKA180/living-planet) — Artificial Intelligence — Живая планета — локальная AI-стратегия: государства, экономика, дипломатия и войны через подключение модели в папке models. Сайт с трансляцией : https://living-planet-global-observatory.branchingdragonfly2.chatgpt.site/

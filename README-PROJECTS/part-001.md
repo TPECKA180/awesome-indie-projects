@@ -18,12 +18,17 @@ Generated from `data/catalog/projects.json`.
 - [ai](https://github.com/JoakimCarlsson/ai) — Artificial Intelligence — A Go toolkit for building AI agents and applications across multiple providers. Unified LLM client, agent framework with handoffs, tool calling, streaming, structured output, MCP integration, and cost tracking.
 - [ai-gateway](https://github.com/ferro-labs/ai-gateway) — Artificial Intelligence — Unified AI Gateway for 30+ LLMs (OpenAI, Anthropic, Bedrock, Azure etc) with Caching, Guardrails, A/B test & cost controls. Go-native Fastest & Scalable AI Gateway LiteLLM & Kong AI Gateway alternative.
 - [airline](https://github.com/rvesse/airline) — Developer Tools — Java annotation-based framework for parsing Git like command line structures with deep extensibility
+- [alf](https://github.com/psyrendust/alf) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [aliases](https://github.com/sebglazebrook/aliases) — Developer Tools — Public GitHub software project in Developer Tools.
 - [alivejTUI](https://github.com/yehorsyrin/alivejTUI) — Libraries and Frameworks — Declarative TUI library for Java
 - [amplify-js](https://github.com/aws-amplify/amplify-js) — Data and Databases — Public GitHub software project in Data and Databases.
 - [anahata-asi](https://github.com/anahata-os/anahata-asi) — Desktop Applications — Anahata ASI - Artificial Super Intelligence - Cross-Platform, Modular, Enterprise Ready, Open Source, Pure Java, AGI and ASI Containers. Context Window Garbage Collector, Stateful Toolkits, Flight Recorder. Autonomous Observable Auditable J
 - [androguard](https://github.com/androguard/androguard) — Mobile Applications — Reverse engineering and pentesting for Android applications
 - [angr](https://github.com/angr/angr) — Other Software — A powerful and user-friendly binary analysis platform!
+- [ansible-role-zsh](https://github.com/viasite-ansible/ansible-role-zsh) — Other Software — Public GitHub software project in Other Software.
+- [ant-zsh](https://github.com/anthraxx/ant-zsh) — Other Software — Public GitHub software project in Other Software.
+- [antibody](https://github.com/getantibody/antibody) — Developer Tools — Public GitHub software project in Developer Tools.
+- [antigen](https://github.com/zsh-users/antigen) — Developer Tools — Public GitHub software project in Developer Tools.
 - [antlr4](https://github.com/antlr/antlr4) — Other Software — Public GitHub software project in Other Software.
 - [apk2gold](https://github.com/lxdvs/apk2gold) — Mobile Applications — CLI tool for decompiling Android apps to Java. It does resources! It does Java! Its real easy!
 - [apollo](https://github.com/vuejs/apollo) — Other Software — Public GitHub software project in Other Software.
@@ -63,6 +68,7 @@ Generated from `data/catalog/projects.json`.
 - [awesome-python](https://github.com/vinta/awesome-python) — Other Software — The definitive list that answers "I want to do X in Python, which tool should I use?"
 - [awesome-sre-tools](https://github.com/SquadcastHub/awesome-sre-tools) — Other Software — Public GitHub software project in Other Software.
 - [awesome-swift](https://github.com/matteocrippa/awesome-swift) — Mobile Applications — Public GitHub software project in Mobile Applications.
+- [awesome-zsh-plugins](https://github.com/unixorn/awesome-zsh-plugins) — Other Software — Public GitHub software project in Other Software.
 - [awesomecicd](https://github.com/awsomecicd/awesomecicd) — Other Software — Public GitHub software project in Other Software.
 - [aws-sdk-java-v2](https://github.com/aws/aws-sdk-java-v2) — Libraries and Frameworks — The official AWS SDK for Java - Version 2
 - [barf-project](https://github.com/programa-stic/barf-project) — Libraries and Frameworks — BARF : A multiplatform open source Binary Analysis and Reverse engineering Framework
@@ -96,9 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [casbin-python-fastapi-casbin-auth](https://github.com/apache/casbin-python-fastapi-casbin-auth) — Web Applications — Public GitHub software project in Web Applications.
 - [cassandra](https://github.com/apache/cassandra) — Data and Databases — Public GitHub software project in Data and Databases.
 - [centraldogma](https://github.com/line/centraldogma) — Developer Tools — Public GitHub software project in Developer Tools.
-- [chatbot-ui](https://github.com/mckaywrigley/chatbot-ui) — Design — Public GitHub software project in Design.
-- [checkout](https://github.com/actions/checkout) — Other Software — Public GitHub software project in Other Software.
-- [checkstyle](https://github.com/checkstyle/checkstyle) — Other Software — Checkstyle is a development tool to help programmers write Java code that adheres to a coding standard. By default it supports the Google Java Style Guide and Sun Code Conventions, but is highly configurable. It can be invoked with an ANT t
-- [choco-solver](https://github.com/chocoteam/choco-solver) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
-- [chocotea](https://github.com/cleopatra27/chocotea) — Libraries and Frameworks — A library that generates postman collection and integration tests from java code
-- [chromem-go](https://github.com/philippgille/chromem-go) — Artificial Intelligence — Embeddable vector database for Go with Chroma-like interface and zero third-party dependencies. In-memory with optional persistence.

@@ -2,6 +2,12 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [fd](https://github.com/sharkdp/fd) — Developer Tools — Public GitHub software project in Developer Tools.
+- [featherduster](https://github.com/nccgroup/featherduster) — Security and Privacy — An automated, modular cryptanalysis tool; i.e., a Weapon of Math Destruction
+- [federation-jvm](https://github.com/apollographql/federation-jvm) — Other Software — Public GitHub software project in Other Software.
+- [fibratus](https://github.com/rabbitstack/fibratus) — Security and Privacy — Security sensor for realtime threat detection and protection
+- [first-interaction](https://github.com/actions/first-interaction) — Other Software — Public GitHub software project in Other Software.
+- [flac](https://github.com/mewkiz/flac) — Libraries and Frameworks — Package flac provides access to FLAC (Free Lossless Audio Codec) streams.
 - [flare-vm](https://github.com/mandiant/flare-vm) — Other Software — A collection of software installations scripts for Windows systems that allows you to easily setup and maintain a reverse engineering environment on a VM.
 - [flask-jwt-extended](https://github.com/vimalloc/flask-jwt-extended) — Other Software — Public GitHub software project in Other Software.
 - [flask-login](https://github.com/maxcountryman/flask-login) — Other Software — Public GitHub software project in Other Software.
@@ -15,6 +21,8 @@ Generated from `data/catalog/projects.json`.
 - [funky](https://github.com/bbugyi200/funky) — Developer Tools — Public GitHub software project in Developer Tools.
 - [fz.sh](https://github.com/johannjahng/fz.sh) — Developer Tools — Public GitHub software project in Developer Tools.
 - [fzf](https://github.com/junegunn/fzf) — Developer Tools — Public GitHub software project in Developer Tools.
+- [fzf-marks](https://github.com/urbainvaes/fzf-marks) — Other Software — Public GitHub software project in Other Software.
+- [fzf-widgets](https://github.com/ytet5uy4/fzf-widgets) — Other Software — Public GitHub software project in Other Software.
 - [gaad](https://github.com/Comcast/gaad) — Multimedia — GAAD (Go Advanced Audio Decoder)
 - [game](https://github.com/xelenonz/game) — Games — ROP Wargame repository
 - [gameboy-doctor](https://github.com/robert/gameboy-doctor) — Other Software — Public GitHub software project in Other Software.
@@ -94,11 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [has](https://github.com/kdabir/has) — Developer Tools — Public GitHub software project in Developer Tools.
 - [hash-smith](https://github.com/bluuewhale/hash-smith) — Other Software — Public GitHub software project in Other Software.
 - [hash\_extender](https://github.com/iagox86/hash_extender) — Other Software — Public GitHub software project in Other Software.
-- [haze](https://github.com/chrisbanes/haze) — Other Software — Public GitHub software project in Other Software.
-- [Herd](https://github.com/russss/Herd) — Operating Systems — Public GitHub software project in Operating Systems.
-- [hhighlighter](https://github.com/paoloantinori/hhighlighter) — Other Software — Public GitHub software project in Other Software.
-- [HikariCP](https://github.com/brettwooldridge/HikariCP) — Other Software — Public GitHub software project in Other Software.
-- [hollywood](https://github.com/anthdm/hollywood) — Other Software — Blazingly fast and light-weight Actor engine written in Golang
-- [Homebrew-Gameboy-Cartridge](https://github.com/dwaq/Homebrew-Gameboy-Cartridge) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
-- [horizon-theme-vscode](https://github.com/jolaleye/horizon-theme-vscode) — Developer Tools — Public GitHub software project in Developer Tools.
-- [hotplex](https://github.com/hrygo/hotplex) — Artificial Intelligence — HotPlex — Unified access layer for AI Coding Agent.

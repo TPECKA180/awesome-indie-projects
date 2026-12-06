@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T18:31:31Z",
+  "generated_at": "2026-12-06T18:33:36Z",
   "projects": [
     {
       "repository_id": 976661020,
@@ -27783,6 +27783,312 @@
         "ai-tools"
       ],
       "url": "https://github.com/lynote-ai/humanize-text",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:33:16Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "awesome-zsh-plugins",
+      "owner_id": 23920,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:33:16Z",
+        "source_commit_sha": "346440824361abd13c2cab60f4d08c0ea5f63c88",
+        "source_file": "README.md",
+        "source_license": "BSD-3-Clause",
+        "source_repository": "unixorn/awesome-zsh-plugins",
+        "source_url": "https://github.com/unixorn/awesome-zsh-plugins"
+      },
+      "repository_id": 24878875,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "awesome",
+        "awesome-list",
+        "collection",
+        "hacktoberfest",
+        "list"
+      ],
+      "url": "https://github.com/unixorn/awesome-zsh-plugins",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:33:16Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Libraries and Frameworks",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "name": "alf",
+      "owner_id": 928502,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:33:16Z",
+        "source_commit_sha": "346440824361abd13c2cab60f4d08c0ea5f63c88",
+        "source_file": "README.md",
+        "source_license": "BSD-3-Clause",
+        "source_repository": "unixorn/awesome-zsh-plugins",
+        "source_url": "https://github.com/unixorn/awesome-zsh-plugins"
+      },
+      "repository_id": 17676010,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "library"
+      ],
+      "url": "https://github.com/psyrendust/alf",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:33:16Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Developer Tools",
+      "description": "Public GitHub software project in Developer Tools.",
+      "name": "prezto",
+      "owner_id": 93816,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:33:16Z",
+        "source_commit_sha": "346440824361abd13c2cab60f4d08c0ea5f63c88",
+        "source_file": "README.md",
+        "source_license": "BSD-3-Clause",
+        "source_repository": "unixorn/awesome-zsh-plugins",
+        "source_url": "https://github.com/unixorn/awesome-zsh-plugins"
+      },
+      "repository_id": 1173522,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "cli",
+        "framework",
+        "plugin-framewoek",
+        "plugin-manager",
+        "prezto"
+      ],
+      "url": "https://github.com/sorin-ionescu/prezto",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:33:16Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Developer Tools",
+      "description": "Public GitHub software project in Developer Tools.",
+      "name": "antigen",
+      "owner_id": 567410,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:33:16Z",
+        "source_commit_sha": "346440824361abd13c2cab60f4d08c0ea5f63c88",
+        "source_file": "README.md",
+        "source_license": "BSD-3-Clause",
+        "source_repository": "unixorn/awesome-zsh-plugins",
+        "source_url": "https://github.com/unixorn/awesome-zsh-plugins"
+      },
+      "repository_id": 4445324,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "package-manager",
+        "plugin-manager",
+        "shell",
+        "zsh"
+      ],
+      "url": "https://github.com/zsh-users/antigen",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:33:16Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "ansible-role-zsh",
+      "owner_id": 23612981,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:33:16Z",
+        "source_commit_sha": "346440824361abd13c2cab60f4d08c0ea5f63c88",
+        "source_file": "README.md",
+        "source_license": "BSD-3-Clause",
+        "source_repository": "unixorn/awesome-zsh-plugins",
+        "source_url": "https://github.com/unixorn/awesome-zsh-plugins"
+      },
+      "repository_id": 82927988,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "ansible-galaxy",
+        "ansible-role",
+        "antigen",
+        "fzf",
+        "oh-my-zsh"
+      ],
+      "url": "https://github.com/viasite-ansible/ansible-role-zsh",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:33:16Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "fzf-widgets",
+      "owner_id": 5917863,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:33:16Z",
+        "source_commit_sha": "346440824361abd13c2cab60f4d08c0ea5f63c88",
+        "source_file": "README.md",
+        "source_license": "BSD-3-Clause",
+        "source_repository": "unixorn/awesome-zsh-plugins",
+        "source_url": "https://github.com/unixorn/awesome-zsh-plugins"
+      },
+      "repository_id": 77920473,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "fzf",
+        "zle-widgets",
+        "zsh",
+        "zsh-plugin"
+      ],
+      "url": "https://github.com/ytet5uy4/fzf-widgets",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:33:16Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "fzf-marks",
+      "owner_id": 8616129,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:33:16Z",
+        "source_commit_sha": "346440824361abd13c2cab60f4d08c0ea5f63c88",
+        "source_file": "README.md",
+        "source_license": "BSD-3-Clause",
+        "source_repository": "unixorn/awesome-zsh-plugins",
+        "source_url": "https://github.com/unixorn/awesome-zsh-plugins"
+      },
+      "repository_id": 36877843,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "bookmarks",
+        "fzf",
+        "shell-script",
+        "zsh-plugin"
+      ],
+      "url": "https://github.com/urbainvaes/fzf-marks",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:33:16Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "ant-zsh",
+      "owner_id": 203012,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:33:16Z",
+        "source_commit_sha": "346440824361abd13c2cab60f4d08c0ea5f63c88",
+        "source_file": "README.md",
+        "source_license": "BSD-3-Clause",
+        "source_repository": "unixorn/awesome-zsh-plugins",
+        "source_url": "https://github.com/unixorn/awesome-zsh-plugins"
+      },
+      "repository_id": 5166266,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "open-source"
+      ],
+      "url": "https://github.com/anthraxx/ant-zsh",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:33:16Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Developer Tools",
+      "description": "Public GitHub software project in Developer Tools.",
+      "name": "antibody",
+      "owner_id": 16625397,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:33:16Z",
+        "source_commit_sha": "346440824361abd13c2cab60f4d08c0ea5f63c88",
+        "source_file": "README.md",
+        "source_license": "BSD-3-Clause",
+        "source_repository": "unixorn/awesome-zsh-plugins",
+        "source_url": "https://github.com/unixorn/awesome-zsh-plugins"
+      },
+      "repository_id": 36897199,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "antibody",
+        "dotfiles",
+        "golang",
+        "zsh"
+      ],
+      "url": "https://github.com/getantibody/antibody",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:33:16Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "use-omz",
+      "owner_id": 101279220,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:33:16Z",
+        "source_commit_sha": "346440824361abd13c2cab60f4d08c0ea5f63c88",
+        "source_file": "README.md",
+        "source_license": "BSD-3-Clause",
+        "source_repository": "unixorn/awesome-zsh-plugins",
+        "source_url": "https://github.com/unixorn/awesome-zsh-plugins"
+      },
+      "repository_id": 819437597,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "antidote",
+        "zsh",
+        "zsh-plugin"
+      ],
+      "url": "https://github.com/getantidote/use-omz",
       "verification_status": "Discovered"
     }
   ]

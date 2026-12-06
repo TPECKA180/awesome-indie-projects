@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T18:31:31Z",
+  "generated_at": "2026-12-06T18:33:36Z",
   "category": "Other Software",
   "offset": 0,
-  "count": 239,
+  "count": 245,
   "projects": [
     {
       "repository_id": 132848090,
@@ -163,6 +163,92 @@
         "source_license": "CC0-1.0",
         "discovered_at": "2026-12-05T15:37:49Z",
         "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 82927988,
+      "name": "ansible-role-zsh",
+      "url": "https://github.com/viasite-ansible/ansible-role-zsh",
+      "description": "Public GitHub software project in Other Software.",
+      "github_description": "",
+      "category": "Other Software",
+      "topics": [
+        "ansible-galaxy",
+        "ansible-role",
+        "antigen",
+        "fzf",
+        "oh-my-zsh"
+      ],
+      "github_topics": [
+        "ansible-galaxy",
+        "ansible-role",
+        "antigen",
+        "fzf",
+        "oh-my-zsh"
+      ],
+      "aip_tags": [
+        "ansible-galaxy",
+        "ansible-role",
+        "antigen",
+        "fzf",
+        "oh-my-zsh"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T18:33:16Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:33:16Z",
+        "source_commit_sha": "346440824361abd13c2cab60f4d08c0ea5f63c88",
+        "source_file": "README.md",
+        "source_license": "BSD-3-Clause",
+        "source_repository": "unixorn/awesome-zsh-plugins",
+        "source_url": "https://github.com/unixorn/awesome-zsh-plugins"
+      }
+    },
+    {
+      "repository_id": 5166266,
+      "name": "ant-zsh",
+      "url": "https://github.com/anthraxx/ant-zsh",
+      "description": "Public GitHub software project in Other Software.",
+      "github_description": "",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "github_topics": [
+        "open-source"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T18:33:16Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:33:16Z",
+        "source_commit_sha": "346440824361abd13c2cab60f4d08c0ea5f63c88",
+        "source_file": "README.md",
+        "source_license": "BSD-3-Clause",
+        "source_repository": "unixorn/awesome-zsh-plugins",
+        "source_url": "https://github.com/unixorn/awesome-zsh-plugins"
       }
     },
     {
@@ -1009,6 +1095,55 @@
         "source_license": "CC0-1.0",
         "source_repository": "dastergon/awesome-sre",
         "source_url": "https://github.com/dastergon/awesome-sre"
+      }
+    },
+    {
+      "repository_id": 24878875,
+      "name": "awesome-zsh-plugins",
+      "url": "https://github.com/unixorn/awesome-zsh-plugins",
+      "description": "Public GitHub software project in Other Software.",
+      "github_description": "",
+      "category": "Other Software",
+      "topics": [
+        "awesome",
+        "awesome-list",
+        "collection",
+        "hacktoberfest",
+        "list"
+      ],
+      "github_topics": [
+        "awesome",
+        "awesome-list",
+        "collection",
+        "hacktoberfest",
+        "list"
+      ],
+      "aip_tags": [
+        "awesome",
+        "awesome-list",
+        "collection",
+        "hacktoberfest",
+        "list"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T18:33:16Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:33:16Z",
+        "source_commit_sha": "346440824361abd13c2cab60f4d08c0ea5f63c88",
+        "source_file": "README.md",
+        "source_license": "BSD-3-Clause",
+        "source_repository": "unixorn/awesome-zsh-plugins",
+        "source_url": "https://github.com/unixorn/awesome-zsh-plugins"
       }
     },
     {
@@ -3081,6 +3216,98 @@
         "source_license": "CC0-1.0",
         "source_repository": "mjhea0/awesome-fastapi",
         "source_url": "https://github.com/mjhea0/awesome-fastapi"
+      }
+    },
+    {
+      "repository_id": 36877843,
+      "name": "fzf-marks",
+      "url": "https://github.com/urbainvaes/fzf-marks",
+      "description": "Public GitHub software project in Other Software.",
+      "github_description": "",
+      "category": "Other Software",
+      "topics": [
+        "bookmarks",
+        "fzf",
+        "shell-script",
+        "zsh-plugin"
+      ],
+      "github_topics": [
+        "bookmarks",
+        "fzf",
+        "shell-script",
+        "zsh-plugin"
+      ],
+      "aip_tags": [
+        "bookmarks",
+        "fzf",
+        "shell-script",
+        "zsh-plugin"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T18:33:16Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:33:16Z",
+        "source_commit_sha": "346440824361abd13c2cab60f4d08c0ea5f63c88",
+        "source_file": "README.md",
+        "source_license": "BSD-3-Clause",
+        "source_repository": "unixorn/awesome-zsh-plugins",
+        "source_url": "https://github.com/unixorn/awesome-zsh-plugins"
+      }
+    },
+    {
+      "repository_id": 77920473,
+      "name": "fzf-widgets",
+      "url": "https://github.com/ytet5uy4/fzf-widgets",
+      "description": "Public GitHub software project in Other Software.",
+      "github_description": "",
+      "category": "Other Software",
+      "topics": [
+        "fzf",
+        "zle-widgets",
+        "zsh",
+        "zsh-plugin"
+      ],
+      "github_topics": [
+        "fzf",
+        "zle-widgets",
+        "zsh",
+        "zsh-plugin"
+      ],
+      "aip_tags": [
+        "fzf",
+        "zle-widgets",
+        "zsh",
+        "zsh-plugin"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T18:33:16Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:33:16Z",
+        "source_commit_sha": "346440824361abd13c2cab60f4d08c0ea5f63c88",
+        "source_file": "README.md",
+        "source_license": "BSD-3-Clause",
+        "source_repository": "unixorn/awesome-zsh-plugins",
+        "source_url": "https://github.com/unixorn/awesome-zsh-plugins"
       }
     },
     {
@@ -10019,6 +10246,49 @@
         "source_license": "CC0-1.0",
         "source_repository": "chentsulin/awesome-graphql",
         "source_url": "https://github.com/chentsulin/awesome-graphql"
+      }
+    },
+    {
+      "repository_id": 819437597,
+      "name": "use-omz",
+      "url": "https://github.com/getantidote/use-omz",
+      "description": "Public GitHub software project in Other Software.",
+      "github_description": "",
+      "category": "Other Software",
+      "topics": [
+        "antidote",
+        "zsh",
+        "zsh-plugin"
+      ],
+      "github_topics": [
+        "antidote",
+        "zsh",
+        "zsh-plugin"
+      ],
+      "aip_tags": [
+        "antidote",
+        "zsh",
+        "zsh-plugin"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T18:33:16Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:33:16Z",
+        "source_commit_sha": "346440824361abd13c2cab60f4d08c0ea5f63c88",
+        "source_file": "README.md",
+        "source_license": "BSD-3-Clause",
+        "source_repository": "unixorn/awesome-zsh-plugins",
+        "source_url": "https://github.com/unixorn/awesome-zsh-plugins"
       }
     },
     {
