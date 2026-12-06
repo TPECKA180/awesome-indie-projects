@@ -36,6 +36,7 @@ Generated from `data/catalog/projects.json`.
 - [lombok](https://github.com/projectlombok/lombok) — Other Software — Public GitHub software project in Other Software.
 - [Loop](https://github.com/Miserlou/Loop) — Other Software — Public GitHub software project in Other Software.
 - [lowcharts](https://github.com/juan-leon/lowcharts) — Developer Tools — Public GitHub software project in Developer Tools.
+- [LSTM-Human-Activity-Recognition](https://github.com/guillaume-chevalier/LSTM-Human-Activity-Recognition) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
 - [luigi](https://github.com/spotify/luigi) — Productivity — Public GitHub software project in Productivity.
 - [macaca](https://github.com/alibaba/macaca) — Mobile Applications — Public GitHub software project in Mobile Applications.
 - [mackup](https://github.com/lra/mackup) — Other Software — Public GitHub software project in Other Software.
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [PAF](https://github.com/ClusterLabs/PAF) — Data and Databases — Public GitHub software project in Data and Databases.
 - [palantir-java-format](https://github.com/palantir/palantir-java-format) — Other Software — A modern, lambda-friendly, 120 character Java formatter.
 - [papercolor-theme](https://github.com/NLKNguyen/papercolor-theme) — Design — Public GitHub software project in Design.
-- [patator](https://github.com/lanjelot/patator) — Design — Patator is a multi-purpose brute-forcer, with a modular design and a flexible usage.

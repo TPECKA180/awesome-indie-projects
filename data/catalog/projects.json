@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T17:13:03Z",
+  "generated_at": "2026-12-06T17:15:06Z",
   "projects": [
     {
       "repository_id": 976661020,
@@ -22558,6 +22558,277 @@
         "mpandroidchart"
       ],
       "url": "https://github.com/PhilJay/MPAndroidChart",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T17:14:48Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Artificial Intelligence",
+      "description": "Public GitHub software project in Artificial Intelligence.",
+      "name": "tensorflow_tutorials",
+      "owner_id": 429252,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T17:14:48Z",
+        "source_commit_sha": "2c1780ae4ce541d5abb9b8a3bd5976a9ab3bfb29",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "jtoy/awesome-tensorflow",
+        "source_url": "https://github.com/jtoy/awesome-tensorflow"
+      },
+      "repository_id": 50972789,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "open-source"
+      ],
+      "url": "https://github.com/pkmital/tensorflow_tutorials",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T17:14:48Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Artificial Intelligence",
+      "description": "Public GitHub software project in Artificial Intelligence.",
+      "name": "TensorFlow-Tutorials",
+      "owner_id": 1192661,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T17:14:48Z",
+        "source_commit_sha": "2c1780ae4ce541d5abb9b8a3bd5976a9ab3bfb29",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "jtoy/awesome-tensorflow",
+        "source_url": "https://github.com/jtoy/awesome-tensorflow"
+      },
+      "repository_id": 45946078,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "open-source"
+      ],
+      "url": "https://github.com/nlintz/TensorFlow-Tutorials",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T17:14:48Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Artificial Intelligence",
+      "description": "Public GitHub software project in Artificial Intelligence.",
+      "name": "TensorFlow-Tutorials",
+      "owner_id": 13588114,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T17:14:48Z",
+        "source_commit_sha": "2c1780ae4ce541d5abb9b8a3bd5976a9ab3bfb29",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "jtoy/awesome-tensorflow",
+        "source_url": "https://github.com/jtoy/awesome-tensorflow"
+      },
+      "repository_id": 61993351,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "deep-learning",
+        "machine-learning",
+        "neural-network",
+        "python-notebook",
+        "reinforcement-learning"
+      ],
+      "url": "https://github.com/Hvass-Labs/TensorFlow-Tutorials",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T17:14:48Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Artificial Intelligence",
+      "description": "Public GitHub software project in Artificial Intelligence.",
+      "name": "TensorFlow-Examples",
+      "owner_id": 10386605,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T17:14:48Z",
+        "source_commit_sha": "2c1780ae4ce541d5abb9b8a3bd5976a9ab3bfb29",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "jtoy/awesome-tensorflow",
+        "source_url": "https://github.com/jtoy/awesome-tensorflow"
+      },
+      "repository_id": 45986162,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "deep-learning",
+        "examples",
+        "machine-learning",
+        "python",
+        "tensorflow"
+      ],
+      "url": "https://github.com/aymericdamien/TensorFlow-Examples",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T17:14:48Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Artificial Intelligence",
+      "description": "Public GitHub software project in Artificial Intelligence.",
+      "name": "Tensorflow-101",
+      "owner_id": 14815269,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T17:14:48Z",
+        "source_commit_sha": "2c1780ae4ce541d5abb9b8a3bd5976a9ab3bfb29",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "jtoy/awesome-tensorflow",
+        "source_url": "https://github.com/jtoy/awesome-tensorflow"
+      },
+      "repository_id": 58386168,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "convolutional-neural-networks",
+        "recurrent-neural-networks",
+        "tensorflow-tutorials"
+      ],
+      "url": "https://github.com/sjchoi86/Tensorflow-101",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T17:14:48Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Artificial Intelligence",
+      "description": "Public GitHub software project in Artificial Intelligence.",
+      "name": "TensorFlow_Exercises",
+      "owner_id": 12528769,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T17:14:48Z",
+        "source_commit_sha": "2c1780ae4ce541d5abb9b8a3bd5976a9ab3bfb29",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "jtoy/awesome-tensorflow",
+        "source_url": "https://github.com/jtoy/awesome-tensorflow"
+      },
+      "repository_id": 59926168,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "open-source"
+      ],
+      "url": "https://github.com/terryum/TensorFlow_Exercises",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T17:14:48Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Artificial Intelligence",
+      "description": "Public GitHub software project in Artificial Intelligence.",
+      "name": "tensorflow-on-raspberry-pi",
+      "owner_id": 11607205,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T17:14:48Z",
+        "source_commit_sha": "2c1780ae4ce541d5abb9b8a3bd5976a9ab3bfb29",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "jtoy/awesome-tensorflow",
+        "source_url": "https://github.com/jtoy/awesome-tensorflow"
+      },
+      "repository_id": 53717060,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "machine-learning",
+        "raspberry-pi",
+        "tensorflow"
+      ],
+      "url": "https://github.com/samjabrahams/tensorflow-on-raspberry-pi",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T17:14:48Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Artificial Intelligence",
+      "description": "Public GitHub software project in Artificial Intelligence.",
+      "name": "LSTM-Human-Activity-Recognition",
+      "owner_id": 11862328,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T17:14:48Z",
+        "source_commit_sha": "2c1780ae4ce541d5abb9b8a3bd5976a9ab3bfb29",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "jtoy/awesome-tensorflow",
+        "source_url": "https://github.com/jtoy/awesome-tensorflow"
+      },
+      "repository_id": 59073471,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "activity-recognition",
+        "deep-learning",
+        "human-activity-recognition",
+        "lstm",
+        "machine-learning"
+      ],
+      "url": "https://github.com/guillaume-chevalier/LSTM-Human-Activity-Recognition",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T17:14:48Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Artificial Intelligence",
+      "description": "Public GitHub software project in Artificial Intelligence.",
+      "name": "seq2seq-signal-prediction",
+      "owner_id": 11862328,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T17:14:48Z",
+        "source_commit_sha": "2c1780ae4ce541d5abb9b8a3bd5976a9ab3bfb29",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "jtoy/awesome-tensorflow",
+        "source_url": "https://github.com/jtoy/awesome-tensorflow"
+      },
+      "repository_id": 86853350,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "python",
+        "seq2seq",
+        "tensorflow",
+        "tensorflow-tutorials"
+      ],
+      "url": "https://github.com/guillaume-chevalier/seq2seq-signal-prediction",
       "verification_status": "Discovered"
     }
   ]

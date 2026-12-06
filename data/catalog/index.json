@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T17:13:03Z",
-  "count": 514,
+  "generated_at": "2026-12-06T17:15:06Z",
+  "count": 523,
   "shard_size": 500,
   "categories": [
     {
       "category": "Artificial Intelligence",
       "slug": "artificial-intelligence",
-      "count": 45,
+      "count": 54,
       "shards": [
         {
           "path": "data/catalog/shards/artificial-intelligence-0001.json",
-          "count": 45
+          "count": 54
         }
       ]
     },

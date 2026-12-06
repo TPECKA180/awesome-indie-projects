@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T17:13:03Z",
+  "generated_at": "2026-12-06T17:15:06Z",
   "category": "Artificial Intelligence",
   "offset": 0,
-  "count": 45,
+  "count": 54,
   "projects": [
     {
       "repository_id": 976661020,
@@ -1823,6 +1823,55 @@
       }
     },
     {
+      "repository_id": 59073471,
+      "name": "LSTM-Human-Activity-Recognition",
+      "url": "https://github.com/guillaume-chevalier/LSTM-Human-Activity-Recognition",
+      "description": "Public GitHub software project in Artificial Intelligence.",
+      "github_description": "",
+      "category": "Artificial Intelligence",
+      "topics": [
+        "activity-recognition",
+        "deep-learning",
+        "human-activity-recognition",
+        "lstm",
+        "machine-learning"
+      ],
+      "github_topics": [
+        "activity-recognition",
+        "deep-learning",
+        "human-activity-recognition",
+        "lstm",
+        "machine-learning"
+      ],
+      "aip_tags": [
+        "activity-recognition",
+        "deep-learning",
+        "human-activity-recognition",
+        "lstm",
+        "machine-learning"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T17:14:48Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T17:14:48Z",
+        "source_commit_sha": "2c1780ae4ce541d5abb9b8a3bd5976a9ab3bfb29",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "jtoy/awesome-tensorflow",
+        "source_url": "https://github.com/jtoy/awesome-tensorflow"
+      }
+    },
+    {
       "repository_id": 895029087,
       "name": "mcp-go",
       "url": "https://github.com/mark3labs/mcp-go",
@@ -2083,6 +2132,52 @@
       }
     },
     {
+      "repository_id": 86853350,
+      "name": "seq2seq-signal-prediction",
+      "url": "https://github.com/guillaume-chevalier/seq2seq-signal-prediction",
+      "description": "Public GitHub software project in Artificial Intelligence.",
+      "github_description": "",
+      "category": "Artificial Intelligence",
+      "topics": [
+        "python",
+        "seq2seq",
+        "tensorflow",
+        "tensorflow-tutorials"
+      ],
+      "github_topics": [
+        "python",
+        "seq2seq",
+        "tensorflow",
+        "tensorflow-tutorials"
+      ],
+      "aip_tags": [
+        "python",
+        "seq2seq",
+        "tensorflow",
+        "tensorflow-tutorials"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T17:14:48Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T17:14:48Z",
+        "source_commit_sha": "2c1780ae4ce541d5abb9b8a3bd5976a9ab3bfb29",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "jtoy/awesome-tensorflow",
+        "source_url": "https://github.com/jtoy/awesome-tensorflow"
+      }
+    },
+    {
       "repository_id": 671751674,
       "name": "simple-openai",
       "url": "https://github.com/sashirestela/simple-openai",
@@ -2233,6 +2328,301 @@
         "source_license": "CC-BY-SA-4.0",
         "source_repository": "akullpp/awesome-java",
         "source_url": "https://github.com/akullpp/awesome-java"
+      }
+    },
+    {
+      "repository_id": 58386168,
+      "name": "Tensorflow-101",
+      "url": "https://github.com/sjchoi86/Tensorflow-101",
+      "description": "Public GitHub software project in Artificial Intelligence.",
+      "github_description": "",
+      "category": "Artificial Intelligence",
+      "topics": [
+        "convolutional-neural-networks",
+        "recurrent-neural-networks",
+        "tensorflow-tutorials"
+      ],
+      "github_topics": [
+        "convolutional-neural-networks",
+        "recurrent-neural-networks",
+        "tensorflow-tutorials"
+      ],
+      "aip_tags": [
+        "convolutional-neural-networks",
+        "recurrent-neural-networks",
+        "tensorflow-tutorials"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T17:14:48Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T17:14:48Z",
+        "source_commit_sha": "2c1780ae4ce541d5abb9b8a3bd5976a9ab3bfb29",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "jtoy/awesome-tensorflow",
+        "source_url": "https://github.com/jtoy/awesome-tensorflow"
+      }
+    },
+    {
+      "repository_id": 45986162,
+      "name": "TensorFlow-Examples",
+      "url": "https://github.com/aymericdamien/TensorFlow-Examples",
+      "description": "Public GitHub software project in Artificial Intelligence.",
+      "github_description": "",
+      "category": "Artificial Intelligence",
+      "topics": [
+        "deep-learning",
+        "examples",
+        "machine-learning",
+        "python",
+        "tensorflow"
+      ],
+      "github_topics": [
+        "deep-learning",
+        "examples",
+        "machine-learning",
+        "python",
+        "tensorflow"
+      ],
+      "aip_tags": [
+        "deep-learning",
+        "examples",
+        "machine-learning",
+        "python",
+        "tensorflow"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T17:14:48Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T17:14:48Z",
+        "source_commit_sha": "2c1780ae4ce541d5abb9b8a3bd5976a9ab3bfb29",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "jtoy/awesome-tensorflow",
+        "source_url": "https://github.com/jtoy/awesome-tensorflow"
+      }
+    },
+    {
+      "repository_id": 53717060,
+      "name": "tensorflow-on-raspberry-pi",
+      "url": "https://github.com/samjabrahams/tensorflow-on-raspberry-pi",
+      "description": "Public GitHub software project in Artificial Intelligence.",
+      "github_description": "",
+      "category": "Artificial Intelligence",
+      "topics": [
+        "machine-learning",
+        "raspberry-pi",
+        "tensorflow"
+      ],
+      "github_topics": [
+        "machine-learning",
+        "raspberry-pi",
+        "tensorflow"
+      ],
+      "aip_tags": [
+        "machine-learning",
+        "raspberry-pi",
+        "tensorflow"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T17:14:48Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T17:14:48Z",
+        "source_commit_sha": "2c1780ae4ce541d5abb9b8a3bd5976a9ab3bfb29",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "jtoy/awesome-tensorflow",
+        "source_url": "https://github.com/jtoy/awesome-tensorflow"
+      }
+    },
+    {
+      "repository_id": 45946078,
+      "name": "TensorFlow-Tutorials",
+      "url": "https://github.com/nlintz/TensorFlow-Tutorials",
+      "description": "Public GitHub software project in Artificial Intelligence.",
+      "github_description": "",
+      "category": "Artificial Intelligence",
+      "topics": [
+        "open-source"
+      ],
+      "github_topics": [
+        "open-source"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T17:14:48Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T17:14:48Z",
+        "source_commit_sha": "2c1780ae4ce541d5abb9b8a3bd5976a9ab3bfb29",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "jtoy/awesome-tensorflow",
+        "source_url": "https://github.com/jtoy/awesome-tensorflow"
+      }
+    },
+    {
+      "repository_id": 61993351,
+      "name": "TensorFlow-Tutorials",
+      "url": "https://github.com/Hvass-Labs/TensorFlow-Tutorials",
+      "description": "Public GitHub software project in Artificial Intelligence.",
+      "github_description": "",
+      "category": "Artificial Intelligence",
+      "topics": [
+        "deep-learning",
+        "machine-learning",
+        "neural-network",
+        "python-notebook",
+        "reinforcement-learning"
+      ],
+      "github_topics": [
+        "deep-learning",
+        "machine-learning",
+        "neural-network",
+        "python-notebook",
+        "reinforcement-learning"
+      ],
+      "aip_tags": [
+        "deep-learning",
+        "machine-learning",
+        "neural-network",
+        "python-notebook",
+        "reinforcement-learning"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T17:14:48Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T17:14:48Z",
+        "source_commit_sha": "2c1780ae4ce541d5abb9b8a3bd5976a9ab3bfb29",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "jtoy/awesome-tensorflow",
+        "source_url": "https://github.com/jtoy/awesome-tensorflow"
+      }
+    },
+    {
+      "repository_id": 59926168,
+      "name": "TensorFlow_Exercises",
+      "url": "https://github.com/terryum/TensorFlow_Exercises",
+      "description": "Public GitHub software project in Artificial Intelligence.",
+      "github_description": "",
+      "category": "Artificial Intelligence",
+      "topics": [
+        "open-source"
+      ],
+      "github_topics": [
+        "open-source"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T17:14:48Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T17:14:48Z",
+        "source_commit_sha": "2c1780ae4ce541d5abb9b8a3bd5976a9ab3bfb29",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "jtoy/awesome-tensorflow",
+        "source_url": "https://github.com/jtoy/awesome-tensorflow"
+      }
+    },
+    {
+      "repository_id": 50972789,
+      "name": "tensorflow_tutorials",
+      "url": "https://github.com/pkmital/tensorflow_tutorials",
+      "description": "Public GitHub software project in Artificial Intelligence.",
+      "github_description": "",
+      "category": "Artificial Intelligence",
+      "topics": [
+        "open-source"
+      ],
+      "github_topics": [
+        "open-source"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T17:14:48Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T17:14:48Z",
+        "source_commit_sha": "2c1780ae4ce541d5abb9b8a3bd5976a9ab3bfb29",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "jtoy/awesome-tensorflow",
+        "source_url": "https://github.com/jtoy/awesome-tensorflow"
       }
     },
     {
