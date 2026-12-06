@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T17:19:14Z",
+  "generated_at": "2026-12-06T17:21:04Z",
   "projects": [
     {
       "repository_id": 976661020,
@@ -23256,6 +23256,290 @@
         "cluster"
       ],
       "url": "https://github.com/scalecube/scalecube-services",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T17:20:47Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "fastadmin",
+      "owner_id": 1876709,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T17:20:47Z",
+        "source_commit_sha": "2e59a429d2f5cb81d1c689961f725a78e0370667",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "mjhea0/awesome-fastapi",
+        "source_url": "https://github.com/mjhea0/awesome-fastapi"
+      },
+      "repository_id": 604944903,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "admin",
+        "admin-dashboard",
+        "admin-panel",
+        "crud",
+        "dashboard"
+      ],
+      "url": "https://github.com/vsdudakov/fastadmin",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T17:20:47Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Design",
+      "description": "Public GitHub software project in Design.",
+      "name": "fastapi-admin",
+      "owner_id": 83151292,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T17:20:47Z",
+        "source_commit_sha": "2e59a429d2f5cb81d1c689961f725a78e0370667",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "mjhea0/awesome-fastapi",
+        "source_url": "https://github.com/mjhea0/awesome-fastapi"
+      },
+      "repository_id": 253400556,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "admin",
+        "admin-dashboard",
+        "dashboard",
+        "fastapi",
+        "fastapi-admin"
+      ],
+      "url": "https://github.com/fastapi-admin/fastapi-admin",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T17:20:47Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Libraries and Frameworks",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "name": "fastapi-amis-admin",
+      "owner_id": 34331297,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T17:20:47Z",
+        "source_commit_sha": "2e59a429d2f5cb81d1c689961f725a78e0370667",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "mjhea0/awesome-fastapi",
+        "source_url": "https://github.com/mjhea0/awesome-fastapi"
+      },
+      "repository_id": 448282033,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "amis",
+        "django-admin",
+        "fastapi",
+        "fastapi-admin",
+        "fastapi-amis-admin"
+      ],
+      "url": "https://github.com/amisadmin/fastapi-amis-admin",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T17:20:47Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Data and Databases",
+      "description": "Public GitHub software project in Data and Databases.",
+      "name": "piccolo_admin",
+      "owner_id": 45742130,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T17:20:47Z",
+        "source_commit_sha": "2e59a429d2f5cb81d1c689961f725a78e0370667",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "mjhea0/awesome-fastapi",
+        "source_url": "https://github.com/mjhea0/awesome-fastapi"
+      },
+      "repository_id": 193770368,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "admin",
+        "asgi",
+        "asyncio",
+        "cms",
+        "content-management-system"
+      ],
+      "url": "https://github.com/piccolo-orm/piccolo_admin",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T17:20:47Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Web Applications",
+      "description": "Public GitHub software project in Web Applications.",
+      "name": "sqladmin",
+      "owner_id": 272454311,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T17:20:47Z",
+        "source_commit_sha": "2e59a429d2f5cb81d1c689961f725a78e0370667",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "mjhea0/awesome-fastapi",
+        "source_url": "https://github.com/mjhea0/awesome-fastapi"
+      },
+      "repository_id": 440814573,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "admin",
+        "admin-dashboard",
+        "asgi",
+        "asyncio",
+        "fastapi"
+      ],
+      "url": "https://github.com/smithyhq/sqladmin",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T17:20:47Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Libraries and Frameworks",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "name": "starlette-admin",
+      "owner_id": 31705179,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T17:20:47Z",
+        "source_commit_sha": "2e59a429d2f5cb81d1c689961f725a78e0370667",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "mjhea0/awesome-fastapi",
+        "source_url": "https://github.com/mjhea0/awesome-fastapi"
+      },
+      "repository_id": 530277810,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "admin",
+        "admin-dashboard",
+        "datatables",
+        "fastapi",
+        "mongoengine"
+      ],
+      "url": "https://github.com/jowilf/starlette-admin",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T17:20:47Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Web Applications",
+      "description": "Public GitHub software project in Web Applications.",
+      "name": "authx",
+      "owner_id": 52716203,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T17:20:47Z",
+        "source_commit_sha": "2e59a429d2f5cb81d1c689961f725a78e0370667",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "mjhea0/awesome-fastapi",
+        "source_url": "https://github.com/mjhea0/awesome-fastapi"
+      },
+      "repository_id": 399171157,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "authentification",
+        "authorization",
+        "backend",
+        "fastapi",
+        "jwt"
+      ],
+      "url": "https://github.com/yezz123/authx",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T17:20:47Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "fastapi-auth",
+      "owner_id": 35119617,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T17:20:47Z",
+        "source_commit_sha": "2e59a429d2f5cb81d1c689961f725a78e0370667",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "mjhea0/awesome-fastapi",
+        "source_url": "https://github.com/mjhea0/awesome-fastapi"
+      },
+      "repository_id": 228746139,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "open-source"
+      ],
+      "url": "https://github.com/dmontagu/fastapi-auth",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T17:20:47Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Security and Privacy",
+      "description": "Public GitHub software project in Security and Privacy.",
+      "name": "fastapi-azure-auth",
+      "owner_id": 222963385,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T17:20:47Z",
+        "source_commit_sha": "2e59a429d2f5cb81d1c689961f725a78e0370667",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "mjhea0/awesome-fastapi",
+        "source_url": "https://github.com/mjhea0/awesome-fastapi"
+      },
+      "repository_id": 394764603,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "anyio",
+        "asgi",
+        "asyncio",
+        "authentication",
+        "azure"
+      ],
+      "url": "https://github.com/vibber-ai/fastapi-azure-auth",
       "verification_status": "Discovered"
     }
   ]

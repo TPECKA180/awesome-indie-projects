@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T17:19:14Z",
+  "generated_at": "2026-12-06T17:21:04Z",
   "category": "Libraries and Frameworks",
   "offset": 0,
-  "count": 77,
+  "count": 79,
   "projects": [
     {
       "repository_id": 1180653673,
@@ -1140,6 +1140,55 @@
         "source_license": "MIT",
         "discovered_at": "2026-12-05T15:42:49Z",
         "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 448282033,
+      "name": "fastapi-amis-admin",
+      "url": "https://github.com/amisadmin/fastapi-amis-admin",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "github_description": "",
+      "category": "Libraries and Frameworks",
+      "topics": [
+        "amis",
+        "django-admin",
+        "fastapi",
+        "fastapi-admin",
+        "fastapi-amis-admin"
+      ],
+      "github_topics": [
+        "amis",
+        "django-admin",
+        "fastapi",
+        "fastapi-admin",
+        "fastapi-amis-admin"
+      ],
+      "aip_tags": [
+        "amis",
+        "django-admin",
+        "fastapi",
+        "fastapi-admin",
+        "fastapi-amis-admin"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T17:20:47Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T17:20:47Z",
+        "source_commit_sha": "2e59a429d2f5cb81d1c689961f725a78e0370667",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "mjhea0/awesome-fastapi",
+        "source_url": "https://github.com/mjhea0/awesome-fastapi"
       }
     },
     {
@@ -3334,6 +3383,55 @@
         "source_license": "CC-BY-SA-4.0",
         "discovered_at": "2026-12-05T15:28:48Z",
         "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 530277810,
+      "name": "starlette-admin",
+      "url": "https://github.com/jowilf/starlette-admin",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "github_description": "",
+      "category": "Libraries and Frameworks",
+      "topics": [
+        "admin",
+        "admin-dashboard",
+        "datatables",
+        "fastapi",
+        "mongoengine"
+      ],
+      "github_topics": [
+        "admin",
+        "admin-dashboard",
+        "datatables",
+        "fastapi",
+        "mongoengine"
+      ],
+      "aip_tags": [
+        "admin",
+        "admin-dashboard",
+        "datatables",
+        "fastapi",
+        "mongoengine"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T17:20:47Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T17:20:47Z",
+        "source_commit_sha": "2e59a429d2f5cb81d1c689961f725a78e0370667",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "mjhea0/awesome-fastapi",
+        "source_url": "https://github.com/mjhea0/awesome-fastapi"
       }
     },
     {

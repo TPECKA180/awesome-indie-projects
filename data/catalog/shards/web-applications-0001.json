@@ -1,10 +1,59 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T17:19:14Z",
+  "generated_at": "2026-12-06T17:21:04Z",
   "category": "Web Applications",
   "offset": 0,
-  "count": 14,
+  "count": 16,
   "projects": [
+    {
+      "repository_id": 399171157,
+      "name": "authx",
+      "url": "https://github.com/yezz123/authx",
+      "description": "Public GitHub software project in Web Applications.",
+      "github_description": "",
+      "category": "Web Applications",
+      "topics": [
+        "authentification",
+        "authorization",
+        "backend",
+        "fastapi",
+        "jwt"
+      ],
+      "github_topics": [
+        "authentification",
+        "authorization",
+        "backend",
+        "fastapi",
+        "jwt"
+      ],
+      "aip_tags": [
+        "authentification",
+        "authorization",
+        "backend",
+        "fastapi",
+        "jwt"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T17:20:47Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T17:20:47Z",
+        "source_commit_sha": "2e59a429d2f5cb81d1c689961f725a78e0370667",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "mjhea0/awesome-fastapi",
+        "source_url": "https://github.com/mjhea0/awesome-fastapi"
+      }
+    },
     {
       "repository_id": 31722200,
       "name": "bdr",
@@ -624,6 +673,55 @@
         "source_license": "CC0-1.0",
         "source_repository": "dastergon/awesome-sre",
         "source_url": "https://github.com/dastergon/awesome-sre"
+      }
+    },
+    {
+      "repository_id": 440814573,
+      "name": "sqladmin",
+      "url": "https://github.com/smithyhq/sqladmin",
+      "description": "Public GitHub software project in Web Applications.",
+      "github_description": "",
+      "category": "Web Applications",
+      "topics": [
+        "admin",
+        "admin-dashboard",
+        "asgi",
+        "asyncio",
+        "fastapi"
+      ],
+      "github_topics": [
+        "admin",
+        "admin-dashboard",
+        "asgi",
+        "asyncio",
+        "fastapi"
+      ],
+      "aip_tags": [
+        "admin",
+        "admin-dashboard",
+        "asgi",
+        "asyncio",
+        "fastapi"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T17:20:47Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T17:20:47Z",
+        "source_commit_sha": "2e59a429d2f5cb81d1c689961f725a78e0370667",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "mjhea0/awesome-fastapi",
+        "source_url": "https://github.com/mjhea0/awesome-fastapi"
       }
     }
   ]

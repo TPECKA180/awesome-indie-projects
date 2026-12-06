@@ -2,6 +2,12 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [jetcache](https://github.com/alibaba/jetcache) — Libraries and Frameworks — JetCache is a Java cache framework.
+- [jflex](https://github.com/jflex-de/jflex) — Other Software — Public GitHub software project in Other Software.
+- [JHarmonizer](https://github.com/lemon-ant/JHarmonizer) — Developer Tools — Make Java source layout deterministic: reorder class members safely, keep accessors together, format java-source, and enforce style in CI.
+- [jib](https://github.com/GoogleContainerTools/jib) — Other Software — 🏗 Build container images for your Java applications.
+- [jkube](https://github.com/eclipse-jkube/jkube) — Other Software — Build and Deploy java applications on Kubernetes
+- [jline3](https://github.com/jline/jline3) — Developer Tools — JLine is a Java library for handling console input.
 - [jmolecules](https://github.com/xmolecules/jmolecules) — Libraries and Frameworks — Libraries to help developers express architectural abstractions in Java code
 - [joda-beans](https://github.com/JodaOrg/joda-beans) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [john](https://github.com/openwall/john) — Other Software — John the Ripper jumbo - advanced offline password cracker, which supports hundreds of hash and cipher types, and runs on many operating systems, CPUs, GPUs, and even some FPGAs
@@ -96,9 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [oksh](https://github.com/ibara/oksh) — Developer Tools — Public GitHub software project in Developer Tools.
 - [ollama](https://github.com/ollama/ollama) — Artificial Intelligence — Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.
 - [ollamafarm](https://github.com/presbrey/ollamafarm) — Other Software — Manage and use multiple Ollama instances with automatic offline detection/failover and model availability tracking
-- [one-dark-syntax](https://github.com/atom/one-dark-syntax) — Other Software — Public GitHub software project in Other Software.
-- [one-light-syntax](https://github.com/atom/one-light-syntax) — Other Software — Public GitHub software project in Other Software.
-- [one\_gadget](https://github.com/david942j/one_gadget) — Security and Privacy — The best tool for finding one gadget RCE in libc.so.6
-- [opencrud](https://github.com/opencrud/opencrud) — Data and Databases — Public GitHub software project in Data and Databases.
-- [OpenRefine](https://github.com/OpenRefine/OpenRefine) — Data and Databases — Public GitHub software project in Data and Databases.
-- [opentaint](https://github.com/seqra/opentaint) — Security and Privacy — The open source taint analysis engine. A formal dataflow analysis tool you can customize and self-host, built so AI agents drive your application security analysis without burning tokens on every scan. AI-ready open source alternative to Se

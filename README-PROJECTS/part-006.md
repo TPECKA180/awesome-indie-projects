@@ -2,6 +2,15 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [svelte-apollo](https://github.com/timhall/svelte-apollo) — Other Software — Public GitHub software project in Other Software.
+- [SVGameBoy](https://github.com/kitsuneh/SVGameBoy) — Games — Public GitHub software project in Games.
+- [swift](https://github.com/airbnb/swift) — Mobile Applications — Public GitHub software project in Mobile Applications.
+- [tablesaw](https://github.com/jtablesaw/tablesaw) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
+- [tads-boilerplate](https://github.com/thomvaill/tads-boilerplate) — Other Software — Public GitHub software project in Other Software.
+- [taikai](https://github.com/enofex/taikai) — Libraries and Frameworks — Taikai is an extension of the popular ArchUnit library, offering a comprehensive suite of predefined rules and checks tailored for various technologies.🌟 Star if you like it!
+- [TelegramBots](https://github.com/rubenlagus/TelegramBots) — Libraries and Frameworks — Java library to create bots using Telegram Bots API
+- [Tensorflow-101](https://github.com/sjchoi86/Tensorflow-101) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
+- [TensorFlow-Examples](https://github.com/aymericdamien/TensorFlow-Examples) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
 - [tensorflow-on-raspberry-pi](https://github.com/samjabrahams/tensorflow-on-raspberry-pi) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
 - [TensorFlow-Tutorials](https://github.com/nlintz/TensorFlow-Tutorials) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
 - [TensorFlow-Tutorials](https://github.com/Hvass-Labs/TensorFlow-Tutorials) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.

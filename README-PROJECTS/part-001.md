@@ -39,6 +39,7 @@ Generated from `data/catalog/projects.json`.
 - [asyncmachine-go](https://github.com/pancsta/asyncmachine-go) — Other Software — state machine which runs code
 - [authboss](https://github.com/aarondl/authboss) — Other Software — The boss of http auth.
 - [authula](https://github.com/Authula/authula) — Libraries and Frameworks — An open-source authentication solution that scales with you. Embed it as a library in your Go app, or run it as a standalone auth server with any tech stack.
+- [authx](https://github.com/yezz123/authx) — Web Applications — Public GitHub software project in Web Applications.
 - [auto](https://github.com/google/auto) — Other Software — A collection of source code generators for Java.
 - [autobase](https://github.com/autobase-tech/autobase) — Data and Databases — Public GitHub software project in Data and Databases.
 - [autoenv](https://github.com/hyperupcall/autoenv) — Developer Tools — Public GitHub software project in Developer Tools.
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [clover](https://github.com/openclover/clover) — Other Software — This repository contains source code of OpenClover Core as well as its integrations: Clover-for-Ant, Clover-for-Eclipse and Clover-for-IDEA plugins. Sources are licensed under Apache 2.0 license.
 - [cod](https://github.com/dim-an/cod) — Developer Tools — Public GitHub software project in Developer Tools.
 - [codex-sdk-go](https://github.com/pmenglund/codex-sdk-go) — Libraries and Frameworks — Go SDK for Codex app-server: spawn codex app-server, run threads/turns with streaming, approvals, structured output, and typed JSON-RPC access.
-- [colors](https://github.com/IBM-Design/colors) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.

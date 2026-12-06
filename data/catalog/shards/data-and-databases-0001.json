@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T17:19:14Z",
+  "generated_at": "2026-12-06T17:21:04Z",
   "category": "Data and Databases",
   "offset": 0,
-  "count": 39,
+  "count": 40,
   "projects": [
     {
       "repository_id": 1275391149,
@@ -1180,6 +1180,55 @@
         "source_license": "CC-BY-SA-4.0",
         "source_repository": "akullpp/awesome-java",
         "source_url": "https://github.com/akullpp/awesome-java"
+      }
+    },
+    {
+      "repository_id": 193770368,
+      "name": "piccolo_admin",
+      "url": "https://github.com/piccolo-orm/piccolo_admin",
+      "description": "Public GitHub software project in Data and Databases.",
+      "github_description": "",
+      "category": "Data and Databases",
+      "topics": [
+        "admin",
+        "asgi",
+        "asyncio",
+        "cms",
+        "content-management-system"
+      ],
+      "github_topics": [
+        "admin",
+        "asgi",
+        "asyncio",
+        "cms",
+        "content-management-system"
+      ],
+      "aip_tags": [
+        "admin",
+        "asgi",
+        "asyncio",
+        "cms",
+        "content-management-system"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T17:20:47Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T17:20:47Z",
+        "source_commit_sha": "2e59a429d2f5cb81d1c689961f725a78e0370667",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "mjhea0/awesome-fastapi",
+        "source_url": "https://github.com/mjhea0/awesome-fastapi"
       }
     },
     {

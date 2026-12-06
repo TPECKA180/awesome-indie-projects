@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [colors](https://github.com/IBM-Design/colors) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [commix](https://github.com/commixproject/commix) — Operating Systems — Automated Αll-in-One OS command injection exploitation tool.
 - [Conferences.digital](https://github.com/zagahr/Conferences.digital) — Desktop Applications — Public GitHub software project in Desktop Applications.
 - [config](https://github.com/lightbend/config) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
@@ -63,6 +64,11 @@ Generated from `data/catalog/projects.json`.
 - [exist](https://github.com/eXist-db/exist) — Data and Databases — Public GitHub software project in Data and Databases.
 - [externalized-properties](https://github.com/joel-jeremy/externalized-properties) — Developer Tools — Public GitHub software project in Developer Tools.
 - [fasd](https://github.com/clvv/fasd) — Productivity — Public GitHub software project in Productivity.
+- [fastadmin](https://github.com/vsdudakov/fastadmin) — Other Software — Public GitHub software project in Other Software.
+- [fastapi-admin](https://github.com/fastapi-admin/fastapi-admin) — Design — Public GitHub software project in Design.
+- [fastapi-amis-admin](https://github.com/amisadmin/fastapi-amis-admin) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
+- [fastapi-auth](https://github.com/dmontagu/fastapi-auth) — Other Software — Public GitHub software project in Other Software.
+- [fastapi-azure-auth](https://github.com/vibber-ai/fastapi-azure-auth) — Security and Privacy — Public GitHub software project in Security and Privacy.
 - [FastCSV](https://github.com/osiegmar/FastCSV) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [fbctf](https://github.com/facebookarchive/fbctf) — Security and Privacy — Platform to host Capture the Flag competitions
 - [fd](https://github.com/sharkdp/fd) — Developer Tools — Public GitHub software project in Developer Tools.
@@ -96,9 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [git-commit-id-maven-plugin](https://github.com/git-commit-id/git-commit-id-maven-plugin) — Developer Tools — Maven plugin which includes build-time git repository information into an POJO / \*.properties). Make your apps tell you which version exactly they were built from! Priceless in large distributed deployments... :-)
 - [github-vscode-theme](https://github.com/primer/github-vscode-theme) — Developer Tools — Public GitHub software project in Developer Tools.
 - [gitmux](https://github.com/arl/gitmux) — Developer Tools — Public GitHub software project in Developer Tools.
-- [gleann](https://github.com/tevfik/gleann) — Artificial Intelligence — A lightweight, high-performance AI/RAG workspace and autonomous agent framework implemented in Go. Inspired by the Leann RAG backend architecture
-- [go-aac](https://github.com/tphakala/go-aac) — Multimedia — Pure-Go AAC-LC encoder and decoder, ported from FFmpeg. No cgo.
-- [go-audio-resampler](https://github.com/tphakala/go-audio-resampler) — Multimedia — High-quality audio resampling library for Go, based on libsoxr. Polyphase FIR filtering with Kaiser window design, SIMD acceleration, and professional-grade quality.
-- [go-flac](https://github.com/tphakala/go-flac) — Multimedia — Native, pure-Go SIMD-accelerated FLAC encoder and decoder
-- [go-githubauth](https://github.com/jferrl/go-githubauth) — Other Software — GitHub App authentication for Go: installation tokens, JWTs and PATs as oauth2.TokenSource, plus webhook signature verification and KMS/HSM signing
-- [go-guardian](https://github.com/shaj13/go-guardian) — Libraries and Frameworks — Go-Guardian is a golang library that provides a simple, clean, and idiomatic way to create powerful modern API and web authentication.
