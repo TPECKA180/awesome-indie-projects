@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T16:33:15Z",
+  "generated_at": "2026-12-06T16:53:48Z",
   "projects": [
     {
       "repository_id": 976661020,
@@ -20763,6 +20763,286 @@
         "open-source"
       ],
       "url": "https://github.com/bayandin/awesome-awesomeness",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T08:17:25Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "Chronicle-Map",
+      "owner_id": 4538374,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.0",
+        "discovered_at": "2026-12-06T08:17:25Z",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_file": "README.md",
+        "source_license": "CC-BY-SA-4.0",
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java"
+      },
+      "repository_id": 21985130,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "open-source"
+      ],
+      "url": "https://github.com/OpenHFT/Chronicle-Map",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T08:17:25Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "clickhouse-java",
+      "owner_id": 54801242,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.0",
+        "discovered_at": "2026-12-06T08:17:25Z",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_file": "README.md",
+        "source_license": "CC-BY-SA-4.0",
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java"
+      },
+      "repository_id": 63421322,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "open-source"
+      ],
+      "url": "https://github.com/ClickHouse/clickhouse-java",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T08:17:25Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "CosId",
+      "owner_id": 4384159,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.0",
+        "discovered_at": "2026-12-06T08:17:25Z",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_file": "README.md",
+        "source_license": "CC-BY-SA-4.0",
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java"
+      },
+      "repository_id": 379480417,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "open-source"
+      ],
+      "url": "https://github.com/Ahoo-Wang/CosId",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T08:17:25Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Data and Databases",
+      "description": "Public GitHub software project in Data and Databases.",
+      "name": "debezium",
+      "owner_id": 11964329,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.0",
+        "discovered_at": "2026-12-06T08:17:25Z",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_file": "README.md",
+        "source_license": "CC-BY-SA-4.0",
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java"
+      },
+      "repository_id": 50205233,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "database"
+      ],
+      "url": "https://github.com/debezium/debezium",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T08:17:25Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Data and Databases",
+      "description": "Public GitHub software project in Data and Databases.",
+      "name": "druid",
+      "owner_id": 47359,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.0",
+        "discovered_at": "2026-12-06T08:17:25Z",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_file": "README.md",
+        "source_license": "CC-BY-SA-4.0",
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java"
+      },
+      "repository_id": 6358188,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "database"
+      ],
+      "url": "https://github.com/apache/druid",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T08:17:25Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Data and Databases",
+      "description": "Public GitHub software project in Data and Databases.",
+      "name": "exist",
+      "owner_id": 2393489,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.0",
+        "discovered_at": "2026-12-06T08:17:25Z",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_file": "README.md",
+        "source_license": "CC-BY-SA-4.0",
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java"
+      },
+      "repository_id": 11695619,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "database"
+      ],
+      "url": "https://github.com/eXist-db/exist",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T08:17:25Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Data and Databases",
+      "description": "Public GitHub software project in Data and Databases.",
+      "name": "flexy-pool",
+      "owner_id": 5571399,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.0",
+        "discovered_at": "2026-12-06T08:17:25Z",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_file": "README.md",
+        "source_license": "CC-BY-SA-4.0",
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java"
+      },
+      "repository_id": 16687794,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "database"
+      ],
+      "url": "https://github.com/vladmihalcea/flexy-pool",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T08:17:25Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Data and Databases",
+      "description": "Public GitHub software project in Data and Databases.",
+      "name": "flyway",
+      "owner_id": 2109532,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.0",
+        "discovered_at": "2026-12-06T08:17:25Z",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_file": "README.md",
+        "source_license": "CC-BY-SA-4.0",
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java"
+      },
+      "repository_id": 7170058,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "database"
+      ],
+      "url": "https://github.com/flyway/flyway",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T08:17:25Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Data and Databases",
+      "description": "Public GitHub software project in Data and Databases.",
+      "name": "h2database",
+      "owner_id": 11459762,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.0",
+        "discovered_at": "2026-12-06T08:17:25Z",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_file": "README.md",
+        "source_license": "CC-BY-SA-4.0",
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java"
+      },
+      "repository_id": 33745913,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "database"
+      ],
+      "url": "https://github.com/h2database/h2database",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T08:17:25Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "HikariCP",
+      "owner_id": 1538661,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.0",
+        "discovered_at": "2026-12-06T08:17:25Z",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_file": "README.md",
+        "source_license": "CC-BY-SA-4.0",
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java"
+      },
+      "repository_id": 13404515,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "open-source"
+      ],
+      "url": "https://github.com/brettwooldridge/HikariCP",
       "verification_status": "Discovered"
     }
   ]

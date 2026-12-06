@@ -2,11 +2,15 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [ctf\_import](https://github.com/sciencemanx/ctf_import) — Security and Privacy — Run basic functions from stripped binaries cross platform
+- [CTF\_WRITEUPS](https://github.com/smokeleeteveryday/CTF_WRITEUPS) — Security and Privacy — CTF Writeups
+- [CTFd](https://github.com/CTFd/CTFd) — Security and Privacy — CTFs as you need them
 - [CTFWriteupScrapper](https://github.com/abdilahrf/CTFWriteupScrapper) — Web Applications — Website to Scrapping all writeup from http://ctftime.org/ and you can organize which to read first!
 - [cwe\_checker](https://github.com/fkie-cad/cwe_checker) — Security and Privacy — cwe\_checker finds vulnerable patterns in binary executables
 - [cynative](https://github.com/cynative/cynative) — Artificial Intelligence — Open-source AI agent framework for security engineering across AWS, GCP, Azure, Kubernetes, GitHub & GitLab: AI-powered security review, findings triage, detection and response.
 - [dakera-go](https://github.com/Dakera-AI/dakera-go) — Artificial Intelligence — Go SDK for Dakera AI agent memory — self-hosted, 88.2% LoCoMo. Vectors, hybrid search, knowledge graphs, sessions.
 - [ddgr](https://github.com/jarun/ddgr) — Developer Tools — Public GitHub software project in Developer Tools.
+- [debezium](https://github.com/debezium/debezium) — Data and Databases — Public GitHub software project in Data and Databases.
 - [delta-coverage-plugin](https://github.com/gw-kit/delta-coverage-plugin) — Developer Tools — Gradle plugin and CLI for computing code coverage of new/modified code based on a diff
 - [demovfuscator](https://github.com/leetonidas/demovfuscator) — Other Software — A work-in-progress deobfuscator for movfuscated binaries
 - [dependency-analysis-gradle-plugin](https://github.com/autonomousapps/dependency-analysis-gradle-plugin) — Mobile Applications — Gradle plugin for JVM projects written in Java, Kotlin, Groovy, or Scala; and Android projects written in Java or Kotlin. Provides advice for managing dependencies and other applied plugins
@@ -24,6 +28,7 @@ Generated from `data/catalog/projects.json`.
 - [doris](https://github.com/apache/doris) — Data and Databases — Public GitHub software project in Data and Databases.
 - [dotenv](https://github.com/shyiko/dotenv) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [drill](https://github.com/apache/drill) — Data and Databases — Public GitHub software project in Data and Databases.
+- [druid](https://github.com/apache/druid) — Data and Databases — Public GitHub software project in Data and Databases.
 - [dvcs-ripper](https://github.com/kost/dvcs-ripper) — Web Applications — Rip web accessible (distributed) version control systems: SVN/GIT/HG...
 - [easy-batch](https://github.com/j-easy/easy-batch) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [EasyEntityToDTO](https://github.com/Marcel091004/EasyEntityToDTO) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
@@ -34,6 +39,7 @@ Generated from `data/catalog/projects.json`.
 - [error-prone](https://github.com/google/error-prone) — Other Software — Catch common Java mistakes as compile-time errors
 - [error-prone-support](https://github.com/PicnicSupermarket/error-prone-support) — Other Software — Error Prone extensions: extra bug checkers and a large battery of Refaster rules.
 - [eureka](https://github.com/simeg/eureka) — Developer Tools — Public GitHub software project in Developer Tools.
+- [exist](https://github.com/eXist-db/exist) — Data and Databases — Public GitHub software project in Data and Databases.
 - [externalized-properties](https://github.com/joel-jeremy/externalized-properties) — Developer Tools — Public GitHub software project in Developer Tools.
 - [fasd](https://github.com/clvv/fasd) — Productivity — Public GitHub software project in Productivity.
 - [FastCSV](https://github.com/osiegmar/FastCSV) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
@@ -44,7 +50,9 @@ Generated from `data/catalog/projects.json`.
 - [fibratus](https://github.com/rabbitstack/fibratus) — Security and Privacy — Security sensor for realtime threat detection and protection
 - [flac](https://github.com/mewkiz/flac) — Libraries and Frameworks — Package flac provides access to FLAC (Free Lossless Audio Codec) streams.
 - [flare-vm](https://github.com/mandiant/flare-vm) — Other Software — A collection of software installations scripts for Windows systems that allows you to easily setup and maintain a reverse engineering environment on a VM.
+- [flexy-pool](https://github.com/vladmihalcea/flexy-pool) — Data and Databases — Public GitHub software project in Data and Databases.
 - [flink](https://github.com/apache/flink) — Data and Databases — Public GitHub software project in Data and Databases.
+- [flyway](https://github.com/flyway/flyway) — Data and Databases — Public GitHub software project in Data and Databases.
 - [foxy](https://github.com/s-p-k/foxy) — Developer Tools — Public GitHub software project in Developer Tools.
 - [fpm](https://github.com/jordansissel/fpm) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [frontend-maven-plugin](https://github.com/eirslett/frontend-maven-plugin) — Web Applications — "Maven-node-grunt-gulp-npm-node-plugin to end all maven-node-grunt-gulp-npm-plugins." A Maven plugin that downloads/installs Node and NPM locally, runs NPM install, Grunt, Gulp and/or Karma.
@@ -94,11 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [goth](https://github.com/markbates/goth) — Web Applications — Package goth provides a simple, clean, and idiomatic way to write authentication packages for Go web applications.
 - [GPU Shield](https://github.com/TPECKA180/gpu-shield) — Desktop Applications — A free Windows utility that monitors NVIDIA GPU temperatures and automatically shuts down the computer when a user-defined temperature threshold is reached.
 - [gqty](https://github.com/gqty-dev/gqty) — Other Software — Public GitHub software project in Other Software.
-- [gracker](https://github.com/Samuirai/gracker) — Other Software — WebEngineering Project
-- [gradle](https://github.com/gradle/gradle) — Other Software — Adaptable, fast automation for all
-- [graffle](https://github.com/graffle-js/graffle) — Other Software — Public GitHub software project in Other Software.
-- [graphql-apis](https://github.com/APIs-guru/graphql-apis) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
-- [graphql-java-kickstart-federation-example](https://github.com/setchy/graphql-java-kickstart-federation-example) — Other Software — Public GitHub software project in Other Software.
-- [graphql-jit](https://github.com/zalando-incubator/graphql-jit) — Other Software — Public GitHub software project in Other Software.
-- [graphql-js](https://github.com/graphql/graphql-js) — Other Software — Public GitHub software project in Other Software.
-- [graphql-mesh](https://github.com/ardatan/graphql-mesh) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.

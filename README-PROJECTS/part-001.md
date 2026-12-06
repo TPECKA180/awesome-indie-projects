@@ -75,9 +75,11 @@ Generated from `data/catalog/projects.json`.
 - [choco-solver](https://github.com/chocoteam/choco-solver) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [chocotea](https://github.com/cleopatra27/chocotea) — Libraries and Frameworks — A library that generates postman collection and integration tests from java code
 - [chromem-go](https://github.com/philippgille/chromem-go) — Artificial Intelligence — Embeddable vector database for Go with Chroma-like interface and zero third-party dependencies. In-memory with optional persistence.
+- [Chronicle-Map](https://github.com/OpenHFT/Chronicle-Map) — Other Software — Public GitHub software project in Other Software.
 - [clai](https://github.com/baalimago/clai) — Artificial Intelligence — Command line artificial intelligence - Context engineering for terminal powerusers
 - [claude-code-go](https://github.com/lancekrogers/claude-code-go) — Artificial Intelligence — Go SDK for Anthropic Claude Code CLI – unofficial Claude Code Go agent SDK
 - [clear-config-java](https://github.com/japgolly/clear-config-java) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
+- [clickhouse-java](https://github.com/ClickHouse/clickhouse-java) — Other Software — Public GitHub software project in Other Software.
 - [CloudClip](https://github.com/skywind3000/CloudClip) — Other Software — Public GitHub software project in Other Software.
 - [clover](https://github.com/openclover/clover) — Other Software — This repository contains source code of OpenClover Core as well as its integrations: Clover-for-Ant, Clover-for-Eclipse and Clover-for-IDEA plugins. Sources are licensed under Apache 2.0 license.
 - [cod](https://github.com/dim-an/cod) — Developer Tools — Public GitHub software project in Developer Tools.
@@ -89,6 +91,7 @@ Generated from `data/catalog/projects.json`.
 - [cookiestxt](https://github.com/mengzhuo/cookiestxt) — Other Software — cookiestxt implement parser of cookies txt format
 - [cool-retro-term](https://github.com/Swordfish90/cool-retro-term) — Desktop Applications — Public GitHub software project in Desktop Applications.
 - [core](https://github.com/Smeldr/core) — Artificial Intelligence — Keeps decisions coherent when people and AI agents move fast. A searchable graph of your decisions: who decided, what is in force, what builds on what. Rights set per domain and area, MCP-native, optional merge gates. Self-hosted and open s
+- [CosId](https://github.com/Ahoo-Wang/CosId) — Other Software — Public GitHub software project in Other Software.
 - [cosmo](https://github.com/wundergraph/cosmo) — Other Software — Public GitHub software project in Other Software.
 - [cqengine-next](https://github.com/MSaifAsif/cqengine-next) — Other Software — Public GitHub software project in Other Software.
 - [creddump](https://github.com/moyix/creddump) — Other Software — Automatically exported from code.google.com/p/creddump
@@ -99,6 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [CTF-Writeups](https://github.com/0e85dc6eaf/CTF-Writeups) — Security and Privacy — Writeups/solutions
 - [ctf-writeups](https://github.com/mzfr/ctf-writeups) — Security and Privacy — Writeups of Capture The Flag Competitions
 - [ctf-writeups](https://github.com/SababaSec/ctf-writeups) — Security and Privacy — Capture The Flag competition challenge write-ups
-- [ctf\_import](https://github.com/sciencemanx/ctf_import) — Security and Privacy — Run basic functions from stripped binaries cross platform
-- [CTF\_WRITEUPS](https://github.com/smokeleeteveryday/CTF_WRITEUPS) — Security and Privacy — CTF Writeups
-- [CTFd](https://github.com/CTFd/CTFd) — Security and Privacy — CTFs as you need them

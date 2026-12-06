@@ -2,6 +2,16 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [LocalAI](https://github.com/mudler/LocalAI) — Artificial Intelligence — LocalAI is the open-source AI engine. Run any model - LLMs, vision, voice, image, video - on any hardware. No GPU required.
+- [localaik](https://github.com/harshaneel/localaik) — Artificial Intelligence — localaik is a local compatibility server for a subset of the Gemini and OpenAI APIs. Run one container locally, point your SDK to it, and the proxy serves both protocol shapes on the same port for tests and development.
+- [loginsrv](https://github.com/qvest-digital/loginsrv) — Other Software — JWT login microservice with plugable backends such as OAuth2, Google, Github, htpasswd, osiam, ..
+- [lombok](https://github.com/projectlombok/lombok) — Other Software — Public GitHub software project in Other Software.
+- [luigi](https://github.com/spotify/luigi) — Productivity — Public GitHub software project in Productivity.
+- [macaca](https://github.com/alibaba/macaca) — Mobile Applications — Public GitHub software project in Mobile Applications.
+- [Maker](https://github.com/cojen/Maker) — Other Software — Cojen/Maker is a lightweight, full-featured, low-level dynamic Java class generator designed for ease of use.
+- [malgo](https://github.com/gen2brain/malgo) — Multimedia — Mini audio library
+- [mapstruct](https://github.com/mapstruct/mapstruct) — Other Software — An annotation processor for generating type-safe bean mappers
+- [masscan](https://github.com/robertdavidgraham/masscan) — Other Software — TCP port scanner, spews SYN packets asynchronously, scanning entire Internet in under 5 minutes.
 - [materialshell](https://github.com/carloscuesta/materialshell) — Developer Tools — Public GitHub software project in Developer Tools.
 - [maven](https://github.com/apache/maven) — Other Software — Apache Maven core
 - [maven-wrapper](https://github.com/apache/maven-wrapper) — Other Software — Apache Maven Wrapper
@@ -92,13 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [RsaCtfTool](https://github.com/RsaCtfTool/RsaCtfTool) — Security and Privacy — RSA attack tool (mainly for ctf) - retrieve private key from weak public key and/or uncipher data
 - [rsatool](https://github.com/ius/rsatool) — Other Software — rsatool can be used to calculate RSA and RSA-CRT parameters
 - [run-book-template](https://github.com/SkeltonThatcher/run-book-template) — Other Software — Public GitHub software project in Other Software.
-- [scorebot](https://github.com/legitbs/scorebot) — Other Software — Public GitHub software project in Other Software.
-- [scriptella-etl](https://github.com/scriptella/scriptella-etl) — Data and Databases — Public GitHub software project in Data and Databases.
-- [sealed-env](https://github.com/davidalmeidac/sealed-env) — Security and Privacy — Public GitHub software project in Security and Privacy.
-- [SecGen](https://github.com/cliffe/SecGen) — Security and Privacy — Create randomly insecure VMs
-- [semantic-search](https://github.com/DavidBelicza/semantic-search) — Data and Databases — 👀 Semantic search over PDF, Markdown, and source code; chunks and indexes files into AI embeddings in a vector database for meaning-based search.
-- [shadow](https://github.com/GradleUp/shadow) — Other Software — Gradle plugin for creating fat/uber JARs, transforming files, relocating packages, and optimizing with R8/ProGuard. The Gradle counterpart to Maven Shade Plugin.
-- [shardingsphere](https://github.com/apache/shardingsphere) — Data and Databases — Public GitHub software project in Data and Databases.
-- [shell-plus-plus](https://github.com/alexst07/shell-plus-plus) — Developer Tools — Public GitHub software project in Developer Tools.
-- [shellbags](https://github.com/williballenthin/shellbags) — Other Software — Cross-platform, open-source shellbag parser
-- [shenv](https://github.com/shenv/shenv) — Developer Tools — Public GitHub software project in Developer Tools.
