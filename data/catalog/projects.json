@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T18:42:14Z",
+  "generated_at": "2026-12-06T18:44:33Z",
   "projects": [
     {
       "repository_id": 976661020,
@@ -29166,6 +29166,294 @@
         "database"
       ],
       "url": "https://github.com/questdb/questdb",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:44:13Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "sman",
+      "owner_id": 1126503,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:44:13Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      },
+      "repository_id": 55048290,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "go",
+        "sman",
+        "snippet-manager"
+      ],
+      "url": "https://github.com/tokozedg/sman",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:44:13Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Developer Tools",
+      "description": "Public GitHub software project in Developer Tools.",
+      "name": "spark",
+      "owner_id": 2723,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:44:13Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      },
+      "repository_id": 2777268,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "developer-tools"
+      ],
+      "url": "https://github.com/holman/spark",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:44:13Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "spark.fish",
+      "owner_id": 56996,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:44:13Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      },
+      "repository_id": 29033523,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "fish",
+        "fish-plugin",
+        "spark"
+      ],
+      "url": "https://github.com/jorgebucaran/spark.fish",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:44:13Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "sheet",
+      "owner_id": 3892,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:44:13Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      },
+      "repository_id": 3963132,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "open-source"
+      ],
+      "url": "https://github.com/oscardelben/sheet",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:44:13Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "spot",
+      "owner_id": 13041,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:44:13Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      },
+      "repository_id": 3619133,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "open-source"
+      ],
+      "url": "https://github.com/rauchg/spot",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:44:13Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Developer Tools",
+      "description": "Public GitHub software project in Developer Tools.",
+      "name": "snips",
+      "owner_id": 1744347,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:44:13Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      },
+      "repository_id": 37274170,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "bash",
+        "dotfiles",
+        "dotfiles-linux",
+        "dotfiles-macos",
+        "fuzzy-search"
+      ],
+      "url": "https://github.com/srijanshetty/snips",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:44:13Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Data and Databases",
+      "description": "Public GitHub software project in Data and Databases.",
+      "name": "sqlline",
+      "owner_id": 1130553,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:44:13Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      },
+      "repository_id": 8804093,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "database"
+      ],
+      "url": "https://github.com/julianhyde/sqlline",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:44:13Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "sshfs",
+      "owner_id": 838036,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:44:13Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      },
+      "repository_id": 3225011,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "open-source"
+      ],
+      "url": "https://github.com/osxfuse/sshfs",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:44:13Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "Sudocabulary",
+      "owner_id": 10472699,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:44:13Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      },
+      "repository_id": 58338281,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "open-source"
+      ],
+      "url": "https://github.com/badarsh2/Sudocabulary",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:44:13Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "task-manager",
+      "owner_id": 223667,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:44:13Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      },
+      "repository_id": 71595974,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "open-source"
+      ],
+      "url": "https://github.com/lingtalfi/task-manager",
       "verification_status": "Discovered"
     }
   ]

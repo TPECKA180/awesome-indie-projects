@@ -14,6 +14,7 @@ Generated from `data/catalog/projects.json`.
 - [setup-python](https://github.com/actions/setup-python) — Productivity — Public GitHub software project in Productivity.
 - [shadow](https://github.com/GradleUp/shadow) — Other Software — Gradle plugin for creating fat/uber JARs, transforming files, relocating packages, and optimizing with R8/ProGuard. The Gradle counterpart to Maven Shade Plugin.
 - [shardingsphere](https://github.com/apache/shardingsphere) — Data and Databases — Public GitHub software project in Data and Databases.
+- [sheet](https://github.com/oscardelben/sheet) — Other Software — Public GitHub software project in Other Software.
 - [shell-plus-plus](https://github.com/alexst07/shell-plus-plus) — Developer Tools — Public GitHub software project in Developer Tools.
 - [shellbags](https://github.com/williballenthin/shellbags) — Other Software — Cross-platform, open-source shellbag parser
 - [shellhistory](https://github.com/pawamoy/shellhistory) — Web Applications — Public GitHub software project in Web Applications.
@@ -30,22 +31,29 @@ Generated from `data/catalog/projects.json`.
 - [skills](https://github.com/trailofbits/skills) — Security and Privacy — Public GitHub software project in Security and Privacy.
 - [skytools-legacy](https://github.com/pgq/skytools-legacy) — Other Software — Public GitHub software project in Other Software.
 - [slugify](https://github.com/JabberShare/slugify) — Web Applications — Public GitHub software project in Web Applications.
+- [sman](https://github.com/tokozedg/sman) — Other Software — Public GitHub software project in Other Software.
 - [SmartDeblur](https://github.com/Y-Vladimir/SmartDeblur) — Other Software — Restoration of defocused and blurred photos/images
 - [smooks](https://github.com/smooks/smooks) — Data and Databases — Public GitHub software project in Data and Databases.
 - [snip](https://github.com/edouard-claude/snip) — Developer Tools — CLI proxy that reduces LLM token usage by 60-90%. Declarative YAML filters for Claude Code, Cursor, Copilot, Gemini. rtk alternative in Go.
+- [snips](https://github.com/srijanshetty/snips) — Developer Tools — Public GitHub software project in Developer Tools.
 - [sonar-java](https://github.com/SonarSource/sonar-java) — Security and Privacy — :coffee: SonarSource Static Analyzer for Java Code Quality and Security
 - [sourcerer](https://github.com/xero/sourcerer) — Developer Tools — Public GitHub software project in Developer Tools.
+- [spark](https://github.com/holman/spark) — Developer Tools — Public GitHub software project in Developer Tools.
+- [spark.fish](https://github.com/jorgebucaran/spark.fish) — Other Software — Public GitHub software project in Other Software.
 - [spin](https://github.com/spinframework/spin) — Other Software — Public GitHub software project in Other Software.
 - [spock](https://github.com/pgEdge/spock) — Other Software — Public GitHub software project in Other Software.
 - [spoon](https://github.com/INRIA/spoon) — Libraries and Frameworks — Spoon is a metaprogramming library to analyze and transform Java source code. :spoon: is made with :heart:, :beers: and :sparkles:. It parses source files to build a well-designed AST with powerful analysis and transformation API.
+- [spot](https://github.com/rauchg/spot) — Other Software — Public GitHub software project in Other Software.
 - [spotbugs](https://github.com/spotbugs/spotbugs) — Other Software — SpotBugs is FindBugs' successor. A tool for static analysis to look for bugs in Java code.
 - [spotless](https://github.com/diffplug/spotless) — Data and Databases — Keep your code spotless
 - [spring-ai](https://github.com/spring-projects/spring-ai) — Artificial Intelligence — An Application Framework for AI Engineering
 - [spring-ai-alibaba](https://github.com/alibaba/spring-ai-alibaba) — Productivity — Agentic AI Framework for Java Developers
 - [spring-crud-generator](https://github.com/mzivkovicdev/spring-crud-generator) — Data and Databases — Public GitHub software project in Data and Databases.
 - [sqladmin](https://github.com/smithyhq/sqladmin) — Web Applications — Public GitHub software project in Web Applications.
+- [sqlline](https://github.com/julianhyde/sqlline) — Data and Databases — Public GitHub software project in Data and Databases.
 - [sqlmap](https://github.com/sqlmapproject/sqlmap) — Data and Databases — Automatic SQL injection and database takeover tool
 - [SRGAN](https://github.com/tensorlayer/SRGAN) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
+- [sshfs](https://github.com/osxfuse/sshfs) — Other Software — Public GitHub software project in Other Software.
 - [stale](https://github.com/actions/stale) — Other Software — Public GitHub software project in Other Software.
 - [starlette-admin](https://github.com/jowilf/starlette-admin) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [starter-workflows](https://github.com/actions/starter-workflows) — Other Software — Public GitHub software project in Other Software.
@@ -55,6 +63,7 @@ Generated from `data/catalog/projects.json`.
 - [Store](https://github.com/MobileNativeFoundation/Store) — Data and Databases — Public GitHub software project in Data and Databases.
 - [store.nvim](https://github.com/alex-popov-tech/store.nvim) — Developer Tools — Public GitHub software project in Developer Tools.
 - [storm](https://github.com/apache/storm) — Other Software — Public GitHub software project in Other Software.
+- [Sudocabulary](https://github.com/badarsh2/Sudocabulary) — Other Software — Public GitHub software project in Other Software.
 - [super\_lazy.nvim](https://github.com/cosmicbuffalo/super_lazy.nvim) — Other Software — Public GitHub software project in Other Software.
 - [supercov](https://github.com/supercorp-ai/supercov) — Security and Privacy — Coverage for coding agents
 - [svelte-apollo](https://github.com/timhall/svelte-apollo) — Other Software — Public GitHub software project in Other Software.
@@ -70,6 +79,7 @@ Generated from `data/catalog/projects.json`.
 - [tads-boilerplate](https://github.com/thomvaill/tads-boilerplate) — Other Software — Public GitHub software project in Other Software.
 - [taikai](https://github.com/enofex/taikai) — Libraries and Frameworks — Taikai is an extension of the popular ArchUnit library, offering a comprehensive suite of predefined rules and checks tailored for various technologies.🌟 Star if you like it!
 - [TapTargetView](https://github.com/KeepSafe/TapTargetView) — Design — Public GitHub software project in Design.
+- [task-manager](https://github.com/lingtalfi/task-manager) — Other Software — Public GitHub software project in Other Software.
 - [TelegramBots](https://github.com/rubenlagus/TelegramBots) — Libraries and Frameworks — Java library to create bots using Telegram Bots API
 - [Tensorflow-101](https://github.com/sjchoi86/Tensorflow-101) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
 - [TensorFlow-Examples](https://github.com/aymericdamien/TensorFlow-Examples) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
@@ -92,13 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [triton](https://github.com/TritonDataCenter/triton) — Other Software — Public GitHub software project in Other Software.
 - [Triton](https://github.com/JonathanSalwan/Triton) — Libraries and Frameworks — Triton is a dynamic binary analysis library. Build your own program analysis tools, automate your reverse engineering, perform software verification or just emulate code.
 - [trpc-agent-go](https://github.com/trpc-group/trpc-agent-go) — Artificial Intelligence — A Go framework for building production agent systems with graph workflows, tools, memory, A2A, AG-UI, MCP, evaluation, and observability.
-- [UglifyJS](https://github.com/mishoo/UglifyJS) — Other Software — JavaScript parser / mangler / compressor / beautifier toolkit
-- [uncompyle](https://github.com/gstarnberger/uncompyle) — Other Software — Python decompiler
-- [unplugin-icons](https://github.com/unplugin/unplugin-icons) — Other Software — Public GitHub software project in Other Software.
-- [upload-artifact](https://github.com/actions/upload-artifact) — Other Software — Public GitHub software project in Other Software.
-- [upload-release-asset](https://github.com/actions/upload-release-asset) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
-- [urql](https://github.com/urql-graphql/urql) — Other Software — Public GitHub software project in Other Software.
-- [usbrip](https://github.com/snovvcrash/usbrip) — Security and Privacy — Tracking history of USB events on GNU/Linux
-- [use-omz](https://github.com/getantidote/use-omz) — Other Software — Public GitHub software project in Other Software.
-- [uSockets](https://github.com/uNetworking/uSockets) — Other Software — Public GitHub software project in Other Software.
-- [uWebSockets](https://github.com/uNetworking/uWebSockets) — Web Applications — Public GitHub software project in Web Applications.
