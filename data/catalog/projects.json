@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T18:05:08Z",
+  "generated_at": "2026-12-06T18:09:33Z",
   "projects": [
     {
       "repository_id": 976661020,
@@ -24931,6 +24931,314 @@
         "nodejs"
       ],
       "url": "https://github.com/ryanhs/graphql-koa-scripts",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:09:13Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "skytools-legacy",
+      "owner_id": 3518576,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:09:13Z",
+        "source_commit_sha": "cf91cac12b21903949f054107a6c7b559765764d",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "dhamaniasad/awesome-postgres",
+        "source_url": "https://github.com/dhamaniasad/awesome-postgres"
+      },
+      "repository_id": 966099,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "open-source"
+      ],
+      "url": "https://github.com/pgq/skytools-legacy",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:09:13Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Data and Databases",
+      "description": "Public GitHub software project in Data and Databases.",
+      "name": "pg_auto_failover",
+      "owner_id": 132079636,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:09:13Z",
+        "source_commit_sha": "cf91cac12b21903949f054107a6c7b559765764d",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "dhamaniasad/awesome-postgres",
+        "source_url": "https://github.com/dhamaniasad/awesome-postgres"
+      },
+      "repository_id": 184734634,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "auto-failover",
+        "high-availability",
+        "postgres",
+        "postgresql",
+        "postgresql-extension"
+      ],
+      "url": "https://github.com/hapostgres/pg_auto_failover",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:09:13Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Data and Databases",
+      "description": "Public GitHub software project in Data and Databases.",
+      "name": "pgrwl",
+      "owner_id": 271726461,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:09:13Z",
+        "source_commit_sha": "cf91cac12b21903949f054107a6c7b559765764d",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "dhamaniasad/awesome-postgres",
+        "source_url": "https://github.com/dhamaniasad/awesome-postgres"
+      },
+      "repository_id": 988417687,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "archiving",
+        "aws",
+        "aws-s3",
+        "backup",
+        "backup-tool"
+      ],
+      "url": "https://github.com/pgrwl/pgrwl",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:09:13Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Data and Databases",
+      "description": "Public GitHub software project in Data and Databases.",
+      "name": "pg-status",
+      "owner_id": 242901957,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:09:13Z",
+        "source_commit_sha": "cf91cac12b21903949f054107a6c7b559765764d",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "dhamaniasad/awesome-postgres",
+        "source_url": "https://github.com/dhamaniasad/awesome-postgres"
+      },
+      "repository_id": 1102562115,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "c",
+        "docker",
+        "high-availability",
+        "high-load",
+        "http-api"
+      ],
+      "url": "https://github.com/krylosov-aa/pg-status",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:09:13Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "omnipitr",
+      "owner_id": 244112,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:09:13Z",
+        "source_commit_sha": "cf91cac12b21903949f054107a6c7b559765764d",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "dhamaniasad/awesome-postgres",
+        "source_url": "https://github.com/dhamaniasad/awesome-postgres"
+      },
+      "repository_id": 1743839,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "open-source"
+      ],
+      "url": "https://github.com/omniti-labs/omnipitr",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:09:13Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "pg_probackup",
+      "owner_id": 12005770,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:09:13Z",
+        "source_commit_sha": "cf91cac12b21903949f054107a6c7b559765764d",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "dhamaniasad/awesome-postgres",
+        "source_url": "https://github.com/dhamaniasad/awesome-postgres"
+      },
+      "repository_id": 51589487,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "archiving",
+        "backup",
+        "incremental-backups",
+        "postgresql",
+        "recovery"
+      ],
+      "url": "https://github.com/postgrespro/pg_probackup",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:09:13Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Data and Databases",
+      "description": "Public GitHub software project in Data and Databases.",
+      "name": "pgbackweb",
+      "owner_id": 57238554,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:09:13Z",
+        "source_commit_sha": "cf91cac12b21903949f054107a6c7b559765764d",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "dhamaniasad/awesome-postgres",
+        "source_url": "https://github.com/dhamaniasad/awesome-postgres"
+      },
+      "repository_id": 831205985,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "backup",
+        "backups",
+        "database",
+        "postgres",
+        "postgresql"
+      ],
+      "url": "https://github.com/eduardolat/pgbackweb",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:09:13Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "pg_back",
+      "owner_id": 118564,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:09:13Z",
+        "source_commit_sha": "cf91cac12b21903949f054107a6c7b559765764d",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "dhamaniasad/awesome-postgres",
+        "source_url": "https://github.com/dhamaniasad/awesome-postgres"
+      },
+      "repository_id": 17669793,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "open-source"
+      ],
+      "url": "https://github.com/orgrim/pg_back",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:09:13Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "pghoard",
+      "owner_id": 137087830,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:09:13Z",
+        "source_commit_sha": "cf91cac12b21903949f054107a6c7b559765764d",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "dhamaniasad/awesome-postgres",
+        "source_url": "https://github.com/dhamaniasad/awesome-postgres"
+      },
+      "repository_id": 37595806,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "aiven",
+        "backup",
+        "cloud-object-storage",
+        "postgresql",
+        "restore"
+      ],
+      "url": "https://github.com/Aiven-Open/pghoard",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:09:13Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Data and Databases",
+      "description": "Public GitHub software project in Data and Databases.",
+      "name": "portabase",
+      "owner_id": 249081024,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:09:13Z",
+        "source_commit_sha": "cf91cac12b21903949f054107a6c7b559765764d",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "dhamaniasad/awesome-postgres",
+        "source_url": "https://github.com/dhamaniasad/awesome-postgres"
+      },
+      "repository_id": 875146326,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "backup",
+        "backup-tool",
+        "database",
+        "devops",
+        "docker"
+      ],
+      "url": "https://github.com/Portabase/portabase",
       "verification_status": "Discovered"
     }
   ]
