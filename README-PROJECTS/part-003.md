@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [google-java-format](https://github.com/google/google-java-format) — Other Software — Reformats Java source code to comply with Google Java Style.
 - [googler](https://github.com/jarun/googler) — Developer Tools — Public GitHub software project in Developer Tools.
 - [googlr](https://github.com/Astranno/googlr) — Desktop Applications — Public GitHub software project in Desktop Applications.
 - [gorbac](https://github.com/mikespook/gorbac) — Other Software — goRBAC provides a lightweight role-based access control (RBAC) implementation in Golang.
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [keen-code](https://github.com/mochow13/keen-code) — Other Software — A context-aware terminal-based coding agent written in Go. Supports multiple-providers, MCPs, Subagents, Agent Skills, controllable tool output retention, hashline edits, and more.
 - [keto](https://github.com/ory/keto) — Libraries and Frameworks — The most scalable and customizable permission server on the market. Fix your slow or broken permission system with Google's proven "Zanzibar" approach. Supports ACL, RBAC, and more. Written in Go, cloud native, headless, API-first. Availabl
 - [kitql](https://github.com/jycouet/kitql) — Other Software — Public GitHub software project in Other Software.
-- [Krakatau](https://github.com/Storyyeller/Krakatau) — Other Software — Java decompiler, assembler, and disassembler

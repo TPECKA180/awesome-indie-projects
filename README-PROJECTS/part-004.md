@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [Krakatau](https://github.com/Storyyeller/Krakatau) — Other Software — Java decompiler, assembler, and disassembler
 - [kubernetes-client](https://github.com/fabric8io/kubernetes-client) — Other Software — Java client for Kubernetes & OpenShift
 - [kubernetes-failure-stories](https://github.com/hjacobs/kubernetes-failure-stories) — Other Software — Public GitHub software project in Other Software.
 - [langchain4j](https://github.com/langchain4j/langchain4j) — Artificial Intelligence — LangChain4j is an idiomatic, open-source Java library for building LLM-powered applications on the JVM. It offers a unified API over popular LLM providers and vector stores, and makes implementing tool calling (including MCP support), agent
@@ -65,6 +66,7 @@ Generated from `data/catalog/projects.json`.
 - [oauth2](https://github.com/golang/oauth2) — Other Software — Go OAuth2
 - [objection](https://github.com/sensepost/objection) — Mobile Applications — 📱 objection - runtime mobile exploration
 - [oceanic-next-color-scheme](https://github.com/voronianski/oceanic-next-color-scheme) — Other Software — Public GitHub software project in Other Software.
+- [og-aws](https://github.com/open-guides/og-aws) — Web Applications — Public GitHub software project in Web Applications.
 - [oidc](https://github.com/zitadel/oidc) — Libraries and Frameworks — Easy to use OpenID Connect client and server library written for Go and certified by the OpenID Foundation
 - [ok-bash](https://github.com/secretGeek/ok-bash) — Other Software — Public GitHub software project in Other Software.
 - [oksh](https://github.com/ibara/oksh) — Developer Tools — Public GitHub software project in Developer Tools.
@@ -100,5 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [pwndbg](https://github.com/pwndbg/pwndbg) — Security and Privacy — Exploit Development and Reverse Engineering with GDB & LLDB Made Easy
 - [pwntools](https://github.com/Gallopsled/pwntools) — Security and Privacy — CTF framework and exploit development library
 - [pwntools-write-ups](https://github.com/Gallopsled/pwntools-write-ups) — Security and Privacy — A colleciton of CTF write-ups all using pwntools
-- [qira](https://github.com/geohot/qira) — Other Software — QEMU Interactive Runtime Analyser
-- [RABCDAsm](https://github.com/CyberShadow/RABCDAsm) — Other Software — Robust ABC (ActionScript Bytecode) \[Dis-\]Assembler

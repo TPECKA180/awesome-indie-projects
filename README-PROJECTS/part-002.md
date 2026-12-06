@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [crewai-go](https://github.com/rhgs/crewai-go) — Artificial Intelligence — Orchestration of autonomous, collaborative AI agents in Go — an idiomatic Go port of CrewAI.
 - [CRUDGen](https://github.com/bariskokulu/CRUDGen) — Other Software — Public GitHub software project in Other Software.
 - [ctf-tools](https://github.com/zardus/ctf-tools) — Security and Privacy — Some setup scripts for security research tools.
 - [CTF-Writeups](https://github.com/HackThisSite/CTF-Writeups) — Security and Privacy — Things we learned from Capture The Flag hacking competitions we participated in.
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [gologin](https://github.com/dghubble/gologin) — Other Software — Go login handlers for authentication providers (OAuth1, OAuth2)
 - [GoModel](https://github.com/ENTERPILOT/GoModel) — Artificial Intelligence — AI gateway / AI control plane / AI proxy written in Go. Unified OpenAI-compatible and Anthropic-compatible API for OpenAI, Anthropic, Gemini, Groq, xAI, Ollama, vLLM and more. A LiteLLM alternative with observability, guardrails, streaming,
 - [google-cloud-java](https://github.com/googleapis/google-cloud-java) — Libraries and Frameworks — Google Cloud Client Library for Java
-- [google-java-format](https://github.com/google/google-java-format) — Other Software — Reformats Java source code to comply with Google Java Style.

@@ -2,6 +2,8 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [qira](https://github.com/geohot/qira) — Other Software — QEMU Interactive Runtime Analyser
+- [RABCDAsm](https://github.com/CyberShadow/RABCDAsm) — Other Software — Robust ABC (ActionScript Bytecode) \[Dis-\]Assembler
 - [Raccoon](https://github.com/evyatarmeged/Raccoon) — Security and Privacy — A high performance offensive security tool for reconnaissance and vulnerability scanning
 - [radare2](https://github.com/radareorg/radare2) — Security and Privacy — UNIX-like reverse engineering framework and command-line toolset
 - [rc](https://github.com/rakitzis/rc) — Developer Tools — Public GitHub software project in Developer Tools.

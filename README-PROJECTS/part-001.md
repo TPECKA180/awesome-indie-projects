@@ -48,6 +48,7 @@ Generated from `data/catalog/projects.json`.
 - [awesome-go](https://github.com/avelino/awesome-go) — Libraries and Frameworks — A curated list of awesome Go frameworks, libraries and software
 - [awesome-perl](https://github.com/hachiojipm/awesome-perl) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [awesome-python](https://github.com/vinta/awesome-python) — Other Software — The definitive list that answers "I want to do X in Python, which tool should I use?"
+- [awesome-sre-tools](https://github.com/SquadcastHub/awesome-sre-tools) — Other Software — Public GitHub software project in Other Software.
 - [awesomecicd](https://github.com/awsomecicd/awesomecicd) — Other Software — Public GitHub software project in Other Software.
 - [aws-sdk-java-v2](https://github.com/aws/aws-sdk-java-v2) — Libraries and Frameworks — The official AWS SDK for Java - Version 2
 - [barf-project](https://github.com/programa-stic/barf-project) — Libraries and Frameworks — BARF : A multiplatform open source Binary Analysis and Reverse engineering Framework
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [cosmo](https://github.com/wundergraph/cosmo) — Other Software — Public GitHub software project in Other Software.
 - [cqengine-next](https://github.com/MSaifAsif/cqengine-next) — Other Software — Public GitHub software project in Other Software.
 - [creddump](https://github.com/moyix/creddump) — Other Software — Automatically exported from code.google.com/p/creddump
-- [crewai-go](https://github.com/rhgs/crewai-go) — Artificial Intelligence — Orchestration of autonomous, collaborative AI agents in Go — an idiomatic Go port of CrewAI.

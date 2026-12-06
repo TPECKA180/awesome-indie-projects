@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T17:03:57Z",
-  "count": 487,
+  "generated_at": "2026-12-06T17:05:57Z",
+  "count": 489,
   "shard_size": 500,
   "categories": [
     {
@@ -152,11 +152,11 @@
     {
       "category": "Other Software",
       "slug": "other-software",
-      "count": 168,
+      "count": 169,
       "shards": [
         {
           "path": "data/catalog/shards/other-software-0001.json",
-          "count": 168
+          "count": 169
         }
       ]
     },
@@ -196,11 +196,11 @@
     {
       "category": "Web Applications",
       "slug": "web-applications",
-      "count": 12,
+      "count": 13,
       "shards": [
         {
           "path": "data/catalog/shards/web-applications-0001.json",
-          "count": 12
+          "count": 13
         }
       ]
     }

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T17:03:57Z",
+  "generated_at": "2026-12-06T17:05:57Z",
   "projects": [
     {
       "repository_id": 976661020,
@@ -21734,6 +21734,66 @@
         "open-source"
       ],
       "url": "https://github.com/awsomecicd/awesomecicd",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T17:05:48Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Web Applications",
+      "description": "Public GitHub software project in Web Applications.",
+      "name": "og-aws",
+      "owner_id": 17152571,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T17:05:48Z",
+        "source_commit_sha": "e91ef69aa52129662164e54cc22272bc90e9b636",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "dastergon/awesome-sre",
+        "source_url": "https://github.com/dastergon/awesome-sre"
+      },
+      "repository_id": 63266213,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "web"
+      ],
+      "url": "https://github.com/open-guides/og-aws",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T17:05:48Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "awesome-sre-tools",
+      "owner_id": 61961575,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T17:05:48Z",
+        "source_commit_sha": "e91ef69aa52129662164e54cc22272bc90e9b636",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "dastergon/awesome-sre",
+        "source_url": "https://github.com/dastergon/awesome-sre"
+      },
+      "repository_id": 245971214,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "availability",
+        "awesome",
+        "awesome-list",
+        "devops",
+        "devops-tools"
+      ],
+      "url": "https://github.com/SquadcastHub/awesome-sre-tools",
       "verification_status": "Discovered"
     }
   ]
