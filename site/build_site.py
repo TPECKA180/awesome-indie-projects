@@ -8,6 +8,7 @@ import re
 import sys
 from datetime import datetime, timezone
 from pathlib import Path
+from urllib.parse import urlsplit
 from xml.sax.saxutils import escape as xml_escape
 from xml.etree.ElementTree import Element, SubElement, tostring
 if str(Path(__file__).resolve().parent) not in sys.path:
@@ -18,6 +19,10 @@ ROOT = Path(__file__).resolve().parents[1]
 BASE = "https://tpecka180.github.io/awesome-indie-projects/"
 CATALOG = ROOT / "data/catalog/projects.json"
 CATEGORIES = ROOT / "data/taxonomy/categories.json"
+_VERSION_MATCH = re.search(r"(?m)^version\s*=\s*['\"]([^'\"]+)['\"]", (ROOT / "pyproject.toml").read_text(encoding="utf-8"))
+if _VERSION_MATCH is None:
+    raise ValueError("Could not read the AIP application version from pyproject.toml")
+AIP_VERSION = _VERSION_MATCH.group(1)
 
 
 def esc(value: object) -> str:
@@ -28,60 +33,134 @@ def _schema_json(value: object) -> str:
     return json.dumps(value, ensure_ascii=False, separators=(",", ":")).replace("&", "\\u0026").replace("<", "\\u003c").replace(">", "\\u003e")
 
 
-def _page_schema(canonical: str, *, base: str, count: int) -> dict[str, object]:
+def _page_schema(
+    canonical: str, *, base: str,
+    projects: list[dict[str, object]] | None = None,
+    developers: list[tuple[int, dict[str, object]]] | None = None,
+    software_version: str = AIP_VERSION,
+) -> dict[str, object]:
     person_id = "https://tpecka180.github.io/TPECKA180/#person"
-    website_id = base
-    page_id = canonical + ("#webpage" if canonical.endswith("/") else "#webpage")
+    catalog_id = base.rstrip("/") + "/#catalog"
+    page_id = canonical + "#webpage"
     home_page = canonical.rstrip("/") == base.rstrip("/")
+    catalog_page = urlsplit(canonical).path.rstrip("/").endswith("/catalog.html")
+    developers_page = urlsplit(canonical).path.rstrip("/").endswith("/developers.html")
     page: dict[str, object] = {
-        "@type": "CollectionPage" if home_page else "WebPage",
+        "@type": "CollectionPage" if home_page or catalog_page or developers_page else "WebPage",
         "@id": page_id,
         "url": canonical,
-        "isPartOf": {"@id": website_id},
+        "isPartOf": {"@id": catalog_id},
         "name": "Awesome Indie Projects" if home_page else canonical,
     }
     if home_page:
         page["description"] = "A global catalog giving independent GitHub projects equal discovery opportunities without a star threshold, using deterministic moderation."
-        page["mainEntity"] = {"@type": "ItemList", "numberOfItems": count}
+        page["mainEntity"] = {"@id": catalog_id}
+    if catalog_page:
+        page["name"] = "Awesome Indie Projects catalog"
+        page["mainEntity"] = {"@id": catalog_id}
+    if developers_page:
+        people = [
+            {
+                "@type": "ListItem",
+                "position": position,
+                "item": {
+                    "@type": "Person",
+                    "name": str(developer.get("login") or "GitHub developer"),
+                    "url": str(developer.get("profile_url") or f"https://github.com/{developer.get('login', '')}"),
+                },
+            }
+            for position, (_, developer) in enumerate(developers or [], start=1)
+        ]
+        page["name"] = "Developers — Awesome Indie Projects"
+        page["mainEntity"] = {"@type": "ItemList", "numberOfItems": len(people), "itemListElement": people}
+
+    catalog_node = {
+        "@type": ["WebSite", "DataCatalog", "WebApplication"],
+        "@id": catalog_id,
+        "name": "Awesome Indie Projects",
+        "alternateName": "AIP",
+        "url": base,
+        "applicationCategory": "DeveloperApplication",
+        "operatingSystem": "Web, Cross-platform",
+        "softwareVersion": software_version,
+        "description": "A global, algorithmically moderated catalog of independent GitHub projects with no minimum star requirement, free submissions, and transparent deterministic rules. Powered by AIP Algorithmic Brain.",
+        "abstract": "Help independent open-source software creators on GitHub get discovered regardless of star count or popularity through a catalog moderated by the deterministic AIP Algorithmic Brain.",
+        "inLanguage": "en",
+        "license": "https://opensource.org/licenses/MIT",
+        "author": {"@id": person_id},
+        "creator": {"@id": person_id},
+        "publisher": {"@id": person_id},
+        "sameAs": ["https://github.com/TPECKA180/awesome-indie-projects"],
+        "potentialAction": {
+            "@type": "SearchAction",
+            "target": {
+                "@type": "EntryPoint",
+                "urlTemplate": f"{base}catalog.html?q={{search_term_string}}",
+            },
+            "query-input": "required name=search_term_string",
+        },
+    }
+    project_by_id = {
+        int(project["repository_id"]): project
+        for project in (projects or [])
+        if project.get("repository_id") is not None
+    }
+    project_match = re.search(r"/projects/(\d+)/?$", urlsplit(canonical).path)
+    project = project_by_id.get(int(project_match.group(1))) if project_match else None
+    graph: list[dict[str, object]] = [
+        {
+            "@type": "Person",
+            "@id": person_id,
+            "name": "TPECKA180",
+            "alternateName": ["ТРЕСКА180", "TPECKA180 (ТРЕСКА180)"],
+            "url": "https://tpecka180.github.io/TPECKA180/",
+            "mainEntityOfPage": "https://tpecka180.github.io/TPECKA180/",
+            "image": "https://tpecka180.github.io/TPECKA180/assets/avatar.png",
+            "sameAs": ["https://tpecka180.github.io/TPECKA180/", "https://github.com/TPECKA180"],
+        },
+        catalog_node,
+        page,
+    ]
+    if project is not None:
+        source_code: dict[str, object] = {
+            "@type": "SoftwareSourceCode",
+            "@id": page_id.replace("#webpage", "#software-source-code"),
+            "name": str(project.get("name") or "GitHub project"),
+            "description": str(
+                project.get("description") or project.get("github_description")
+                or "Project listed in the Awesome Indie Projects catalog."
+            ),
+            "url": str(project["url"]),
+            "codeRepository": str(project["url"]),
+            "keywords": [str(topic) for topic in project.get("topics", []) if str(topic).strip()],
+            "isPartOf": {"@id": catalog_id},
+            "mainEntityOfPage": {"@id": page_id},
+        }
+        languages = project.get("languages") or ([project["language"]] if project.get("language") else [])
+        languages = [str(language) for language in languages if str(language).strip()]
+        if languages:
+            source_code["programmingLanguage"] = languages
+        if project.get("author_login") and project.get("author_profile_url"):
+            if str(project["author_profile_url"]).rstrip("/").casefold() == "https://github.com/tpecka180":
+                source_code["author"] = {"@id": person_id}
+            else:
+                source_code["author"] = {
+                    "@type": "Person",
+                    "name": str(project["author_login"]),
+                    "url": str(project["author_profile_url"]),
+                }
+        graph.append(source_code)
     return {
         "@context": "https://schema.org",
-        "@graph": [
-            {
-                "@type": "Person",
-                "@id": person_id,
-                "name": "TPECKA180",
-                "alternateName": ["ТРЕСКА180", "TPECKA180 (ТРЕСКА180)"],
-                "url": "https://tpecka180.github.io/TPECKA180/",
-                "mainEntityOfPage": "https://tpecka180.github.io/TPECKA180/",
-                "sameAs": ["https://github.com/TPECKA180"],
-            },
-            {
-                "@type": ["WebSite", "DataCatalog"],
-                "@id": website_id,
-                "name": "Awesome Indie Projects",
-                "alternateName": "AIP",
-                "url": base,
-                "description": "A free global catalog that gives independent GitHub projects equal discovery opportunities without a minimum star threshold, using transparent deterministic moderation.",
-                "abstract": "Help independent open-source software creators on GitHub get discovered regardless of star count or popularity through a catalog moderated by the deterministic AIP Algorithmic Brain.",
-                "inLanguage": "en",
-                "author": {"@id": person_id},
-                "creator": {"@id": person_id},
-                "publisher": {"@id": person_id},
-                "potentialAction": {
-                    "@type": "SearchAction",
-                    "target": {
-                        "@type": "EntryPoint",
-                        "urlTemplate": f"{base}catalog.html?q={{search_term_string}}",
-                    },
-                    "query-input": "required name=search_term_string",
-                },
-            },
-            page,
-        ],
+        "@graph": graph,
     }
 
 
-def inject_sitewide_jsonld(root: Path, *, base: str, count: int) -> int:
+def inject_sitewide_jsonld(
+    root: Path, *, base: str,
+    projects: list[dict[str, object]] | None = None,
+    developers: list[tuple[int, dict[str, object]]] | None = None,
+) -> int:
     """Attach the canonical author, catalog, and page entities to each HTML page."""
     script = re.compile(
         r"<script\b(?=[^>]*\btype\s*=\s*['\"]application/ld\+json['\"])[^>]*>.*?</script\s*>",
@@ -102,7 +181,7 @@ def inject_sitewide_jsonld(root: Path, *, base: str, count: int) -> int:
         else:
             relative = path.relative_to(root).as_posix()
             canonical = base if relative == "index.html" else base + relative.removesuffix("index.html")
-        graph = _schema_json(_page_schema(canonical, base=base, count=count))
+        graph = _schema_json(_page_schema(canonical, base=base, projects=projects, developers=developers))
         content = script.sub("", content)
         tag = f'<script type="application/ld+json">{graph}</script>'
         content, replacements = re.subn(r"</head\s*>", lambda _: tag + "</head>", content, count=1, flags=re.IGNORECASE)
@@ -400,19 +479,6 @@ def main(
 
     topic_values = sorted({str(topic) for p in projects for topic in p.get("topics", [])})
 
-    schema = {
-        "@context": "https://schema.org",
-        "@type": "CollectionPage",
-        "name": "Awesome Indie Projects",
-        "url": base,
-        "description": "A global catalog of independent software projects hosted on GitHub.",
-        "inLanguage": "en",
-        "mainEntity": {"@type": "ItemList", "numberOfItems": count},
-        "author": {"@type": "Person", "name": "TPECKA180", "url": "https://tpecka180.github.io/TPECKA180/"},
-    }
-
-    jsonld_text = json.dumps(schema, ensure_ascii=False, separators=(",", ":")).replace("&", "\\u0026").replace("<", "\\u003c").replace(">", "\\u003e")
-    del schema
     page = f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Awesome Indie Projects — Independent software, discovered fairly</title>
@@ -421,7 +487,7 @@ def main(
 <link rel="stylesheet" href="style.css"><link rel="alternate" type="application/rss+xml" title="New AIP projects" href="feed.xml">
 <meta property="og:title" content="Awesome Indie Projects"><meta property="og:description" content="Small projects. Big ideas. Equal opportunities.">
 <meta property="og:type" content="website"><meta property="og:url" content="{base}"><meta property="og:image" content="{base}social-card.svg">
-<script type="application/ld+json">{jsonld_text}</script></head>
+</head>
 <body><header><nav><a class="brand" href="./">AIP</a><a href="catalog.html">Catalog</a><a href="developers.html">Developers</a><a href="rules.html">Rules</a><a href="https://github.com/TPECKA180/awesome-indie-projects">GitHub</a></nav></header>
 <main><p class="eyebrow">INDEPENDENT SOFTWARE DIRECTORY</p><h1>Small projects.<br><em>Big ideas.</em></h1>
 <p class="lead">A free, global catalog for independent software creators. Discover projects across tools, games, science, productivity, and more.</p>
@@ -559,7 +625,7 @@ def main(
     client_script = ROOT / "site/catalog_engine.js"
     if client_script.is_file():
         (root / "catalog_engine.js").write_bytes(client_script.read_bytes())
-    inject_sitewide_jsonld(root, base=base, count=count)
+    inject_sitewide_jsonld(root, base=base, projects=projects, developers=sorted_developers)
     return {"project_count": count, "developer_count": len(developers), "generated_at": generated}
 
 

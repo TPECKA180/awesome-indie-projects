@@ -22,6 +22,7 @@ def test_site_builder_creates_stable_project_and_taxonomy_pages(tmp_path, monkey
         "projects": [{
             "repository_id": 1234, "name": "<script>unsafe</script>", "url": "https://github.com/x/y",
             "description": "A safe description.", "category": "Developer Tools", "topics": ["python"],
+            "languages": ["Python"],
             "added_at": "2026-12-04T00:00:00Z",
             "author_user_id": 88, "author_login": "alice", "author_profile_url": "https://github.com/alice",
         }],
@@ -42,20 +43,59 @@ def test_site_builder_creates_stable_project_and_taxonomy_pages(tmp_path, monkey
         graph = json.loads(blocks[0])
         nodes = graph["@graph"]
         person = next(node for node in nodes if node.get("@type") == "Person")
-        catalog_node = next(node for node in nodes if isinstance(node.get("@type"), list))
+        catalog_node = next(node for node in nodes if node.get("@id") == "https://tpecka180.github.io/awesome-indie-projects/#catalog")
+        assert graph["@context"] == "https://schema.org"
         assert person["@id"] == "https://tpecka180.github.io/TPECKA180/#person"
-        assert "WebSite" in catalog_node["@type"] and "DataCatalog" in catalog_node["@type"]
+        assert person["name"] == "TPECKA180"
+        assert person["alternateName"] == ["ТРЕСКА180", "TPECKA180 (ТРЕСКА180)"]
+        assert person["url"] == "https://tpecka180.github.io/TPECKA180/"
+        assert person["mainEntityOfPage"] == "https://tpecka180.github.io/TPECKA180/"
+        assert person["image"] == "https://tpecka180.github.io/TPECKA180/assets/avatar.png"
+        assert person["sameAs"] == ["https://tpecka180.github.io/TPECKA180/", "https://github.com/TPECKA180"]
+        assert catalog_node["@type"] == ["WebSite", "DataCatalog", "WebApplication"]
+        assert catalog_node["name"] == "Awesome Indie Projects" and catalog_node["alternateName"] == "AIP"
         assert catalog_node["url"] == "https://tpecka180.github.io/awesome-indie-projects/"
+        assert catalog_node["applicationCategory"] == "DeveloperApplication"
+        assert catalog_node["operatingSystem"] == "Web, Cross-platform"
+        assert catalog_node["softwareVersion"] == "1.1.7"
+        assert catalog_node["description"].endswith("Powered by AIP Algorithmic Brain.")
+        assert catalog_node["license"] == "https://opensource.org/licenses/MIT"
+        assert catalog_node["author"] == {"@id": person["@id"]}
+        assert catalog_node["creator"] == {"@id": person["@id"]}
+        assert catalog_node["publisher"] == {"@id": person["@id"]}
+        assert catalog_node["sameAs"] == ["https://github.com/TPECKA180/awesome-indie-projects"]
         assert catalog_node["potentialAction"]["target"]["urlTemplate"].endswith("catalog.html?q={search_term_string}")
+        assert catalog_node["potentialAction"]["query-input"] == "required name=search_term_string"
 
     homepage = (root / "index.html").read_text(encoding="utf-8")
     assert 'Created by <a href="https://tpecka180.github.io/TPECKA180/">TPECKA180</a>' in homepage
+    home_graph = json.loads(re.search(r'<script type="application/ld\+json">(.*?)</script>', homepage, re.DOTALL).group(1))
+    assert next(node for node in home_graph["@graph"] if node["@id"].endswith("#webpage"))["mainEntity"] == {"@id": "https://tpecka180.github.io/awesome-indie-projects/#catalog"}
+    catalog_html = (root / "catalog.html").read_text(encoding="utf-8")
+    catalog_graph = json.loads(re.search(r'<script type="application/ld\+json">(.*?)</script>', catalog_html, re.DOTALL).group(1))
+    catalog_page_node = next(node for node in catalog_graph["@graph"] if node["@id"].endswith("catalog.html#webpage"))
+    assert catalog_page_node["@type"] == "CollectionPage"
+    assert catalog_page_node["mainEntity"] == {"@id": "https://tpecka180.github.io/awesome-indie-projects/#catalog"}
 
     project_page = (root / "projects/1234/index.html").read_text(encoding="utf-8")
     assert "&lt;script&gt;unsafe&lt;/script&gt;" in project_page
     assert "<script>unsafe</script>" not in project_page
+    project_graph = json.loads(re.search(r'<script type="application/ld\+json">(.*?)</script>', project_page, re.DOTALL).group(1))
+    source_code = next(node for node in project_graph["@graph"] if node.get("@type") == "SoftwareSourceCode")
+    assert source_code["name"] == "<script>unsafe</script>"
+    assert source_code["description"] == "A safe description."
+    assert source_code["codeRepository"] == "https://github.com/x/y"
+    assert source_code["programmingLanguage"] == ["Python"]
+    assert source_code["keywords"] == ["python"]
+    assert source_code["isPartOf"] == {"@id": "https://tpecka180.github.io/awesome-indie-projects/#catalog"}
     assert (root / "categories/developer-tools/index.html").exists()
     assert (root / "topics/python/index.html").exists()
+    developers_html = (root / "developers.html").read_text(encoding="utf-8")
+    developers_graph = json.loads(re.search(r'<script type="application/ld\+json">(.*?)</script>', developers_html, re.DOTALL).group(1))
+    developers_page = next(node for node in developers_graph["@graph"] if node["@id"].endswith("developers.html#webpage"))
+    assert developers_page["@type"] == "CollectionPage"
+    assert developers_page["mainEntity"]["numberOfItems"] == 1
+    assert developers_page["mainEntity"]["itemListElement"][0]["item"]["name"] == "alice"
     developer_page = (root / "developers/88/index.html").read_text(encoding="utf-8")
     assert "alice" in developer_page and "A safe description." in developer_page
     assert "violation" not in developer_page.casefold()
@@ -117,6 +157,20 @@ def test_catalog_publication_renders_in_isolated_staging_without_touching_checko
     assert 'url.searchParams.set("q", query)' in engine
     assert (SITE_BUILDER.parent.parent / "index.html").read_bytes() == before
     assert all("private" not in path.casefold() for path in files)
+
+
+def test_aip_owned_project_links_canonical_person():
+    schema = builder._page_schema(
+        "https://tpecka180.github.io/awesome-indie-projects/projects/42/",
+        base="https://tpecka180.github.io/awesome-indie-projects/",
+        projects=[{
+            "repository_id": 42, "name": "AIP project", "description": "A project.",
+            "url": "https://github.com/TPECKA180/aip-project", "author_login": "TPECKA180",
+            "author_profile_url": "https://github.com/TPECKA180",
+        }],
+    )
+    source_code = next(node for node in schema["@graph"] if node.get("@type") == "SoftwareSourceCode")
+    assert source_code["author"] == {"@id": "https://tpecka180.github.io/TPECKA180/#person"}
 
 
 def test_large_category_catalog_splits_at_500_project_boundary():
