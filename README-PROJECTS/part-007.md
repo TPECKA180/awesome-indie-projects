@@ -2,6 +2,10 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [simplenote-electron](https://github.com/Automattic/simplenote-electron) — Desktop Applications — Public GitHub software project in Desktop Applications.
+- [skillreaper](https://github.com/thousandflowers/skillreaper) — Developer Tools — Cut context bloat in your AI-agent stack: find and safely prune unused skills, MCP servers and subagents from real transcript evidence
+- [skytools-legacy](https://github.com/pgq/skytools-legacy) — Other Software — Public GitHub software project in Other Software.
+- [slugify](https://github.com/JabberShare/slugify) — Web Applications — Public GitHub software project in Web Applications.
 - [SmartDeblur](https://github.com/Y-Vladimir/SmartDeblur) — Other Software — Restoration of defocused and blurred photos/images
 - [smooks](https://github.com/smooks/smooks) — Data and Databases — Public GitHub software project in Data and Databases.
 - [snip](https://github.com/edouard-claude/snip) — Developer Tools — CLI proxy that reduces LLM token usage by 60-90%. Declarative YAML filters for Claude Code, Cursor, Copilot, Gemini. rtk alternative in Go.
@@ -84,18 +88,17 @@ Generated from `data/catalog/projects.json`.
 - [volatility](https://github.com/volatilityfoundation/volatility) — Libraries and Frameworks — An advanced memory forensics framework
 - [Voxray](https://github.com/Voxray-AI/Voxray) — Artificial Intelligence — Open-source real-time Voice AI infrastructure in Go. Stream audio via WebRTC or WebSocket, connect STT → LLM → TTS pipelines, and build scalable voice agents and conversational AI applications.
 - [vscode](https://github.com/microsoft/vscode) — Developer Tools — Public GitHub software project in Developer Tools.
+- [vscode-language-babel](https://github.com/michaelgmcd/vscode-language-babel) — Developer Tools — Public GitHub software project in Developer Tools.
+- [vscode-recipes](https://github.com/microsoft/vscode-recipes) — Developer Tools — Public GitHub software project in Developer Tools.
 - [w3af](https://github.com/andresriancho/w3af) — Security and Privacy — w3af: web application attack and audit framework, the open source web vulnerability scanner.
 - [wal](https://github.com/dylanaraps/wal) — Other Software — Public GitHub software project in Other Software.
 - [wangle](https://github.com/meta/wangle) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [web-researcher-mcp](https://github.com/zoharbabin/web-researcher-mcp) — Artificial Intelligence — Search the web and primary sources, read full pages, and check every citation. MCP server for Claude, Cursor, Codex and more. Runs on your machine.
 - [webtorrent-desktop](https://github.com/webtorrent/webtorrent-desktop) — Desktop Applications — Public GitHub software project in Desktop Applications.
+- [wenyan-lang-vscode](https://github.com/antfu/wenyan-lang-vscode) — Developer Tools — Public GitHub software project in Developer Tools.
 - [wiredoctor](https://github.com/ddsha441981/wiredoctor) — Other Software — 🩺 Zero-intrusion runtime diagnostic and architectural analyzer for Spring Boot. Automatically detects cyclic dependencies, proxy overheads, and startup bottlenecks with an interactive physics-based HTML dashboard.
 - [workflow](https://github.com/sogou/workflow) — Data and Databases — Public GitHub software project in Data and Databases.
 - [wormhole4j](https://github.com/komamitsu/wormhole4j) — Other Software — Public GitHub software project in Other Software.
+- [xo](https://github.com/xojs/xo) — Other Software — Public GitHub software project in Other Software.
 - [xortool](https://github.com/hellman/xortool) — Security and Privacy — A tool to analyze multi-byte xor cipher
 - [yash](https://github.com/magicant/yash) — Developer Tools — Public GitHub software project in Developer Tools.
-- [yersinia](https://github.com/tomac/yersinia) — Libraries and Frameworks — A framework for layer 2 attacks
-- [z3](https://github.com/Z3Prover/z3) — Other Software — The Z3 Theorem Prover
-- [zenflow](https://github.com/zendev-sh/zenflow) — Artificial Intelligence — Multi-agent orchestration & workflow engine. Declarative YAML workflows, LLM coordinator with hub-and-spoke mailboxes, race-safe delivery. One YAML file, one Go binary. Runs on any goai-supported provider.
-- [zodql](https://github.com/mattiasahlsen/zodql) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
-- [zsteg](https://github.com/zed-0xff/zsteg) — Data and Databases — detect stegano-hidden data in PNG & BMP

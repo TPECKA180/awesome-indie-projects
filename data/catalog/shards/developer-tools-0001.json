@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T18:33:36Z",
+  "generated_at": "2026-12-06T18:36:47Z",
   "category": "Developer Tools",
   "offset": 0,
-  "count": 83,
+  "count": 89,
   "projects": [
     {
       "repository_id": 46560339,
@@ -437,6 +437,55 @@
       }
     },
     {
+      "repository_id": 26820798,
+      "name": "ava",
+      "url": "https://github.com/avajs/ava",
+      "description": "Public GitHub software project in Developer Tools.",
+      "github_description": "",
+      "category": "Developer Tools",
+      "topics": [
+        "assert",
+        "async",
+        "async-functions",
+        "ava",
+        "cli"
+      ],
+      "github_topics": [
+        "assert",
+        "async",
+        "async-functions",
+        "ava",
+        "cli"
+      ],
+      "aip_tags": [
+        "assert",
+        "async",
+        "async-functions",
+        "ava",
+        "cli"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T18:36:20Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:36:20Z",
+        "source_commit_sha": "9c3bf848287d3967a744e7c057ea49ec9e89b396",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "viatsko/awesome-vscode",
+        "source_url": "https://github.com/viatsko/awesome-vscode"
+      }
+    },
+    {
       "repository_id": 324334605,
       "name": "await",
       "url": "https://github.com/slavaGanzin/await",
@@ -532,6 +581,55 @@
         "source_license": "GPL-2.0",
         "source_repository": "cicdops/awesome-ciandcd",
         "source_url": "https://github.com/cicdops/awesome-ciandcd"
+      }
+    },
+    {
+      "repository_id": 51270739,
+      "name": "awesome-vscode",
+      "url": "https://github.com/viatsko/awesome-vscode",
+      "description": "Public GitHub software project in Developer Tools.",
+      "github_description": "",
+      "category": "Developer Tools",
+      "topics": [
+        "awesome",
+        "awesome-list",
+        "list",
+        "visual-studio",
+        "visual-studio-code"
+      ],
+      "github_topics": [
+        "awesome",
+        "awesome-list",
+        "list",
+        "visual-studio",
+        "visual-studio-code"
+      ],
+      "aip_tags": [
+        "awesome",
+        "awesome-list",
+        "list",
+        "visual-studio",
+        "visual-studio-code"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T18:36:20Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:36:20Z",
+        "source_commit_sha": "9c3bf848287d3967a744e7c057ea49ec9e89b396",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "viatsko/awesome-vscode",
+        "source_url": "https://github.com/viatsko/awesome-vscode"
       }
     },
     {
@@ -3143,6 +3241,52 @@
       }
     },
     {
+      "repository_id": 78566876,
+      "name": "prettier-vscode",
+      "url": "https://github.com/prettier/prettier-vscode",
+      "description": "Public GitHub software project in Developer Tools.",
+      "github_description": "",
+      "category": "Developer Tools",
+      "topics": [
+        "formatter",
+        "typescript",
+        "visual-studio-code",
+        "visual-studio-code-extension"
+      ],
+      "github_topics": [
+        "formatter",
+        "typescript",
+        "visual-studio-code",
+        "visual-studio-code-extension"
+      ],
+      "aip_tags": [
+        "formatter",
+        "typescript",
+        "visual-studio-code",
+        "visual-studio-code-extension"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T18:36:20Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:36:20Z",
+        "source_commit_sha": "9c3bf848287d3967a744e7c057ea49ec9e89b396",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "viatsko/awesome-vscode",
+        "source_url": "https://github.com/viatsko/awesome-vscode"
+      }
+    },
+    {
       "repository_id": 1173522,
       "name": "prezto",
       "url": "https://github.com/sorin-ionescu/prezto",
@@ -3939,6 +4083,129 @@
         "source_license": "CC0-1.0",
         "source_repository": "sindresorhus/awesome-electron",
         "source_url": "https://github.com/sindresorhus/awesome-electron"
+      }
+    },
+    {
+      "repository_id": 94149709,
+      "name": "vscode-language-babel",
+      "url": "https://github.com/michaelgmcd/vscode-language-babel",
+      "description": "Public GitHub software project in Developer Tools.",
+      "github_description": "",
+      "category": "Developer Tools",
+      "topics": [
+        "developer-tools"
+      ],
+      "github_topics": [
+        "developer-tools"
+      ],
+      "aip_tags": [
+        "developer-tools"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T18:36:20Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:36:20Z",
+        "source_commit_sha": "9c3bf848287d3967a744e7c057ea49ec9e89b396",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "viatsko/awesome-vscode",
+        "source_url": "https://github.com/viatsko/awesome-vscode"
+      }
+    },
+    {
+      "repository_id": 90312643,
+      "name": "vscode-recipes",
+      "url": "https://github.com/microsoft/vscode-recipes",
+      "description": "Public GitHub software project in Developer Tools.",
+      "github_description": "",
+      "category": "Developer Tools",
+      "topics": [
+        "developer-tools"
+      ],
+      "github_topics": [
+        "developer-tools"
+      ],
+      "aip_tags": [
+        "developer-tools"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T18:36:20Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:36:20Z",
+        "source_commit_sha": "9c3bf848287d3967a744e7c057ea49ec9e89b396",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "viatsko/awesome-vscode",
+        "source_url": "https://github.com/viatsko/awesome-vscode"
+      }
+    },
+    {
+      "repository_id": 228652936,
+      "name": "wenyan-lang-vscode",
+      "url": "https://github.com/antfu/wenyan-lang-vscode",
+      "description": "Public GitHub software project in Developer Tools.",
+      "github_description": "",
+      "category": "Developer Tools",
+      "topics": [
+        "language",
+        "snippets",
+        "vscode",
+        "wenyan",
+        "wenyan-lang"
+      ],
+      "github_topics": [
+        "language",
+        "snippets",
+        "vscode",
+        "wenyan",
+        "wenyan-lang"
+      ],
+      "aip_tags": [
+        "language",
+        "snippets",
+        "vscode",
+        "wenyan",
+        "wenyan-lang"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T18:36:20Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:36:20Z",
+        "source_commit_sha": "9c3bf848287d3967a744e7c057ea49ec9e89b396",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "viatsko/awesome-vscode",
+        "source_url": "https://github.com/viatsko/awesome-vscode"
       }
     },
     {

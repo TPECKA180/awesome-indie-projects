@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T18:33:36Z",
+  "generated_at": "2026-12-06T18:36:47Z",
   "projects": [
     {
       "repository_id": 976661020,
@@ -28089,6 +28089,252 @@
         "zsh-plugin"
       ],
       "url": "https://github.com/getantidote/use-omz",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:36:20Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Developer Tools",
+      "description": "Public GitHub software project in Developer Tools.",
+      "name": "awesome-vscode",
+      "owner_id": 376065,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:36:20Z",
+        "source_commit_sha": "9c3bf848287d3967a744e7c057ea49ec9e89b396",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "viatsko/awesome-vscode",
+        "source_url": "https://github.com/viatsko/awesome-vscode"
+      },
+      "repository_id": 51270739,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "awesome",
+        "awesome-list",
+        "list",
+        "visual-studio",
+        "visual-studio-code"
+      ],
+      "url": "https://github.com/viatsko/awesome-vscode",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:36:20Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Developer Tools",
+      "description": "Public GitHub software project in Developer Tools.",
+      "name": "wenyan-lang-vscode",
+      "owner_id": 11247099,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:36:20Z",
+        "source_commit_sha": "9c3bf848287d3967a744e7c057ea49ec9e89b396",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "viatsko/awesome-vscode",
+        "source_url": "https://github.com/viatsko/awesome-vscode"
+      },
+      "repository_id": 228652936,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "language",
+        "snippets",
+        "vscode",
+        "wenyan",
+        "wenyan-lang"
+      ],
+      "url": "https://github.com/antfu/wenyan-lang-vscode",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:36:20Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Developer Tools",
+      "description": "Public GitHub software project in Developer Tools.",
+      "name": "vscode-recipes",
+      "owner_id": 6154722,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:36:20Z",
+        "source_commit_sha": "9c3bf848287d3967a744e7c057ea49ec9e89b396",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "viatsko/awesome-vscode",
+        "source_url": "https://github.com/viatsko/awesome-vscode"
+      },
+      "repository_id": 90312643,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "developer-tools"
+      ],
+      "url": "https://github.com/microsoft/vscode-recipes",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:36:20Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Developer Tools",
+      "description": "Public GitHub software project in Developer Tools.",
+      "name": "vscode-language-babel",
+      "owner_id": 8161781,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:36:20Z",
+        "source_commit_sha": "9c3bf848287d3967a744e7c057ea49ec9e89b396",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "viatsko/awesome-vscode",
+        "source_url": "https://github.com/viatsko/awesome-vscode"
+      },
+      "repository_id": 94149709,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "developer-tools"
+      ],
+      "url": "https://github.com/michaelgmcd/vscode-language-babel",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:36:20Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "xo",
+      "owner_id": 12815325,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:36:20Z",
+        "source_commit_sha": "9c3bf848287d3967a744e7c057ea49ec9e89b396",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "viatsko/awesome-vscode",
+        "source_url": "https://github.com/viatsko/awesome-vscode"
+      },
+      "repository_id": 40053602,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "best-practices",
+        "code-style",
+        "eslint",
+        "eslint-plugin",
+        "eslint-rules"
+      ],
+      "url": "https://github.com/xojs/xo",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:36:20Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Developer Tools",
+      "description": "Public GitHub software project in Developer Tools.",
+      "name": "ava",
+      "owner_id": 8527916,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:36:20Z",
+        "source_commit_sha": "9c3bf848287d3967a744e7c057ea49ec9e89b396",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "viatsko/awesome-vscode",
+        "source_url": "https://github.com/viatsko/awesome-vscode"
+      },
+      "repository_id": 26820798,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "assert",
+        "async",
+        "async-functions",
+        "ava",
+        "cli"
+      ],
+      "url": "https://github.com/avajs/ava",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:36:20Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Developer Tools",
+      "description": "Public GitHub software project in Developer Tools.",
+      "name": "prettier-vscode",
+      "owner_id": 25822731,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:36:20Z",
+        "source_commit_sha": "9c3bf848287d3967a744e7c057ea49ec9e89b396",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "viatsko/awesome-vscode",
+        "source_url": "https://github.com/viatsko/awesome-vscode"
+      },
+      "repository_id": 78566876,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "formatter",
+        "typescript",
+        "visual-studio-code",
+        "visual-studio-code-extension"
+      ],
+      "url": "https://github.com/prettier/prettier-vscode",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:36:20Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "markdownlint",
+      "owner_id": 1828270,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:36:20Z",
+        "source_commit_sha": "9c3bf848287d3967a744e7c057ea49ec9e89b396",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "viatsko/awesome-vscode",
+        "source_url": "https://github.com/viatsko/awesome-vscode"
+      },
+      "repository_id": 32246828,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "commonmark",
+        "lint",
+        "markdown",
+        "nodejs"
+      ],
+      "url": "https://github.com/DavidAnson/markdownlint",
       "verification_status": "Discovered"
     }
   ]

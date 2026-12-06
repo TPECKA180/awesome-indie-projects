@@ -2,6 +2,8 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [hash-smith](https://github.com/bluuewhale/hash-smith) — Other Software — Public GitHub software project in Other Software.
+- [hash\_extender](https://github.com/iagox86/hash_extender) — Other Software — Public GitHub software project in Other Software.
 - [haze](https://github.com/chrisbanes/haze) — Other Software — Public GitHub software project in Other Software.
 - [Herd](https://github.com/russss/Herd) — Operating Systems — Public GitHub software project in Operating Systems.
 - [hhighlighter](https://github.com/paoloantinori/hhighlighter) — Other Software — Public GitHub software project in Other Software.
@@ -100,5 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [lazykali](https://github.com/jlevitsk/lazykali) — Other Software — A refresh of LazyKali which simplifies install of tools and configuration. Original author appears missing.
 - [lettuce](https://github.com/redis/lettuce) — Other Software — Public GitHub software project in Other Software.
 - [lf](https://github.com/gokcehan/lf) — Other Software — Public GitHub software project in Other Software.
-- [lf.sh](https://github.com/suewonjp/lf.sh) — Other Software — Public GitHub software project in Other Software.
-- [libformatstr](https://github.com/hellman/libformatstr) — Other Software — Simplify format string exploitation.

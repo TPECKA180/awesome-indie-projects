@@ -52,6 +52,7 @@ Generated from `data/catalog/projects.json`.
 - [auto](https://github.com/google/auto) — Other Software — A collection of source code generators for Java.
 - [autobase](https://github.com/autobase-tech/autobase) — Data and Databases — Public GitHub software project in Data and Databases.
 - [autoenv](https://github.com/hyperupcall/autoenv) — Developer Tools — Public GitHub software project in Developer Tools.
+- [ava](https://github.com/avajs/ava) — Developer Tools — Public GitHub software project in Developer Tools.
 - [avaje-config](https://github.com/avaje/avaje-config) — Other Software — Public GitHub software project in Other Software.
 - [avaje-http](https://github.com/avaje/avaje-http) — Other Software — Controller generation for Javalin, Jex, and Helidon SE
 - [await](https://github.com/slavaGanzin/await) — Developer Tools — Public GitHub software project in Developer Tools.
@@ -68,6 +69,7 @@ Generated from `data/catalog/projects.json`.
 - [awesome-python](https://github.com/vinta/awesome-python) — Other Software — The definitive list that answers "I want to do X in Python, which tool should I use?"
 - [awesome-sre-tools](https://github.com/SquadcastHub/awesome-sre-tools) — Other Software — Public GitHub software project in Other Software.
 - [awesome-swift](https://github.com/matteocrippa/awesome-swift) — Mobile Applications — Public GitHub software project in Mobile Applications.
+- [awesome-vscode](https://github.com/viatsko/awesome-vscode) — Developer Tools — Public GitHub software project in Developer Tools.
 - [awesome-zsh-plugins](https://github.com/unixorn/awesome-zsh-plugins) — Other Software — Public GitHub software project in Other Software.
 - [awesomecicd](https://github.com/awsomecicd/awesomecicd) — Other Software — Public GitHub software project in Other Software.
 - [aws-sdk-java-v2](https://github.com/aws/aws-sdk-java-v2) — Libraries and Frameworks — The official AWS SDK for Java - Version 2
@@ -100,5 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [caprine](https://github.com/sindresorhus/caprine) — Desktop Applications — Public GitHub software project in Desktop Applications.
 - [casbin](https://github.com/apache/casbin) — Libraries and Frameworks — Apache Casbin: an authorization library that supports access control models like ACL, RBAC, ABAC.
 - [casbin-python-fastapi-casbin-auth](https://github.com/apache/casbin-python-fastapi-casbin-auth) — Web Applications — Public GitHub software project in Web Applications.
-- [cassandra](https://github.com/apache/cassandra) — Data and Databases — Public GitHub software project in Data and Databases.
-- [centraldogma](https://github.com/line/centraldogma) — Developer Tools — Public GitHub software project in Developer Tools.

@@ -2,6 +2,9 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [patator](https://github.com/lanjelot/patator) — Design — Patator is a multi-purpose brute-forcer, with a modular design and a flexible usage.
+- [PathPicker](https://github.com/meta/PathPicker) — Developer Tools — Public GitHub software project in Developer Tools.
+- [patroni](https://github.com/patroni/patroni) — Other Software — Public GitHub software project in Other Software.
 - [pckr.nvim](https://github.com/lewis6991/pckr.nvim) — Developer Tools — Public GitHub software project in Developer Tools.
 - [pcollections](https://github.com/hrldcpr/pcollections) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [pdd](https://github.com/jarun/pdd) — Developer Tools — Public GitHub software project in Developer Tools.
@@ -31,6 +34,7 @@ Generated from `data/catalog/projects.json`.
 - [polyglot-maven](https://github.com/takari/polyglot-maven) — Other Software — Support alternative markup for Apache Maven POM files
 - [portabase](https://github.com/Portabase/portabase) — Data and Databases — Public GitHub software project in Data and Databases.
 - [portaudio](https://github.com/gordonklaus/portaudio) — Libraries and Frameworks — Go bindings for the PortAudio audio I/O library
+- [prettier-vscode](https://github.com/prettier/prettier-vscode) — Developer Tools — Public GitHub software project in Developer Tools.
 - [prettytensor](https://github.com/google/prettytensor) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
 - [prezto](https://github.com/sorin-ionescu/prezto) — Developer Tools — Public GitHub software project in Developer Tools.
 - [private-gpt](https://github.com/zylon-ai/private-gpt) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
@@ -98,7 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [siddhi](https://github.com/siddhi-io/siddhi) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [simple-openai](https://github.com/sashirestela/simple-openai) — Artificial Intelligence — A Java library to use the OpenAI Api in the simplest possible way.
 - [simpleci](https://github.com/lewbor/simpleci) — Other Software — Public GitHub software project in Other Software.
-- [simplenote-electron](https://github.com/Automattic/simplenote-electron) — Desktop Applications — Public GitHub software project in Desktop Applications.
-- [skillreaper](https://github.com/thousandflowers/skillreaper) — Developer Tools — Cut context bloat in your AI-agent stack: find and safely prune unused skills, MCP servers and subagents from real transcript evidence
-- [skytools-legacy](https://github.com/pgq/skytools-legacy) — Other Software — Public GitHub software project in Other Software.
-- [slugify](https://github.com/JabberShare/slugify) — Web Applications — Public GitHub software project in Web Applications.

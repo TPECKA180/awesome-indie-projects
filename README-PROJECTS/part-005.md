@@ -2,6 +2,8 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [lf.sh](https://github.com/suewonjp/lf.sh) — Other Software — Public GitHub software project in Other Software.
+- [libformatstr](https://github.com/hellman/libformatstr) — Other Software — Simplify format string exploitation.
 - [libgdx](https://github.com/libgdx/libgdx) — Games — Public GitHub software project in Games.
 - [LibreChat](https://github.com/LibreChat-AI/LibreChat) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
 - [librectf](https://github.com/easyctf/librectf) — Security and Privacy — CTF in a box. Minimal setup required. (not production-ready yet)
@@ -24,6 +26,7 @@ Generated from `data/catalog/projects.json`.
 - [malgo](https://github.com/gen2brain/malgo) — Multimedia — Mini audio library
 - [mapdb](https://github.com/jankotek/mapdb) — Data and Databases — Public GitHub software project in Data and Databases.
 - [mapstruct](https://github.com/mapstruct/mapstruct) — Other Software — An annotation processor for generating type-safe bean mappers
+- [markdownlint](https://github.com/DavidAnson/markdownlint) — Other Software — Public GitHub software project in Other Software.
 - [marker](https://github.com/pindexis/marker) — Other Software — Public GitHub software project in Other Software.
 - [masscan](https://github.com/robertdavidgraham/masscan) — Other Software — TCP port scanner, spews SYN packets asynchronously, scanning entire Internet in under 5 minutes.
 - [material-components-android](https://github.com/material-components/material-components-android) — Mobile Applications — Public GitHub software project in Mobile Applications.
@@ -99,6 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [palantir-java-format](https://github.com/palantir/palantir-java-format) — Other Software — A modern, lambda-friendly, 120 character Java formatter.
 - [papercolor-theme](https://github.com/NLKNguyen/papercolor-theme) — Design — Public GitHub software project in Design.
 - [paq-nvim](https://github.com/savq/paq-nvim) — Developer Tools — Public GitHub software project in Developer Tools.
-- [patator](https://github.com/lanjelot/patator) — Design — Patator is a multi-purpose brute-forcer, with a modular design and a flexible usage.
-- [PathPicker](https://github.com/meta/PathPicker) — Developer Tools — Public GitHub software project in Developer Tools.
-- [patroni](https://github.com/patroni/patroni) — Other Software — Public GitHub software project in Other Software.

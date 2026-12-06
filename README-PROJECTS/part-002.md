@@ -2,6 +2,8 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [cassandra](https://github.com/apache/cassandra) — Data and Databases — Public GitHub software project in Data and Databases.
+- [centraldogma](https://github.com/line/centraldogma) — Developer Tools — Public GitHub software project in Developer Tools.
 - [chatbot-ui](https://github.com/mckaywrigley/chatbot-ui) — Design — Public GitHub software project in Design.
 - [checkout](https://github.com/actions/checkout) — Other Software — Public GitHub software project in Other Software.
 - [checkstyle](https://github.com/checkstyle/checkstyle) — Other Software — Checkstyle is a development tool to help programmers write Java code that adheres to a coding standard. By default it supports the Google Java Style Guide and Sun Code Conventions, but is highly configurable. It can be invoked with an ANT t
@@ -100,5 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [fastapi-users](https://github.com/fastapi-users/fastapi-users) — Other Software — Public GitHub software project in Other Software.
 - [fastapi\_login](https://github.com/maxrdu/fastapi_login) — Other Software — Public GitHub software project in Other Software.
 - [fastapi\_simple\_security](https://github.com/mrtolkien/fastapi_simple_security) — Security and Privacy — Public GitHub software project in Security and Privacy.
-- [FastCSV](https://github.com/osiegmar/FastCSV) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
-- [fbctf](https://github.com/facebookarchive/fbctf) — Security and Privacy — Platform to host Capture the Flag competitions

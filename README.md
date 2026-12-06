@@ -10,7 +10,7 @@ AIP is a free, international directory for independent software projects hosted 
 
 **The Windows Control Center is a local application. It is not published as a download.**
 
-**Application candidate: 1.1.7 (local only; no Windows binary uploaded).** The public catalog now contains 697 projects, including Living Planet AI Simulation accepted through Issue #2. The Control Center source and executable remain local.
+**Application candidate: 1.1.7 (local only; no Windows binary uploaded).** The public catalog now contains 705 projects, including Living Planet AI Simulation accepted through Issue #2. The Control Center source and executable remain local.
 
 | Resource | Link |
 |---|---|
@@ -43,9 +43,9 @@ Developers may choose to display an AIP badge after a listing is live. It is nev
 ## Live catalog statistics
 
 <!-- AIP:STATS:START -->
-- Projects in the canonical catalog: **697**.
+- Projects in the canonical catalog: **705**.
 - Categories represented: **16**.
-- Catalog snapshot timestamp: `2026-12-06T18:33:36Z`.
+- Catalog snapshot timestamp: `2026-12-06T18:36:47Z`.
 - Machine-readable data: [`data/catalog/projects.json`](data/catalog/projects.json), [direct manifest](data/catalog/direct/manifest.json), [search and facet indexes](data/catalog/direct/indexes/).
 <!-- AIP:STATS:END -->
 
@@ -61,6 +61,7 @@ Machine-readable catalog files: [canonical catalog](data/catalog/projects.json),
 - [part-005.md](README-PROJECTS/part-005.md)
 - [part-006.md](README-PROJECTS/part-006.md)
 - [part-007.md](README-PROJECTS/part-007.md)
+- [part-008.md](README-PROJECTS/part-008.md)
 <!-- AIP:PROJECTS:END -->
 
 Machine-readable source registry and audit evidence: [`data/sources/trusted_sources.json`](data/sources/trusted_sources.json) and [`docs/source-audits/conditional_sources.json`](docs/source-audits/conditional_sources.json). These are local development artifacts. The owner enabled link discovery from the 28 technically audited README sources; the separate audit report records the limits of that evidence.

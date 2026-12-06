@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T18:33:36Z",
+  "generated_at": "2026-12-06T18:36:47Z",
   "category": "Other Software",
   "offset": 0,
-  "count": 245,
+  "count": 247,
   "projects": [
     {
       "repository_id": 132848090,
@@ -6796,6 +6796,52 @@
       }
     },
     {
+      "repository_id": 32246828,
+      "name": "markdownlint",
+      "url": "https://github.com/DavidAnson/markdownlint",
+      "description": "Public GitHub software project in Other Software.",
+      "github_description": "",
+      "category": "Other Software",
+      "topics": [
+        "commonmark",
+        "lint",
+        "markdown",
+        "nodejs"
+      ],
+      "github_topics": [
+        "commonmark",
+        "lint",
+        "markdown",
+        "nodejs"
+      ],
+      "aip_tags": [
+        "commonmark",
+        "lint",
+        "markdown",
+        "nodejs"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T18:36:20Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:36:20Z",
+        "source_commit_sha": "9c3bf848287d3967a744e7c057ea49ec9e89b396",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "viatsko/awesome-vscode",
+        "source_url": "https://github.com/viatsko/awesome-vscode"
+      }
+    },
+    {
       "repository_id": 35777591,
       "name": "marker",
       "url": "https://github.com/pindexis/marker",
@@ -10698,6 +10744,55 @@
         "source_license": "CC-BY-SA-4.0",
         "source_repository": "akullpp/awesome-java",
         "source_url": "https://github.com/akullpp/awesome-java"
+      }
+    },
+    {
+      "repository_id": 40053602,
+      "name": "xo",
+      "url": "https://github.com/xojs/xo",
+      "description": "Public GitHub software project in Other Software.",
+      "github_description": "",
+      "category": "Other Software",
+      "topics": [
+        "best-practices",
+        "code-style",
+        "eslint",
+        "eslint-plugin",
+        "eslint-rules"
+      ],
+      "github_topics": [
+        "best-practices",
+        "code-style",
+        "eslint",
+        "eslint-plugin",
+        "eslint-rules"
+      ],
+      "aip_tags": [
+        "best-practices",
+        "code-style",
+        "eslint",
+        "eslint-plugin",
+        "eslint-rules"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T18:36:20Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:36:20Z",
+        "source_commit_sha": "9c3bf848287d3967a744e7c057ea49ec9e89b396",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "viatsko/awesome-vscode",
+        "source_url": "https://github.com/viatsko/awesome-vscode"
       }
     },
     {
