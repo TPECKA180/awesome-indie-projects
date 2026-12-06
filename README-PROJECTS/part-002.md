@@ -2,6 +2,8 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [cynative](https://github.com/cynative/cynative) — Artificial Intelligence — Open-source AI agent framework for security engineering across AWS, GCP, Azure, Kubernetes, GitHub & GitLab: AI-powered security review, findings triage, detection and response.
+- [dakera-go](https://github.com/Dakera-AI/dakera-go) — Artificial Intelligence — Go SDK for Dakera AI agent memory — self-hosted, 88.2% LoCoMo. Vectors, hybrid search, knowledge graphs, sessions.
 - [ddgr](https://github.com/jarun/ddgr) — Developer Tools — Public GitHub software project in Developer Tools.
 - [delta-coverage-plugin](https://github.com/gw-kit/delta-coverage-plugin) — Developer Tools — Gradle plugin and CLI for computing code coverage of new/modified code based on a diff
 - [demovfuscator](https://github.com/leetonidas/demovfuscator) — Other Software — A work-in-progress deobfuscator for movfuscated binaries
@@ -9,6 +11,7 @@ Generated from `data/catalog/projects.json`.
 - [desk](https://github.com/jamesob/desk) — Developer Tools — Public GitHub software project in Developer Tools.
 - [developer-roadmap](https://github.com/nilbuild/developer-roadmap) — Other Software — Public GitHub software project in Other Software.
 - [devops-config-generator](https://github.com/Gohar01/devops-config-generator) — Other Software — Public GitHub software project in Other Software.
+- [dgs-federation-example](https://github.com/Netflix/dgs-federation-example) — Other Software — Public GitHub software project in Other Software.
 - [direnv](https://github.com/direnv/direnv) — Developer Tools — Public GitHub software project in Developer Tools.
 - [dllinjector](https://github.com/OpenSecurityResearch/dllinjector) — Other Software — dll injection tool that implements various methods
 - [dnote](https://github.com/dnote/dnote) — Developer Tools — Public GitHub software project in Developer Tools.
@@ -88,17 +91,14 @@ Generated from `data/catalog/projects.json`.
 - [gosession](https://github.com/Kwynto/gosession) — Libraries and Frameworks — This is quick session for net/http in golang. This package is perhaps the best implementation of the session mechanism, at least it tries to become one.
 - [goth](https://github.com/markbates/goth) — Web Applications — Package goth provides a simple, clean, and idiomatic way to write authentication packages for Go web applications.
 - [GPU Shield](https://github.com/TPECKA180/gpu-shield) — Desktop Applications — A free Windows utility that monitors NVIDIA GPU temperatures and automatically shuts down the computer when a user-defined temperature threshold is reached.
+- [gqty](https://github.com/gqty-dev/gqty) — Other Software — Public GitHub software project in Other Software.
 - [gracker](https://github.com/Samuirai/gracker) — Other Software — WebEngineering Project
 - [gradle](https://github.com/gradle/gradle) — Other Software — Adaptable, fast automation for all
+- [graffle](https://github.com/graffle-js/graffle) — Other Software — Public GitHub software project in Other Software.
+- [graphql-apis](https://github.com/APIs-guru/graphql-apis) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [graphql-java-kickstart-federation-example](https://github.com/setchy/graphql-java-kickstart-federation-example) — Other Software — Public GitHub software project in Other Software.
+- [graphql-jit](https://github.com/zalando-incubator/graphql-jit) — Other Software — Public GitHub software project in Other Software.
+- [graphql-js](https://github.com/graphql/graphql-js) — Other Software — Public GitHub software project in Other Software.
 - [graphql-mesh](https://github.com/ardatan/graphql-mesh) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [graphql-orchestrator-java](https://github.com/graph-quilt/graphql-orchestrator-java) — Other Software — Public GitHub software project in Other Software.
 - [graphql-over-http](https://github.com/graphql/graphql-over-http) — Other Software — Public GitHub software project in Other Software.
-- [graphql-spec](https://github.com/graphql/graphql-spec) — Web Applications — Public GitHub software project in Web Applications.
-- [graymatter](https://github.com/angelnicolasc/graymatter) — Developer Tools — 30 sec to give your AI agents persistent memory. Reduce 90% token consumption while also maintaining quality.
-- [gruvbox](https://github.com/morhetz/gruvbox) — Other Software — Public GitHub software project in Other Software.
-- [haaukins](https://github.com/aau-network-security/haaukins) — Games — A Highly Accessible and Automated Virtualization Platform for Security Education
-- [hack-the-arch](https://github.com/mcpa-stlouis/hack-the-arch) — Other Software — Welcome to HackTheArch! A free open source scoring server for cyber Capture the Flag competitions!
-- [has](https://github.com/kdabir/has) — Developer Tools — Public GitHub software project in Developer Tools.
-- [hash-smith](https://github.com/bluuewhale/hash-smith) — Other Software — Public GitHub software project in Other Software.
-- [hash\_extender](https://github.com/iagox86/hash_extender) — Other Software — Public GitHub software project in Other Software.

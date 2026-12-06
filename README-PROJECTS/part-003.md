@@ -2,6 +2,16 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [graphql-spec](https://github.com/graphql/graphql-spec) — Web Applications — Public GitHub software project in Web Applications.
+- [graphql-zeus](https://github.com/graphql-editor/graphql-zeus) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
+- [graphqurl](https://github.com/hasura/graphqurl) — Developer Tools — Public GitHub software project in Developer Tools.
+- [graymatter](https://github.com/angelnicolasc/graymatter) — Developer Tools — 30 sec to give your AI agents persistent memory. Reduce 90% token consumption while also maintaining quality.
+- [gruvbox](https://github.com/morhetz/gruvbox) — Other Software — Public GitHub software project in Other Software.
+- [haaukins](https://github.com/aau-network-security/haaukins) — Games — A Highly Accessible and Automated Virtualization Platform for Security Education
+- [hack-the-arch](https://github.com/mcpa-stlouis/hack-the-arch) — Other Software — Welcome to HackTheArch! A free open source scoring server for cyber Capture the Flag competitions!
+- [has](https://github.com/kdabir/has) — Developer Tools — Public GitHub software project in Developer Tools.
+- [hash-smith](https://github.com/bluuewhale/hash-smith) — Other Software — Public GitHub software project in Other Software.
+- [hash\_extender](https://github.com/iagox86/hash_extender) — Other Software — Public GitHub software project in Other Software.
 - [hhighlighter](https://github.com/paoloantinori/hhighlighter) — Other Software — Public GitHub software project in Other Software.
 - [hollywood](https://github.com/anthdm/hollywood) — Other Software — Blazingly fast and light-weight Actor engine written in Golang
 - [horizon-theme-vscode](https://github.com/jolaleye/horizon-theme-vscode) — Developer Tools — Public GitHub software project in Developer Tools.
@@ -92,13 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [materialshell](https://github.com/carloscuesta/materialshell) — Developer Tools — Public GitHub software project in Developer Tools.
 - [maven](https://github.com/apache/maven) — Other Software — Apache Maven core
 - [maven-wrapper](https://github.com/apache/maven-wrapper) — Other Software — Apache Maven Wrapper
-- [mcp-go](https://github.com/mark3labs/mcp-go) — Artificial Intelligence — A Go implementation of the Model Context Protocol (MCP), enabling seamless integration between LLM applications and external data sources and tools.
-- [melange](https://github.com/pthm/melange) — Data and Databases — OpenFGA-to-PostgreSQL authorization compiler. Generates specialized SQL functions from .fga schemas that query your existing tables. Zero sync, always consistent.
-- [mellivora](https://github.com/Nakiami/mellivora) — Security and Privacy — Mellivora is a CTF engine written in PHP
-- [metasploit-framework](https://github.com/rapid7/metasploit-framework) — Libraries and Frameworks — Metasploit Framework
-- [microconfig](https://github.com/microconfig/microconfig) — Other Software — Public GitHub software project in Other Software.
-- [minimp3](https://github.com/tosone/minimp3) — Other Software — Decode mp3 base on https://github.com/lieff/minimp3
-- [minio-java](https://github.com/minio/minio-java) — Libraries and Frameworks — MinIO Client SDK for Java
-- [mipt-ctf](https://github.com/xairy/mipt-ctf) — Security and Privacy — A small course on CTF (wargames) for beginners \[in Russian\]
-- [miro-mcp-server](https://github.com/olgasafonova/miro-mcp-server) — Artificial Intelligence — MCP server for controlling Miro whiteboards with AI assistants
-- [mkctf](https://github.com/koromodako/mkctf) — Security and Privacy — A CTF framework to create, build, deploy and monitor challenges

@@ -15,11 +15,13 @@ Generated from `data/catalog/projects.json`.
 - [airline](https://github.com/rvesse/airline) — Developer Tools — Java annotation-based framework for parsing Git like command line structures with deep extensibility
 - [aliases](https://github.com/sebglazebrook/aliases) — Developer Tools — Public GitHub software project in Developer Tools.
 - [alivejTUI](https://github.com/yehorsyrin/alivejTUI) — Libraries and Frameworks — Declarative TUI library for Java
+- [amplify-js](https://github.com/aws-amplify/amplify-js) — Data and Databases — Public GitHub software project in Data and Databases.
 - [anahata-asi](https://github.com/anahata-os/anahata-asi) — Desktop Applications — Anahata ASI - Artificial Super Intelligence - Cross-Platform, Modular, Enterprise Ready, Open Source, Pure Java, AGI and ASI Containers. Context Window Garbage Collector, Stateful Toolkits, Flight Recorder. Autonomous Observable Auditable J
 - [androguard](https://github.com/androguard/androguard) — Mobile Applications — Reverse engineering and pentesting for Android applications
 - [angr](https://github.com/angr/angr) — Other Software — A powerful and user-friendly binary analysis platform!
 - [antlr4](https://github.com/antlr/antlr4) — Other Software — Public GitHub software project in Other Software.
 - [apk2gold](https://github.com/lxdvs/apk2gold) — Mobile Applications — CLI tool for decompiling Android apps to Java. It does resources! It does Java! Its real easy!
+- [apollo-client](https://github.com/apollographql/apollo-client) — Other Software — Public GitHub software project in Other Software.
 - [apollo-server-3-mocked-federation](https://github.com/setchy/apollo-server-3-mocked-federation) — Other Software — Public GitHub software project in Other Software.
 - [apollo-server-4-mocked-federation](https://github.com/setchy/apollo-server-4-mocked-federation) — Other Software — Public GitHub software project in Other Software.
 - [ara](https://github.com/xmor/ara) — Artificial Intelligence — ARA — Agent Runtime Architecture: Java 21 framework for building autonomous AI agents and multi-agent systems. LLM integration, tool calling, deterministic I/O contracts, RAG and human-in-the-loop. On Maven Central (io.github.xmor).
@@ -100,5 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [CTFd](https://github.com/CTFd/CTFd) — Security and Privacy — CTFs as you need them
 - [CTFWriteupScrapper](https://github.com/abdilahrf/CTFWriteupScrapper) — Web Applications — Website to Scrapping all writeup from http://ctftime.org/ and you can organize which to read first!
 - [cwe\_checker](https://github.com/fkie-cad/cwe_checker) — Security and Privacy — cwe\_checker finds vulnerable patterns in binary executables
-- [cynative](https://github.com/cynative/cynative) — Artificial Intelligence — Open-source AI agent framework for security engineering across AWS, GCP, Azure, Kubernetes, GitHub & GitLab: AI-powered security review, findings triage, detection and response.
-- [dakera-go](https://github.com/Dakera-AI/dakera-go) — Artificial Intelligence — Go SDK for Dakera AI agent memory — self-hosted, 88.2% LoCoMo. Vectors, hybrid search, knowledge graphs, sessions.

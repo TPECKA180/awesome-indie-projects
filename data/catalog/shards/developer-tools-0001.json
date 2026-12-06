@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T16:25:12Z",
+  "generated_at": "2026-12-06T16:31:13Z",
   "category": "Developer Tools",
   "offset": 0,
-  "count": 57,
+  "count": 58,
   "projects": [
     {
       "repository_id": 1263888224,
@@ -1532,6 +1532,55 @@
         "source_license": "CC0-1.0",
         "source_repository": "alebcay/awesome-shell",
         "source_url": "https://github.com/alebcay/awesome-shell"
+      }
+    },
+    {
+      "repository_id": 141697449,
+      "name": "graphqurl",
+      "url": "https://github.com/hasura/graphqurl",
+      "description": "Public GitHub software project in Developer Tools.",
+      "github_description": "",
+      "category": "Developer Tools",
+      "topics": [
+        "autocomplete",
+        "cli",
+        "curl",
+        "graphql",
+        "mutations"
+      ],
+      "github_topics": [
+        "autocomplete",
+        "cli",
+        "curl",
+        "graphql",
+        "mutations"
+      ],
+      "aip_tags": [
+        "autocomplete",
+        "cli",
+        "curl",
+        "graphql",
+        "mutations"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T16:30:56Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T16:30:56Z",
+        "source_commit_sha": "7a8db79cd27fa0a29fa58398ef8bc7d675331732",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "chentsulin/awesome-graphql",
+        "source_url": "https://github.com/chentsulin/awesome-graphql"
       }
     },
     {
