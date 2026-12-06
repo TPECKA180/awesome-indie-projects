@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T18:26:31Z",
+  "generated_at": "2026-12-06T18:29:25Z",
   "projects": [
     {
       "repository_id": 976661020,
@@ -27261,6 +27261,314 @@
         "productivity"
       ],
       "url": "https://github.com/actions/setup-go",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T17:28:47Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Desktop Applications",
+      "description": "Public GitHub software project in Desktop Applications.",
+      "name": "webtorrent-desktop",
+      "owner_id": 5800008,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T17:28:47Z",
+        "source_commit_sha": "8a8126103752fe4e47cc0aa36711286e58ba7864",
+        "source_file": "readme.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "sindresorhus/awesome-electron",
+        "source_url": "https://github.com/sindresorhus/awesome-electron"
+      },
+      "repository_id": 35015575,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "bittorrent",
+        "electron",
+        "hacktoberfest",
+        "javascript",
+        "linux"
+      ],
+      "url": "https://github.com/webtorrent/webtorrent-desktop",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T17:28:47Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Security and Privacy",
+      "description": "Public GitHub software project in Security and Privacy.",
+      "name": "min",
+      "owner_id": 19240931,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T17:28:47Z",
+        "source_commit_sha": "8a8126103752fe4e47cc0aa36711286e58ba7864",
+        "source_file": "readme.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "sindresorhus/awesome-electron",
+        "source_url": "https://github.com/sindresorhus/awesome-electron"
+      },
+      "repository_id": 45319761,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "security"
+      ],
+      "url": "https://github.com/minbrowser/min",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T17:28:47Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Desktop Applications",
+      "description": "Public GitHub software project in Desktop Applications.",
+      "name": "hyper",
+      "owner_id": 14985020,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T17:28:47Z",
+        "source_commit_sha": "8a8126103752fe4e47cc0aa36711286e58ba7864",
+        "source_file": "readme.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "sindresorhus/awesome-electron",
+        "source_url": "https://github.com/sindresorhus/awesome-electron"
+      },
+      "repository_id": 62367558,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "css",
+        "html",
+        "hyper",
+        "javascript",
+        "linux"
+      ],
+      "url": "https://github.com/vercel/hyper",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:29:13Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Developer Tools",
+      "description": "Public GitHub software project in Developer Tools.",
+      "name": "vscode",
+      "owner_id": 6154722,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:29:13Z",
+        "source_commit_sha": "8a8126103752fe4e47cc0aa36711286e58ba7864",
+        "source_file": "readme.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "sindresorhus/awesome-electron",
+        "source_url": "https://github.com/sindresorhus/awesome-electron"
+      },
+      "repository_id": 41881900,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "editor",
+        "electron",
+        "microsoft",
+        "typescript",
+        "visual-studio-code"
+      ],
+      "url": "https://github.com/microsoft/vscode",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:29:13Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Desktop Applications",
+      "description": "Public GitHub software project in Desktop Applications.",
+      "name": "git-it-electron",
+      "owner_id": 1305617,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:29:13Z",
+        "source_commit_sha": "8a8126103752fe4e47cc0aa36711286e58ba7864",
+        "source_file": "readme.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "sindresorhus/awesome-electron",
+        "source_url": "https://github.com/sindresorhus/awesome-electron"
+      },
+      "repository_id": 35256589,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "desktop"
+      ],
+      "url": "https://github.com/jlord/git-it-electron",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:29:13Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Desktop Applications",
+      "description": "Public GitHub software project in Desktop Applications.",
+      "name": "caprine",
+      "owner_id": 170270,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:29:13Z",
+        "source_commit_sha": "8a8126103752fe4e47cc0aa36711286e58ba7864",
+        "source_file": "readme.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "sindresorhus/awesome-electron",
+        "source_url": "https://github.com/sindresorhus/awesome-electron"
+      },
+      "repository_id": 42574339,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "app",
+        "caprine",
+        "chat",
+        "electron",
+        "electron-app"
+      ],
+      "url": "https://github.com/sindresorhus/caprine",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:29:13Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Desktop Applications",
+      "description": "Public GitHub software project in Desktop Applications.",
+      "name": "simplenote-electron",
+      "owner_id": 887802,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:29:13Z",
+        "source_commit_sha": "8a8126103752fe4e47cc0aa36711286e58ba7864",
+        "source_file": "readme.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "sindresorhus/awesome-electron",
+        "source_url": "https://github.com/sindresorhus/awesome-electron"
+      },
+      "repository_id": 41199577,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "desktop"
+      ],
+      "url": "https://github.com/Automattic/simplenote-electron",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:29:13Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Developer Tools",
+      "description": "Public GitHub software project in Developer Tools.",
+      "name": "abricotine",
+      "owner_id": 7335302,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:29:13Z",
+        "source_commit_sha": "8a8126103752fe4e47cc0aa36711286e58ba7864",
+        "source_file": "readme.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "sindresorhus/awesome-electron",
+        "source_url": "https://github.com/sindresorhus/awesome-electron"
+      },
+      "repository_id": 46560339,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "abricotine",
+        "electron-app",
+        "gfm",
+        "inline-preview",
+        "markdown"
+      ],
+      "url": "https://github.com/brrd/abricotine",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:29:13Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Desktop Applications",
+      "description": "Public GitHub software project in Desktop Applications.",
+      "name": "Kap",
+      "owner_id": 16321113,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:29:13Z",
+        "source_commit_sha": "8a8126103752fe4e47cc0aa36711286e58ba7864",
+        "source_file": "readme.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "sindresorhus/awesome-electron",
+        "source_url": "https://github.com/sindresorhus/awesome-electron"
+      },
+      "repository_id": 65411043,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "aperture",
+        "app",
+        "capture",
+        "communication",
+        "electron"
+      ],
+      "url": "https://github.com/wulkano/Kap",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:29:13Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Desktop Applications",
+      "description": "Public GitHub software project in Desktop Applications.",
+      "name": "medis",
+      "owner_id": 635902,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:29:13Z",
+        "source_commit_sha": "8a8126103752fe4e47cc0aa36711286e58ba7864",
+        "source_file": "readme.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "sindresorhus/awesome-electron",
+        "source_url": "https://github.com/sindresorhus/awesome-electron"
+      },
+      "repository_id": 44111975,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "electron",
+        "gui",
+        "mac",
+        "redis",
+        "redis-cluster"
+      ],
+      "url": "https://github.com/luin/medis",
       "verification_status": "Discovered"
     }
   ]

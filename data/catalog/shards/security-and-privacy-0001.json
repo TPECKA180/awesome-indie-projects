@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T18:26:31Z",
+  "generated_at": "2026-12-06T18:29:25Z",
   "category": "Security and Privacy",
   "offset": 0,
-  "count": 53,
+  "count": 54,
   "projects": [
     {
       "repository_id": 31452467,
@@ -1309,6 +1309,43 @@
         "source_license": "CC0-1.0",
         "discovered_at": "2026-12-05T15:37:49Z",
         "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 45319761,
+      "name": "min",
+      "url": "https://github.com/minbrowser/min",
+      "description": "Public GitHub software project in Security and Privacy.",
+      "github_description": "",
+      "category": "Security and Privacy",
+      "topics": [
+        "security"
+      ],
+      "github_topics": [
+        "security"
+      ],
+      "aip_tags": [
+        "security"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T17:28:47Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T17:28:47Z",
+        "source_commit_sha": "8a8126103752fe4e47cc0aa36711286e58ba7864",
+        "source_file": "readme.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "sindresorhus/awesome-electron",
+        "source_url": "https://github.com/sindresorhus/awesome-electron"
       }
     },
     {

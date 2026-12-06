@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T18:26:31Z",
+  "generated_at": "2026-12-06T18:29:25Z",
   "category": "Desktop Applications",
   "offset": 0,
-  "count": 7,
+  "count": 14,
   "projects": [
     {
       "repository_id": 1088150246,
@@ -65,6 +65,55 @@
         "source_license": "CC-BY-SA-4.0",
         "discovered_at": "2026-12-05T15:28:48Z",
         "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 42574339,
+      "name": "caprine",
+      "url": "https://github.com/sindresorhus/caprine",
+      "description": "Public GitHub software project in Desktop Applications.",
+      "github_description": "",
+      "category": "Desktop Applications",
+      "topics": [
+        "app",
+        "caprine",
+        "chat",
+        "electron",
+        "electron-app"
+      ],
+      "github_topics": [
+        "app",
+        "caprine",
+        "chat",
+        "electron",
+        "electron-app"
+      ],
+      "aip_tags": [
+        "app",
+        "caprine",
+        "chat",
+        "electron",
+        "electron-app"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T18:29:13Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:29:13Z",
+        "source_commit_sha": "8a8126103752fe4e47cc0aa36711286e58ba7864",
+        "source_file": "readme.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "sindresorhus/awesome-electron",
+        "source_url": "https://github.com/sindresorhus/awesome-electron"
       }
     },
     {
@@ -166,6 +215,43 @@
       }
     },
     {
+      "repository_id": 35256589,
+      "name": "git-it-electron",
+      "url": "https://github.com/jlord/git-it-electron",
+      "description": "Public GitHub software project in Desktop Applications.",
+      "github_description": "",
+      "category": "Desktop Applications",
+      "topics": [
+        "desktop"
+      ],
+      "github_topics": [
+        "desktop"
+      ],
+      "aip_tags": [
+        "desktop"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T18:29:13Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:29:13Z",
+        "source_commit_sha": "8a8126103752fe4e47cc0aa36711286e58ba7864",
+        "source_file": "readme.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "sindresorhus/awesome-electron",
+        "source_url": "https://github.com/sindresorhus/awesome-electron"
+      }
+    },
+    {
       "repository_id": 145660742,
       "name": "googlr",
       "url": "https://github.com/Astranno/googlr",
@@ -256,6 +342,153 @@
       "author_login": "TPECKA180",
       "author_profile_url": "https://github.com/TPECKA180",
       "verification_status": "Owner Verified"
+    },
+    {
+      "repository_id": 62367558,
+      "name": "hyper",
+      "url": "https://github.com/vercel/hyper",
+      "description": "Public GitHub software project in Desktop Applications.",
+      "github_description": "",
+      "category": "Desktop Applications",
+      "topics": [
+        "css",
+        "html",
+        "hyper",
+        "javascript",
+        "linux"
+      ],
+      "github_topics": [
+        "css",
+        "html",
+        "hyper",
+        "javascript",
+        "linux"
+      ],
+      "aip_tags": [
+        "css",
+        "html",
+        "hyper",
+        "javascript",
+        "linux"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T17:28:47Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T17:28:47Z",
+        "source_commit_sha": "8a8126103752fe4e47cc0aa36711286e58ba7864",
+        "source_file": "readme.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "sindresorhus/awesome-electron",
+        "source_url": "https://github.com/sindresorhus/awesome-electron"
+      }
+    },
+    {
+      "repository_id": 65411043,
+      "name": "Kap",
+      "url": "https://github.com/wulkano/Kap",
+      "description": "Public GitHub software project in Desktop Applications.",
+      "github_description": "",
+      "category": "Desktop Applications",
+      "topics": [
+        "aperture",
+        "app",
+        "capture",
+        "communication",
+        "electron"
+      ],
+      "github_topics": [
+        "aperture",
+        "app",
+        "capture",
+        "communication",
+        "electron"
+      ],
+      "aip_tags": [
+        "aperture",
+        "app",
+        "capture",
+        "communication",
+        "electron"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T18:29:13Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:29:13Z",
+        "source_commit_sha": "8a8126103752fe4e47cc0aa36711286e58ba7864",
+        "source_file": "readme.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "sindresorhus/awesome-electron",
+        "source_url": "https://github.com/sindresorhus/awesome-electron"
+      }
+    },
+    {
+      "repository_id": 44111975,
+      "name": "medis",
+      "url": "https://github.com/luin/medis",
+      "description": "Public GitHub software project in Desktop Applications.",
+      "github_description": "",
+      "category": "Desktop Applications",
+      "topics": [
+        "electron",
+        "gui",
+        "mac",
+        "redis",
+        "redis-cluster"
+      ],
+      "github_topics": [
+        "electron",
+        "gui",
+        "mac",
+        "redis",
+        "redis-cluster"
+      ],
+      "aip_tags": [
+        "electron",
+        "gui",
+        "mac",
+        "redis",
+        "redis-cluster"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T18:29:13Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:29:13Z",
+        "source_commit_sha": "8a8126103752fe4e47cc0aa36711286e58ba7864",
+        "source_file": "readme.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "sindresorhus/awesome-electron",
+        "source_url": "https://github.com/sindresorhus/awesome-electron"
+      }
     },
     {
       "repository_id": 12231724,
@@ -357,6 +590,92 @@
         "source_license": "CC0-1.0",
         "source_repository": "alebcay/awesome-shell",
         "source_url": "https://github.com/alebcay/awesome-shell"
+      }
+    },
+    {
+      "repository_id": 41199577,
+      "name": "simplenote-electron",
+      "url": "https://github.com/Automattic/simplenote-electron",
+      "description": "Public GitHub software project in Desktop Applications.",
+      "github_description": "",
+      "category": "Desktop Applications",
+      "topics": [
+        "desktop"
+      ],
+      "github_topics": [
+        "desktop"
+      ],
+      "aip_tags": [
+        "desktop"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T18:29:13Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:29:13Z",
+        "source_commit_sha": "8a8126103752fe4e47cc0aa36711286e58ba7864",
+        "source_file": "readme.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "sindresorhus/awesome-electron",
+        "source_url": "https://github.com/sindresorhus/awesome-electron"
+      }
+    },
+    {
+      "repository_id": 35015575,
+      "name": "webtorrent-desktop",
+      "url": "https://github.com/webtorrent/webtorrent-desktop",
+      "description": "Public GitHub software project in Desktop Applications.",
+      "github_description": "",
+      "category": "Desktop Applications",
+      "topics": [
+        "bittorrent",
+        "electron",
+        "hacktoberfest",
+        "javascript",
+        "linux"
+      ],
+      "github_topics": [
+        "bittorrent",
+        "electron",
+        "hacktoberfest",
+        "javascript",
+        "linux"
+      ],
+      "aip_tags": [
+        "bittorrent",
+        "electron",
+        "hacktoberfest",
+        "javascript",
+        "linux"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T17:28:47Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T17:28:47Z",
+        "source_commit_sha": "8a8126103752fe4e47cc0aa36711286e58ba7864",
+        "source_file": "readme.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "sindresorhus/awesome-electron",
+        "source_url": "https://github.com/sindresorhus/awesome-electron"
       }
     }
   ]

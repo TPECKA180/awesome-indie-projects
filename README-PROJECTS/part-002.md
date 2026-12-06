@@ -2,6 +2,8 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [circuit](https://github.com/slackhq/circuit) — Mobile Applications — Public GitHub software project in Mobile Applications.
+- [clai](https://github.com/baalimago/clai) — Artificial Intelligence — Command line artificial intelligence - Context engineering for terminal powerusers
 - [claude-code-go](https://github.com/lancekrogers/claude-code-go) — Artificial Intelligence — Go SDK for Anthropic Claude Code CLI – unofficial Claude Code Go agent SDK
 - [clear-config-java](https://github.com/japgolly/clear-config-java) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [clickhouse-java](https://github.com/ClickHouse/clickhouse-java) — Other Software — Public GitHub software project in Other Software.
@@ -100,5 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [first-interaction](https://github.com/actions/first-interaction) — Other Software — Public GitHub software project in Other Software.
 - [flac](https://github.com/mewkiz/flac) — Libraries and Frameworks — Package flac provides access to FLAC (Free Lossless Audio Codec) streams.
 - [flare-vm](https://github.com/mandiant/flare-vm) — Other Software — A collection of software installations scripts for Windows systems that allows you to easily setup and maintain a reverse engineering environment on a VM.
-- [flask-jwt-extended](https://github.com/vimalloc/flask-jwt-extended) — Other Software — Public GitHub software project in Other Software.
-- [flask-login](https://github.com/maxcountryman/flask-login) — Other Software — Public GitHub software project in Other Software.

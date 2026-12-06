@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T18:26:31Z",
-  "count": 670,
+  "generated_at": "2026-12-06T18:29:25Z",
+  "count": 680,
   "shard_size": 500,
   "categories": [
     {
@@ -52,22 +52,22 @@
     {
       "category": "Desktop Applications",
       "slug": "desktop-applications",
-      "count": 7,
+      "count": 14,
       "shards": [
         {
           "path": "data/catalog/shards/desktop-applications-0001.json",
-          "count": 7
+          "count": 14
         }
       ]
     },
     {
       "category": "Developer Tools",
       "slug": "developer-tools",
-      "count": 78,
+      "count": 80,
       "shards": [
         {
           "path": "data/catalog/shards/developer-tools-0001.json",
-          "count": 78
+          "count": 80
         }
       ]
     },
@@ -185,11 +185,11 @@
     {
       "category": "Security and Privacy",
       "slug": "security-and-privacy",
-      "count": 53,
+      "count": 54,
       "shards": [
         {
           "path": "data/catalog/shards/security-and-privacy-0001.json",
-          "count": 53
+          "count": 54
         }
       ]
     },

@@ -7,6 +7,7 @@ Generated from `data/catalog/projects.json`.
 - [30DaysofSwift](https://github.com/allenwong/30DaysofSwift) — Other Software — Public GitHub software project in Other Software.
 - [a2a-java](https://github.com/a2aproject/a2a-java) — Artificial Intelligence — Official Java SDK for the Agent2Agent (A2A) Protocol
 - [about-swift](https://github.com/NicolaLancellotti/about-swift) — Other Software — Public GitHub software project in Other Software.
+- [abricotine](https://github.com/brrd/abricotine) — Developer Tools — Public GitHub software project in Developer Tools.
 - [actual-schema-gradle-plugin](https://github.com/YRashid/actual-schema-gradle-plugin) — Data and Databases — Public GitHub software project in Data and Databases.
 - [AegisFlow](https://github.com/saivedant169/AegisFlow) — Data and Databases — Local-first policy gateway for coding agents. Allow, review, or block MCP, shell, SQL, GitHub, and HTTP actions with scoped credentials and signed evidence.
 - [Aetheris](https://github.com/Colin4k1024/Aetheris) — Productivity — Execution runtime for intelligent agents with event-sourced, recoverable task orchestration.
@@ -90,6 +91,7 @@ Generated from `data/catalog/projects.json`.
 - [cache2k](https://github.com/cache2k/cache2k) — Mobile Applications — Lightweight, high performance Java caching
 - [caffeine](https://github.com/ben-manes/caffeine) — Libraries and Frameworks — A high performance caching library for Java
 - [calcite](https://github.com/apache/calcite) — Data and Databases — Public GitHub software project in Data and Databases.
+- [caprine](https://github.com/sindresorhus/caprine) — Desktop Applications — Public GitHub software project in Desktop Applications.
 - [casbin](https://github.com/apache/casbin) — Libraries and Frameworks — Apache Casbin: an authorization library that supports access control models like ACL, RBAC, ABAC.
 - [casbin-python-fastapi-casbin-auth](https://github.com/apache/casbin-python-fastapi-casbin-auth) — Web Applications — Public GitHub software project in Web Applications.
 - [cassandra](https://github.com/apache/cassandra) — Data and Databases — Public GitHub software project in Data and Databases.
@@ -100,5 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [chocotea](https://github.com/cleopatra27/chocotea) — Libraries and Frameworks — A library that generates postman collection and integration tests from java code
 - [chromem-go](https://github.com/philippgille/chromem-go) — Artificial Intelligence — Embeddable vector database for Go with Chroma-like interface and zero third-party dependencies. In-memory with optional persistence.
 - [Chronicle-Map](https://github.com/OpenHFT/Chronicle-Map) — Other Software — Public GitHub software project in Other Software.
-- [circuit](https://github.com/slackhq/circuit) — Mobile Applications — Public GitHub software project in Mobile Applications.
-- [clai](https://github.com/baalimago/clai) — Artificial Intelligence — Command line artificial intelligence - Context engineering for terminal powerusers
