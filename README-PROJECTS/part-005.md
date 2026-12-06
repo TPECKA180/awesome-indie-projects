@@ -2,6 +2,12 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [langgraphgo](https://github.com/smallnest/langgraphgo) — Artificial Intelligence — 功能那么强大，代码如此简单
+- [lanterna](https://github.com/mabe02/lanterna) — Libraries and Frameworks — Java library for creating text-based GUIs
+- [lazy.nvim](https://github.com/folke/lazy.nvim) — Developer Tools — Public GitHub software project in Developer Tools.
+- [lazykali](https://github.com/jlevitsk/lazykali) — Other Software — A refresh of LazyKali which simplifies install of tools and configuration. Original author appears missing.
+- [lettuce](https://github.com/redis/lettuce) — Other Software — Public GitHub software project in Other Software.
+- [lf](https://github.com/gokcehan/lf) — Other Software — Public GitHub software project in Other Software.
 - [lf.sh](https://github.com/suewonjp/lf.sh) — Other Software — Public GitHub software project in Other Software.
 - [libformatstr](https://github.com/hellman/libformatstr) — Other Software — Simplify format string exploitation.
 - [libgdx](https://github.com/libgdx/libgdx) — Games — Public GitHub software project in Games.
@@ -96,9 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [otellix](https://github.com/oluwajubelo1/otellix) — Artificial Intelligence — OpenTelemetry-native LLM cost tracking, per-user budgets and prompt analytics for Go, with a Laravel Go package and Gin, Echo and Fiber middleware.
 - [oto](https://github.com/ebitengine/oto) — Multimedia — ♪ A low-level library to play sound on multiple platforms ♪
 - [otp](https://github.com/erlang/otp) — Other Software — Public GitHub software project in Other Software.
-- [owner](https://github.com/matteobaccan/owner) — Other Software — Public GitHub software project in Other Software.
-- [padding-oracle-attacker](https://github.com/KishanBagaria/padding-oracle-attacker) — Security and Privacy — 🔓 CLI tool and library to execute padding oracle attacks easily, with support for concurrent network requests and an elegant UI.
-- [PAF](https://github.com/ClusterLabs/PAF) — Data and Databases — Public GitHub software project in Data and Databases.
-- [palantir-java-format](https://github.com/palantir/palantir-java-format) — Other Software — A modern, lambda-friendly, 120 character Java formatter.
-- [papercolor-theme](https://github.com/NLKNguyen/papercolor-theme) — Design — Public GitHub software project in Design.
-- [paq-nvim](https://github.com/savq/paq-nvim) — Developer Tools — Public GitHub software project in Developer Tools.

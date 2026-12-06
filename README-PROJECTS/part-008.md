@@ -2,6 +2,16 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [wangle](https://github.com/meta/wangle) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
+- [web-researcher-mcp](https://github.com/zoharbabin/web-researcher-mcp) — Artificial Intelligence — Search the web and primary sources, read full pages, and check every citation. MCP server for Claude, Cursor, Codex and more. Runs on your machine.
+- [webtorrent-desktop](https://github.com/webtorrent/webtorrent-desktop) — Desktop Applications — Public GitHub software project in Desktop Applications.
+- [wenyan-lang-vscode](https://github.com/antfu/wenyan-lang-vscode) — Developer Tools — Public GitHub software project in Developer Tools.
+- [wiredoctor](https://github.com/ddsha441981/wiredoctor) — Other Software — 🩺 Zero-intrusion runtime diagnostic and architectural analyzer for Spring Boot. Automatically detects cyclic dependencies, proxy overheads, and startup bottlenecks with an interactive physics-based HTML dashboard.
+- [workflow](https://github.com/sogou/workflow) — Data and Databases — Public GitHub software project in Data and Databases.
+- [wormhole4j](https://github.com/komamitsu/wormhole4j) — Other Software — Public GitHub software project in Other Software.
+- [xo](https://github.com/xojs/xo) — Other Software — Public GitHub software project in Other Software.
+- [xortool](https://github.com/hellman/xortool) — Security and Privacy — A tool to analyze multi-byte xor cipher
+- [yash](https://github.com/magicant/yash) — Developer Tools — Public GitHub software project in Developer Tools.
 - [yersinia](https://github.com/tomac/yersinia) — Libraries and Frameworks — A framework for layer 2 attacks
 - [z3](https://github.com/Z3Prover/z3) — Other Software — The Z3 Theorem Prover
 - [zenflow](https://github.com/zendev-sh/zenflow) — Artificial Intelligence — Multi-agent orchestration & workflow engine. Declarative YAML workflows, LLM coordinator with hub-and-spoke mailboxes, race-safe delivery. One YAML file, one Go binary. Runs on any goai-supported provider.

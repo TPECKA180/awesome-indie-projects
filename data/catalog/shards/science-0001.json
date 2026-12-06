@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T18:36:47Z",
+  "generated_at": "2026-12-06T18:38:40Z",
   "category": "Science",
   "offset": 0,
-  "count": 1,
+  "count": 2,
   "projects": [
     {
       "repository_id": 2136580,
@@ -40,6 +40,55 @@
         "source_license": "CC-BY-SA-4.0",
         "source_repository": "akullpp/awesome-java",
         "source_url": "https://github.com/akullpp/awesome-java"
+      }
+    },
+    {
+      "repository_id": 1079456184,
+      "name": "scientific-agent-skills",
+      "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
+      "description": "Public GitHub software project in Science.",
+      "github_description": "",
+      "category": "Science",
+      "topics": [
+        "agent-skills",
+        "ai-scientist",
+        "bioinformatics",
+        "chemoinformatics",
+        "claude"
+      ],
+      "github_topics": [
+        "agent-skills",
+        "ai-scientist",
+        "bioinformatics",
+        "chemoinformatics",
+        "claude"
+      ],
+      "aip_tags": [
+        "agent-skills",
+        "ai-scientist",
+        "bioinformatics",
+        "chemoinformatics",
+        "claude"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T18:38:16Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:38:16Z",
+        "source_commit_sha": "6980fe5618ebe6841bc17946baf10e2be4298569",
+        "source_file": "README.md",
+        "source_license": "NOASSERTION",
+        "source_repository": "vinta/awesome-python",
+        "source_url": "https://github.com/vinta/awesome-python"
       }
     }
   ]

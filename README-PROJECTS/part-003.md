@@ -2,6 +2,10 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [fastapi-security](https://github.com/jacobsvante/fastapi-security) — Security and Privacy — Public GitHub software project in Security and Privacy.
+- [fastapi-users](https://github.com/fastapi-users/fastapi-users) — Other Software — Public GitHub software project in Other Software.
+- [fastapi\_login](https://github.com/maxrdu/fastapi_login) — Other Software — Public GitHub software project in Other Software.
+- [fastapi\_simple\_security](https://github.com/mrtolkien/fastapi_simple_security) — Security and Privacy — Public GitHub software project in Security and Privacy.
 - [FastCSV](https://github.com/osiegmar/FastCSV) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [fbctf](https://github.com/facebookarchive/fbctf) — Security and Privacy — Platform to host Capture the Flag competitions
 - [fd](https://github.com/sharkdp/fd) — Developer Tools — Public GitHub software project in Developer Tools.
@@ -98,7 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [gruvbox](https://github.com/morhetz/gruvbox) — Other Software — Public GitHub software project in Other Software.
 - [h2database](https://github.com/h2database/h2database) — Data and Databases — Public GitHub software project in Data and Databases.
 - [haaukins](https://github.com/aau-network-security/haaukins) — Games — A Highly Accessible and Automated Virtualization Platform for Security Education
-- [hack-the-arch](https://github.com/mcpa-stlouis/hack-the-arch) — Other Software — Welcome to HackTheArch! A free open source scoring server for cyber Capture the Flag competitions!
-- [hapi-graphql](https://github.com/SimonDegraeve/hapi-graphql) — Other Software — Public GitHub software project in Other Software.
-- [hapi-plugin-graphiql](https://github.com/rse/hapi-plugin-graphiql) — Other Software — Public GitHub software project in Other Software.
-- [has](https://github.com/kdabir/has) — Developer Tools — Public GitHub software project in Developer Tools.

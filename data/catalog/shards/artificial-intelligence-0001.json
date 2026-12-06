@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T18:36:47Z",
+  "generated_at": "2026-12-06T18:38:40Z",
   "category": "Artificial Intelligence",
   "offset": 0,
-  "count": 69,
+  "count": 74,
   "projects": [
     {
       "repository_id": 110535597,
@@ -618,6 +618,55 @@
       }
     },
     {
+      "repository_id": 710601088,
+      "name": "crewAI",
+      "url": "https://github.com/crewAIInc/crewAI",
+      "description": "Public GitHub software project in Artificial Intelligence.",
+      "github_description": "",
+      "category": "Artificial Intelligence",
+      "topics": [
+        "agents",
+        "ai",
+        "ai-agents",
+        "aiagentframework",
+        "llms"
+      ],
+      "github_topics": [
+        "agents",
+        "ai",
+        "ai-agents",
+        "aiagentframework",
+        "llms"
+      ],
+      "aip_tags": [
+        "agents",
+        "ai",
+        "ai-agents",
+        "aiagentframework",
+        "llms"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T18:38:16Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:38:16Z",
+        "source_commit_sha": "6980fe5618ebe6841bc17946baf10e2be4298569",
+        "source_file": "README.md",
+        "source_license": "NOASSERTION",
+        "source_repository": "vinta/awesome-python",
+        "source_url": "https://github.com/vinta/awesome-python"
+      }
+    },
+    {
       "repository_id": 1323230693,
       "name": "crewai-go",
       "url": "https://github.com/rhgs/crewai-go",
@@ -780,6 +829,55 @@
         "source_license": "MIT",
         "discovered_at": "2026-12-05T15:42:49Z",
         "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 1125333206,
+      "name": "django-ai-plugins",
+      "url": "https://github.com/vintasoftware/django-ai-plugins",
+      "description": "Public GitHub software project in Artificial Intelligence.",
+      "github_description": "",
+      "category": "Artificial Intelligence",
+      "topics": [
+        "ai-agents",
+        "claude-code",
+        "django-ai-boost",
+        "opencode",
+        "opencode-ai"
+      ],
+      "github_topics": [
+        "ai-agents",
+        "claude-code",
+        "django-ai-boost",
+        "opencode",
+        "opencode-ai"
+      ],
+      "aip_tags": [
+        "ai-agents",
+        "claude-code",
+        "django-ai-boost",
+        "opencode",
+        "opencode-ai"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T18:38:16Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:38:16Z",
+        "source_commit_sha": "6980fe5618ebe6841bc17946baf10e2be4298569",
+        "source_file": "README.md",
+        "source_license": "NOASSERTION",
+        "source_repository": "vinta/awesome-python",
+        "source_url": "https://github.com/vinta/awesome-python"
       }
     },
     {
@@ -1570,6 +1668,55 @@
       }
     },
     {
+      "repository_id": 552661142,
+      "name": "langchain",
+      "url": "https://github.com/langchain-ai/langchain",
+      "description": "Public GitHub software project in Artificial Intelligence.",
+      "github_description": "",
+      "category": "Artificial Intelligence",
+      "topics": [
+        "agents",
+        "ai",
+        "ai-agents",
+        "anthropic",
+        "chatgpt"
+      ],
+      "github_topics": [
+        "agents",
+        "ai",
+        "ai-agents",
+        "anthropic",
+        "chatgpt"
+      ],
+      "aip_tags": [
+        "agents",
+        "ai",
+        "ai-agents",
+        "anthropic",
+        "chatgpt"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T18:38:16Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:38:16Z",
+        "source_commit_sha": "6980fe5618ebe6841bc17946baf10e2be4298569",
+        "source_file": "README.md",
+        "source_license": "NOASSERTION",
+        "source_repository": "vinta/awesome-python",
+        "source_url": "https://github.com/vinta/awesome-python"
+      }
+    },
+    {
       "repository_id": 656264456,
       "name": "langchain4j",
       "url": "https://github.com/langchain4j/langchain4j",
@@ -1679,6 +1826,55 @@
         "source_license": "MIT",
         "discovered_at": "2026-12-05T15:42:49Z",
         "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 676672661,
+      "name": "langgraph",
+      "url": "https://github.com/langchain-ai/langgraph",
+      "description": "Public GitHub software project in Artificial Intelligence.",
+      "github_description": "",
+      "category": "Artificial Intelligence",
+      "topics": [
+        "agents",
+        "ai",
+        "ai-agents",
+        "chatgpt",
+        "deepagents"
+      ],
+      "github_topics": [
+        "agents",
+        "ai",
+        "ai-agents",
+        "chatgpt",
+        "deepagents"
+      ],
+      "aip_tags": [
+        "agents",
+        "ai",
+        "ai-agents",
+        "chatgpt",
+        "deepagents"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T18:38:16Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:38:16Z",
+        "source_commit_sha": "6980fe5618ebe6841bc17946baf10e2be4298569",
+        "source_file": "README.md",
+        "source_license": "NOASSERTION",
+        "source_repository": "vinta/awesome-python",
+        "source_url": "https://github.com/vinta/awesome-python"
       }
     },
     {
@@ -2442,6 +2638,55 @@
         "source_license": "CC0-1.0",
         "source_repository": "steven2358/awesome-generative-ai",
         "source_url": "https://github.com/steven2358/awesome-generative-ai"
+      }
+    },
+    {
+      "repository_id": 818331198,
+      "name": "pydantic-ai",
+      "url": "https://github.com/pydantic/pydantic-ai",
+      "description": "Public GitHub software project in Artificial Intelligence.",
+      "github_description": "",
+      "category": "Artificial Intelligence",
+      "topics": [
+        "agent-framework",
+        "genai",
+        "harness",
+        "harness-engineering",
+        "llm"
+      ],
+      "github_topics": [
+        "agent-framework",
+        "genai",
+        "harness",
+        "harness-engineering",
+        "llm"
+      ],
+      "aip_tags": [
+        "agent-framework",
+        "genai",
+        "harness",
+        "harness-engineering",
+        "llm"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T18:38:16Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:38:16Z",
+        "source_commit_sha": "6980fe5618ebe6841bc17946baf10e2be4298569",
+        "source_file": "README.md",
+        "source_license": "NOASSERTION",
+        "source_repository": "vinta/awesome-python",
+        "source_url": "https://github.com/vinta/awesome-python"
       }
     },
     {

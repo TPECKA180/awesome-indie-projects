@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T18:36:47Z",
+  "generated_at": "2026-12-06T18:38:40Z",
   "category": "Developer Tools",
   "offset": 0,
-  "count": 89,
+  "count": 90,
   "projects": [
     {
       "repository_id": 46560339,
@@ -52,6 +52,55 @@
         "source_license": "CC0-1.0",
         "source_repository": "sindresorhus/awesome-electron",
         "source_url": "https://github.com/sindresorhus/awesome-electron"
+      }
+    },
+    {
+      "repository_id": 1025856648,
+      "name": "agents",
+      "url": "https://github.com/wshobson/agents",
+      "description": "Public GitHub software project in Developer Tools.",
+      "github_description": "",
+      "category": "Developer Tools",
+      "topics": [
+        "agent-skills",
+        "agentic-ai",
+        "ai-agents",
+        "anthropic",
+        "antigravity"
+      ],
+      "github_topics": [
+        "agent-skills",
+        "agentic-ai",
+        "ai-agents",
+        "anthropic",
+        "antigravity"
+      ],
+      "aip_tags": [
+        "agent-skills",
+        "agentic-ai",
+        "ai-agents",
+        "anthropic",
+        "antigravity"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T18:38:16Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:38:16Z",
+        "source_commit_sha": "6980fe5618ebe6841bc17946baf10e2be4298569",
+        "source_file": "README.md",
+        "source_license": "NOASSERTION",
+        "source_repository": "vinta/awesome-python",
+        "source_url": "https://github.com/vinta/awesome-python"
       }
     },
     {

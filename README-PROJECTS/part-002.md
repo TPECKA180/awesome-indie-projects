@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [casbin-python-fastapi-casbin-auth](https://github.com/apache/casbin-python-fastapi-casbin-auth) — Web Applications — Public GitHub software project in Web Applications.
 - [cassandra](https://github.com/apache/cassandra) — Data and Databases — Public GitHub software project in Data and Databases.
 - [centraldogma](https://github.com/line/centraldogma) — Developer Tools — Public GitHub software project in Developer Tools.
 - [chatbot-ui](https://github.com/mckaywrigley/chatbot-ui) — Design — Public GitHub software project in Design.
@@ -13,6 +14,7 @@ Generated from `data/catalog/projects.json`.
 - [Chronicle-Map](https://github.com/OpenHFT/Chronicle-Map) — Other Software — Public GitHub software project in Other Software.
 - [circuit](https://github.com/slackhq/circuit) — Mobile Applications — Public GitHub software project in Mobile Applications.
 - [clai](https://github.com/baalimago/clai) — Artificial Intelligence — Command line artificial intelligence - Context engineering for terminal powerusers
+- [claude-agent-sdk-python](https://github.com/anthropics/claude-agent-sdk-python) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [claude-code-go](https://github.com/lancekrogers/claude-code-go) — Artificial Intelligence — Go SDK for Anthropic Claude Code CLI – unofficial Claude Code Go agent SDK
 - [clear-config-java](https://github.com/japgolly/clear-config-java) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [clickhouse-java](https://github.com/ClickHouse/clickhouse-java) — Other Software — Public GitHub software project in Other Software.
@@ -34,6 +36,7 @@ Generated from `data/catalog/projects.json`.
 - [cqengine-next](https://github.com/MSaifAsif/cqengine-next) — Other Software — Public GitHub software project in Other Software.
 - [create-release](https://github.com/actions/create-release) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [creddump](https://github.com/moyix/creddump) — Other Software — Automatically exported from code.google.com/p/creddump
+- [crewAI](https://github.com/crewAIInc/crewAI) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
 - [crewai-go](https://github.com/rhgs/crewai-go) — Artificial Intelligence — Orchestration of autonomous, collaborative AI agents in Go — an idiomatic Go port of CrewAI.
 - [CRUDGen](https://github.com/bariskokulu/CRUDGen) — Other Software — Public GitHub software project in Other Software.
 - [ctf-tools](https://github.com/zardus/ctf-tools) — Security and Privacy — Some setup scripts for security research tools.
@@ -61,6 +64,7 @@ Generated from `data/catalog/projects.json`.
 - [devops-config-generator](https://github.com/Gohar01/devops-config-generator) — Other Software — Public GitHub software project in Other Software.
 - [dgs-federation-example](https://github.com/Netflix/dgs-federation-example) — Other Software — Public GitHub software project in Other Software.
 - [direnv](https://github.com/direnv/direnv) — Developer Tools — Public GitHub software project in Developer Tools.
+- [django-ai-plugins](https://github.com/vintasoftware/django-ai-plugins) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
 - [dllinjector](https://github.com/OpenSecurityResearch/dllinjector) — Other Software — dll injection tool that implements various methods
 - [dmg-schematics](https://github.com/msinger/dmg-schematics) — Games — Public GitHub software project in Games.
 - [dnote](https://github.com/dnote/dnote) — Developer Tools — Public GitHub software project in Developer Tools.
@@ -98,7 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [fastapi-cloudauth](https://github.com/tokusumi/fastapi-cloudauth) — Other Software — Public GitHub software project in Other Software.
 - [fastapi-jwt-auth](https://github.com/IndominusByte/fastapi-jwt-auth) — Other Software — Public GitHub software project in Other Software.
 - [fastapi-permissions](https://github.com/holgi/fastapi-permissions) — Security and Privacy — Public GitHub software project in Security and Privacy.
-- [fastapi-security](https://github.com/jacobsvante/fastapi-security) — Security and Privacy — Public GitHub software project in Security and Privacy.
-- [fastapi-users](https://github.com/fastapi-users/fastapi-users) — Other Software — Public GitHub software project in Other Software.
-- [fastapi\_login](https://github.com/maxrdu/fastapi_login) — Other Software — Public GitHub software project in Other Software.
-- [fastapi\_simple\_security](https://github.com/mrtolkien/fastapi_simple_security) — Security and Privacy — Public GitHub software project in Security and Privacy.

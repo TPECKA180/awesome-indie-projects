@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T18:36:47Z",
+  "generated_at": "2026-12-06T18:38:40Z",
   "projects": [
     {
       "repository_id": 976661020,
@@ -28335,6 +28335,314 @@
         "nodejs"
       ],
       "url": "https://github.com/DavidAnson/markdownlint",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:38:16Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Artificial Intelligence",
+      "description": "Public GitHub software project in Artificial Intelligence.",
+      "name": "django-ai-plugins",
+      "owner_id": 5529080,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:38:16Z",
+        "source_commit_sha": "6980fe5618ebe6841bc17946baf10e2be4298569",
+        "source_file": "README.md",
+        "source_license": "NOASSERTION",
+        "source_repository": "vinta/awesome-python",
+        "source_url": "https://github.com/vinta/awesome-python"
+      },
+      "repository_id": 1125333206,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "ai-agents",
+        "claude-code",
+        "django-ai-boost",
+        "opencode",
+        "opencode-ai"
+      ],
+      "url": "https://github.com/vintasoftware/django-ai-plugins",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:38:16Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Science",
+      "description": "Public GitHub software project in Science.",
+      "name": "scientific-agent-skills",
+      "owner_id": 238572432,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:38:16Z",
+        "source_commit_sha": "6980fe5618ebe6841bc17946baf10e2be4298569",
+        "source_file": "README.md",
+        "source_license": "NOASSERTION",
+        "source_repository": "vinta/awesome-python",
+        "source_url": "https://github.com/vinta/awesome-python"
+      },
+      "repository_id": 1079456184,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "agent-skills",
+        "ai-scientist",
+        "bioinformatics",
+        "chemoinformatics",
+        "claude"
+      ],
+      "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:38:16Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "skills",
+      "owner_id": 1396951,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:38:16Z",
+        "source_commit_sha": "6980fe5618ebe6841bc17946baf10e2be4298569",
+        "source_file": "README.md",
+        "source_license": "NOASSERTION",
+        "source_repository": "vinta/awesome-python",
+        "source_url": "https://github.com/vinta/awesome-python"
+      },
+      "repository_id": 1128612043,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "tag-production"
+      ],
+      "url": "https://github.com/getsentry/skills",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:38:16Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Security and Privacy",
+      "description": "Public GitHub software project in Security and Privacy.",
+      "name": "skills",
+      "owner_id": 2314423,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:38:16Z",
+        "source_commit_sha": "6980fe5618ebe6841bc17946baf10e2be4298569",
+        "source_file": "README.md",
+        "source_license": "NOASSERTION",
+        "source_repository": "vinta/awesome-python",
+        "source_url": "https://github.com/vinta/awesome-python"
+      },
+      "repository_id": 1134447175,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "agent-skills"
+      ],
+      "url": "https://github.com/trailofbits/skills",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:38:16Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Developer Tools",
+      "description": "Public GitHub software project in Developer Tools.",
+      "name": "agents",
+      "owner_id": 553618,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:38:16Z",
+        "source_commit_sha": "6980fe5618ebe6841bc17946baf10e2be4298569",
+        "source_file": "README.md",
+        "source_license": "NOASSERTION",
+        "source_repository": "vinta/awesome-python",
+        "source_url": "https://github.com/vinta/awesome-python"
+      },
+      "repository_id": 1025856648,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "agent-skills",
+        "agentic-ai",
+        "ai-agents",
+        "anthropic",
+        "antigravity"
+      ],
+      "url": "https://github.com/wshobson/agents",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:38:16Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Artificial Intelligence",
+      "description": "Public GitHub software project in Artificial Intelligence.",
+      "name": "langchain",
+      "owner_id": 126733545,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:38:16Z",
+        "source_commit_sha": "6980fe5618ebe6841bc17946baf10e2be4298569",
+        "source_file": "README.md",
+        "source_license": "NOASSERTION",
+        "source_repository": "vinta/awesome-python",
+        "source_url": "https://github.com/vinta/awesome-python"
+      },
+      "repository_id": 552661142,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "agents",
+        "ai",
+        "ai-agents",
+        "anthropic",
+        "chatgpt"
+      ],
+      "url": "https://github.com/langchain-ai/langchain",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:38:16Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Artificial Intelligence",
+      "description": "Public GitHub software project in Artificial Intelligence.",
+      "name": "langgraph",
+      "owner_id": 126733545,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:38:16Z",
+        "source_commit_sha": "6980fe5618ebe6841bc17946baf10e2be4298569",
+        "source_file": "README.md",
+        "source_license": "NOASSERTION",
+        "source_repository": "vinta/awesome-python",
+        "source_url": "https://github.com/vinta/awesome-python"
+      },
+      "repository_id": 676672661,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "agents",
+        "ai",
+        "ai-agents",
+        "chatgpt",
+        "deepagents"
+      ],
+      "url": "https://github.com/langchain-ai/langgraph",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:38:16Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Artificial Intelligence",
+      "description": "Public GitHub software project in Artificial Intelligence.",
+      "name": "pydantic-ai",
+      "owner_id": 110818415,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:38:16Z",
+        "source_commit_sha": "6980fe5618ebe6841bc17946baf10e2be4298569",
+        "source_file": "README.md",
+        "source_license": "NOASSERTION",
+        "source_repository": "vinta/awesome-python",
+        "source_url": "https://github.com/vinta/awesome-python"
+      },
+      "repository_id": 818331198,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "agent-framework",
+        "genai",
+        "harness",
+        "harness-engineering",
+        "llm"
+      ],
+      "url": "https://github.com/pydantic/pydantic-ai",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:38:16Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Artificial Intelligence",
+      "description": "Public GitHub software project in Artificial Intelligence.",
+      "name": "crewAI",
+      "owner_id": 170677839,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:38:16Z",
+        "source_commit_sha": "6980fe5618ebe6841bc17946baf10e2be4298569",
+        "source_file": "README.md",
+        "source_license": "NOASSERTION",
+        "source_repository": "vinta/awesome-python",
+        "source_url": "https://github.com/vinta/awesome-python"
+      },
+      "repository_id": 710601088,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "agents",
+        "ai",
+        "ai-agents",
+        "aiagentframework",
+        "llms"
+      ],
+      "url": "https://github.com/crewAIInc/crewAI",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:38:16Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Libraries and Frameworks",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "name": "claude-agent-sdk-python",
+      "owner_id": 76263028,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:38:16Z",
+        "source_commit_sha": "6980fe5618ebe6841bc17946baf10e2be4298569",
+        "source_file": "README.md",
+        "source_license": "NOASSERTION",
+        "source_repository": "vinta/awesome-python",
+        "source_url": "https://github.com/vinta/awesome-python"
+      },
+      "repository_id": 1000486904,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "library"
+      ],
+      "url": "https://github.com/anthropics/claude-agent-sdk-python",
       "verification_status": "Discovered"
     }
   ]

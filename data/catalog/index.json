@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T18:36:47Z",
-  "count": 705,
+  "generated_at": "2026-12-06T18:38:40Z",
+  "count": 715,
   "shard_size": 500,
   "categories": [
     {
       "category": "Artificial Intelligence",
       "slug": "artificial-intelligence",
-      "count": 69,
+      "count": 74,
       "shards": [
         {
           "path": "data/catalog/shards/artificial-intelligence-0001.json",
-          "count": 69
+          "count": 74
         }
       ]
     },
@@ -63,11 +63,11 @@
     {
       "category": "Developer Tools",
       "slug": "developer-tools",
-      "count": 89,
+      "count": 90,
       "shards": [
         {
           "path": "data/catalog/shards/developer-tools-0001.json",
-          "count": 89
+          "count": 90
         }
       ]
     },
@@ -102,11 +102,11 @@
     {
       "category": "Libraries and Frameworks",
       "slug": "libraries-and-frameworks",
-      "count": 86,
+      "count": 87,
       "shards": [
         {
           "path": "data/catalog/shards/libraries-and-frameworks-0001.json",
-          "count": 86
+          "count": 87
         }
       ]
     },
@@ -152,11 +152,11 @@
     {
       "category": "Other Software",
       "slug": "other-software",
-      "count": 247,
+      "count": 248,
       "shards": [
         {
           "path": "data/catalog/shards/other-software-0001.json",
-          "count": 247
+          "count": 248
         }
       ]
     },
@@ -174,22 +174,22 @@
     {
       "category": "Science",
       "slug": "science",
-      "count": 1,
+      "count": 2,
       "shards": [
         {
           "path": "data/catalog/shards/science-0001.json",
-          "count": 1
+          "count": 2
         }
       ]
     },
     {
       "category": "Security and Privacy",
       "slug": "security-and-privacy",
-      "count": 54,
+      "count": 55,
       "shards": [
         {
           "path": "data/catalog/shards/security-and-privacy-0001.json",
-          "count": 54
+          "count": 55
         }
       ]
     },
