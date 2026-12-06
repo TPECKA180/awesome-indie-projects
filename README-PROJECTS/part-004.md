@@ -2,9 +2,14 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [otellix](https://github.com/oluwajubelo1/otellix) — Artificial Intelligence — OpenTelemetry-native LLM cost tracking, per-user budgets and prompt analytics for Go, with a Laravel Go package and Gin, Echo and Fiber middleware.
+- [oto](https://github.com/ebitengine/oto) — Multimedia — ♪ A low-level library to play sound on multiple platforms ♪
+- [owner](https://github.com/matteobaccan/owner) — Other Software — Public GitHub software project in Other Software.
+- [padding-oracle-attacker](https://github.com/KishanBagaria/padding-oracle-attacker) — Security and Privacy — 🔓 CLI tool and library to execute padding oracle attacks easily, with support for concurrent network requests and an elegant UI.
 - [palantir-java-format](https://github.com/palantir/palantir-java-format) — Other Software — A modern, lambda-friendly, 120 character Java formatter.
 - [papercolor-theme](https://github.com/NLKNguyen/papercolor-theme) — Design — Public GitHub software project in Design.
 - [patator](https://github.com/lanjelot/patator) — Design — Patator is a multi-purpose brute-forcer, with a modular design and a flexible usage.
+- [pcollections](https://github.com/hrldcpr/pcollections) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [peda](https://github.com/longld/peda) — Other Software — PEDA - Python Exploit Development Assistance for GDB
 - [php-censor](https://github.com/php-censor/php-censor) — Other Software — Public GitHub software project in Other Software.
 - [picocli](https://github.com/remkop/picocli) — Developer Tools — Picocli is a modern framework for building powerful, user-friendly, GraalVM-enabled command line apps with ease. It supports colors, autocompletion, subcommands, and more. In 1 source file so apps can include as source & avoid adding a depe
@@ -34,6 +39,7 @@ Generated from `data/catalog/projects.json`.
 - [remap](https://github.com/remondis-it/remap) — Libraries and Frameworks — A declarative mapping library to simplify testable object mappings.
 - [revapi](https://github.com/revapi/revapi) — Libraries and Frameworks — Revapi is an API analysis and change tracking tool written in Java. Its focus is mainly on Java language itself but it has been specifically designed to not be limited to just Java. API is much more than just java classes - also various con
 - [rewrite](https://github.com/openrewrite/rewrite) — Other Software — Automated mass refactoring of source code.
+- [RoaringBitmap](https://github.com/RoaringBitmap/RoaringBitmap) — Other Software — Public GitHub software project in Other Software.
 - [RootTheBox](https://github.com/moloch--/RootTheBox) — Security and Privacy — A Game of Hackers (CTF Scoreboard & Game Manager)
 - [ROPgadget](https://github.com/JonathanSalwan/ROPgadget) — Other Software — This tool lets you search your gadgets on your binaries to facilitate your ROP exploitation. ROPgadget supports ELF, PE and Mach-O format on x86, x64, ARM, ARM64, PowerPC, SPARC, MIPS, RISC-V 64, and RISC-V Compressed architectures.
 - [roseau](https://github.com/alien-tools/roseau) — Libraries and Frameworks — Fast and accurate API breaking change and compatibility analysis of Java libraries.
@@ -42,6 +48,7 @@ Generated from `data/catalog/projects.json`.
 - [rsatool](https://github.com/ius/rsatool) — Other Software — rsatool can be used to calculate RSA and RSA-CRT parameters
 - [run-book-template](https://github.com/SkeltonThatcher/run-book-template) — Other Software — Public GitHub software project in Other Software.
 - [scorebot](https://github.com/legitbs/scorebot) — Other Software — Public GitHub software project in Other Software.
+- [scriptella-etl](https://github.com/scriptella/scriptella-etl) — Data and Databases — Public GitHub software project in Data and Databases.
 - [sealed-env](https://github.com/davidalmeidac/sealed-env) — Security and Privacy — Public GitHub software project in Security and Privacy.
 - [SecGen](https://github.com/cliffe/SecGen) — Security and Privacy — Create randomly insecure VMs
 - [semantic-search](https://github.com/DavidBelicza/semantic-search) — Data and Databases — 👀 Semantic search over PDF, Markdown, and source code; chunks and indexes files into AI embeddings in a vector database for meaning-based search.
@@ -49,10 +56,12 @@ Generated from `data/catalog/projects.json`.
 - [shell-plus-plus](https://github.com/alexst07/shell-plus-plus) — Developer Tools — Public GitHub software project in Developer Tools.
 - [shellbags](https://github.com/williballenthin/shellbags) — Other Software — Cross-platform, open-source shellbag parser
 - [shenv](https://github.com/shenv/shenv) — Developer Tools — Public GitHub software project in Developer Tools.
+- [siddhi](https://github.com/siddhi-io/siddhi) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [simple-openai](https://github.com/sashirestela/simple-openai) — Artificial Intelligence — A Java library to use the OpenAI Api in the simplest possible way.
 - [simpleci](https://github.com/lewbor/simpleci) — Other Software — Public GitHub software project in Other Software.
 - [skillreaper](https://github.com/thousandflowers/skillreaper) — Developer Tools — Cut context bloat in your AI-agent stack: find and safely prune unused skills, MCP servers and subagents from real transcript evidence
 - [SmartDeblur](https://github.com/Y-Vladimir/SmartDeblur) — Other Software — Restoration of defocused and blurred photos/images
+- [smooks](https://github.com/smooks/smooks) — Data and Databases — Public GitHub software project in Data and Databases.
 - [snip](https://github.com/edouard-claude/snip) — Developer Tools — CLI proxy that reduces LLM token usage by 60-90%. Declarative YAML filters for Claude Code, Cursor, Copilot, Gemini. rtk alternative in Go.
 - [sonar-java](https://github.com/SonarSource/sonar-java) — Security and Privacy — :coffee: SonarSource Static Analyzer for Java Code Quality and Security
 - [spoon](https://github.com/INRIA/spoon) — Libraries and Frameworks — Spoon is a metaprogramming library to analyze and transform Java source code. :spoon: is made with :heart:, :beers: and :sparkles:. It parses source files to build a well-designed AST with powerful analysis and transformation API.
@@ -66,6 +75,7 @@ Generated from `data/catalog/projects.json`.
 - [stegextract](https://github.com/evyatarmeged/stegextract) — Security and Privacy — Detect hidden files and text in images
 - [storm](https://github.com/apache/storm) — Other Software — Public GitHub software project in Other Software.
 - [supercov](https://github.com/supercorp-ai/supercov) — Security and Privacy — Coverage for coding agents
+- [tablesaw](https://github.com/jtablesaw/tablesaw) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
 - [tads-boilerplate](https://github.com/thomvaill/tads-boilerplate) — Other Software — Public GitHub software project in Other Software.
 - [taikai](https://github.com/enofex/taikai) — Libraries and Frameworks — Taikai is an extension of the popular ArchUnit library, offering a comprehensive suite of predefined rules and checks tailored for various technologies.🌟 Star if you like it!
 - [TelegramBots](https://github.com/rubenlagus/TelegramBots) — Libraries and Frameworks — Java library to create bots using Telegram Bots API
@@ -92,7 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [wiredoctor](https://github.com/ddsha441981/wiredoctor) — Other Software — 🩺 Zero-intrusion runtime diagnostic and architectural analyzer for Spring Boot. Automatically detects cyclic dependencies, proxy overheads, and startup bottlenecks with an interactive physics-based HTML dashboard.
 - [xortool](https://github.com/hellman/xortool) — Security and Privacy — A tool to analyze multi-byte xor cipher
 - [yash](https://github.com/magicant/yash) — Developer Tools — Public GitHub software project in Developer Tools.
-- [yersinia](https://github.com/tomac/yersinia) — Libraries and Frameworks — A framework for layer 2 attacks
-- [z3](https://github.com/Z3Prover/z3) — Other Software — The Z3 Theorem Prover
-- [zenflow](https://github.com/zendev-sh/zenflow) — Artificial Intelligence — Multi-agent orchestration & workflow engine. Declarative YAML workflows, LLM coordinator with hub-and-spoke mailboxes, race-safe delivery. One YAML file, one Go binary. Runs on any goai-supported provider.
-- [zsteg](https://github.com/zed-0xff/zsteg) — Data and Databases — detect stegano-hidden data in PNG & BMP

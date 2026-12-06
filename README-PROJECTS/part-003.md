@@ -2,6 +2,9 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [java-genai](https://github.com/googleapis/java-genai) — Artificial Intelligence — Google Gen AI Java SDK provides an interface for developers to integrate Google's generative models into their Java applications.
+- [java-operator-sdk](https://github.com/operator-framework/java-operator-sdk) — Libraries and Frameworks — Java SDK for building Kubernetes Operators
+- [java-sdk](https://github.com/modelcontextprotocol/java-sdk) — Libraries and Frameworks — The official Java SDK for Model Context Protocol servers and clients. Maintained in collaboration with Spring AI
 - [javacc](https://github.com/javacc/javacc) — Other Software — Public GitHub software project in Other Software.
 - [javacv](https://github.com/bytedeco/javacv) — Other Software — Public GitHub software project in Other Software.
 - [Javadoc-publisher.yml](https://github.com/MathieuSoysal/Javadoc-publisher.yml) — Other Software — Generate Javadoc from your maven/gradle project and deploy it with GitHub Page.
@@ -97,8 +100,5 @@ Generated from `data/catalog/projects.json`.
 - [one-light-syntax](https://github.com/atom/one-light-syntax) — Other Software — Public GitHub software project in Other Software.
 - [one\_gadget](https://github.com/david942j/one_gadget) — Security and Privacy — The best tool for finding one gadget RCE in libc.so.6
 - [opencrud](https://github.com/opencrud/opencrud) — Data and Databases — Public GitHub software project in Data and Databases.
+- [OpenRefine](https://github.com/OpenRefine/OpenRefine) — Data and Databases — Public GitHub software project in Data and Databases.
 - [opentaint](https://github.com/seqra/opentaint) — Security and Privacy — The open source taint analysis engine. A formal dataflow analysis tool you can customize and self-host, built so AI agents drive your application security analysis without burning tokens on every scan. AI-ready open source alternative to Se
-- [otellix](https://github.com/oluwajubelo1/otellix) — Artificial Intelligence — OpenTelemetry-native LLM cost tracking, per-user budgets and prompt analytics for Go, with a Laravel Go package and Gin, Echo and Fiber middleware.
-- [oto](https://github.com/ebitengine/oto) — Multimedia — ♪ A low-level library to play sound on multiple platforms ♪
-- [owner](https://github.com/matteobaccan/owner) — Other Software — Public GitHub software project in Other Software.
-- [padding-oracle-attacker](https://github.com/KishanBagaria/padding-oracle-attacker) — Security and Privacy — 🔓 CLI tool and library to execute padding oracle attacks easily, with support for concurrent network requests and an elegant UI.

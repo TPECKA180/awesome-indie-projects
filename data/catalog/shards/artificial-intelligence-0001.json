@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T14:45:07Z",
+  "generated_at": "2026-12-06T15:25:21Z",
   "category": "Artificial Intelligence",
   "offset": 0,
-  "count": 43,
+  "count": 44,
   "projects": [
     {
       "repository_id": 976661020,
@@ -2156,6 +2156,46 @@
         "source_license": "CC-BY-SA-4.0",
         "discovered_at": "2026-12-05T15:28:48Z",
         "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 48880766,
+      "name": "tablesaw",
+      "url": "https://github.com/jtablesaw/tablesaw",
+      "description": "Public GitHub software project in Artificial Intelligence.",
+      "github_description": "",
+      "category": "Artificial Intelligence",
+      "topics": [
+        "library",
+        "open-source"
+      ],
+      "github_topics": [
+        "library",
+        "open-source"
+      ],
+      "aip_tags": [
+        "library",
+        "open-source"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T08:17:25Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.0",
+        "discovered_at": "2026-12-06T08:17:25Z",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_file": "README.md",
+        "source_license": "CC-BY-SA-4.0",
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java"
       }
     },
     {
