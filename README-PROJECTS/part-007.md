@@ -2,6 +2,14 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [rewrite](https://github.com/openrewrite/rewrite) — Other Software — Automated mass refactoring of source code.
+- [ripgrep](https://github.com/BurntSushi/ripgrep) — Developer Tools — Public GitHub software project in Developer Tools.
+- [RoaringBitmap](https://github.com/RoaringBitmap/RoaringBitmap) — Other Software — Public GitHub software project in Other Software.
+- [rocks.nvim](https://github.com/lumen-oss/rocks.nvim) — Developer Tools — Public GitHub software project in Developer Tools.
+- [RootTheBox](https://github.com/moloch--/RootTheBox) — Security and Privacy — A Game of Hackers (CTF Scoreboard & Game Manager)
+- [ROPgadget](https://github.com/JonathanSalwan/ROPgadget) — Other Software — This tool lets you search your gadgets on your binaries to facilitate your ROP exploitation. ROPgadget supports ELF, PE and Mach-O format on x86, x64, ARM, ARM64, PowerPC, SPARC, MIPS, RISC-V 64, and RISC-V Compressed architectures.
+- [roseau](https://github.com/alien-tools/roseau) — Libraries and Frameworks — Fast and accurate API breaking change and compatibility analysis of Java libraries.
+- [routex](https://github.com/Ad3bay0c/routex) — Artificial Intelligence — Lightweight AI agent runtime for Go. Define multi-agent crews in YAML, run them with goroutines and channels, and let the runtime handle scheduling, parallelism, retries, and observability — without leaving the Go ecosystem.
 - [RsaCtfTool](https://github.com/RsaCtfTool/RsaCtfTool) — Security and Privacy — RSA attack tool (mainly for ctf) - retrieve private key from weak public key and/or uncipher data
 - [rsatool](https://github.com/ius/rsatool) — Other Software — rsatool can be used to calculate RSA and RSA-CRT parameters
 - [rtc3test](https://github.com/aaaaaa123456789/rtc3test) — Games — Public GitHub software project in Games.
@@ -94,11 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [Tensorflow-101](https://github.com/sjchoi86/Tensorflow-101) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
 - [TensorFlow-Examples](https://github.com/aymericdamien/TensorFlow-Examples) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
 - [tensorflow-on-raspberry-pi](https://github.com/samjabrahams/tensorflow-on-raspberry-pi) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
-- [Tensorflow-Project-Template](https://github.com/mgsalem/Tensorflow-Project-Template) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
-- [TensorFlow-SIRDS](https://github.com/Mazecreator/TensorFlow-SIRDS) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
-- [TensorFlow-Tutorials](https://github.com/nlintz/TensorFlow-Tutorials) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
-- [TensorFlow-Tutorials](https://github.com/Hvass-Labs/TensorFlow-Tutorials) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
-- [TensorFlow-World](https://github.com/astorfi/TensorFlow-World) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
-- [TensorFlow\_Exercises](https://github.com/terryum/TensorFlow_Exercises) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
-- [tensorflow\_tutorials](https://github.com/pkmital/tensorflow_tutorials) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
-- [terminal-AdvancedNewFile](https://github.com/tanrax/terminal-AdvancedNewFile) — Other Software — Public GitHub software project in Other Software.

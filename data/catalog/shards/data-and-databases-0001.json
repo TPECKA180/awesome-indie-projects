@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T18:50:30Z",
+  "generated_at": "2026-12-06T18:54:32Z",
   "category": "Data and Databases",
   "offset": 0,
-  "count": 59,
+  "count": 66,
   "projects": [
     {
       "repository_id": 1275391149,
@@ -230,6 +230,55 @@
       }
     },
     {
+      "repository_id": 535584328,
+      "name": "audax-data-manager",
+      "url": "https://github.com/commandprompt/audax-data-manager",
+      "description": "Public GitHub software project in Data and Databases.",
+      "github_description": "",
+      "category": "Data and Databases",
+      "topics": [
+        "autocomplete",
+        "database",
+        "database-backup",
+        "database-client",
+        "database-management"
+      ],
+      "github_topics": [
+        "autocomplete",
+        "database",
+        "database-backup",
+        "database-client",
+        "database-management"
+      ],
+      "aip_tags": [
+        "autocomplete",
+        "database",
+        "database-backup",
+        "database-client",
+        "database-management"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T18:54:13Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:54:13Z",
+        "source_commit_sha": "cf91cac12b21903949f054107a6c7b559765764d",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "dhamaniasad/awesome-postgres",
+        "source_url": "https://github.com/dhamaniasad/awesome-postgres"
+      }
+    },
+    {
       "repository_id": 190206784,
       "name": "autobase",
       "url": "https://github.com/autobase-tech/autobase",
@@ -430,6 +479,55 @@
         "source_license": "CC-BY-SA-4.0",
         "source_repository": "akullpp/awesome-java",
         "source_url": "https://github.com/akullpp/awesome-java"
+      }
+    },
+    {
+      "repository_id": 325733195,
+      "name": "dekart",
+      "url": "https://github.com/dekart-xyz/dekart",
+      "description": "Public GitHub software project in Data and Databases.",
+      "github_description": "",
+      "category": "Data and Databases",
+      "topics": [
+        "analytics",
+        "athena",
+        "bigquey",
+        "deck-gl",
+        "gis-platform"
+      ],
+      "github_topics": [
+        "analytics",
+        "athena",
+        "bigquey",
+        "deck-gl",
+        "gis-platform"
+      ],
+      "aip_tags": [
+        "analytics",
+        "athena",
+        "bigquey",
+        "deck-gl",
+        "gis-platform"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T18:54:13Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:54:13Z",
+        "source_commit_sha": "cf91cac12b21903949f054107a6c7b559765764d",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "dhamaniasad/awesome-postgres",
+        "source_url": "https://github.com/dhamaniasad/awesome-postgres"
       }
     },
     {
@@ -1494,6 +1592,55 @@
       }
     },
     {
+      "repository_id": 960994846,
+      "name": "orca-q",
+      "url": "https://github.com/cin12211/orca-q",
+      "description": "Public GitHub software project in Data and Databases.",
+      "github_description": "",
+      "category": "Data and Databases",
+      "topics": [
+        "dbms",
+        "electron",
+        "mariadb",
+        "mysql",
+        "nuxt"
+      ],
+      "github_topics": [
+        "dbms",
+        "electron",
+        "mariadb",
+        "mysql",
+        "nuxt"
+      ],
+      "aip_tags": [
+        "dbms",
+        "electron",
+        "mariadb",
+        "mysql",
+        "nuxt"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T18:54:13Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:54:13Z",
+        "source_commit_sha": "cf91cac12b21903949f054107a6c7b559765764d",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "dhamaniasad/awesome-postgres",
+        "source_url": "https://github.com/dhamaniasad/awesome-postgres"
+      }
+    },
+    {
       "repository_id": 51014260,
       "name": "PAF",
       "url": "https://github.com/ClusterLabs/PAF",
@@ -1874,6 +2021,43 @@
       }
     },
     {
+      "repository_id": 884043225,
+      "name": "postgres-backup-oss",
+      "url": "https://github.com/isaced/postgres-backup-oss",
+      "description": "Public GitHub software project in Data and Databases.",
+      "github_description": "",
+      "category": "Data and Databases",
+      "topics": [
+        "database"
+      ],
+      "github_topics": [
+        "database"
+      ],
+      "aip_tags": [
+        "database"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T18:54:13Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:54:13Z",
+        "source_commit_sha": "cf91cac12b21903949f054107a6c7b559765764d",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "dhamaniasad/awesome-postgres",
+        "source_url": "https://github.com/dhamaniasad/awesome-postgres"
+      }
+    },
+    {
       "repository_id": 5349565,
       "name": "presto",
       "url": "https://github.com/prestodb/presto",
@@ -2026,6 +2210,55 @@
       "provenance": {
         "classification_version": "1.1.7",
         "discovered_at": "2026-12-06T17:07:47Z",
+        "source_commit_sha": "cf91cac12b21903949f054107a6c7b559765764d",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "dhamaniasad/awesome-postgres",
+        "source_url": "https://github.com/dhamaniasad/awesome-postgres"
+      }
+    },
+    {
+      "repository_id": 1312820588,
+      "name": "restoredrill",
+      "url": "https://github.com/ahmadpiran/restoredrill",
+      "description": "Public GitHub software project in Data and Databases.",
+      "github_description": "",
+      "category": "Data and Databases",
+      "topics": [
+        "backup",
+        "cli",
+        "compliance",
+        "devops",
+        "disaster-recovery"
+      ],
+      "github_topics": [
+        "backup",
+        "cli",
+        "compliance",
+        "devops",
+        "disaster-recovery"
+      ],
+      "aip_tags": [
+        "backup",
+        "cli",
+        "compliance",
+        "devops",
+        "disaster-recovery"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T18:54:13Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:54:13Z",
         "source_commit_sha": "cf91cac12b21903949f054107a6c7b559765764d",
         "source_file": "README.md",
         "source_license": "CC0-1.0",
@@ -2464,6 +2697,104 @@
         "source_license": "CC0-1.0",
         "source_repository": "JStumpp/awesome-android",
         "source_url": "https://github.com/JStumpp/awesome-android"
+      }
+    },
+    {
+      "repository_id": 7695747,
+      "name": "wal-e",
+      "url": "https://github.com/wal-e/wal-e",
+      "description": "Public GitHub software project in Data and Databases.",
+      "github_description": "",
+      "category": "Data and Databases",
+      "topics": [
+        "archiving",
+        "azure-blob",
+        "backup",
+        "backups",
+        "blob-store"
+      ],
+      "github_topics": [
+        "archiving",
+        "azure-blob",
+        "backup",
+        "backups",
+        "blob-store"
+      ],
+      "aip_tags": [
+        "archiving",
+        "azure-blob",
+        "backup",
+        "backups",
+        "blob-store"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T18:54:13Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:54:13Z",
+        "source_commit_sha": "cf91cac12b21903949f054107a6c7b559765764d",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "dhamaniasad/awesome-postgres",
+        "source_url": "https://github.com/dhamaniasad/awesome-postgres"
+      }
+    },
+    {
+      "repository_id": 95143992,
+      "name": "wal-g",
+      "url": "https://github.com/wal-g/wal-g",
+      "description": "Public GitHub software project in Data and Databases.",
+      "github_description": "",
+      "category": "Data and Databases",
+      "topics": [
+        "archiving",
+        "aws",
+        "aws-s3",
+        "azure",
+        "azure-storage"
+      ],
+      "github_topics": [
+        "archiving",
+        "aws",
+        "aws-s3",
+        "azure",
+        "azure-storage"
+      ],
+      "aip_tags": [
+        "archiving",
+        "aws",
+        "aws-s3",
+        "azure",
+        "azure-storage"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T18:54:13Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:54:13Z",
+        "source_commit_sha": "cf91cac12b21903949f054107a6c7b559765764d",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "dhamaniasad/awesome-postgres",
+        "source_url": "https://github.com/dhamaniasad/awesome-postgres"
       }
     },
     {

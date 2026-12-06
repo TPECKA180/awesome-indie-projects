@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T18:50:30Z",
+  "generated_at": "2026-12-06T18:54:32Z",
   "category": "Developer Tools",
   "offset": 0,
-  "count": 93,
+  "count": 94,
   "projects": [
     {
       "repository_id": 46560339,
@@ -1004,6 +1004,55 @@
         "source_license": "CC0-1.0",
         "source_repository": "alebcay/awesome-shell",
         "source_url": "https://github.com/alebcay/awesome-shell"
+      }
+    },
+    {
+      "repository_id": 961397640,
+      "name": "core",
+      "url": "https://github.com/NexQL-OSS/core",
+      "description": "Public GitHub software project in Developer Tools.",
+      "github_description": "",
+      "category": "Developer Tools",
+      "topics": [
+        "ai-agents",
+        "database-management",
+        "mcp-server",
+        "postgresql-extension",
+        "vscode"
+      ],
+      "github_topics": [
+        "ai-agents",
+        "database-management",
+        "mcp-server",
+        "postgresql-extension",
+        "vscode"
+      ],
+      "aip_tags": [
+        "ai-agents",
+        "database-management",
+        "mcp-server",
+        "postgresql-extension",
+        "vscode"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T18:54:13Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:54:13Z",
+        "source_commit_sha": "cf91cac12b21903949f054107a6c7b559765764d",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "dhamaniasad/awesome-postgres",
+        "source_url": "https://github.com/dhamaniasad/awesome-postgres"
       }
     },
     {

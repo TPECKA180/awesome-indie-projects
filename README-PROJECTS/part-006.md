@@ -2,6 +2,9 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [oceanic-next-color-scheme](https://github.com/voronianski/oceanic-next-color-scheme) — Other Software — Public GitHub software project in Other Software.
+- [og-aws](https://github.com/open-guides/og-aws) — Web Applications — Public GitHub software project in Web Applications.
+- [oidc](https://github.com/zitadel/oidc) — Libraries and Frameworks — Easy to use OpenID Connect client and server library written for Go and certified by the OpenID Foundation
 - [ojp](https://github.com/Open-J-Proxy/ojp) — Other Software — Public GitHub software project in Other Software.
 - [ok-bash](https://github.com/secretGeek/ok-bash) — Other Software — Public GitHub software project in Other Software.
 - [oksh](https://github.com/ibara/oksh) — Developer Tools — Public GitHub software project in Developer Tools.
@@ -16,6 +19,7 @@ Generated from `data/catalog/projects.json`.
 - [OpenRefine](https://github.com/OpenRefine/OpenRefine) — Data and Databases — Public GitHub software project in Data and Databases.
 - [opentaint](https://github.com/seqra/opentaint) — Security and Privacy — The open source taint analysis engine. A formal dataflow analysis tool you can customize and self-host, built so AI agents drive your application security analysis without burning tokens on every scan. AI-ready open source alternative to Se
 - [openwhisk](https://github.com/apache/openwhisk) — Other Software — Public GitHub software project in Other Software.
+- [orca-q](https://github.com/cin12211/orca-q) — Data and Databases — Public GitHub software project in Data and Databases.
 - [otellix](https://github.com/oluwajubelo1/otellix) — Artificial Intelligence — OpenTelemetry-native LLM cost tracking, per-user budgets and prompt analytics for Go, with a Laravel Go package and Gin, Echo and Fiber middleware.
 - [oto](https://github.com/ebitengine/oto) — Multimedia — ♪ A low-level library to play sound on multiple platforms ♪
 - [otp](https://github.com/erlang/otp) — Other Software — Public GitHub software project in Other Software.
@@ -34,10 +38,12 @@ Generated from `data/catalog/projects.json`.
 - [pear](https://github.com/holepunchto/pear) — Developer Tools — Public GitHub software project in Developer Tools.
 - [peda](https://github.com/longld/peda) — Other Software — PEDA - Python Exploit Development Assistance for GDB
 - [percol](https://github.com/mooz/percol) — Developer Tools — Public GitHub software project in Developer Tools.
+- [pg-backups-to-s3](https://github.com/Saicheg/pg-backups-to-s3) — Other Software — Public GitHub software project in Other Software.
 - [pg-status](https://github.com/krylosov-aa/pg-status) — Data and Databases — Public GitHub software project in Data and Databases.
 - [pg\_auto\_failover](https://github.com/hapostgres/pg_auto_failover) — Data and Databases — Public GitHub software project in Data and Databases.
 - [pg\_back](https://github.com/orgrim/pg_back) — Other Software — Public GitHub software project in Other Software.
 - [pg\_probackup](https://github.com/postgrespro/pg_probackup) — Other Software — Public GitHub software project in Other Software.
+- [pgbackup-sidecar](https://github.com/Musab520/pgbackup-sidecar) — Other Software — Public GitHub software project in Other Software.
 - [pgbackweb](https://github.com/eduardolat/pgbackweb) — Data and Databases — Public GitHub software project in Data and Databases.
 - [pghoard](https://github.com/Aiven-Open/pghoard) — Other Software — Public GitHub software project in Other Software.
 - [pglookout](https://github.com/Aiven-Open/pglookout) — Other Software — Public GitHub software project in Other Software.
@@ -57,6 +63,7 @@ Generated from `data/catalog/projects.json`.
 - [polyglot-maven](https://github.com/takari/polyglot-maven) — Other Software — Support alternative markup for Apache Maven POM files
 - [portabase](https://github.com/Portabase/portabase) — Data and Databases — Public GitHub software project in Data and Databases.
 - [portaudio](https://github.com/gordonklaus/portaudio) — Libraries and Frameworks — Go bindings for the PortAudio audio I/O library
+- [postgres-backup-oss](https://github.com/isaced/postgres-backup-oss) — Data and Databases — Public GitHub software project in Data and Databases.
 - [presto](https://github.com/prestodb/presto) — Data and Databases — Public GitHub software project in Data and Databases.
 - [prettier-vscode](https://github.com/prettier/prettier-vscode) — Developer Tools — Public GitHub software project in Developer Tools.
 - [prettytensor](https://github.com/google/prettytensor) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
@@ -93,12 +100,5 @@ Generated from `data/catalog/projects.json`.
 - [remap](https://github.com/remondis-it/remap) — Libraries and Frameworks — A declarative mapping library to simplify testable object mappings.
 - [repmgr](https://github.com/EnterpriseDB/repmgr) — Data and Databases — Public GitHub software project in Data and Databases.
 - [resh](https://github.com/curusarn/resh) — Desktop Applications — Public GitHub software project in Desktop Applications.
+- [restoredrill](https://github.com/ahmadpiran/restoredrill) — Data and Databases — Public GitHub software project in Data and Databases.
 - [revapi](https://github.com/revapi/revapi) — Libraries and Frameworks — Revapi is an API analysis and change tracking tool written in Java. Its focus is mainly on Java language itself but it has been specifically designed to not be limited to just Java. API is much more than just java classes - also various con
-- [rewrite](https://github.com/openrewrite/rewrite) — Other Software — Automated mass refactoring of source code.
-- [ripgrep](https://github.com/BurntSushi/ripgrep) — Developer Tools — Public GitHub software project in Developer Tools.
-- [RoaringBitmap](https://github.com/RoaringBitmap/RoaringBitmap) — Other Software — Public GitHub software project in Other Software.
-- [rocks.nvim](https://github.com/lumen-oss/rocks.nvim) — Developer Tools — Public GitHub software project in Developer Tools.
-- [RootTheBox](https://github.com/moloch--/RootTheBox) — Security and Privacy — A Game of Hackers (CTF Scoreboard & Game Manager)
-- [ROPgadget](https://github.com/JonathanSalwan/ROPgadget) — Other Software — This tool lets you search your gadgets on your binaries to facilitate your ROP exploitation. ROPgadget supports ELF, PE and Mach-O format on x86, x64, ARM, ARM64, PowerPC, SPARC, MIPS, RISC-V 64, and RISC-V Compressed architectures.
-- [roseau](https://github.com/alien-tools/roseau) — Libraries and Frameworks — Fast and accurate API breaking change and compatibility analysis of Java libraries.
-- [routex](https://github.com/Ad3bay0c/routex) — Artificial Intelligence — Lightweight AI agent runtime for Go. Define multi-agent crews in YAML, run them with goroutines and channels, and let the runtime handle scheduling, parallelism, retries, and observability — without leaving the Go ecosystem.

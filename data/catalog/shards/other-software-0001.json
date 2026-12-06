@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T18:50:30Z",
+  "generated_at": "2026-12-06T18:54:32Z",
   "category": "Other Software",
   "offset": 0,
-  "count": 267,
+  "count": 269,
   "projects": [
     {
       "repository_id": 132848090,
@@ -8229,6 +8229,43 @@
       }
     },
     {
+      "repository_id": 992576608,
+      "name": "pg-backups-to-s3",
+      "url": "https://github.com/Saicheg/pg-backups-to-s3",
+      "description": "Public GitHub software project in Other Software.",
+      "github_description": "",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "github_topics": [
+        "open-source"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T18:54:13Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:54:13Z",
+        "source_commit_sha": "cf91cac12b21903949f054107a6c7b559765764d",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "dhamaniasad/awesome-postgres",
+        "source_url": "https://github.com/dhamaniasad/awesome-postgres"
+      }
+    },
+    {
       "repository_id": 17669793,
       "name": "pg_back",
       "url": "https://github.com/orgrim/pg_back",
@@ -8307,6 +8344,43 @@
       "provenance": {
         "classification_version": "1.1.7",
         "discovered_at": "2026-12-06T18:09:13Z",
+        "source_commit_sha": "cf91cac12b21903949f054107a6c7b559765764d",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "dhamaniasad/awesome-postgres",
+        "source_url": "https://github.com/dhamaniasad/awesome-postgres"
+      }
+    },
+    {
+      "repository_id": 869146123,
+      "name": "pgbackup-sidecar",
+      "url": "https://github.com/Musab520/pgbackup-sidecar",
+      "description": "Public GitHub software project in Other Software.",
+      "github_description": "",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "github_topics": [
+        "open-source"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T18:54:13Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:54:13Z",
         "source_commit_sha": "cf91cac12b21903949f054107a6c7b559765764d",
         "source_file": "README.md",
         "source_license": "CC0-1.0",

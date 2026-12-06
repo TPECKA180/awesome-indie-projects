@@ -2,6 +2,9 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [fastapi-amis-admin](https://github.com/amisadmin/fastapi-amis-admin) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
+- [fastapi-auth](https://github.com/dmontagu/fastapi-auth) — Other Software — Public GitHub software project in Other Software.
+- [fastapi-azure-auth](https://github.com/vibber-ai/fastapi-azure-auth) — Security and Privacy — Public GitHub software project in Security and Privacy.
 - [fastapi-cloudauth](https://github.com/tokusumi/fastapi-cloudauth) — Other Software — Public GitHub software project in Other Software.
 - [fastapi-jwt-auth](https://github.com/IndominusByte/fastapi-jwt-auth) — Other Software — Public GitHub software project in Other Software.
 - [fastapi-permissions](https://github.com/holgi/fastapi-permissions) — Security and Privacy — Public GitHub software project in Security and Privacy.
@@ -99,6 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [graphql-koa-scripts](https://github.com/ryanhs/graphql-koa-scripts) — Other Software — Public GitHub software project in Other Software.
 - [graphql-mesh](https://github.com/ardatan/graphql-mesh) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [graphql-orchestrator-java](https://github.com/graph-quilt/graphql-orchestrator-java) — Other Software — Public GitHub software project in Other Software.
-- [graphql-over-http](https://github.com/graphql/graphql-over-http) — Other Software — Public GitHub software project in Other Software.
-- [graphql-sequelize](https://github.com/mickhansen/graphql-sequelize) — Data and Databases — Public GitHub software project in Data and Databases.
-- [graphql-spec](https://github.com/graphql/graphql-spec) — Web Applications — Public GitHub software project in Web Applications.

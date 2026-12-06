@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T18:50:30Z",
+  "generated_at": "2026-12-06T18:54:32Z",
   "projects": [
     {
       "repository_id": 976661020,
@@ -29762,6 +29762,314 @@
         "developer-tools"
       ],
       "url": "https://github.com/simtlix/simfinity.js",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:54:13Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Data and Databases",
+      "description": "Public GitHub software project in Data and Databases.",
+      "name": "postgres-backup-oss",
+      "owner_id": 2088605,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:54:13Z",
+        "source_commit_sha": "cf91cac12b21903949f054107a6c7b559765764d",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "dhamaniasad/awesome-postgres",
+        "source_url": "https://github.com/dhamaniasad/awesome-postgres"
+      },
+      "repository_id": 884043225,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "database"
+      ],
+      "url": "https://github.com/isaced/postgres-backup-oss",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:54:13Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Data and Databases",
+      "description": "Public GitHub software project in Data and Databases.",
+      "name": "wal-e",
+      "owner_id": 3310438,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:54:13Z",
+        "source_commit_sha": "cf91cac12b21903949f054107a6c7b559765764d",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "dhamaniasad/awesome-postgres",
+        "source_url": "https://github.com/dhamaniasad/awesome-postgres"
+      },
+      "repository_id": 7695747,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "archiving",
+        "azure-blob",
+        "backup",
+        "backups",
+        "blob-store"
+      ],
+      "url": "https://github.com/wal-e/wal-e",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:54:13Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Data and Databases",
+      "description": "Public GitHub software project in Data and Databases.",
+      "name": "wal-g",
+      "owner_id": 31082131,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:54:13Z",
+        "source_commit_sha": "cf91cac12b21903949f054107a6c7b559765764d",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "dhamaniasad/awesome-postgres",
+        "source_url": "https://github.com/dhamaniasad/awesome-postgres"
+      },
+      "repository_id": 95143992,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "archiving",
+        "aws",
+        "aws-s3",
+        "azure",
+        "azure-storage"
+      ],
+      "url": "https://github.com/wal-g/wal-g",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:54:13Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "pgbackup-sidecar",
+      "owner_id": 62875631,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:54:13Z",
+        "source_commit_sha": "cf91cac12b21903949f054107a6c7b559765764d",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "dhamaniasad/awesome-postgres",
+        "source_url": "https://github.com/dhamaniasad/awesome-postgres"
+      },
+      "repository_id": 869146123,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "open-source"
+      ],
+      "url": "https://github.com/Musab520/pgbackup-sidecar",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:54:13Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "pg-backups-to-s3",
+      "owner_id": 624999,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:54:13Z",
+        "source_commit_sha": "cf91cac12b21903949f054107a6c7b559765764d",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "dhamaniasad/awesome-postgres",
+        "source_url": "https://github.com/dhamaniasad/awesome-postgres"
+      },
+      "repository_id": 992576608,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "open-source"
+      ],
+      "url": "https://github.com/Saicheg/pg-backups-to-s3",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:54:13Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Data and Databases",
+      "description": "Public GitHub software project in Data and Databases.",
+      "name": "restoredrill",
+      "owner_id": 4408487,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:54:13Z",
+        "source_commit_sha": "cf91cac12b21903949f054107a6c7b559765764d",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "dhamaniasad/awesome-postgres",
+        "source_url": "https://github.com/dhamaniasad/awesome-postgres"
+      },
+      "repository_id": 1312820588,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "backup",
+        "cli",
+        "compliance",
+        "devops",
+        "disaster-recovery"
+      ],
+      "url": "https://github.com/ahmadpiran/restoredrill",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:54:13Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Data and Databases",
+      "description": "Public GitHub software project in Data and Databases.",
+      "name": "dekart",
+      "owner_id": 76790519,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:54:13Z",
+        "source_commit_sha": "cf91cac12b21903949f054107a6c7b559765764d",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "dhamaniasad/awesome-postgres",
+        "source_url": "https://github.com/dhamaniasad/awesome-postgres"
+      },
+      "repository_id": 325733195,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "analytics",
+        "athena",
+        "bigquey",
+        "deck-gl",
+        "gis-platform"
+      ],
+      "url": "https://github.com/dekart-xyz/dekart",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:54:13Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Data and Databases",
+      "description": "Public GitHub software project in Data and Databases.",
+      "name": "orca-q",
+      "owner_id": 56920718,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:54:13Z",
+        "source_commit_sha": "cf91cac12b21903949f054107a6c7b559765764d",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "dhamaniasad/awesome-postgres",
+        "source_url": "https://github.com/dhamaniasad/awesome-postgres"
+      },
+      "repository_id": 960994846,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "dbms",
+        "electron",
+        "mariadb",
+        "mysql",
+        "nuxt"
+      ],
+      "url": "https://github.com/cin12211/orca-q",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:54:13Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Data and Databases",
+      "description": "Public GitHub software project in Data and Databases.",
+      "name": "audax-data-manager",
+      "owner_id": 300191401,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:54:13Z",
+        "source_commit_sha": "cf91cac12b21903949f054107a6c7b559765764d",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "dhamaniasad/awesome-postgres",
+        "source_url": "https://github.com/dhamaniasad/awesome-postgres"
+      },
+      "repository_id": 535584328,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "autocomplete",
+        "database",
+        "database-backup",
+        "database-client",
+        "database-management"
+      ],
+      "url": "https://github.com/commandprompt/audax-data-manager",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:54:13Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Developer Tools",
+      "description": "Public GitHub software project in Developer Tools.",
+      "name": "core",
+      "owner_id": 305858739,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:54:13Z",
+        "source_commit_sha": "cf91cac12b21903949f054107a6c7b559765764d",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "dhamaniasad/awesome-postgres",
+        "source_url": "https://github.com/dhamaniasad/awesome-postgres"
+      },
+      "repository_id": 961397640,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "ai-agents",
+        "database-management",
+        "mcp-server",
+        "postgresql-extension",
+        "vscode"
+      ],
+      "url": "https://github.com/NexQL-OSS/core",
       "verification_status": "Discovered"
     }
   ]
