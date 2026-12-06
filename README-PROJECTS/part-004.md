@@ -2,6 +2,16 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [PINCE](https://github.com/korcankaraokcu/PINCE) — Other Software — Reverse engineering tool for Linux
+- [PinCTF](https://github.com/ChrisTheCoolHut/PinCTF) — Security and Privacy — Using Intel's PIN tool to solve CTF problems
+- [plasma](https://github.com/plasma-disassembler/plasma) — Other Software — Plasma is an interactive disassembler for x86/ARM/MIPS. It can generates indented pseudo-code with colored syntax.
+- [pmd](https://github.com/pmd/pmd) — Other Software — An extensible multilanguage static code analyzer.
+- [polyglot-maven](https://github.com/takari/polyglot-maven) — Other Software — Support alternative markup for Apache Maven POM files
+- [portaudio](https://github.com/gordonklaus/portaudio) — Libraries and Frameworks — Go bindings for the PortAudio audio I/O library
+- [protege](https://github.com/protegeproject/protege) — Desktop Applications — Protege Desktop
+- [protoactor-go](https://github.com/asynkron/protoactor-go) — Other Software — Proto Actor - Ultra fast distributed actors for Go, C# and Java/Kotlin
+- [pwndbg](https://github.com/pwndbg/pwndbg) — Security and Privacy — Exploit Development and Reverse Engineering with GDB & LLDB Made Easy
+- [pwntools](https://github.com/Gallopsled/pwntools) — Security and Privacy — CTF framework and exploit development library
 - [pwntools-write-ups](https://github.com/Gallopsled/pwntools-write-ups) — Security and Privacy — A colleciton of CTF write-ups all using pwntools
 - [qira](https://github.com/geohot/qira) — Other Software — QEMU Interactive Runtime Analyser
 - [RABCDAsm](https://github.com/CyberShadow/RABCDAsm) — Other Software — Robust ABC (ActionScript Bytecode) \[Dis-\]Assembler

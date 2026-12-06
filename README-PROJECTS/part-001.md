@@ -46,10 +46,15 @@ Generated from `data/catalog/projects.json`.
 - [binwalk](https://github.com/ReFirmLabs/binwalk) — Hardware and Embedded — Firmware Analysis Tool
 - [boilr](https://github.com/tmrts/boilr) — Developer Tools — Public GitHub software project in Developer Tools.
 - [BoofCV](https://github.com/lessthanoptimal/BoofCV) — Mobile Applications — Public GitHub software project in Mobile Applications.
+- [boom](https://github.com/holman/boom) — Other Software — Public GitHub software project in Other Software.
 - [boomerang](https://github.com/BoomerangDecompiler/boomerang) — Other Software — Boomerang Decompiler - Fighting the code-rot :)
+- [borg](https://github.com/ok-borg/borg) — Developer Tools — Public GitHub software project in Developer Tools.
 - [branca](https://github.com/essentialkaos/branca) — Libraries and Frameworks — Authenticated encrypted API tokens (IETF XChaCha20-Poly1305 AEAD) for Golang
 - [branca-spec](https://github.com/tuupola/branca-spec) — Libraries and Frameworks — Authenticated and encrypted API tokens using modern crypto
+- [broot](https://github.com/Canop/broot) — Other Software — Public GitHub software project in Other Software.
+- [browsh](https://github.com/browsh-org/browsh) — Other Software — Public GitHub software project in Other Software.
 - [buck2](https://github.com/meta/buck2) — Other Software — Build system, successor to Buck
+- [buku](https://github.com/jarun/buku) — Developer Tools — Public GitHub software project in Developer Tools.
 - [byte-buddy](https://github.com/raphw/byte-buddy) — Other Software — Runtime code generation for the Java virtual machine.
 - [bytecode-viewer](https://github.com/Konloch/bytecode-viewer) — Mobile Applications — A Java 8+ Jar & Android APK Reverse Engineering Suite (Decompiler, Editor, Debugger & More)
 - [byteman](https://github.com/bytemanproject/byteman) — Other Software — Byteman Project main repo
@@ -64,7 +69,9 @@ Generated from `data/catalog/projects.json`.
 - [clai](https://github.com/baalimago/clai) — Artificial Intelligence — Command line artificial intelligence - Context engineering for terminal powerusers
 - [claude-code-go](https://github.com/lancekrogers/claude-code-go) — Artificial Intelligence — Go SDK for Anthropic Claude Code CLI – unofficial Claude Code Go agent SDK
 - [clear-config-java](https://github.com/japgolly/clear-config-java) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
+- [CloudClip](https://github.com/skywind3000/CloudClip) — Other Software — Public GitHub software project in Other Software.
 - [clover](https://github.com/openclover/clover) — Other Software — This repository contains source code of OpenClover Core as well as its integrations: Clover-for-Ant, Clover-for-Eclipse and Clover-for-IDEA plugins. Sources are licensed under Apache 2.0 license.
+- [cod](https://github.com/dim-an/cod) — Developer Tools — Public GitHub software project in Developer Tools.
 - [codex-sdk-go](https://github.com/pmenglund/codex-sdk-go) — Libraries and Frameworks — Go SDK for Codex app-server: spawn codex app-server, run threads/turns with streaming, approvals, structured output, and typed JSON-RPC access.
 - [colors](https://github.com/IBM-Design/colors) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [commix](https://github.com/commixproject/commix) — Operating Systems — Automated Αll-in-One OS command injection exploitation tool.
@@ -88,17 +95,10 @@ Generated from `data/catalog/projects.json`.
 - [cwe\_checker](https://github.com/fkie-cad/cwe_checker) — Security and Privacy — cwe\_checker finds vulnerable patterns in binary executables
 - [cynative](https://github.com/cynative/cynative) — Artificial Intelligence — Open-source AI agent framework for security engineering across AWS, GCP, Azure, Kubernetes, GitHub & GitLab: AI-powered security review, findings triage, detection and response.
 - [dakera-go](https://github.com/Dakera-AI/dakera-go) — Artificial Intelligence — Go SDK for Dakera AI agent memory — self-hosted, 88.2% LoCoMo. Vectors, hybrid search, knowledge graphs, sessions.
+- [ddgr](https://github.com/jarun/ddgr) — Developer Tools — Public GitHub software project in Developer Tools.
 - [delta-coverage-plugin](https://github.com/gw-kit/delta-coverage-plugin) — Developer Tools — Gradle plugin and CLI for computing code coverage of new/modified code based on a diff
 - [demovfuscator](https://github.com/leetonidas/demovfuscator) — Other Software — A work-in-progress deobfuscator for movfuscated binaries
 - [dependency-analysis-gradle-plugin](https://github.com/autonomousapps/dependency-analysis-gradle-plugin) — Mobile Applications — Gradle plugin for JVM projects written in Java, Kotlin, Groovy, or Scala; and Android projects written in Java or Kotlin. Provides advice for managing dependencies and other applied plugins
+- [desk](https://github.com/jamesob/desk) — Developer Tools — Public GitHub software project in Developer Tools.
 - [developer-roadmap](https://github.com/nilbuild/developer-roadmap) — Other Software — Public GitHub software project in Other Software.
 - [devops-config-generator](https://github.com/Gohar01/devops-config-generator) — Other Software — Public GitHub software project in Other Software.
-- [dllinjector](https://github.com/OpenSecurityResearch/dllinjector) — Other Software — dll injection tool that implements various methods
-- [dnscat2](https://github.com/iagox86/dnscat2) — Other Software — Public GitHub software project in Other Software.
-- [do.sh](https://github.com/8gears/do.sh) — Developer Tools — Public GitHub software project in Developer Tools.
-- [docker-maven-plugin](https://github.com/fabric8io/docker-maven-plugin) — Other Software — Maven plugin for running and creating Docker images
-- [dokimos](https://github.com/dokimos-dev/dokimos) — Artificial Intelligence — LLM and agent evaluation for Java & Kotlin. Runs in JUnit and CI. Spring AI, LangChain4j, Koog, Embabel, and any LLM client.
-- [dotenv](https://github.com/shyiko/dotenv) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
-- [dvcs-ripper](https://github.com/kost/dvcs-ripper) — Web Applications — Rip web accessible (distributed) version control systems: SVN/GIT/HG...
-- [easy-batch](https://github.com/j-easy/easy-batch) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
-- [EasyEntityToDTO](https://github.com/Marcel091004/EasyEntityToDTO) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.

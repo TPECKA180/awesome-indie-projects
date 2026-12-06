@@ -2,6 +2,16 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [javacv](https://github.com/bytedeco/javacv) — Other Software — Public GitHub software project in Other Software.
+- [Javadoc-publisher.yml](https://github.com/MathieuSoysal/Javadoc-publisher.yml) — Other Software — Generate Javadoc from your maven/gradle project and deploy it with GitHub Page.
+- [javageci](https://github.com/verhas/javageci) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
+- [javassist](https://github.com/jboss-javassist/javassist) — Other Software — Java bytecode engineering toolkit
+- [jbock](https://github.com/jbock-java/jbock) — Other Software — Reflectionless command line parser
+- [jbot](https://github.com/rampatra/jbot) — Other Software — Make Slack and Facebook Bots in Java.
+- [jcommander](https://github.com/cbeust/jcommander) — Libraries and Frameworks — Command line parsing framework for Java
+- [JDA](https://github.com/discord-jda/JDA) — Libraries and Frameworks — Java wrapper for the popular chat & VOIP service: Discord https://discord.com
+- [jeff](https://github.com/abraithwaite/jeff) — Web Applications — 🍍Jeff provides the simplest way to manage web sessions in Go.
+- [jetcache](https://github.com/alibaba/jetcache) — Libraries and Frameworks — JetCache is a Java cache framework.
 - [jflex](https://github.com/jflex-de/jflex) — Other Software — Public GitHub software project in Other Software.
 - [JHarmonizer](https://github.com/lemon-ant/JHarmonizer) — Developer Tools — Make Java source layout deterministic: reorder class members safely, keep accessors together, format java-source, and enforce style in CI.
 - [jib](https://github.com/GoogleContainerTools/jib) — Other Software — 🏗 Build container images for your Java applications.
@@ -92,13 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [php-censor](https://github.com/php-censor/php-censor) — Other Software — Public GitHub software project in Other Software.
 - [picocli](https://github.com/remkop/picocli) — Developer Tools — Picocli is a modern framework for building powerful, user-friendly, GraalVM-enabled command line apps with ease. It supports colors, autocompletion, subcommands, and more. In 1 source file so apps can include as source & avoid adding a depe
 - [picoCTF](https://github.com/CyLabAcademy/picoCTF) — Other Software — The platform used to run picoCTF 2019. (deprecated)
-- [PINCE](https://github.com/korcankaraokcu/PINCE) — Other Software — Reverse engineering tool for Linux
-- [PinCTF](https://github.com/ChrisTheCoolHut/PinCTF) — Security and Privacy — Using Intel's PIN tool to solve CTF problems
-- [plasma](https://github.com/plasma-disassembler/plasma) — Other Software — Plasma is an interactive disassembler for x86/ARM/MIPS. It can generates indented pseudo-code with colored syntax.
-- [pmd](https://github.com/pmd/pmd) — Other Software — An extensible multilanguage static code analyzer.
-- [polyglot-maven](https://github.com/takari/polyglot-maven) — Other Software — Support alternative markup for Apache Maven POM files
-- [portaudio](https://github.com/gordonklaus/portaudio) — Libraries and Frameworks — Go bindings for the PortAudio audio I/O library
-- [protege](https://github.com/protegeproject/protege) — Desktop Applications — Protege Desktop
-- [protoactor-go](https://github.com/asynkron/protoactor-go) — Other Software — Proto Actor - Ultra fast distributed actors for Go, C# and Java/Kotlin
-- [pwndbg](https://github.com/pwndbg/pwndbg) — Security and Privacy — Exploit Development and Reverse Engineering with GDB & LLDB Made Easy
-- [pwntools](https://github.com/Gallopsled/pwntools) — Security and Privacy — CTF framework and exploit development library

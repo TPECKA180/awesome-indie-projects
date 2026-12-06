@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T14:23:51Z",
+  "generated_at": "2026-12-06T14:33:08Z",
   "category": "Other Software",
   "offset": 0,
-  "count": 124,
+  "count": 128,
   "projects": [
     {
       "repository_id": 40328394,
@@ -529,6 +529,43 @@
       }
     },
     {
+      "repository_id": 1005220,
+      "name": "boom",
+      "url": "https://github.com/holman/boom",
+      "description": "Public GitHub software project in Other Software.",
+      "github_description": "",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "github_topics": [
+        "open-source"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T14:32:50Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T14:32:50Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      }
+    },
+    {
       "repository_id": 7819729,
       "name": "boomerang",
       "url": "https://github.com/BoomerangDecompiler/boomerang",
@@ -587,6 +624,104 @@
         "source_license": "CC0-1.0",
         "discovered_at": "2026-12-05T15:37:49Z",
         "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 157766521,
+      "name": "broot",
+      "url": "https://github.com/Canop/broot",
+      "description": "Public GitHub software project in Other Software.",
+      "github_description": "",
+      "category": "Other Software",
+      "topics": [
+        "balanced-bfs-descent",
+        "command-line",
+        "command-line-tool",
+        "fuzzy-search",
+        "rust"
+      ],
+      "github_topics": [
+        "balanced-bfs-descent",
+        "command-line",
+        "command-line-tool",
+        "fuzzy-search",
+        "rust"
+      ],
+      "aip_tags": [
+        "balanced-bfs-descent",
+        "command-line",
+        "command-line-tool",
+        "fuzzy-search",
+        "rust"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T14:32:50Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T14:32:50Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      }
+    },
+    {
+      "repository_id": 58327877,
+      "name": "browsh",
+      "url": "https://github.com/browsh-org/browsh",
+      "description": "Public GitHub software project in Other Software.",
+      "github_description": "",
+      "category": "Other Software",
+      "topics": [
+        "bandwidth-saver",
+        "http-performance",
+        "mosh",
+        "ssh",
+        "tty"
+      ],
+      "github_topics": [
+        "bandwidth-saver",
+        "http-performance",
+        "mosh",
+        "ssh",
+        "tty"
+      ],
+      "aip_tags": [
+        "bandwidth-saver",
+        "http-performance",
+        "mosh",
+        "ssh",
+        "tty"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T14:32:50Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T14:32:50Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
       }
     },
     {
@@ -796,6 +931,43 @@
         "source_license": "CC-BY-SA-4.0",
         "discovered_at": "2026-12-05T15:28:48Z",
         "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 118657288,
+      "name": "CloudClip",
+      "url": "https://github.com/skywind3000/CloudClip",
+      "description": "Public GitHub software project in Other Software.",
+      "github_description": "",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "github_topics": [
+        "open-source"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T14:32:50Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T14:32:50Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
       }
     },
     {

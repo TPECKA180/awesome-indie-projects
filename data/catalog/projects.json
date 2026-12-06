@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T14:23:51Z",
+  "generated_at": "2026-12-06T14:33:08Z",
   "projects": [
     {
       "repository_id": 976661020,
@@ -18359,6 +18359,316 @@
         "open-source"
       ],
       "url": "https://github.com/j-easy/easy-batch",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T14:32:50Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "boom",
+      "owner_id": 2723,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T14:32:50Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      },
+      "repository_id": 1005220,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "open-source"
+      ],
+      "url": "https://github.com/holman/boom",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T14:32:50Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Developer Tools",
+      "description": "Public GitHub software project in Developer Tools.",
+      "name": "borg",
+      "owner_id": 22381039,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T14:32:50Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      },
+      "repository_id": 67892585,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "bash",
+        "command-line-tool",
+        "snippets"
+      ],
+      "url": "https://github.com/ok-borg/borg",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T14:32:50Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "broot",
+      "owner_id": 617006,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T14:32:50Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      },
+      "repository_id": 157766521,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "balanced-bfs-descent",
+        "command-line",
+        "command-line-tool",
+        "fuzzy-search",
+        "rust"
+      ],
+      "url": "https://github.com/Canop/broot",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T14:32:50Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "browsh",
+      "owner_id": 35799511,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T14:32:50Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      },
+      "repository_id": 58327877,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "bandwidth-saver",
+        "http-performance",
+        "mosh",
+        "ssh",
+        "tty"
+      ],
+      "url": "https://github.com/browsh-org/browsh",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T14:32:50Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Developer Tools",
+      "description": "Public GitHub software project in Developer Tools.",
+      "name": "buku",
+      "owner_id": 5959286,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T14:32:50Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      },
+      "repository_id": 45355064,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "bookmark",
+        "bookmark-manager",
+        "bookmarks",
+        "cli",
+        "command-line"
+      ],
+      "url": "https://github.com/jarun/buku",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T14:32:50Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Developer Tools",
+      "description": "Public GitHub software project in Developer Tools.",
+      "name": "cod",
+      "owner_id": 88889,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T14:32:50Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      },
+      "repository_id": 231380500,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "bash",
+        "completion",
+        "fish",
+        "shell",
+        "zsh"
+      ],
+      "url": "https://github.com/dim-an/cod",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T14:32:50Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "CloudClip",
+      "owner_id": 3035071,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T14:32:50Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      },
+      "repository_id": 118657288,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "open-source"
+      ],
+      "url": "https://github.com/skywind3000/CloudClip",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T14:32:50Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Developer Tools",
+      "description": "Public GitHub software project in Developer Tools.",
+      "name": "ddgr",
+      "owner_id": 5959286,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T14:32:50Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      },
+      "repository_id": 62723181,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "cli",
+        "command-line",
+        "console",
+        "duckduckgo",
+        "duckduckgo-bang"
+      ],
+      "url": "https://github.com/jarun/ddgr",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T14:32:50Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Developer Tools",
+      "description": "Public GitHub software project in Developer Tools.",
+      "name": "desk",
+      "owner_id": 73197,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T14:32:50Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      },
+      "repository_id": 44887812,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "bash",
+        "desk",
+        "shell",
+        "shell-script",
+        "workspace-manager"
+      ],
+      "url": "https://github.com/jamesob/desk",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T14:32:50Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Developer Tools",
+      "description": "Public GitHub software project in Developer Tools.",
+      "name": "direnv",
+      "owner_id": 13077327,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T14:32:50Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      },
+      "repository_id": 1219305,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "bash",
+        "direnv",
+        "environment",
+        "fish",
+        "shell"
+      ],
+      "url": "https://github.com/direnv/direnv",
       "verification_status": "Discovered"
     }
   ]

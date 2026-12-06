@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T14:23:51Z",
-  "count": 374,
+  "generated_at": "2026-12-06T14:33:08Z",
+  "count": 384,
   "shard_size": 500,
   "categories": [
     {
@@ -63,11 +63,11 @@
     {
       "category": "Developer Tools",
       "slug": "developer-tools",
-      "count": 34,
+      "count": 40,
       "shards": [
         {
           "path": "data/catalog/shards/developer-tools-0001.json",
-          "count": 34
+          "count": 40
         }
       ]
     },
@@ -152,11 +152,11 @@
     {
       "category": "Other Software",
       "slug": "other-software",
-      "count": 124,
+      "count": 128,
       "shards": [
         {
           "path": "data/catalog/shards/other-software-0001.json",
-          "count": 124
+          "count": 128
         }
       ]
     },

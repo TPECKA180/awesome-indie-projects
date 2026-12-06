@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T14:23:51Z",
+  "generated_at": "2026-12-06T14:33:08Z",
   "category": "Developer Tools",
   "offset": 0,
-  "count": 34,
+  "count": 40,
   "projects": [
     {
       "repository_id": 1263888224,
@@ -492,6 +492,98 @@
       }
     },
     {
+      "repository_id": 67892585,
+      "name": "borg",
+      "url": "https://github.com/ok-borg/borg",
+      "description": "Public GitHub software project in Developer Tools.",
+      "github_description": "",
+      "category": "Developer Tools",
+      "topics": [
+        "bash",
+        "command-line-tool",
+        "snippets"
+      ],
+      "github_topics": [
+        "bash",
+        "command-line-tool",
+        "snippets"
+      ],
+      "aip_tags": [
+        "bash",
+        "command-line-tool",
+        "snippets"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T14:32:50Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T14:32:50Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      }
+    },
+    {
+      "repository_id": 45355064,
+      "name": "buku",
+      "url": "https://github.com/jarun/buku",
+      "description": "Public GitHub software project in Developer Tools.",
+      "github_description": "",
+      "category": "Developer Tools",
+      "topics": [
+        "bookmark",
+        "bookmark-manager",
+        "bookmarks",
+        "cli",
+        "command-line"
+      ],
+      "github_topics": [
+        "bookmark",
+        "bookmark-manager",
+        "bookmarks",
+        "cli",
+        "command-line"
+      ],
+      "aip_tags": [
+        "bookmark",
+        "bookmark-manager",
+        "bookmarks",
+        "cli",
+        "command-line"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T14:32:50Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T14:32:50Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      }
+    },
+    {
       "repository_id": 101732174,
       "name": "centraldogma",
       "url": "https://github.com/line/centraldogma",
@@ -526,6 +618,104 @@
         "source_license": "CC-BY-SA-4.0",
         "source_repository": "akullpp/awesome-java",
         "source_url": "https://github.com/akullpp/awesome-java"
+      }
+    },
+    {
+      "repository_id": 231380500,
+      "name": "cod",
+      "url": "https://github.com/dim-an/cod",
+      "description": "Public GitHub software project in Developer Tools.",
+      "github_description": "",
+      "category": "Developer Tools",
+      "topics": [
+        "bash",
+        "completion",
+        "fish",
+        "shell",
+        "zsh"
+      ],
+      "github_topics": [
+        "bash",
+        "completion",
+        "fish",
+        "shell",
+        "zsh"
+      ],
+      "aip_tags": [
+        "bash",
+        "completion",
+        "fish",
+        "shell",
+        "zsh"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T14:32:50Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T14:32:50Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      }
+    },
+    {
+      "repository_id": 62723181,
+      "name": "ddgr",
+      "url": "https://github.com/jarun/ddgr",
+      "description": "Public GitHub software project in Developer Tools.",
+      "github_description": "",
+      "category": "Developer Tools",
+      "topics": [
+        "cli",
+        "command-line",
+        "console",
+        "duckduckgo",
+        "duckduckgo-bang"
+      ],
+      "github_topics": [
+        "cli",
+        "command-line",
+        "console",
+        "duckduckgo",
+        "duckduckgo-bang"
+      ],
+      "aip_tags": [
+        "cli",
+        "command-line",
+        "console",
+        "duckduckgo",
+        "duckduckgo-bang"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T14:32:50Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T14:32:50Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
       }
     },
     {
@@ -574,6 +764,104 @@
         "source_license": "CC-BY-SA-4.0",
         "discovered_at": "2026-12-05T15:28:48Z",
         "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 44887812,
+      "name": "desk",
+      "url": "https://github.com/jamesob/desk",
+      "description": "Public GitHub software project in Developer Tools.",
+      "github_description": "",
+      "category": "Developer Tools",
+      "topics": [
+        "bash",
+        "desk",
+        "shell",
+        "shell-script",
+        "workspace-manager"
+      ],
+      "github_topics": [
+        "bash",
+        "desk",
+        "shell",
+        "shell-script",
+        "workspace-manager"
+      ],
+      "aip_tags": [
+        "bash",
+        "desk",
+        "shell",
+        "shell-script",
+        "workspace-manager"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T14:32:50Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T14:32:50Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      }
+    },
+    {
+      "repository_id": 1219305,
+      "name": "direnv",
+      "url": "https://github.com/direnv/direnv",
+      "description": "Public GitHub software project in Developer Tools.",
+      "github_description": "",
+      "category": "Developer Tools",
+      "topics": [
+        "bash",
+        "direnv",
+        "environment",
+        "fish",
+        "shell"
+      ],
+      "github_topics": [
+        "bash",
+        "direnv",
+        "environment",
+        "fish",
+        "shell"
+      ],
+      "aip_tags": [
+        "bash",
+        "direnv",
+        "environment",
+        "fish",
+        "shell"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T14:32:50Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T14:32:50Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
       }
     },
     {
