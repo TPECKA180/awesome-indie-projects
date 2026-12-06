@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T18:54:32Z",
-  "count": 763,
+  "generated_at": "2026-12-06T18:56:33Z",
+  "count": 772,
   "shard_size": 500,
   "categories": [
     {
@@ -80,11 +80,11 @@
     {
       "category": "Games",
       "slug": "games",
-      "count": 12,
+      "count": 16,
       "shards": [
         {
           "path": "data/catalog/shards/games-0001.json",
-          "count": 12
+          "count": 16
         }
       ]
     },
@@ -102,11 +102,11 @@
     {
       "category": "Libraries and Frameworks",
       "slug": "libraries-and-frameworks",
-      "count": 91,
+      "count": 93,
       "shards": [
         {
           "path": "data/catalog/shards/libraries-and-frameworks-0001.json",
-          "count": 91
+          "count": 93
         }
       ]
     },
@@ -152,11 +152,11 @@
     {
       "category": "Other Software",
       "slug": "other-software",
-      "count": 269,
+      "count": 271,
       "shards": [
         {
           "path": "data/catalog/shards/other-software-0001.json",
-          "count": 269
+          "count": 271
         }
       ]
     },
@@ -196,11 +196,11 @@
     {
       "category": "Web Applications",
       "slug": "web-applications",
-      "count": 25,
+      "count": 26,
       "shards": [
         {
           "path": "data/catalog/shards/web-applications-0001.json",
-          "count": 25
+          "count": 26
         }
       ]
     }

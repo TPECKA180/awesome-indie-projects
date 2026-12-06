@@ -2,6 +2,11 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [k](https://github.com/supercrabtree/k) — Other Software — Public GitHub software project in Other Software.
+- [k](https://github.com/lingtalfi/k) — Other Software — Public GitHub software project in Other Software.
+- [kaconf](https://github.com/mariomac/kaconf) — Other Software — Public GitHub software project in Other Software.
+- [KafClaw](https://github.com/KafClaw/KafClaw) — Artificial Intelligence — 🦾 Ultra-compact agent framework for Kafka in Go. Operate a distributed swarm.
+- [Kap](https://github.com/wulkano/Kap) — Desktop Applications — Public GitHub software project in Desktop Applications.
 - [keen-code](https://github.com/mochow13/keen-code) — Other Software — A context-aware terminal-based coding agent written in Go. Supports multiple-providers, MCPs, Subagents, Agent Skills, controllable tool output retention, hashline edits, and more.
 - [keto](https://github.com/ory/keto) — Libraries and Frameworks — The most scalable and customizable permission server on the market. Fix your slow or broken permission system with Google's proven "Zanzibar" approach. Supports ACL, RBAC, and more. Written in Go, cloud native, headless, API-first. Availabl
 - [kitql](https://github.com/jycouet/kitql) — Other Software — Public GitHub software project in Other Software.
@@ -31,6 +36,7 @@ Generated from `data/catalog/projects.json`.
 - [liter-llm](https://github.com/xberg-io/liter-llm) — Artificial Intelligence — One API for every LLM: 170+ providers through one client, with a Rust core and native bindings for every major language.
 - [litho](https://github.com/meta/litho) — Mobile Applications — Public GitHub software project in Mobile Applications.
 - [Living Planet](https://github.com/TPECKA180/living-planet) — Artificial Intelligence — Живая планета — локальная AI-стратегия: государства, экономика, дипломатия и войны через подключение модели в папке models. Сайт с трансляцией : https://living-planet-global-observatory.branchingdragonfly2.chatgpt.site/
+- [llvm-z80](https://github.com/llvm-z80/llvm-z80) — Web Applications — Public GitHub software project in Web Applications.
 - [LocalAI](https://github.com/mudler/LocalAI) — Artificial Intelligence — LocalAI is the open-source AI engine. Run any model - LLMs, vision, voice, image, video - on any hardware. No GPU required.
 - [localaik](https://github.com/harshaneel/localaik) — Artificial Intelligence — localaik is a local compatibility server for a subset of the Gemini and OpenAI APIs. Run one container locally, point your SDK to it, and the proxy serves both protocol shapes on the same port for tests and development.
 - [loginsrv](https://github.com/qvest-digital/loginsrv) — Other Software — JWT login microservice with plugable backends such as OAuth2, Google, Github, htpasswd, osiam, ..
@@ -96,9 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [nnn](https://github.com/jarun/nnn) — Developer Tools — Public GitHub software project in Developer Tools.
 - [nozzlr](https://github.com/intrd/nozzlr) — Libraries and Frameworks — DEPRECATED, Nozzlr is a bruteforce framework, trully modular and script-friendly
 - [nullaway](https://github.com/apache/nullaway) — Mobile Applications — A tool to help eliminate NullPointerExceptions (NPEs) in your Java code with low build-time overhead
-- [nushell](https://github.com/nushell/nushell) — Developer Tools — Public GitHub software project in Developer Tools.
-- [nvim-plug](https://github.com/wsdjeg/nvim-plug) — Developer Tools — Public GitHub software project in Developer Tools.
-- [nyagram](https://github.com/Kaleert/nyagram) — Libraries and Frameworks — Modern & Powerful Telegram-bot-api framework/library with custom features!
-- [oauth2](https://github.com/golang/oauth2) — Other Software — Go OAuth2
-- [objectbox-java](https://github.com/objectbox/objectbox-java) — Data and Databases — Public GitHub software project in Data and Databases.
-- [objection](https://github.com/sensepost/objection) — Mobile Applications — 📱 objection - runtime mobile exploration

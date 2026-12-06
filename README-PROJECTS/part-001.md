@@ -45,6 +45,7 @@ Generated from `data/catalog/projects.json`.
 - [arcadedb](https://github.com/ArcadeData/arcadedb) — Data and Databases — Public GitHub software project in Data and Databases.
 - [ArchUnit](https://github.com/TNG/ArchUnit) — Libraries and Frameworks — A Java architecture test library, to specify and assert architecture rules in plain Java
 - [arttime](https://github.com/poetaman/arttime) — Developer Tools — Public GitHub software project in Developer Tools.
+- [asmotor](https://github.com/asmotor/asmotor) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [ast](https://github.com/att/ast) — Developer Tools — Public GitHub software project in Developer Tools.
 - [asyncmachine-go](https://github.com/pancsta/asyncmachine-go) — Other Software — state machine which runs code
 - [audax-data-manager](https://github.com/commandprompt/audax-data-manager) — Data and Databases — Public GitHub software project in Data and Databases.
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [cache](https://github.com/actions/cache) — Other Software — Public GitHub software project in Other Software.
 - [cache2k](https://github.com/cache2k/cache2k) — Mobile Applications — Lightweight, high performance Java caching
 - [caffeine](https://github.com/ben-manes/caffeine) — Libraries and Frameworks — A high performance caching library for Java
-- [calcite](https://github.com/apache/calcite) — Data and Databases — Public GitHub software project in Data and Databases.

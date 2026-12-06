@@ -2,11 +2,13 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [calcite](https://github.com/apache/calcite) — Data and Databases — Public GitHub software project in Data and Databases.
 - [caprine](https://github.com/sindresorhus/caprine) — Desktop Applications — Public GitHub software project in Desktop Applications.
 - [casbin](https://github.com/apache/casbin) — Libraries and Frameworks — Apache Casbin: an authorization library that supports access control models like ACL, RBAC, ABAC.
 - [casbin-python-fastapi-casbin-auth](https://github.com/apache/casbin-python-fastapi-casbin-auth) — Web Applications — Public GitHub software project in Web Applications.
 - [cassandra](https://github.com/apache/cassandra) — Data and Databases — Public GitHub software project in Data and Databases.
 - [centraldogma](https://github.com/line/centraldogma) — Developer Tools — Public GitHub software project in Developer Tools.
+- [cgb-acid2](https://github.com/mattcurrie/cgb-acid2) — Games — Public GitHub software project in Games.
 - [chatbot-ui](https://github.com/mckaywrigley/chatbot-ui) — Design — Public GitHub software project in Design.
 - [checkout](https://github.com/actions/checkout) — Other Software — Public GitHub software project in Other Software.
 - [checkstyle](https://github.com/checkstyle/checkstyle) — Other Software — Checkstyle is a development tool to help programmers write Java code that adheres to a coding standard. By default it supports the Google Java Style Guide and Sun Code Conventions, but is highly configurable. It can be invoked with an ANT t
@@ -72,6 +74,7 @@ Generated from `data/catalog/projects.json`.
 - [direnv](https://github.com/direnv/direnv) — Developer Tools — Public GitHub software project in Developer Tools.
 - [django-ai-plugins](https://github.com/vintasoftware/django-ai-plugins) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
 - [dllinjector](https://github.com/OpenSecurityResearch/dllinjector) — Other Software — dll injection tool that implements various methods
+- [dmg-acid2](https://github.com/mattcurrie/dmg-acid2) — Games — Public GitHub software project in Games.
 - [dmg-schematics](https://github.com/msinger/dmg-schematics) — Games — Public GitHub software project in Games.
 - [dnote](https://github.com/dnote/dnote) — Developer Tools — Public GitHub software project in Developer Tools.
 - [dnscat2](https://github.com/iagox86/dnscat2) — Other Software — Public GitHub software project in Other Software.
@@ -99,6 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [example-services](https://github.com/actions/example-services) — Other Software — Public GitHub software project in Other Software.
 - [exist](https://github.com/eXist-db/exist) — Data and Databases — Public GitHub software project in Data and Databases.
 - [externalized-properties](https://github.com/joel-jeremy/externalized-properties) — Developer Tools — Public GitHub software project in Developer Tools.
-- [fasd](https://github.com/clvv/fasd) — Productivity — Public GitHub software project in Productivity.
-- [fastadmin](https://github.com/vsdudakov/fastadmin) — Other Software — Public GitHub software project in Other Software.
-- [fastapi-admin](https://github.com/fastapi-admin/fastapi-admin) — Design — Public GitHub software project in Design.

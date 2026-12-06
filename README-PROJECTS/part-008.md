@@ -2,6 +2,13 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [taikai](https://github.com/enofex/taikai) — Libraries and Frameworks — Taikai is an extension of the popular ArchUnit library, offering a comprehensive suite of predefined rules and checks tailored for various technologies.🌟 Star if you like it!
+- [TapTargetView](https://github.com/KeepSafe/TapTargetView) — Design — Public GitHub software project in Design.
+- [task-manager](https://github.com/lingtalfi/task-manager) — Other Software — Public GitHub software project in Other Software.
+- [TelegramBots](https://github.com/rubenlagus/TelegramBots) — Libraries and Frameworks — Java library to create bots using Telegram Bots API
+- [Tensorflow-101](https://github.com/sjchoi86/Tensorflow-101) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
+- [TensorFlow-Examples](https://github.com/aymericdamien/TensorFlow-Examples) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
+- [tensorflow-on-raspberry-pi](https://github.com/samjabrahams/tensorflow-on-raspberry-pi) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
 - [Tensorflow-Project-Template](https://github.com/mgsalem/Tensorflow-Project-Template) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
 - [TensorFlow-SIRDS](https://github.com/Mazecreator/TensorFlow-SIRDS) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
 - [TensorFlow-Tutorials](https://github.com/nlintz/TensorFlow-Tutorials) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
@@ -55,6 +62,8 @@ Generated from `data/catalog/projects.json`.
 - [webtorrent-desktop](https://github.com/webtorrent/webtorrent-desktop) — Desktop Applications — Public GitHub software project in Desktop Applications.
 - [wenyan-lang-vscode](https://github.com/antfu/wenyan-lang-vscode) — Developer Tools — Public GitHub software project in Developer Tools.
 - [wiredoctor](https://github.com/ddsha441981/wiredoctor) — Other Software — 🩺 Zero-intrusion runtime diagnostic and architectural analyzer for Spring Boot. Automatically detects cyclic dependencies, proxy overheads, and startup bottlenecks with an interactive physics-based HTML dashboard.
+- [wiz](https://github.com/wiz-lang/wiz) — Other Software — Public GitHub software project in Other Software.
+- [wla-dx](https://github.com/vhelin/wla-dx) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [workflow](https://github.com/sogou/workflow) — Data and Databases — Public GitHub software project in Data and Databases.
 - [wormhole4j](https://github.com/komamitsu/wormhole4j) — Other Software — Public GitHub software project in Other Software.
 - [xo](https://github.com/xojs/xo) — Other Software — Public GitHub software project in Other Software.

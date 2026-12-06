@@ -2,6 +2,11 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [graphql-jit](https://github.com/zalando-incubator/graphql-jit) — Other Software — Public GitHub software project in Other Software.
+- [graphql-js](https://github.com/graphql/graphql-js) — Other Software — Public GitHub software project in Other Software.
+- [graphql-koa-scripts](https://github.com/ryanhs/graphql-koa-scripts) — Other Software — Public GitHub software project in Other Software.
+- [graphql-mesh](https://github.com/ardatan/graphql-mesh) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
+- [graphql-orchestrator-java](https://github.com/graph-quilt/graphql-orchestrator-java) — Other Software — Public GitHub software project in Other Software.
 - [graphql-over-http](https://github.com/graphql/graphql-over-http) — Other Software — Public GitHub software project in Other Software.
 - [graphql-sequelize](https://github.com/mickhansen/graphql-sequelize) — Data and Databases — Public GitHub software project in Data and Databases.
 - [graphql-spec](https://github.com/graphql/graphql-spec) — Web Applications — Public GitHub software project in Web Applications.
@@ -97,8 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [jwt](https://github.com/golang-jwt/jwt) — Security and Privacy — Go implementation of JSON Web Tokens (JWT).
 - [jwt-auth](https://github.com/adam-hanna/jwt-auth) — Web Applications — This package provides json web token (jwt) middleware for goLang http servers
 - [jwx](https://github.com/lestrrat-go/jwx) — Security and Privacy — Complete implementation of JWx (Javascript Object Signing and Encryption/JOSE) technologies for Go. #golang #jwt #jws #jwk #jwe
-- [k](https://github.com/supercrabtree/k) — Other Software — Public GitHub software project in Other Software.
-- [k](https://github.com/lingtalfi/k) — Other Software — Public GitHub software project in Other Software.
-- [kaconf](https://github.com/mariomac/kaconf) — Other Software — Public GitHub software project in Other Software.
-- [KafClaw](https://github.com/KafClaw/KafClaw) — Artificial Intelligence — 🦾 Ultra-compact agent framework for Kafka in Go. Operate a distributed swarm.
-- [Kap](https://github.com/wulkano/Kap) — Desktop Applications — Public GitHub software project in Desktop Applications.

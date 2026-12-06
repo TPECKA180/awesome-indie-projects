@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T18:54:32Z",
+  "generated_at": "2026-12-06T18:56:33Z",
   "projects": [
     {
       "repository_id": 976661020,
@@ -30070,6 +30070,272 @@
         "vscode"
       ],
       "url": "https://github.com/NexQL-OSS/core",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:56:14Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Games",
+      "description": "Public GitHub software project in Games.",
+      "name": "dmg-acid2",
+      "owner_id": 455505,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:56:14Z",
+        "source_commit_sha": "ce51ba2f7c6e44d8e4018379e07b205e3bfcd023",
+        "source_file": "README.md",
+        "source_license": "GPL-3.0",
+        "source_repository": "gbdev/awesome-gbdev",
+        "source_url": "https://github.com/gbdev/awesome-gbdev"
+      },
+      "repository_id": 256661986,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "games"
+      ],
+      "url": "https://github.com/mattcurrie/dmg-acid2",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:56:14Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Games",
+      "description": "Public GitHub software project in Games.",
+      "name": "cgb-acid2",
+      "owner_id": 455505,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:56:14Z",
+        "source_commit_sha": "ce51ba2f7c6e44d8e4018379e07b205e3bfcd023",
+        "source_file": "README.md",
+        "source_license": "GPL-3.0",
+        "source_repository": "gbdev/awesome-gbdev",
+        "source_url": "https://github.com/gbdev/awesome-gbdev"
+      },
+      "repository_id": 254786651,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "games"
+      ],
+      "url": "https://github.com/mattcurrie/cgb-acid2",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:56:14Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Games",
+      "description": "Public GitHub software project in Games.",
+      "name": "rgbds",
+      "owner_id": 29732935,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:56:14Z",
+        "source_commit_sha": "ce51ba2f7c6e44d8e4018379e07b205e3bfcd023",
+        "source_file": "README.md",
+        "source_license": "GPL-3.0",
+        "source_repository": "gbdev/awesome-gbdev",
+        "source_url": "https://github.com/gbdev/awesome-gbdev"
+      },
+      "repository_id": 304743,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "asm",
+        "assembly",
+        "assembly-language",
+        "assembly-sm83",
+        "cplusplus"
+      ],
+      "url": "https://github.com/gbdev/rgbds",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:56:14Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Libraries and Frameworks",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "name": "asmotor",
+      "owner_id": 47695470,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:56:14Z",
+        "source_commit_sha": "ce51ba2f7c6e44d8e4018379e07b205e3bfcd023",
+        "source_file": "README.md",
+        "source_license": "GPL-3.0",
+        "source_repository": "gbdev/awesome-gbdev",
+        "source_url": "https://github.com/gbdev/awesome-gbdev"
+      },
+      "repository_id": 24956079,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "680x0",
+        "68k",
+        "amiga",
+        "assembler",
+        "commodore"
+      ],
+      "url": "https://github.com/asmotor/asmotor",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:56:14Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Libraries and Frameworks",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "name": "wla-dx",
+      "owner_id": 6417746,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:56:14Z",
+        "source_commit_sha": "ce51ba2f7c6e44d8e4018379e07b205e3bfcd023",
+        "source_file": "README.md",
+        "source_license": "GPL-3.0",
+        "source_repository": "gbdev/awesome-gbdev",
+        "source_url": "https://github.com/gbdev/awesome-gbdev"
+      },
+      "repository_id": 15962445,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "library"
+      ],
+      "url": "https://github.com/vhelin/wla-dx",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:56:14Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Games",
+      "description": "Public GitHub software project in Games.",
+      "name": "gbdk-2020",
+      "owner_id": 73337173,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:56:14Z",
+        "source_commit_sha": "ce51ba2f7c6e44d8e4018379e07b205e3bfcd023",
+        "source_file": "README.md",
+        "source_license": "GPL-3.0",
+        "source_repository": "gbdev/awesome-gbdev",
+        "source_url": "https://github.com/gbdev/awesome-gbdev"
+      },
+      "repository_id": 253045857,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "gameboy",
+        "gbdk",
+        "sdcc"
+      ],
+      "url": "https://github.com/gbdk-2020/gbdk-2020",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:56:14Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "gbdk_playground",
+      "owner_id": 651146,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:56:14Z",
+        "source_commit_sha": "ce51ba2f7c6e44d8e4018379e07b205e3bfcd023",
+        "source_file": "README.md",
+        "source_license": "GPL-3.0",
+        "source_repository": "gbdev/awesome-gbdev",
+        "source_url": "https://github.com/gbdev/awesome-gbdev"
+      },
+      "repository_id": 68447443,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "gameboy",
+        "gameboy-color",
+        "gbc",
+        "gbdk",
+        "homebrew"
+      ],
+      "url": "https://github.com/mrombout/gbdk_playground",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:56:14Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Web Applications",
+      "description": "Public GitHub software project in Web Applications.",
+      "name": "llvm-z80",
+      "owner_id": 268017205,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:56:14Z",
+        "source_commit_sha": "ce51ba2f7c6e44d8e4018379e07b205e3bfcd023",
+        "source_file": "README.md",
+        "source_license": "GPL-3.0",
+        "source_repository": "gbdev/awesome-gbdev",
+        "source_url": "https://github.com/gbdev/awesome-gbdev"
+      },
+      "repository_id": 1169083512,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "web"
+      ],
+      "url": "https://github.com/llvm-z80/llvm-z80",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:56:14Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "wiz",
+      "owner_id": 16768514,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:56:14Z",
+        "source_commit_sha": "ce51ba2f7c6e44d8e4018379e07b205e3bfcd023",
+        "source_file": "README.md",
+        "source_license": "GPL-3.0",
+        "source_repository": "gbdev/awesome-gbdev",
+        "source_url": "https://github.com/gbdev/awesome-gbdev"
+      },
+      "repository_id": 3782427,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "open-source"
+      ],
+      "url": "https://github.com/wiz-lang/wiz",
       "verification_status": "Discovered"
     }
   ]
