@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T16:53:48Z",
+  "generated_at": "2026-12-06T16:56:05Z",
   "projects": [
     {
       "repository_id": 976661020,
@@ -21043,6 +21043,302 @@
         "open-source"
       ],
       "url": "https://github.com/brettwooldridge/HikariCP",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T16:55:47Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "k",
+      "owner_id": 223667,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T16:55:47Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      },
+      "repository_id": 51181428,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "open-source"
+      ],
+      "url": "https://github.com/lingtalfi/k",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T16:55:47Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "lf",
+      "owner_id": 1835672,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T16:55:47Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      },
+      "repository_id": 65616765,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "file-manager",
+        "terminal"
+      ],
+      "url": "https://github.com/gokcehan/lf",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T16:55:47Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "lf.sh",
+      "owner_id": 5332080,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T16:55:47Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      },
+      "repository_id": 80520446,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "bash",
+        "bats",
+        "grep",
+        "multi-platform",
+        "search-interface"
+      ],
+      "url": "https://github.com/suewonjp/lf.sh",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T16:55:47Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Developer Tools",
+      "description": "Public GitHub software project in Developer Tools.",
+      "name": "lowcharts",
+      "owner_id": 4518881,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T16:55:47Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      },
+      "repository_id": 359171406,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "analysis",
+        "command-line",
+        "log",
+        "plot",
+        "shell"
+      ],
+      "url": "https://github.com/juan-leon/lowcharts",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T16:55:47Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "Loop",
+      "owner_id": 139987,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T16:55:47Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      },
+      "repository_id": 133870139,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "open-source"
+      ],
+      "url": "https://github.com/Miserlou/Loop",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T16:55:47Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "marker",
+      "owner_id": 2557967,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T16:55:47Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      },
+      "repository_id": 35777591,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "open-source"
+      ],
+      "url": "https://github.com/pindexis/marker",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T16:55:47Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "mackup",
+      "owner_id": 122286,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T16:55:47Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      },
+      "repository_id": 9265294,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "open-source"
+      ],
+      "url": "https://github.com/lra/mackup",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T16:55:47Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Developer Tools",
+      "description": "Public GitHub software project in Developer Tools.",
+      "name": "mcfly",
+      "owner_id": 83835,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T16:55:47Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      },
+      "repository_id": 141060161,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "history",
+        "rust",
+        "search",
+        "shell"
+      ],
+      "url": "https://github.com/cantino/mcfly",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T16:55:47Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Developer Tools",
+      "description": "Public GitHub software project in Developer Tools.",
+      "name": "nnn",
+      "owner_id": 5959286,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T16:55:47Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      },
+      "repository_id": 66150122,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "android",
+        "batch-rename",
+        "c",
+        "cli",
+        "command-line"
+      ],
+      "url": "https://github.com/jarun/nnn",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T16:55:47Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "ok-bash",
+      "owner_id": 2861690,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T16:55:47Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      },
+      "repository_id": 116189726,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "open-source"
+      ],
+      "url": "https://github.com/secretGeek/ok-bash",
       "verification_status": "Discovered"
     }
   ]

@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T16:53:48Z",
+  "generated_at": "2026-12-06T16:56:05Z",
   "category": "Developer Tools",
   "offset": 0,
-  "count": 58,
+  "count": 61,
   "projects": [
     {
       "repository_id": 1263888224,
@@ -1985,6 +1985,55 @@
       }
     },
     {
+      "repository_id": 359171406,
+      "name": "lowcharts",
+      "url": "https://github.com/juan-leon/lowcharts",
+      "description": "Public GitHub software project in Developer Tools.",
+      "github_description": "",
+      "category": "Developer Tools",
+      "topics": [
+        "analysis",
+        "command-line",
+        "log",
+        "plot",
+        "shell"
+      ],
+      "github_topics": [
+        "analysis",
+        "command-line",
+        "log",
+        "plot",
+        "shell"
+      ],
+      "aip_tags": [
+        "analysis",
+        "command-line",
+        "log",
+        "plot",
+        "shell"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T16:55:47Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T16:55:47Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      }
+    },
+    {
       "repository_id": 46186278,
       "name": "materialshell",
       "url": "https://github.com/carloscuesta/materialshell",
@@ -2028,6 +2077,52 @@
         "source_license": "CC0-1.0",
         "source_repository": "bnb/awesome-hyper",
         "source_url": "https://github.com/bnb/awesome-hyper"
+      }
+    },
+    {
+      "repository_id": 141060161,
+      "name": "mcfly",
+      "url": "https://github.com/cantino/mcfly",
+      "description": "Public GitHub software project in Developer Tools.",
+      "github_description": "",
+      "category": "Developer Tools",
+      "topics": [
+        "history",
+        "rust",
+        "search",
+        "shell"
+      ],
+      "github_topics": [
+        "history",
+        "rust",
+        "search",
+        "shell"
+      ],
+      "aip_tags": [
+        "history",
+        "rust",
+        "search",
+        "shell"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T16:55:47Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T16:55:47Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
       }
     },
     {
@@ -2161,6 +2256,55 @@
       "provenance": {
         "classification_version": "1.1.7",
         "discovered_at": "2026-12-06T10:11:16Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      }
+    },
+    {
+      "repository_id": 66150122,
+      "name": "nnn",
+      "url": "https://github.com/jarun/nnn",
+      "description": "Public GitHub software project in Developer Tools.",
+      "github_description": "",
+      "category": "Developer Tools",
+      "topics": [
+        "android",
+        "batch-rename",
+        "c",
+        "cli",
+        "command-line"
+      ],
+      "github_topics": [
+        "android",
+        "batch-rename",
+        "c",
+        "cli",
+        "command-line"
+      ],
+      "aip_tags": [
+        "android",
+        "batch-rename",
+        "c",
+        "cli",
+        "command-line"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T16:55:47Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T16:55:47Z",
         "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
         "source_file": "README.md",
         "source_license": "CC0-1.0",
