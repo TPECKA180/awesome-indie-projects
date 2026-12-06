@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T15:34:33Z",
+  "generated_at": "2026-12-06T15:43:11Z",
   "category": "Desktop Applications",
   "offset": 0,
-  "count": 2,
+  "count": 3,
   "projects": [
     {
       "repository_id": 1088150246,
@@ -66,6 +66,49 @@
         "discovered_at": "2026-12-05T15:28:48Z",
         "classification_version": "1.1.0"
       }
+    },
+    {
+      "repository_id": 1441989634,
+      "name": "GPU Shield",
+      "url": "https://github.com/TPECKA180/gpu-shield",
+      "description": "A free Windows utility that monitors NVIDIA GPU temperatures and automatically shuts down the computer when a user-defined temperature threshold is reached.",
+      "github_description": "",
+      "category": "Desktop Applications",
+      "topics": [
+        "gpu-monitoring",
+        "gpu-programming",
+        "gpu-temperature",
+        "gpu-temperature-monitor",
+        "gpu-temperature-monitor-windows"
+      ],
+      "github_topics": [
+        "gpu-monitoring",
+        "gpu-programming",
+        "gpu-temperature",
+        "gpu-temperature-monitor",
+        "gpu-temperature-monitor-windows"
+      ],
+      "aip_tags": [
+        "gpu-monitoring",
+        "gpu-programming",
+        "gpu-temperature",
+        "gpu-temperature-monitor",
+        "gpu-temperature-monitor-windows"
+      ],
+      "languages": [
+        "PowerShell",
+        "Python"
+      ],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T15:43:11Z",
+      "author_user_id": 350457386,
+      "author_login": "TPECKA180",
+      "author_profile_url": "https://github.com/TPECKA180",
+      "verification_status": "Owner Verified"
     },
     {
       "repository_id": 12231724,

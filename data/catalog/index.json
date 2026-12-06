@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T15:34:33Z",
-  "count": 414,
+  "generated_at": "2026-12-06T15:43:11Z",
+  "count": 415,
   "shard_size": 500,
   "categories": [
     {
@@ -52,11 +52,11 @@
     {
       "category": "Desktop Applications",
       "slug": "desktop-applications",
-      "count": 2,
+      "count": 3,
       "shards": [
         {
           "path": "data/catalog/shards/desktop-applications-0001.json",
-          "count": 2
+          "count": 3
         }
       ]
     },
