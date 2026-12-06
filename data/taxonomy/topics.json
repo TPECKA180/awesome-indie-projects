@@ -1,5 +1,6 @@
 {
-  "version": 1,
+  "version": 2,
+  "policy": "Open vocabulary: every valid GitHub repository topic may be used. Search suggestions are generated from live catalog tags; there is no static allowlist or fixed topic ceiling.",
   "topics": [
     "accessibility", "android", "api", "automation", "backend", "cli",
     "cross-platform", "database", "desktop", "developer-tools", "education",

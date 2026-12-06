@@ -138,7 +138,10 @@ class ModerationRunner:
             catalog = await self.app_client.read_public_catalog()
         except Exception as exc:
             return Decision("retry", ("published_catalog_unavailable",), details=(self._retry_code(exc),))
-        published_ids = {int(project["repository_id"]) for project in catalog["projects"]}
+        published_ids = {
+            int(project["repository_id"]) for project in catalog["projects"]
+            if project.get("verification_status") != "Discovered"
+        }
         job = self.store.publication_job(issue_id)
         if job and job["issue_body_sha256"] != body_hash:
             if (
@@ -208,6 +211,8 @@ class ModerationRunner:
             status="active", source="submission", author_user_id=int(project["author_user_id"]),
             author_login=str(project["author_login"]), owner_id=int(job["expected_owner_id"]),
             owner_type=str(job["owner_type"]),
+            verification_status=str(project.get("verification_status", "Owner Verified")),
+            provenance=project.get("provenance", {}),
         )
 
     async def _apply_acceptance(
@@ -253,14 +258,27 @@ class ModerationRunner:
                 "name": submission.project_name,
                 "url": facts.canonical_url or f"https://github.com/{facts.owner}/{facts.name}",
                 "description": submission.description,
+                "github_description": "",  # Never copy untrusted repository prose into an owner-submitted listing.
                 "category": submission.category,
                 "topics": sorted(set(submission.topics)),
+                "github_topics": sorted(set(facts.topics), key=str.casefold),
+                "languages": list(facts.languages),
+                "license": {"spdx_id": facts.license_spdx, "name": facts.license_name},
                 "status": "active",
                 "added_at": added_at.astimezone(timezone.utc).isoformat(timespec="seconds").replace("+00:00", "Z"),
                 "author_user_id": author_user_id,
                 "author_login": str(author["login"]),
                 "author_profile_url": str(author["profile_url"]),
             }
+            existing_discovered = next(
+                (item for item in catalog["projects"]
+                 if int(item["repository_id"]) == facts.repository_id
+                 and item.get("verification_status") == "Discovered"),
+                None,
+            )
+            if existing_discovered:
+                project["verification_status"] = "Owner Verified"
+                project["provenance"] = existing_discovered.get("provenance", {})
             job = self.store.prepare_publication_job(
                 issue_id=issue_id, repository_id=facts.repository_id, project=project,
                 issue_body_sha256=body_hash, expected_owner_id=int(facts.owner_id),
@@ -268,11 +286,24 @@ class ModerationRunner:
             )
 
         project = job["project"]
-        if int(project["repository_id"]) in {int(p["repository_id"]) for p in catalog["projects"]}:
-            duplicate = Decision("rejected", ("duplicate_catalog_repository",))
-            self.store.save_decision(issue_id, duplicate, body_hash, now)
-            return await self._apply_rejection(issue, duplicate, body_hash, now)
-        projects = list(catalog["projects"]) + [project]
+        existing_index = next(
+            (index for index, item in enumerate(catalog["projects"])
+             if int(item["repository_id"]) == int(project["repository_id"])),
+            None,
+        )
+        if existing_index is not None:
+            existing = catalog["projects"][existing_index]
+            if not (
+                existing.get("verification_status") == "Discovered"
+                and project.get("verification_status") == "Owner Verified"
+            ):
+                duplicate = Decision("rejected", ("duplicate_catalog_repository",))
+                self.store.save_decision(issue_id, duplicate, body_hash, now)
+                return await self._apply_rejection(issue, duplicate, body_hash, now)
+            projects = list(catalog["projects"])
+            projects[existing_index] = project
+        else:
+            projects = list(catalog["projects"]) + [project]
         catalog_data = dict(catalog)
         catalog_data["projects"] = projects
         added_at = datetime.fromisoformat(str(project["added_at"]).replace("Z", "+00:00"))
@@ -280,7 +311,9 @@ class ModerationRunner:
         old_date = datetime.fromisoformat(str(old_generated).replace("Z", "+00:00")) if old_generated else added_at
         generated = max(old_date.astimezone(timezone.utc), added_at.astimezone(timezone.utc))
         catalog_data["generated_at"] = generated.replace(microsecond=0).isoformat().replace("+00:00", "Z")
-        files = build_catalog_publication(catalog_data, base_url=self.site_base)
+        readme_reader = getattr(self.app_client, "read_public_readme", None)
+        readme_template = await readme_reader() if callable(readme_reader) else None
+        files = build_catalog_publication(catalog_data, base_url=self.site_base, readme_template=readme_template)
         file_payload_sha = hashlib.sha256(
             json.dumps(files, ensure_ascii=False, sort_keys=True, separators=(",", ":")).encode("utf-8")
         ).hexdigest()
@@ -348,10 +381,6 @@ class ModerationRunner:
         issue_id = int(issue["number"])
         lines = ["This submission could not be accepted because:"]
         lines.extend(f"- {describe(code)}" for code in decision.reason_codes)
-        if decision.details:
-            next_times = [item.partition("=")[2] for item in decision.details if item.startswith("next_eligible_at=")]
-            if next_times:
-                lines.append(f"Next eligible submission time (UTC): {next_times[0]}")
         lines.extend((
             "\nTo try again, correct the submission to meet the rule(s) and use the project submission form.",
             "If you believe this decision is incorrect, open an appeal: "

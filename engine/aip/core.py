@@ -2,14 +2,12 @@
 from __future__ import annotations
 
 from dataclasses import dataclass
-from datetime import datetime, timedelta, timezone
+from datetime import datetime, timezone
 import re
 from typing import Iterable
 from urllib.parse import urlparse
 
-RULESET_VERSION = "1.0.0"
-MAX_AGE = timedelta(days=14)
-SUBMISSION_WINDOW = timedelta(hours=168)
+RULESET_VERSION = "1.1.7"
 HEADINGS = (
     "Project Name", "GitHub Repository URL", "Ownership Authorization",
     "Short Description", "Main Category", "Topics", "Agreement",
@@ -38,6 +36,11 @@ class RepositoryFacts:
     topics: tuple[str, ...] = ()
     canonical_url: str | None = None
     verified_submitted_url: str | None = None
+    description: str | None = None
+    language: str | None = None
+    languages: tuple[str, ...] = ()
+    license_spdx: str | None = None
+    license_name: str | None = None
 
 @dataclass(frozen=True)
 class PriorSubmission:
@@ -59,6 +62,7 @@ class SubmissionFormatError(ValueError):
 
 _HEADING_RE = re.compile(r"^### (.+?)\s*$", re.MULTILINE)
 _URL_RE = re.compile(r"^https://github\.com/([A-Za-z0-9-]+)/([A-Za-z0-9_.-]+?)/?$", re.IGNORECASE)
+_TOPIC_RE = re.compile(r"^[a-z0-9](?:[a-z0-9-]{0,48}[a-z0-9])?$", re.IGNORECASE)
 
 def parse_issue_form(body: str) -> Submission:
     """Parse the rendered GitHub Issue Form body, requiring each exact field once."""
@@ -77,10 +81,13 @@ def parse_issue_form(body: str) -> Submission:
     urlmatch = _URL_RE.fullmatch(values["GitHub Repository URL"].strip())
     if not urlmatch:
         raise SubmissionFormatError("repository_url_must_be_canonical_github_url")
-    topic_values = values["Topics"].split(",")
-    if any(not x.strip() for x in topic_values):
+    raw_topics = values["Topics"].strip()
+    if re.search(r",\s*,", raw_topics):
         raise SubmissionFormatError("topic_list_contains_empty_value")
-    topics = tuple(x.strip().lower() for x in topic_values)
+    topic_values = re.split(r"[,\s]+", raw_topics.strip(" ,\t\r\n"))
+    topics = tuple(x.strip().lower() for x in topic_values if x.strip())
+    if not topics:
+        raise SubmissionFormatError("topic_list_contains_empty_value")
     agreement = values["Agreement"] == "- [x] I accept the submission rules."
     return Submission(
         values["Project Name"], values["GitHub Repository URL"].strip(),
@@ -124,13 +131,16 @@ def evaluate(submission: Submission, *, user_id: int, issue_id: int, issue_creat
     if not _valid_description(submission.description):
         reasons.append("description_invalid")
     categories = set(allowed_categories)
-    topics_set = set(allowed_topics)
+    # GitHub's verified repository topics are the authority. The old static
+    # AIP taxonomy remains in the signature for compatibility with callers,
+    # but must not block a valid GitHub topic such as "artificial-intelligence".
+    repository_topics = {str(topic).casefold() for topic in repository.topics}
     if submission.category not in categories:
         reasons.append("category_not_allowed")
     if not 1 <= len(submission.topics) <= 5 or len(set(submission.topics)) != len(submission.topics):
         reasons.append("topic_count_or_duplicates")
-    elif any(topic not in topics_set for topic in submission.topics):
-        reasons.append("topic_not_allowed")
+    elif any(not _TOPIC_RE.fullmatch(topic) or topic not in repository_topics for topic in submission.topics):
+        reasons.append("topic_not_in_repository")
     if not submission.agreement:
         reasons.append("agreement_missing")
     parsed = _URL_RE.fullmatch(submission.repository_url.strip())
@@ -155,26 +165,13 @@ def evaluate(submission: Submission, *, user_id: int, issue_id: int, issue_creat
     else:
         created = repository.created_at.astimezone(timezone.utc)
         current = now.astimezone(timezone.utc)
-        if current - created <= MAX_AGE:
-            reasons.append("repository_age_not_over_14_days")
         if created > current:
             reasons.append("repository_created_in_future")
     if repository.repository_id in catalog_repository_ids:
         reasons.append("duplicate_catalog_repository")
     if repository.repository_id in active_repository_ids:
         reasons.append("active_submission_exists")
-    cutoff = issue_created_at - SUBMISSION_WINDOW
-    eligible_prior = [
-        p for p in prior_submissions
-        if p.user_id == user_id and p.issue_id != issue_id and cutoff < p.created_at <= issue_created_at
-    ]
     details: list[str] = []
-    if eligible_prior:
-        reasons.append("user_submission_cooldown_168h")
-        latest = max(p.created_at for p in eligible_prior)
-        if latest.tzinfo is not None:
-            next_allowed = latest.astimezone(timezone.utc) + SUBMISSION_WINDOW
-            details.append(f"next_eligible_at={next_allowed.isoformat().replace('+00:00', 'Z')}")
     if reasons:
         status = "rejected"
     elif organization_pending:

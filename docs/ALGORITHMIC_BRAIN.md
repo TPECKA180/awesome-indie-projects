@@ -1,6 +1,6 @@
 # AIP Algorithmic Brain
 
-Rule set 1.0.0 parses the rendered GitHub Issue Form and checks names, description constraints, allowed category/topics, agreement, canonical repository URL, public/non-empty status, strict repository age, duplicate IDs, and rolling 168-hour submission history.
+Rule set 1.1.7 parses the rendered GitHub Issue Form and checks names, description constraints, allowed category, one to five verified GitHub repository topics, agreement, canonical repository URL, public/non-empty status, duplicate IDs, and immutable owner identity. Repository age and submission frequency do not reject applications.
 
 ## Ownership
 
@@ -12,6 +12,6 @@ The processor records repository owner IDs and rechecks them through verify_owne
 
 ## Author registry
 
-Authors are keyed by GitHub user ID. SQLite tracks current username, observed prior usernames, profile URL, first/last issue creation times, next eligible submission time, total submissions, accepted/rejected counts, violations, and published project IDs. E015–E020 messages are declared in engine/aip/codes.py.
+Authors are keyed by GitHub user ID. SQLite tracks current username, observed prior usernames, profile URL, first/last issue creation times, total submissions, accepted/rejected counts, violations, and published project IDs. Historical `next_eligible_at` values are retained only for database migration compatibility; they are cleared and never block new submissions. E015–E020 messages are declared in engine/aip/codes.py.
 
 Stars, followers, and AIP stars are not fields in the evaluator and cannot affect a decision.

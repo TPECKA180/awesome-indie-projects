@@ -35,12 +35,14 @@ def save_config(app_id: int, installation_id: int) -> None:
 
 
 def database_path() -> Path:
-    path = Path(r"F:\AIP\DATA\aip-catalog.sqlite3")
+    base = os.environ.get("AIP_DATA_DIRECTORY")
+    path = (Path(base) / "aip-catalog.sqlite3") if base else Path(r"F:\AIP\DATA\aip-catalog.sqlite3")
     path.parent.mkdir(parents=True, exist_ok=True)
     return path
 
 
 def backup_dir() -> Path:
-    path = Path(r"F:\AIP\BACKUPS")
+    base = os.environ.get("AIP_DATA_DIRECTORY")
+    path = (Path(base) / "backups") if base else Path(r"F:\AIP\BACKUPS")
     path.mkdir(parents=True, exist_ok=True)
     return path

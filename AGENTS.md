@@ -16,9 +16,9 @@ Moderation must remain deterministic and local. Do not use AI, LLMs, machine lea
 
 ## Moderation invariants
 - A submitted repository must be public, exist, and be non-empty.
-- Age must be strictly greater than 14 days, using UTC created_at.
-- One new submission per stable GitHub user ID in each rolling 168-hour window. Rejected, closed, and deleted issues do not erase local history.
-- Edits to the same issue do not reset quota when repository identity is unchanged. A repository identity change is E020 and must be submitted as a new issue.
+- Repository age does not reject a valid submission.
+- A developer may submit different repositories without a time-based cooldown. Duplicate submissions for the same repository remain blocked and every decision remains in the audit history.
+- An edit that changes repository identity is E020 and must be submitted as a new issue.
 - A personal repository is accepted only when the issue author's immutable GitHub user ID matches the repository owner's immutable ID.
 - Login names, commit history, and contributor activity are not ownership proof.
 - Organization repositories remain pending until an authorized representative can be verified. The AIP App has no permission to inspect collaborators in external repositories; never auto-publish without verifiable authority.

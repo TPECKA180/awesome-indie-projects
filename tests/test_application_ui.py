@@ -1,9 +1,12 @@
+import asyncio
 import re
+from datetime import datetime, timedelta, timezone
 
 from PySide6.QtWidgets import QApplication, QLabel, QLineEdit, QPushButton, QTableWidget, QTableWidgetItem
 from PySide6.QtTest import QTest
 
 from application import main as app_main
+from application.github_app import GitHubAPIError
 from engine.aip.core import Decision
 
 
@@ -23,13 +26,20 @@ def test_control_center_translates_all_static_views_and_switches_back(tmp_path, 
         assert publication_history.rowCount() == 0
         assert publication_history.horizontalHeaderItem(0).text() == "Номер заявки"
         brain = window.pages["Algorithmic Brain"].table
-        assert brain.rowCount() == 7
-        assert brain.item(1, 1).text() == "Строго больше 14 дней"
+        assert brain.rowCount() == 5
         security = window.pages["Security Center"]
         assert security.private_key.text() == "Приватный ключ отсутствует или недоступен."
         backups = window.pages["Backup and Recovery"]
         assert backups.table.rowCount() == 0
         assert backups.status.text() == "Файлов резервных копий"
+        vacuum = window.pages["Autonomous Vacuum"]
+        assert "Источников, включённых владельцем: 28" in vacuum.status.text()
+        assert vacuum.table.item(0, 3).text() == "Включён владельцем: поиск ссылок"
+        assert vacuum.table.item(0, 4).text() == "Да"
+        assert vacuum.table.item(0, 5).text() == "Отключён"
+        vacuum.show_cycle_result({"state": "STOPPED", "reason": "no_activated_operator_sources", "published": False})
+        assert "состояние: Остановлен" in vacuum.status.text()
+        assert "кандидатов: 0" in vacuum.status.text()
         assert window.dashboard.queue_count.text() == "0"
         assert window.dashboard.error_count.text() == "0"
         assert window.dashboard.duplicate_count.text() == "0"
@@ -72,6 +82,8 @@ def test_control_center_translates_all_static_views_and_switches_back(tmp_path, 
         assert queue.item(0, 5).text() == "принята"
 
         window.change_language("English")
+        assert "owner-enabled source(s); 0 activated" in vacuum.status.text()
+        assert "Source:" in vacuum.status.text()
         assert window.pages["Settings"].findChildren(QLabel)[0].text() == "GitHub Connection"
         assert next(button for key, button in window.nav_buttons if key == "Dashboard").text() == "Dashboard"
         assert queue.item(0, 5).text() == "accepted"
@@ -137,6 +149,9 @@ def test_automatic_moderation_start_requires_confirmation_and_runs_scheduled_mod
         assert not window.timer.isActive()
         assert scheduled == []
         assert "каждые 60 секунд" in prompts[0][2]
+        assert "10 кандидатов" in prompts[0][2]
+        assert "очередь проверяется снова" in prompts[0][2]
+        assert "600 секунд" not in prompts[0][2]
 
         result["answer"] = app_main.QMessageBox.StandardButton.Yes
         window.start()
@@ -155,5 +170,113 @@ def test_automatic_moderation_start_requires_confirmation_and_runs_scheduled_mod
         assert window.footer_status.text() == "Приостановлено · автомодерация"
     finally:
         window.timer.stop()
+        window.close()
+        app.processEvents()
+
+
+def test_scheduled_empty_queue_runs_one_vacuum_batch_and_retry_blocks_it(tmp_path, monkeypatch):
+    app = QApplication.instance() or QApplication([])
+
+    class FakeClient:
+        rate_limit_remaining = 100
+        rate_limit_reset = None
+
+        def __init__(self, _cfg):
+            pass
+
+        async def installation_token(self):
+            return type("Token", (), {"value": "test-token"})()
+
+        async def close(self):
+            pass
+
+    class FakeProcessor:
+        def __init__(self, _store, _client, public_client=None):
+            self.public_client = public_client or type("Public", (), {
+                "rate_limit_remaining": 100, "rate_limit_reset": None,
+            })()
+
+        async def close(self):
+            pass
+
+    class FakeRunner:
+        result = []
+        failure = None
+        calls = 0
+
+        def __init__(self, *_args, **_kwargs):
+            pass
+
+        async def process_queue(self):
+            self.calls += 1
+            if self.failure is not None:
+                raise self.failure
+            return self.result
+
+    calls = []
+
+    class FakeVacuum:
+        failure = None
+
+        def __init__(self, *_args, **_kwargs):
+            pass
+
+        async def run_cycle(self):
+            calls.append("batch")
+            if self.failure is not None:
+                raise self.failure
+            return {"state": "COMPLETED", "published": False}
+
+    monkeypatch.setattr(app_main, "database_path", lambda: tmp_path / "catalog.sqlite3")
+    monkeypatch.setattr(app_main, "load_config", lambda: {})
+    monkeypatch.setattr(app_main, "GitHubAppClient", FakeClient)
+    monkeypatch.setattr(app_main, "SubmissionProcessor", FakeProcessor)
+    monkeypatch.setattr(app_main, "ModerationRunner", FakeRunner)
+    monkeypatch.setattr(app_main, "AutonomousVacuumEngine", FakeVacuum)
+    window = app_main.MainWindow()
+    captured = {}
+    monkeypatch.setattr(window, "_launch", lambda factory, *_a, **_kw: captured.update(factory=factory))
+    try:
+        window.scheduled_mode_state = "running"
+        window.vacuum_schedule_enabled = True
+
+        FakeRunner.result = []
+        window._run_moderation({})
+        result = asyncio.run(captured["factory"]())
+        assert len(calls) == 1
+        assert result["vacuum_result"]["state"] == "COMPLETED"
+
+        FakeRunner.result = [(object(), Decision("retry", ("api_unavailable",)))]
+        window._run_moderation({})
+        result = asyncio.run(captured["factory"]())
+        assert len(calls) == 1
+        assert "vacuum_result" not in result
+
+        FakeRunner.result = []
+        FakeVacuum.failure = GitHubAPIError(
+            429, "public API rate limit", retry_at=datetime.now(timezone.utc) + timedelta(hours=1),
+        )
+        window._run_moderation({})
+        result = asyncio.run(captured["factory"]())
+        assert result["vacuum_result"]["state"] == "RATE_LIMIT_WAIT"
+        assert window.store.get_sync_state("aip_vacuum_public_api_retry_at")
+        window._run_moderation({})
+        result = asyncio.run(captured["factory"]())
+        assert result["vacuum_result"]["state"] == "RATE_LIMIT_WAIT"
+        assert len(calls) == 2
+
+        FakeVacuum.failure = None
+        FakeRunner.failure = GitHubAPIError(
+            429, "app API rate limit", retry_at=datetime.now(timezone.utc) + timedelta(hours=1),
+        )
+        window._run_moderation({})
+        result = asyncio.run(captured["factory"]())
+        assert result["vacuum_result"]["reason"] == "github_app_rate_limit"
+        runner_calls = FakeRunner.calls
+        window._run_moderation({})
+        result = asyncio.run(captured["factory"]())
+        assert result["vacuum_result"]["state"] == "RATE_LIMIT_WAIT"
+        assert FakeRunner.calls == runner_calls
+    finally:
         window.close()
         app.processEvents()

@@ -32,6 +32,7 @@ PySide6_Addons==6.12.1
 PySide6_Essentials==6.12.1
 PySide6_Pdf==6.12.1.140
 PySide6_WebEngine==6.12.1.140
+PyYAML==6.0.4
 pytest==8.4.2
 pywin32-ctypes==0.2.3
 setuptools==84.2.1

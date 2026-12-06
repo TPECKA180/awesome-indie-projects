@@ -58,7 +58,7 @@ class FakePublicClient:
         owner_id = 8 if self.change_owner_on_call == self.calls else self.owner_id
         return RepositoryFacts(
             42, "alice", "living-planet", True, False, NOW - timedelta(days=20),
-            owner_id=owner_id, owner_type=self.owner_type,
+            owner_id=owner_id, owner_type=self.owner_type, topics=("games", "python"),
             canonical_url="https://github.com/alice/living-planet", verified_submitted_url=url,
         )
 
@@ -149,6 +149,39 @@ def test_accepted_issue_publishes_then_replies_labels_and_closes(tmp_path):
     assert store.list_projects()[0]["repository_id"] == 42
     assert store.publication_job(51)["state"] == "published"
     assert store.pending_remote_actions() == []
+
+
+def test_discovered_project_owner_submission_upgrades_same_card_and_keeps_provenance(tmp_path):
+    issue = make_issue()
+    source_provenance = {
+        "source_repository": "example/awesome-list", "source_file": "README.md",
+        "source_commit_sha": "a" * 40, "source_license": "CC0-1.0",
+        "discovered_at": "2026-12-01T00:00:00Z",
+    }
+    discovered = {
+        "repository_id": 42, "name": "Living Planet", "url": "https://github.com/alice/living-planet",
+        "description": "A deterministic description.", "category": "Games", "topics": ["games"],
+        "status": "active", "added_at": "2026-12-01T00:00:00Z",
+        "verification_status": "Discovered", "provenance": source_provenance,
+    }
+    app = FakeAppClient(issue, catalog={"schema_version": 1, "generated_at": None, "projects": [discovered]})
+    runner, store, _, _ = runner_for(tmp_path, issue=issue, app=app)
+    store.put_project(
+        repository_id=42, name=discovered["name"], url=discovered["url"],
+        description=discovered["description"], category="Games", topics=["games"],
+        added_at=datetime(2026, 12, 1, tzinfo=timezone.utc), source="discovered",
+        verification_status="Discovered", provenance=source_provenance,
+    )
+
+    result = asyncio.run(runner.process_issue(issue, now=NOW))
+
+    assert result.status == "accepted", result
+    assert app.commit_count == 1
+    assert len(app.catalog["projects"]) == 1
+    assert app.catalog["projects"][0]["verification_status"] == "Owner Verified"
+    assert app.catalog["projects"][0]["provenance"] == source_provenance
+    assert store.list_projects()[0]["verification_status"] == "Owner Verified"
+    assert store.list_projects()[0]["provenance"] == source_provenance
 
 
 def test_rejected_issue_gets_explanation_and_is_closed_without_catalog_write(tmp_path):

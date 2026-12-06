@@ -14,4 +14,8 @@ backups/
 dist/
 build/
 build-debug/
+site-dist/
 *.spec
+*.exe
+*.msi
+build-live-candidate/

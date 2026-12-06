@@ -3,6 +3,7 @@ from __future__ import annotations
 import json
 import hashlib
 import os
+import re
 import sqlite3
 import shutil
 from contextlib import contextmanager
@@ -29,7 +30,11 @@ CREATE TABLE IF NOT EXISTS projects (
   repository_id INTEGER PRIMARY KEY, name TEXT NOT NULL, url TEXT NOT NULL,
   description TEXT NOT NULL, category TEXT NOT NULL, topics_json TEXT NOT NULL,
   status TEXT NOT NULL, added_at TEXT NOT NULL, source TEXT NOT NULL DEFAULT 'submission',
-  author_user_id INTEGER, author_login TEXT, owner_id INTEGER, owner_type TEXT
+  author_user_id INTEGER, author_login TEXT, owner_id INTEGER, owner_type TEXT,
+  verification_status TEXT NOT NULL DEFAULT 'Owner Verified', provenance_json TEXT NOT NULL DEFAULT '{}',
+  github_description TEXT NOT NULL DEFAULT '', github_topics_json TEXT NOT NULL DEFAULT '[]',
+  aip_tags_json TEXT NOT NULL DEFAULT '[]', languages_json TEXT NOT NULL DEFAULT '[]',
+  license_json TEXT NOT NULL DEFAULT '{}', full_name TEXT NOT NULL DEFAULT ''
 );
 CREATE TABLE IF NOT EXISTS authors (
   user_id INTEGER PRIMARY KEY, login TEXT NOT NULL, profile_url TEXT NOT NULL,
@@ -57,6 +62,52 @@ CREATE TABLE IF NOT EXISTS organization_authorization_requests (
   PRIMARY KEY(repository_id,applicant_user_id)
 );
 CREATE TABLE IF NOT EXISTS sync_state (key TEXT PRIMARY KEY, value TEXT NOT NULL);
+CREATE TABLE IF NOT EXISTS vacuum_source_state (
+  source_id TEXT PRIMARY KEY, repository_id INTEGER, last_processed_sha TEXT, last_etag TEXT,
+  position INTEGER NOT NULL DEFAULT 0, discovered_count INTEGER NOT NULL DEFAULT 0,
+  imported_count INTEGER NOT NULL DEFAULT 0, duplicate_count INTEGER NOT NULL DEFAULT 0,
+  processing_state TEXT NOT NULL DEFAULT 'DISABLED', last_error TEXT, updated_at TEXT NOT NULL,
+  operator_approved_at TEXT, activated INTEGER NOT NULL DEFAULT 0 CHECK(activated IN (0,1))
+);
+CREATE TABLE IF NOT EXISTS vacuum_imports (
+  repository_id INTEGER PRIMARY KEY, source_id TEXT NOT NULL, source_repository TEXT NOT NULL,
+  source_file TEXT NOT NULL, source_commit_sha TEXT NOT NULL, imported_at TEXT NOT NULL,
+  project_sha256 TEXT NOT NULL
+);
+CREATE INDEX IF NOT EXISTS idx_vacuum_imports_source ON vacuum_imports(source_id, imported_at);
+CREATE TABLE IF NOT EXISTS vacuum_candidate_checkpoints (
+  source_id TEXT NOT NULL, source_sha TEXT NOT NULL, candidate_index INTEGER NOT NULL,
+  candidate_url TEXT NOT NULL, state TEXT NOT NULL CHECK(state IN ('candidate','duplicate','rejected','owner_held','published')),
+  project_json TEXT, updated_at TEXT NOT NULL,
+  PRIMARY KEY(source_id,source_sha,candidate_index)
+);
+CREATE INDEX IF NOT EXISTS idx_vacuum_candidate_pending ON vacuum_candidate_checkpoints(source_id,source_sha,state,candidate_index);
+CREATE TABLE IF NOT EXISTS vacuum_exclusions (
+  repository_id INTEGER PRIMARY KEY, reason_code TEXT NOT NULL, excluded_at TEXT NOT NULL,
+  verified_request_sha256 TEXT NOT NULL
+);
+CREATE TABLE IF NOT EXISTS vacuum_runs (
+  run_id TEXT PRIMARY KEY, state TEXT NOT NULL, started_at TEXT NOT NULL,
+  updated_at TEXT NOT NULL, completed_at TEXT, current_source_id TEXT,
+  candidate_count INTEGER NOT NULL DEFAULT 0, imported_count INTEGER NOT NULL DEFAULT 0,
+  duplicate_count INTEGER NOT NULL DEFAULT 0, rejected_count INTEGER NOT NULL DEFAULT 0,
+  last_error TEXT
+);
+CREATE TABLE IF NOT EXISTS vacuum_batches (
+  run_id TEXT PRIMARY KEY REFERENCES vacuum_runs(run_id), source_id TEXT NOT NULL,
+  payload_json TEXT NOT NULL, payload_sha256 TEXT NOT NULL,
+  source_sha TEXT NOT NULL DEFAULT '', end_position INTEGER NOT NULL DEFAULT 0,
+  candidate_count INTEGER NOT NULL DEFAULT 0, source_total_count INTEGER NOT NULL DEFAULT 0,
+  duplicate_count INTEGER NOT NULL DEFAULT 0,
+  rejected_count INTEGER NOT NULL DEFAULT 0,
+  state TEXT NOT NULL CHECK(state IN ('staged','committing','committed','published','retry')),
+  commit_sha TEXT, error_code TEXT, created_at TEXT NOT NULL, updated_at TEXT NOT NULL
+);
+CREATE TABLE IF NOT EXISTS vacuum_events (
+  id INTEGER PRIMARY KEY AUTOINCREMENT, run_id TEXT NOT NULL, source_id TEXT,
+  from_state TEXT, to_state TEXT NOT NULL, reason_code TEXT NOT NULL, created_at TEXT NOT NULL
+);
+CREATE INDEX IF NOT EXISTS idx_vacuum_events_run ON vacuum_events(run_id,id);
 CREATE TABLE IF NOT EXISTS remote_actions (
   action_key TEXT PRIMARY KEY, issue_id INTEGER NOT NULL REFERENCES submissions(issue_id),
   action_type TEXT NOT NULL, payload_sha256 TEXT NOT NULL,
@@ -85,6 +136,12 @@ def utc_iso(value: datetime) -> str:
         raise ValueError("timezone-aware UTC timestamp required")
     return value.astimezone(timezone.utc).isoformat(timespec="seconds")
 
+
+def re_safe_code(value: str) -> bool:
+    return bool(value) and len(value) <= 80 and all(
+        char.isascii() and (char.isalnum() or char in "_.-") for char in value
+    )
+
 class CatalogStore:
     def __init__(self, path: str | Path):
         self.path = str(path)
@@ -94,10 +151,19 @@ class CatalogStore:
     def _initialize_database(self) -> None:
         with self.connect() as db:
             db.executescript(SCHEMA)
+            db.execute("UPDATE authors SET next_eligible_at=NULL WHERE next_eligible_at IS NOT NULL")
             existing = {row["name"] for row in db.execute("PRAGMA table_info(projects)")}
             for name, sql_type in (
                 ("author_user_id", "INTEGER"), ("author_login", "TEXT"),
                 ("owner_id", "INTEGER"), ("owner_type", "TEXT"),
+                ("verification_status", "TEXT NOT NULL DEFAULT 'Owner Verified'"),
+                ("provenance_json", "TEXT NOT NULL DEFAULT '{}'"),
+                ("github_description", "TEXT NOT NULL DEFAULT ''"),
+                ("github_topics_json", "TEXT NOT NULL DEFAULT '[]'"),
+                ("aip_tags_json", "TEXT NOT NULL DEFAULT '[]'"),
+                ("languages_json", "TEXT NOT NULL DEFAULT '[]'"),
+                ("license_json", "TEXT NOT NULL DEFAULT '{}'"),
+                ("full_name", "TEXT NOT NULL DEFAULT ''"),
             ):
                 if name not in existing:
                     db.execute(f"ALTER TABLE projects ADD COLUMN {name} {sql_type}")
@@ -263,14 +329,14 @@ class CatalogStore:
             if old:
                 latest = max(filter(None, (old["last_submission_at"], stamp))) if is_new_submission else old["last_submission_at"]
                 first = min(filter(None, (old["first_submission_at"], stamp))) if is_new_submission else old["first_submission_at"]
-                next_at = utc_iso(datetime.fromisoformat(latest) + timedelta(hours=168)) if latest else None
+                next_at = None
                 db.execute(
                     """UPDATE authors SET login=?,profile_url=?,first_submission_at=?,last_submission_at=?,
                        next_eligible_at=?,total_submissions=total_submissions+? WHERE user_id=?""",
                     (login, profile_url, first, latest, next_at, int(is_new_submission), user_id),
                 )
             else:
-                next_at = utc_iso(submitted_at + timedelta(hours=168)) if is_new_submission else None
+                next_at = None
                 db.execute(
                     """INSERT INTO authors(user_id,login,profile_url,first_submission_at,last_submission_at,
                        next_eligible_at,total_submissions) VALUES(?,?,?,?,?,?,?)""",
@@ -361,6 +427,351 @@ class CatalogStore:
         with self.connect() as db:
             row = db.execute("SELECT value FROM sync_state WHERE key=?", (key,)).fetchone()
         return row[0] if row else None
+
+    def recover_orphaned_vacuum_runs(self, *, now: datetime) -> int:
+        """Close failed pre-staging runs that have no batch to recover."""
+        stamp = utc_iso(now)
+        with self.connect() as db:
+            cursor = db.execute(
+                """UPDATE vacuum_runs SET state='ERROR',updated_at=?,completed_at=?,
+                   last_error='orphaned_run_recovered'
+                   WHERE state='RECOVERY' AND run_id NOT IN (SELECT run_id FROM vacuum_batches)""",
+                (stamp, stamp),
+            )
+            return cursor.rowcount
+
+    def vacuum_source_state(self, source_id: str) -> dict[str, object] | None:
+        with self.connect() as db:
+            row = db.execute("SELECT * FROM vacuum_source_state WHERE source_id=?", (source_id,)).fetchone()
+        return dict(row) if row else None
+
+    def vacuum_source_states(self) -> list[dict[str, object]]:
+        with self.connect() as db:
+            rows = db.execute("SELECT * FROM vacuum_source_state ORDER BY source_id").fetchall()
+        return [dict(row) for row in rows]
+
+    def update_vacuum_source_state(
+        self, source_id: str, *, updated_at: datetime, repository_id: int | None = None,
+        last_processed_sha: str | None = None, last_etag: str | None = None,
+        position: int | None = None, discovered_count: int | None = None,
+        imported_count: int | None = None, duplicate_count: int | None = None,
+        processing_state: str | None = None, last_error: str | None = None,
+    ) -> None:
+        """Upsert local scan progress; immutable legal policy stays in the source registry."""
+        safe_error = last_error if last_error and re_safe_code(last_error) else None
+        stamp = utc_iso(updated_at)
+        with self.connect() as db:
+            db.execute(
+                """INSERT INTO vacuum_source_state(source_id,repository_id,last_processed_sha,last_etag,position,
+                   discovered_count,imported_count,duplicate_count,processing_state,last_error,updated_at)
+                   VALUES(?,?,?,?,?,?,?,?,?,?,?) ON CONFLICT(source_id) DO UPDATE SET
+                   repository_id=COALESCE(excluded.repository_id,vacuum_source_state.repository_id),
+                   last_processed_sha=COALESCE(excluded.last_processed_sha,vacuum_source_state.last_processed_sha),
+                   last_etag=COALESCE(excluded.last_etag,vacuum_source_state.last_etag),
+                   position=COALESCE(?,vacuum_source_state.position),
+                   discovered_count=COALESCE(?,vacuum_source_state.discovered_count),
+                   imported_count=COALESCE(?,vacuum_source_state.imported_count),
+                   duplicate_count=COALESCE(?,vacuum_source_state.duplicate_count),
+                   processing_state=COALESCE(?,vacuum_source_state.processing_state),
+                   last_error=?,updated_at=excluded.updated_at""",
+                (source_id, repository_id, last_processed_sha, last_etag, position or 0,
+                 discovered_count or 0, imported_count or 0, duplicate_count or 0,
+                 processing_state or "DISABLED", safe_error, stamp,
+                 position, discovered_count, imported_count, duplicate_count, processing_state, safe_error),
+            )
+
+    def checkpoint_vacuum_candidate(
+        self, *, source_id: str, source_sha: str, candidate_index: int, candidate_url: str,
+        state: str, now: datetime, project: dict[str, object] | None = None,
+    ) -> None:
+        """Persist one resolved source link and advance its cursor atomically."""
+        if candidate_index < 0 or state not in {"candidate", "duplicate", "rejected", "owner_held"}:
+            raise ValueError("Invalid candidate checkpoint")
+        payload = json.dumps(project, ensure_ascii=False, sort_keys=True, separators=(",", ":")) if project else None
+        stamp = utc_iso(now)
+        with self.connect() as db:
+            db.execute("BEGIN IMMEDIATE")
+            db.execute(
+                """INSERT INTO vacuum_candidate_checkpoints(source_id,source_sha,candidate_index,candidate_url,state,project_json,updated_at)
+                   VALUES(?,?,?,?,?,?,?) ON CONFLICT(source_id,source_sha,candidate_index) DO UPDATE SET
+                   candidate_url=excluded.candidate_url,state=excluded.state,project_json=excluded.project_json,
+                   updated_at=excluded.updated_at""",
+                (source_id, source_sha, candidate_index, candidate_url, state, payload, stamp),
+            )
+            db.execute(
+                """UPDATE vacuum_source_state SET position=MAX(position,?),last_processed_sha=?,processing_state='SCANNING',
+                   last_error=NULL,updated_at=? WHERE source_id=?""",
+                (candidate_index + 1, source_sha, stamp, source_id),
+            )
+
+    def pending_vacuum_candidate_items(self, source_id: str, source_sha: str) -> list[dict[str, object]]:
+        with self.connect() as db:
+            rows = db.execute(
+                """SELECT candidate_index,candidate_url,project_json FROM vacuum_candidate_checkpoints
+                   WHERE source_id=? AND source_sha=? AND state='candidate' AND project_json IS NOT NULL
+                   ORDER BY candidate_index""", (source_id, source_sha),
+            ).fetchall()
+        return [{"candidate_index": int(row["candidate_index"]), "candidate_url": str(row["candidate_url"]),
+                 "project": json.loads(row["project_json"])} for row in rows]
+
+    def requeue_legacy_vacuum_batch(self, run_id: str, *, now: datetime) -> int:
+        """Convert an uncommitted pre-checkpoint batch into individually recoverable projects."""
+        stamp = utc_iso(now)
+        with self.connect() as db:
+            db.execute("BEGIN IMMEDIATE")
+            batch = db.execute("SELECT * FROM vacuum_batches WHERE run_id=?", (run_id,)).fetchone()
+            if batch is None or batch["state"] == "published":
+                raise ValueError("Legacy vacuum batch is not eligible for requeue")
+            projects = json.loads(batch["payload_json"])
+            if len(projects) <= 10:
+                raise ValueError("Only oversized legacy batches need checkpoint requeue")
+            start_position = max(0, int(batch["end_position"]) - int(batch["candidate_count"]))
+            for offset, project in enumerate(projects):
+                candidate_index = start_position + offset
+                db.execute(
+                    """INSERT INTO vacuum_candidate_checkpoints(source_id,source_sha,candidate_index,candidate_url,state,project_json,updated_at)
+                       VALUES(?,?,?,?,?,?,?) ON CONFLICT(source_id,source_sha,candidate_index) DO UPDATE SET
+                       candidate_url=excluded.candidate_url,state=excluded.state,project_json=excluded.project_json,
+                       updated_at=excluded.updated_at""",
+                    (str(batch["source_id"]), str(batch["source_sha"]), candidate_index,
+                     str(project.get("url", "")), "candidate",
+                     json.dumps(project, ensure_ascii=False, sort_keys=True, separators=(",", ":")), stamp),
+                )
+            db.execute(
+                "UPDATE vacuum_batches SET state='retry',error_code='legacy_batch_split_into_checkpoints',updated_at=? WHERE run_id=?",
+                (stamp, run_id),
+            )
+            db.execute(
+                "UPDATE vacuum_runs SET state='ERROR',updated_at=?,completed_at=?,last_error='legacy_batch_split_into_checkpoints' WHERE run_id=?",
+                (stamp, stamp, run_id),
+            )
+            db.execute(
+                """UPDATE vacuum_source_state SET position=?,last_processed_sha=?,processing_state='READY',
+                   last_error=NULL,updated_at=? WHERE source_id=?""",
+                (start_position, str(batch["source_sha"]), stamp, str(batch["source_id"])),
+            )
+            return len(projects)
+
+    def pending_vacuum_projects(self, source_id: str, source_sha: str) -> list[dict[str, object]]:
+        with self.connect() as db:
+            rows = db.execute(
+                """SELECT project_json FROM vacuum_candidate_checkpoints
+                   WHERE source_id=? AND source_sha=? AND state='candidate' AND project_json IS NOT NULL
+                   ORDER BY candidate_index""", (source_id, source_sha),
+            ).fetchall()
+        return [json.loads(row["project_json"]) for row in rows]
+
+    def set_vacuum_source_activation(
+        self, source_id: str, *, activated: bool, now: datetime,
+        operator_approved_at: datetime | None = None,
+    ) -> None:
+        """Persist operator activation separately from the versioned legal evidence."""
+        stamp = utc_iso(now)
+        approved = utc_iso(operator_approved_at) if operator_approved_at else None
+        with self.connect() as db:
+            db.execute(
+                """INSERT INTO vacuum_source_state(source_id,activated,operator_approved_at,updated_at)
+                   VALUES(?,?,?,?) ON CONFLICT(source_id) DO UPDATE SET activated=excluded.activated,
+                   operator_approved_at=CASE WHEN excluded.activated=1 THEN excluded.operator_approved_at ELSE NULL END,
+                   updated_at=excluded.updated_at""",
+                (source_id, int(activated), approved, stamp),
+            )
+
+    def vacuum_imported_repository_ids(self) -> set[int]:
+        with self.connect() as db:
+            rows = db.execute("SELECT repository_id FROM vacuum_imports").fetchall()
+        return {int(row[0]) for row in rows}
+
+    def vacuum_is_excluded(self, repository_id: int) -> bool:
+        with self.connect() as db:
+            row = db.execute("SELECT 1 FROM vacuum_exclusions WHERE repository_id=?", (repository_id,)).fetchone()
+        return row is not None
+
+    def exclude_vacuum_repository(
+        self, repository_id: int, *, reason_code: str, verified_request_sha256: str, now: datetime,
+    ) -> None:
+        """Record an owner-verified removal so future scans cannot resurrect a listing."""
+        if repository_id <= 0 or not re_safe_code(reason_code):
+            raise ValueError("A stable repository ID and safe reason code are required")
+        if len(verified_request_sha256) != 64 or any(c not in "0123456789abcdef" for c in verified_request_sha256):
+            raise ValueError("Owner removal request must be identified by SHA-256")
+        with self.connect() as db:
+            db.execute("BEGIN IMMEDIATE")
+            db.execute(
+                """INSERT INTO vacuum_exclusions(repository_id,reason_code,excluded_at,verified_request_sha256)
+                   VALUES(?,?,?,?) ON CONFLICT(repository_id) DO UPDATE SET reason_code=excluded.reason_code,
+                   excluded_at=excluded.excluded_at,verified_request_sha256=excluded.verified_request_sha256""",
+                (repository_id, reason_code, utc_iso(now), verified_request_sha256),
+            )
+            db.execute("UPDATE projects SET status='removed' WHERE repository_id=? AND source='discovered'", (repository_id,))
+
+    def create_vacuum_run(self, run_id: str, *, now: datetime) -> None:
+        stamp = utc_iso(now)
+        with self.connect() as db:
+            db.execute("BEGIN IMMEDIATE")
+            active = db.execute(
+                "SELECT run_id FROM vacuum_runs WHERE state NOT IN ('COMPLETED','STOPPED','ERROR') LIMIT 1"
+            ).fetchone()
+            if active:
+                raise RuntimeError("Another vacuum run is active")
+            db.execute(
+                "INSERT INTO vacuum_runs(run_id,state,started_at,updated_at) VALUES(?,?,?,?)",
+                (run_id, "STARTING", stamp, stamp),
+            )
+
+    def vacuum_event(
+        self, *, run_id: str, source_id: str | None, from_state: str | None,
+        to_state: str, reason_code: str, now: datetime,
+    ) -> None:
+        if not re_safe_code(reason_code):
+            reason_code = "state_transition"
+        with self.connect() as db:
+            db.execute(
+                "INSERT INTO vacuum_events(run_id,source_id,from_state,to_state,reason_code,created_at) VALUES(?,?,?,?,?,?)",
+                (run_id, source_id, from_state, to_state, reason_code, utc_iso(now)),
+            )
+            db.execute(
+                "UPDATE vacuum_runs SET state=?,current_source_id=?,updated_at=? WHERE run_id=?",
+                (to_state, source_id, utc_iso(now), run_id),
+            )
+
+    def stage_vacuum_batch(
+        self, *, run_id: str, source_id: str, projects: list[dict[str, object]],
+        source_sha: str, end_position: int, candidate_count: int, source_total_count: int,
+        duplicate_count: int, rejected_count: int, now: datetime,
+    ) -> str:
+        payload = json.dumps(projects, ensure_ascii=False, sort_keys=True, separators=(",", ":"))
+        digest = hashlib.sha256(payload.encode("utf-8")).hexdigest()
+        stamp = utc_iso(now)
+        with self.connect() as db:
+            db.execute("BEGIN IMMEDIATE")
+            row = db.execute("SELECT payload_sha256,state FROM vacuum_batches WHERE run_id=?", (run_id,)).fetchone()
+            if row:
+                if row["payload_sha256"] != digest:
+                    raise ValueError("A staged vacuum batch cannot be changed during recovery")
+                return str(row["payload_sha256"])
+            db.execute(
+                """INSERT INTO vacuum_batches(run_id,source_id,payload_json,payload_sha256,source_sha,end_position,
+                   candidate_count,source_total_count,duplicate_count,rejected_count,state,created_at,updated_at)
+                   VALUES(?,?,?,?,?,?,?,?,?,?,?,?,?)""",
+                (run_id, source_id, payload, digest, source_sha, end_position, candidate_count, source_total_count,
+                 duplicate_count, rejected_count, "staged", stamp, stamp),
+            )
+            db.execute("UPDATE vacuum_runs SET state='COMMITTING_BATCH',updated_at=? WHERE run_id=?", (stamp, run_id))
+        return digest
+
+    def vacuum_batch(self, run_id: str) -> dict[str, object] | None:
+        with self.connect() as db:
+            row = db.execute("SELECT * FROM vacuum_batches WHERE run_id=?", (run_id,)).fetchone()
+        if not row:
+            return None
+        result = dict(row)
+        result["projects"] = json.loads(result.pop("payload_json"))
+        return result
+
+    def finalize_vacuum_batch(
+        self, *, run_id: str, commit_sha: str, now: datetime,
+    ) -> None:
+        """Reconcile a remote commit into local projects and import IDs exactly once."""
+        if not re.fullmatch(r"[0-9a-f]{40,64}", commit_sha):
+            raise ValueError("Published commit SHA is invalid")
+        stamp = utc_iso(now)
+        with self.connect() as db:
+            db.execute("BEGIN IMMEDIATE")
+            batch = db.execute("SELECT * FROM vacuum_batches WHERE run_id=?", (run_id,)).fetchone()
+            if batch is None:
+                raise KeyError("Vacuum batch is missing")
+            if batch["state"] in {"committed", "published"}:
+                return
+            projects = json.loads(batch["payload_json"])
+            inserted = 0
+            for project in projects:
+                repository_id = int(project["repository_id"])
+                if db.execute("SELECT 1 FROM vacuum_exclusions WHERE repository_id=?", (repository_id,)).fetchone():
+                    continue
+                if db.execute("SELECT 1 FROM vacuum_imports WHERE repository_id=?", (repository_id,)).fetchone():
+                    continue
+                db.execute(
+                    """INSERT INTO projects(repository_id,name,url,description,category,topics_json,status,added_at,
+                       source,author_user_id,author_login,owner_id,owner_type,verification_status,provenance_json)
+                       VALUES(?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)""",
+                    (repository_id, str(project["name"]), str(project["url"]), str(project["description"]),
+                     str(project["category"]), json.dumps(project.get("topics", [])), "active",
+                     str(project["added_at"]), "discovered", None, None, project.get("owner_id"),
+                     str(project.get("owner_type", "User")), "Discovered",
+                     json.dumps(project.get("provenance", {}), ensure_ascii=False, sort_keys=True)),
+                )
+                inserted += 1
+                provenance = project.get("provenance", {})
+                db.execute(
+                    """INSERT INTO vacuum_imports(repository_id,source_id,source_repository,source_file,
+                       source_commit_sha,imported_at,project_sha256) VALUES(?,?,?,?,?,?,?)""",
+                    (repository_id, str(batch["source_id"]), str(provenance.get("source_repository", "")),
+                     str(provenance.get("source_file", "")), str(provenance.get("source_commit_sha", "")),
+                     stamp, hashlib.sha256(json.dumps(project, sort_keys=True, ensure_ascii=False).encode()).hexdigest()),
+                )
+            db.execute(
+                "UPDATE vacuum_batches SET state='committed',commit_sha=?,error_code=NULL,updated_at=? WHERE run_id=?",
+                (commit_sha, stamp, run_id),
+            )
+            db.execute(
+                """UPDATE vacuum_candidate_checkpoints SET state='published',updated_at=?
+                   WHERE source_id=? AND source_sha=? AND candidate_index<? AND state='candidate'""",
+                (stamp, str(batch["source_id"]), str(batch["source_sha"]), int(batch["end_position"])),
+            )
+            db.execute("UPDATE vacuum_runs SET state='WAITING_FOR_DEPLOYMENT',updated_at=? WHERE run_id=?", (stamp, run_id))
+            db.execute(
+                """UPDATE vacuum_source_state SET position=?,last_processed_sha=?,
+                   discovered_count=discovered_count+?,imported_count=imported_count+?,
+                   duplicate_count=duplicate_count+?,processing_state='PUBLISHED_AWAITING_DEPLOYMENT',
+                   updated_at=?,last_error=NULL WHERE source_id=?""",
+                (int(batch["end_position"]), str(batch["source_sha"]), int(batch["candidate_count"]), inserted,
+                 int(batch["duplicate_count"]), stamp, str(batch["source_id"])),
+            )
+
+    def complete_vacuum_deployment(self, run_id: str, *, now: datetime) -> None:
+        stamp = utc_iso(now)
+        with self.connect() as db:
+            db.execute("BEGIN IMMEDIATE")
+            batch = db.execute("SELECT source_id,end_position,source_total_count FROM vacuum_batches WHERE run_id=?", (run_id,)).fetchone()
+            if batch is None:
+                raise KeyError("Vacuum batch is missing")
+            db.execute("UPDATE vacuum_batches SET state='published',updated_at=? WHERE run_id=?", (stamp, run_id))
+            db.execute(
+                """UPDATE vacuum_source_state SET position=CASE WHEN position>=? THEN 0 ELSE position END,
+                   processing_state=CASE WHEN position>=? THEN 'COMPLETE' ELSE 'READY' END,
+                   updated_at=?,last_error=NULL WHERE source_id=?""",
+                (int(batch["source_total_count"]), int(batch["source_total_count"]), stamp, str(batch["source_id"])),
+            )
+            db.execute(
+                "UPDATE vacuum_runs SET state='COMPLETED',updated_at=?,completed_at=? WHERE run_id=?",
+                (stamp, stamp, run_id),
+            )
+
+    def fail_vacuum_batch(self, run_id: str, *, error_code: str, now: datetime) -> None:
+        safe_error = error_code if re_safe_code(error_code) else "vacuum_error"
+        with self.connect() as db:
+            db.execute(
+                "UPDATE vacuum_batches SET state='retry',error_code=?,updated_at=? WHERE run_id=? AND state='staged'",
+                (safe_error, utc_iso(now), run_id),
+            )
+
+    def complete_vacuum_run(self, run_id: str, *, state: str, now: datetime, error_code: str | None = None) -> None:
+        if state not in {"COMPLETED", "STOPPED", "ERROR", "RECOVERY"}:
+            raise ValueError("Invalid terminal vacuum run state")
+        safe_error = error_code if error_code and re_safe_code(error_code) else None
+        with self.connect() as db:
+            db.execute(
+                "UPDATE vacuum_runs SET state=?,updated_at=?,completed_at=?,last_error=? WHERE run_id=?",
+                (state, utc_iso(now), utc_iso(now), safe_error, run_id),
+            )
+
+    def vacuum_runs(self, limit: int = 100) -> list[dict[str, object]]:
+        with self.connect() as db:
+            rows = db.execute(
+                "SELECT * FROM vacuum_runs ORDER BY started_at DESC LIMIT ?", (max(1, min(int(limit), 500)),)
+            ).fetchall()
+        return [dict(row) for row in rows]
 
     def begin_remote_action(
         self, *, action_key: str, issue_id: int, action_type: str, payload_sha256: str,
@@ -572,27 +983,46 @@ class CatalogStore:
         category: str, topics: Iterable[str], added_at: datetime, status: str = "active",
         source: str = "submission", author_user_id: int | None = None,
         author_login: str | None = None, owner_id: int | None = None, owner_type: str = "User",
+        verification_status: str | None = None, provenance: dict[str, object] | None = None,
+        github_description: str = "", github_topics: Iterable[str] = (),
+        aip_tags: Iterable[str] = (), languages: Iterable[str] = (),
+        license_metadata: dict[str, object] | None = None, full_name: str = "",
     ) -> None:
+        verified_status = verification_status or ("Discovered" if source == "discovered" else "Owner Verified")
+        if verified_status not in {"Discovered", "Owner Verified"}:
+            raise ValueError("Invalid project verification status")
         with self.connect() as db:
             db.execute(
                 """INSERT INTO projects(repository_id,name,url,description,category,topics_json,status,added_at,source,
-                   author_user_id,author_login,owner_id,owner_type)
-                   VALUES(?,?,?,?,?,?,?,?,?,?,?,?,?)
+                   author_user_id,author_login,owner_id,owner_type,verification_status,provenance_json,
+                   github_description,github_topics_json,aip_tags_json,languages_json,license_json,full_name)
+                   VALUES(?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)
                    ON CONFLICT(repository_id) DO UPDATE SET
                    name=excluded.name,url=excluded.url,description=excluded.description,
                    category=excluded.category,topics_json=excluded.topics_json,
                    status=excluded.status,source=excluded.source,author_user_id=excluded.author_user_id,
-                   author_login=excluded.author_login,owner_id=excluded.owner_id,owner_type=excluded.owner_type""",
+                   author_login=excluded.author_login,owner_id=excluded.owner_id,owner_type=excluded.owner_type,
+                   verification_status=excluded.verification_status,provenance_json=excluded.provenance_json,
+                   github_description=excluded.github_description,github_topics_json=excluded.github_topics_json,
+                   aip_tags_json=excluded.aip_tags_json,languages_json=excluded.languages_json,
+                   license_json=excluded.license_json,full_name=excluded.full_name""",
                 (repository_id, name, url, description, category,
                  json.dumps(sorted(set(topics))), status, utc_iso(added_at), source,
-                 author_user_id, author_login, owner_id, owner_type),
+                 author_user_id, author_login, owner_id, owner_type, verified_status,
+                 json.dumps(provenance or {}, ensure_ascii=False, sort_keys=True),
+                 github_description[:500], json.dumps(sorted(set(github_topics), key=str.casefold)),
+                 json.dumps(sorted(set(aip_tags), key=str.casefold)),
+                 json.dumps(sorted(set(languages), key=str.casefold)),
+                 json.dumps(license_metadata or {}, ensure_ascii=False, sort_keys=True), full_name),
             )
 
     def list_projects(self) -> list[dict[str, object]]:
         with self.connect() as db:
             rows = db.execute(
                 "SELECT p.repository_id,p.name,p.url,p.description,p.category,p.topics_json,p.status,p.added_at,p.source,"
-                "p.author_user_id,COALESCE(a.login,p.author_login) AS author_login,a.profile_url AS author_profile_url "
+                "p.author_user_id,COALESCE(a.login,p.author_login) AS author_login,a.profile_url AS author_profile_url,"
+                "p.verification_status,p.provenance_json,p.github_description,p.github_topics_json,"
+                "p.aip_tags_json,p.languages_json,p.license_json,p.full_name "
                 "FROM projects p LEFT JOIN authors a ON a.user_id=p.author_user_id "
                 "WHERE p.status <> 'removed' ORDER BY p.name COLLATE NOCASE,p.repository_id"
             ).fetchall()
@@ -604,9 +1034,30 @@ class CatalogStore:
                 "added_at": row["added_at"], "source": row["source"],
                 "author_user_id": row["author_user_id"], "author_login": row["author_login"],
                 "author_profile_url": row["author_profile_url"],
+                "verification_status": row["verification_status"],
+                "provenance": json.loads(row["provenance_json"] or "{}"),
+                "github_description": row["github_description"],
+                "github_topics": json.loads(row["github_topics_json"] or "[]"),
+                "aip_tags": json.loads(row["aip_tags_json"] or "[]"),
+                "languages": json.loads(row["languages_json"] or "[]"),
+                "license": json.loads(row["license_json"] or "{}"),
+                "full_name": row["full_name"],
             }
             for row in rows
         ]
+
+    def rescan_in_progress(self) -> bool:
+        """Prevent a discovery batch from publishing over a durable metadata rescan."""
+        with self.connect() as db:
+            table = db.execute(
+                "SELECT 1 FROM sqlite_master WHERE type='table' AND name='rescan_runs'"
+            ).fetchone()
+            if not table:
+                return False
+            row = db.execute(
+                "SELECT 1 FROM rescan_runs WHERE state IN ('PREPARING','RUNNING','WAITING_RATE_LIMIT','WAITING_NETWORK','PAUSED','STOP_REQUESTED') LIMIT 1"
+            ).fetchone()
+        return row is not None
 
     def dashboard_counts(self) -> dict[str, int]:
         with self.connect() as db:

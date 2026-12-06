@@ -97,9 +97,12 @@ def test_public_client_uses_anonymous_public_metadata_and_reports_empty_repo():
                 "created_at": "2026-01-01T00:00:00Z",
                 "owner": {"login": "new-owner", "id": 7, "type": "User"}, "name": "new-name",
                 "html_url": "https://github.com/new-owner/new-name", "topics": ["python"],
+                "description": "é" * 510, "license": {"spdx_id": "MIT", "name": "MIT License"},
             })
         if request.url.path.endswith("/contents"):
             return httpx.Response(404, json={"message": "This repository is empty."})
+        if request.url.path.endswith("/languages"):
+            return httpx.Response(200, json={"Python": 1200, "TypeScript": 300})
         raise AssertionError(request.url)
 
     async def run():
@@ -113,9 +116,38 @@ def test_public_client_uses_anonymous_public_metadata_and_reports_empty_repo():
             assert facts.owner_id == 7
             assert facts.canonical_url == "https://github.com/new-owner/new-name"
             assert facts.verified_submitted_url == "https://github.com/old-owner/old-name"
+            assert facts.languages == ("Python", "TypeScript")
+            assert facts.description == "é" * 500
+            assert facts.license_spdx == "MIT" and facts.license_name == "MIT License"
             assert all("Authorization" not in request.headers for request in requests)
         finally:
             await client.close()
+            await http.aclose()
+    asyncio.run(run())
+
+
+def test_public_client_authenticates_public_reads_with_installation_token():
+    requests = []
+    secret = "ghs-test-installation-token"
+
+    def handler(request):
+        requests.append(request)
+        return httpx.Response(200, json={
+            "id": 991, "private": False, "visibility": "public",
+            "created_at": "2026-01-01T00:00:00Z",
+            "owner": {"login": "example", "id": 7, "type": "User"}, "name": "project",
+            "html_url": "https://github.com/example/project", "topics": ["python"],
+        })
+
+    async def run():
+        http = httpx.AsyncClient(base_url=API_BASE, transport=httpx.MockTransport(handler))
+        client = PublicGitHubClient(client=http, token=secret)
+        try:
+            facts = await client.repository_facts("https://github.com/example/project")
+            assert facts.repository_id == 991
+            assert len(requests) == 3
+            assert all(request.headers["Authorization"] == f"Bearer {secret}" for request in requests)
+        finally:
             await http.aclose()
     asyncio.run(run())
 

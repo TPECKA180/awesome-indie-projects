@@ -1,6 +1,6 @@
 # Contributing
 
-AIP is under active development. The public submission process is not live yet.
+AIP's public catalog and submission process are live at 1.0.0. A local 1.1.0 discovery-engine candidate is under development; it has no admitted sources and is not published.
 
 When enabled, project proposals will use the GitHub Issue Form and must meet the published requirements in [MODERATION.md](MODERATION.md). There is no fee or minimum star threshold.
 

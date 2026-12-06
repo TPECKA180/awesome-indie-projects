@@ -1,40 +1,27 @@
-# Test report
+# Отчёт о проверках AIP 1.1.7
 
-Verification performed on 2026-12-05 using the pinned Windows Python 3.12.7 environment. Live GitHub and website checks were made against the AIP repository only.
+Проверено 2026-12-06 на Windows 11 / Python 3.12 в закреплённом окружении проекта.
 
-## Automated checks
+## Автоматические проверки
 
-- `.venv\Scripts\python.exe -m pytest -q`: **73 passed**.
-- `.venv\Scripts\python.exe -m compileall -q application engine site tests benchmarks`: passed.
-- `git diff --check`: passed after the final documentation and metadata updates.
-- Coverage includes strict Issue Forms, 14-day age boundaries, rolling 168-hour quotas, ownership/transfer checks, organization-pending behavior, duplicates, taxonomy, audit history, backup/restore, idempotent comments/labels, retry reconciliation, fast-forward publication, emergency stop, Russian UI text, scheduled moderation start/pause, operational panel data, and isolated site generation.
+- `113 passed` — полный набор `pytest`.
+- `compileall -q application engine site` завершился без ошибок.
+- Локальная сборка Windows `.exe` завершилась успешно; результат: `локальная сборка Windows (58 131 772 байта)` (58 131 772 байта). Бинарный файл не публиковался.
+- Проверены парсер GitHub Issue Form, пять тем, разделители запятая/пробел, динамические GitHub topics, смена владельца, дубли, SQLite backup и recovery, управление интерфейсом RU/EN, каталог и поиск с подсказками языков и меток.
+- Дополнительный тест строит индекс из 10 000 уникальных тем и подтверждает добавление нового значения без статического белого списка.
+- Проверка GitHub App с локально настроенным ключом прошла; токен получен только в памяти для проверки доступа к `TPECKA180/awesome-indie-projects`, значение токена не выводилось.
 
-## Live GitHub moderation checks
+## Проверка Issue #2
 
-- Current App token issuance succeeded. The installation was scoped only to `TPECKA180/awesome-indie-projects`.
-- Current read-only Dry Run completed successfully with zero open submissions and zero GitHub writes.
-- A controlled live acceptance run through the packaged maintainer app verified applicant and owner identity, publication commit, deployed project page, GitHub App response, acceptance label, and issue closure.
-- The temporary test catalog entry was removed using a normal revert commit. The public catalog and local database returned to zero projects; the test Issue remains closed as an audit record.
-- SQLite backup/restore preserved the pre-restore safety copy. Both restored and safety-copy databases returned `integrity_check=ok`.
+- Исходное закрытое Issue #2 было отклонено правилами `1.0.0` только с кодом `topic_not_allowed`; кодов cooldown или возраста в решении не было.
+- Повторная read-only оценка правилами `1.1.7`: `accepted`, пустой список причин. GitHub подтвердил repository ID `1440178814` и совпадение owner ID `350457386` с автором Issue #2.
+- Обычная цепочка модерации приняла Issue #2, опубликовала запись, добавила `aip:accepted` и закрыла Issue. В SQLite журнал сохранён: исходное решение `1.0.0` и новое `1.1.7`.
+- Публичный каталог содержит 288 записей; карточка `https://tpecka180.github.io/awesome-indie-projects/projects/1440178814/` проверена.
 
-## Public site and form
+## Источники и пределы проверки
 
-HTTP 200 was observed for the GitHub submission form, site root, catalog, rules, `projects.json`, `developers.json`, `data/catalog/index.json`, `data/catalog/shards/README.md`, `robots.txt`, `sitemap.xml`, and `feed.xml`. The index contains 20 taxonomy categories and zero projects; the public projects and developers JSON files both contain zero records.
+В реестре 900 уникальных записей источников: 35 прежних и 865 новых из двух переданных наборов. Среди новых — 658 предложений T2/T3 и 207 T1/LEGAL_REVIEW. Новые записи выключены, так как исходные отчёты не удостоверяют права и границы использования отдельных файлов. Исходная проверка не дала права считать их одобренными.
 
-## Maintainer application
+Перед окончанием предыдущего сеанса в SQLite оставался незавершённый пакет на 100 проектов. Состояние каталога GitHub проверено: в момент восстановления ID этих 100 проектов отсутствовали в публичном каталоге. Они перенесены в 100 отдельных контрольных точек; повторная публикация выполняется последующими циклами блоками не более 10.
 
-- The latest one-file internal build was launched successfully with `PATH` restricted to `C:\Windows\System32`; its startup does not depend on a Python command in `PATH`.
-- UI tests cover Russian/English translations, live-moderation confirmation, automatic scheduler start and repeated timer ticks, pause behavior, rule summary values, security status, and backup listing.
-- A live token/Dry Run was run against current credentials from the pinned Python environment. The latest internal EXE's GUI connection flow was not separately exercised after the panel changes.
-- No Windows application binary or portable app archive is attached to the catalog release.
-
-## Synthetic site benchmark
-
-The site renderer and category sharding passed at 1,000, 10,000, and 100,000 synthetic projects. Build times were 1.537 s, 15.785 s, and 169.889 s. The largest run verified 200,235 output files, every category shard below 1 MB, and 74.48 MiB Python-tracked peak memory. Synthetic rows shared one author/category/topic. See [BENCHMARK_REPORT.md](BENCHMARK_REPORT.md) for output-size and workload limitations.
-
-## Known operating limits
-
-- The live catalog currently contains zero listings.
-- A clean Windows account, long-running polling soak, and real disk-full/network-loss recovery drills have not been completed. Mocked retry and recovery cases are covered by automated tests.
-- Organization authority remains pending unless it can be verified; the current App permissions do not authorize automatic organization publication.
-- At 100,000 projects, generation takes about 170 seconds and outputs about 365 MiB; full GitHub publication at that size needs additional capacity validation.
+Во время проверки ротации GitHub публичный API вернул 429. Ротация исправлена и покрыта тестом, но после лимита live-цикл не повторялся. Длительный сетевой soak-тест не заявляется. Приложение как бинарный файл публично не распространялось.

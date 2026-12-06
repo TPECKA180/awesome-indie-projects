@@ -192,7 +192,13 @@ class SubmissionProcessor:
         )
         categories, topics = _read_taxonomy()
         active = self.store.active_repository_ids(exclude_issue_id=issue_id)
-        catalog = self.store.catalog_repository_ids() | (published_repository_ids or set())
+        # A discovered listing is not a duplicate of its owner's submission: after
+        # the same deterministic ownership checks, moderation may upgrade that card.
+        catalog = {
+            int(project["repository_id"])
+            for project in self.store.list_projects()
+            if project.get("verification_status") != "Discovered"
+        } | (published_repository_ids or set())
         result = evaluate(
             submission,
             user_id=user_id,
@@ -221,6 +227,11 @@ class SubmissionProcessor:
                 author_login=issue_login,
                 owner_id=facts.owner_id,
                 owner_type=facts.owner_type,
+                github_description="",
+                github_topics=facts.topics,
+                languages=facts.languages,
+                license_metadata={"spdx_id": facts.license_spdx, "name": facts.license_name},
+                full_name=f"{facts.owner}/{facts.name}",
             )
         return result
 

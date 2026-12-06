@@ -63,8 +63,8 @@ body:
     id: topics
     attributes:
       label: Topics
-      description: Enter 1–5 comma-separated approved topics.
-      placeholder: "python, developer-tools"
+      description: Enter 1–5 GitHub topics from your repository. Separate them with commas or spaces; any valid repository topic is accepted.
+      placeholder: "python, artificial-intelligence, simulation"
     validations:
       required: true
   - type: checkboxes

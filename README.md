@@ -8,13 +8,18 @@ Awesome Indie Projects was created by TPECKA180.
 
 AIP is a free, international directory for independent software projects hosted on GitHub. It is designed to give new and experienced developers the same chance to be discovered.
 
-**Catalog release: 1.0.0.** The public site, submission form, deterministic moderation pipeline, and machine-readable catalog are available. The catalog currently contains 189 project records from automated discovery batches using [akullpp/awesome-java](https://github.com/akullpp/awesome-java) and [apsdehal/awesome-ctf](https://github.com/apsdehal/awesome-ctf). Entries are marked **Discovered** and use independently retrieved project facts; they are not owner-submitted or owner-verified listings. Both batches were published to GitHub and deployed to the site. A controlled live acceptance test also verified ownership recheck, publication, site deployment, bot response, labeling, and issue closure; its temporary listing was then removed with a normal revert. The separate 1.1.0 Control Center remains a local development candidate and has not been released. No Windows application binary is included.
+**The Windows Control Center is a local application. It is not published as a download.**
+
+**Catalog release: 1.1.7.** The public catalog contains 288 projects, including Living Planet AI Simulation accepted through Issue #2. AIP Control Center is a maintainer tool; this release does not provide a Windows application download or include an executable.
 
 | Resource | Link |
 |---|---|
 | Public catalog | [awesome-indie-projects site](https://tpecka180.github.io/awesome-indie-projects/) |
 | Submission form | [Submit a project](https://github.com/TPECKA180/awesome-indie-projects/issues/new?template=submit-project.yml) |
 | Moderation rules | [MODERATION.md](MODERATION.md) |
+| Machine-readable catalog files | [`data/catalog/`](data/catalog/) |
+| Direct catalog format and migration | [docs/DIRECT_CATALOG.md](docs/DIRECT_CATALOG.md) |
+| Catalog status | [docs/IMPLEMENTATION_STATUS.md](docs/IMPLEMENTATION_STATUS.md) |
 | Developer | [TPECKA180 official website](https://tpecka180.github.io/TPECKA180/) |
 
 ## What belongs in the catalog?
@@ -27,9 +32,9 @@ There is **no minimum star count**. Popularity and maintainer identity do not af
 
 The moderation engine is a local, deterministic Python component. The same rule version, catalog state, submission, and verified repository facts produce the same decision. It does not use AI, machine learning, paid APIs, GitHub Actions, or an external moderation server. Temporary API failures are retried instead of being treated as approvals.
 
-The initial rule set validates the Issue Form, repository visibility and contents, strict age greater than 14 days, the rolling 168-hour user limit, stable repository and owner IDs, category and topic values, and duplicate submissions. A personal repository must be submitted by the account whose immutable GitHub user ID owns it. Organization repositories remain pending until representative authority can be verified. No decision uses project stars, author followers, or stars given to AIP.
+The initial rule set validates the Issue Form, repository visibility and contents, stable repository and owner IDs, category and topic values, and duplicate submissions. A personal repository must be submitted by the account whose immutable GitHub user ID owns it. Organization repositories remain pending until representative authority can be verified. No decision uses project stars, author followers, or stars given to AIP.
 
-The local Author Registry tracks stable user IDs, renamed usernames, submission counts, next eligible times, and private violation history. The public Developers directory shows only profile details and published projects. Current behavior and unfinished requirements are tracked in [docs/IMPLEMENTATION_STATUS.md](docs/IMPLEMENTATION_STATUS.md).
+The local Author Registry tracks stable user IDs, renamed usernames, submission counts, and private violation history. The public Developers directory shows only profile details and published projects. Current behavior and unfinished requirements are tracked in [docs/IMPLEMENTATION_STATUS.md](docs/IMPLEMENTATION_STATUS.md).
 
 ## Optional project badge
 
@@ -40,9 +45,11 @@ Developers may choose to display an AIP badge after a listing is live. It is nev
 <!-- AIP:STATS:START -->
 - Projects in the canonical catalog: **288**.
 - Categories represented: **15**.
-- Catalog snapshot timestamp: `2026-12-06T09:01:36Z`.
+- Catalog snapshot timestamp: `2026-12-06T09:15:13Z`.
 - Machine-readable data: [`data/catalog/projects.json`](data/catalog/projects.json), [direct manifest](data/catalog/direct/manifest.json), [search and facet indexes](data/catalog/direct/indexes/).
 <!-- AIP:STATS:END -->
+
+Machine-readable catalog files: [canonical catalog](data/catalog/projects.json), [catalog index](data/catalog/index.json), [direct-search manifest](data/catalog/direct/manifest.json), [bounded project blocks](data/catalog/direct/blocks/), and [search/facet index segments](data/catalog/direct/indexes/). The [public JSON endpoint](https://tpecka180.github.io/awesome-indie-projects/projects.json) remains available.
 
 ## Compact project directory
 
@@ -52,9 +59,11 @@ Developers may choose to display an AIP badge after a listing is live. It is nev
 - [part-003.md](README-PROJECTS/part-003.md)
 <!-- AIP:PROJECTS:END -->
 
+Machine-readable source registry and audit evidence: [`data/sources/trusted_sources.json`](data/sources/trusted_sources.json) and [`docs/source-audits/conditional_sources.json`](docs/source-audits/conditional_sources.json). The registry records source provenance and activation state. Twenty-eight technically audited sources are enabled for link discovery; 865 newly imported candidates remain inactive until source-specific admission evidence is recorded. See the [source admission report](docs/SOURCE_ADMISSION_REPORT.md).
+
 ## Categories and topics
 
-The versioned taxonomy is maintained in [data/taxonomy](data/taxonomy/). Each submission selects one category and one to five approved topics. The catalog is not limited to one programming language, operating system, or software field.
+Categories are maintained in [data/taxonomy/categories.json](data/taxonomy/categories.json). Topics use an open vocabulary: up to five valid topics already assigned to the submitted GitHub repository are accepted, and the website suggests all indexed topics found across the live catalog. There is no 31-topic whitelist or fixed 10,000-topic ceiling. The catalog is not limited to one programming language, operating system, or software field.
 
 ## Contributing
 

@@ -1,9 +1,12 @@
-"""Unauthenticated public repository metadata client (separate from app auth)."""
+"""Public repository metadata client; optional installation token raises API quota."""
 from __future__ import annotations
 
 import asyncio
+import base64
 import re
+import time
 from datetime import datetime, timedelta, timezone
+from urllib.parse import quote
 import httpx
 
 from engine.aip.core import RepositoryFacts
@@ -15,7 +18,10 @@ REPOSITORY_URL = re.compile(r"^https://github\.com/([A-Za-z0-9-]+)/([A-Za-z0-9_.
 class PublicGitHubClient:
     """Fetch public metadata without assuming an installation can read outside AIP."""
 
-    def __init__(self, *, client: httpx.AsyncClient | None = None):
+    def __init__(self, *, client: httpx.AsyncClient | None = None, token: str | None = None):
+        if token is not None and (not isinstance(token, str) or not token.strip()):
+            raise ValueError("GitHub API token must be a non-empty string")
+        self._token = token
         self._client = client or httpx.AsyncClient(
             base_url=API_BASE,
             timeout=httpx.Timeout(20.0, connect=10.0),
@@ -35,14 +41,17 @@ class PublicGitHubClient:
         if self._owns_client:
             await self._client.aclose()
 
-    async def _get(self, path: str) -> httpx.Response:
+    async def _get(self, path: str, *, headers: dict[str, str] | None = None) -> httpx.Response:
         now = datetime.now(timezone.utc)
         if self._rate_limit_until and now < self._rate_limit_until:
             raise GitHubAPIError(429, "public API rate limit pause is active", retry_at=self._rate_limit_until)
+        request_headers = dict(headers or {})
+        if self._token:
+            request_headers["Authorization"] = f"Bearer {self._token}"
         response = None
         for attempt in range(3):
             try:
-                response = await self._client.get(path)
+                response = await self._client.get(path, headers=request_headers or None)
             except httpx.TransportError:
                 if attempt == 2:
                     raise
@@ -81,6 +90,128 @@ class PublicGitHubClient:
             raise GitHubAPIError(response.status_code, str(message), response.headers.get("Retry-After"), retry_at)
         return response
 
+    @staticmethod
+    def _decode_content(raw: dict[str, object], *, maximum_bytes: int = 1_000_000) -> bytes:
+        if raw.get("type") != "file" or raw.get("encoding") != "base64":
+            raise ValueError("GitHub content is not a regular base64 file")
+        payload = raw.get("content")
+        if not isinstance(payload, str):
+            raise ValueError("GitHub content response is incomplete")
+        compact = "".join(payload.split())
+        try:
+            decoded = base64.b64decode(compact, validate=True)
+        except (ValueError, base64.binascii.Error) as exc:
+            raise ValueError("GitHub returned invalid base64 file content") from exc
+        if len(decoded) > maximum_bytes:
+            raise ValueError("Source file exceeds the one megabyte safety limit")
+        return decoded
+
+    async def source_repository_snapshot(
+        self, repository: str, *, etag: str | None = None,
+    ) -> tuple[dict[str, object] | None, str | None, bool]:
+        """Fetch only public source identity, branch, and license signal; never fetch stats."""
+        if not re.fullmatch(r"[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+", repository):
+            raise ValueError("Invalid source repository identifier")
+        headers = {"If-None-Match": etag} if etag else None
+        response = await self._get(f"/repos/{repository}", headers=headers)
+        if response.status_code == 304:
+            return None, etag, True
+        raw = response.json()
+        if raw.get("private") or raw.get("visibility") != "public":
+            raise ValueError("Trusted discovery source is not public")
+        snapshot = {
+            "repository_id": int(raw["id"]),
+            "full_name": str(raw["full_name"]),
+            "html_url": str(raw["html_url"]),
+            "default_branch": str(raw["default_branch"]),
+            "license_key": str((raw.get("license") or {}).get("spdx_id") or "NOASSERTION"),
+            "license_name": str((raw.get("license") or {}).get("name") or "Unknown"),
+            "license_path": str((raw.get("license") or {}).get("key") or ""),
+        }
+        return snapshot, response.headers.get("ETag"), False
+
+    async def source_head_sha(self, repository: str, branch: str) -> str:
+        if not re.fullmatch(r"[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+", repository):
+            raise ValueError("Invalid source repository identifier")
+        response = await self._get(f"/repos/{repository}/commits/{quote(branch, safe='')}")
+        sha = response.json().get("sha")
+        if not isinstance(sha, str) or not re.fullmatch(r"[0-9a-f]{40}", sha):
+            raise ValueError("GitHub returned an invalid source commit SHA")
+        return sha
+
+    async def source_file(
+        self, repository: str, path: str, *, ref: str, etag: str | None = None,
+    ) -> tuple[bytes | None, str | None, str | None, bool]:
+        """Read one explicitly requested file through GitHub's contents API."""
+        from pathlib import PurePosixPath
+        if (not re.fullmatch(r"[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+", repository)
+                or not path or "\\" in path or path.startswith("/")
+                or any(part in {"", ".", ".."} for part in path.split("/"))
+                or not re.fullmatch(r"[0-9a-f]{40}", ref)):
+            raise ValueError("Invalid source file request")
+        PurePosixPath(path)
+        headers = {"If-None-Match": etag} if etag else None
+        encoded_path = "/".join(quote(part, safe="") for part in path.split("/"))
+        response = await self._get(f"/repos/{repository}/contents/{encoded_path}?ref={ref}", headers=headers)
+        if response.status_code == 304:
+            return None, etag, None, True
+        raw = response.json()
+        content = self._decode_content(raw)
+        sha = raw.get("sha")
+        if not isinstance(sha, str) or not re.fullmatch(r"[0-9a-f]{40}", sha):
+            raise ValueError("GitHub returned an invalid file SHA")
+        return content, response.headers.get("ETag"), sha, False
+
+    async def source_license_file(
+        self, repository: str, *, ref: str,
+    ) -> tuple[str, bytes, str]:
+        """Resolve the repository license using the official license endpoint."""
+        if not re.fullmatch(r"[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+", repository):
+            raise ValueError("Invalid source repository identifier")
+        response = await self._get(f"/repos/{repository}/license?ref={ref}")
+        raw = response.json()
+        file_path = raw.get("path")
+        if not isinstance(file_path, str) or not file_path:
+            raise ValueError("GitHub did not identify a source license file")
+        content = self._decode_content(raw)
+        sha = raw.get("sha")
+        if not isinstance(sha, str) or not re.fullmatch(r"[0-9a-f]{40}", sha):
+            raise ValueError("GitHub returned an invalid license file SHA")
+        return file_path, content, sha
+
+    async def source_readme(self, repository: str, *, ref: str) -> tuple[str, bytes, str]:
+        """Fetch the README selected by GitHub at a pinned source revision."""
+        if not re.fullmatch(r"[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+", repository):
+            raise ValueError("Invalid source repository identifier")
+        response = await self._get(f"/repos/{repository}/readme?ref={quote(ref, safe='')}")
+        raw = response.json()
+        file_path = raw.get("path")
+        if not isinstance(file_path, str) or not file_path:
+            raise ValueError("GitHub did not identify a README file")
+        return file_path, self._decode_content(raw), str(raw.get("sha", ""))
+
+    async def verify_site_project(
+        self, repository_id: int, *, repository_url: str, timeout_seconds: float = 180.0,
+    ) -> bool:
+        """Wait for the unique project page to show the committed repository URL."""
+        if repository_id <= 0 or not re.fullmatch(r"https://github\.com/[A-Za-z0-9-]+/[A-Za-z0-9_.-]+", repository_url):
+            raise ValueError("Invalid project deployment verification target")
+        page_url = f"https://tpecka180.github.io/awesome-indie-projects/projects/{repository_id}/"
+        deadline = time.monotonic() + max(0.0, min(timeout_seconds, 300.0))
+        delay = 2.0
+        async with httpx.AsyncClient(timeout=httpx.Timeout(10.0, connect=5.0), follow_redirects=True) as client:
+            while True:
+                try:
+                    response = await client.get(page_url)
+                    if response.status_code == 200 and repository_url.casefold() in response.text.casefold():
+                        return True
+                except httpx.HTTPError:
+                    pass
+                if time.monotonic() >= deadline:
+                    return False
+                await asyncio.sleep(min(delay, max(0.0, deadline - time.monotonic())))
+                delay = min(delay * 2, 20.0)
+
     async def repository_facts(self, url: str) -> RepositoryFacts:
         match = REPOSITORY_URL.fullmatch(url.strip())
         if not match:
@@ -108,6 +239,21 @@ class PublicGitHubClient:
             except GitHubAPIError as exc:
                 if exc.status_code not in (403, 404):
                     raise
+        language = str(raw.get("language") or "") or None
+        languages: tuple[str, ...] = (language,) if language else ()
+        try:
+            language_response = await self._get(path + "/languages")
+            language_payload = language_response.json()
+            if isinstance(language_payload, dict):
+                languages = tuple(sorted(
+                    (str(item) for item in language_payload if isinstance(item, str) and item),
+                    key=str.casefold,
+                ))
+        except GitHubAPIError as exc:
+            if exc.status_code not in (403, 404):
+                raise
+        license_data = raw.get("license") if isinstance(raw.get("license"), dict) else {}
+        description = str(raw.get("description") or "")[:500]
         return RepositoryFacts(
             repository_id=int(raw["id"]),
             owner=str(raw["owner"]["login"]),
@@ -120,6 +266,11 @@ class PublicGitHubClient:
             topics=topics,
             canonical_url=str(raw.get("html_url", f"https://github.com/{owner}/{name}")),
             verified_submitted_url=url.strip(),
+            description=description,
+            language=language,
+            languages=languages,
+            license_spdx=str(license_data.get("spdx_id") or "") or None,
+            license_name=str(license_data.get("name") or "") or None,
         )
 
     async def user_snapshot(self, login: str) -> dict[str, int | str]:

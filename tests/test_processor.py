@@ -72,7 +72,7 @@ def issue(number=10, body=BODY, login="alice"):
 def facts(*, repo_id=42, owner_id=7, owner_type="User"):
     return RepositoryFacts(
         repo_id, "alice", "living-planet", True, False, NOW-timedelta(days=15),
-        owner_id=owner_id, owner_type=owner_type,
+        owner_id=owner_id, owner_type=owner_type, topics=("games", "python"),
         canonical_url="https://github.com/alice/living-planet",
         verified_submitted_url="https://github.com/example/living-planet",
     )

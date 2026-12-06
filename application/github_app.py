@@ -317,8 +317,8 @@ class GitHubAppClient:
 
     async def read_public_catalog(self, *, branch: str = "main") -> dict[str, Any]:
         """Read and validate the public catalog from the narrowly scoped AIP repository."""
-        if branch != "main":
-            raise ValueError("Catalog reads are restricted to the main branch")
+        if branch != "main" and not re.fullmatch(r"[0-9a-f]{40,64}", branch):
+            raise ValueError("Catalog reads require main or a full immutable commit SHA")
         response = await self.request(
             "GET", f"/repos/{APP_REPOSITORY}/contents/data/catalog/projects.json",
             params={"ref": branch},
@@ -348,6 +348,27 @@ class GitHubAppClient:
                 raise ValueError("The public catalog contains a duplicate or invalid repository ID")
             repository_ids.add(repository_id)
         return catalog
+
+    async def current_main_sha(self) -> str:
+        response = await self.request("GET", f"/repos/{APP_REPOSITORY}/git/ref/heads/main")
+        sha = str(response.json().get("object", {}).get("sha", ""))
+        if not re.fullmatch(r"[0-9a-f]{40,64}", sha):
+            raise ValueError("GitHub returned an invalid main commit SHA")
+        return sha
+
+    async def read_public_readme(self, *, ref: str = "main") -> str:
+        if ref != "main" and not re.fullmatch(r"[0-9a-f]{40,64}", ref):
+            raise ValueError("README reads require main or a full immutable commit SHA")
+        response = await self.request(
+            "GET", f"/repos/{APP_REPOSITORY}/contents/README.md", params={"ref": ref},
+        )
+        payload = response.json()
+        if payload.get("encoding") != "base64" or not isinstance(payload.get("content"), str):
+            raise ValueError("GitHub returned an unsupported README encoding")
+        try:
+            return base64.b64decode(payload["content"], validate=False).decode("utf-8")
+        except (binascii.Error, UnicodeDecodeError) as exc:
+            raise ValueError("The public README is not valid UTF-8") from exc
 
     @staticmethod
     def _validate_issue_number(issue_number: int) -> int:
@@ -466,10 +487,13 @@ class GitHubAppClient:
 
     @staticmethod
     def _validate_catalog_files(files: dict[str, str]) -> dict[str, str]:
-        allowed_roots = ("data/catalog/", "projects/", "developers/", "categories/", "topics/", "badges/")
+        allowed_roots = ("data/catalog/", "projects/", "developers/", "categories/", "topics/", "badges/", "README-PROJECTS/")
         allowed_root_files = {
             "index.html", "catalog.html", "developers.html", "rules.html", "projects.json",
             "developers.json", "robots.txt", "sitemap.xml", "feed.xml", "llms.txt", ".nojekyll",
+            "catalog_engine.js", "catalog-pointer.json",
+            "README.md",
+            "docs/DIRECT_CATALOG.md",
         }
         if not files:
             raise ValueError("Catalog publication must contain at least one file")
@@ -481,7 +505,7 @@ class GitHubAppClient:
             if (
                 path.is_absolute() or "\\" in raw_path
                 or any(part in {"", ".", ".."} for part in raw_path.split("/"))
-                or not (raw_path in allowed_root_files or raw_path.startswith(allowed_roots))
+                or not (raw_path in allowed_root_files or re.fullmatch(r"sitemap-\d{4,}\.xml", raw_path) or raw_path.startswith(allowed_roots))
             ):
                 raise ValueError(f"Catalog path is outside the publication allowlist: {raw_path}")
             if len(content.encode("utf-8")) > 1_000_000:
@@ -490,11 +514,20 @@ class GitHubAppClient:
         return dict(sorted(checked.items()))
 
     async def publish_catalog_files(
-        self, files: dict[str, str], *, issue_number: int,
+        self, files: dict[str, str], *, issue_number: int | None = None,
+        commit_message: str | None = None,
         before_ref_update: Callable[[], Awaitable[None]] | None = None,
+        progress_callback: Callable[[dict[str, Any]], None] | None = None,
     ) -> dict[str, Any]:
         """Publish an allowlisted catalog/site change in one fast-forward commit."""
-        number = self._validate_issue_number(issue_number)
+        if issue_number is not None:
+            number = self._validate_issue_number(issue_number)
+            default_message = f"Publish AIP catalog updates for issue #{number}"
+        else:
+            default_message = "Publish AIP catalog updates"
+        message = commit_message or default_message
+        if not message or len(message) > 180 or any(ord(char) < 32 for char in message):
+            raise ValueError("Catalog commit message must contain 1–180 printable characters")
         checked = self._validate_catalog_files(files)
         branch = "main"
         ref = await self.request("GET", f"/repos/{APP_REPOSITORY}/git/ref/heads/{branch}")
@@ -522,22 +555,37 @@ class GitHubAppClient:
         if not changed:
             return {"created": False, "commit_sha": head_sha, "changed_paths": []}
 
+        async def create_immutable_object(path: str, payload: dict[str, Any]) -> httpx.Response:
+            """Retry Git object creation; blobs, trees, and commits do not move refs."""
+            for attempt in range(3):
+                try:
+                    return await self.request("POST", path, write=True, json=payload)
+                except GitHubAPIError as exc:
+                    if exc.status_code < 500 or attempt == 2:
+                        raise
+                except httpx.TransportError:
+                    if attempt == 2:
+                        raise
+                await asyncio.sleep(2 ** attempt)
+            raise RuntimeError("Git object retry loop ended unexpectedly")
+
         entries = []
-        for path, content in changed.items():
-            blob = await self.request(
-                "POST", f"/repos/{APP_REPOSITORY}/git/blobs", write=True,
-                json={"content": content, "encoding": "utf-8"},
+        for index, (path, content) in enumerate(changed.items(), start=1):
+            blob = await create_immutable_object(
+                f"/repos/{APP_REPOSITORY}/git/blobs",
+                {"content": content, "encoding": "utf-8"},
             )
             entries.append({"path": path, "mode": "100644", "type": "blob", "sha": blob.json()["sha"]})
-        tree = await self.request(
-            "POST", f"/repos/{APP_REPOSITORY}/git/trees", write=True,
-            json={"base_tree": base_tree_sha, "tree": entries},
+            if progress_callback is not None and (index == len(changed) or index % 25 == 0):
+                progress_callback({"state": "PUBLISHING", "files_written": index, "files_total": len(changed)})
+        tree = await create_immutable_object(
+            f"/repos/{APP_REPOSITORY}/git/trees",
+            {"base_tree": base_tree_sha, "tree": entries},
         )
         tree_sha = str(tree.json()["sha"])
-        commit_message = f"Publish AIP catalog updates for issue #{number}"
-        commit = await self.request(
-            "POST", f"/repos/{APP_REPOSITORY}/git/commits", write=True,
-            json={"message": commit_message, "tree": tree_sha, "parents": [head_sha]},
+        commit = await create_immutable_object(
+            f"/repos/{APP_REPOSITORY}/git/commits",
+            {"message": message, "tree": tree_sha, "parents": [head_sha]},
         )
         commit_raw = commit.json()
         commit_sha = str(commit_raw["sha"])
@@ -567,4 +615,27 @@ class GitHubAppClient:
         }
         if any(verified.get(path) != blob_sha for path, blob_sha in expected.items()):
             raise RuntimeError("Published commit does not contain every expected catalog file")
-        return {"created": True, "commit_sha": commit_sha, "changed_paths": list(changed)}
+        result = {"created": True, "commit_sha": commit_sha, "changed_paths": list(changed)}
+        # Publish the pointer as a child commit: the pointer never names the
+        # commit that contains itself, while the catalog files remain immutable.
+        if "data/catalog/direct/manifest.json" in changed and "catalog-pointer.json" not in checked:
+            try:
+                catalog = json.loads(checked["data/catalog/projects.json"])
+                count = len(catalog.get("projects", []))
+            except (KeyError, TypeError, json.JSONDecodeError) as exc:
+                raise ValueError("Direct catalog publication requires a valid canonical projects file") from exc
+            pointer = json.dumps({
+                "schema_version": 1,
+                "revision": commit_sha,
+                "manifest": f"https://raw.githubusercontent.com/{APP_REPOSITORY}/{commit_sha}/data/catalog/direct/manifest.json",
+                "count": count,
+            }, separators=(",", ":")) + "\n"
+            pointer_commit = await self.publish_catalog_files(
+                {"catalog-pointer.json": pointer},
+                commit_message="Pin the published AIP catalog snapshot",
+                before_ref_update=before_ref_update,
+                progress_callback=progress_callback,
+            )
+            result["pointer_commit_sha"] = pointer_commit.get("commit_sha")
+            result["changed_paths"] = [*result["changed_paths"], *pointer_commit.get("changed_paths", [])]
+        return result

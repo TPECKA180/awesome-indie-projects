@@ -5,10 +5,14 @@ import html
 import hashlib
 import json
 import re
+import sys
 from datetime import datetime, timezone
 from pathlib import Path
 from xml.sax.saxutils import escape as xml_escape
 from xml.etree.ElementTree import Element, SubElement, tostring
+if str(Path(__file__).resolve().parent) not in sys.path:
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+from catalog_data import build_catalog_data
 
 ROOT = Path(__file__).resolve().parents[1]
 BASE = "https://tpecka180.github.io/awesome-indie-projects/"
@@ -25,12 +29,66 @@ def slug(value: str) -> str:
 
 
 def public_catalog_entry(project: dict[str, object]) -> dict[str, object]:
-    return {
+    result = {
         key: project.get(key) for key in (
-            "repository_id", "name", "url", "description", "category", "topics",
+            "repository_id", "name", "url", "description", "github_description",
+            "category", "topics", "github_topics", "aip_tags", "languages", "license",
             "status", "added_at", "author_user_id", "author_login", "author_profile_url",
         )
     }
+    result["description"] = str(result.get("description") or "")[:500]
+    result["github_description"] = str(result.get("github_description") or "")[:500]
+    result["github_topics"] = sorted(set(project.get("github_topics") or project.get("topics") or ()), key=str.casefold)
+    result["aip_tags"] = sorted(set(project.get("aip_tags") or project.get("topics") or ()), key=str.casefold)
+    result["languages"] = sorted(set(project.get("languages") or ([project["language"]] if project.get("language") else [])), key=str.casefold)
+    license_value = project.get("license")
+    if not isinstance(license_value, dict):
+        license_value = {"spdx_id": project.get("license_spdx"), "name": project.get("license_name")}
+    result["license"] = {
+        "spdx_id": str(license_value.get("spdx_id") or "Unknown"),
+        "name": str(license_value.get("name") or "Unknown"),
+    }
+    result["verification_status"] = project.get("verification_status", "Owner Verified")
+    provenance = project.get("provenance")
+    if result["verification_status"] == "Discovered" and isinstance(provenance, dict):
+        result["provenance"] = provenance
+    return result
+
+
+def write_sitemaps(urls: Iterable[str], root: Path, base: str) -> list[str]:
+    """Write standards-bounded URL sets and an index when multiple files are needed."""
+    groups: list[list[str]] = [[]]
+    byte_counts = [0]
+    for url in urls:
+        line = f"<url><loc>{xml_escape(url)}</loc></url>\n"
+        size = len(line.encode("utf-8"))
+        if groups[-1] and (len(groups[-1]) >= 50_000 or byte_counts[-1] + size > 45 * 1024 * 1024):
+            groups.append([])
+            byte_counts.append(0)
+        groups[-1].append(url)
+        byte_counts[-1] += size
+    if not groups[-1] and len(groups) > 1:
+        groups.pop()
+        byte_counts.pop()
+    root.mkdir(parents=True, exist_ok=True)
+    if len(groups) == 1:
+        names = ["sitemap.xml"]
+    else:
+        names = [f"sitemap-{index:04d}.xml" for index in range(1, len(groups) + 1)]
+    for name, group in zip(names, groups):
+        body = ['<?xml version="1.0" encoding="UTF-8"?>\n', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n']
+        body.extend(f"<url><loc>{xml_escape(url)}</loc></url>\n" for url in group)
+        body.append("</urlset>\n")
+        (root / name).write_text("".join(body), encoding="utf-8", newline="")
+    if len(groups) > 1:
+        items = "".join(f"<sitemap><loc>{xml_escape(base + name)}</loc></sitemap>\n" for name in names)
+        (root / "sitemap.xml").write_text(
+            '<?xml version="1.0" encoding="UTF-8"?>\n'
+            '<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+            + items + "</sitemapindex>\n", encoding="utf-8", newline="",
+        )
+        return ["sitemap.xml", *names]
+    return names
 
 
 def main(
@@ -87,6 +145,29 @@ def main(
             f'<p>Developer: <a href="../../developers/{int(author_id)}/">{esc(project.get("author_login") or "GitHub developer")}</a></p>'
             if author_id is not None else ""
         )
+        verification_status = str(project.get("verification_status", "Owner Verified"))
+        if verification_status == "Discovered":
+            provenance = project.get("provenance") if isinstance(project.get("provenance"), dict) else {}
+            source_repo = str(provenance.get("source_repository", ""))
+            source_sha = str(provenance.get("source_commit_sha", ""))
+            source_file = str(provenance.get("source_file", ""))
+            source_url = str(provenance.get("source_url", ""))
+            if (re.fullmatch(r"[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+", source_repo)
+                    and re.fullmatch(r"[0-9a-f]{40,64}", source_sha)
+                    and source_file and ".." not in source_file.split("/")
+                    and source_url == f"https://github.com/{source_repo}"):
+                source_permalink = f"https://github.com/{source_repo}/blob/{source_sha}/{source_file}"
+                attribution = (
+                    f'<p class="small">Discovered through <a rel="noreferrer" href="{esc(source_url)}">'
+                    f'{esc(source_repo)}</a> at <a rel="noreferrer" href="{esc(source_permalink)}">'
+                    f'the recorded source revision</a>. Source license: {esc(provenance.get("source_license", "reviewed source"))}.</p>'
+                )
+            else:
+                attribution = "<p class=\"small\">Discovered by AIP. Source attribution is being reviewed.</p>"
+            verification_badge = '<p class="badge discovered">Discovered · owner not verified</p>'
+        else:
+            attribution = '<p class="badge verified">Owner Verified</p>'
+            verification_badge = ""
         badge_markdown = (
             f'[![Listed in AIP]({base}badges/{repository_id}.svg)]({base}{project_page})'
         )
@@ -95,9 +176,11 @@ def main(
 <link rel="canonical" href="{base}{project_page}"><link rel="stylesheet" href="../../style.css"></head>
 <body><header><nav><a class="brand" href="../../">AIP</a><a href="../../catalog.html">Catalog</a><a href="../../rules.html">Rules</a></nav></header>
 <main><p class="eyebrow">{esc(project.get("category", "Unclassified"))}</p><h1>{esc(project.get("name", "Unnamed project"))}</h1>
+{verification_badge}
 <p class="lead">{esc(project.get("description", ""))}</p><p><a class="button primary" href="{esc(project.get("url", ""))}">Visit GitHub repository</a></p>
 <h2>Topics</h2><ul>{''.join(f'<li>{esc(topic)}</li>' for topic in project.get("topics", []))}</ul>
 {author_link}
+{attribution}
 <p class="small">Optional README badge: <code>{esc(badge_markdown)}</code></p>
 <p class="small">Listed {esc(project.get("added_at", ""))}. Metadata is provided for discovery; source code and assets belong to their authors.</p></main>
 <footer><a href="../../catalog.html">All projects</a><a href="https://github.com/TPECKA180/awesome-indie-projects">AIP source</a></footer></body></html>"""
@@ -264,37 +347,32 @@ def main(
     with (root / "catalog.html").open("w", encoding="utf-8", newline="\n") as catalog_file:
         catalog_file.write(f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Catalog — Awesome Indie Projects</title><meta name="description" content="Browse independent software projects in the Awesome Indie Projects catalog.">
-<link rel="canonical" href="{base}catalog.html"><link rel="stylesheet" href="style.css"></head>
+<link rel="canonical" href="{base}catalog.html"><link rel="stylesheet" href="style.css"><script defer src="catalog_engine.js"></script></head>
 <body><header><nav><a class="brand" href="./">AIP</a><a href="catalog.html">Catalog</a><a href="rules.html">Rules</a></nav></header>
 <main><p class="eyebrow">THE DIRECTORY</p><h1>Project catalog</h1><p>{count} projects currently listed.</p>
-<form class="filters" id="catalogFilters"><label>Search <input id="search" type="search" placeholder="Project name or description"></label>
-<label>Category <select id="category"><option value="">All categories</option>{''.join(f'<option>{esc(c)}</option>' for c in categories)}</select></label>
-<label>Topic <select id="topic"><option value="">All topics</option>{''.join(f'<option>{esc(t)}</option>' for t in topic_values)}</select></label>
-<button type="submit">Filter</button></form>
-<ul class="project-list" id="projects">""")
-        if not projects:
-            catalog_file.write('<li class="empty">No projects have been published yet. New listings appear after local moderation and publication.</li>')
-        for project in projects:
-            catalog_file.write(
-                f'<li data-search="{esc((project.get("name", "") + " " + project.get("description", "")).casefold())}" '
-                f'data-category="{esc(project.get("category", ""))}" data-topics="{esc(",".join(project.get("topics", [])))}">'
-                f'<a href="projects/{int(project.get("repository_id", 0))}/">{esc(project.get("name", "Unnamed project"))}</a>'
-                f' <span>— {esc(project.get("category", "Unclassified"))}</span>'
-                f'<p>{esc(project.get("description", ""))}</p><p class="small">{", ".join(esc(t) for t in project.get("topics", []))}</p></li>'
-            )
-        catalog_file.write(f'''</ul><p class="small">Generated from public catalog data on {generated}. Project descriptions and links belong to their respective authors.</p></main>
-<script>document.getElementById('catalogFilters').addEventListener('submit',e=>{{e.preventDefault();const q=document.getElementById('search').value.toLowerCase();const c=document.getElementById('category').value;const t=document.getElementById('topic').value;for(const row of document.querySelectorAll('#projects li[data-search]')){{const tags=row.dataset.topics.split(',');row.hidden=!(row.dataset.search.includes(q)&&(!c||row.dataset.category===c)&&(!t||tags.includes(t)));}}}});</script>
-<footer><a href="./">Home</a><a href="projects.json">Machine-readable JSON</a></footer></body></html>''')
+<form class="filters" id="catalogFilters"><label>Search <input id="search" type="search" autocomplete="off" placeholder="Project, description, topic or language"></label>
+<label>Category <input id="category" list="category-options"><datalist id="category-options">{''.join(f'<option value="{esc(c)}">' for c in categories)}</datalist></label>
+<label>Tags <span class="tag-entry"><input id="topic" list="tag-options" autocomplete="off"><button id="add-tag" type="button" aria-label="Add tag">Add</button></span></label><datalist id="tag-options"></datalist>
+<div class="selected-tags" id="selected-tags" aria-label="Selected tags" aria-live="polite"></div>
+<label>Language <input id="language" list="language-options"><datalist id="language-options"></datalist></label>
+<label>License <input id="license" list="license-options"><datalist id="license-options"></datalist></label>
+<label><input id="match-mode" type="checkbox"> Match any tag (OR)</label>
+<button type="submit">Search</button></form>
+<p id="search-status" role="status" aria-live="polite">Catalog search loads on demand.</p>
+<ul class="project-list" id="projects"><li class="empty">Search the catalog or choose a category.</li></ul>
+<nav class="pagination" aria-label="Catalog pages"><button id="previous-page" type="button" disabled>Previous</button><span id="page-status">—</span><button id="next-page" type="button" disabled>Next</button></nav>
+<p class="small">Search loads matching index segments and only the project blocks needed for this page. Data is pinned to one published repository revision.</p></main>
+<footer><a href="./">Home</a><a href="projects.json">Machine-readable JSON</a></footer></body></html>""")
 
     rules_html = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Rules — Awesome Indie Projects</title><meta name="description" content="Published AIP project submission and moderation rules.">
 <link rel="canonical" href="{base}rules.html"><link rel="stylesheet" href="style.css"></head>
 <body><header><nav><a class="brand" href="./">AIP</a><a href="catalog.html">Catalog</a><a href="rules.html">Rules</a></nav></header>
 <main><p class="eyebrow">FAIR AND PREDICTABLE</p><h1>Submission rules</h1>
-<p>The desktop app evaluates submissions locally. Dry Run is read-only; applying decisions and publishing accepted projects requires explicit operator confirmation. These are the version 1.0 admission rules.</p>
-<ol><li>Submit one existing, public, non-empty GitHub repository.</li><li>The repository must be strictly more than 14 days old at review time.</li>
-<li>Use one English description between 20 and 200 characters.</li><li>Choose one supported category and 1–5 approved topics.</li>
-<li>Accept the submission rules.</li><li>One new submission per GitHub user ID in any rolling 168-hour period.</li>
+<p>The desktop app evaluates submissions locally. Dry Run is read-only; applying decisions and publishing accepted projects requires explicit operator confirmation. These are the version 1.1.7 admission rules.</p>
+<ol><li>Submit one existing, public, non-empty GitHub repository. There is no minimum repository age.</li>
+<li>Use one English description between 20 and 200 characters.</li><li>Choose one supported category and 1–5 valid topics already assigned to the GitHub repository. Topics may be separated with commas or spaces; there is no static topic allowlist.</li>
+<li>Accept the submission rules. Different repositories may be submitted without a time-based waiting period.</li>
 <li>For personal repositories, the submitting account's immutable GitHub user ID must match the repository owner's ID. Commits and contributor status are not proof of ownership.</li>
 <li>Organization submissions remain pending until representative authority can be independently verified.</li>
 <li>No minimum stars. Project stars, developer followers, AIP stars, popularity, and maintainer identity do not affect decisions.</li>
@@ -344,32 +422,30 @@ def main(
         "schema_version": 1, "generated_at": generated, "count": count,
         "shard_size": 500, "categories": category_index,
     }, ensure_ascii=False, indent=2) + "\n", encoding="utf-8", newline="\n")
+    build_catalog_data(
+        [public_catalog_entry(project) for project in projects], root,
+        generated_at=generated,
+    )
 
-    projects_path = root / "projects.json"
-    with projects_path.open("w", encoding="utf-8", newline="\n") as public_file:
-        public_file.write(json.dumps({"schema_version": 1, "generated_at": generated, "count": count}, ensure_ascii=False)[:-1])
-        public_file.write(',"projects":[\n')
-        for project_index, project in enumerate(projects):
-            if project_index:
-                public_file.write(",\n")
-            public_file.write(json.dumps(public_catalog_entry(project), ensure_ascii=False))
-        public_file.write("\n]}\n")
+    (root / "projects.json").write_text(json.dumps({
+        "schema_version": 1, "generated_at": generated, "count": count,
+        "deprecated": True,
+        "message": "The complete catalog moved to data/catalog/projects.json in the canonical repository.",
+        "catalog_url": "https://raw.githubusercontent.com/TPECKA180/awesome-indie-projects/main/data/catalog/projects.json",
+        "manifest_url": "https://raw.githubusercontent.com/TPECKA180/awesome-indie-projects/main/data/catalog/direct/manifest.json",
+        "migration_url": "https://github.com/TPECKA180/awesome-indie-projects/blob/main/docs/DIRECT_CATALOG.md",
+    }, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8", newline="\n")
     (root / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {base}sitemap.xml\n", encoding="utf-8")
 
-    with (root / "sitemap.xml").open("w", encoding="utf-8", newline="\n") as sitemap_file:
-        sitemap_file.write('<?xml version="1.0" encoding="UTF-8"?>\n')
-        sitemap_file.write('<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n')
-        sitemap_urls = (
-            url for group in (
-                [base, base + "catalog.html", base + "rules.html", base + "developers.html"],
-                category_paths, topic_paths,
-                (base + f"projects/{int(p['repository_id'])}/" for p in projects),
-                (base + f"developers/{author_id}/" for author_id, _ in sorted_developers),
-            ) for url in group
-        )
-        for url in sitemap_urls:
-            sitemap_file.write(f"<url><loc>{xml_escape(url)}</loc></url>\n")
-        sitemap_file.write("</urlset>\n")
+    sitemap_urls = (
+        url for group in (
+            [base, base + "catalog.html", base + "rules.html", base + "developers.html"],
+            category_paths, topic_paths,
+            (base + f"projects/{int(p['repository_id'])}/" for p in projects),
+            (base + f"developers/{author_id}/" for author_id, _ in sorted_developers),
+        ) for url in group
+    )
+    write_sitemaps(sitemap_urls, root, base)
 
     rss = Element("rss", version="2.0")
     channel = SubElement(rss, "channel")
@@ -386,11 +462,14 @@ def main(
         "# Awesome Indie Projects\n\n> A free catalog of independent software projects. Created by TPECKA180.\n\n"
         f"- [Catalog]({base}catalog.html): browse current listings.\n"
         f"- [Rules]({base}rules.html): published admission rules.\n"
-        f"- [Machine-readable catalog]({base}projects.json): JSON data.\n"
+        f"- [Canonical machine-readable catalog](https://github.com/TPECKA180/awesome-indie-projects/tree/main/data/catalog): full JSON, immutable blocks, and direct search indexes.\n"
         "- [Source repository](https://github.com/TPECKA180/awesome-indie-projects).\n",
         encoding="utf-8",
     )
     (root / ".nojekyll").write_text("", encoding="utf-8")
+    client_script = ROOT / "site/catalog_engine.js"
+    if client_script.is_file():
+        (root / "catalog_engine.js").write_bytes(client_script.read_bytes())
     return {"project_count": count, "developer_count": len(developers), "generated_at": generated}
 
 

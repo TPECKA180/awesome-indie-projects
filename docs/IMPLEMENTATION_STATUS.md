@@ -1,32 +1,22 @@
-# Catalog 1.0.0 implementation status
+# Статус AIP Control Center 1.1.7
 
-Last checked: 2026-12-05.
+Проверено: 2026-12-06. Рабочее дерево содержит локальный кандидат приложения 1.1.7. Windows-приложение не загружалось в публичные релизы и не выкладывалось как скачиваемый бинарный файл.
 
-## Confirmed working
+## Выполнено
 
-- Public repository `TPECKA180/awesome-indie-projects`; Issues, Discussions, Pages, default `main`, and the repository-scoped GitHub App are configured. GitHub Actions are not used for moderation.
-- The submit Issue Form is live. It requires the project name, canonical GitHub URL, ownership authorization statement, one English description, category, topics, and rule agreement.
-- The local deterministic rules enforce public/non-empty repositories, strict age greater than 14 days, the rolling 168-hour limit keyed by immutable user ID, ownership and repository identity checks, duplicates, taxonomy, and retryable behavior for unavailable facts.
-- A controlled live acceptance run verified ownership recheck, fast-forward publication, generated site deployment, bot response, label, and issue closure. A normal revert removed the temporary project afterward; the closed test Issue remains as an audit record.
-- A live GitHub App token check from the current source succeeded and was scoped only to `TPECKA180/awesome-indie-projects`. The latest read-only Dry Run found zero submissions and made no GitHub writes.
-- The public site, issue form, catalog JSON, developers JSON, category index, shards README, rules, robots file, sitemap, and feed returned HTTP 200. Catalog and developer counts are both zero; the index lists all 20 taxonomy categories.
-- AIP Control Center is a local maintainer tool. Its dashboard, settings, authors, queue, accepted/rejected, duplicate, taxonomy, rule, security, API, publication, audit, and backup panels are implemented. Automatic moderation starts only after operator confirmation and runs every 60 seconds while the app remains open.
-- SQLite backup/restore was exercised through the packaged app. The restored database and its safety copy both passed `PRAGMA integrity_check`.
-- The latest internal one-file Windows build started with `PATH` restricted to `C:\Windows\System32`. No Windows application binary is attached to the catalog release.
-- Automated suite: 73 passed. Static-site sharding was verified at 1,000, 10,000, and 100,000 synthetic projects.
+- Правила подачи обновлены: нет минимального возраста репозитория и временного ограничения между разными проектами; остаются проверка неизменяемого ID владельца, дублей, открытости и непустоты репозитория, категории, соглашения и организации. Устаревший публичный rules page исправлен на правила 1.1.7.
+- Теги принимают запятую, пробел или оба разделителя. Для заявки разрешено до пяти тегов, сверяемых с реальными GitHub Topics репозитория. Список `topics.json` не является статическим белым списком. В каталоге сейчас 1 364 уникальная метка среди тем и языков; поиск индексирует все значения, видимые в каталоге, и не ограничен числом 10 000.
+- Пылесос ограничен 10 кандидатами за цикл; завершённый источник больше не блокирует круговой обход. Каждая обработанная ссылка сохраняется в SQLite с курсором, состоянием и минимальными данными для восстановления.
+- Сохранены 100 карточек из старого незавершённого пакета; они разбиты на отдельные контрольные точки для повтора частями до 10.
+- Обработка Issue #2 выполнена обычным механизмом приложения: `artificial-intelligence` проверен по темам репозитория; отказ по статическому списку устранён; Issue #2 закрыт с `aip:accepted`; каталог содержит Living Planet AI Simulation. Локальная запись: Repository ID 1440178814, owner ID 350457386, `Owner Verified`.
+- В реестр добавлены 865 новых источников: 658 предложений T2/T3 и 207 записей T1/LEGAL_REVIEW. Все сохраняют файл происхождения; новые источники выключены и не импортируют содержимое. 28 прежних технически проверенных источников сохраняют прежние настройки.
 
-## Known operating limits
+## Проверки и ограничения
 
-- The catalog launches with zero project listings. New submissions enter through the public Issue Form.
-- Organization repositories remain pending when representative authority cannot be verified with the installed App permissions.
-- The maintainer tool is not a Windows service, tray app, or startup app; it must stay open for scheduled checks.
-- A clean Windows account, long-running polling soak, and real disk-full/network-loss recovery drills have not been completed. Mocked retry/recovery cases are covered by automated tests.
-- At 100,000 synthetic projects, site generation takes about 170 seconds and produces about 365 MiB. Full GitHub publication at that scale needs additional capacity validation.
-
-## GitHub App identity
-
-An App installation is integration access, not membership as a human account. Its absence from **People/Collaborators** or **Contributors** is expected. The App must remain restricted to `TPECKA180/awesome-indie-projects`.
-
-## Release scope
-
-**Version 1.0.0 covers the public catalog, site, submission form, moderation rules, and machine-readable data. It does not distribute a Windows application binary.** Detailed evidence is in [TEST_REPORT.md](TEST_REPORT.md); published files are linked from the repository [README](../README.md).
+- `113` автоматических тестов пройдено в закреплённом `.venv`; `compileall` прошёл.
+- Подключение GitHub App проверено успешным получением краткоживущего токена; область доступа ограничена репозиторием AIP.
+- Локальная сборка Windows-приложения завершилась успешно: `локальная сборка Windows (58 131 772 байта)` (58 131 772 байта); создан ярлык на рабочем столе. Публично бинарный файл не загружался.
+- Публичный каталог после Issue #2 содержит 288 проектов; страница Living Planet возвращает доступный результат GitHub Pages.
+- Пробный live-цикл обнаружил старую ошибку ротации: один неизменившийся источник выбирался повторно и GitHub вернул 429. Код исправлен, добавлен тест выбора следующего источника. Новые сетевые циклы не запускались после получения лимита 429.
+- Входные отчёты не подтверждают индивидуальную правовую проверку новых источников. Поэтому T2/T3 и T1 предложения записаны с происхождением, но оставлены неактивными. Это не мешает уже допущенным источникам и не даёт оснований копировать содержимое новых списков.
+- Автономный долговременный тест и чистая установка на другом профиле Windows не выполнялись. Каталог проекта публикации обновлён; само локальное приложение не объявляется публичным релизом.
