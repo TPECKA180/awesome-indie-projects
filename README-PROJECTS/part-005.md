@@ -2,6 +2,9 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [oksh](https://github.com/ibara/oksh) — Developer Tools — Public GitHub software project in Developer Tools.
+- [ollama](https://github.com/ollama/ollama) — Artificial Intelligence — Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.
+- [ollamafarm](https://github.com/presbrey/ollamafarm) — Other Software — Manage and use multiple Ollama instances with automatic offline detection/failover and model availability tracking
 - [one-dark-syntax](https://github.com/atom/one-dark-syntax) — Other Software — Public GitHub software project in Other Software.
 - [one-light-syntax](https://github.com/atom/one-light-syntax) — Other Software — Public GitHub software project in Other Software.
 - [one\_gadget](https://github.com/david942j/one_gadget) — Security and Privacy — The best tool for finding one gadget RCE in libc.so.6
@@ -17,8 +20,10 @@ Generated from `data/catalog/projects.json`.
 - [PAF](https://github.com/ClusterLabs/PAF) — Data and Databases — Public GitHub software project in Data and Databases.
 - [palantir-java-format](https://github.com/palantir/palantir-java-format) — Other Software — A modern, lambda-friendly, 120 character Java formatter.
 - [papercolor-theme](https://github.com/NLKNguyen/papercolor-theme) — Design — Public GitHub software project in Design.
+- [paq-nvim](https://github.com/savq/paq-nvim) — Developer Tools — Public GitHub software project in Developer Tools.
 - [patator](https://github.com/lanjelot/patator) — Design — Patator is a multi-purpose brute-forcer, with a modular design and a flexible usage.
 - [patroni](https://github.com/patroni/patroni) — Other Software — Public GitHub software project in Other Software.
+- [pckr.nvim](https://github.com/lewis6991/pckr.nvim) — Developer Tools — Public GitHub software project in Developer Tools.
 - [pcollections](https://github.com/hrldcpr/pcollections) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [pear](https://github.com/holepunchto/pear) — Developer Tools — Public GitHub software project in Developer Tools.
 - [peda](https://github.com/longld/peda) — Other Software — PEDA - Python Exploit Development Assistance for GDB
@@ -31,6 +36,7 @@ Generated from `data/catalog/projects.json`.
 - [PINCE](https://github.com/korcankaraokcu/PINCE) — Other Software — Reverse engineering tool for Linux
 - [PinCTF](https://github.com/ChrisTheCoolHut/PinCTF) — Security and Privacy — Using Intel's PIN tool to solve CTF problems
 - [plasma](https://github.com/plasma-disassembler/plasma) — Other Software — Plasma is an interactive disassembler for x86/ARM/MIPS. It can generates indented pseudo-code with colored syntax.
+- [plugin-addict.nvim](https://github.com/piersolenski/plugin-addict.nvim) — Developer Tools — Public GitHub software project in Developer Tools.
 - [pmd](https://github.com/pmd/pmd) — Other Software — An extensible multilanguage static code analyzer.
 - [polyglot-maven](https://github.com/takari/polyglot-maven) — Other Software — Support alternative markup for Apache Maven POM files
 - [portaudio](https://github.com/gordonklaus/portaudio) — Libraries and Frameworks — Go bindings for the PortAudio audio I/O library
@@ -56,6 +62,7 @@ Generated from `data/catalog/projects.json`.
 - [revapi](https://github.com/revapi/revapi) — Libraries and Frameworks — Revapi is an API analysis and change tracking tool written in Java. Its focus is mainly on Java language itself but it has been specifically designed to not be limited to just Java. API is much more than just java classes - also various con
 - [rewrite](https://github.com/openrewrite/rewrite) — Other Software — Automated mass refactoring of source code.
 - [RoaringBitmap](https://github.com/RoaringBitmap/RoaringBitmap) — Other Software — Public GitHub software project in Other Software.
+- [rocks.nvim](https://github.com/lumen-oss/rocks.nvim) — Developer Tools — Public GitHub software project in Developer Tools.
 - [RootTheBox](https://github.com/moloch--/RootTheBox) — Security and Privacy — A Game of Hackers (CTF Scoreboard & Game Manager)
 - [ROPgadget](https://github.com/JonathanSalwan/ROPgadget) — Other Software — This tool lets you search your gadgets on your binaries to facilitate your ROP exploitation. ROPgadget supports ELF, PE and Mach-O format on x86, x64, ARM, ARM64, PowerPC, SPARC, MIPS, RISC-V 64, and RISC-V Compressed architectures.
 - [roseau](https://github.com/alien-tools/roseau) — Libraries and Frameworks — Fast and accurate API breaking change and compatibility analysis of Java libraries.
@@ -95,10 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [spring-crud-generator](https://github.com/mzivkovicdev/spring-crud-generator) — Data and Databases — Public GitHub software project in Data and Databases.
 - [sqladmin](https://github.com/smithyhq/sqladmin) — Web Applications — Public GitHub software project in Web Applications.
 - [sqlmap](https://github.com/sqlmapproject/sqlmap) — Data and Databases — Automatic SQL injection and database takeover tool
-- [starlette-admin](https://github.com/jowilf/starlette-admin) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
-- [StegCracker](https://github.com/Paradoxis/StegCracker) — Security and Privacy — Steganography brute-force utility to uncover hidden data inside files
-- [stegextract](https://github.com/evyatarmeged/stegextract) — Security and Privacy — Detect hidden files and text in images
-- [stolon](https://github.com/sorintlab/stolon) — Other Software — Public GitHub software project in Other Software.
-- [Store](https://github.com/MobileNativeFoundation/Store) — Data and Databases — Public GitHub software project in Data and Databases.
-- [storm](https://github.com/apache/storm) — Other Software — Public GitHub software project in Other Software.
-- [supercov](https://github.com/supercorp-ai/supercov) — Security and Privacy — Coverage for coding agents

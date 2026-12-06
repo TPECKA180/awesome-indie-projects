@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T17:21:04Z",
+  "generated_at": "2026-12-06T17:24:02Z",
   "projects": [
     {
       "repository_id": 976661020,
@@ -23540,6 +23540,282 @@
         "azure"
       ],
       "url": "https://github.com/vibber-ai/fastapi-azure-auth",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T17:23:47Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Developer Tools",
+      "description": "Public GitHub software project in Developer Tools.",
+      "name": "pckr.nvim",
+      "owner_id": 7904185,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T17:23:47Z",
+        "source_commit_sha": "54c7d9d9c9b230eba6ec6cf839d3311d98b4376a",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "rockerBOO/awesome-neovim",
+        "source_url": "https://github.com/rockerBOO/awesome-neovim"
+      },
+      "repository_id": 624056503,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "lua",
+        "neovim",
+        "neovim-plugin"
+      ],
+      "url": "https://github.com/lewis6991/pckr.nvim",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T17:23:47Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Developer Tools",
+      "description": "Public GitHub software project in Developer Tools.",
+      "name": "paq-nvim",
+      "owner_id": 30883030,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T17:23:47Z",
+        "source_commit_sha": "54c7d9d9c9b230eba6ec6cf839d3311d98b4376a",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "rockerBOO/awesome-neovim",
+        "source_url": "https://github.com/rockerBOO/awesome-neovim"
+      },
+      "repository_id": 296782416,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "lua",
+        "neovim",
+        "nvim",
+        "package-manager"
+      ],
+      "url": "https://github.com/savq/paq-nvim",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T17:23:47Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Developer Tools",
+      "description": "Public GitHub software project in Developer Tools.",
+      "name": "lazy.nvim",
+      "owner_id": 292349,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T17:23:47Z",
+        "source_commit_sha": "54c7d9d9c9b230eba6ec6cf839d3311d98b4376a",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "rockerBOO/awesome-neovim",
+        "source_url": "https://github.com/rockerBOO/awesome-neovim"
+      },
+      "repository_id": 568549346,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "neovim",
+        "neovim-plugin",
+        "nvim",
+        "package-manager",
+        "plugin-manager"
+      ],
+      "url": "https://github.com/folke/lazy.nvim",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T17:23:47Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "super_lazy.nvim",
+      "owner_id": 25158675,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T17:23:47Z",
+        "source_commit_sha": "54c7d9d9c9b230eba6ec6cf839d3311d98b4376a",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "rockerBOO/awesome-neovim",
+        "source_url": "https://github.com/rockerBOO/awesome-neovim"
+      },
+      "repository_id": 1073953407,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "open-source"
+      ],
+      "url": "https://github.com/cosmicbuffalo/super_lazy.nvim",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T17:23:47Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Developer Tools",
+      "description": "Public GitHub software project in Developer Tools.",
+      "name": "store.nvim",
+      "owner_id": 21224705,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T17:23:47Z",
+        "source_commit_sha": "54c7d9d9c9b230eba6ec6cf839d3311d98b4376a",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "rockerBOO/awesome-neovim",
+        "source_url": "https://github.com/rockerBOO/awesome-neovim"
+      },
+      "repository_id": 1007349242,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "lua",
+        "neovim",
+        "neovim-plugin",
+        "nvim",
+        "nvim-plugin"
+      ],
+      "url": "https://github.com/alex-popov-tech/store.nvim",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T17:23:47Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Developer Tools",
+      "description": "Public GitHub software project in Developer Tools.",
+      "name": "rocks.nvim",
+      "owner_id": 124081866,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T17:23:47Z",
+        "source_commit_sha": "54c7d9d9c9b230eba6ec6cf839d3311d98b4376a",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "rockerBOO/awesome-neovim",
+        "source_url": "https://github.com/rockerBOO/awesome-neovim"
+      },
+      "repository_id": 662550061,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "lua",
+        "luarocks",
+        "neovim",
+        "neovim-plugin",
+        "nvim"
+      ],
+      "url": "https://github.com/lumen-oss/rocks.nvim",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T17:23:47Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Developer Tools",
+      "description": "Public GitHub software project in Developer Tools.",
+      "name": "mini.nvim",
+      "owner_id": 228718976,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T17:23:47Z",
+        "source_commit_sha": "54c7d9d9c9b230eba6ec6cf839d3311d98b4376a",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "rockerBOO/awesome-neovim",
+        "source_url": "https://github.com/rockerBOO/awesome-neovim"
+      },
+      "repository_id": 378088544,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "lua",
+        "mini-nvim",
+        "neovim",
+        "neovim-plugin"
+      ],
+      "url": "https://github.com/nvim-mini/mini.nvim",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T17:23:47Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Developer Tools",
+      "description": "Public GitHub software project in Developer Tools.",
+      "name": "nvim-plug",
+      "owner_id": 13142418,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T17:23:47Z",
+        "source_commit_sha": "54c7d9d9c9b230eba6ec6cf839d3311d98b4376a",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "rockerBOO/awesome-neovim",
+        "source_url": "https://github.com/rockerBOO/awesome-neovim"
+      },
+      "repository_id": 926948796,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "neovim-plugin"
+      ],
+      "url": "https://github.com/wsdjeg/nvim-plug",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T17:23:47Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Developer Tools",
+      "description": "Public GitHub software project in Developer Tools.",
+      "name": "plugin-addict.nvim",
+      "owner_id": 1285419,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T17:23:47Z",
+        "source_commit_sha": "54c7d9d9c9b230eba6ec6cf839d3311d98b4376a",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "rockerBOO/awesome-neovim",
+        "source_url": "https://github.com/rockerBOO/awesome-neovim"
+      },
+      "repository_id": 1038558874,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "lua",
+        "neovim",
+        "neovim-plugin",
+        "nvim",
+        "nvim-lua"
+      ],
+      "url": "https://github.com/piersolenski/plugin-addict.nvim",
       "verification_status": "Discovered"
     }
   ]

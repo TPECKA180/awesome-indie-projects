@@ -35,6 +35,7 @@ Generated from `data/catalog/projects.json`.
 - [langchaingo](https://github.com/tmc/langchaingo) — Artificial Intelligence — LangChain for Go, the easiest way to write LLM-based programs in Go
 - [langgraphgo](https://github.com/smallnest/langgraphgo) — Artificial Intelligence — 功能那么强大，代码如此简单
 - [lanterna](https://github.com/mabe02/lanterna) — Libraries and Frameworks — Java library for creating text-based GUIs
+- [lazy.nvim](https://github.com/folke/lazy.nvim) — Developer Tools — Public GitHub software project in Developer Tools.
 - [lazykali](https://github.com/jlevitsk/lazykali) — Other Software — A refresh of LazyKali which simplifies install of tools and configuration. Original author appears missing.
 - [lf](https://github.com/gokcehan/lf) — Other Software — Public GitHub software project in Other Software.
 - [lf.sh](https://github.com/suewonjp/lf.sh) — Other Software — Public GitHub software project in Other Software.
@@ -67,6 +68,7 @@ Generated from `data/catalog/projects.json`.
 - [mellivora](https://github.com/Nakiami/mellivora) — Security and Privacy — Mellivora is a CTF engine written in PHP
 - [metasploit-framework](https://github.com/rapid7/metasploit-framework) — Libraries and Frameworks — Metasploit Framework
 - [microconfig](https://github.com/microconfig/microconfig) — Other Software — Public GitHub software project in Other Software.
+- [mini.nvim](https://github.com/nvim-mini/mini.nvim) — Developer Tools — Public GitHub software project in Developer Tools.
 - [minimp3](https://github.com/tosone/minimp3) — Other Software — Decode mp3 base on https://github.com/lieff/minimp3
 - [minio-java](https://github.com/minio/minio-java) — Libraries and Frameworks — MinIO Client SDK for Java
 - [mipt-ctf](https://github.com/xairy/mipt-ctf) — Security and Privacy — A small course on CTF (wargames) for beginners \[in Russian\]
@@ -92,6 +94,7 @@ Generated from `data/catalog/projects.json`.
 - [nozzlr](https://github.com/intrd/nozzlr) — Libraries and Frameworks — DEPRECATED, Nozzlr is a bruteforce framework, trully modular and script-friendly
 - [nullaway](https://github.com/apache/nullaway) — Mobile Applications — A tool to help eliminate NullPointerExceptions (NPEs) in your Java code with low build-time overhead
 - [nushell](https://github.com/nushell/nushell) — Developer Tools — Public GitHub software project in Developer Tools.
+- [nvim-plug](https://github.com/wsdjeg/nvim-plug) — Developer Tools — Public GitHub software project in Developer Tools.
 - [nyagram](https://github.com/Kaleert/nyagram) — Libraries and Frameworks — Modern & Powerful Telegram-bot-api framework/library with custom features!
 - [oauth2](https://github.com/golang/oauth2) — Other Software — Go OAuth2
 - [objection](https://github.com/sensepost/objection) — Mobile Applications — 📱 objection - runtime mobile exploration
@@ -99,6 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [og-aws](https://github.com/open-guides/og-aws) — Web Applications — Public GitHub software project in Web Applications.
 - [oidc](https://github.com/zitadel/oidc) — Libraries and Frameworks — Easy to use OpenID Connect client and server library written for Go and certified by the OpenID Foundation
 - [ok-bash](https://github.com/secretGeek/ok-bash) — Other Software — Public GitHub software project in Other Software.
-- [oksh](https://github.com/ibara/oksh) — Developer Tools — Public GitHub software project in Developer Tools.
-- [ollama](https://github.com/ollama/ollama) — Artificial Intelligence — Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.
-- [ollamafarm](https://github.com/presbrey/ollamafarm) — Other Software — Manage and use multiple Ollama instances with automatic offline detection/failover and model availability tracking
