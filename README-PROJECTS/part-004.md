@@ -2,6 +2,16 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [mksh-cvs2git](https://github.com/mirabilos/mksh-cvs2git) — Mobile Applications — Public GitHub software project in Mobile Applications.
+- [modelmapper](https://github.com/modelmapper/modelmapper) — Other Software — Intelligent object mapping
+- [modernizer-maven-plugin](https://github.com/gaul/modernizer-maven-plugin) — Other Software — Detect uses of legacy Java APIs
+- [motherfucking-ctf](https://github.com/andreafioraldi/motherfucking-ctf) — Security and Privacy — What do we say to JavaScript? Not today! motherfuckingwebsite.com inspired CTF platform.
+- [murex](https://github.com/lmorg/murex) — Developer Tools — Public GitHub software project in Developer Tools.
+- [music-theory](https://github.com/go-music-theory/music-theory) — Multimedia — Go models of Note, Scale, Chord and Key
+- [MutabilityDetector](https://github.com/MutabilityDetector/MutabilityDetector) — Other Software — Lightweight analysis tool for detecting mutability in Java classes
+- [navi](https://github.com/denisidoro/navi) — Developer Tools — Public GitHub software project in Developer Tools.
+- [new-moon](https://github.com/taniarascia/new-moon) — Web Applications — Public GitHub software project in Web Applications.
+- [ngs](https://github.com/ngs-lang/ngs) — Developer Tools — Public GitHub software project in Developer Tools.
 - [night-config](https://github.com/TheElectronWill/night-config) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [NightShade](https://github.com/akama/NightShade) — Libraries and Frameworks — A simple capture the flag framework.
 - [nipe](https://github.com/htrgouvea/nipe) — Security and Privacy — An engine to make Tor network your default gateway
@@ -92,13 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [spotless](https://github.com/diffplug/spotless) — Data and Databases — Keep your code spotless
 - [spring-ai](https://github.com/spring-projects/spring-ai) — Artificial Intelligence — An Application Framework for AI Engineering
 - [spring-ai-alibaba](https://github.com/alibaba/spring-ai-alibaba) — Productivity — Agentic AI Framework for Java Developers
-- [spring-crud-generator](https://github.com/mzivkovicdev/spring-crud-generator) — Data and Databases — Public GitHub software project in Data and Databases.
-- [sqlmap](https://github.com/sqlmapproject/sqlmap) — Data and Databases — Automatic SQL injection and database takeover tool
-- [StegCracker](https://github.com/Paradoxis/StegCracker) — Security and Privacy — Steganography brute-force utility to uncover hidden data inside files
-- [stegextract](https://github.com/evyatarmeged/stegextract) — Security and Privacy — Detect hidden files and text in images
-- [storm](https://github.com/apache/storm) — Other Software — Public GitHub software project in Other Software.
-- [supercov](https://github.com/supercorp-ai/supercov) — Security and Privacy — Coverage for coding agents
-- [tablesaw](https://github.com/jtablesaw/tablesaw) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
-- [tads-boilerplate](https://github.com/thomvaill/tads-boilerplate) — Other Software — Public GitHub software project in Other Software.
-- [taikai](https://github.com/enofex/taikai) — Libraries and Frameworks — Taikai is an extension of the popular ArchUnit library, offering a comprehensive suite of predefined rules and checks tailored for various technologies.🌟 Star if you like it!
-- [TelegramBots](https://github.com/rubenlagus/TelegramBots) — Libraries and Frameworks — Java library to create bots using Telegram Bots API

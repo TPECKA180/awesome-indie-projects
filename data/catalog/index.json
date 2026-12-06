@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T16:22:52Z",
-  "count": 429,
+  "generated_at": "2026-12-06T16:25:12Z",
+  "count": 439,
   "shard_size": 500,
   "categories": [
     {
       "category": "Artificial Intelligence",
       "slug": "artificial-intelligence",
-      "count": 44,
+      "count": 45,
       "shards": [
         {
           "path": "data/catalog/shards/artificial-intelligence-0001.json",
-          "count": 44
+          "count": 45
         }
       ]
     },
@@ -52,22 +52,22 @@
     {
       "category": "Desktop Applications",
       "slug": "desktop-applications",
-      "count": 4,
+      "count": 5,
       "shards": [
         {
           "path": "data/catalog/shards/desktop-applications-0001.json",
-          "count": 4
+          "count": 5
         }
       ]
     },
     {
       "category": "Developer Tools",
       "slug": "developer-tools",
-      "count": 52,
+      "count": 57,
       "shards": [
         {
           "path": "data/catalog/shards/developer-tools-0001.json",
-          "count": 52
+          "count": 57
         }
       ]
     },
@@ -152,11 +152,11 @@
     {
       "category": "Other Software",
       "slug": "other-software",
-      "count": 139,
+      "count": 142,
       "shards": [
         {
           "path": "data/catalog/shards/other-software-0001.json",
-          "count": 139
+          "count": 142
         }
       ]
     },

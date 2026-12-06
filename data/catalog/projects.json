@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T16:22:52Z",
+  "generated_at": "2026-12-06T16:25:12Z",
   "projects": [
     {
       "repository_id": 976661020,
@@ -20005,6 +20005,312 @@
         "database"
       ],
       "url": "https://github.com/ArcadeData/arcadedb",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T16:24:55Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Developer Tools",
+      "description": "Public GitHub software project in Developer Tools.",
+      "name": "googler",
+      "owner_id": 5959286,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T16:24:55Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      },
+      "repository_id": 40797633,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "cli",
+        "command-line",
+        "console",
+        "google",
+        "google-news"
+      ],
+      "url": "https://github.com/jarun/googler",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T16:24:55Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Desktop Applications",
+      "description": "Public GitHub software project in Desktop Applications.",
+      "name": "googlr",
+      "owner_id": 13272009,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T16:24:55Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      },
+      "repository_id": 145660742,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "awesome",
+        "cli",
+        "command-line",
+        "command-line-interface",
+        "command-line-tool"
+      ],
+      "url": "https://github.com/Astranno/googlr",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T16:24:55Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Developer Tools",
+      "description": "Public GitHub software project in Developer Tools.",
+      "name": "has",
+      "owner_id": 735240,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T16:24:55Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      },
+      "repository_id": 17026370,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "bash",
+        "check",
+        "cli",
+        "commands",
+        "hacktoberfest"
+      ],
+      "url": "https://github.com/kdabir/has",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T16:24:55Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Artificial Intelligence",
+      "description": "Public GitHub software project in Artificial Intelligence.",
+      "name": "how2",
+      "owner_id": 179558,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T16:24:55Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      },
+      "repository_id": 51649722,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "open-source"
+      ],
+      "url": "https://github.com/santinic/how2",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T16:24:55Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Developer Tools",
+      "description": "Public GitHub software project in Developer Tools.",
+      "name": "navi",
+      "owner_id": 3226564,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T16:24:55Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      },
+      "repository_id": 209799228,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "bash",
+        "cheatsheets",
+        "cli",
+        "command-line",
+        "rust"
+      ],
+      "url": "https://github.com/denisidoro/navi",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T16:24:55Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "hhighlighter",
+      "owner_id": 1520602,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T16:24:55Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      },
+      "repository_id": 13011587,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "open-source"
+      ],
+      "url": "https://github.com/paoloantinori/hhighlighter",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T16:24:55Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Developer Tools",
+      "description": "Public GitHub software project in Developer Tools.",
+      "name": "hr",
+      "owner_id": 263583,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T16:24:55Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      },
+      "repository_id": 16707319,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "cli",
+        "shell",
+        "utils"
+      ],
+      "url": "https://github.com/LuRsT/hr",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T16:24:55Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "hss",
+      "owner_id": 10087571,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T16:24:55Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      },
+      "repository_id": 105174855,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "autocompletion",
+        "command-line",
+        "multiple",
+        "parallel",
+        "pssh"
+      ],
+      "url": "https://github.com/six-ddc/hss",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T16:24:55Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Developer Tools",
+      "description": "Public GitHub software project in Developer Tools.",
+      "name": "hstr",
+      "owner_id": 2090143,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T16:24:55Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      },
+      "repository_id": 14877272,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "bash",
+        "c",
+        "cli",
+        "command-history",
+        "history"
+      ],
+      "url": "https://github.com/dvorka/hstr",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T16:24:55Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "k",
+      "owner_id": 1051370,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T16:24:55Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      },
+      "repository_id": 17423038,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "open-source"
+      ],
+      "url": "https://github.com/supercrabtree/k",
       "verification_status": "Discovered"
     }
   ]

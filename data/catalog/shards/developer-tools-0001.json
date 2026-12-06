@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T16:22:52Z",
+  "generated_at": "2026-12-06T16:25:12Z",
   "category": "Developer Tools",
   "offset": 0,
-  "count": 52,
+  "count": 57,
   "projects": [
     {
       "repository_id": 1263888224,
@@ -1486,6 +1486,55 @@
       }
     },
     {
+      "repository_id": 40797633,
+      "name": "googler",
+      "url": "https://github.com/jarun/googler",
+      "description": "Public GitHub software project in Developer Tools.",
+      "github_description": "",
+      "category": "Developer Tools",
+      "topics": [
+        "cli",
+        "command-line",
+        "console",
+        "google",
+        "google-news"
+      ],
+      "github_topics": [
+        "cli",
+        "command-line",
+        "console",
+        "google",
+        "google-news"
+      ],
+      "aip_tags": [
+        "cli",
+        "command-line",
+        "console",
+        "google",
+        "google-news"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T16:24:55Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T16:24:55Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      }
+    },
+    {
       "repository_id": 1205273097,
       "name": "graymatter",
       "url": "https://github.com/angelnicolasc/graymatter",
@@ -1538,6 +1587,55 @@
       }
     },
     {
+      "repository_id": 17026370,
+      "name": "has",
+      "url": "https://github.com/kdabir/has",
+      "description": "Public GitHub software project in Developer Tools.",
+      "github_description": "",
+      "category": "Developer Tools",
+      "topics": [
+        "bash",
+        "check",
+        "cli",
+        "commands",
+        "hacktoberfest"
+      ],
+      "github_topics": [
+        "bash",
+        "check",
+        "cli",
+        "commands",
+        "hacktoberfest"
+      ],
+      "aip_tags": [
+        "bash",
+        "check",
+        "cli",
+        "commands",
+        "hacktoberfest"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T16:24:55Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T16:24:55Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      }
+    },
+    {
       "repository_id": 145160441,
       "name": "horizon-theme-vscode",
       "url": "https://github.com/jolaleye/horizon-theme-vscode",
@@ -1581,6 +1679,98 @@
         "source_license": "CC0-1.0",
         "source_repository": "bnb/awesome-hyper",
         "source_url": "https://github.com/bnb/awesome-hyper"
+      }
+    },
+    {
+      "repository_id": 16707319,
+      "name": "hr",
+      "url": "https://github.com/LuRsT/hr",
+      "description": "Public GitHub software project in Developer Tools.",
+      "github_description": "",
+      "category": "Developer Tools",
+      "topics": [
+        "cli",
+        "shell",
+        "utils"
+      ],
+      "github_topics": [
+        "cli",
+        "shell",
+        "utils"
+      ],
+      "aip_tags": [
+        "cli",
+        "shell",
+        "utils"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T16:24:55Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T16:24:55Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      }
+    },
+    {
+      "repository_id": 14877272,
+      "name": "hstr",
+      "url": "https://github.com/dvorka/hstr",
+      "description": "Public GitHub software project in Developer Tools.",
+      "github_description": "",
+      "category": "Developer Tools",
+      "topics": [
+        "bash",
+        "c",
+        "cli",
+        "command-history",
+        "history"
+      ],
+      "github_topics": [
+        "bash",
+        "c",
+        "cli",
+        "command-history",
+        "history"
+      ],
+      "aip_tags": [
+        "bash",
+        "c",
+        "cli",
+        "command-history",
+        "history"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T16:24:55Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T16:24:55Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
       }
     },
     {
@@ -1833,6 +2023,55 @@
       "provenance": {
         "classification_version": "1.1.7",
         "discovered_at": "2026-12-06T10:11:16Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      }
+    },
+    {
+      "repository_id": 209799228,
+      "name": "navi",
+      "url": "https://github.com/denisidoro/navi",
+      "description": "Public GitHub software project in Developer Tools.",
+      "github_description": "",
+      "category": "Developer Tools",
+      "topics": [
+        "bash",
+        "cheatsheets",
+        "cli",
+        "command-line",
+        "rust"
+      ],
+      "github_topics": [
+        "bash",
+        "cheatsheets",
+        "cli",
+        "command-line",
+        "rust"
+      ],
+      "aip_tags": [
+        "bash",
+        "cheatsheets",
+        "cli",
+        "command-line",
+        "rust"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T16:24:55Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T16:24:55Z",
         "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
         "source_file": "README.md",
         "source_license": "CC0-1.0",
