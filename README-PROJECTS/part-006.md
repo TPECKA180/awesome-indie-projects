@@ -2,7 +2,17 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [shell-plus-plus](https://github.com/alexst07/shell-plus-plus) — Developer Tools — Public GitHub software project in Developer Tools.
+- [shellbags](https://github.com/williballenthin/shellbags) — Other Software — Cross-platform, open-source shellbag parser
+- [shellhistory](https://github.com/pawamoy/shellhistory) — Web Applications — Public GitHub software project in Web Applications.
+- [shenv](https://github.com/shenv/shenv) — Developer Tools — Public GitHub software project in Developer Tools.
+- [shml](https://github.com/odb/shml) — Developer Tools — Public GitHub software project in Developer Tools.
+- [Showkase](https://github.com/airbnb/Showkase) — Mobile Applications — Public GitHub software project in Mobile Applications.
+- [siddhi](https://github.com/siddhi-io/siddhi) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
+- [simple-openai](https://github.com/sashirestela/simple-openai) — Artificial Intelligence — A Java library to use the OpenAI Api in the simplest possible way.
+- [simpleci](https://github.com/lewbor/simpleci) — Other Software — Public GitHub software project in Other Software.
 - [skillreaper](https://github.com/thousandflowers/skillreaper) — Developer Tools — Cut context bloat in your AI-agent stack: find and safely prune unused skills, MCP servers and subagents from real transcript evidence
+- [slugify](https://github.com/JabberShare/slugify) — Web Applications — Public GitHub software project in Web Applications.
 - [SmartDeblur](https://github.com/Y-Vladimir/SmartDeblur) — Other Software — Restoration of defocused and blurred photos/images
 - [smooks](https://github.com/smooks/smooks) — Data and Databases — Public GitHub software project in Data and Databases.
 - [snip](https://github.com/edouard-claude/snip) — Developer Tools — CLI proxy that reduces LLM token usage by 60-90%. Declarative YAML filters for Claude Code, Cursor, Copilot, Gemini. rtk alternative in Go.

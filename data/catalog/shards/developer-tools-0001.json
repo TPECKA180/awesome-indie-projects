@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T17:56:52Z",
+  "generated_at": "2026-12-06T17:59:12Z",
   "category": "Developer Tools",
   "offset": 0,
-  "count": 72,
+  "count": 78,
   "projects": [
     {
       "repository_id": 1263888224,
@@ -2681,6 +2681,43 @@
       }
     },
     {
+      "repository_id": 34887588,
+      "name": "PathPicker",
+      "url": "https://github.com/meta/PathPicker",
+      "description": "Public GitHub software project in Developer Tools.",
+      "github_description": "",
+      "category": "Developer Tools",
+      "topics": [
+        "developer-tools"
+      ],
+      "github_topics": [
+        "developer-tools"
+      ],
+      "aip_tags": [
+        "developer-tools"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T17:58:51Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T17:58:51Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      }
+    },
+    {
       "repository_id": 624056503,
       "name": "pckr.nvim",
       "url": "https://github.com/lewis6991/pckr.nvim",
@@ -2724,6 +2761,55 @@
       }
     },
     {
+      "repository_id": 97327283,
+      "name": "pdd",
+      "url": "https://github.com/jarun/pdd",
+      "description": "Public GitHub software project in Developer Tools.",
+      "github_description": "",
+      "category": "Developer Tools",
+      "topics": [
+        "calculator",
+        "cli",
+        "command-line",
+        "console",
+        "countdown-timer"
+      ],
+      "github_topics": [
+        "calculator",
+        "cli",
+        "command-line",
+        "console",
+        "countdown-timer"
+      ],
+      "aip_tags": [
+        "calculator",
+        "cli",
+        "command-line",
+        "console",
+        "countdown-timer"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T17:58:51Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T17:58:51Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      }
+    },
+    {
       "repository_id": 752176193,
       "name": "pear",
       "url": "https://github.com/holepunchto/pear",
@@ -2758,6 +2844,43 @@
         "source_license": "CC0-1.0",
         "source_repository": "mfornos/awesome-microservices",
         "source_url": "https://github.com/mfornos/awesome-microservices"
+      }
+    },
+    {
+      "repository_id": 1418453,
+      "name": "percol",
+      "url": "https://github.com/mooz/percol",
+      "description": "Public GitHub software project in Developer Tools.",
+      "github_description": "",
+      "category": "Developer Tools",
+      "topics": [
+        "developer-tools"
+      ],
+      "github_topics": [
+        "developer-tools"
+      ],
+      "aip_tags": [
+        "developer-tools"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T17:58:51Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T17:58:51Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
       }
     },
     {
@@ -2879,6 +3002,55 @@
       }
     },
     {
+      "repository_id": 124936754,
+      "name": "q",
+      "url": "https://github.com/cal2195/q",
+      "description": "Public GitHub software project in Developer Tools.",
+      "github_description": "",
+      "category": "Developer Tools",
+      "topics": [
+        "bash",
+        "bashrc",
+        "bookmarks",
+        "directories",
+        "registers"
+      ],
+      "github_topics": [
+        "bash",
+        "bashrc",
+        "bookmarks",
+        "directories",
+        "registers"
+      ],
+      "aip_tags": [
+        "bash",
+        "bashrc",
+        "bookmarks",
+        "directories",
+        "registers"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T17:58:51Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T17:58:51Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      }
+    },
+    {
       "repository_id": 16213024,
       "name": "rc",
       "url": "https://github.com/rakitzis/rc",
@@ -2966,6 +3138,55 @@
         "source_license": "CC-BY-SA-4.0",
         "discovered_at": "2026-12-05T15:28:48Z",
         "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 53631945,
+      "name": "ripgrep",
+      "url": "https://github.com/BurntSushi/ripgrep",
+      "description": "Public GitHub software project in Developer Tools.",
+      "github_description": "",
+      "category": "Developer Tools",
+      "topics": [
+        "cli",
+        "command-line",
+        "command-line-tool",
+        "gitignore",
+        "grep"
+      ],
+      "github_topics": [
+        "cli",
+        "command-line",
+        "command-line-tool",
+        "gitignore",
+        "grep"
+      ],
+      "aip_tags": [
+        "cli",
+        "command-line",
+        "command-line-tool",
+        "gitignore",
+        "grep"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T17:58:51Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T17:58:51Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
       }
     },
     {
@@ -3105,6 +3326,55 @@
       "provenance": {
         "classification_version": "1.1.7",
         "discovered_at": "2026-12-06T10:11:16Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      }
+    },
+    {
+      "repository_id": 13913404,
+      "name": "shml",
+      "url": "https://github.com/odb/shml",
+      "description": "Public GitHub software project in Developer Tools.",
+      "github_description": "",
+      "category": "Developer Tools",
+      "topics": [
+        "ansi-colors",
+        "bash",
+        "bash-script",
+        "emojis",
+        "icons"
+      ],
+      "github_topics": [
+        "ansi-colors",
+        "bash",
+        "bash-script",
+        "emojis",
+        "icons"
+      ],
+      "aip_tags": [
+        "ansi-colors",
+        "bash",
+        "bash-script",
+        "emojis",
+        "icons"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T17:58:51Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T17:58:51Z",
         "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
         "source_file": "README.md",
         "source_license": "CC0-1.0",

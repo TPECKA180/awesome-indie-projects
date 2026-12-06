@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T17:56:52Z",
+  "generated_at": "2026-12-06T17:59:12Z",
   "projects": [
     {
       "repository_id": 976661020,
@@ -24322,6 +24322,310 @@
         "database"
       ],
       "url": "https://github.com/jankotek/mapdb",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T17:58:51Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Developer Tools",
+      "description": "Public GitHub software project in Developer Tools.",
+      "name": "PathPicker",
+      "owner_id": 69631,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T17:58:51Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      },
+      "repository_id": 34887588,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "developer-tools"
+      ],
+      "url": "https://github.com/meta/PathPicker",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T17:58:51Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Developer Tools",
+      "description": "Public GitHub software project in Developer Tools.",
+      "name": "pdd",
+      "owner_id": 5959286,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T17:58:51Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      },
+      "repository_id": 97327283,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "calculator",
+        "cli",
+        "command-line",
+        "console",
+        "countdown-timer"
+      ],
+      "url": "https://github.com/jarun/pdd",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T17:58:51Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Developer Tools",
+      "description": "Public GitHub software project in Developer Tools.",
+      "name": "percol",
+      "owner_id": 40159,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T17:58:51Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      },
+      "repository_id": 1418453,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "developer-tools"
+      ],
+      "url": "https://github.com/mooz/percol",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T17:58:51Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Developer Tools",
+      "description": "Public GitHub software project in Developer Tools.",
+      "name": "q",
+      "owner_id": 9119112,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T17:58:51Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      },
+      "repository_id": 124936754,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "bash",
+        "bashrc",
+        "bookmarks",
+        "directories",
+        "registers"
+      ],
+      "url": "https://github.com/cal2195/q",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T17:58:51Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "qfc",
+      "owner_id": 2557967,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T17:58:51Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      },
+      "repository_id": 38966892,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "open-source"
+      ],
+      "url": "https://github.com/pindexis/qfc",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T17:58:51Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Desktop Applications",
+      "description": "Public GitHub software project in Desktop Applications.",
+      "name": "resh",
+      "owner_id": 10132717,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T17:58:51Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      },
+      "repository_id": 178674981,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "bash",
+        "context",
+        "contextual",
+        "history",
+        "linux"
+      ],
+      "url": "https://github.com/curusarn/resh",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T17:58:51Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Developer Tools",
+      "description": "Public GitHub software project in Developer Tools.",
+      "name": "ripgrep",
+      "owner_id": 456674,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T17:58:51Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      },
+      "repository_id": 53631945,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "cli",
+        "command-line",
+        "command-line-tool",
+        "gitignore",
+        "grep"
+      ],
+      "url": "https://github.com/BurntSushi/ripgrep",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T17:58:51Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Web Applications",
+      "description": "Public GitHub software project in Web Applications.",
+      "name": "shellhistory",
+      "owner_id": 3999221,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T17:58:51Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      },
+      "repository_id": 110152097,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "analysis",
+        "bash",
+        "flask",
+        "highcharts",
+        "history"
+      ],
+      "url": "https://github.com/pawamoy/shellhistory",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T17:58:51Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Developer Tools",
+      "description": "Public GitHub software project in Developer Tools.",
+      "name": "shml",
+      "owner_id": 5841419,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T17:58:51Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      },
+      "repository_id": 13913404,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "ansi-colors",
+        "bash",
+        "bash-script",
+        "emojis",
+        "icons"
+      ],
+      "url": "https://github.com/odb/shml",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T17:58:51Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Web Applications",
+      "description": "Public GitHub software project in Web Applications.",
+      "name": "slugify",
+      "owner_id": 362127088,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T17:58:51Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      },
+      "repository_id": 4279854,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "web"
+      ],
+      "url": "https://github.com/JabberShare/slugify",
       "verification_status": "Discovered"
     }
   ]
