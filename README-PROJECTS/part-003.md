@@ -2,6 +2,15 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [jsonschema2pojo](https://github.com/joelittlejohn/jsonschema2pojo) — Data and Databases — Public GitHub software project in Data and Databases.
+- [jspecify](https://github.com/jspecify/jspecify) — Mobile Applications — An artifact of fully-specified annotations to power static-analysis checks, beginning with nullness analysis.
+- [jspecify-packageinfo-generator](https://github.com/bcaillard/jspecify-packageinfo-generator) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
+- [juice-shop-ctf](https://github.com/juice-shop/juice-shop-ctf) — Security and Privacy — Tool to export Juice Shop challenges and hints in data format compatible with CTFd, RootTheBox or FBCTF
+- [jwt](https://github.com/pascaldekloe/jwt) — Web Applications — JSON Web Token library
+- [jwt](https://github.com/cristalhq/jwt) — Web Applications — Safe, simple and fast JSON Web Tokens for Go
+- [jwt](https://github.com/golang-jwt/jwt) — Security and Privacy — Go implementation of JSON Web Tokens (JWT).
+- [jwt-auth](https://github.com/adam-hanna/jwt-auth) — Web Applications — This package provides json web token (jwt) middleware for goLang http servers
+- [jwx](https://github.com/lestrrat-go/jwx) — Security and Privacy — Complete implementation of JWx (Javascript Object Signing and Encryption/JOSE) technologies for Go. #golang #jwt #jws #jwk #jwe
 - [kaconf](https://github.com/mariomac/kaconf) — Other Software — Public GitHub software project in Other Software.
 - [KafClaw](https://github.com/KafClaw/KafClaw) — Artificial Intelligence — 🦾 Ultra-compact agent framework for Kafka in Go. Operate a distributed swarm.
 - [keen-code](https://github.com/mochow13/keen-code) — Other Software — A context-aware terminal-based coding agent written in Go. Supports multiple-providers, MCPs, Subagents, Agent Skills, controllable tool output retention, hashline edits, and more.
@@ -59,6 +68,7 @@ Generated from `data/catalog/projects.json`.
 - [ollama](https://github.com/ollama/ollama) — Artificial Intelligence — Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.
 - [ollamafarm](https://github.com/presbrey/ollamafarm) — Other Software — Manage and use multiple Ollama instances with automatic offline detection/failover and model availability tracking
 - [one\_gadget](https://github.com/david942j/one_gadget) — Security and Privacy — The best tool for finding one gadget RCE in libc.so.6
+- [opencrud](https://github.com/opencrud/opencrud) — Data and Databases — Public GitHub software project in Data and Databases.
 - [opentaint](https://github.com/seqra/opentaint) — Security and Privacy — The open source taint analysis engine. A formal dataflow analysis tool you can customize and self-host, built so AI agents drive your application security analysis without burning tokens on every scan. AI-ready open source alternative to Se
 - [otellix](https://github.com/oluwajubelo1/otellix) — Artificial Intelligence — OpenTelemetry-native LLM cost tracking, per-user budgets and prompt analytics for Go, with a Laravel Go package and Gin, Echo and Fiber middleware.
 - [oto](https://github.com/ebitengine/oto) — Multimedia — ♪ A low-level library to play sound on multiple platforms ♪
@@ -92,13 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [releaserun-cli](https://github.com/Releaserun/releaserun-cli) — Security and Privacy — CLI tool that scans dependency files for EOL status, CVE risk, and health grade
 - [remap](https://github.com/remondis-it/remap) — Libraries and Frameworks — A declarative mapping library to simplify testable object mappings.
 - [revapi](https://github.com/revapi/revapi) — Libraries and Frameworks — Revapi is an API analysis and change tracking tool written in Java. Its focus is mainly on Java language itself but it has been specifically designed to not be limited to just Java. API is much more than just java classes - also various con
-- [rewrite](https://github.com/openrewrite/rewrite) — Other Software — Automated mass refactoring of source code.
-- [RootTheBox](https://github.com/moloch--/RootTheBox) — Security and Privacy — A Game of Hackers (CTF Scoreboard & Game Manager)
-- [ROPgadget](https://github.com/JonathanSalwan/ROPgadget) — Other Software — This tool lets you search your gadgets on your binaries to facilitate your ROP exploitation. ROPgadget supports ELF, PE and Mach-O format on x86, x64, ARM, ARM64, PowerPC, SPARC, MIPS, RISC-V 64, and RISC-V Compressed architectures.
-- [roseau](https://github.com/alien-tools/roseau) — Libraries and Frameworks — Fast and accurate API breaking change and compatibility analysis of Java libraries.
-- [routex](https://github.com/Ad3bay0c/routex) — Artificial Intelligence — Lightweight AI agent runtime for Go. Define multi-agent crews in YAML, run them with goroutines and channels, and let the runtime handle scheduling, parallelism, retries, and observability — without leaving the Go ecosystem.
-- [RsaCtfTool](https://github.com/RsaCtfTool/RsaCtfTool) — Security and Privacy — RSA attack tool (mainly for ctf) - retrieve private key from weak public key and/or uncipher data
-- [rsatool](https://github.com/ius/rsatool) — Other Software — rsatool can be used to calculate RSA and RSA-CRT parameters
-- [scorebot](https://github.com/legitbs/scorebot) — Other Software — Public GitHub software project in Other Software.
-- [SecGen](https://github.com/cliffe/SecGen) — Security and Privacy — Create randomly insecure VMs
-- [semantic-search](https://github.com/DavidBelicza/semantic-search) — Data and Databases — 👀 Semantic search over PDF, Markdown, and source code; chunks and indexes files into AI embeddings in a vector database for meaning-based search.

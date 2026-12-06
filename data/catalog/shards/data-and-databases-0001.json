@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T12:48:50Z",
+  "generated_at": "2026-12-06T12:57:55Z",
   "category": "Data and Databases",
   "offset": 0,
-  "count": 9,
+  "count": 10,
   "projects": [
     {
       "repository_id": 1191073200,
@@ -217,6 +217,52 @@
         "source_license": "MIT",
         "discovered_at": "2026-12-05T15:42:49Z",
         "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 124584593,
+      "name": "opencrud",
+      "url": "https://github.com/opencrud/opencrud",
+      "description": "Public GitHub software project in Data and Databases.",
+      "github_description": "",
+      "category": "Data and Databases",
+      "topics": [
+        "crud",
+        "database",
+        "graphql",
+        "opencrud"
+      ],
+      "github_topics": [
+        "crud",
+        "database",
+        "graphql",
+        "opencrud"
+      ],
+      "aip_tags": [
+        "crud",
+        "database",
+        "graphql",
+        "opencrud"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T12:57:39Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T12:57:39Z",
+        "source_commit_sha": "7a8db79cd27fa0a29fa58398ef8bc7d675331732",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "chentsulin/awesome-graphql",
+        "source_url": "https://github.com/chentsulin/awesome-graphql"
       }
     },
     {

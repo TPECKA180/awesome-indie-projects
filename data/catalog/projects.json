@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T12:48:50Z",
+  "generated_at": "2026-12-06T12:57:55Z",
   "projects": [
     {
       "repository_id": 976661020,
@@ -17425,6 +17425,316 @@
         "open-source"
       ],
       "url": "https://github.com/morhetz/gruvbox",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T12:57:39Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Web Applications",
+      "description": "Public GitHub software project in Web Applications.",
+      "name": "graphql-spec",
+      "owner_id": 12972006,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T12:57:39Z",
+        "source_commit_sha": "7a8db79cd27fa0a29fa58398ef8bc7d675331732",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "chentsulin/awesome-graphql",
+        "source_url": "https://github.com/chentsulin/awesome-graphql"
+      },
+      "repository_id": 38342221,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "web"
+      ],
+      "url": "https://github.com/graphql/graphql-spec",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T12:57:39Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "graphql-over-http",
+      "owner_id": 12972006,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T12:57:39Z",
+        "source_commit_sha": "7a8db79cd27fa0a29fa58398ef8bc7d675331732",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "chentsulin/awesome-graphql",
+        "source_url": "https://github.com/chentsulin/awesome-graphql"
+      },
+      "repository_id": 119371820,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "open-source"
+      ],
+      "url": "https://github.com/graphql/graphql-over-http",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T12:57:39Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Data and Databases",
+      "description": "Public GitHub software project in Data and Databases.",
+      "name": "opencrud",
+      "owner_id": 37194957,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T12:57:39Z",
+        "source_commit_sha": "7a8db79cd27fa0a29fa58398ef8bc7d675331732",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "chentsulin/awesome-graphql",
+        "source_url": "https://github.com/chentsulin/awesome-graphql"
+      },
+      "repository_id": 124584593,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "crud",
+        "database",
+        "graphql",
+        "opencrud"
+      ],
+      "url": "https://github.com/opencrud/opencrud",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T12:57:39Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "federation-jvm",
+      "owner_id": 17189275,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T12:57:39Z",
+        "source_commit_sha": "7a8db79cd27fa0a29fa58398ef8bc7d675331732",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "chentsulin/awesome-graphql",
+        "source_url": "https://github.com/chentsulin/awesome-graphql"
+      },
+      "repository_id": 185263418,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "federation",
+        "graphql",
+        "java",
+        "spring-graphql"
+      ],
+      "url": "https://github.com/apollographql/federation-jvm",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T12:57:39Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "cosmo",
+      "owner_id": 64281914,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T12:57:39Z",
+        "source_commit_sha": "7a8db79cd27fa0a29fa58398ef8bc7d675331732",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "chentsulin/awesome-graphql",
+        "source_url": "https://github.com/chentsulin/awesome-graphql"
+      },
+      "repository_id": 682029037,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "apollo",
+        "apollo-federation",
+        "gateway",
+        "graphql",
+        "graphql-federation"
+      ],
+      "url": "https://github.com/wundergraph/cosmo",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T12:57:39Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Libraries and Frameworks",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "name": "graphql-mesh",
+      "owner_id": 20847995,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T12:57:39Z",
+        "source_commit_sha": "7a8db79cd27fa0a29fa58398ef8bc7d675331732",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "chentsulin/awesome-graphql",
+        "source_url": "https://github.com/chentsulin/awesome-graphql"
+      },
+      "repository_id": 233597517,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "gateway",
+        "graphql",
+        "grpc",
+        "grpc-gateway",
+        "odata"
+      ],
+      "url": "https://github.com/ardatan/graphql-mesh",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T12:57:39Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "graphql-orchestrator-java",
+      "owner_id": 113061295,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T12:57:39Z",
+        "source_commit_sha": "7a8db79cd27fa0a29fa58398ef8bc7d675331732",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "chentsulin/awesome-graphql",
+        "source_url": "https://github.com/chentsulin/awesome-graphql"
+      },
+      "repository_id": 376136959,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "federation",
+        "gateway",
+        "graphql",
+        "graphql-gateway",
+        "graphql-java"
+      ],
+      "url": "https://github.com/graph-quilt/graphql-orchestrator-java",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T12:57:39Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "apollo-server-3-mocked-federation",
+      "owner_id": 386277,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T12:57:39Z",
+        "source_commit_sha": "7a8db79cd27fa0a29fa58398ef8bc7d675331732",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "chentsulin/awesome-graphql",
+        "source_url": "https://github.com/chentsulin/awesome-graphql"
+      },
+      "repository_id": 392316190,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "apollo-federation",
+        "apollo-gateway",
+        "apollo-server",
+        "graphql",
+        "managed-federation"
+      ],
+      "url": "https://github.com/setchy/apollo-server-3-mocked-federation",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T12:57:39Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "apollo-server-4-mocked-federation",
+      "owner_id": 386277,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T12:57:39Z",
+        "source_commit_sha": "7a8db79cd27fa0a29fa58398ef8bc7d675331732",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "chentsulin/awesome-graphql",
+        "source_url": "https://github.com/chentsulin/awesome-graphql"
+      },
+      "repository_id": 555903195,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "apollo-federation",
+        "apollo-gateway",
+        "apollo-server",
+        "graphql",
+        "managed-federation"
+      ],
+      "url": "https://github.com/setchy/apollo-server-4-mocked-federation",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T12:57:39Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "graphql-java-kickstart-federation-example",
+      "owner_id": 386277,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T12:57:39Z",
+        "source_commit_sha": "7a8db79cd27fa0a29fa58398ef8bc7d675331732",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "chentsulin/awesome-graphql",
+        "source_url": "https://github.com/chentsulin/awesome-graphql"
+      },
+      "repository_id": 356868729,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "apollo-federation",
+        "apollo-gateway",
+        "graphql",
+        "java",
+        "spring-boot"
+      ],
+      "url": "https://github.com/setchy/graphql-java-kickstart-federation-example",
       "verification_status": "Discovered"
     }
   ]
