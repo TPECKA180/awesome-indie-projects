@@ -2,6 +2,13 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [night-config](https://github.com/TheElectronWill/night-config) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
+- [NightShade](https://github.com/akama/NightShade) — Libraries and Frameworks — A simple capture the flag framework.
+- [nipe](https://github.com/htrgouvea/nipe) — Security and Privacy — An engine to make Tor network your default gateway
+- [nozzlr](https://github.com/intrd/nozzlr) — Libraries and Frameworks — DEPRECATED, Nozzlr is a bruteforce framework, trully modular and script-friendly
+- [nullaway](https://github.com/apache/nullaway) — Mobile Applications — A tool to help eliminate NullPointerExceptions (NPEs) in your Java code with low build-time overhead
+- [nushell](https://github.com/nushell/nushell) — Developer Tools — Public GitHub software project in Developer Tools.
+- [nyagram](https://github.com/Kaleert/nyagram) — Libraries and Frameworks — Modern & Powerful Telegram-bot-api framework/library with custom features!
 - [oauth2](https://github.com/golang/oauth2) — Other Software — Go OAuth2
 - [objection](https://github.com/sensepost/objection) — Mobile Applications — 📱 objection - runtime mobile exploration
 - [oceanic-next-color-scheme](https://github.com/voronianski/oceanic-next-color-scheme) — Other Software — Public GitHub software project in Other Software.
@@ -24,6 +31,7 @@ Generated from `data/catalog/projects.json`.
 - [patator](https://github.com/lanjelot/patator) — Design — Patator is a multi-purpose brute-forcer, with a modular design and a flexible usage.
 - [pcollections](https://github.com/hrldcpr/pcollections) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [peda](https://github.com/longld/peda) — Other Software — PEDA - Python Exploit Development Assistance for GDB
+- [phoenix](https://github.com/apache/phoenix) — Data and Databases — Public GitHub software project in Data and Databases.
 - [php-censor](https://github.com/php-censor/php-censor) — Other Software — Public GitHub software project in Other Software.
 - [picocli](https://github.com/remkop/picocli) — Developer Tools — Picocli is a modern framework for building powerful, user-friendly, GraalVM-enabled command line apps with ease. It supports colors, autocompletion, subcommands, and more. In 1 source file so apps can include as source & avoid adding a depe
 - [picoCTF](https://github.com/CyLabAcademy/picoCTF) — Other Software — The platform used to run picoCTF 2019. (deprecated)
@@ -66,6 +74,7 @@ Generated from `data/catalog/projects.json`.
 - [SecGen](https://github.com/cliffe/SecGen) — Security and Privacy — Create randomly insecure VMs
 - [semantic-search](https://github.com/DavidBelicza/semantic-search) — Data and Databases — 👀 Semantic search over PDF, Markdown, and source code; chunks and indexes files into AI embeddings in a vector database for meaning-based search.
 - [shadow](https://github.com/GradleUp/shadow) — Other Software — Gradle plugin for creating fat/uber JARs, transforming files, relocating packages, and optimizing with R8/ProGuard. The Gradle counterpart to Maven Shade Plugin.
+- [shardingsphere](https://github.com/apache/shardingsphere) — Data and Databases — Public GitHub software project in Data and Databases.
 - [shell-plus-plus](https://github.com/alexst07/shell-plus-plus) — Developer Tools — Public GitHub software project in Developer Tools.
 - [shellbags](https://github.com/williballenthin/shellbags) — Other Software — Cross-platform, open-source shellbag parser
 - [shenv](https://github.com/shenv/shenv) — Developer Tools — Public GitHub software project in Developer Tools.
@@ -93,12 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [tads-boilerplate](https://github.com/thomvaill/tads-boilerplate) — Other Software — Public GitHub software project in Other Software.
 - [taikai](https://github.com/enofex/taikai) — Libraries and Frameworks — Taikai is an extension of the popular ArchUnit library, offering a comprehensive suite of predefined rules and checks tailored for various technologies.🌟 Star if you like it!
 - [TelegramBots](https://github.com/rubenlagus/TelegramBots) — Libraries and Frameworks — Java library to create bots using Telegram Bots API
-- [terminal-AdvancedNewFile](https://github.com/tanrax/terminal-AdvancedNewFile) — Other Software — Public GitHub software project in Other Software.
-- [the\_silver\_searcher](https://github.com/ggreer/the_silver_searcher) — Other Software — Public GitHub software project in Other Software.
-- [thermal](https://github.com/jadmadi/thermal) — Developer Tools — Multi-agent terminal heatmap, token FinOps, workload replay, and verifiable receipts for 15+ agents
-- [timefold-solver](https://github.com/TimefoldAI/timefold-solver) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
-- [toolshref-tools](https://github.com/toolshref-tools/toolshref-tools) — Other Software — Whether you’re debugging, formatting, or converting something, our tools help you get it done quickly and without hassle.
-- [Triton](https://github.com/JonathanSalwan/Triton) — Libraries and Frameworks — Triton is a dynamic binary analysis library. Build your own program analysis tools, automate your reverse engineering, perform software verification or just emulate code.
-- [trpc-agent-go](https://github.com/trpc-group/trpc-agent-go) — Artificial Intelligence — A Go framework for building production agent systems with graph workflows, tools, memory, A2A, AG-UI, MCP, evaluation, and observability.
-- [UglifyJS](https://github.com/mishoo/UglifyJS) — Other Software — JavaScript parser / mangler / compressor / beautifier toolkit
-- [uncompyle](https://github.com/gstarnberger/uncompyle) — Other Software — Python decompiler

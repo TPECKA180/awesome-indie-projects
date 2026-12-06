@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T15:55:12Z",
+  "generated_at": "2026-12-06T16:22:52Z",
   "projects": [
     {
       "repository_id": 976661020,
@@ -19723,6 +19723,288 @@
         "vim"
       ],
       "url": "https://github.com/xero/sourcerer",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T08:17:25Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "wormhole4j",
+      "owner_id": 59043,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.0",
+        "discovered_at": "2026-12-06T08:17:25Z",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_file": "README.md",
+        "source_license": "CC-BY-SA-4.0",
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java"
+      },
+      "repository_id": 990115626,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "open-source"
+      ],
+      "url": "https://github.com/komamitsu/wormhole4j",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T08:17:25Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Data and Databases",
+      "description": "Public GitHub software project in Data and Databases.",
+      "name": "actual-schema-gradle-plugin",
+      "owner_id": 7052081,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.0",
+        "discovered_at": "2026-12-06T08:17:25Z",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_file": "README.md",
+        "source_license": "CC-BY-SA-4.0",
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java"
+      },
+      "repository_id": 1275391149,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "database"
+      ],
+      "url": "https://github.com/YRashid/actual-schema-gradle-plugin",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T08:17:25Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Data and Databases",
+      "description": "Public GitHub software project in Data and Databases.",
+      "name": "calcite",
+      "owner_id": 47359,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.0",
+        "discovered_at": "2026-12-06T08:17:25Z",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_file": "README.md",
+        "source_license": "CC-BY-SA-4.0",
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java"
+      },
+      "repository_id": 21193524,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "database"
+      ],
+      "url": "https://github.com/apache/calcite",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T08:17:25Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Data and Databases",
+      "description": "Public GitHub software project in Data and Databases.",
+      "name": "cassandra",
+      "owner_id": 47359,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.0",
+        "discovered_at": "2026-12-06T08:17:25Z",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_file": "README.md",
+        "source_license": "CC-BY-SA-4.0",
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java"
+      },
+      "repository_id": 206424,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "database"
+      ],
+      "url": "https://github.com/apache/cassandra",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T08:17:25Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Data and Databases",
+      "description": "Public GitHub software project in Data and Databases.",
+      "name": "doris",
+      "owner_id": 47359,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.0",
+        "discovered_at": "2026-12-06T08:17:25Z",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_file": "README.md",
+        "source_license": "CC-BY-SA-4.0",
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java"
+      },
+      "repository_id": 99919302,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "database"
+      ],
+      "url": "https://github.com/apache/doris",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T08:17:25Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Data and Databases",
+      "description": "Public GitHub software project in Data and Databases.",
+      "name": "drill",
+      "owner_id": 47359,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.0",
+        "discovered_at": "2026-12-06T08:17:25Z",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_file": "README.md",
+        "source_license": "CC-BY-SA-4.0",
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java"
+      },
+      "repository_id": 5683653,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "database"
+      ],
+      "url": "https://github.com/apache/drill",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T08:17:25Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Data and Databases",
+      "description": "Public GitHub software project in Data and Databases.",
+      "name": "phoenix",
+      "owner_id": 47359,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.0",
+        "discovered_at": "2026-12-06T08:17:25Z",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_file": "README.md",
+        "source_license": "CC-BY-SA-4.0",
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java"
+      },
+      "repository_id": 20473418,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "database"
+      ],
+      "url": "https://github.com/apache/phoenix",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T08:17:25Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Data and Databases",
+      "description": "Public GitHub software project in Data and Databases.",
+      "name": "shardingsphere",
+      "owner_id": 47359,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.0",
+        "discovered_at": "2026-12-06T08:17:25Z",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_file": "README.md",
+        "source_license": "CC-BY-SA-4.0",
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java"
+      },
+      "repository_id": 49876476,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "database",
+        "privacy",
+        "security"
+      ],
+      "url": "https://github.com/apache/shardingsphere",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T08:17:25Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Data and Databases",
+      "description": "Public GitHub software project in Data and Databases.",
+      "name": "arangodb-java-driver",
+      "owner_id": 5547849,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.0",
+        "discovered_at": "2026-12-06T08:17:25Z",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_file": "README.md",
+        "source_license": "CC-BY-SA-4.0",
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java"
+      },
+      "repository_id": 24499665,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "database"
+      ],
+      "url": "https://github.com/arangodb/arangodb-java-driver",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T08:17:25Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Data and Databases",
+      "description": "Public GitHub software project in Data and Databases.",
+      "name": "arcadedb",
+      "owner_id": 32255470,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.0",
+        "discovered_at": "2026-12-06T08:17:25Z",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_file": "README.md",
+        "source_license": "CC-BY-SA-4.0",
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java"
+      },
+      "repository_id": 396867188,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "database"
+      ],
+      "url": "https://github.com/ArcadeData/arcadedb",
       "verification_status": "Discovered"
     }
   ]

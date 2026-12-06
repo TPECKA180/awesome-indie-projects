@@ -3,6 +3,7 @@
 Generated from `data/catalog/projects.json`.
 
 - [a2a-java](https://github.com/a2aproject/a2a-java) — Artificial Intelligence — Official Java SDK for the Agent2Agent (A2A) Protocol
+- [actual-schema-gradle-plugin](https://github.com/YRashid/actual-schema-gradle-plugin) — Data and Databases — Public GitHub software project in Data and Databases.
 - [AegisFlow](https://github.com/saivedant169/AegisFlow) — Data and Databases — Local-first policy gateway for coding agents. Allow, review, or block MCP, shell, SQL, GitHub, and HTTP actions with scoped credentials and signed evidence.
 - [Aetheris](https://github.com/Colin4k1024/Aetheris) — Productivity — Execution runtime for intelligent agents with event-sourced, recoverable task orchestration.
 - [aflare](https://github.com/alib8b8/aflare) — Artificial Intelligence — Local-first automation Agent & deterministic workflow engine — the secure control layer between AI and your data. Data stays local. Connect your own LLM / files / notes / databases via Connector API. ReAct reasoning · DAG/WAL/Saga/idempoten
@@ -22,6 +23,8 @@ Generated from `data/catalog/projects.json`.
 - [apollo-server-3-mocked-federation](https://github.com/setchy/apollo-server-3-mocked-federation) — Other Software — Public GitHub software project in Other Software.
 - [apollo-server-4-mocked-federation](https://github.com/setchy/apollo-server-4-mocked-federation) — Other Software — Public GitHub software project in Other Software.
 - [ara](https://github.com/xmor/ara) — Artificial Intelligence — ARA — Agent Runtime Architecture: Java 21 framework for building autonomous AI agents and multi-agent systems. LLM integration, tool calling, deterministic I/O contracts, RAG and human-in-the-loop. On Maven Central (io.github.xmor).
+- [arangodb-java-driver](https://github.com/arangodb/arangodb-java-driver) — Data and Databases — Public GitHub software project in Data and Databases.
+- [arcadedb](https://github.com/ArcadeData/arcadedb) — Data and Databases — Public GitHub software project in Data and Databases.
 - [ArchUnit](https://github.com/TNG/ArchUnit) — Libraries and Frameworks — A Java architecture test library, to specify and assert architecture rules in plain Java
 - [arttime](https://github.com/poetaman/arttime) — Developer Tools — Public GitHub software project in Developer Tools.
 - [ast](https://github.com/att/ast) — Developer Tools — Public GitHub software project in Developer Tools.
@@ -60,7 +63,9 @@ Generated from `data/catalog/projects.json`.
 - [byteman](https://github.com/bytemanproject/byteman) — Other Software — Byteman Project main repo
 - [cache2k](https://github.com/cache2k/cache2k) — Mobile Applications — Lightweight, high performance Java caching
 - [caffeine](https://github.com/ben-manes/caffeine) — Libraries and Frameworks — A high performance caching library for Java
+- [calcite](https://github.com/apache/calcite) — Data and Databases — Public GitHub software project in Data and Databases.
 - [casbin](https://github.com/apache/casbin) — Libraries and Frameworks — Apache Casbin: an authorization library that supports access control models like ACL, RBAC, ABAC.
+- [cassandra](https://github.com/apache/cassandra) — Data and Databases — Public GitHub software project in Data and Databases.
 - [centraldogma](https://github.com/line/centraldogma) — Developer Tools — Public GitHub software project in Developer Tools.
 - [checkstyle](https://github.com/checkstyle/checkstyle) — Other Software — Checkstyle is a development tool to help programmers write Java code that adheres to a coding standard. By default it supports the Google Java Style Guide and Sun Code Conventions, but is highly configurable. It can be invoked with an ANT t
 - [choco-solver](https://github.com/chocoteam/choco-solver) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
@@ -97,8 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [cwe\_checker](https://github.com/fkie-cad/cwe_checker) — Security and Privacy — cwe\_checker finds vulnerable patterns in binary executables
 - [cynative](https://github.com/cynative/cynative) — Artificial Intelligence — Open-source AI agent framework for security engineering across AWS, GCP, Azure, Kubernetes, GitHub & GitLab: AI-powered security review, findings triage, detection and response.
 - [dakera-go](https://github.com/Dakera-AI/dakera-go) — Artificial Intelligence — Go SDK for Dakera AI agent memory — self-hosted, 88.2% LoCoMo. Vectors, hybrid search, knowledge graphs, sessions.
-- [ddgr](https://github.com/jarun/ddgr) — Developer Tools — Public GitHub software project in Developer Tools.
-- [delta-coverage-plugin](https://github.com/gw-kit/delta-coverage-plugin) — Developer Tools — Gradle plugin and CLI for computing code coverage of new/modified code based on a diff
-- [demovfuscator](https://github.com/leetonidas/demovfuscator) — Other Software — A work-in-progress deobfuscator for movfuscated binaries
-- [dependency-analysis-gradle-plugin](https://github.com/autonomousapps/dependency-analysis-gradle-plugin) — Mobile Applications — Gradle plugin for JVM projects written in Java, Kotlin, Groovy, or Scala; and Android projects written in Java or Kotlin. Provides advice for managing dependencies and other applied plugins
-- [desk](https://github.com/jamesob/desk) — Developer Tools — Public GitHub software project in Developer Tools.

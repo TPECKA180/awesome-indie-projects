@@ -2,6 +2,15 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [terminal-AdvancedNewFile](https://github.com/tanrax/terminal-AdvancedNewFile) — Other Software — Public GitHub software project in Other Software.
+- [the\_silver\_searcher](https://github.com/ggreer/the_silver_searcher) — Other Software — Public GitHub software project in Other Software.
+- [thermal](https://github.com/jadmadi/thermal) — Developer Tools — Multi-agent terminal heatmap, token FinOps, workload replay, and verifiable receipts for 15+ agents
+- [timefold-solver](https://github.com/TimefoldAI/timefold-solver) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
+- [toolshref-tools](https://github.com/toolshref-tools/toolshref-tools) — Other Software — Whether you’re debugging, formatting, or converting something, our tools help you get it done quickly and without hassle.
+- [Triton](https://github.com/JonathanSalwan/Triton) — Libraries and Frameworks — Triton is a dynamic binary analysis library. Build your own program analysis tools, automate your reverse engineering, perform software verification or just emulate code.
+- [trpc-agent-go](https://github.com/trpc-group/trpc-agent-go) — Artificial Intelligence — A Go framework for building production agent systems with graph workflows, tools, memory, A2A, AG-UI, MCP, evaluation, and observability.
+- [UglifyJS](https://github.com/mishoo/UglifyJS) — Other Software — JavaScript parser / mangler / compressor / beautifier toolkit
+- [uncompyle](https://github.com/gstarnberger/uncompyle) — Other Software — Python decompiler
 - [usbrip](https://github.com/snovvcrash/usbrip) — Security and Privacy — Tracking history of USB events on GNU/Linux
 - [v0lt](https://github.com/P1kachu/v0lt) — Security and Privacy — Security CTF Toolkit (Not maintained anymore)
 - [veewee](https://github.com/jedi4ever/veewee) — Other Software — Public GitHub software project in Other Software.
@@ -15,6 +24,7 @@ Generated from `data/catalog/projects.json`.
 - [wal](https://github.com/dylanaraps/wal) — Other Software — Public GitHub software project in Other Software.
 - [web-researcher-mcp](https://github.com/zoharbabin/web-researcher-mcp) — Artificial Intelligence — Search the web and primary sources, read full pages, and check every citation. MCP server for Claude, Cursor, Codex and more. Runs on your machine.
 - [wiredoctor](https://github.com/ddsha441981/wiredoctor) — Other Software — 🩺 Zero-intrusion runtime diagnostic and architectural analyzer for Spring Boot. Automatically detects cyclic dependencies, proxy overheads, and startup bottlenecks with an interactive physics-based HTML dashboard.
+- [wormhole4j](https://github.com/komamitsu/wormhole4j) — Other Software — Public GitHub software project in Other Software.
 - [xortool](https://github.com/hellman/xortool) — Security and Privacy — A tool to analyze multi-byte xor cipher
 - [yash](https://github.com/magicant/yash) — Developer Tools — Public GitHub software project in Developer Tools.
 - [yersinia](https://github.com/tomac/yersinia) — Libraries and Frameworks — A framework for layer 2 attacks
