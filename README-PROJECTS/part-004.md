@@ -2,6 +2,8 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [jmolecules](https://github.com/xmolecules/jmolecules) — Libraries and Frameworks — Libraries to help developers express architectural abstractions in Java code
+- [joda-beans](https://github.com/JodaOrg/joda-beans) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [john](https://github.com/openwall/john) — Other Software — John the Ripper jumbo - advanced offline password cracker, which supports hundreds of hash and cipher types, and runs on many operating systems, CPUs, GPUs, and even some FPGAs
 - [jqassistant](https://github.com/jQAssistant/jqassistant) — Other Software — Your Software. Your Structures. Your Rules.
 - [jsonschema2pojo](https://github.com/joelittlejohn/jsonschema2pojo) — Data and Databases — Public GitHub software project in Data and Databases.
@@ -32,6 +34,7 @@ Generated from `data/catalog/projects.json`.
 - [lf.sh](https://github.com/suewonjp/lf.sh) — Other Software — Public GitHub software project in Other Software.
 - [libformatstr](https://github.com/hellman/libformatstr) — Other Software — Simplify format string exploitation.
 - [librectf](https://github.com/easyctf/librectf) — Security and Privacy — CTF in a box. Minimal setup required. (not production-ready yet)
+- [light-4j](https://github.com/networknt/light-4j) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [liter-llm](https://github.com/xberg-io/liter-llm) — Artificial Intelligence — One API for every LLM: 170+ providers through one client, with a Rust core and native bindings for every major language.
 - [Living Planet](https://github.com/TPECKA180/living-planet) — Artificial Intelligence — Живая планета — локальная AI-стратегия: государства, экономика, дипломатия и войны через подключение модели в папке models. Сайт с трансляцией : https://living-planet-global-observatory.branchingdragonfly2.chatgpt.site/
 - [LocalAI](https://github.com/mudler/LocalAI) — Artificial Intelligence — LocalAI is the open-source AI engine. Run any model - LLMs, vision, voice, image, video - on any hardware. No GPU required.
@@ -99,6 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [opencrud](https://github.com/opencrud/opencrud) — Data and Databases — Public GitHub software project in Data and Databases.
 - [OpenRefine](https://github.com/OpenRefine/OpenRefine) — Data and Databases — Public GitHub software project in Data and Databases.
 - [opentaint](https://github.com/seqra/opentaint) — Security and Privacy — The open source taint analysis engine. A formal dataflow analysis tool you can customize and self-host, built so AI agents drive your application security analysis without burning tokens on every scan. AI-ready open source alternative to Se
-- [otellix](https://github.com/oluwajubelo1/otellix) — Artificial Intelligence — OpenTelemetry-native LLM cost tracking, per-user budgets and prompt analytics for Go, with a Laravel Go package and Gin, Echo and Fiber middleware.
-- [oto](https://github.com/ebitengine/oto) — Multimedia — ♪ A low-level library to play sound on multiple platforms ♪
-- [owner](https://github.com/matteobaccan/owner) — Other Software — Public GitHub software project in Other Software.

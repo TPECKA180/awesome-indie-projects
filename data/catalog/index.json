@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T17:17:05Z",
-  "count": 528,
+  "generated_at": "2026-12-06T17:19:14Z",
+  "count": 537,
   "shard_size": 500,
   "categories": [
     {
       "category": "Artificial Intelligence",
       "slug": "artificial-intelligence",
-      "count": 54,
+      "count": 55,
       "shards": [
         {
           "path": "data/catalog/shards/artificial-intelligence-0001.json",
-          "count": 54
+          "count": 55
         }
       ]
     },
@@ -63,11 +63,11 @@
     {
       "category": "Developer Tools",
       "slug": "developer-tools",
-      "count": 63,
+      "count": 64,
       "shards": [
         {
           "path": "data/catalog/shards/developer-tools-0001.json",
-          "count": 63
+          "count": 64
         }
       ]
     },
@@ -102,11 +102,11 @@
     {
       "category": "Libraries and Frameworks",
       "slug": "libraries-and-frameworks",
-      "count": 75,
+      "count": 77,
       "shards": [
         {
           "path": "data/catalog/shards/libraries-and-frameworks-0001.json",
-          "count": 75
+          "count": 77
         }
       ]
     },
@@ -152,11 +152,11 @@
     {
       "category": "Other Software",
       "slug": "other-software",
-      "count": 179,
+      "count": 184,
       "shards": [
         {
           "path": "data/catalog/shards/other-software-0001.json",
-          "count": 179
+          "count": 184
         }
       ]
     },

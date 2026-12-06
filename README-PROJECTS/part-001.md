@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [1backend](https://github.com/1backend/1backend) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
 - [30DaysofSwift](https://github.com/allenwong/30DaysofSwift) — Other Software — Public GitHub software project in Other Software.
 - [a2a-java](https://github.com/a2aproject/a2a-java) — Artificial Intelligence — Official Java SDK for the Agent2Agent (A2A) Protocol
 - [about-swift](https://github.com/NicolaLancellotti/about-swift) — Other Software — Public GitHub software project in Other Software.
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [cod](https://github.com/dim-an/cod) — Developer Tools — Public GitHub software project in Developer Tools.
 - [codex-sdk-go](https://github.com/pmenglund/codex-sdk-go) — Libraries and Frameworks — Go SDK for Codex app-server: spawn codex app-server, run threads/turns with streaming, approvals, structured output, and typed JSON-RPC access.
 - [colors](https://github.com/IBM-Design/colors) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
-- [commix](https://github.com/commixproject/commix) — Operating Systems — Automated Αll-in-One OS command injection exploitation tool.

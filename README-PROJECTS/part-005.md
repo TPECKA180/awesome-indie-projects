@@ -2,6 +2,11 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [openwhisk](https://github.com/apache/openwhisk) — Other Software — Public GitHub software project in Other Software.
+- [otellix](https://github.com/oluwajubelo1/otellix) — Artificial Intelligence — OpenTelemetry-native LLM cost tracking, per-user budgets and prompt analytics for Go, with a Laravel Go package and Gin, Echo and Fiber middleware.
+- [oto](https://github.com/ebitengine/oto) — Multimedia — ♪ A low-level library to play sound on multiple platforms ♪
+- [otp](https://github.com/erlang/otp) — Other Software — Public GitHub software project in Other Software.
+- [owner](https://github.com/matteobaccan/owner) — Other Software — Public GitHub software project in Other Software.
 - [padding-oracle-attacker](https://github.com/KishanBagaria/padding-oracle-attacker) — Security and Privacy — 🔓 CLI tool and library to execute padding oracle attacks easily, with support for concurrent network requests and an elegant UI.
 - [PAF](https://github.com/ClusterLabs/PAF) — Data and Databases — Public GitHub software project in Data and Databases.
 - [palantir-java-format](https://github.com/palantir/palantir-java-format) — Other Software — A modern, lambda-friendly, 120 character Java formatter.
@@ -9,6 +14,7 @@ Generated from `data/catalog/projects.json`.
 - [patator](https://github.com/lanjelot/patator) — Design — Patator is a multi-purpose brute-forcer, with a modular design and a flexible usage.
 - [patroni](https://github.com/patroni/patroni) — Other Software — Public GitHub software project in Other Software.
 - [pcollections](https://github.com/hrldcpr/pcollections) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
+- [pear](https://github.com/holepunchto/pear) — Developer Tools — Public GitHub software project in Developer Tools.
 - [peda](https://github.com/longld/peda) — Other Software — PEDA - Python Exploit Development Assistance for GDB
 - [pglookout](https://github.com/Aiven-Open/pglookout) — Other Software — Public GitHub software project in Other Software.
 - [phoenix](https://github.com/apache/phoenix) — Data and Databases — Public GitHub software project in Data and Databases.
@@ -50,6 +56,7 @@ Generated from `data/catalog/projects.json`.
 - [RsaCtfTool](https://github.com/RsaCtfTool/RsaCtfTool) — Security and Privacy — RSA attack tool (mainly for ctf) - retrieve private key from weak public key and/or uncipher data
 - [rsatool](https://github.com/ius/rsatool) — Other Software — rsatool can be used to calculate RSA and RSA-CRT parameters
 - [run-book-template](https://github.com/SkeltonThatcher/run-book-template) — Other Software — Public GitHub software project in Other Software.
+- [scalecube-services](https://github.com/scalecube/scalecube-services) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [scorebot](https://github.com/legitbs/scorebot) — Other Software — Public GitHub software project in Other Software.
 - [scriptella-etl](https://github.com/scriptella/scriptella-etl) — Data and Databases — Public GitHub software project in Data and Databases.
 - [sealed-env](https://github.com/davidalmeidac/sealed-env) — Security and Privacy — Public GitHub software project in Security and Privacy.
@@ -71,6 +78,7 @@ Generated from `data/catalog/projects.json`.
 - [snip](https://github.com/edouard-claude/snip) — Developer Tools — CLI proxy that reduces LLM token usage by 60-90%. Declarative YAML filters for Claude Code, Cursor, Copilot, Gemini. rtk alternative in Go.
 - [sonar-java](https://github.com/SonarSource/sonar-java) — Security and Privacy — :coffee: SonarSource Static Analyzer for Java Code Quality and Security
 - [sourcerer](https://github.com/xero/sourcerer) — Developer Tools — Public GitHub software project in Developer Tools.
+- [spin](https://github.com/spinframework/spin) — Other Software — Public GitHub software project in Other Software.
 - [spock](https://github.com/pgEdge/spock) — Other Software — Public GitHub software project in Other Software.
 - [spoon](https://github.com/INRIA/spoon) — Libraries and Frameworks — Spoon is a metaprogramming library to analyze and transform Java source code. :spoon: is made with :heart:, :beers: and :sparkles:. It parses source files to build a well-designed AST with powerful analysis and transformation API.
 - [spotbugs](https://github.com/spotbugs/spotbugs) — Other Software — SpotBugs is FindBugs' successor. A tool for static analysis to look for bugs in Java code.
@@ -94,11 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [TelegramBots](https://github.com/rubenlagus/TelegramBots) — Libraries and Frameworks — Java library to create bots using Telegram Bots API
 - [Tensorflow-101](https://github.com/sjchoi86/Tensorflow-101) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
 - [TensorFlow-Examples](https://github.com/aymericdamien/TensorFlow-Examples) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
-- [tensorflow-on-raspberry-pi](https://github.com/samjabrahams/tensorflow-on-raspberry-pi) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
-- [TensorFlow-Tutorials](https://github.com/nlintz/TensorFlow-Tutorials) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
-- [TensorFlow-Tutorials](https://github.com/Hvass-Labs/TensorFlow-Tutorials) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
-- [TensorFlow\_Exercises](https://github.com/terryum/TensorFlow_Exercises) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
-- [tensorflow\_tutorials](https://github.com/pkmital/tensorflow_tutorials) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
-- [terminal-AdvancedNewFile](https://github.com/tanrax/terminal-AdvancedNewFile) — Other Software — Public GitHub software project in Other Software.
-- [the\_silver\_searcher](https://github.com/ggreer/the_silver_searcher) — Other Software — Public GitHub software project in Other Software.
-- [thermal](https://github.com/jadmadi/thermal) — Developer Tools — Multi-agent terminal heatmap, token FinOps, workload replay, and verifiable receipts for 15+ agents

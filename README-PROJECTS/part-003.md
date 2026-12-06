@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [go-iam](https://github.com/melvinodsa/go-iam) — Other Software — iam platform written in golang
 - [go-jose](https://github.com/go-jose/go-jose) — Other Software — An implementation of JOSE standards (JWE, JWS, JWT) in Go
 - [go-jwt](https://github.com/pardnchiu/go-jwt) — Libraries and Frameworks — (module) A Go JWT authentication library with refresh token rotation, Redis-backed revocation, and Gin middleware
 - [go-jwt](https://github.com/deatil/go-jwt) — Web Applications — A JWT (JSON Web Token) library for Go.
@@ -61,6 +62,7 @@ Generated from `data/catalog/projects.json`.
 - [hss](https://github.com/six-ddc/hss) — Other Software — Public GitHub software project in Other Software.
 - [hstr](https://github.com/dvorka/hstr) — Developer Tools — Public GitHub software project in Developer Tools.
 - [hyper-fetch](https://github.com/BetterTyped/hyper-fetch) — Data and Databases — Public GitHub software project in Data and Databases.
+- [ice](https://github.com/zeroc-ice/ice) — Other Software — Public GitHub software project in Other Software.
 - [id3v2](https://github.com/n10v/id3v2) — Multimedia — 🎵 ID3 decoding and encoding library for Go
 - [ImageJ](https://github.com/imagej/ImageJ) — Science — Public GitHub software project in Science.
 - [immutables](https://github.com/immutables/immutables) — Other Software — Public GitHub software project in Other Software.
@@ -100,5 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [jib](https://github.com/GoogleContainerTools/jib) — Other Software — 🏗 Build container images for your Java applications.
 - [jkube](https://github.com/eclipse-jkube/jkube) — Other Software — Build and Deploy java applications on Kubernetes
 - [jline3](https://github.com/jline/jline3) — Developer Tools — JLine is a Java library for handling console input.
-- [jmolecules](https://github.com/xmolecules/jmolecules) — Libraries and Frameworks — Libraries to help developers express architectural abstractions in Java code
-- [joda-beans](https://github.com/JodaOrg/joda-beans) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.

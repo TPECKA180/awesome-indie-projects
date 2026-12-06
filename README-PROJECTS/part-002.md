@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [commix](https://github.com/commixproject/commix) — Operating Systems — Automated Αll-in-One OS command injection exploitation tool.
 - [Conferences.digital](https://github.com/zagahr/Conferences.digital) — Desktop Applications — Public GitHub software project in Desktop Applications.
 - [config](https://github.com/lightbend/config) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [Configurate](https://github.com/SpongePowered/Configurate) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [go-flac](https://github.com/tphakala/go-flac) — Multimedia — Native, pure-Go SIMD-accelerated FLAC encoder and decoder
 - [go-githubauth](https://github.com/jferrl/go-githubauth) — Other Software — GitHub App authentication for Go: installation tokens, JWTs and PATs as oauth2.TokenSource, plus webhook signature verification and KMS/HSM signing
 - [go-guardian](https://github.com/shaj13/go-guardian) — Libraries and Frameworks — Go-Guardian is a golang library that provides a simple, clean, and idiomatic way to create powerful modern API and web authentication.
-- [go-iam](https://github.com/melvinodsa/go-iam) — Other Software — iam platform written in golang

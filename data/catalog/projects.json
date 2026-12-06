@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T17:17:05Z",
+  "generated_at": "2026-12-06T17:19:14Z",
   "projects": [
     {
       "repository_id": 976661020,
@@ -22981,6 +22981,281 @@
         "macos"
       ],
       "url": "https://github.com/zagahr/Conferences.digital",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T17:18:47Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Artificial Intelligence",
+      "description": "Public GitHub software project in Artificial Intelligence.",
+      "name": "1backend",
+      "owner_id": 33258764,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T17:18:47Z",
+        "source_commit_sha": "417c83dc4de7c8e0f2c147b36f12c5e6fbb549b8",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "mfornos/awesome-microservices",
+        "source_url": "https://github.com/mfornos/awesome-microservices"
+      },
+      "repository_id": 110535597,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "ai",
+        "ai-platform",
+        "backend-framework",
+        "microservices",
+        "microservices-platform"
+      ],
+      "url": "https://github.com/1backend/1backend",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T17:18:47Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "openwhisk",
+      "owner_id": 47359,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T17:18:47Z",
+        "source_commit_sha": "417c83dc4de7c8e0f2c147b36f12c5e6fbb549b8",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "mfornos/awesome-microservices",
+        "source_url": "https://github.com/mfornos/awesome-microservices"
+      },
+      "repository_id": 52039373,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "apache",
+        "cloud",
+        "docker",
+        "faas",
+        "functions"
+      ],
+      "url": "https://github.com/apache/openwhisk",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T17:18:47Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "triton",
+      "owner_id": 100366084,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T17:18:47Z",
+        "source_commit_sha": "417c83dc4de7c8e0f2c147b36f12c5e6fbb549b8",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "mfornos/awesome-microservices",
+        "source_url": "https://github.com/mfornos/awesome-microservices"
+      },
+      "repository_id": 23603175,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "cloud",
+        "virtualization"
+      ],
+      "url": "https://github.com/TritonDataCenter/triton",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T17:18:47Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "otp",
+      "owner_id": 153393,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T17:18:47Z",
+        "source_commit_sha": "417c83dc4de7c8e0f2c147b36f12c5e6fbb549b8",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "mfornos/awesome-microservices",
+        "source_url": "https://github.com/mfornos/awesome-microservices"
+      },
+      "repository_id": 374927,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "open-source"
+      ],
+      "url": "https://github.com/erlang/otp",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T17:18:47Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "ice",
+      "owner_id": 10439369,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T17:18:47Z",
+        "source_commit_sha": "417c83dc4de7c8e0f2c147b36f12c5e6fbb549b8",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "mfornos/awesome-microservices",
+        "source_url": "https://github.com/mfornos/awesome-microservices"
+      },
+      "repository_id": 31625029,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "hacktoberfest",
+        "ice",
+        "rpc",
+        "rpc-framework",
+        "zeroc"
+      ],
+      "url": "https://github.com/zeroc-ice/ice",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T17:18:47Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Libraries and Frameworks",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "name": "light-4j",
+      "owner_id": 8740739,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T17:18:47Z",
+        "source_commit_sha": "417c83dc4de7c8e0f2c147b36f12c5e6fbb549b8",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "mfornos/awesome-microservices",
+        "source_url": "https://github.com/mfornos/awesome-microservices"
+      },
+      "repository_id": 67836637,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "cloud",
+        "cloud-native",
+        "consul",
+        "docker",
+        "fast"
+      ],
+      "url": "https://github.com/networknt/light-4j",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T17:18:47Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Developer Tools",
+      "description": "Public GitHub software project in Developer Tools.",
+      "name": "pear",
+      "owner_id": 81375561,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T17:18:47Z",
+        "source_commit_sha": "417c83dc4de7c8e0f2c147b36f12c5e6fbb549b8",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "mfornos/awesome-microservices",
+        "source_url": "https://github.com/mfornos/awesome-microservices"
+      },
+      "repository_id": 752176193,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "developer-tools"
+      ],
+      "url": "https://github.com/holepunchto/pear",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T17:18:47Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "spin",
+      "owner_id": 195972566,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T17:18:47Z",
+        "source_commit_sha": "417c83dc4de7c8e0f2c147b36f12c5e6fbb549b8",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "mfornos/awesome-microservices",
+        "source_url": "https://github.com/mfornos/awesome-microservices"
+      },
+      "repository_id": 423679664,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "serverless",
+        "spin",
+        "webassembly"
+      ],
+      "url": "https://github.com/spinframework/spin",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T17:18:47Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Libraries and Frameworks",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "name": "scalecube-services",
+      "owner_id": 12896170,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T17:18:47Z",
+        "source_commit_sha": "417c83dc4de7c8e0f2c147b36f12c5e6fbb549b8",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "mfornos/awesome-microservices",
+        "source_url": "https://github.com/mfornos/awesome-microservices"
+      },
+      "repository_id": 40714460,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "actor-model",
+        "aeron",
+        "api-gateway",
+        "backpressure",
+        "cluster"
+      ],
+      "url": "https://github.com/scalecube/scalecube-services",
       "verification_status": "Discovered"
     }
   ]

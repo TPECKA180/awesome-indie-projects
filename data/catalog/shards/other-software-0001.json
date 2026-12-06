@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T17:17:05Z",
+  "generated_at": "2026-12-06T17:19:14Z",
   "category": "Other Software",
   "offset": 0,
-  "count": 179,
+  "count": 184,
   "projects": [
     {
       "repository_id": 51648174,
@@ -3531,6 +3531,55 @@
       }
     },
     {
+      "repository_id": 31625029,
+      "name": "ice",
+      "url": "https://github.com/zeroc-ice/ice",
+      "description": "Public GitHub software project in Other Software.",
+      "github_description": "",
+      "category": "Other Software",
+      "topics": [
+        "hacktoberfest",
+        "ice",
+        "rpc",
+        "rpc-framework",
+        "zeroc"
+      ],
+      "github_topics": [
+        "hacktoberfest",
+        "ice",
+        "rpc",
+        "rpc-framework",
+        "zeroc"
+      ],
+      "aip_tags": [
+        "hacktoberfest",
+        "ice",
+        "rpc",
+        "rpc-framework",
+        "zeroc"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T17:18:47Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T17:18:47Z",
+        "source_commit_sha": "417c83dc4de7c8e0f2c147b36f12c5e6fbb549b8",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "mfornos/awesome-microservices",
+        "source_url": "https://github.com/mfornos/awesome-microservices"
+      }
+    },
+    {
       "repository_id": 11233996,
       "name": "immutables",
       "url": "https://github.com/immutables/immutables",
@@ -5865,6 +5914,92 @@
       }
     },
     {
+      "repository_id": 52039373,
+      "name": "openwhisk",
+      "url": "https://github.com/apache/openwhisk",
+      "description": "Public GitHub software project in Other Software.",
+      "github_description": "",
+      "category": "Other Software",
+      "topics": [
+        "apache",
+        "cloud",
+        "docker",
+        "faas",
+        "functions"
+      ],
+      "github_topics": [
+        "apache",
+        "cloud",
+        "docker",
+        "faas",
+        "functions"
+      ],
+      "aip_tags": [
+        "apache",
+        "cloud",
+        "docker",
+        "faas",
+        "functions"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T17:18:47Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T17:18:47Z",
+        "source_commit_sha": "417c83dc4de7c8e0f2c147b36f12c5e6fbb549b8",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "mfornos/awesome-microservices",
+        "source_url": "https://github.com/mfornos/awesome-microservices"
+      }
+    },
+    {
+      "repository_id": 374927,
+      "name": "otp",
+      "url": "https://github.com/erlang/otp",
+      "description": "Public GitHub software project in Other Software.",
+      "github_description": "",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "github_topics": [
+        "open-source"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T17:18:47Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T17:18:47Z",
+        "source_commit_sha": "417c83dc4de7c8e0f2c147b36f12c5e6fbb549b8",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "mfornos/awesome-microservices",
+        "source_url": "https://github.com/mfornos/awesome-microservices"
+      }
+    },
+    {
       "repository_id": 7292204,
       "name": "owner",
       "url": "https://github.com/matteobaccan/owner",
@@ -7129,6 +7264,49 @@
       }
     },
     {
+      "repository_id": 423679664,
+      "name": "spin",
+      "url": "https://github.com/spinframework/spin",
+      "description": "Public GitHub software project in Other Software.",
+      "github_description": "",
+      "category": "Other Software",
+      "topics": [
+        "serverless",
+        "spin",
+        "webassembly"
+      ],
+      "github_topics": [
+        "serverless",
+        "spin",
+        "webassembly"
+      ],
+      "aip_tags": [
+        "serverless",
+        "spin",
+        "webassembly"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T17:18:47Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T17:18:47Z",
+        "source_commit_sha": "417c83dc4de7c8e0f2c147b36f12c5e6fbb549b8",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "mfornos/awesome-microservices",
+        "source_url": "https://github.com/mfornos/awesome-microservices"
+      }
+    },
+    {
       "repository_id": 583373845,
       "name": "spock",
       "url": "https://github.com/pgEdge/spock",
@@ -7574,6 +7752,46 @@
         "source_license": "CC-BY-SA-4.0",
         "discovered_at": "2026-12-05T15:28:48Z",
         "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 23603175,
+      "name": "triton",
+      "url": "https://github.com/TritonDataCenter/triton",
+      "description": "Public GitHub software project in Other Software.",
+      "github_description": "",
+      "category": "Other Software",
+      "topics": [
+        "cloud",
+        "virtualization"
+      ],
+      "github_topics": [
+        "cloud",
+        "virtualization"
+      ],
+      "aip_tags": [
+        "cloud",
+        "virtualization"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T17:18:47Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T17:18:47Z",
+        "source_commit_sha": "417c83dc4de7c8e0f2c147b36f12c5e6fbb549b8",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "mfornos/awesome-microservices",
+        "source_url": "https://github.com/mfornos/awesome-microservices"
       }
     },
     {
