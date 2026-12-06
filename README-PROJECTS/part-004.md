@@ -2,20 +2,27 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [jbot](https://github.com/rampatra/jbot) — Other Software — Make Slack and Facebook Bots in Java.
 - [jcommander](https://github.com/cbeust/jcommander) — Libraries and Frameworks — Command line parsing framework for Java
 - [JDA](https://github.com/discord-jda/JDA) — Libraries and Frameworks — Java wrapper for the popular chat & VOIP service: Discord https://discord.com
+- [jdbi](https://github.com/jdbi/jdbi) — Data and Databases — Public GitHub software project in Data and Databases.
+- [jedis](https://github.com/redis/jedis) — Other Software — Public GitHub software project in Other Software.
 - [jeff](https://github.com/abraithwaite/jeff) — Web Applications — 🍍Jeff provides the simplest way to manage web sessions in Go.
 - [jellybeans.vim](https://github.com/nanotech/jellybeans.vim) — Other Software — Public GitHub software project in Other Software.
 - [jetcache](https://github.com/alibaba/jetcache) — Libraries and Frameworks — JetCache is a Java cache framework.
+- [jetcd](https://github.com/etcd-io/jetcd) — Other Software — Public GitHub software project in Other Software.
 - [jflex](https://github.com/jflex-de/jflex) — Other Software — Public GitHub software project in Other Software.
 - [JHarmonizer](https://github.com/lemon-ant/JHarmonizer) — Developer Tools — Make Java source layout deterministic: reorder class members safely, keep accessors together, format java-source, and enforce style in CI.
 - [jib](https://github.com/GoogleContainerTools/jib) — Other Software — 🏗 Build container images for your Java applications.
+- [Jinq](https://github.com/my2iu/Jinq) — Other Software — Public GitHub software project in Other Software.
 - [jkube](https://github.com/eclipse-jkube/jkube) — Other Software — Build and Deploy java applications on Kubernetes
 - [jline3](https://github.com/jline/jline3) — Developer Tools — JLine is a Java library for handling console input.
 - [jmolecules](https://github.com/xmolecules/jmolecules) — Libraries and Frameworks — Libraries to help developers express architectural abstractions in Java code
 - [joda-beans](https://github.com/JodaOrg/joda-beans) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [john](https://github.com/openwall/john) — Other Software — John the Ripper jumbo - advanced offline password cracker, which supports hundreds of hash and cipher types, and runs on many operating systems, CPUs, GPUs, and even some FPGAs
+- [jOOQ](https://github.com/jOOQ/jOOQ) — Data and Databases — Public GitHub software project in Data and Databases.
 - [jqassistant](https://github.com/jQAssistant/jqassistant) — Other Software — Your Software. Your Structures. Your Rules.
+- [jquick-sql](https://github.com/paohaijiao/jquick-sql) — Data and Databases — Public GitHub software project in Data and Databases.
 - [jsonschema2pojo](https://github.com/joelittlejohn/jsonschema2pojo) — Data and Databases — Public GitHub software project in Data and Databases.
 - [jspecify](https://github.com/jspecify/jspecify) — Mobile Applications — An artifact of fully-specified annotations to power static-analysis checks, beginning with nullness analysis.
 - [jspecify-packageinfo-generator](https://github.com/bcaillard/jspecify-packageinfo-generator) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
@@ -41,11 +48,13 @@ Generated from `data/catalog/projects.json`.
 - [lanterna](https://github.com/mabe02/lanterna) — Libraries and Frameworks — Java library for creating text-based GUIs
 - [lazy.nvim](https://github.com/folke/lazy.nvim) — Developer Tools — Public GitHub software project in Developer Tools.
 - [lazykali](https://github.com/jlevitsk/lazykali) — Other Software — A refresh of LazyKali which simplifies install of tools and configuration. Original author appears missing.
+- [lettuce](https://github.com/redis/lettuce) — Other Software — Public GitHub software project in Other Software.
 - [lf](https://github.com/gokcehan/lf) — Other Software — Public GitHub software project in Other Software.
 - [lf.sh](https://github.com/suewonjp/lf.sh) — Other Software — Public GitHub software project in Other Software.
 - [libformatstr](https://github.com/hellman/libformatstr) — Other Software — Simplify format string exploitation.
 - [librectf](https://github.com/easyctf/librectf) — Security and Privacy — CTF in a box. Minimal setup required. (not production-ready yet)
 - [light-4j](https://github.com/networknt/light-4j) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
+- [liquibase](https://github.com/liquibase/liquibase) — Data and Databases — Public GitHub software project in Data and Databases.
 - [liter-llm](https://github.com/xberg-io/liter-llm) — Artificial Intelligence — One API for every LLM: 170+ providers through one client, with a Rust core and native bindings for every major language.
 - [Living Planet](https://github.com/TPECKA180/living-planet) — Artificial Intelligence — Живая планета — локальная AI-стратегия: государства, экономика, дипломатия и войны через подключение модели в папке models. Сайт с трансляцией : https://living-planet-global-observatory.branchingdragonfly2.chatgpt.site/
 - [LocalAI](https://github.com/mudler/LocalAI) — Artificial Intelligence — LocalAI is the open-source AI engine. Run any model - LLMs, vision, voice, image, video - on any hardware. No GPU required.
@@ -60,6 +69,7 @@ Generated from `data/catalog/projects.json`.
 - [mackup](https://github.com/lra/mackup) — Other Software — Public GitHub software project in Other Software.
 - [Maker](https://github.com/cojen/Maker) — Other Software — Cojen/Maker is a lightweight, full-featured, low-level dynamic Java class generator designed for ease of use.
 - [malgo](https://github.com/gen2brain/malgo) — Multimedia — Mini audio library
+- [mapdb](https://github.com/jankotek/mapdb) — Data and Databases — Public GitHub software project in Data and Databases.
 - [mapstruct](https://github.com/mapstruct/mapstruct) — Other Software — An annotation processor for generating type-safe bean mappers
 - [marker](https://github.com/pindexis/marker) — Other Software — Public GitHub software project in Other Software.
 - [masscan](https://github.com/robertdavidgraham/masscan) — Other Software — TCP port scanner, spews SYN packets asynchronously, scanning entire Internet in under 5 minutes.
@@ -92,13 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [new-moon](https://github.com/taniarascia/new-moon) — Web Applications — Public GitHub software project in Web Applications.
 - [ngs](https://github.com/ngs-lang/ngs) — Developer Tools — Public GitHub software project in Developer Tools.
 - [night-config](https://github.com/TheElectronWill/night-config) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
-- [NightShade](https://github.com/akama/NightShade) — Libraries and Frameworks — A simple capture the flag framework.
-- [nipe](https://github.com/htrgouvea/nipe) — Security and Privacy — An engine to make Tor network your default gateway
-- [nnn](https://github.com/jarun/nnn) — Developer Tools — Public GitHub software project in Developer Tools.
-- [nozzlr](https://github.com/intrd/nozzlr) — Libraries and Frameworks — DEPRECATED, Nozzlr is a bruteforce framework, trully modular and script-friendly
-- [nullaway](https://github.com/apache/nullaway) — Mobile Applications — A tool to help eliminate NullPointerExceptions (NPEs) in your Java code with low build-time overhead
-- [nushell](https://github.com/nushell/nushell) — Developer Tools — Public GitHub software project in Developer Tools.
-- [nvim-plug](https://github.com/wsdjeg/nvim-plug) — Developer Tools — Public GitHub software project in Developer Tools.
-- [nyagram](https://github.com/Kaleert/nyagram) — Libraries and Frameworks — Modern & Powerful Telegram-bot-api framework/library with custom features!
-- [oauth2](https://github.com/golang/oauth2) — Other Software — Go OAuth2
-- [objection](https://github.com/sensepost/objection) — Mobile Applications — 📱 objection - runtime mobile exploration
