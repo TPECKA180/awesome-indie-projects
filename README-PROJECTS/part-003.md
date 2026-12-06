@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [gestalt](https://github.com/gestalt-config/gestalt) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [giibiiadvance](https://github.com/AntonioND/giibiiadvance) — Other Software — Public GitHub software project in Other Software.
 - [git-commit-id-maven-plugin](https://github.com/git-commit-id/git-commit-id-maven-plugin) — Developer Tools — Maven plugin which includes build-time git repository information into an POJO / \*.properties). Make your apps tell you which version exactly they were built from! Priceless in large distributed deployments... :-)
 - [github-vscode-theme](https://github.com/primer/github-vscode-theme) — Developer Tools — Public GitHub software project in Developer Tools.
@@ -41,10 +42,13 @@ Generated from `data/catalog/projects.json`.
 - [gracker](https://github.com/Samuirai/gracker) — Other Software — WebEngineering Project
 - [gradle](https://github.com/gradle/gradle) — Other Software — Adaptable, fast automation for all
 - [graffle](https://github.com/graffle-js/graffle) — Other Software — Public GitHub software project in Other Software.
+- [graphql-api-koa](https://github.com/jaydenseric/graphql-api-koa) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [graphql-apis](https://github.com/APIs-guru/graphql-apis) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
+- [graphql-hooks](https://github.com/nearform/graphql-hooks) — Other Software — Public GitHub software project in Other Software.
 - [graphql-java-kickstart-federation-example](https://github.com/setchy/graphql-java-kickstart-federation-example) — Other Software — Public GitHub software project in Other Software.
 - [graphql-jit](https://github.com/zalando-incubator/graphql-jit) — Other Software — Public GitHub software project in Other Software.
 - [graphql-js](https://github.com/graphql/graphql-js) — Other Software — Public GitHub software project in Other Software.
+- [graphql-koa-scripts](https://github.com/ryanhs/graphql-koa-scripts) — Other Software — Public GitHub software project in Other Software.
 - [graphql-mesh](https://github.com/ardatan/graphql-mesh) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [graphql-orchestrator-java](https://github.com/graph-quilt/graphql-orchestrator-java) — Other Software — Public GitHub software project in Other Software.
 - [graphql-over-http](https://github.com/graphql/graphql-over-http) — Other Software — Public GitHub software project in Other Software.
@@ -56,6 +60,8 @@ Generated from `data/catalog/projects.json`.
 - [h2database](https://github.com/h2database/h2database) — Data and Databases — Public GitHub software project in Data and Databases.
 - [haaukins](https://github.com/aau-network-security/haaukins) — Games — A Highly Accessible and Automated Virtualization Platform for Security Education
 - [hack-the-arch](https://github.com/mcpa-stlouis/hack-the-arch) — Other Software — Welcome to HackTheArch! A free open source scoring server for cyber Capture the Flag competitions!
+- [hapi-graphql](https://github.com/SimonDegraeve/hapi-graphql) — Other Software — Public GitHub software project in Other Software.
+- [hapi-plugin-graphiql](https://github.com/rse/hapi-plugin-graphiql) — Other Software — Public GitHub software project in Other Software.
 - [has](https://github.com/kdabir/has) — Developer Tools — Public GitHub software project in Developer Tools.
 - [hash-smith](https://github.com/bluuewhale/hash-smith) — Other Software — Public GitHub software project in Other Software.
 - [hash\_extender](https://github.com/iagox86/hash_extender) — Other Software — Public GitHub software project in Other Software.
@@ -96,9 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [java-genai](https://github.com/googleapis/java-genai) — Artificial Intelligence — Google Gen AI Java SDK provides an interface for developers to integrate Google's generative models into their Java applications.
 - [java-operator-sdk](https://github.com/operator-framework/java-operator-sdk) — Libraries and Frameworks — Java SDK for building Kubernetes Operators
 - [java-sdk](https://github.com/modelcontextprotocol/java-sdk) — Libraries and Frameworks — The official Java SDK for Model Context Protocol servers and clients. Maintained in collaboration with Spring AI
-- [javacc](https://github.com/javacc/javacc) — Other Software — Public GitHub software project in Other Software.
-- [javacv](https://github.com/bytedeco/javacv) — Other Software — Public GitHub software project in Other Software.
-- [Javadoc-publisher.yml](https://github.com/MathieuSoysal/Javadoc-publisher.yml) — Other Software — Generate Javadoc from your maven/gradle project and deploy it with GitHub Page.
-- [javageci](https://github.com/verhas/javageci) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
-- [javassist](https://github.com/jboss-javassist/javassist) — Other Software — Java bytecode engineering toolkit
-- [jbock](https://github.com/jbock-java/jbock) — Other Software — Reflectionless command line parser

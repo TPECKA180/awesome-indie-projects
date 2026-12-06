@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T17:59:12Z",
+  "generated_at": "2026-12-06T18:05:08Z",
   "category": "Libraries and Frameworks",
   "offset": 0,
-  "count": 79,
+  "count": 80,
   "projects": [
     {
       "repository_id": 1180653673,
@@ -1668,6 +1668,55 @@
         "source_license": "MIT",
         "discovered_at": "2026-12-05T15:42:49Z",
         "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 133024258,
+      "name": "graphql-api-koa",
+      "url": "https://github.com/jaydenseric/graphql-api-koa",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "github_description": "",
+      "category": "Libraries and Frameworks",
+      "topics": [
+        "api",
+        "graphql",
+        "koa",
+        "maintained",
+        "node"
+      ],
+      "github_topics": [
+        "api",
+        "graphql",
+        "koa",
+        "maintained",
+        "node"
+      ],
+      "aip_tags": [
+        "api",
+        "graphql",
+        "koa",
+        "maintained",
+        "node"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T18:04:51Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:04:51Z",
+        "source_commit_sha": "7a8db79cd27fa0a29fa58398ef8bc7d675331732",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "chentsulin/awesome-graphql",
+        "source_url": "https://github.com/chentsulin/awesome-graphql"
       }
     },
     {

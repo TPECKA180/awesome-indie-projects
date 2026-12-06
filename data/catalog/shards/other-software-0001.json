@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T17:59:12Z",
+  "generated_at": "2026-12-06T18:05:08Z",
   "category": "Other Software",
   "offset": 0,
-  "count": 200,
+  "count": 209,
   "projects": [
     {
       "repository_id": 51648174,
@@ -354,6 +354,55 @@
       "provenance": {
         "classification_version": "1.1.7",
         "discovered_at": "2026-12-06T17:01:48Z",
+        "source_commit_sha": "7a8db79cd27fa0a29fa58398ef8bc7d675331732",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "chentsulin/awesome-graphql",
+        "source_url": "https://github.com/chentsulin/awesome-graphql"
+      }
+    },
+    {
+      "repository_id": 56760633,
+      "name": "apollo-server",
+      "url": "https://github.com/apollographql/apollo-server",
+      "description": "Public GitHub software project in Other Software.",
+      "github_description": "",
+      "category": "Other Software",
+      "topics": [
+        "apollographql",
+        "express",
+        "express-graphql",
+        "graphql",
+        "graphql-schema"
+      ],
+      "github_topics": [
+        "apollographql",
+        "express",
+        "express-graphql",
+        "graphql",
+        "graphql-schema"
+      ],
+      "aip_tags": [
+        "apollographql",
+        "express",
+        "express-graphql",
+        "graphql",
+        "graphql-schema"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T18:04:51Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:04:51Z",
         "source_commit_sha": "7a8db79cd27fa0a29fa58398ef8bc7d675331732",
         "source_file": "README.md",
         "source_license": "CC0-1.0",
@@ -3178,6 +3227,55 @@
       }
     },
     {
+      "repository_id": 169704799,
+      "name": "graphql-hooks",
+      "url": "https://github.com/nearform/graphql-hooks",
+      "description": "Public GitHub software project in Other Software.",
+      "github_description": "",
+      "category": "Other Software",
+      "topics": [
+        "graphql",
+        "graphql-client",
+        "hacktoberfest",
+        "hooks",
+        "react"
+      ],
+      "github_topics": [
+        "graphql",
+        "graphql-client",
+        "hacktoberfest",
+        "hooks",
+        "react"
+      ],
+      "aip_tags": [
+        "graphql",
+        "graphql-client",
+        "hacktoberfest",
+        "hooks",
+        "react"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T18:04:51Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:04:51Z",
+        "source_commit_sha": "7a8db79cd27fa0a29fa58398ef8bc7d675331732",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "chentsulin/awesome-graphql",
+        "source_url": "https://github.com/chentsulin/awesome-graphql"
+      }
+    },
+    {
       "repository_id": 356868729,
       "name": "graphql-java-kickstart-federation-example",
       "url": "https://github.com/setchy/graphql-java-kickstart-federation-example",
@@ -3296,6 +3394,52 @@
       "provenance": {
         "classification_version": "1.1.7",
         "discovered_at": "2026-12-06T16:30:56Z",
+        "source_commit_sha": "7a8db79cd27fa0a29fa58398ef8bc7d675331732",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "chentsulin/awesome-graphql",
+        "source_url": "https://github.com/chentsulin/awesome-graphql"
+      }
+    },
+    {
+      "repository_id": 264289646,
+      "name": "graphql-koa-scripts",
+      "url": "https://github.com/ryanhs/graphql-koa-scripts",
+      "description": "Public GitHub software project in Other Software.",
+      "github_description": "",
+      "category": "Other Software",
+      "topics": [
+        "graphql",
+        "graphql-koa-scripts",
+        "koa2",
+        "nodejs"
+      ],
+      "github_topics": [
+        "graphql",
+        "graphql-koa-scripts",
+        "koa2",
+        "nodejs"
+      ],
+      "aip_tags": [
+        "graphql",
+        "graphql-koa-scripts",
+        "koa2",
+        "nodejs"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T18:04:51Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:04:51Z",
         "source_commit_sha": "7a8db79cd27fa0a29fa58398ef8bc7d675331732",
         "source_file": "README.md",
         "source_license": "CC0-1.0",
@@ -3474,6 +3618,89 @@
         "source_license": "CC0-1.0",
         "discovered_at": "2026-12-05T15:37:49Z",
         "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 40720993,
+      "name": "hapi-graphql",
+      "url": "https://github.com/SimonDegraeve/hapi-graphql",
+      "description": "Public GitHub software project in Other Software.",
+      "github_description": "",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "github_topics": [
+        "open-source"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T18:04:51Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:04:51Z",
+        "source_commit_sha": "7a8db79cd27fa0a29fa58398ef8bc7d675331732",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "chentsulin/awesome-graphql",
+        "source_url": "https://github.com/chentsulin/awesome-graphql"
+      }
+    },
+    {
+      "repository_id": 71045223,
+      "name": "hapi-plugin-graphiql",
+      "url": "https://github.com/rse/hapi-plugin-graphiql",
+      "description": "Public GitHub software project in Other Software.",
+      "github_description": "",
+      "category": "Other Software",
+      "topics": [
+        "graphiql",
+        "graphql",
+        "hapi",
+        "plugin"
+      ],
+      "github_topics": [
+        "graphiql",
+        "graphql",
+        "hapi",
+        "plugin"
+      ],
+      "aip_tags": [
+        "graphiql",
+        "graphql",
+        "hapi",
+        "plugin"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T18:04:51Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:04:51Z",
+        "source_commit_sha": "7a8db79cd27fa0a29fa58398ef8bc7d675331732",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "chentsulin/awesome-graphql",
+        "source_url": "https://github.com/chentsulin/awesome-graphql"
       }
     },
     {
@@ -5038,6 +5265,52 @@
       }
     },
     {
+      "repository_id": 40592926,
+      "name": "koa-graphql",
+      "url": "https://github.com/graphql-community/koa-graphql",
+      "description": "Public GitHub software project in Other Software.",
+      "github_description": "",
+      "category": "Other Software",
+      "topics": [
+        "graphql",
+        "koa",
+        "koa-graphql",
+        "koa-middleware"
+      ],
+      "github_topics": [
+        "graphql",
+        "koa",
+        "koa-graphql",
+        "koa-middleware"
+      ],
+      "aip_tags": [
+        "graphql",
+        "koa",
+        "koa-graphql",
+        "koa-middleware"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T18:04:51Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:04:51Z",
+        "source_commit_sha": "7a8db79cd27fa0a29fa58398ef8bc7d675331732",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "chentsulin/awesome-graphql",
+        "source_url": "https://github.com/chentsulin/awesome-graphql"
+      }
+    },
+    {
       "repository_id": 6304196,
       "name": "Krakatau",
       "url": "https://github.com/Storyyeller/Krakatau",
@@ -5816,6 +6089,43 @@
       }
     },
     {
+      "repository_id": 119196219,
+      "name": "micro-graphql-react",
+      "url": "https://github.com/arackaf/micro-graphql-react",
+      "description": "Public GitHub software project in Other Software.",
+      "github_description": "",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "github_topics": [
+        "open-source"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T18:04:51Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:04:51Z",
+        "source_commit_sha": "7a8db79cd27fa0a29fa58398ef8bc7d675331732",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "chentsulin/awesome-graphql",
+        "source_url": "https://github.com/chentsulin/awesome-graphql"
+      }
+    },
+    {
       "repository_id": 169802047,
       "name": "microconfig",
       "url": "https://github.com/microconfig/microconfig",
@@ -6015,6 +6325,43 @@
         "source_license": "CC0-1.0",
         "source_repository": "JStumpp/awesome-android",
         "source_url": "https://github.com/JStumpp/awesome-android"
+      }
+    },
+    {
+      "repository_id": 185248649,
+      "name": "mst-gql",
+      "url": "https://github.com/mobxjs/mst-gql",
+      "description": "Public GitHub software project in Other Software.",
+      "github_description": "",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "github_topics": [
+        "open-source"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T18:04:51Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:04:51Z",
+        "source_commit_sha": "7a8db79cd27fa0a29fa58398ef8bc7d675331732",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "chentsulin/awesome-graphql",
+        "source_url": "https://github.com/chentsulin/awesome-graphql"
       }
     },
     {
@@ -8477,6 +8824,55 @@
         "source_license": "CC0-1.0",
         "source_repository": "sdras/awesome-actions",
         "source_url": "https://github.com/sdras/awesome-actions"
+      }
+    },
+    {
+      "repository_id": 118695306,
+      "name": "urql",
+      "url": "https://github.com/urql-graphql/urql",
+      "description": "Public GitHub software project in Other Software.",
+      "github_description": "",
+      "category": "Other Software",
+      "topics": [
+        "complex-apps",
+        "exchange",
+        "graphql",
+        "graphql-client",
+        "graphql-clients"
+      ],
+      "github_topics": [
+        "complex-apps",
+        "exchange",
+        "graphql",
+        "graphql-client",
+        "graphql-clients"
+      ],
+      "aip_tags": [
+        "complex-apps",
+        "exchange",
+        "graphql",
+        "graphql-client",
+        "graphql-clients"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T18:04:51Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:04:51Z",
+        "source_commit_sha": "7a8db79cd27fa0a29fa58398ef8bc7d675331732",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "chentsulin/awesome-graphql",
+        "source_url": "https://github.com/chentsulin/awesome-graphql"
       }
     },
     {

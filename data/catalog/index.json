@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T17:59:12Z",
-  "count": 583,
+  "generated_at": "2026-12-06T18:05:08Z",
+  "count": 593,
   "shard_size": 500,
   "categories": [
     {
@@ -102,11 +102,11 @@
     {
       "category": "Libraries and Frameworks",
       "slug": "libraries-and-frameworks",
-      "count": 79,
+      "count": 80,
       "shards": [
         {
           "path": "data/catalog/shards/libraries-and-frameworks-0001.json",
-          "count": 79
+          "count": 80
         }
       ]
     },
@@ -152,11 +152,11 @@
     {
       "category": "Other Software",
       "slug": "other-software",
-      "count": 200,
+      "count": 209,
       "shards": [
         {
           "path": "data/catalog/shards/other-software-0001.json",
-          "count": 200
+          "count": 209
         }
       ]
     },

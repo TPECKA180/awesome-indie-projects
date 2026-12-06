@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [clover](https://github.com/openclover/clover) — Other Software — This repository contains source code of OpenClover Core as well as its integrations: Clover-for-Ant, Clover-for-Eclipse and Clover-for-IDEA plugins. Sources are licensed under Apache 2.0 license.
 - [cod](https://github.com/dim-an/cod) — Developer Tools — Public GitHub software project in Developer Tools.
 - [codex-sdk-go](https://github.com/pmenglund/codex-sdk-go) — Libraries and Frameworks — Go SDK for Codex app-server: spawn codex app-server, run threads/turns with streaming, approvals, structured output, and typed JSON-RPC access.
 - [colors](https://github.com/IBM-Design/colors) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [genieacs-mcp](https://github.com/GeiserX/genieacs-mcp) — Other Software — MCP Server for GenieACS written in Go
 - [genkit](https://github.com/genkit-ai/genkit) — Artificial Intelligence — Open-source framework for building agentic apps in JavaScript, Go, Dart, and Python, built and used in production by Google
 - [genql](https://github.com/remorses/genql) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
-- [gestalt](https://github.com/gestalt-config/gestalt) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.

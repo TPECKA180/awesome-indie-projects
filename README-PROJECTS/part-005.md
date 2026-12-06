@@ -2,6 +2,15 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [mst-gql](https://github.com/mobxjs/mst-gql) — Other Software — Public GitHub software project in Other Software.
+- [murder](https://github.com/lg/murder) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
+- [murex](https://github.com/lmorg/murex) — Developer Tools — Public GitHub software project in Developer Tools.
+- [music-theory](https://github.com/go-music-theory/music-theory) — Multimedia — Go models of Note, Scale, Chord and Key
+- [MutabilityDetector](https://github.com/MutabilityDetector/MutabilityDetector) — Other Software — Lightweight analysis tool for detecting mutability in Java classes
+- [navi](https://github.com/denisidoro/navi) — Developer Tools — Public GitHub software project in Developer Tools.
+- [new-moon](https://github.com/taniarascia/new-moon) — Web Applications — Public GitHub software project in Web Applications.
+- [ngs](https://github.com/ngs-lang/ngs) — Developer Tools — Public GitHub software project in Developer Tools.
+- [night-config](https://github.com/TheElectronWill/night-config) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [NightShade](https://github.com/akama/NightShade) — Libraries and Frameworks — A simple capture the flag framework.
 - [nipe](https://github.com/htrgouvea/nipe) — Security and Privacy — An engine to make Tor network your default gateway
 - [nnn](https://github.com/jarun/nnn) — Developer Tools — Public GitHub software project in Developer Tools.
@@ -93,12 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [run-book-template](https://github.com/SkeltonThatcher/run-book-template) — Other Software — Public GitHub software project in Other Software.
 - [runner](https://github.com/actions/runner) — Other Software — Public GitHub software project in Other Software.
 - [runner-images](https://github.com/actions/runner-images) — Other Software — Public GitHub software project in Other Software.
-- [scalecube-services](https://github.com/scalecube/scalecube-services) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
-- [scorebot](https://github.com/legitbs/scorebot) — Other Software — Public GitHub software project in Other Software.
-- [scriptella-etl](https://github.com/scriptella/scriptella-etl) — Data and Databases — Public GitHub software project in Data and Databases.
-- [sealed-env](https://github.com/davidalmeidac/sealed-env) — Security and Privacy — Public GitHub software project in Security and Privacy.
-- [SecGen](https://github.com/cliffe/SecGen) — Security and Privacy — Create randomly insecure VMs
-- [semantic-search](https://github.com/DavidBelicza/semantic-search) — Data and Databases — 👀 Semantic search over PDF, Markdown, and source code; chunks and indexes files into AI embeddings in a vector database for meaning-based search.
-- [seq2seq-signal-prediction](https://github.com/guillaume-chevalier/seq2seq-signal-prediction) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
-- [shadow](https://github.com/GradleUp/shadow) — Other Software — Gradle plugin for creating fat/uber JARs, transforming files, relocating packages, and optimizing with R8/ProGuard. The Gradle counterpart to Maven Shade Plugin.
-- [shardingsphere](https://github.com/apache/shardingsphere) — Data and Databases — Public GitHub software project in Data and Databases.

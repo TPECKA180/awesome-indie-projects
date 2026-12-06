@@ -28,6 +28,7 @@ Generated from `data/catalog/projects.json`.
 - [apollo-angular](https://github.com/the-guild-org/apollo-angular) — Other Software — Public GitHub software project in Other Software.
 - [apollo-client](https://github.com/apollographql/apollo-client) — Other Software — Public GitHub software project in Other Software.
 - [apollo-elements](https://github.com/apollo-elements/apollo-elements) — Other Software — Public GitHub software project in Other Software.
+- [apollo-server](https://github.com/apollographql/apollo-server) — Other Software — Public GitHub software project in Other Software.
 - [apollo-server-3-mocked-federation](https://github.com/setchy/apollo-server-3-mocked-federation) — Other Software — Public GitHub software project in Other Software.
 - [apollo-server-4-mocked-federation](https://github.com/setchy/apollo-server-4-mocked-federation) — Other Software — Public GitHub software project in Other Software.
 - [ara](https://github.com/xmor/ara) — Artificial Intelligence — ARA — Agent Runtime Architecture: Java 21 framework for building autonomous AI agents and multi-agent systems. LLM integration, tool calling, deterministic I/O contracts, RAG and human-in-the-loop. On Maven Central (io.github.xmor).
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [clear-config-java](https://github.com/japgolly/clear-config-java) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [clickhouse-java](https://github.com/ClickHouse/clickhouse-java) — Other Software — Public GitHub software project in Other Software.
 - [CloudClip](https://github.com/skywind3000/CloudClip) — Other Software — Public GitHub software project in Other Software.
-- [clover](https://github.com/openclover/clover) — Other Software — This repository contains source code of OpenClover Core as well as its integrations: Clover-for-Ant, Clover-for-Eclipse and Clover-for-IDEA plugins. Sources are licensed under Apache 2.0 license.
