@@ -2,6 +2,10 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [jspecify-packageinfo-generator](https://github.com/bcaillard/jspecify-packageinfo-generator) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
+- [juice-shop-ctf](https://github.com/juice-shop/juice-shop-ctf) — Security and Privacy — Tool to export Juice Shop challenges and hints in data format compatible with CTFd, RootTheBox or FBCTF
+- [jwt](https://github.com/pascaldekloe/jwt) — Web Applications — JSON Web Token library
+- [jwt](https://github.com/cristalhq/jwt) — Web Applications — Safe, simple and fast JSON Web Tokens for Go
 - [jwt](https://github.com/golang-jwt/jwt) — Security and Privacy — Go implementation of JSON Web Tokens (JWT).
 - [jwt-auth](https://github.com/adam-hanna/jwt-auth) — Web Applications — This package provides json web token (jwt) middleware for goLang http servers
 - [jwx](https://github.com/lestrrat-go/jwx) — Security and Privacy — Complete implementation of JWx (Javascript Object Signing and Encryption/JOSE) technologies for Go. #golang #jwt #jws #jwk #jwe
@@ -57,7 +61,9 @@ Generated from `data/catalog/projects.json`.
 - [mksh-cvs2git](https://github.com/mirabilos/mksh-cvs2git) — Mobile Applications — Public GitHub software project in Mobile Applications.
 - [modelmapper](https://github.com/modelmapper/modelmapper) — Other Software — Intelligent object mapping
 - [modernizer-maven-plugin](https://github.com/gaul/modernizer-maven-plugin) — Other Software — Detect uses of legacy Java APIs
+- [molecule](https://github.com/cashapp/molecule) — Other Software — Public GitHub software project in Other Software.
 - [motherfucking-ctf](https://github.com/andreafioraldi/motherfucking-ctf) — Security and Privacy — What do we say to JavaScript? Not today! motherfuckingwebsite.com inspired CTF platform.
+- [MPAndroidChart](https://github.com/PhilJay/MPAndroidChart) — Mobile Applications — Public GitHub software project in Mobile Applications.
 - [murder](https://github.com/lg/murder) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [murex](https://github.com/lmorg/murex) — Developer Tools — Public GitHub software project in Developer Tools.
 - [music-theory](https://github.com/go-music-theory/music-theory) — Multimedia — Go models of Note, Scale, Chord and Key
@@ -96,9 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [palantir-java-format](https://github.com/palantir/palantir-java-format) — Other Software — A modern, lambda-friendly, 120 character Java formatter.
 - [papercolor-theme](https://github.com/NLKNguyen/papercolor-theme) — Design — Public GitHub software project in Design.
 - [patator](https://github.com/lanjelot/patator) — Design — Patator is a multi-purpose brute-forcer, with a modular design and a flexible usage.
-- [patroni](https://github.com/patroni/patroni) — Other Software — Public GitHub software project in Other Software.
-- [pcollections](https://github.com/hrldcpr/pcollections) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
-- [peda](https://github.com/longld/peda) — Other Software — PEDA - Python Exploit Development Assistance for GDB
-- [pglookout](https://github.com/Aiven-Open/pglookout) — Other Software — Public GitHub software project in Other Software.
-- [phoenix](https://github.com/apache/phoenix) — Data and Databases — Public GitHub software project in Data and Databases.
-- [php-censor](https://github.com/php-censor/php-censor) — Other Software — Public GitHub software project in Other Software.

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T17:10:05Z",
-  "count": 506,
+  "generated_at": "2026-12-06T17:13:03Z",
+  "count": 514,
   "shard_size": 500,
   "categories": [
     {
@@ -30,11 +30,11 @@
     {
       "category": "Data and Databases",
       "slug": "data-and-databases",
-      "count": 38,
+      "count": 39,
       "shards": [
         {
           "path": "data/catalog/shards/data-and-databases-0001.json",
-          "count": 38
+          "count": 39
         }
       ]
     },
@@ -102,11 +102,11 @@
     {
       "category": "Libraries and Frameworks",
       "slug": "libraries-and-frameworks",
-      "count": 74,
+      "count": 75,
       "shards": [
         {
           "path": "data/catalog/shards/libraries-and-frameworks-0001.json",
-          "count": 74
+          "count": 75
         }
       ]
     },
@@ -119,11 +119,11 @@
     {
       "category": "Mobile Applications",
       "slug": "mobile-applications",
-      "count": 13,
+      "count": 17,
       "shards": [
         {
           "path": "data/catalog/shards/mobile-applications-0001.json",
-          "count": 13
+          "count": 17
         }
       ]
     },
@@ -152,11 +152,11 @@
     {
       "category": "Other Software",
       "slug": "other-software",
-      "count": 175,
+      "count": 177,
       "shards": [
         {
           "path": "data/catalog/shards/other-software-0001.json",
-          "count": 175
+          "count": 177
         }
       ]
     },

@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T17:10:05Z",
+  "generated_at": "2026-12-06T17:13:03Z",
   "category": "Libraries and Frameworks",
   "offset": 0,
-  "count": 74,
+  "count": 75,
   "projects": [
     {
       "repository_id": 1180653673,
@@ -255,6 +255,46 @@
         "source_license": "MIT",
         "discovered_at": "2026-12-05T15:42:49Z",
         "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 21648001,
+      "name": "awesome-java",
+      "url": "https://github.com/akullpp/awesome-java",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "github_description": "",
+      "category": "Libraries and Frameworks",
+      "topics": [
+        "awesome",
+        "awesome-list"
+      ],
+      "github_topics": [
+        "awesome",
+        "awesome-list"
+      ],
+      "aip_tags": [
+        "awesome",
+        "awesome-list"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T17:12:47Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T17:12:47Z",
+        "source_commit_sha": "664b3d499f135b5200c0c786b945701c0309acda",
+        "source_file": "readme.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "JStumpp/awesome-android",
+        "source_url": "https://github.com/JStumpp/awesome-android"
       }
     },
     {

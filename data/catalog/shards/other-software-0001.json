@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T17:10:05Z",
+  "generated_at": "2026-12-06T17:13:03Z",
   "category": "Other Software",
   "offset": 0,
-  "count": 175,
+  "count": 177,
   "projects": [
     {
       "repository_id": 40328394,
@@ -3246,6 +3246,49 @@
       }
     },
     {
+      "repository_id": 710434447,
+      "name": "haze",
+      "url": "https://github.com/chrisbanes/haze",
+      "description": "Public GitHub software project in Other Software.",
+      "github_description": "",
+      "category": "Other Software",
+      "topics": [
+        "blur",
+        "compose-multiplatform",
+        "jetpack-compose"
+      ],
+      "github_topics": [
+        "blur",
+        "compose-multiplatform",
+        "jetpack-compose"
+      ],
+      "aip_tags": [
+        "blur",
+        "compose-multiplatform",
+        "jetpack-compose"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T17:12:47Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T17:12:47Z",
+        "source_commit_sha": "664b3d499f135b5200c0c786b945701c0309acda",
+        "source_file": "readme.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "JStumpp/awesome-android",
+        "source_url": "https://github.com/JStumpp/awesome-android"
+      }
+    },
+    {
       "repository_id": 13011587,
       "name": "hhighlighter",
       "url": "https://github.com/paoloantinori/hhighlighter",
@@ -5430,6 +5473,43 @@
         "source_license": "CC-BY-SA-4.0",
         "discovered_at": "2026-12-05T15:28:48Z",
         "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 375453281,
+      "name": "molecule",
+      "url": "https://github.com/cashapp/molecule",
+      "description": "Public GitHub software project in Other Software.",
+      "github_description": "",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "github_topics": [
+        "open-source"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T17:12:47Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T17:12:47Z",
+        "source_commit_sha": "664b3d499f135b5200c0c786b945701c0309acda",
+        "source_file": "readme.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "JStumpp/awesome-android",
+        "source_url": "https://github.com/JStumpp/awesome-android"
       }
     },
     {

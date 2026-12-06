@@ -2,6 +2,9 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [go-opus](https://github.com/tphakala/go-opus) — Multimedia — Pure-Go Opus codec (RFC 6716), zero cgo. A bit-exact port of libopus, differential-tested against the C reference: the decoder passes all 12 RFC conformance vectors, and the CELT encoder produces byte-identical packets.
+- [go-resample](https://github.com/gojargo/go-resample) — Multimedia — Pure-Go high-quality audio sample-rate converter
+- [go-wav](https://github.com/tphakala/go-wav) — Multimedia — Pure-Go WAV/RIFF reader and writer with RF64 and BW64 support for files past 4 GiB
 - [goai](https://github.com/zendev-sh/goai) — Artificial Intelligence — Go AI SDK, the Go way. One unified API across 21+ providers. Streaming, structured output, MCP support, stdlib only. Go AI SDK for AI applications inspired by Vercel AI SDK.
 - [goakt](https://github.com/Tochemey/goakt) — Libraries and Frameworks — \[Go\]Distributed Actor/Grain framework for Golang with goodies
 - [GoAudio](https://github.com/DylanMeeus/GoAudio) — Multimedia — Go tools for audio processing & creation 🎶
@@ -41,6 +44,7 @@ Generated from `data/catalog/projects.json`.
 - [has](https://github.com/kdabir/has) — Developer Tools — Public GitHub software project in Developer Tools.
 - [hash-smith](https://github.com/bluuewhale/hash-smith) — Other Software — Public GitHub software project in Other Software.
 - [hash\_extender](https://github.com/iagox86/hash_extender) — Other Software — Public GitHub software project in Other Software.
+- [haze](https://github.com/chrisbanes/haze) — Other Software — Public GitHub software project in Other Software.
 - [Herd](https://github.com/russss/Herd) — Operating Systems — Public GitHub software project in Operating Systems.
 - [hhighlighter](https://github.com/paoloantinori/hhighlighter) — Other Software — Public GitHub software project in Other Software.
 - [HikariCP](https://github.com/brettwooldridge/HikariCP) — Other Software — Public GitHub software project in Other Software.
@@ -98,7 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [jqassistant](https://github.com/jQAssistant/jqassistant) — Other Software — Your Software. Your Structures. Your Rules.
 - [jsonschema2pojo](https://github.com/joelittlejohn/jsonschema2pojo) — Data and Databases — Public GitHub software project in Data and Databases.
 - [jspecify](https://github.com/jspecify/jspecify) — Mobile Applications — An artifact of fully-specified annotations to power static-analysis checks, beginning with nullness analysis.
-- [jspecify-packageinfo-generator](https://github.com/bcaillard/jspecify-packageinfo-generator) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
-- [juice-shop-ctf](https://github.com/juice-shop/juice-shop-ctf) — Security and Privacy — Tool to export Juice Shop challenges and hints in data format compatible with CTFd, RootTheBox or FBCTF
-- [jwt](https://github.com/pascaldekloe/jwt) — Web Applications — JSON Web Token library
-- [jwt](https://github.com/cristalhq/jwt) — Web Applications — Safe, simple and fast JSON Web Tokens for Go

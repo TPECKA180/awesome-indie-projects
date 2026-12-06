@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T17:10:05Z",
+  "generated_at": "2026-12-06T17:13:03Z",
   "projects": [
     {
       "repository_id": 976661020,
@@ -22311,6 +22311,253 @@
         "library"
       ],
       "url": "https://github.com/dwaq/Homebrew-Gameboy-Cartridge",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T17:12:47Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Libraries and Frameworks",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "name": "awesome-java",
+      "owner_id": 4538351,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T17:12:47Z",
+        "source_commit_sha": "664b3d499f135b5200c0c786b945701c0309acda",
+        "source_file": "readme.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "JStumpp/awesome-android",
+        "source_url": "https://github.com/JStumpp/awesome-android"
+      },
+      "repository_id": 21648001,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "awesome",
+        "awesome-list"
+      ],
+      "url": "https://github.com/akullpp/awesome-java",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T17:12:47Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "haze",
+      "owner_id": 227486,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T17:12:47Z",
+        "source_commit_sha": "664b3d499f135b5200c0c786b945701c0309acda",
+        "source_file": "readme.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "JStumpp/awesome-android",
+        "source_url": "https://github.com/JStumpp/awesome-android"
+      },
+      "repository_id": 710434447,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "blur",
+        "compose-multiplatform",
+        "jetpack-compose"
+      ],
+      "url": "https://github.com/chrisbanes/haze",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T17:12:47Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Mobile Applications",
+      "description": "Public GitHub software project in Mobile Applications.",
+      "name": "Showkase",
+      "owner_id": 698437,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T17:12:47Z",
+        "source_commit_sha": "664b3d499f135b5200c0c786b945701c0309acda",
+        "source_file": "readme.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "JStumpp/awesome-android",
+        "source_url": "https://github.com/JStumpp/awesome-android"
+      },
+      "repository_id": 257758318,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "android",
+        "android-library",
+        "annotation-processor",
+        "design-systems",
+        "jetpack-android"
+      ],
+      "url": "https://github.com/airbnb/Showkase",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T17:12:47Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Mobile Applications",
+      "description": "Public GitHub software project in Mobile Applications.",
+      "name": "circuit",
+      "owner_id": 6911160,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T17:12:47Z",
+        "source_commit_sha": "664b3d499f135b5200c0c786b945701c0309acda",
+        "source_file": "readme.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "JStumpp/awesome-android",
+        "source_url": "https://github.com/JStumpp/awesome-android"
+      },
+      "repository_id": 523011227,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "android",
+        "architecture",
+        "compose",
+        "kotlin",
+        "mvi"
+      ],
+      "url": "https://github.com/slackhq/circuit",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T17:12:47Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Mobile Applications",
+      "description": "Public GitHub software project in Mobile Applications.",
+      "name": "Decompose",
+      "owner_id": 26204457,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T17:12:47Z",
+        "source_commit_sha": "664b3d499f135b5200c0c786b945701c0309acda",
+        "source_file": "readme.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "JStumpp/awesome-android",
+        "source_url": "https://github.com/JStumpp/awesome-android"
+      },
+      "repository_id": 437015897,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "android",
+        "kotlin",
+        "kotlin-multiplatform",
+        "multiplatform",
+        "navigation"
+      ],
+      "url": "https://github.com/arkivanov/Decompose",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T17:12:47Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "molecule",
+      "owner_id": 49219790,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T17:12:47Z",
+        "source_commit_sha": "664b3d499f135b5200c0c786b945701c0309acda",
+        "source_file": "readme.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "JStumpp/awesome-android",
+        "source_url": "https://github.com/JStumpp/awesome-android"
+      },
+      "repository_id": 375453281,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "open-source"
+      ],
+      "url": "https://github.com/cashapp/molecule",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T17:12:47Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Data and Databases",
+      "description": "Public GitHub software project in Data and Databases.",
+      "name": "Store",
+      "owner_id": 72229556,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T17:12:47Z",
+        "source_commit_sha": "664b3d499f135b5200c0c786b945701c0309acda",
+        "source_file": "readme.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "JStumpp/awesome-android",
+        "source_url": "https://github.com/JStumpp/awesome-android"
+      },
+      "repository_id": 226169258,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "cache",
+        "fetch",
+        "kmp",
+        "kotlin-flow",
+        "kotlin-multiplatform"
+      ],
+      "url": "https://github.com/MobileNativeFoundation/Store",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T17:12:47Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Mobile Applications",
+      "description": "Public GitHub software project in Mobile Applications.",
+      "name": "MPAndroidChart",
+      "owner_id": 6759734,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T17:12:47Z",
+        "source_commit_sha": "664b3d499f135b5200c0c786b945701c0309acda",
+        "source_file": "readme.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "JStumpp/awesome-android",
+        "source_url": "https://github.com/JStumpp/awesome-android"
+      },
+      "repository_id": 19148949,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "android",
+        "chart",
+        "graph",
+        "java",
+        "mpandroidchart"
+      ],
+      "url": "https://github.com/PhilJay/MPAndroidChart",
       "verification_status": "Discovered"
     }
   ]
