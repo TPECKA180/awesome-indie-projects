@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T18:38:40Z",
+  "generated_at": "2026-12-06T18:40:31Z",
   "category": "Other Software",
   "offset": 0,
-  "count": 248,
+  "count": 252,
   "projects": [
     {
       "repository_id": 132848090,
@@ -1095,6 +1095,52 @@
         "source_license": "CC0-1.0",
         "source_repository": "dastergon/awesome-sre",
         "source_url": "https://github.com/dastergon/awesome-sre"
+      }
+    },
+    {
+      "repository_id": 289191277,
+      "name": "awesome-vite",
+      "url": "https://github.com/vitejs/awesome-vite",
+      "description": "Public GitHub software project in Other Software.",
+      "github_description": "",
+      "category": "Other Software",
+      "topics": [
+        "awesome",
+        "awesome-list",
+        "vite",
+        "vitejs"
+      ],
+      "github_topics": [
+        "awesome",
+        "awesome-list",
+        "vite",
+        "vitejs"
+      ],
+      "aip_tags": [
+        "awesome",
+        "awesome-list",
+        "vite",
+        "vitejs"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T18:40:13Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:40:13Z",
+        "source_commit_sha": "cb2c2314e5e25e2c24aeac3083e052499bb959d6",
+        "source_file": "README.md",
+        "source_license": "MIT",
+        "source_repository": "vuejs/awesome-vue",
+        "source_url": "https://github.com/vuejs/awesome-vue"
       }
     },
     {
@@ -6334,6 +6380,43 @@
       }
     },
     {
+      "repository_id": 260554261,
+      "name": "language-tools",
+      "url": "https://github.com/vuejs/language-tools",
+      "description": "Public GitHub software project in Other Software.",
+      "github_description": "",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "github_topics": [
+        "open-source"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T18:40:13Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:40:13Z",
+        "source_commit_sha": "cb2c2314e5e25e2c24aeac3083e052499bb959d6",
+        "source_file": "README.md",
+        "source_license": "MIT",
+        "source_repository": "vuejs/awesome-vue",
+        "source_url": "https://github.com/vuejs/awesome-vue"
+      }
+    },
+    {
       "repository_id": 66726332,
       "name": "lazykali",
       "url": "https://github.com/jlevitsk/lazykali",
@@ -10088,6 +10171,46 @@
       }
     },
     {
+      "repository_id": 1095370095,
+      "name": "todo-vue",
+      "url": "https://github.com/TODOvue/todo-vue",
+      "description": "Public GitHub software project in Other Software.",
+      "github_description": "",
+      "category": "Other Software",
+      "topics": [
+        "todovue",
+        "vue"
+      ],
+      "github_topics": [
+        "todovue",
+        "vue"
+      ],
+      "aip_tags": [
+        "todovue",
+        "vue"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T18:40:13Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:40:13Z",
+        "source_commit_sha": "cb2c2314e5e25e2c24aeac3083e052499bb959d6",
+        "source_file": "README.md",
+        "source_license": "MIT",
+        "source_repository": "vuejs/awesome-vue",
+        "source_url": "https://github.com/vuejs/awesome-vue"
+      }
+    },
+    {
       "repository_id": 1111767197,
       "name": "toolshref-tools",
       "url": "https://github.com/toolshref-tools/toolshref-tools",
@@ -10243,6 +10366,55 @@
         "source_license": "CC0-1.0",
         "discovered_at": "2026-12-05T15:37:49Z",
         "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 324073430,
+      "name": "unplugin-icons",
+      "url": "https://github.com/unplugin/unplugin-icons",
+      "description": "Public GitHub software project in Other Software.",
+      "github_description": "",
+      "category": "Other Software",
+      "topics": [
+        "iconify",
+        "icons",
+        "jsx",
+        "nuxt",
+        "react"
+      ],
+      "github_topics": [
+        "iconify",
+        "icons",
+        "jsx",
+        "nuxt",
+        "react"
+      ],
+      "aip_tags": [
+        "iconify",
+        "icons",
+        "jsx",
+        "nuxt",
+        "react"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T18:40:13Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:40:13Z",
+        "source_commit_sha": "cb2c2314e5e25e2c24aeac3083e052499bb959d6",
+        "source_file": "README.md",
+        "source_license": "MIT",
+        "source_repository": "vuejs/awesome-vue",
+        "source_url": "https://github.com/vuejs/awesome-vue"
       }
     },
     {

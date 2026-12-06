@@ -2,7 +2,11 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [langchain4j](https://github.com/langchain4j/langchain4j) — Artificial Intelligence — LangChain4j is an idiomatic, open-source Java library for building LLM-powered applications on the JVM. It offers a unified API over popular LLM providers and vector stores, and makes implementing tool calling (including MCP support), agent
+- [langchaingo](https://github.com/tmc/langchaingo) — Artificial Intelligence — LangChain for Go, the easiest way to write LLM-based programs in Go
+- [langgraph](https://github.com/langchain-ai/langgraph) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
 - [langgraphgo](https://github.com/smallnest/langgraphgo) — Artificial Intelligence — 功能那么强大，代码如此简单
+- [language-tools](https://github.com/vuejs/language-tools) — Other Software — Public GitHub software project in Other Software.
 - [lanterna](https://github.com/mabe02/lanterna) — Libraries and Frameworks — Java library for creating text-based GUIs
 - [lazy.nvim](https://github.com/folke/lazy.nvim) — Developer Tools — Public GitHub software project in Developer Tools.
 - [lazykali](https://github.com/jlevitsk/lazykali) — Other Software — A refresh of LazyKali which simplifies install of tools and configuration. Original author appears missing.
@@ -98,7 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [opencrud](https://github.com/opencrud/opencrud) — Data and Databases — Public GitHub software project in Data and Databases.
 - [OpenRefine](https://github.com/OpenRefine/OpenRefine) — Data and Databases — Public GitHub software project in Data and Databases.
 - [opentaint](https://github.com/seqra/opentaint) — Security and Privacy — The open source taint analysis engine. A formal dataflow analysis tool you can customize and self-host, built so AI agents drive your application security analysis without burning tokens on every scan. AI-ready open source alternative to Se
-- [openwhisk](https://github.com/apache/openwhisk) — Other Software — Public GitHub software project in Other Software.
-- [otellix](https://github.com/oluwajubelo1/otellix) — Artificial Intelligence — OpenTelemetry-native LLM cost tracking, per-user budgets and prompt analytics for Go, with a Laravel Go package and Gin, Echo and Fiber middleware.
-- [oto](https://github.com/ebitengine/oto) — Multimedia — ♪ A low-level library to play sound on multiple platforms ♪
-- [otp](https://github.com/erlang/otp) — Other Software — Public GitHub software project in Other Software.

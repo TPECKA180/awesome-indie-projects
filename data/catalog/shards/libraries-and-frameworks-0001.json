@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T18:38:40Z",
+  "generated_at": "2026-12-06T18:40:31Z",
   "category": "Libraries and Frameworks",
   "offset": 0,
-  "count": 87,
+  "count": 88,
   "projects": [
     {
       "repository_id": 1180653673,
@@ -3947,6 +3947,55 @@
         "source_license": "CC0-1.0",
         "discovered_at": "2026-12-05T15:37:49Z",
         "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 231953283,
+      "name": "vue-i18n",
+      "url": "https://github.com/intlify/vue-i18n",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "github_description": "",
+      "category": "Libraries and Frameworks",
+      "topics": [
+        "i18n",
+        "internationalization",
+        "library",
+        "plugin",
+        "vue"
+      ],
+      "github_topics": [
+        "i18n",
+        "internationalization",
+        "library",
+        "plugin",
+        "vue"
+      ],
+      "aip_tags": [
+        "i18n",
+        "internationalization",
+        "library",
+        "plugin",
+        "vue"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T18:40:13Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:40:13Z",
+        "source_commit_sha": "cb2c2314e5e25e2c24aeac3083e052499bb959d6",
+        "source_file": "README.md",
+        "source_license": "MIT",
+        "source_repository": "vuejs/awesome-vue",
+        "source_url": "https://github.com/vuejs/awesome-vue"
       }
     },
     {

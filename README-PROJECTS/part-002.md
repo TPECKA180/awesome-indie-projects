@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [casbin](https://github.com/apache/casbin) — Libraries and Frameworks — Apache Casbin: an authorization library that supports access control models like ACL, RBAC, ABAC.
 - [casbin-python-fastapi-casbin-auth](https://github.com/apache/casbin-python-fastapi-casbin-auth) — Web Applications — Public GitHub software project in Web Applications.
 - [cassandra](https://github.com/apache/cassandra) — Data and Databases — Public GitHub software project in Data and Databases.
 - [centraldogma](https://github.com/line/centraldogma) — Developer Tools — Public GitHub software project in Developer Tools.
@@ -29,6 +30,7 @@ Generated from `data/catalog/projects.json`.
 - [Configurate](https://github.com/SpongePowered/Configurate) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [cookiestxt](https://github.com/mengzhuo/cookiestxt) — Other Software — cookiestxt implement parser of cookies txt format
 - [cool-retro-term](https://github.com/Swordfish90/cool-retro-term) — Desktop Applications — Public GitHub software project in Desktop Applications.
+- [core](https://github.com/vuejs/core) — Web Applications — Public GitHub software project in Web Applications.
 - [core](https://github.com/Smeldr/core) — Artificial Intelligence — Keeps decisions coherent when people and AI agents move fast. A searchable graph of your decisions: who decided, what is in force, what builds on what. Rights set per domain and area, MCP-native, optional merge gates. Self-hosted and open s
 - [CosId](https://github.com/Ahoo-Wang/CosId) — Other Software — Public GitHub software project in Other Software.
 - [cosmo](https://github.com/wundergraph/cosmo) — Other Software — Public GitHub software project in Other Software.
@@ -62,6 +64,7 @@ Generated from `data/catalog/projects.json`.
 - [desk](https://github.com/jamesob/desk) — Developer Tools — Public GitHub software project in Developer Tools.
 - [developer-roadmap](https://github.com/nilbuild/developer-roadmap) — Other Software — Public GitHub software project in Other Software.
 - [devops-config-generator](https://github.com/Gohar01/devops-config-generator) — Other Software — Public GitHub software project in Other Software.
+- [devtools](https://github.com/vuejs/devtools) — Developer Tools — Public GitHub software project in Developer Tools.
 - [dgs-federation-example](https://github.com/Netflix/dgs-federation-example) — Other Software — Public GitHub software project in Other Software.
 - [direnv](https://github.com/direnv/direnv) — Developer Tools — Public GitHub software project in Developer Tools.
 - [django-ai-plugins](https://github.com/vintasoftware/django-ai-plugins) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
@@ -99,6 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [fastapi-amis-admin](https://github.com/amisadmin/fastapi-amis-admin) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [fastapi-auth](https://github.com/dmontagu/fastapi-auth) — Other Software — Public GitHub software project in Other Software.
 - [fastapi-azure-auth](https://github.com/vibber-ai/fastapi-azure-auth) — Security and Privacy — Public GitHub software project in Security and Privacy.
-- [fastapi-cloudauth](https://github.com/tokusumi/fastapi-cloudauth) — Other Software — Public GitHub software project in Other Software.
-- [fastapi-jwt-auth](https://github.com/IndominusByte/fastapi-jwt-auth) — Other Software — Public GitHub software project in Other Software.
-- [fastapi-permissions](https://github.com/holgi/fastapi-permissions) — Security and Privacy — Public GitHub software project in Security and Privacy.

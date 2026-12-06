@@ -2,6 +2,10 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [shadow](https://github.com/GradleUp/shadow) — Other Software — Gradle plugin for creating fat/uber JARs, transforming files, relocating packages, and optimizing with R8/ProGuard. The Gradle counterpart to Maven Shade Plugin.
+- [shardingsphere](https://github.com/apache/shardingsphere) — Data and Databases — Public GitHub software project in Data and Databases.
+- [shell-plus-plus](https://github.com/alexst07/shell-plus-plus) — Developer Tools — Public GitHub software project in Developer Tools.
+- [shellbags](https://github.com/williballenthin/shellbags) — Other Software — Cross-platform, open-source shellbag parser
 - [shellhistory](https://github.com/pawamoy/shellhistory) — Web Applications — Public GitHub software project in Web Applications.
 - [shenv](https://github.com/shenv/shenv) — Developer Tools — Public GitHub software project in Developer Tools.
 - [shml](https://github.com/odb/shml) — Developer Tools — Public GitHub software project in Developer Tools.
@@ -73,12 +77,14 @@ Generated from `data/catalog/projects.json`.
 - [ThreatMapper](https://github.com/deepfence/ThreatMapper) — Other Software — Public GitHub software project in Other Software.
 - [timefold-solver](https://github.com/TimefoldAI/timefold-solver) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
 - [tink-java](https://github.com/tink-crypto/tink-java) — Security and Privacy — Public GitHub software project in Security and Privacy.
+- [todo-vue](https://github.com/TODOvue/todo-vue) — Other Software — Public GitHub software project in Other Software.
 - [toolshref-tools](https://github.com/toolshref-tools/toolshref-tools) — Other Software — Whether you’re debugging, formatting, or converting something, our tools help you get it done quickly and without hassle.
 - [triton](https://github.com/TritonDataCenter/triton) — Other Software — Public GitHub software project in Other Software.
 - [Triton](https://github.com/JonathanSalwan/Triton) — Libraries and Frameworks — Triton is a dynamic binary analysis library. Build your own program analysis tools, automate your reverse engineering, perform software verification or just emulate code.
 - [trpc-agent-go](https://github.com/trpc-group/trpc-agent-go) — Artificial Intelligence — A Go framework for building production agent systems with graph workflows, tools, memory, A2A, AG-UI, MCP, evaluation, and observability.
 - [UglifyJS](https://github.com/mishoo/UglifyJS) — Other Software — JavaScript parser / mangler / compressor / beautifier toolkit
 - [uncompyle](https://github.com/gstarnberger/uncompyle) — Other Software — Python decompiler
+- [unplugin-icons](https://github.com/unplugin/unplugin-icons) — Other Software — Public GitHub software project in Other Software.
 - [upload-artifact](https://github.com/actions/upload-artifact) — Other Software — Public GitHub software project in Other Software.
 - [upload-release-asset](https://github.com/actions/upload-release-asset) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [urql](https://github.com/urql-graphql/urql) — Other Software — Public GitHub software project in Other Software.
@@ -96,9 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [vim-polyglot](https://github.com/vim-polyglot/vim-polyglot) — Other Software — Public GitHub software project in Other Software.
 - [vim-tomorrow-theme](https://github.com/chriskempson/vim-tomorrow-theme) — Other Software — Public GitHub software project in Other Software.
 - [volatility](https://github.com/volatilityfoundation/volatility) — Libraries and Frameworks — An advanced memory forensics framework
-- [Voxray](https://github.com/Voxray-AI/Voxray) — Artificial Intelligence — Open-source real-time Voice AI infrastructure in Go. Stream audio via WebRTC or WebSocket, connect STT → LLM → TTS pipelines, and build scalable voice agents and conversational AI applications.
-- [vscode](https://github.com/microsoft/vscode) — Developer Tools — Public GitHub software project in Developer Tools.
-- [vscode-language-babel](https://github.com/michaelgmcd/vscode-language-babel) — Developer Tools — Public GitHub software project in Developer Tools.
-- [vscode-recipes](https://github.com/microsoft/vscode-recipes) — Developer Tools — Public GitHub software project in Developer Tools.
-- [w3af](https://github.com/andresriancho/w3af) — Security and Privacy — w3af: web application attack and audit framework, the open source web vulnerability scanner.
-- [wal](https://github.com/dylanaraps/wal) — Other Software — Public GitHub software project in Other Software.

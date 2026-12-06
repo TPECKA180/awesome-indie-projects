@@ -70,6 +70,7 @@ Generated from `data/catalog/projects.json`.
 - [awesome-python](https://github.com/vinta/awesome-python) — Other Software — The definitive list that answers "I want to do X in Python, which tool should I use?"
 - [awesome-sre-tools](https://github.com/SquadcastHub/awesome-sre-tools) — Other Software — Public GitHub software project in Other Software.
 - [awesome-swift](https://github.com/matteocrippa/awesome-swift) — Mobile Applications — Public GitHub software project in Mobile Applications.
+- [awesome-vite](https://github.com/vitejs/awesome-vite) — Other Software — Public GitHub software project in Other Software.
 - [awesome-vscode](https://github.com/viatsko/awesome-vscode) — Developer Tools — Public GitHub software project in Developer Tools.
 - [awesome-zsh-plugins](https://github.com/unixorn/awesome-zsh-plugins) — Other Software — Public GitHub software project in Other Software.
 - [awesomecicd](https://github.com/awsomecicd/awesomecicd) — Other Software — Public GitHub software project in Other Software.
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [caffeine](https://github.com/ben-manes/caffeine) — Libraries and Frameworks — A high performance caching library for Java
 - [calcite](https://github.com/apache/calcite) — Data and Databases — Public GitHub software project in Data and Databases.
 - [caprine](https://github.com/sindresorhus/caprine) — Desktop Applications — Public GitHub software project in Desktop Applications.
-- [casbin](https://github.com/apache/casbin) — Libraries and Frameworks — Apache Casbin: an authorization library that supports access control models like ACL, RBAC, ABAC.

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T18:38:40Z",
+  "generated_at": "2026-12-06T18:40:31Z",
   "projects": [
     {
       "repository_id": 976661020,
@@ -28643,6 +28643,245 @@
         "library"
       ],
       "url": "https://github.com/anthropics/claude-agent-sdk-python",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:40:13Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Web Applications",
+      "description": "Public GitHub software project in Web Applications.",
+      "name": "core",
+      "owner_id": 6128107,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:40:13Z",
+        "source_commit_sha": "cb2c2314e5e25e2c24aeac3083e052499bb959d6",
+        "source_file": "README.md",
+        "source_license": "MIT",
+        "source_repository": "vuejs/awesome-vue",
+        "source_url": "https://github.com/vuejs/awesome-vue"
+      },
+      "repository_id": 137078487,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "web"
+      ],
+      "url": "https://github.com/vuejs/core",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:40:13Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "language-tools",
+      "owner_id": 6128107,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:40:13Z",
+        "source_commit_sha": "cb2c2314e5e25e2c24aeac3083e052499bb959d6",
+        "source_file": "README.md",
+        "source_license": "MIT",
+        "source_repository": "vuejs/awesome-vue",
+        "source_url": "https://github.com/vuejs/awesome-vue"
+      },
+      "repository_id": 260554261,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "open-source"
+      ],
+      "url": "https://github.com/vuejs/language-tools",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:40:13Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "awesome-vite",
+      "owner_id": 65625612,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:40:13Z",
+        "source_commit_sha": "cb2c2314e5e25e2c24aeac3083e052499bb959d6",
+        "source_file": "README.md",
+        "source_license": "MIT",
+        "source_repository": "vuejs/awesome-vue",
+        "source_url": "https://github.com/vuejs/awesome-vue"
+      },
+      "repository_id": 289191277,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "awesome",
+        "awesome-list",
+        "vite",
+        "vitejs"
+      ],
+      "url": "https://github.com/vitejs/awesome-vite",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:40:13Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Developer Tools",
+      "description": "Public GitHub software project in Developer Tools.",
+      "name": "devtools",
+      "owner_id": 6128107,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:40:13Z",
+        "source_commit_sha": "cb2c2314e5e25e2c24aeac3083e052499bb959d6",
+        "source_file": "README.md",
+        "source_license": "MIT",
+        "source_repository": "vuejs/awesome-vue",
+        "source_url": "https://github.com/vuejs/awesome-vue"
+      },
+      "repository_id": 686004733,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "developer-tools"
+      ],
+      "url": "https://github.com/vuejs/devtools",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:40:13Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "unplugin-icons",
+      "owner_id": 143585159,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:40:13Z",
+        "source_commit_sha": "cb2c2314e5e25e2c24aeac3083e052499bb959d6",
+        "source_file": "README.md",
+        "source_license": "MIT",
+        "source_repository": "vuejs/awesome-vue",
+        "source_url": "https://github.com/vuejs/awesome-vue"
+      },
+      "repository_id": 324073430,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "iconify",
+        "icons",
+        "jsx",
+        "nuxt",
+        "react"
+      ],
+      "url": "https://github.com/unplugin/unplugin-icons",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:40:13Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Libraries and Frameworks",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "name": "vue-i18n",
+      "owner_id": 54627341,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:40:13Z",
+        "source_commit_sha": "cb2c2314e5e25e2c24aeac3083e052499bb959d6",
+        "source_file": "README.md",
+        "source_license": "MIT",
+        "source_repository": "vuejs/awesome-vue",
+        "source_url": "https://github.com/vuejs/awesome-vue"
+      },
+      "repository_id": 231953283,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "i18n",
+        "internationalization",
+        "library",
+        "plugin",
+        "vue"
+      ],
+      "url": "https://github.com/intlify/vue-i18n",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:40:13Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "todo-vue",
+      "owner_id": 127631748,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:40:13Z",
+        "source_commit_sha": "cb2c2314e5e25e2c24aeac3083e052499bb959d6",
+        "source_file": "README.md",
+        "source_license": "MIT",
+        "source_repository": "vuejs/awesome-vue",
+        "source_url": "https://github.com/vuejs/awesome-vue"
+      },
+      "repository_id": 1095370095,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "todovue",
+        "vue"
+      ],
+      "url": "https://github.com/TODOvue/todo-vue",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:40:13Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Web Applications",
+      "description": "Public GitHub software project in Web Applications.",
+      "name": "vue",
+      "owner_id": 6128107,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:40:13Z",
+        "source_commit_sha": "cb2c2314e5e25e2c24aeac3083e052499bb959d6",
+        "source_file": "README.md",
+        "source_license": "MIT",
+        "source_repository": "vuejs/awesome-vue",
+        "source_url": "https://github.com/vuejs/awesome-vue"
+      },
+      "repository_id": 11730342,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "framework",
+        "frontend",
+        "javascript",
+        "vue"
+      ],
+      "url": "https://github.com/vuejs/vue",
       "verification_status": "Discovered"
     }
   ]

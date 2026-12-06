@@ -2,6 +2,9 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [gruvbox](https://github.com/morhetz/gruvbox) — Other Software — Public GitHub software project in Other Software.
+- [h2database](https://github.com/h2database/h2database) — Data and Databases — Public GitHub software project in Data and Databases.
+- [haaukins](https://github.com/aau-network-security/haaukins) — Games — A Highly Accessible and Automated Virtualization Platform for Security Education
 - [hack-the-arch](https://github.com/mcpa-stlouis/hack-the-arch) — Other Software — Welcome to HackTheArch! A free open source scoring server for cyber Capture the Flag competitions!
 - [hapi-graphql](https://github.com/SimonDegraeve/hapi-graphql) — Other Software — Public GitHub software project in Other Software.
 - [hapi-plugin-graphiql](https://github.com/rse/hapi-plugin-graphiql) — Other Software — Public GitHub software project in Other Software.
@@ -99,6 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [kubernetes-failure-stories](https://github.com/hjacobs/kubernetes-failure-stories) — Other Software — Public GitHub software project in Other Software.
 - [labeler](https://github.com/actions/labeler) — Other Software — Public GitHub software project in Other Software.
 - [langchain](https://github.com/langchain-ai/langchain) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
-- [langchain4j](https://github.com/langchain4j/langchain4j) — Artificial Intelligence — LangChain4j is an idiomatic, open-source Java library for building LLM-powered applications on the JVM. It offers a unified API over popular LLM providers and vector stores, and makes implementing tool calling (including MCP support), agent
-- [langchaingo](https://github.com/tmc/langchaingo) — Artificial Intelligence — LangChain for Go, the easiest way to write LLM-based programs in Go
-- [langgraph](https://github.com/langchain-ai/langgraph) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.

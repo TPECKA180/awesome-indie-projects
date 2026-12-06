@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T18:38:40Z",
+  "generated_at": "2026-12-06T18:40:31Z",
   "category": "Web Applications",
   "offset": 0,
-  "count": 21,
+  "count": 23,
   "projects": [
     {
       "repository_id": 399171157,
@@ -138,6 +138,43 @@
         "source_license": "CC0-1.0",
         "source_repository": "mjhea0/awesome-fastapi",
         "source_url": "https://github.com/mjhea0/awesome-fastapi"
+      }
+    },
+    {
+      "repository_id": 137078487,
+      "name": "core",
+      "url": "https://github.com/vuejs/core",
+      "description": "Public GitHub software project in Web Applications.",
+      "github_description": "",
+      "category": "Web Applications",
+      "topics": [
+        "web"
+      ],
+      "github_topics": [
+        "web"
+      ],
+      "aip_tags": [
+        "web"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T18:40:13Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:40:13Z",
+        "source_commit_sha": "cb2c2314e5e25e2c24aeac3083e052499bb959d6",
+        "source_file": "README.md",
+        "source_license": "MIT",
+        "source_repository": "vuejs/awesome-vue",
+        "source_url": "https://github.com/vuejs/awesome-vue"
       }
     },
     {
@@ -943,6 +980,52 @@
         "source_license": "CC0-1.0",
         "source_repository": "mfornos/awesome-microservices",
         "source_url": "https://github.com/mfornos/awesome-microservices"
+      }
+    },
+    {
+      "repository_id": 11730342,
+      "name": "vue",
+      "url": "https://github.com/vuejs/vue",
+      "description": "Public GitHub software project in Web Applications.",
+      "github_description": "",
+      "category": "Web Applications",
+      "topics": [
+        "framework",
+        "frontend",
+        "javascript",
+        "vue"
+      ],
+      "github_topics": [
+        "framework",
+        "frontend",
+        "javascript",
+        "vue"
+      ],
+      "aip_tags": [
+        "framework",
+        "frontend",
+        "javascript",
+        "vue"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T18:40:13Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:40:13Z",
+        "source_commit_sha": "cb2c2314e5e25e2c24aeac3083e052499bb959d6",
+        "source_file": "README.md",
+        "source_license": "MIT",
+        "source_repository": "vuejs/awesome-vue",
+        "source_url": "https://github.com/vuejs/awesome-vue"
       }
     }
   ]

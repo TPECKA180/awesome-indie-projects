@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T18:38:40Z",
+  "generated_at": "2026-12-06T18:40:31Z",
   "category": "Developer Tools",
   "offset": 0,
-  "count": 90,
+  "count": 91,
   "projects": [
     {
       "repository_id": 46560339,
@@ -1150,6 +1150,43 @@
         "source_license": "CC0-1.0",
         "source_repository": "alebcay/awesome-shell",
         "source_url": "https://github.com/alebcay/awesome-shell"
+      }
+    },
+    {
+      "repository_id": 686004733,
+      "name": "devtools",
+      "url": "https://github.com/vuejs/devtools",
+      "description": "Public GitHub software project in Developer Tools.",
+      "github_description": "",
+      "category": "Developer Tools",
+      "topics": [
+        "developer-tools"
+      ],
+      "github_topics": [
+        "developer-tools"
+      ],
+      "aip_tags": [
+        "developer-tools"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T18:40:13Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:40:13Z",
+        "source_commit_sha": "cb2c2314e5e25e2c24aeac3083e052499bb959d6",
+        "source_file": "README.md",
+        "source_license": "MIT",
+        "source_repository": "vuejs/awesome-vue",
+        "source_url": "https://github.com/vuejs/awesome-vue"
       }
     },
     {

@@ -2,6 +2,10 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [openwhisk](https://github.com/apache/openwhisk) — Other Software — Public GitHub software project in Other Software.
+- [otellix](https://github.com/oluwajubelo1/otellix) — Artificial Intelligence — OpenTelemetry-native LLM cost tracking, per-user budgets and prompt analytics for Go, with a Laravel Go package and Gin, Echo and Fiber middleware.
+- [oto](https://github.com/ebitengine/oto) — Multimedia — ♪ A low-level library to play sound on multiple platforms ♪
+- [otp](https://github.com/erlang/otp) — Other Software — Public GitHub software project in Other Software.
 - [owner](https://github.com/matteobaccan/owner) — Other Software — Public GitHub software project in Other Software.
 - [padding-oracle-attacker](https://github.com/KishanBagaria/padding-oracle-attacker) — Security and Privacy — 🔓 CLI tool and library to execute padding oracle attacks easily, with support for concurrent network requests and an elegant UI.
 - [PAF](https://github.com/ClusterLabs/PAF) — Data and Databases — Public GitHub software project in Data and Databases.
@@ -98,7 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [setup-go](https://github.com/actions/setup-go) — Productivity — Public GitHub software project in Productivity.
 - [setup-node](https://github.com/actions/setup-node) — Productivity — Public GitHub software project in Productivity.
 - [setup-python](https://github.com/actions/setup-python) — Productivity — Public GitHub software project in Productivity.
-- [shadow](https://github.com/GradleUp/shadow) — Other Software — Gradle plugin for creating fat/uber JARs, transforming files, relocating packages, and optimizing with R8/ProGuard. The Gradle counterpart to Maven Shade Plugin.
-- [shardingsphere](https://github.com/apache/shardingsphere) — Data and Databases — Public GitHub software project in Data and Databases.
-- [shell-plus-plus](https://github.com/alexst07/shell-plus-plus) — Developer Tools — Public GitHub software project in Developer Tools.
-- [shellbags](https://github.com/williballenthin/shellbags) — Other Software — Cross-platform, open-source shellbag parser
