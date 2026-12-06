@@ -5,6 +5,7 @@ Generated from `data/catalog/projects.json`.
 - [devops-config-generator](https://github.com/Gohar01/devops-config-generator) — Other Software — Public GitHub software project in Other Software.
 - [direnv](https://github.com/direnv/direnv) — Developer Tools — Public GitHub software project in Developer Tools.
 - [dllinjector](https://github.com/OpenSecurityResearch/dllinjector) — Other Software — dll injection tool that implements various methods
+- [dnote](https://github.com/dnote/dnote) — Developer Tools — Public GitHub software project in Developer Tools.
 - [dnscat2](https://github.com/iagox86/dnscat2) — Other Software — Public GitHub software project in Other Software.
 - [do.sh](https://github.com/8gears/do.sh) — Developer Tools — Public GitHub software project in Developer Tools.
 - [docker-maven-plugin](https://github.com/fabric8io/docker-maven-plugin) — Other Software — Maven plugin for running and creating Docker images
@@ -19,17 +20,25 @@ Generated from `data/catalog/projects.json`.
 - [ergo](https://github.com/ergo-services/ergo) — Libraries and Frameworks — An actor-based Framework with network transparency for creating event-driven architecture in Golang. Inspired by Erlang. Zero dependencies.
 - [error-prone](https://github.com/google/error-prone) — Other Software — Catch common Java mistakes as compile-time errors
 - [error-prone-support](https://github.com/PicnicSupermarket/error-prone-support) — Other Software — Error Prone extensions: extra bug checkers and a large battery of Refaster rules.
+- [eureka](https://github.com/simeg/eureka) — Developer Tools — Public GitHub software project in Developer Tools.
 - [externalized-properties](https://github.com/joel-jeremy/externalized-properties) — Developer Tools — Public GitHub software project in Developer Tools.
+- [fasd](https://github.com/clvv/fasd) — Productivity — Public GitHub software project in Productivity.
 - [FastCSV](https://github.com/osiegmar/FastCSV) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [fbctf](https://github.com/facebookarchive/fbctf) — Security and Privacy — Platform to host Capture the Flag competitions
+- [fd](https://github.com/sharkdp/fd) — Developer Tools — Public GitHub software project in Developer Tools.
 - [featherduster](https://github.com/nccgroup/featherduster) — Security and Privacy — An automated, modular cryptanalysis tool; i.e., a Weapon of Math Destruction
 - [federation-jvm](https://github.com/apollographql/federation-jvm) — Other Software — Public GitHub software project in Other Software.
 - [fibratus](https://github.com/rabbitstack/fibratus) — Security and Privacy — Security sensor for realtime threat detection and protection
 - [flac](https://github.com/mewkiz/flac) — Libraries and Frameworks — Package flac provides access to FLAC (Free Lossless Audio Codec) streams.
 - [flare-vm](https://github.com/mandiant/flare-vm) — Other Software — A collection of software installations scripts for Windows systems that allows you to easily setup and maintain a reverse engineering environment on a VM.
 - [flink](https://github.com/apache/flink) — Data and Databases — Public GitHub software project in Data and Databases.
+- [foxy](https://github.com/s-p-k/foxy) — Developer Tools — Public GitHub software project in Developer Tools.
 - [fpm](https://github.com/jordansissel/fpm) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [frontend-maven-plugin](https://github.com/eirslett/frontend-maven-plugin) — Web Applications — "Maven-node-grunt-gulp-npm-node-plugin to end all maven-node-grunt-gulp-npm-plugins." A Maven plugin that downloads/installs Node and NPM locally, runs NPM install, Grunt, Gulp and/or Karma.
+- [fselect](https://github.com/jhspetersson/fselect) — Data and Databases — Public GitHub software project in Data and Databases.
+- [funky](https://github.com/bbugyi200/funky) — Developer Tools — Public GitHub software project in Developer Tools.
+- [fz.sh](https://github.com/johannjahng/fz.sh) — Developer Tools — Public GitHub software project in Developer Tools.
+- [fzf](https://github.com/junegunn/fzf) — Developer Tools — Public GitHub software project in Developer Tools.
 - [gaad](https://github.com/Comcast/gaad) — Multimedia — GAAD (Go Advanced Audio Decoder)
 - [game](https://github.com/xelenonz/game) — Games — ROP Wargame repository
 - [gef](https://github.com/hugsy/gef) — Security and Privacy — GEF (GDB Enhanced Features) - a modern experience for GDB with advanced debugging capabilities for exploit devs & reverse engineers on Linux
@@ -39,6 +48,7 @@ Generated from `data/catalog/projects.json`.
 - [gestalt](https://github.com/gestalt-config/gestalt) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [git-commit-id-maven-plugin](https://github.com/git-commit-id/git-commit-id-maven-plugin) — Developer Tools — Maven plugin which includes build-time git repository information into an POJO / \*.properties). Make your apps tell you which version exactly they were built from! Priceless in large distributed deployments... :-)
 - [github-vscode-theme](https://github.com/primer/github-vscode-theme) — Developer Tools — Public GitHub software project in Developer Tools.
+- [gitmux](https://github.com/arl/gitmux) — Developer Tools — Public GitHub software project in Developer Tools.
 - [gleann](https://github.com/tevfik/gleann) — Artificial Intelligence — A lightweight, high-performance AI/RAG workspace and autonomous agent framework implemented in Go. Inspired by the Leann RAG backend architecture
 - [go-aac](https://github.com/tphakala/go-aac) — Multimedia — Pure-Go AAC-LC encoder and decoder, ported from FFmpeg. No cgo.
 - [go-audio-resampler](https://github.com/tphakala/go-audio-resampler) — Multimedia — High-quality audio resampling library for Go, based on libsoxr. Polyphase FIR filtering with Kaiser window design, SIMD acceleration, and professional-grade quality.
@@ -92,13 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [ion](https://github.com/redox-os/ion) — Operating Systems — Public GitHub software project in Operating Systems.
 - [iTerm2-Color-Schemes](https://github.com/mbadolato/iTerm2-Color-Schemes) — Other Software — Public GitHub software project in Other Software.
 - [j2objc](https://github.com/google/j2objc) — Mobile Applications — Public GitHub software project in Mobile Applications.
-- [jackson-dataformats-text](https://github.com/FasterXML/jackson-dataformats-text) — Other Software — Public GitHub software project in Other Software.
-- [jacoco](https://github.com/jacoco/jacoco) — Libraries and Frameworks — :microscope: Java Code Coverage Library
-- [jacop](https://github.com/radsz/jacop) — Other Software — Public GitHub software project in Other Software.
-- [jadx](https://github.com/skylot/jadx) — Mobile Applications — Dex to Java decompiler
-- [jamjet](https://github.com/jamjet-labs/jamjet) — Artificial Intelligence — The open-source safety layer for AI agents — block unsafe tool calls, require approval, enforce budgets, audit, replay.
-- [jansi](https://github.com/fusesource/jansi) — Libraries and Frameworks — Jansi is a small java library that allows you to use ANSI escape sequences to format your console output which works even on windows.
-- [japicmp](https://github.com/siom79/japicmp) — Other Software — Comparison of two versions of a jar archive
-- [jar-cart](https://github.com/Sudhanshu-Ambastha/jar-cart) — Developer Tools — jar-cart, a lightning-fast, no-build Java dependency manager and CLI tool written in Go. Fetch, cache, and run .jar files instantly without Maven or Gradle.
-- [jargo](https://github.com/gojargo/jargo) — Artificial Intelligence — Real-time voice AI agents in Go: WebRTC, phone and LiveKit, STT → LLM → TTS or speech-to-speech, with turn-taking and barge-in. A Go port of Pipecat.
-- [java](https://github.com/kubernetes-client/java) — Libraries and Frameworks — Official Java client library for kubernetes

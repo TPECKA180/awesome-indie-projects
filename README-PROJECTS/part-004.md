@@ -2,6 +2,16 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [oidc](https://github.com/zitadel/oidc) — Libraries and Frameworks — Easy to use OpenID Connect client and server library written for Go and certified by the OpenID Foundation
+- [oksh](https://github.com/ibara/oksh) — Developer Tools — Public GitHub software project in Developer Tools.
+- [ollama](https://github.com/ollama/ollama) — Artificial Intelligence — Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.
+- [ollamafarm](https://github.com/presbrey/ollamafarm) — Other Software — Manage and use multiple Ollama instances with automatic offline detection/failover and model availability tracking
+- [one-dark-syntax](https://github.com/atom/one-dark-syntax) — Other Software — Public GitHub software project in Other Software.
+- [one-light-syntax](https://github.com/atom/one-light-syntax) — Other Software — Public GitHub software project in Other Software.
+- [one\_gadget](https://github.com/david942j/one_gadget) — Security and Privacy — The best tool for finding one gadget RCE in libc.so.6
+- [opencrud](https://github.com/opencrud/opencrud) — Data and Databases — Public GitHub software project in Data and Databases.
+- [OpenRefine](https://github.com/OpenRefine/OpenRefine) — Data and Databases — Public GitHub software project in Data and Databases.
+- [opentaint](https://github.com/seqra/opentaint) — Security and Privacy — The open source taint analysis engine. A formal dataflow analysis tool you can customize and self-host, built so AI agents drive your application security analysis without burning tokens on every scan. AI-ready open source alternative to Se
 - [otellix](https://github.com/oluwajubelo1/otellix) — Artificial Intelligence — OpenTelemetry-native LLM cost tracking, per-user budgets and prompt analytics for Go, with a Laravel Go package and Gin, Echo and Fiber middleware.
 - [oto](https://github.com/ebitengine/oto) — Multimedia — ♪ A low-level library to play sound on multiple platforms ♪
 - [owner](https://github.com/matteobaccan/owner) — Other Software — Public GitHub software project in Other Software.
@@ -92,13 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [v0lt](https://github.com/P1kachu/v0lt) — Security and Privacy — Security CTF Toolkit (Not maintained anymore)
 - [veewee](https://github.com/jedi4ever/veewee) — Other Software — Public GitHub software project in Other Software.
 - [vim-hybrid](https://github.com/w0ng/vim-hybrid) — Other Software — Public GitHub software project in Other Software.
-- [vim-monochrome](https://github.com/fxn/vim-monochrome) — Other Software — Public GitHub software project in Other Software.
-- [vim-tomorrow-theme](https://github.com/chriskempson/vim-tomorrow-theme) — Other Software — Public GitHub software project in Other Software.
-- [volatility](https://github.com/volatilityfoundation/volatility) — Libraries and Frameworks — An advanced memory forensics framework
-- [Voxray](https://github.com/Voxray-AI/Voxray) — Artificial Intelligence — Open-source real-time Voice AI infrastructure in Go. Stream audio via WebRTC or WebSocket, connect STT → LLM → TTS pipelines, and build scalable voice agents and conversational AI applications.
-- [w3af](https://github.com/andresriancho/w3af) — Security and Privacy — w3af: web application attack and audit framework, the open source web vulnerability scanner.
-- [wal](https://github.com/dylanaraps/wal) — Other Software — Public GitHub software project in Other Software.
-- [web-researcher-mcp](https://github.com/zoharbabin/web-researcher-mcp) — Artificial Intelligence — Search the web and primary sources, read full pages, and check every citation. MCP server for Claude, Cursor, Codex and more. Runs on your machine.
-- [wiredoctor](https://github.com/ddsha441981/wiredoctor) — Other Software — 🩺 Zero-intrusion runtime diagnostic and architectural analyzer for Spring Boot. Automatically detects cyclic dependencies, proxy overheads, and startup bottlenecks with an interactive physics-based HTML dashboard.
-- [xortool](https://github.com/hellman/xortool) — Security and Privacy — A tool to analyze multi-byte xor cipher
-- [yash](https://github.com/magicant/yash) — Developer Tools — Public GitHub software project in Developer Tools.

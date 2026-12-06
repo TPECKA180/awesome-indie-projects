@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T15:25:21Z",
+  "generated_at": "2026-12-06T15:34:33Z",
   "category": "Developer Tools",
   "offset": 0,
-  "count": 42,
+  "count": 50,
   "projects": [
     {
       "repository_id": 1263888224,
@@ -865,6 +865,55 @@
       }
     },
     {
+      "repository_id": 86756976,
+      "name": "dnote",
+      "url": "https://github.com/dnote/dnote",
+      "description": "Public GitHub software project in Developer Tools.",
+      "github_description": "",
+      "category": "Developer Tools",
+      "topics": [
+        "agentic-coding",
+        "claude",
+        "cli",
+        "command-line-tool",
+        "developer-tools"
+      ],
+      "github_topics": [
+        "agentic-coding",
+        "claude",
+        "cli",
+        "command-line-tool",
+        "developer-tools"
+      ],
+      "aip_tags": [
+        "agentic-coding",
+        "claude",
+        "cli",
+        "command-line-tool",
+        "developer-tools"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T15:34:16Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T15:34:16Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      }
+    },
+    {
       "repository_id": 139195792,
       "name": "do.sh",
       "url": "https://github.com/8gears/do.sh",
@@ -914,6 +963,55 @@
       }
     },
     {
+      "repository_id": 111455319,
+      "name": "eureka",
+      "url": "https://github.com/simeg/eureka",
+      "description": "Public GitHub software project in Developer Tools.",
+      "github_description": "",
+      "category": "Developer Tools",
+      "topics": [
+        "cli",
+        "command-line",
+        "idea",
+        "ideas",
+        "productivity"
+      ],
+      "github_topics": [
+        "cli",
+        "command-line",
+        "idea",
+        "ideas",
+        "productivity"
+      ],
+      "aip_tags": [
+        "cli",
+        "command-line",
+        "idea",
+        "ideas",
+        "productivity"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T15:34:16Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T15:34:16Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      }
+    },
+    {
       "repository_id": 422685668,
       "name": "externalized-properties",
       "url": "https://github.com/joel-jeremy/externalized-properties",
@@ -951,6 +1049,251 @@
         "source_license": "CC-BY-SA-4.0",
         "source_repository": "akullpp/awesome-java",
         "source_url": "https://github.com/akullpp/awesome-java"
+      }
+    },
+    {
+      "repository_id": 90793418,
+      "name": "fd",
+      "url": "https://github.com/sharkdp/fd",
+      "description": "Public GitHub software project in Developer Tools.",
+      "github_description": "",
+      "category": "Developer Tools",
+      "topics": [
+        "cli",
+        "command-line",
+        "filesystem",
+        "hacktoberfest",
+        "regex"
+      ],
+      "github_topics": [
+        "cli",
+        "command-line",
+        "filesystem",
+        "hacktoberfest",
+        "regex"
+      ],
+      "aip_tags": [
+        "cli",
+        "command-line",
+        "filesystem",
+        "hacktoberfest",
+        "regex"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T15:34:16Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T15:34:16Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      }
+    },
+    {
+      "repository_id": 14831231,
+      "name": "foxy",
+      "url": "https://github.com/s-p-k/foxy",
+      "description": "Public GitHub software project in Developer Tools.",
+      "github_description": "",
+      "category": "Developer Tools",
+      "topics": [
+        "bookmark",
+        "chrome",
+        "cli",
+        "dmenu",
+        "firefox"
+      ],
+      "github_topics": [
+        "bookmark",
+        "chrome",
+        "cli",
+        "dmenu",
+        "firefox"
+      ],
+      "aip_tags": [
+        "bookmark",
+        "chrome",
+        "cli",
+        "dmenu",
+        "firefox"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T15:34:16Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T15:34:16Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      }
+    },
+    {
+      "repository_id": 84404550,
+      "name": "funky",
+      "url": "https://github.com/bbugyi200/funky",
+      "description": "Public GitHub software project in Developer Tools.",
+      "github_description": "",
+      "category": "Developer Tools",
+      "topics": [
+        "aliases",
+        "bash",
+        "function",
+        "linux",
+        "shell"
+      ],
+      "github_topics": [
+        "aliases",
+        "bash",
+        "function",
+        "linux",
+        "shell"
+      ],
+      "aip_tags": [
+        "aliases",
+        "bash",
+        "function",
+        "linux",
+        "shell"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T15:34:16Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T15:34:16Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      }
+    },
+    {
+      "repository_id": 85383270,
+      "name": "fz.sh",
+      "url": "https://github.com/johannjahng/fz.sh",
+      "description": "Public GitHub software project in Developer Tools.",
+      "github_description": "",
+      "category": "Developer Tools",
+      "topics": [
+        "autocompletion",
+        "autojump",
+        "bash",
+        "bash-completion",
+        "cd"
+      ],
+      "github_topics": [
+        "autocompletion",
+        "autojump",
+        "bash",
+        "bash-completion",
+        "cd"
+      ],
+      "aip_tags": [
+        "autocompletion",
+        "autojump",
+        "bash",
+        "bash-completion",
+        "cd"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T15:34:16Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T15:34:16Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      }
+    },
+    {
+      "repository_id": 13807606,
+      "name": "fzf",
+      "url": "https://github.com/junegunn/fzf",
+      "description": "Public GitHub software project in Developer Tools.",
+      "github_description": "",
+      "category": "Developer Tools",
+      "topics": [
+        "bash",
+        "cli",
+        "fish",
+        "fzf",
+        "go"
+      ],
+      "github_topics": [
+        "bash",
+        "cli",
+        "fish",
+        "fzf",
+        "go"
+      ],
+      "aip_tags": [
+        "bash",
+        "cli",
+        "fish",
+        "fzf",
+        "go"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T15:34:16Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T15:34:16Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
       }
     },
     {
@@ -1044,6 +1387,55 @@
         "source_license": "CC0-1.0",
         "source_repository": "bnb/awesome-hyper",
         "source_url": "https://github.com/bnb/awesome-hyper"
+      }
+    },
+    {
+      "repository_id": 217990741,
+      "name": "gitmux",
+      "url": "https://github.com/arl/gitmux",
+      "description": "Public GitHub software project in Developer Tools.",
+      "github_description": "",
+      "category": "Developer Tools",
+      "topics": [
+        "bash",
+        "cli",
+        "fish",
+        "git",
+        "tmux"
+      ],
+      "github_topics": [
+        "bash",
+        "cli",
+        "fish",
+        "git",
+        "tmux"
+      ],
+      "aip_tags": [
+        "bash",
+        "cli",
+        "fish",
+        "git",
+        "tmux"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T15:34:16Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T15:34:16Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
       }
     },
     {
