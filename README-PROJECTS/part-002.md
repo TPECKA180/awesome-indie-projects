@@ -78,6 +78,7 @@ Generated from `data/catalog/projects.json`.
 - [libformatstr](https://github.com/hellman/libformatstr) — Other Software — Simplify format string exploitation.
 - [librectf](https://github.com/easyctf/librectf) — Security and Privacy — CTF in a box. Minimal setup required. (not production-ready yet)
 - [liter-llm](https://github.com/xberg-io/liter-llm) — Artificial Intelligence — One API for every LLM: 170+ providers through one client, with a Rust core and native bindings for every major language.
+- [Living Planet](https://github.com/TPECKA180/living-planet) — Artificial Intelligence — Живая планета — локальная AI-стратегия: государства, экономика, дипломатия и войны через подключение модели в папке models. Сайт с трансляцией : https://living-planet-global-observatory.branchingdragonfly2.chatgpt.site/
 - [LocalAI](https://github.com/mudler/LocalAI) — Artificial Intelligence — LocalAI is the open-source AI engine. Run any model - LLMs, vision, voice, image, video - on any hardware. No GPU required.
 - [localaik](https://github.com/harshaneel/localaik) — Artificial Intelligence — localaik is a local compatibility server for a subset of the Gemini and OpenAI APIs. Run one container locally, point your SDK to it, and the proxy serves both protocol shapes on the same port for tests and development.
 - [loginsrv](https://github.com/qvest-digital/loginsrv) — Other Software — JWT login microservice with plugable backends such as OAuth2, Google, Github, htpasswd, osiam, ..
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [motherfucking-ctf](https://github.com/andreafioraldi/motherfucking-ctf) — Security and Privacy — What do we say to JavaScript? Not today! motherfuckingwebsite.com inspired CTF platform.
 - [music-theory](https://github.com/go-music-theory/music-theory) — Multimedia — Go models of Note, Scale, Chord and Key
 - [MutabilityDetector](https://github.com/MutabilityDetector/MutabilityDetector) — Other Software — Lightweight analysis tool for detecting mutability in Java classes
-- [NightShade](https://github.com/akama/NightShade) — Libraries and Frameworks — A simple capture the flag framework.

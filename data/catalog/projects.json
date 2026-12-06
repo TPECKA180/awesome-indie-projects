@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T18:33:27Z",
+  "generated_at": "2026-12-06T09:01:36Z",
   "projects": [
     {
       "repository_id": 976661020,
@@ -15751,6 +15751,49 @@
         "name": "Unknown",
         "spdx_id": "Unknown"
       }
+    },
+    {
+      "added_at": "2026-12-06T09:01:36Z",
+      "author_login": "TPECKA180",
+      "author_profile_url": "https://github.com/TPECKA180",
+      "author_user_id": 350457386,
+      "category": "Artificial Intelligence",
+      "description": "An experimental multi-agent AI civilization simulator exploring autonomous decision-making, diplomacy, economics, cooperation and conflict using local LLMs.",
+      "github_description": "Живая планета  — локальная AI-стратегия: государства, экономика, дипломатия и войны через подключение модели в папке models. Сайт с трансляцией : https://living-planet-global-observatory.branchingdragonfly2.chatgpt.site/",
+      "github_topics": [
+        "ai-agents",
+        "ai-game",
+        "artificial-intelligence",
+        "diplomacy",
+        "game-development",
+        "grand-strategy",
+        "llm",
+        "local-llm",
+        "procedural-generation",
+        "pygame",
+        "python",
+        "simulation-game",
+        "strategy-game"
+      ],
+      "languages": [
+        "Batchfile",
+        "CSS",
+        "HTML",
+        "Inno Setup",
+        "JavaScript",
+        "Python"
+      ],
+      "license": {
+        "name": "Other",
+        "spdx_id": "NOASSERTION"
+      },
+      "name": "Living Planet",
+      "repository_id": 1440178814,
+      "status": "active",
+      "topics": [
+        "artificial-intelligence"
+      ],
+      "url": "https://github.com/TPECKA180/living-planet"
     }
   ]
 }

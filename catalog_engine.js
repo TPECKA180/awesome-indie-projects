@@ -97,7 +97,7 @@
     const signal = controller.signal;
     page = 0;
     const queryTerms = terms(byId("search").value);
-    const tags = [...new Set([...selectedTags, ...byId("topic").value.split(",").map(normalize).filter(Boolean)])];
+    const tags = [...new Set([...selectedTags, ...byId("topic").value.split(/[,\s]+/).map(normalize).filter(Boolean)])];
     const mode = byId("match-mode").checked ? "or" : "and";
     const status = byId("search-status");
     status.textContent = "Searching the catalog…";
@@ -164,7 +164,7 @@
   }
   async function suggest(inputId, kind, listId) {
     if (!manifest) return;
-    const query = normalize(byId(inputId).value.split(",").pop());
+    const query = normalize(byId(inputId).value.split(/[,\s]+/).pop());
     if (query.length < 1) return;
     try {
       let values;
@@ -200,9 +200,9 @@
   }
   function addTag() {
     const input = byId("topic");
-    const tag = normalize(input.value.split(",").pop());
-    if (!tag) return;
-    selectedTags.add(tag);
+    const tags = input.value.split(/[,\s]+/).map(normalize).filter(Boolean);
+    if (!tags.length) return;
+    for (const tag of tags) selectedTags.add(tag);
     input.value = "";
     renderSelectedTags();
     runSearch();
