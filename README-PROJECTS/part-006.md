@@ -2,15 +2,24 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [repmgr](https://github.com/EnterpriseDB/repmgr) — Data and Databases — Public GitHub software project in Data and Databases.
+- [resh](https://github.com/curusarn/resh) — Desktop Applications — Public GitHub software project in Desktop Applications.
+- [revapi](https://github.com/revapi/revapi) — Libraries and Frameworks — Revapi is an API analysis and change tracking tool written in Java. Its focus is mainly on Java language itself but it has been specifically designed to not be limited to just Java. API is much more than just java classes - also various con
+- [rewrite](https://github.com/openrewrite/rewrite) — Other Software — Automated mass refactoring of source code.
+- [ripgrep](https://github.com/BurntSushi/ripgrep) — Developer Tools — Public GitHub software project in Developer Tools.
+- [RoaringBitmap](https://github.com/RoaringBitmap/RoaringBitmap) — Other Software — Public GitHub software project in Other Software.
+- [rocks.nvim](https://github.com/lumen-oss/rocks.nvim) — Developer Tools — Public GitHub software project in Developer Tools.
 - [RootTheBox](https://github.com/moloch--/RootTheBox) — Security and Privacy — A Game of Hackers (CTF Scoreboard & Game Manager)
 - [ROPgadget](https://github.com/JonathanSalwan/ROPgadget) — Other Software — This tool lets you search your gadgets on your binaries to facilitate your ROP exploitation. ROPgadget supports ELF, PE and Mach-O format on x86, x64, ARM, ARM64, PowerPC, SPARC, MIPS, RISC-V 64, and RISC-V Compressed architectures.
 - [roseau](https://github.com/alien-tools/roseau) — Libraries and Frameworks — Fast and accurate API breaking change and compatibility analysis of Java libraries.
 - [routex](https://github.com/Ad3bay0c/routex) — Artificial Intelligence — Lightweight AI agent runtime for Go. Define multi-agent crews in YAML, run them with goroutines and channels, and let the runtime handle scheduling, parallelism, retries, and observability — without leaving the Go ecosystem.
 - [RsaCtfTool](https://github.com/RsaCtfTool/RsaCtfTool) — Security and Privacy — RSA attack tool (mainly for ctf) - retrieve private key from weak public key and/or uncipher data
 - [rsatool](https://github.com/ius/rsatool) — Other Software — rsatool can be used to calculate RSA and RSA-CRT parameters
+- [rtc3test](https://github.com/aaaaaa123456789/rtc3test) — Games — Public GitHub software project in Games.
 - [run-book-template](https://github.com/SkeltonThatcher/run-book-template) — Other Software — Public GitHub software project in Other Software.
 - [runner](https://github.com/actions/runner) — Other Software — Public GitHub software project in Other Software.
 - [runner-images](https://github.com/actions/runner-images) — Other Software — Public GitHub software project in Other Software.
+- [SameSuite](https://github.com/LIJI32/SameSuite) — Games — Public GitHub software project in Games.
 - [scalecube-services](https://github.com/scalecube/scalecube-services) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [scorebot](https://github.com/legitbs/scorebot) — Other Software — Public GitHub software project in Other Software.
 - [scriptella-etl](https://github.com/scriptella/scriptella-etl) — Data and Databases — Public GitHub software project in Data and Databases.
@@ -93,12 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [vim-tomorrow-theme](https://github.com/chriskempson/vim-tomorrow-theme) — Other Software — Public GitHub software project in Other Software.
 - [volatility](https://github.com/volatilityfoundation/volatility) — Libraries and Frameworks — An advanced memory forensics framework
 - [Voxray](https://github.com/Voxray-AI/Voxray) — Artificial Intelligence — Open-source real-time Voice AI infrastructure in Go. Stream audio via WebRTC or WebSocket, connect STT → LLM → TTS pipelines, and build scalable voice agents and conversational AI applications.
-- [w3af](https://github.com/andresriancho/w3af) — Security and Privacy — w3af: web application attack and audit framework, the open source web vulnerability scanner.
-- [wal](https://github.com/dylanaraps/wal) — Other Software — Public GitHub software project in Other Software.
-- [web-researcher-mcp](https://github.com/zoharbabin/web-researcher-mcp) — Artificial Intelligence — Search the web and primary sources, read full pages, and check every citation. MCP server for Claude, Cursor, Codex and more. Runs on your machine.
-- [wiredoctor](https://github.com/ddsha441981/wiredoctor) — Other Software — 🩺 Zero-intrusion runtime diagnostic and architectural analyzer for Spring Boot. Automatically detects cyclic dependencies, proxy overheads, and startup bottlenecks with an interactive physics-based HTML dashboard.
-- [wormhole4j](https://github.com/komamitsu/wormhole4j) — Other Software — Public GitHub software project in Other Software.
-- [xortool](https://github.com/hellman/xortool) — Security and Privacy — A tool to analyze multi-byte xor cipher
-- [yash](https://github.com/magicant/yash) — Developer Tools — Public GitHub software project in Developer Tools.
-- [yersinia](https://github.com/tomac/yersinia) — Libraries and Frameworks — A framework for layer 2 attacks
-- [z3](https://github.com/Z3Prover/z3) — Other Software — The Z3 Theorem Prover

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T18:09:33Z",
-  "count": 603,
+  "generated_at": "2026-12-06T18:11:33Z",
+  "count": 612,
   "shard_size": 500,
   "categories": [
     {
@@ -80,11 +80,11 @@
     {
       "category": "Games",
       "slug": "games",
-      "count": 5,
+      "count": 10,
       "shards": [
         {
           "path": "data/catalog/shards/games-0001.json",
-          "count": 5
+          "count": 10
         }
       ]
     },
@@ -152,11 +152,11 @@
     {
       "category": "Other Software",
       "slug": "other-software",
-      "count": 214,
+      "count": 218,
       "shards": [
         {
           "path": "data/catalog/shards/other-software-0001.json",
-          "count": 214
+          "count": 218
         }
       ]
     },

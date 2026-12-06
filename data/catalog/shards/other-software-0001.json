@@ -1,10 +1,50 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T18:09:33Z",
+  "generated_at": "2026-12-06T18:11:33Z",
   "category": "Other Software",
   "offset": 0,
-  "count": 214,
+  "count": 218,
   "projects": [
+    {
+      "repository_id": 132848090,
+      "name": "240p-test-mini",
+      "url": "https://github.com/pinobatch/240p-test-mini",
+      "description": "Public GitHub software project in Other Software.",
+      "github_description": "",
+      "category": "Other Software",
+      "topics": [
+        "gameboy",
+        "nes"
+      ],
+      "github_topics": [
+        "gameboy",
+        "nes"
+      ],
+      "aip_tags": [
+        "gameboy",
+        "nes"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T18:11:14Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:11:14Z",
+        "source_commit_sha": "ce51ba2f7c6e44d8e4018379e07b205e3bfcd023",
+        "source_file": "README.md",
+        "source_license": "GPL-3.0",
+        "source_repository": "gbdev/awesome-gbdev",
+        "source_url": "https://github.com/gbdev/awesome-gbdev"
+      }
+    },
     {
       "repository_id": 51648174,
       "name": "30DaysofSwift",
@@ -2578,6 +2618,80 @@
         "source_license": "CC0-1.0",
         "discovered_at": "2026-12-05T15:37:49Z",
         "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 573396262,
+      "name": "gameboy-doctor",
+      "url": "https://github.com/robert/gameboy-doctor",
+      "description": "Public GitHub software project in Other Software.",
+      "github_description": "",
+      "category": "Other Software",
+      "topics": [
+        "gameboy-emulator"
+      ],
+      "github_topics": [
+        "gameboy-emulator"
+      ],
+      "aip_tags": [
+        "gameboy-emulator"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T18:11:14Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:11:14Z",
+        "source_commit_sha": "ce51ba2f7c6e44d8e4018379e07b205e3bfcd023",
+        "source_file": "README.md",
+        "source_license": "GPL-3.0",
+        "source_repository": "gbdev/awesome-gbdev",
+        "source_url": "https://github.com/gbdev/awesome-gbdev"
+      }
+    },
+    {
+      "repository_id": 144439356,
+      "name": "Gameboy-MBC5-MBC1-Hybrid",
+      "url": "https://github.com/insidegadgets/Gameboy-MBC5-MBC1-Hybrid",
+      "description": "Public GitHub software project in Other Software.",
+      "github_description": "",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "github_topics": [
+        "open-source"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T18:11:14Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:11:14Z",
+        "source_commit_sha": "ce51ba2f7c6e44d8e4018379e07b205e3bfcd023",
+        "source_file": "README.md",
+        "source_license": "GPL-3.0",
+        "source_repository": "gbdev/awesome-gbdev",
+        "source_url": "https://github.com/gbdev/awesome-gbdev"
       }
     },
     {
@@ -6402,6 +6516,43 @@
         "source_license": "CC-BY-SA-4.0",
         "discovered_at": "2026-12-05T15:28:48Z",
         "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 76132269,
+      "name": "NekoCart-GB",
+      "url": "https://github.com/zephray/NekoCart-GB",
+      "description": "Public GitHub software project in Other Software.",
+      "github_description": "",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "github_topics": [
+        "open-source"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T18:11:14Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:11:14Z",
+        "source_commit_sha": "ce51ba2f7c6e44d8e4018379e07b205e3bfcd023",
+        "source_file": "README.md",
+        "source_license": "GPL-3.0",
+        "source_repository": "gbdev/awesome-gbdev",
+        "source_url": "https://github.com/gbdev/awesome-gbdev"
       }
     },
     {

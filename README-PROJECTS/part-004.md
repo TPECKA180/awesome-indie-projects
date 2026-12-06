@@ -2,6 +2,9 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [java-genai](https://github.com/googleapis/java-genai) — Artificial Intelligence — Google Gen AI Java SDK provides an interface for developers to integrate Google's generative models into their Java applications.
+- [java-operator-sdk](https://github.com/operator-framework/java-operator-sdk) — Libraries and Frameworks — Java SDK for building Kubernetes Operators
+- [java-sdk](https://github.com/modelcontextprotocol/java-sdk) — Libraries and Frameworks — The official Java SDK for Model Context Protocol servers and clients. Maintained in collaboration with Spring AI
 - [javacc](https://github.com/javacc/javacc) — Other Software — Public GitHub software project in Other Software.
 - [javacv](https://github.com/bytedeco/javacv) — Other Software — Public GitHub software project in Other Software.
 - [Javadoc-publisher.yml](https://github.com/MathieuSoysal/Javadoc-publisher.yml) — Other Software — Generate Javadoc from your maven/gradle project and deploy it with GitHub Page.
@@ -85,6 +88,7 @@ Generated from `data/catalog/projects.json`.
 - [maven-wrapper](https://github.com/apache/maven-wrapper) — Other Software — Apache Maven Wrapper
 - [mcfly](https://github.com/cantino/mcfly) — Developer Tools — Public GitHub software project in Developer Tools.
 - [mcp-go](https://github.com/mark3labs/mcp-go) — Artificial Intelligence — A Go implementation of the Model Context Protocol (MCP), enabling seamless integration between LLM applications and external data sources and tools.
+- [mealybug-tearoom-tests](https://github.com/mattcurrie/mealybug-tearoom-tests) — Games — Public GitHub software project in Games.
 - [melange](https://github.com/pthm/melange) — Data and Databases — OpenFGA-to-PostgreSQL authorization compiler. Generates specialized SQL functions from .fga schemas that query your existing tables. Zero sync, always consistent.
 - [mellivora](https://github.com/Nakiami/mellivora) — Security and Privacy — Mellivora is a CTF engine written in PHP
 - [metasploit-framework](https://github.com/rapid7/metasploit-framework) — Libraries and Frameworks — Metasploit Framework
@@ -98,7 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [mkctf](https://github.com/koromodako/mkctf) — Security and Privacy — A CTF framework to create, build, deploy and monitor challenges
 - [mksh-cvs2git](https://github.com/mirabilos/mksh-cvs2git) — Mobile Applications — Public GitHub software project in Mobile Applications.
 - [modelmapper](https://github.com/modelmapper/modelmapper) — Other Software — Intelligent object mapping
-- [modernizer-maven-plugin](https://github.com/gaul/modernizer-maven-plugin) — Other Software — Detect uses of legacy Java APIs
-- [molecule](https://github.com/cashapp/molecule) — Other Software — Public GitHub software project in Other Software.
-- [motherfucking-ctf](https://github.com/andreafioraldi/motherfucking-ctf) — Security and Privacy — What do we say to JavaScript? Not today! motherfuckingwebsite.com inspired CTF platform.
-- [MPAndroidChart](https://github.com/PhilJay/MPAndroidChart) — Mobile Applications — Public GitHub software project in Mobile Applications.

@@ -3,6 +3,7 @@
 Generated from `data/catalog/projects.json`.
 
 - [1backend](https://github.com/1backend/1backend) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
+- [240p-test-mini](https://github.com/pinobatch/240p-test-mini) — Other Software — Public GitHub software project in Other Software.
 - [30DaysofSwift](https://github.com/allenwong/30DaysofSwift) — Other Software — Public GitHub software project in Other Software.
 - [a2a-java](https://github.com/a2aproject/a2a-java) — Artificial Intelligence — Official Java SDK for the Agent2Agent (A2A) Protocol
 - [about-swift](https://github.com/NicolaLancellotti/about-swift) — Other Software — Public GitHub software project in Other Software.
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [claude-code-go](https://github.com/lancekrogers/claude-code-go) — Artificial Intelligence — Go SDK for Anthropic Claude Code CLI – unofficial Claude Code Go agent SDK
 - [clear-config-java](https://github.com/japgolly/clear-config-java) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [clickhouse-java](https://github.com/ClickHouse/clickhouse-java) — Other Software — Public GitHub software project in Other Software.
-- [CloudClip](https://github.com/skywind3000/CloudClip) — Other Software — Public GitHub software project in Other Software.

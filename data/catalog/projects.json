@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T18:09:33Z",
+  "generated_at": "2026-12-06T18:11:33Z",
   "projects": [
     {
       "repository_id": 976661020,
@@ -25239,6 +25239,265 @@
         "docker"
       ],
       "url": "https://github.com/Portabase/portabase",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:11:14Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "NekoCart-GB",
+      "owner_id": 5101637,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:11:14Z",
+        "source_commit_sha": "ce51ba2f7c6e44d8e4018379e07b205e3bfcd023",
+        "source_file": "README.md",
+        "source_license": "GPL-3.0",
+        "source_repository": "gbdev/awesome-gbdev",
+        "source_url": "https://github.com/gbdev/awesome-gbdev"
+      },
+      "repository_id": 76132269,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "open-source"
+      ],
+      "url": "https://github.com/zephray/NekoCart-GB",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:11:14Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "Gameboy-MBC5-MBC1-Hybrid",
+      "owner_id": 9656315,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:11:14Z",
+        "source_commit_sha": "ce51ba2f7c6e44d8e4018379e07b205e3bfcd023",
+        "source_file": "README.md",
+        "source_license": "GPL-3.0",
+        "source_repository": "gbdev/awesome-gbdev",
+        "source_url": "https://github.com/gbdev/awesome-gbdev"
+      },
+      "repository_id": 144439356,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "open-source"
+      ],
+      "url": "https://github.com/insidegadgets/Gameboy-MBC5-MBC1-Hybrid",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:11:14Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Games",
+      "description": "Public GitHub software project in Games.",
+      "name": "pushpin",
+      "owner_id": 76612,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:11:14Z",
+        "source_commit_sha": "ce51ba2f7c6e44d8e4018379e07b205e3bfcd023",
+        "source_file": "README.md",
+        "source_license": "GPL-3.0",
+        "source_repository": "gbdev/awesome-gbdev",
+        "source_url": "https://github.com/gbdev/awesome-gbdev"
+      },
+      "repository_id": 7246636,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "games"
+      ],
+      "url": "https://github.com/bwhitman/pushpin",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:11:14Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Games",
+      "description": "Public GitHub software project in Games.",
+      "name": "PyBoy",
+      "owner_id": 5528170,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:11:14Z",
+        "source_commit_sha": "ce51ba2f7c6e44d8e4018379e07b205e3bfcd023",
+        "source_file": "README.md",
+        "source_license": "GPL-3.0",
+        "source_repository": "gbdev/awesome-gbdev",
+        "source_url": "https://github.com/gbdev/awesome-gbdev"
+      },
+      "repository_id": 36501634,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "cython",
+        "emulator",
+        "gameboy",
+        "gameboy-emulator",
+        "gameboy-emulator-library"
+      ],
+      "url": "https://github.com/Baekalfen/PyBoy",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:11:14Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "gameboy-doctor",
+      "owner_id": 1565857,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:11:14Z",
+        "source_commit_sha": "ce51ba2f7c6e44d8e4018379e07b205e3bfcd023",
+        "source_file": "README.md",
+        "source_license": "GPL-3.0",
+        "source_repository": "gbdev/awesome-gbdev",
+        "source_url": "https://github.com/gbdev/awesome-gbdev"
+      },
+      "repository_id": 573396262,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "gameboy-emulator"
+      ],
+      "url": "https://github.com/robert/gameboy-doctor",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:11:14Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Games",
+      "description": "Public GitHub software project in Games.",
+      "name": "SameSuite",
+      "owner_id": 2345928,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:11:14Z",
+        "source_commit_sha": "ce51ba2f7c6e44d8e4018379e07b205e3bfcd023",
+        "source_file": "README.md",
+        "source_license": "GPL-3.0",
+        "source_repository": "gbdev/awesome-gbdev",
+        "source_url": "https://github.com/gbdev/awesome-gbdev"
+      },
+      "repository_id": 147931074,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "games"
+      ],
+      "url": "https://github.com/LIJI32/SameSuite",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:11:14Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Games",
+      "description": "Public GitHub software project in Games.",
+      "name": "mealybug-tearoom-tests",
+      "owner_id": 455505,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:11:14Z",
+        "source_commit_sha": "ce51ba2f7c6e44d8e4018379e07b205e3bfcd023",
+        "source_file": "README.md",
+        "source_license": "GPL-3.0",
+        "source_repository": "gbdev/awesome-gbdev",
+        "source_url": "https://github.com/gbdev/awesome-gbdev"
+      },
+      "repository_id": 131109826,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "game-boy",
+        "gameboy",
+        "gameboy-emulator"
+      ],
+      "url": "https://github.com/mattcurrie/mealybug-tearoom-tests",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:11:14Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "240p-test-mini",
+      "owner_id": 13617183,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:11:14Z",
+        "source_commit_sha": "ce51ba2f7c6e44d8e4018379e07b205e3bfcd023",
+        "source_file": "README.md",
+        "source_license": "GPL-3.0",
+        "source_repository": "gbdev/awesome-gbdev",
+        "source_url": "https://github.com/gbdev/awesome-gbdev"
+      },
+      "repository_id": 132848090,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "gameboy",
+        "nes"
+      ],
+      "url": "https://github.com/pinobatch/240p-test-mini",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:11:14Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Games",
+      "description": "Public GitHub software project in Games.",
+      "name": "rtc3test",
+      "owner_id": 6129020,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:11:14Z",
+        "source_commit_sha": "ce51ba2f7c6e44d8e4018379e07b205e3bfcd023",
+        "source_file": "README.md",
+        "source_license": "GPL-3.0",
+        "source_repository": "gbdev/awesome-gbdev",
+        "source_url": "https://github.com/gbdev/awesome-gbdev"
+      },
+      "repository_id": 292145784,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "games"
+      ],
+      "url": "https://github.com/aaaaaa123456789/rtc3test",
       "verification_status": "Discovered"
     }
   ]

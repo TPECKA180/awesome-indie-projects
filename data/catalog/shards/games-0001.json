@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T18:09:33Z",
+  "generated_at": "2026-12-06T18:11:33Z",
   "category": "Games",
   "offset": 0,
-  "count": 5,
+  "count": 10,
   "projects": [
     {
       "repository_id": 161929146,
@@ -219,6 +219,209 @@
         "source_license": "CC0-1.0",
         "discovered_at": "2026-12-05T15:37:49Z",
         "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 131109826,
+      "name": "mealybug-tearoom-tests",
+      "url": "https://github.com/mattcurrie/mealybug-tearoom-tests",
+      "description": "Public GitHub software project in Games.",
+      "github_description": "",
+      "category": "Games",
+      "topics": [
+        "game-boy",
+        "gameboy",
+        "gameboy-emulator"
+      ],
+      "github_topics": [
+        "game-boy",
+        "gameboy",
+        "gameboy-emulator"
+      ],
+      "aip_tags": [
+        "game-boy",
+        "gameboy",
+        "gameboy-emulator"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T18:11:14Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:11:14Z",
+        "source_commit_sha": "ce51ba2f7c6e44d8e4018379e07b205e3bfcd023",
+        "source_file": "README.md",
+        "source_license": "GPL-3.0",
+        "source_repository": "gbdev/awesome-gbdev",
+        "source_url": "https://github.com/gbdev/awesome-gbdev"
+      }
+    },
+    {
+      "repository_id": 7246636,
+      "name": "pushpin",
+      "url": "https://github.com/bwhitman/pushpin",
+      "description": "Public GitHub software project in Games.",
+      "github_description": "",
+      "category": "Games",
+      "topics": [
+        "games"
+      ],
+      "github_topics": [
+        "games"
+      ],
+      "aip_tags": [
+        "games"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T18:11:14Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:11:14Z",
+        "source_commit_sha": "ce51ba2f7c6e44d8e4018379e07b205e3bfcd023",
+        "source_file": "README.md",
+        "source_license": "GPL-3.0",
+        "source_repository": "gbdev/awesome-gbdev",
+        "source_url": "https://github.com/gbdev/awesome-gbdev"
+      }
+    },
+    {
+      "repository_id": 36501634,
+      "name": "PyBoy",
+      "url": "https://github.com/Baekalfen/PyBoy",
+      "description": "Public GitHub software project in Games.",
+      "github_description": "",
+      "category": "Games",
+      "topics": [
+        "cython",
+        "emulator",
+        "gameboy",
+        "gameboy-emulator",
+        "gameboy-emulator-library"
+      ],
+      "github_topics": [
+        "cython",
+        "emulator",
+        "gameboy",
+        "gameboy-emulator",
+        "gameboy-emulator-library"
+      ],
+      "aip_tags": [
+        "cython",
+        "emulator",
+        "gameboy",
+        "gameboy-emulator",
+        "gameboy-emulator-library"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T18:11:14Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:11:14Z",
+        "source_commit_sha": "ce51ba2f7c6e44d8e4018379e07b205e3bfcd023",
+        "source_file": "README.md",
+        "source_license": "GPL-3.0",
+        "source_repository": "gbdev/awesome-gbdev",
+        "source_url": "https://github.com/gbdev/awesome-gbdev"
+      }
+    },
+    {
+      "repository_id": 292145784,
+      "name": "rtc3test",
+      "url": "https://github.com/aaaaaa123456789/rtc3test",
+      "description": "Public GitHub software project in Games.",
+      "github_description": "",
+      "category": "Games",
+      "topics": [
+        "games"
+      ],
+      "github_topics": [
+        "games"
+      ],
+      "aip_tags": [
+        "games"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T18:11:14Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:11:14Z",
+        "source_commit_sha": "ce51ba2f7c6e44d8e4018379e07b205e3bfcd023",
+        "source_file": "README.md",
+        "source_license": "GPL-3.0",
+        "source_repository": "gbdev/awesome-gbdev",
+        "source_url": "https://github.com/gbdev/awesome-gbdev"
+      }
+    },
+    {
+      "repository_id": 147931074,
+      "name": "SameSuite",
+      "url": "https://github.com/LIJI32/SameSuite",
+      "description": "Public GitHub software project in Games.",
+      "github_description": "",
+      "category": "Games",
+      "topics": [
+        "games"
+      ],
+      "github_topics": [
+        "games"
+      ],
+      "aip_tags": [
+        "games"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T18:11:14Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:11:14Z",
+        "source_commit_sha": "ce51ba2f7c6e44d8e4018379e07b205e3bfcd023",
+        "source_file": "README.md",
+        "source_license": "GPL-3.0",
+        "source_repository": "gbdev/awesome-gbdev",
+        "source_url": "https://github.com/gbdev/awesome-gbdev"
       }
     },
     {
