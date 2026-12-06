@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T18:11:33Z",
+  "generated_at": "2026-12-06T18:14:29Z",
   "category": "Mobile Applications",
   "offset": 0,
-  "count": 19,
+  "count": 25,
   "projects": [
     {
       "repository_id": 23953531,
@@ -100,6 +100,55 @@
         "source_license": "CC0-1.0",
         "discovered_at": "2026-12-05T15:37:49Z",
         "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 36814724,
+      "name": "AppIntro",
+      "url": "https://github.com/AppIntro/AppIntro",
+      "description": "Public GitHub software project in Mobile Applications.",
+      "github_description": "",
+      "category": "Mobile Applications",
+      "topics": [
+        "appintro",
+        "custom-slides",
+        "hacktoberfest",
+        "material-design",
+        "slide"
+      ],
+      "github_topics": [
+        "appintro",
+        "custom-slides",
+        "hacktoberfest",
+        "material-design",
+        "slide"
+      ],
+      "aip_tags": [
+        "appintro",
+        "custom-slides",
+        "hacktoberfest",
+        "material-design",
+        "slide"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T18:14:13Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:14:13Z",
+        "source_commit_sha": "664b3d499f135b5200c0c786b945701c0309acda",
+        "source_file": "readme.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "JStumpp/awesome-android",
+        "source_url": "https://github.com/JStumpp/awesome-android"
       }
     },
     {
@@ -360,6 +409,43 @@
       }
     },
     {
+      "repository_id": 7968417,
+      "name": "dagger",
+      "url": "https://github.com/google/dagger",
+      "description": "Public GitHub software project in Mobile Applications.",
+      "github_description": "",
+      "category": "Mobile Applications",
+      "topics": [
+        "mobile"
+      ],
+      "github_topics": [
+        "mobile"
+      ],
+      "aip_tags": [
+        "mobile"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T18:14:13Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:14:13Z",
+        "source_commit_sha": "664b3d499f135b5200c0c786b945701c0309acda",
+        "source_file": "readme.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "JStumpp/awesome-android",
+        "source_url": "https://github.com/JStumpp/awesome-android"
+      }
+    },
+    {
       "repository_id": 437015897,
       "name": "Decompose",
       "url": "https://github.com/arkivanov/Decompose",
@@ -597,6 +683,43 @@
       }
     },
     {
+      "repository_id": 80179724,
+      "name": "litho",
+      "url": "https://github.com/meta/litho",
+      "description": "Public GitHub software project in Mobile Applications.",
+      "github_description": "",
+      "category": "Mobile Applications",
+      "topics": [
+        "mobile"
+      ],
+      "github_topics": [
+        "mobile"
+      ],
+      "aip_tags": [
+        "mobile"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T18:14:13Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:14:13Z",
+        "source_commit_sha": "664b3d499f135b5200c0c786b945701c0309acda",
+        "source_file": "readme.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "JStumpp/awesome-android",
+        "source_url": "https://github.com/JStumpp/awesome-android"
+      }
+    },
+    {
       "repository_id": 53995946,
       "name": "macaca",
       "url": "https://github.com/alibaba/macaca",
@@ -643,6 +766,98 @@
         "source_license": "GPL-2.0",
         "source_repository": "cicdops/awesome-ciandcd",
         "source_url": "https://github.com/cicdops/awesome-ciandcd"
+      }
+    },
+    {
+      "repository_id": 75643096,
+      "name": "material-components-android",
+      "url": "https://github.com/material-components/material-components-android",
+      "description": "Public GitHub software project in Mobile Applications.",
+      "github_description": "",
+      "category": "Mobile Applications",
+      "topics": [
+        "android",
+        "material-components",
+        "material-design"
+      ],
+      "github_topics": [
+        "android",
+        "material-components",
+        "material-design"
+      ],
+      "aip_tags": [
+        "android",
+        "material-components",
+        "material-design"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T18:14:13Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:14:13Z",
+        "source_commit_sha": "664b3d499f135b5200c0c786b945701c0309acda",
+        "source_file": "readme.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "JStumpp/awesome-android",
+        "source_url": "https://github.com/JStumpp/awesome-android"
+      }
+    },
+    {
+      "repository_id": 30120110,
+      "name": "MaterialDrawer",
+      "url": "https://github.com/mikepenz/MaterialDrawer",
+      "description": "Public GitHub software project in Mobile Applications.",
+      "github_description": "",
+      "category": "Mobile Applications",
+      "topics": [
+        "android",
+        "android-development",
+        "android-library",
+        "android-ui",
+        "drawer"
+      ],
+      "github_topics": [
+        "android",
+        "android-development",
+        "android-library",
+        "android-ui",
+        "drawer"
+      ],
+      "aip_tags": [
+        "android",
+        "android-development",
+        "android-library",
+        "android-ui",
+        "drawer"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T18:14:13Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:14:13Z",
+        "source_commit_sha": "664b3d499f135b5200c0c786b945701c0309acda",
+        "source_file": "readme.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "JStumpp/awesome-android",
+        "source_url": "https://github.com/JStumpp/awesome-android"
       }
     },
     {
@@ -949,6 +1164,55 @@
         "source_license": "CC0-1.0",
         "source_repository": "matteocrippa/awesome-swift",
         "source_url": "https://github.com/matteocrippa/awesome-swift"
+      }
+    },
+    {
+      "repository_id": 338848755,
+      "name": "vico",
+      "url": "https://github.com/patrykandpatrick/vico",
+      "description": "Public GitHub software project in Mobile Applications.",
+      "github_description": "",
+      "category": "Mobile Applications",
+      "topics": [
+        "android",
+        "android-library",
+        "chart",
+        "charts",
+        "compose-multiplatform"
+      ],
+      "github_topics": [
+        "android",
+        "android-library",
+        "chart",
+        "charts",
+        "compose-multiplatform"
+      ],
+      "aip_tags": [
+        "android",
+        "android-library",
+        "chart",
+        "charts",
+        "compose-multiplatform"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T18:14:13Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:14:13Z",
+        "source_commit_sha": "664b3d499f135b5200c0c786b945701c0309acda",
+        "source_file": "readme.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "JStumpp/awesome-android",
+        "source_url": "https://github.com/JStumpp/awesome-android"
       }
     }
   ]

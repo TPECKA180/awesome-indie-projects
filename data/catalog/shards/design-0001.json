@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T18:11:33Z",
+  "generated_at": "2026-12-06T18:14:29Z",
   "category": "Design",
   "offset": 0,
-  "count": 3,
+  "count": 4,
   "projects": [
     {
       "repository_id": 253400556,
@@ -134,6 +134,55 @@
         "source_license": "CC0-1.0",
         "discovered_at": "2026-12-05T15:37:49Z",
         "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 67920599,
+      "name": "TapTargetView",
+      "url": "https://github.com/KeepSafe/TapTargetView",
+      "description": "Public GitHub software project in Design.",
+      "github_description": "",
+      "category": "Design",
+      "topics": [
+        "android",
+        "feature-discovery",
+        "material",
+        "material-components",
+        "material-design"
+      ],
+      "github_topics": [
+        "android",
+        "feature-discovery",
+        "material",
+        "material-components",
+        "material-design"
+      ],
+      "aip_tags": [
+        "android",
+        "feature-discovery",
+        "material",
+        "material-components",
+        "material-design"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T18:14:13Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:14:13Z",
+        "source_commit_sha": "664b3d499f135b5200c0c786b945701c0309acda",
+        "source_file": "readme.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "JStumpp/awesome-android",
+        "source_url": "https://github.com/JStumpp/awesome-android"
       }
     }
   ]

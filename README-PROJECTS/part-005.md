@@ -2,6 +2,13 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [minimp3](https://github.com/tosone/minimp3) — Other Software — Decode mp3 base on https://github.com/lieff/minimp3
+- [minio-java](https://github.com/minio/minio-java) — Libraries and Frameworks — MinIO Client SDK for Java
+- [mipt-ctf](https://github.com/xairy/mipt-ctf) — Security and Privacy — A small course on CTF (wargames) for beginners \[in Russian\]
+- [miro-mcp-server](https://github.com/olgasafonova/miro-mcp-server) — Artificial Intelligence — MCP server for controlling Miro whiteboards with AI assistants
+- [mkctf](https://github.com/koromodako/mkctf) — Security and Privacy — A CTF framework to create, build, deploy and monitor challenges
+- [mksh-cvs2git](https://github.com/mirabilos/mksh-cvs2git) — Mobile Applications — Public GitHub software project in Mobile Applications.
+- [modelmapper](https://github.com/modelmapper/modelmapper) — Other Software — Intelligent object mapping
 - [modernizer-maven-plugin](https://github.com/gaul/modernizer-maven-plugin) — Other Software — Detect uses of legacy Java APIs
 - [molecule](https://github.com/cashapp/molecule) — Other Software — Public GitHub software project in Other Software.
 - [motherfucking-ctf](https://github.com/andreafioraldi/motherfucking-ctf) — Security and Privacy — What do we say to JavaScript? Not today! motherfuckingwebsite.com inspired CTF platform.
@@ -95,10 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [radare2](https://github.com/radareorg/radare2) — Security and Privacy — UNIX-like reverse engineering framework and command-line toolset
 - [rc](https://github.com/rakitzis/rc) — Developer Tools — Public GitHub software project in Developer Tools.
 - [RealDiff](https://github.com/issacnitin/RealDiff) — Other Software — Runtime behavior diffs for pull requests
-- [Recaf](https://github.com/Col-E/Recaf) — Developer Tools — The modern Java bytecode editor
-- [record-builder](https://github.com/Randgalt/record-builder) — Other Software — Public GitHub software project in Other Software.
-- [RefactorFirst](https://github.com/refactorfirst/RefactorFirst) — Libraries and Frameworks — Identifies and prioritizes Class and Package Cycles and Anti-pattens in Java & Kotlin codebases you should refactor first.
-- [regulus](https://github.com/neul-labs/regulus) — Other Software — The EU & UK compliance plane for Google ADK.
-- [relay](https://github.com/meta/relay) — Data and Databases — Public GitHub software project in Data and Databases.
-- [releaserun-cli](https://github.com/Releaserun/releaserun-cli) — Security and Privacy — CLI tool that scans dependency files for EOL status, CVE risk, and health grade
-- [remap](https://github.com/remondis-it/remap) — Libraries and Frameworks — A declarative mapping library to simplify testable object mappings.

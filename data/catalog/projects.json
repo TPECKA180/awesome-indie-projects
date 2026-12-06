@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T18:11:33Z",
+  "generated_at": "2026-12-06T18:14:29Z",
   "projects": [
     {
       "repository_id": 976661020,
@@ -25498,6 +25498,315 @@
         "games"
       ],
       "url": "https://github.com/aaaaaa123456789/rtc3test",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:14:13Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Mobile Applications",
+      "description": "Public GitHub software project in Mobile Applications.",
+      "name": "vico",
+      "owner_id": 96003549,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:14:13Z",
+        "source_commit_sha": "664b3d499f135b5200c0c786b945701c0309acda",
+        "source_file": "readme.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "JStumpp/awesome-android",
+        "source_url": "https://github.com/JStumpp/awesome-android"
+      },
+      "repository_id": 338848755,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "android",
+        "android-library",
+        "chart",
+        "charts",
+        "compose-multiplatform"
+      ],
+      "url": "https://github.com/patrykandpatrick/vico",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:14:13Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Mobile Applications",
+      "description": "Public GitHub software project in Mobile Applications.",
+      "name": "dagger",
+      "owner_id": 1342004,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:14:13Z",
+        "source_commit_sha": "664b3d499f135b5200c0c786b945701c0309acda",
+        "source_file": "readme.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "JStumpp/awesome-android",
+        "source_url": "https://github.com/JStumpp/awesome-android"
+      },
+      "repository_id": 7968417,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "mobile"
+      ],
+      "url": "https://github.com/google/dagger",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:14:13Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Games",
+      "description": "Public GitHub software project in Games.",
+      "name": "libgdx",
+      "owner_id": 509841,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:14:13Z",
+        "source_commit_sha": "664b3d499f135b5200c0c786b945701c0309acda",
+        "source_file": "readme.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "JStumpp/awesome-android",
+        "source_url": "https://github.com/JStumpp/awesome-android"
+      },
+      "repository_id": 5373551,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "2d",
+        "3d",
+        "android",
+        "cross-platform",
+        "framework"
+      ],
+      "url": "https://github.com/libgdx/libgdx",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:14:13Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Games",
+      "description": "Public GitHub software project in Games.",
+      "name": "godot",
+      "owner_id": 6318500,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:14:13Z",
+        "source_commit_sha": "664b3d499f135b5200c0c786b945701c0309acda",
+        "source_file": "readme.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "JStumpp/awesome-android",
+        "source_url": "https://github.com/JStumpp/awesome-android"
+      },
+      "repository_id": 15634981,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "game-development",
+        "game-engine",
+        "gamedev",
+        "godot",
+        "godotengine"
+      ],
+      "url": "https://github.com/godotengine/godot",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:14:13Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Security and Privacy",
+      "description": "Public GitHub software project in Security and Privacy.",
+      "name": "tink-java",
+      "owner_id": 68359901,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:14:13Z",
+        "source_commit_sha": "664b3d499f135b5200c0c786b945701c0309acda",
+        "source_file": "readme.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "JStumpp/awesome-android",
+        "source_url": "https://github.com/JStumpp/awesome-android"
+      },
+      "repository_id": 494471755,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "crypto",
+        "cryptography",
+        "java",
+        "security"
+      ],
+      "url": "https://github.com/tink-crypto/tink-java",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:14:13Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Mobile Applications",
+      "description": "Public GitHub software project in Mobile Applications.",
+      "name": "material-components-android",
+      "owner_id": 19478152,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:14:13Z",
+        "source_commit_sha": "664b3d499f135b5200c0c786b945701c0309acda",
+        "source_file": "readme.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "JStumpp/awesome-android",
+        "source_url": "https://github.com/JStumpp/awesome-android"
+      },
+      "repository_id": 75643096,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "android",
+        "material-components",
+        "material-design"
+      ],
+      "url": "https://github.com/material-components/material-components-android",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:14:13Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Design",
+      "description": "Public GitHub software project in Design.",
+      "name": "TapTargetView",
+      "owner_id": 1377248,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:14:13Z",
+        "source_commit_sha": "664b3d499f135b5200c0c786b945701c0309acda",
+        "source_file": "readme.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "JStumpp/awesome-android",
+        "source_url": "https://github.com/JStumpp/awesome-android"
+      },
+      "repository_id": 67920599,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "android",
+        "feature-discovery",
+        "material",
+        "material-components",
+        "material-design"
+      ],
+      "url": "https://github.com/KeepSafe/TapTargetView",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:14:13Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Mobile Applications",
+      "description": "Public GitHub software project in Mobile Applications.",
+      "name": "litho",
+      "owner_id": 69631,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:14:13Z",
+        "source_commit_sha": "664b3d499f135b5200c0c786b945701c0309acda",
+        "source_file": "readme.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "JStumpp/awesome-android",
+        "source_url": "https://github.com/JStumpp/awesome-android"
+      },
+      "repository_id": 80179724,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "mobile"
+      ],
+      "url": "https://github.com/meta/litho",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:14:13Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Mobile Applications",
+      "description": "Public GitHub software project in Mobile Applications.",
+      "name": "MaterialDrawer",
+      "owner_id": 1476232,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:14:13Z",
+        "source_commit_sha": "664b3d499f135b5200c0c786b945701c0309acda",
+        "source_file": "readme.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "JStumpp/awesome-android",
+        "source_url": "https://github.com/JStumpp/awesome-android"
+      },
+      "repository_id": 30120110,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "android",
+        "android-development",
+        "android-library",
+        "android-ui",
+        "drawer"
+      ],
+      "url": "https://github.com/mikepenz/MaterialDrawer",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:14:13Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Mobile Applications",
+      "description": "Public GitHub software project in Mobile Applications.",
+      "name": "AppIntro",
+      "owner_id": 46841574,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:14:13Z",
+        "source_commit_sha": "664b3d499f135b5200c0c786b945701c0309acda",
+        "source_file": "readme.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "JStumpp/awesome-android",
+        "source_url": "https://github.com/JStumpp/awesome-android"
+      },
+      "repository_id": 36814724,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "appintro",
+        "custom-slides",
+        "hacktoberfest",
+        "material-design",
+        "slide"
+      ],
+      "url": "https://github.com/AppIntro/AppIntro",
       "verification_status": "Discovered"
     }
   ]

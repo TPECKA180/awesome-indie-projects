@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T18:11:33Z",
-  "count": 612,
+  "generated_at": "2026-12-06T18:14:29Z",
+  "count": 622,
   "shard_size": 500,
   "categories": [
     {
@@ -41,11 +41,11 @@
     {
       "category": "Design",
       "slug": "design",
-      "count": 3,
+      "count": 4,
       "shards": [
         {
           "path": "data/catalog/shards/design-0001.json",
-          "count": 3
+          "count": 4
         }
       ]
     },
@@ -80,11 +80,11 @@
     {
       "category": "Games",
       "slug": "games",
-      "count": 10,
+      "count": 12,
       "shards": [
         {
           "path": "data/catalog/shards/games-0001.json",
-          "count": 10
+          "count": 12
         }
       ]
     },
@@ -119,11 +119,11 @@
     {
       "category": "Mobile Applications",
       "slug": "mobile-applications",
-      "count": 19,
+      "count": 25,
       "shards": [
         {
           "path": "data/catalog/shards/mobile-applications-0001.json",
-          "count": 19
+          "count": 25
         }
       ]
     },
@@ -185,11 +185,11 @@
     {
       "category": "Security and Privacy",
       "slug": "security-and-privacy",
-      "count": 49,
+      "count": 50,
       "shards": [
         {
           "path": "data/catalog/shards/security-and-privacy-0001.json",
-          "count": 49
+          "count": 50
         }
       ]
     },

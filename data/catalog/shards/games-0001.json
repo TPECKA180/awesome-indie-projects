@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T18:11:33Z",
+  "generated_at": "2026-12-06T18:14:29Z",
   "category": "Games",
   "offset": 0,
-  "count": 10,
+  "count": 12,
   "projects": [
     {
       "repository_id": 161929146,
@@ -151,6 +151,55 @@
       }
     },
     {
+      "repository_id": 15634981,
+      "name": "godot",
+      "url": "https://github.com/godotengine/godot",
+      "description": "Public GitHub software project in Games.",
+      "github_description": "",
+      "category": "Games",
+      "topics": [
+        "game-development",
+        "game-engine",
+        "gamedev",
+        "godot",
+        "godotengine"
+      ],
+      "github_topics": [
+        "game-development",
+        "game-engine",
+        "gamedev",
+        "godot",
+        "godotengine"
+      ],
+      "aip_tags": [
+        "game-development",
+        "game-engine",
+        "gamedev",
+        "godot",
+        "godotengine"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T18:14:13Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:14:13Z",
+        "source_commit_sha": "664b3d499f135b5200c0c786b945701c0309acda",
+        "source_file": "readme.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "JStumpp/awesome-android",
+        "source_url": "https://github.com/JStumpp/awesome-android"
+      }
+    },
+    {
       "repository_id": 142140375,
       "name": "haaukins",
       "url": "https://github.com/aau-network-security/haaukins",
@@ -219,6 +268,55 @@
         "source_license": "CC0-1.0",
         "discovered_at": "2026-12-05T15:37:49Z",
         "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 5373551,
+      "name": "libgdx",
+      "url": "https://github.com/libgdx/libgdx",
+      "description": "Public GitHub software project in Games.",
+      "github_description": "",
+      "category": "Games",
+      "topics": [
+        "2d",
+        "3d",
+        "android",
+        "cross-platform",
+        "framework"
+      ],
+      "github_topics": [
+        "2d",
+        "3d",
+        "android",
+        "cross-platform",
+        "framework"
+      ],
+      "aip_tags": [
+        "2d",
+        "3d",
+        "android",
+        "cross-platform",
+        "framework"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T18:14:13Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:14:13Z",
+        "source_commit_sha": "664b3d499f135b5200c0c786b945701c0309acda",
+        "source_file": "readme.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "JStumpp/awesome-android",
+        "source_url": "https://github.com/JStumpp/awesome-android"
       }
     },
     {
