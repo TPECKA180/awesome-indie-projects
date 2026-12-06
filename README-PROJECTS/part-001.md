@@ -58,6 +58,7 @@ Generated from `data/catalog/projects.json`.
 - [casbin](https://github.com/apache/casbin) — Libraries and Frameworks — Apache Casbin: an authorization library that supports access control models like ACL, RBAC, ABAC.
 - [centraldogma](https://github.com/line/centraldogma) — Developer Tools — Public GitHub software project in Developer Tools.
 - [checkstyle](https://github.com/checkstyle/checkstyle) — Other Software — Checkstyle is a development tool to help programmers write Java code that adheres to a coding standard. By default it supports the Google Java Style Guide and Sun Code Conventions, but is highly configurable. It can be invoked with an ANT t
+- [choco-solver](https://github.com/chocoteam/choco-solver) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [chocotea](https://github.com/cleopatra27/chocotea) — Libraries and Frameworks — A library that generates postman collection and integration tests from java code
 - [chromem-go](https://github.com/philippgille/chromem-go) — Artificial Intelligence — Embeddable vector database for Go with Chroma-like interface and zero third-party dependencies. In-memory with optional persistence.
 - [clai](https://github.com/baalimago/clai) — Artificial Intelligence — Command line artificial intelligence - Context engineering for terminal powerusers
@@ -99,6 +100,5 @@ Generated from `data/catalog/projects.json`.
 - [dokimos](https://github.com/dokimos-dev/dokimos) — Artificial Intelligence — LLM and agent evaluation for Java & Kotlin. Runs in JUnit and CI. Spring AI, LangChain4j, Koog, Embabel, and any LLM client.
 - [dotenv](https://github.com/shyiko/dotenv) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [dvcs-ripper](https://github.com/kost/dvcs-ripper) — Web Applications — Rip web accessible (distributed) version control systems: SVN/GIT/HG...
+- [easy-batch](https://github.com/j-easy/easy-batch) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [EasyEntityToDTO](https://github.com/Marcel091004/EasyEntityToDTO) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
-- [echoCTF.RED](https://github.com/echoCTF/echoCTF.RED) — Security and Privacy — A platform to develop, run and administer CTF competitions. This is the online echoCTF.RED platform source code
-- [ehcache3](https://github.com/ehcache/ehcache3) — Other Software — Ehcache 3.x line

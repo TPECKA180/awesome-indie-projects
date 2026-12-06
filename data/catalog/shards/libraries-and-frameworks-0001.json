@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T13:57:36Z",
+  "generated_at": "2026-12-06T14:23:51Z",
   "category": "Libraries and Frameworks",
   "offset": 0,
-  "count": 62,
+  "count": 65,
   "projects": [
     {
       "repository_id": 1180653673,
@@ -590,6 +590,46 @@
       }
     },
     {
+      "repository_id": 2708082,
+      "name": "choco-solver",
+      "url": "https://github.com/chocoteam/choco-solver",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "github_description": "",
+      "category": "Libraries and Frameworks",
+      "topics": [
+        "library",
+        "open-source"
+      ],
+      "github_topics": [
+        "library",
+        "open-source"
+      ],
+      "aip_tags": [
+        "library",
+        "open-source"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T08:17:25Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.0",
+        "discovered_at": "2026-12-06T08:17:25Z",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_file": "README.md",
+        "source_license": "CC-BY-SA-4.0",
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java"
+      }
+    },
+    {
       "repository_id": 580306209,
       "name": "chocotea",
       "url": "https://github.com/cleopatra27/chocotea",
@@ -879,6 +919,46 @@
       }
     },
     {
+      "repository_id": 5402462,
+      "name": "easy-batch",
+      "url": "https://github.com/j-easy/easy-batch",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "github_description": "",
+      "category": "Libraries and Frameworks",
+      "topics": [
+        "library",
+        "open-source"
+      ],
+      "github_topics": [
+        "library",
+        "open-source"
+      ],
+      "aip_tags": [
+        "library",
+        "open-source"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T08:17:25Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.0",
+        "discovered_at": "2026-12-06T08:17:25Z",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_file": "README.md",
+        "source_license": "CC-BY-SA-4.0",
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java"
+      }
+    },
+    {
       "repository_id": 964829737,
       "name": "EasyEntityToDTO",
       "url": "https://github.com/Marcel091004/EasyEntityToDTO",
@@ -983,6 +1063,46 @@
         "source_license": "MIT",
         "discovered_at": "2026-12-05T15:42:49Z",
         "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 21088826,
+      "name": "FastCSV",
+      "url": "https://github.com/osiegmar/FastCSV",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "github_description": "",
+      "category": "Libraries and Frameworks",
+      "topics": [
+        "library",
+        "open-source"
+      ],
+      "github_topics": [
+        "library",
+        "open-source"
+      ],
+      "aip_tags": [
+        "library",
+        "open-source"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T08:17:25Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.0",
+        "discovered_at": "2026-12-06T08:17:25Z",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_file": "README.md",
+        "source_license": "CC-BY-SA-4.0",
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java"
       }
     },
     {
