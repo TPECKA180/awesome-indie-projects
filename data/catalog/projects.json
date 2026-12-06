@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T12:57:55Z",
+  "generated_at": "2026-12-06T13:13:36Z",
   "projects": [
     {
       "repository_id": 976661020,
@@ -17735,6 +17735,285 @@
         "spring-boot"
       ],
       "url": "https://github.com/setchy/graphql-java-kickstart-federation-example",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T13:05:40Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "developer-roadmap",
+      "owner_id": 4921183,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T13:05:40Z",
+        "source_commit_sha": "c5e6fcac6b728a6f865cfb9cd04c28d072aa85a0",
+        "source_file": "README.md",
+        "source_license": "GPL-2.0",
+        "source_repository": "cicdops/awesome-ciandcd",
+        "source_url": "https://github.com/cicdops/awesome-ciandcd"
+      },
+      "repository_id": 85077558,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "angular-roadmap",
+        "backend-roadmap",
+        "blockchain-roadmap",
+        "computer-science",
+        "dba-roadmap"
+      ],
+      "url": "https://github.com/nilbuild/developer-roadmap",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T13:05:40Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "simpleci",
+      "owner_id": 1887927,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T13:05:40Z",
+        "source_commit_sha": "c5e6fcac6b728a6f865cfb9cd04c28d072aa85a0",
+        "source_file": "README.md",
+        "source_license": "GPL-2.0",
+        "source_repository": "cicdops/awesome-ciandcd",
+        "source_url": "https://github.com/cicdops/awesome-ciandcd"
+      },
+      "repository_id": 45815634,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "ci",
+        "continuous-deployment",
+        "continuous-integration",
+        "simpleci"
+      ],
+      "url": "https://github.com/lewbor/simpleci",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T13:05:40Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "php-censor",
+      "owner_id": 31279111,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T13:05:40Z",
+        "source_commit_sha": "c5e6fcac6b728a6f865cfb9cd04c28d072aa85a0",
+        "source_file": "README.md",
+        "source_license": "GPL-2.0",
+        "source_repository": "cicdops/awesome-ciandcd",
+        "source_url": "https://github.com/cicdops/awesome-ciandcd"
+      },
+      "repository_id": 78023529,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "ci",
+        "continuous-integration",
+        "database-testing",
+        "hacktoberfest",
+        "php"
+      ],
+      "url": "https://github.com/php-censor/php-censor",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T13:05:40Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Productivity",
+      "description": "Public GitHub software project in Productivity.",
+      "name": "luigi",
+      "owner_id": 251374,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T13:05:40Z",
+        "source_commit_sha": "c5e6fcac6b728a6f865cfb9cd04c28d072aa85a0",
+        "source_file": "README.md",
+        "source_license": "GPL-2.0",
+        "source_repository": "cicdops/awesome-ciandcd",
+        "source_url": "https://github.com/cicdops/awesome-ciandcd"
+      },
+      "repository_id": 5888353,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "hadoop",
+        "luigi",
+        "orchestration-framework",
+        "python",
+        "scheduling"
+      ],
+      "url": "https://github.com/spotify/luigi",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T13:05:40Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "tads-boilerplate",
+      "owner_id": 8985674,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T13:05:40Z",
+        "source_commit_sha": "c5e6fcac6b728a6f865cfb9cd04c28d072aa85a0",
+        "source_file": "README.md",
+        "source_license": "GPL-2.0",
+        "source_repository": "cicdops/awesome-ciandcd",
+        "source_url": "https://github.com/cicdops/awesome-ciandcd"
+      },
+      "repository_id": 218020487,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "ansible",
+        "bash",
+        "boilerplate",
+        "devops",
+        "docker"
+      ],
+      "url": "https://github.com/thomvaill/tads-boilerplate",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T13:05:40Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "veewee",
+      "owner_id": 70908,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T13:05:40Z",
+        "source_commit_sha": "c5e6fcac6b728a6f865cfb9cd04c28d072aa85a0",
+        "source_file": "README.md",
+        "source_license": "GPL-2.0",
+        "source_repository": "cicdops/awesome-ciandcd",
+        "source_url": "https://github.com/cicdops/awesome-ciandcd"
+      },
+      "repository_id": 1066222,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "open-source"
+      ],
+      "url": "https://github.com/jedi4ever/veewee",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T13:05:40Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Developer Tools",
+      "description": "Public GitHub software project in Developer Tools.",
+      "name": "do.sh",
+      "owner_id": 24314016,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T13:05:40Z",
+        "source_commit_sha": "c5e6fcac6b728a6f865cfb9cd04c28d072aa85a0",
+        "source_file": "README.md",
+        "source_license": "GPL-2.0",
+        "source_repository": "cicdops/awesome-ciandcd",
+        "source_url": "https://github.com/cicdops/awesome-ciandcd"
+      },
+      "repository_id": 139195792,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "build",
+        "build-automation",
+        "build-script",
+        "build-system",
+        "build-tool"
+      ],
+      "url": "https://github.com/8gears/do.sh",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T13:05:40Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Mobile Applications",
+      "description": "Public GitHub software project in Mobile Applications.",
+      "name": "macaca",
+      "owner_id": 1961952,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T13:05:40Z",
+        "source_commit_sha": "c5e6fcac6b728a6f865cfb9cd04c28d072aa85a0",
+        "source_file": "README.md",
+        "source_license": "GPL-2.0",
+        "source_repository": "cicdops/awesome-ciandcd",
+        "source_url": "https://github.com/cicdops/awesome-ciandcd"
+      },
+      "repository_id": 53995946,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "android",
+        "automation",
+        "hybrid-apps",
+        "ios",
+        "macaca"
+      ],
+      "url": "https://github.com/alibaba/macaca",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T13:05:40Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Libraries and Frameworks",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "name": "fpm",
+      "owner_id": 131818,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T13:05:40Z",
+        "source_commit_sha": "c5e6fcac6b728a6f865cfb9cd04c28d072aa85a0",
+        "source_file": "README.md",
+        "source_license": "GPL-2.0",
+        "source_repository": "cicdops/awesome-ciandcd",
+        "source_url": "https://github.com/cicdops/awesome-ciandcd"
+      },
+      "repository_id": 1217404,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "packaging"
+      ],
+      "url": "https://github.com/jordansissel/fpm",
       "verification_status": "Discovered"
     }
   ]

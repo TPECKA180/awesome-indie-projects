@@ -1,1 +1,1 @@
-{"cryptanalysis":[[0,10],[1,48]],"cryptography":[[0,10],[1,14],[1,48],[2,16]],"cross-site-scripting":[[0,19]],"cracker":[[0,24]],"crypt":[[0,24]],"cross-platform":[[0,63],[1,47],[2,96]],"crypto":[[1,48],[2,16]],"crud":[[1,98]],"crypto-signer":[[2,74]],"crewai":[[3,47]]}
+{"cryptanalysis":[[0,12],[1,53]],"cryptography":[[0,12],[1,17],[1,53],[2,24]],"cross-site-scripting":[[0,21]],"cracker":[[0,26]],"crypt":[[0,26]],"cross-platform":[[0,66],[1,52],[3,5]],"crypto":[[1,53],[2,24]],"crud":[[2,5]],"crypto-signer":[[2,83]],"crewai":[[3,56]]}

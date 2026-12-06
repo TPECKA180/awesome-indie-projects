@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T12:57:55Z",
+  "generated_at": "2026-12-06T13:13:36Z",
   "category": "Developer Tools",
   "offset": 0,
-  "count": 33,
+  "count": 34,
   "projects": [
     {
       "repository_id": 1263888224,
@@ -574,6 +574,55 @@
         "source_license": "CC-BY-SA-4.0",
         "discovered_at": "2026-12-05T15:28:48Z",
         "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 139195792,
+      "name": "do.sh",
+      "url": "https://github.com/8gears/do.sh",
+      "description": "Public GitHub software project in Developer Tools.",
+      "github_description": "",
+      "category": "Developer Tools",
+      "topics": [
+        "build",
+        "build-automation",
+        "build-script",
+        "build-system",
+        "build-tool"
+      ],
+      "github_topics": [
+        "build",
+        "build-automation",
+        "build-script",
+        "build-system",
+        "build-tool"
+      ],
+      "aip_tags": [
+        "build",
+        "build-automation",
+        "build-script",
+        "build-system",
+        "build-tool"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T13:05:40Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T13:05:40Z",
+        "source_commit_sha": "c5e6fcac6b728a6f865cfb9cd04c28d072aa85a0",
+        "source_file": "README.md",
+        "source_license": "GPL-2.0",
+        "source_repository": "cicdops/awesome-ciandcd",
+        "source_url": "https://github.com/cicdops/awesome-ciandcd"
       }
     },
     {

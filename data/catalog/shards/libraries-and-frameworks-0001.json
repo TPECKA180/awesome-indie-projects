@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T12:57:55Z",
+  "generated_at": "2026-12-06T13:13:36Z",
   "category": "Libraries and Frameworks",
   "offset": 0,
-  "count": 61,
+  "count": 62,
   "projects": [
     {
       "repository_id": 1180653673,
@@ -1022,6 +1022,43 @@
         "source_license": "MIT",
         "discovered_at": "2026-12-05T15:42:49Z",
         "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 1217404,
+      "name": "fpm",
+      "url": "https://github.com/jordansissel/fpm",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "github_description": "",
+      "category": "Libraries and Frameworks",
+      "topics": [
+        "packaging"
+      ],
+      "github_topics": [
+        "packaging"
+      ],
+      "aip_tags": [
+        "packaging"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T13:05:40Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T13:05:40Z",
+        "source_commit_sha": "c5e6fcac6b728a6f865cfb9cd04c28d072aa85a0",
+        "source_file": "README.md",
+        "source_license": "GPL-2.0",
+        "source_repository": "cicdops/awesome-ciandcd",
+        "source_url": "https://github.com/cicdops/awesome-ciandcd"
       }
     },
     {

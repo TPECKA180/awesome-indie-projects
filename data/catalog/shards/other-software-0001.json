@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T12:57:55Z",
+  "generated_at": "2026-12-06T13:13:36Z",
   "category": "Other Software",
   "offset": 0,
-  "count": 113,
+  "count": 118,
   "projects": [
     {
       "repository_id": 40328394,
@@ -1049,6 +1049,55 @@
         "source_license": "CC0-1.0",
         "discovered_at": "2026-12-05T15:37:49Z",
         "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 85077558,
+      "name": "developer-roadmap",
+      "url": "https://github.com/nilbuild/developer-roadmap",
+      "description": "Public GitHub software project in Other Software.",
+      "github_description": "",
+      "category": "Other Software",
+      "topics": [
+        "angular-roadmap",
+        "backend-roadmap",
+        "blockchain-roadmap",
+        "computer-science",
+        "dba-roadmap"
+      ],
+      "github_topics": [
+        "angular-roadmap",
+        "backend-roadmap",
+        "blockchain-roadmap",
+        "computer-science",
+        "dba-roadmap"
+      ],
+      "aip_tags": [
+        "angular-roadmap",
+        "backend-roadmap",
+        "blockchain-roadmap",
+        "computer-science",
+        "dba-roadmap"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T13:05:40Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T13:05:40Z",
+        "source_commit_sha": "c5e6fcac6b728a6f865cfb9cd04c28d072aa85a0",
+        "source_file": "README.md",
+        "source_license": "GPL-2.0",
+        "source_repository": "cicdops/awesome-ciandcd",
+        "source_url": "https://github.com/cicdops/awesome-ciandcd"
       }
     },
     {
@@ -3957,6 +4006,55 @@
       }
     },
     {
+      "repository_id": 78023529,
+      "name": "php-censor",
+      "url": "https://github.com/php-censor/php-censor",
+      "description": "Public GitHub software project in Other Software.",
+      "github_description": "",
+      "category": "Other Software",
+      "topics": [
+        "ci",
+        "continuous-integration",
+        "database-testing",
+        "hacktoberfest",
+        "php"
+      ],
+      "github_topics": [
+        "ci",
+        "continuous-integration",
+        "database-testing",
+        "hacktoberfest",
+        "php"
+      ],
+      "aip_tags": [
+        "ci",
+        "continuous-integration",
+        "database-testing",
+        "hacktoberfest",
+        "php"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T13:05:40Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T13:05:40Z",
+        "source_commit_sha": "c5e6fcac6b728a6f865cfb9cd04c28d072aa85a0",
+        "source_file": "README.md",
+        "source_license": "GPL-2.0",
+        "source_repository": "cicdops/awesome-ciandcd",
+        "source_url": "https://github.com/cicdops/awesome-ciandcd"
+      }
+    },
+    {
       "repository_id": 53499652,
       "name": "picoCTF",
       "url": "https://github.com/CyLabAcademy/picoCTF",
@@ -4800,6 +4898,52 @@
       }
     },
     {
+      "repository_id": 45815634,
+      "name": "simpleci",
+      "url": "https://github.com/lewbor/simpleci",
+      "description": "Public GitHub software project in Other Software.",
+      "github_description": "",
+      "category": "Other Software",
+      "topics": [
+        "ci",
+        "continuous-deployment",
+        "continuous-integration",
+        "simpleci"
+      ],
+      "github_topics": [
+        "ci",
+        "continuous-deployment",
+        "continuous-integration",
+        "simpleci"
+      ],
+      "aip_tags": [
+        "ci",
+        "continuous-deployment",
+        "continuous-integration",
+        "simpleci"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T13:05:40Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T13:05:40Z",
+        "source_commit_sha": "c5e6fcac6b728a6f865cfb9cd04c28d072aa85a0",
+        "source_file": "README.md",
+        "source_license": "GPL-2.0",
+        "source_repository": "cicdops/awesome-ciandcd",
+        "source_url": "https://github.com/cicdops/awesome-ciandcd"
+      }
+    },
+    {
       "repository_id": 4799391,
       "name": "SmartDeblur",
       "url": "https://github.com/Y-Vladimir/SmartDeblur",
@@ -4894,6 +5038,55 @@
         "source_license": "CC-BY-SA-4.0",
         "discovered_at": "2026-12-05T15:28:48Z",
         "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 218020487,
+      "name": "tads-boilerplate",
+      "url": "https://github.com/thomvaill/tads-boilerplate",
+      "description": "Public GitHub software project in Other Software.",
+      "github_description": "",
+      "category": "Other Software",
+      "topics": [
+        "ansible",
+        "bash",
+        "boilerplate",
+        "devops",
+        "docker"
+      ],
+      "github_topics": [
+        "ansible",
+        "bash",
+        "boilerplate",
+        "devops",
+        "docker"
+      ],
+      "aip_tags": [
+        "ansible",
+        "bash",
+        "boilerplate",
+        "devops",
+        "docker"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T13:05:40Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T13:05:40Z",
+        "source_commit_sha": "c5e6fcac6b728a6f865cfb9cd04c28d072aa85a0",
+        "source_file": "README.md",
+        "source_license": "GPL-2.0",
+        "source_repository": "cicdops/awesome-ciandcd",
+        "source_url": "https://github.com/cicdops/awesome-ciandcd"
       }
     },
     {
@@ -5110,6 +5303,43 @@
         "source_license": "CC0-1.0",
         "discovered_at": "2026-12-05T15:37:49Z",
         "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 1066222,
+      "name": "veewee",
+      "url": "https://github.com/jedi4ever/veewee",
+      "description": "Public GitHub software project in Other Software.",
+      "github_description": "",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "github_topics": [
+        "open-source"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T13:05:40Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T13:05:40Z",
+        "source_commit_sha": "c5e6fcac6b728a6f865cfb9cd04c28d072aa85a0",
+        "source_file": "README.md",
+        "source_license": "GPL-2.0",
+        "source_repository": "cicdops/awesome-ciandcd",
+        "source_url": "https://github.com/cicdops/awesome-ciandcd"
       }
     },
     {

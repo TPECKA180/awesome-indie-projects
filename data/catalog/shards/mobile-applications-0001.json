@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T12:57:55Z",
+  "generated_at": "2026-12-06T13:13:36Z",
   "category": "Mobile Applications",
   "offset": 0,
-  "count": 12,
+  "count": 13,
   "projects": [
     {
       "repository_id": 23953531,
@@ -447,6 +447,55 @@
         "source_license": "CC-BY-SA-4.0",
         "discovered_at": "2026-12-05T15:28:48Z",
         "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 53995946,
+      "name": "macaca",
+      "url": "https://github.com/alibaba/macaca",
+      "description": "Public GitHub software project in Mobile Applications.",
+      "github_description": "",
+      "category": "Mobile Applications",
+      "topics": [
+        "android",
+        "automation",
+        "hybrid-apps",
+        "ios",
+        "macaca"
+      ],
+      "github_topics": [
+        "android",
+        "automation",
+        "hybrid-apps",
+        "ios",
+        "macaca"
+      ],
+      "aip_tags": [
+        "android",
+        "automation",
+        "hybrid-apps",
+        "ios",
+        "macaca"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T13:05:40Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T13:05:40Z",
+        "source_commit_sha": "c5e6fcac6b728a6f865cfb9cd04c28d072aa85a0",
+        "source_file": "README.md",
+        "source_license": "GPL-2.0",
+        "source_repository": "cicdops/awesome-ciandcd",
+        "source_url": "https://github.com/cicdops/awesome-ciandcd"
       }
     },
     {
