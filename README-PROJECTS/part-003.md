@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [iTerm2-Color-Schemes](https://github.com/mbadolato/iTerm2-Color-Schemes) — Other Software — Public GitHub software project in Other Software.
 - [j2objc](https://github.com/google/j2objc) — Mobile Applications — Public GitHub software project in Mobile Applications.
 - [jackson-dataformats-text](https://github.com/FasterXML/jackson-dataformats-text) — Other Software — Public GitHub software project in Other Software.
 - [jacoco](https://github.com/jacoco/jacoco) — Libraries and Frameworks — :microscope: Java Code Coverage Library
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [nullaway](https://github.com/apache/nullaway) — Mobile Applications — A tool to help eliminate NullPointerExceptions (NPEs) in your Java code with low build-time overhead
 - [nushell](https://github.com/nushell/nushell) — Developer Tools — Public GitHub software project in Developer Tools.
 - [nyagram](https://github.com/Kaleert/nyagram) — Libraries and Frameworks — Modern & Powerful Telegram-bot-api framework/library with custom features!
-- [oauth2](https://github.com/golang/oauth2) — Other Software — Go OAuth2

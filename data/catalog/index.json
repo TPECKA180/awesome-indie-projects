@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T15:43:11Z",
-  "count": 415,
+  "generated_at": "2026-12-06T15:55:12Z",
+  "count": 419,
   "shard_size": 500,
   "categories": [
     {
@@ -52,22 +52,22 @@
     {
       "category": "Desktop Applications",
       "slug": "desktop-applications",
-      "count": 3,
+      "count": 4,
       "shards": [
         {
           "path": "data/catalog/shards/desktop-applications-0001.json",
-          "count": 3
+          "count": 4
         }
       ]
     },
     {
       "category": "Developer Tools",
       "slug": "developer-tools",
-      "count": 50,
+      "count": 52,
       "shards": [
         {
           "path": "data/catalog/shards/developer-tools-0001.json",
-          "count": 50
+          "count": 52
         }
       ]
     },
@@ -152,11 +152,11 @@
     {
       "category": "Other Software",
       "slug": "other-software",
-      "count": 137,
+      "count": 138,
       "shards": [
         {
           "path": "data/catalog/shards/other-software-0001.json",
-          "count": 137
+          "count": 138
         }
       ]
     },

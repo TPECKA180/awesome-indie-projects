@@ -2,6 +2,10 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [usbrip](https://github.com/snovvcrash/usbrip) — Security and Privacy — Tracking history of USB events on GNU/Linux
+- [v0lt](https://github.com/P1kachu/v0lt) — Security and Privacy — Security CTF Toolkit (Not maintained anymore)
+- [veewee](https://github.com/jedi4ever/veewee) — Other Software — Public GitHub software project in Other Software.
+- [vim-colors-solarized](https://github.com/altercation/vim-colors-solarized) — Developer Tools — Public GitHub software project in Developer Tools.
 - [vim-hybrid](https://github.com/w0ng/vim-hybrid) — Other Software — Public GitHub software project in Other Software.
 - [vim-monochrome](https://github.com/fxn/vim-monochrome) — Other Software — Public GitHub software project in Other Software.
 - [vim-tomorrow-theme](https://github.com/chriskempson/vim-tomorrow-theme) — Other Software — Public GitHub software project in Other Software.

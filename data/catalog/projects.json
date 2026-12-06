@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T15:43:11Z",
+  "generated_at": "2026-12-06T15:55:12Z",
   "projects": [
     {
       "repository_id": 976661020,
@@ -19604,6 +19604,126 @@
         "gpu-temperature-monitor-windows"
       ],
       "url": "https://github.com/TPECKA180/gpu-shield"
+    },
+    {
+      "added_at": "2026-12-06T15:47:16Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Developer Tools",
+      "description": "Public GitHub software project in Developer Tools.",
+      "name": "vim-colors-solarized",
+      "owner_id": 113542,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T15:47:16Z",
+        "source_commit_sha": "6b9f209da885e047f4dafa35e21f51655e388d91",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "bnb/awesome-hyper",
+        "source_url": "https://github.com/bnb/awesome-hyper"
+      },
+      "repository_id": 1381275,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "developer-tools"
+      ],
+      "url": "https://github.com/altercation/vim-colors-solarized",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T15:47:16Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "oceanic-next-color-scheme",
+      "owner_id": 974035,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T15:47:16Z",
+        "source_commit_sha": "6b9f209da885e047f4dafa35e21f51655e388d91",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "bnb/awesome-hyper",
+        "source_url": "https://github.com/bnb/awesome-hyper"
+      },
+      "repository_id": 30494531,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "open-source"
+      ],
+      "url": "https://github.com/voronianski/oceanic-next-color-scheme",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T15:47:16Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Desktop Applications",
+      "description": "Public GitHub software project in Desktop Applications.",
+      "name": "cool-retro-term",
+      "owner_id": 6009070,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T15:47:16Z",
+        "source_commit_sha": "6b9f209da885e047f4dafa35e21f51655e388d91",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "bnb/awesome-hyper",
+        "source_url": "https://github.com/bnb/awesome-hyper"
+      },
+      "repository_id": 14614344,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "linux",
+        "macos",
+        "qml",
+        "qt",
+        "retro"
+      ],
+      "url": "https://github.com/Swordfish90/cool-retro-term",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T15:47:16Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Developer Tools",
+      "description": "Public GitHub software project in Developer Tools.",
+      "name": "sourcerer",
+      "owner_id": 227907,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T15:47:16Z",
+        "source_commit_sha": "6b9f209da885e047f4dafa35e21f51655e388d91",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "bnb/awesome-hyper",
+        "source_url": "https://github.com/bnb/awesome-hyper"
+      },
+      "repository_id": 38217539,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "colors",
+        "iterm",
+        "shell",
+        "terminal-colors",
+        "vim"
+      ],
+      "url": "https://github.com/xero/sourcerer",
+      "verification_status": "Discovered"
     }
   ]
 }

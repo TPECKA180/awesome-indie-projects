@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T15:43:11Z",
+  "generated_at": "2026-12-06T15:55:12Z",
   "category": "Developer Tools",
   "offset": 0,
-  "count": 50,
+  "count": 52,
   "projects": [
     {
       "repository_id": 1263888224,
@@ -2351,6 +2351,55 @@
       }
     },
     {
+      "repository_id": 38217539,
+      "name": "sourcerer",
+      "url": "https://github.com/xero/sourcerer",
+      "description": "Public GitHub software project in Developer Tools.",
+      "github_description": "",
+      "category": "Developer Tools",
+      "topics": [
+        "colors",
+        "iterm",
+        "shell",
+        "terminal-colors",
+        "vim"
+      ],
+      "github_topics": [
+        "colors",
+        "iterm",
+        "shell",
+        "terminal-colors",
+        "vim"
+      ],
+      "aip_tags": [
+        "colors",
+        "iterm",
+        "shell",
+        "terminal-colors",
+        "vim"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T15:47:16Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T15:47:16Z",
+        "source_commit_sha": "6b9f209da885e047f4dafa35e21f51655e388d91",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "bnb/awesome-hyper",
+        "source_url": "https://github.com/bnb/awesome-hyper"
+      }
+    },
+    {
       "repository_id": 1267688522,
       "name": "thermal",
       "url": "https://github.com/jadmadi/thermal",
@@ -2409,6 +2458,43 @@
         "source_license": "MIT",
         "discovered_at": "2026-12-05T15:42:49Z",
         "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 1381275,
+      "name": "vim-colors-solarized",
+      "url": "https://github.com/altercation/vim-colors-solarized",
+      "description": "Public GitHub software project in Developer Tools.",
+      "github_description": "",
+      "category": "Developer Tools",
+      "topics": [
+        "developer-tools"
+      ],
+      "github_topics": [
+        "developer-tools"
+      ],
+      "aip_tags": [
+        "developer-tools"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T15:47:16Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T15:47:16Z",
+        "source_commit_sha": "6b9f209da885e047f4dafa35e21f51655e388d91",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "bnb/awesome-hyper",
+        "source_url": "https://github.com/bnb/awesome-hyper"
       }
     },
     {
