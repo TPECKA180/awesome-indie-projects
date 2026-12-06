@@ -2,6 +2,9 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [Raccoon](https://github.com/evyatarmeged/Raccoon) — Security and Privacy — A high performance offensive security tool for reconnaissance and vulnerability scanning
+- [radare2](https://github.com/radareorg/radare2) — Security and Privacy — UNIX-like reverse engineering framework and command-line toolset
+- [rc](https://github.com/rakitzis/rc) — Developer Tools — Public GitHub software project in Developer Tools.
 - [RealDiff](https://github.com/issacnitin/RealDiff) — Other Software — Runtime behavior diffs for pull requests
 - [Recaf](https://github.com/Col-E/Recaf) — Developer Tools — The modern Java bytecode editor
 - [record-builder](https://github.com/Randgalt/record-builder) — Other Software — Public GitHub software project in Other Software.

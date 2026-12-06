@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T17:02:07Z",
+  "generated_at": "2026-12-06T17:03:57Z",
   "projects": [
     {
       "repository_id": 976661020,
@@ -21642,6 +21642,98 @@
         "database"
       ],
       "url": "https://github.com/meta/relay",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T17:03:47Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Developer Tools",
+      "description": "Public GitHub software project in Developer Tools.",
+      "name": "awesome-ci",
+      "owner_id": 1151557,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T17:03:47Z",
+        "source_commit_sha": "c5e6fcac6b728a6f865cfb9cd04c28d072aa85a0",
+        "source_file": "README.md",
+        "source_license": "GPL-2.0",
+        "source_repository": "cicdops/awesome-ciandcd",
+        "source_url": "https://github.com/cicdops/awesome-ciandcd"
+      },
+      "repository_id": 25857175,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "awesome",
+        "ci",
+        "comparison",
+        "continuous-integration",
+        "developer-tools"
+      ],
+      "url": "https://github.com/ligurio/awesome-ci",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T17:03:47Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "awesome-docker",
+      "owner_id": 5487021,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T17:03:47Z",
+        "source_commit_sha": "c5e6fcac6b728a6f865cfb9cd04c28d072aa85a0",
+        "source_file": "README.md",
+        "source_license": "GPL-2.0",
+        "source_repository": "cicdops/awesome-ciandcd",
+        "source_url": "https://github.com/cicdops/awesome-ciandcd"
+      },
+      "repository_id": 24297122,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "awesome",
+        "awesome-list",
+        "container",
+        "docker",
+        "docker-api"
+      ],
+      "url": "https://github.com/veggiemonk/awesome-docker",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T17:03:47Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "awesomecicd",
+      "owner_id": 69233531,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T17:03:47Z",
+        "source_commit_sha": "c5e6fcac6b728a6f865cfb9cd04c28d072aa85a0",
+        "source_file": "README.md",
+        "source_license": "GPL-2.0",
+        "source_repository": "cicdops/awesome-ciandcd",
+        "source_url": "https://github.com/cicdops/awesome-ciandcd"
+      },
+      "repository_id": 285197061,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "open-source"
+      ],
+      "url": "https://github.com/awsomecicd/awesomecicd",
       "verification_status": "Discovered"
     }
   ]

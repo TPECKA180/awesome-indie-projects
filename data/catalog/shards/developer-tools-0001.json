@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T17:02:07Z",
+  "generated_at": "2026-12-06T17:03:57Z",
   "category": "Developer Tools",
   "offset": 0,
-  "count": 62,
+  "count": 63,
   "projects": [
     {
       "repository_id": 1263888224,
@@ -342,6 +342,55 @@
         "source_license": "CC0-1.0",
         "source_repository": "alebcay/awesome-shell",
         "source_url": "https://github.com/alebcay/awesome-shell"
+      }
+    },
+    {
+      "repository_id": 25857175,
+      "name": "awesome-ci",
+      "url": "https://github.com/ligurio/awesome-ci",
+      "description": "Public GitHub software project in Developer Tools.",
+      "github_description": "",
+      "category": "Developer Tools",
+      "topics": [
+        "awesome",
+        "ci",
+        "comparison",
+        "continuous-integration",
+        "developer-tools"
+      ],
+      "github_topics": [
+        "awesome",
+        "ci",
+        "comparison",
+        "continuous-integration",
+        "developer-tools"
+      ],
+      "aip_tags": [
+        "awesome",
+        "ci",
+        "comparison",
+        "continuous-integration",
+        "developer-tools"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T17:03:47Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T17:03:47Z",
+        "source_commit_sha": "c5e6fcac6b728a6f865cfb9cd04c28d072aa85a0",
+        "source_file": "README.md",
+        "source_license": "GPL-2.0",
+        "source_repository": "cicdops/awesome-ciandcd",
+        "source_url": "https://github.com/cicdops/awesome-ciandcd"
       }
     },
     {

@@ -2,6 +2,9 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [CRUDGen](https://github.com/bariskokulu/CRUDGen) — Other Software — Public GitHub software project in Other Software.
+- [ctf-tools](https://github.com/zardus/ctf-tools) — Security and Privacy — Some setup scripts for security research tools.
+- [CTF-Writeups](https://github.com/HackThisSite/CTF-Writeups) — Security and Privacy — Things we learned from Capture The Flag hacking competitions we participated in.
 - [CTF-Writeups](https://github.com/0e85dc6eaf/CTF-Writeups) — Security and Privacy — Writeups/solutions
 - [ctf-writeups](https://github.com/mzfr/ctf-writeups) — Security and Privacy — Writeups of Capture The Flag Competitions
 - [ctf-writeups](https://github.com/SababaSec/ctf-writeups) — Security and Privacy — Capture The Flag competition challenge write-ups
@@ -99,6 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [GoModel](https://github.com/ENTERPILOT/GoModel) — Artificial Intelligence — AI gateway / AI control plane / AI proxy written in Go. Unified OpenAI-compatible and Anthropic-compatible API for OpenAI, Anthropic, Gemini, Groq, xAI, Ollama, vLLM and more. A LiteLLM alternative with observability, guardrails, streaming,
 - [google-cloud-java](https://github.com/googleapis/google-cloud-java) — Libraries and Frameworks — Google Cloud Client Library for Java
 - [google-java-format](https://github.com/google/google-java-format) — Other Software — Reformats Java source code to comply with Google Java Style.
-- [googler](https://github.com/jarun/googler) — Developer Tools — Public GitHub software project in Developer Tools.
-- [googlr](https://github.com/Astranno/googlr) — Desktop Applications — Public GitHub software project in Desktop Applications.
-- [gorbac](https://github.com/mikespook/gorbac) — Other Software — goRBAC provides a lightweight role-based access control (RBAC) implementation in Golang.

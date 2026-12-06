@@ -42,10 +42,13 @@ Generated from `data/catalog/projects.json`.
 - [avaje-http](https://github.com/avaje/avaje-http) — Other Software — Controller generation for Javalin, Jex, and Helidon SE
 - [await](https://github.com/slavaGanzin/await) — Developer Tools — Public GitHub software project in Developer Tools.
 - [awesome-awesomeness](https://github.com/bayandin/awesome-awesomeness) — Other Software — Public GitHub software project in Other Software.
+- [awesome-ci](https://github.com/ligurio/awesome-ci) — Developer Tools — Public GitHub software project in Developer Tools.
 - [awesome-ctf](https://github.com/apsdehal/awesome-ctf) — Security and Privacy — A curated list of CTF frameworks, libraries, resources and softwares
+- [awesome-docker](https://github.com/veggiemonk/awesome-docker) — Other Software — Public GitHub software project in Other Software.
 - [awesome-go](https://github.com/avelino/awesome-go) — Libraries and Frameworks — A curated list of awesome Go frameworks, libraries and software
 - [awesome-perl](https://github.com/hachiojipm/awesome-perl) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [awesome-python](https://github.com/vinta/awesome-python) — Other Software — The definitive list that answers "I want to do X in Python, which tool should I use?"
+- [awesomecicd](https://github.com/awsomecicd/awesomecicd) — Other Software — Public GitHub software project in Other Software.
 - [aws-sdk-java-v2](https://github.com/aws/aws-sdk-java-v2) — Libraries and Frameworks — The official AWS SDK for Java - Version 2
 - [barf-project](https://github.com/programa-stic/barf-project) — Libraries and Frameworks — BARF : A multiplatform open source Binary Analysis and Reverse engineering Framework
 - [bartib](https://github.com/nikolassv/bartib) — Developer Tools — Public GitHub software project in Developer Tools.
@@ -99,6 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [cqengine-next](https://github.com/MSaifAsif/cqengine-next) — Other Software — Public GitHub software project in Other Software.
 - [creddump](https://github.com/moyix/creddump) — Other Software — Automatically exported from code.google.com/p/creddump
 - [crewai-go](https://github.com/rhgs/crewai-go) — Artificial Intelligence — Orchestration of autonomous, collaborative AI agents in Go — an idiomatic Go port of CrewAI.
-- [CRUDGen](https://github.com/bariskokulu/CRUDGen) — Other Software — Public GitHub software project in Other Software.
-- [ctf-tools](https://github.com/zardus/ctf-tools) — Security and Privacy — Some setup scripts for security research tools.
-- [CTF-Writeups](https://github.com/HackThisSite/CTF-Writeups) — Security and Privacy — Things we learned from Capture The Flag hacking competitions we participated in.

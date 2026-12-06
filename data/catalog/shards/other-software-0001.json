@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T17:02:07Z",
+  "generated_at": "2026-12-06T17:03:57Z",
   "category": "Other Software",
   "offset": 0,
-  "count": 166,
+  "count": 168,
   "projects": [
     {
       "repository_id": 40328394,
@@ -654,6 +654,55 @@
       }
     },
     {
+      "repository_id": 24297122,
+      "name": "awesome-docker",
+      "url": "https://github.com/veggiemonk/awesome-docker",
+      "description": "Public GitHub software project in Other Software.",
+      "github_description": "",
+      "category": "Other Software",
+      "topics": [
+        "awesome",
+        "awesome-list",
+        "container",
+        "docker",
+        "docker-api"
+      ],
+      "github_topics": [
+        "awesome",
+        "awesome-list",
+        "container",
+        "docker",
+        "docker-api"
+      ],
+      "aip_tags": [
+        "awesome",
+        "awesome-list",
+        "container",
+        "docker",
+        "docker-api"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T17:03:47Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T17:03:47Z",
+        "source_commit_sha": "c5e6fcac6b728a6f865cfb9cd04c28d072aa85a0",
+        "source_file": "README.md",
+        "source_license": "GPL-2.0",
+        "source_repository": "cicdops/awesome-ciandcd",
+        "source_url": "https://github.com/cicdops/awesome-ciandcd"
+      }
+    },
+    {
       "repository_id": 21289110,
       "name": "awesome-python",
       "url": "https://github.com/vinta/awesome-python",
@@ -699,6 +748,43 @@
         "source_license": "MIT",
         "discovered_at": "2026-12-05T15:42:49Z",
         "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 285197061,
+      "name": "awesomecicd",
+      "url": "https://github.com/awsomecicd/awesomecicd",
+      "description": "Public GitHub software project in Other Software.",
+      "github_description": "",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "github_topics": [
+        "open-source"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T17:03:47Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T17:03:47Z",
+        "source_commit_sha": "c5e6fcac6b728a6f865cfb9cd04c28d072aa85a0",
+        "source_file": "README.md",
+        "source_license": "GPL-2.0",
+        "source_repository": "cicdops/awesome-ciandcd",
+        "source_url": "https://github.com/cicdops/awesome-ciandcd"
       }
     },
     {

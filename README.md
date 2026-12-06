@@ -10,7 +10,7 @@ AIP is a free, international directory for independent software projects hosted 
 
 **The Windows Control Center is a local application. It is not published as a download.**
 
-**Application candidate: 1.1.7 (local only; no Windows binary uploaded).** The public catalog now contains 484 projects, including Living Planet AI Simulation accepted through Issue #2. The Control Center source and executable remain local.
+**Application candidate: 1.1.7 (local only; no Windows binary uploaded).** The public catalog now contains 487 projects, including Living Planet AI Simulation accepted through Issue #2. The Control Center source and executable remain local.
 
 | Resource | Link |
 |---|---|
@@ -43,9 +43,9 @@ Developers may choose to display an AIP badge after a listing is live. It is nev
 ## Live catalog statistics
 
 <!-- AIP:STATS:START -->
-- Projects in the canonical catalog: **484**.
+- Projects in the canonical catalog: **487**.
 - Categories represented: **16**.
-- Catalog snapshot timestamp: `2026-12-06T17:02:07Z`.
+- Catalog snapshot timestamp: `2026-12-06T17:03:57Z`.
 - Machine-readable data: [`data/catalog/projects.json`](data/catalog/projects.json), [direct manifest](data/catalog/direct/manifest.json), [search and facet indexes](data/catalog/direct/indexes/).
 <!-- AIP:STATS:END -->
 
