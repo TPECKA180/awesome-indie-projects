@@ -2,6 +2,9 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [materialshell](https://github.com/carloscuesta/materialshell) — Developer Tools — Public GitHub software project in Developer Tools.
+- [maven](https://github.com/apache/maven) — Other Software — Apache Maven core
+- [maven-wrapper](https://github.com/apache/maven-wrapper) — Other Software — Apache Maven Wrapper
 - [mcp-go](https://github.com/mark3labs/mcp-go) — Artificial Intelligence — A Go implementation of the Model Context Protocol (MCP), enabling seamless integration between LLM applications and external data sources and tools.
 - [melange](https://github.com/pthm/melange) — Data and Databases — OpenFGA-to-PostgreSQL authorization compiler. Generates specialized SQL functions from .fga schemas that query your existing tables. Zero sync, always consistent.
 - [mellivora](https://github.com/Nakiami/mellivora) — Security and Privacy — Mellivora is a CTF engine written in PHP
@@ -16,6 +19,7 @@ Generated from `data/catalog/projects.json`.
 - [modelmapper](https://github.com/modelmapper/modelmapper) — Other Software — Intelligent object mapping
 - [modernizer-maven-plugin](https://github.com/gaul/modernizer-maven-plugin) — Other Software — Detect uses of legacy Java APIs
 - [motherfucking-ctf](https://github.com/andreafioraldi/motherfucking-ctf) — Security and Privacy — What do we say to JavaScript? Not today! motherfuckingwebsite.com inspired CTF platform.
+- [murder](https://github.com/lg/murder) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [murex](https://github.com/lmorg/murex) — Developer Tools — Public GitHub software project in Developer Tools.
 - [music-theory](https://github.com/go-music-theory/music-theory) — Multimedia — Go models of Note, Scale, Chord and Key
 - [MutabilityDetector](https://github.com/MutabilityDetector/MutabilityDetector) — Other Software — Lightweight analysis tool for detecting mutability in Java classes
@@ -98,7 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [shell-plus-plus](https://github.com/alexst07/shell-plus-plus) — Developer Tools — Public GitHub software project in Developer Tools.
 - [shellbags](https://github.com/williballenthin/shellbags) — Other Software — Cross-platform, open-source shellbag parser
 - [shenv](https://github.com/shenv/shenv) — Developer Tools — Public GitHub software project in Developer Tools.
-- [siddhi](https://github.com/siddhi-io/siddhi) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
-- [simple-openai](https://github.com/sashirestela/simple-openai) — Artificial Intelligence — A Java library to use the OpenAI Api in the simplest possible way.
-- [simpleci](https://github.com/lewbor/simpleci) — Other Software — Public GitHub software project in Other Software.
-- [skillreaper](https://github.com/thousandflowers/skillreaper) — Developer Tools — Cut context bloat in your AI-agent stack: find and safely prune unused skills, MCP servers and subagents from real transcript evidence

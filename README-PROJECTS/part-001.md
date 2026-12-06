@@ -38,8 +38,10 @@ Generated from `data/catalog/projects.json`.
 - [avaje-config](https://github.com/avaje/avaje-config) — Other Software — Public GitHub software project in Other Software.
 - [avaje-http](https://github.com/avaje/avaje-http) — Other Software — Controller generation for Javalin, Jex, and Helidon SE
 - [await](https://github.com/slavaGanzin/await) — Developer Tools — Public GitHub software project in Developer Tools.
+- [awesome-awesomeness](https://github.com/bayandin/awesome-awesomeness) — Other Software — Public GitHub software project in Other Software.
 - [awesome-ctf](https://github.com/apsdehal/awesome-ctf) — Security and Privacy — A curated list of CTF frameworks, libraries, resources and softwares
 - [awesome-go](https://github.com/avelino/awesome-go) — Libraries and Frameworks — A curated list of awesome Go frameworks, libraries and software
+- [awesome-perl](https://github.com/hachiojipm/awesome-perl) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [awesome-python](https://github.com/vinta/awesome-python) — Other Software — The definitive list that answers "I want to do X in Python, which tool should I use?"
 - [aws-sdk-java-v2](https://github.com/aws/aws-sdk-java-v2) — Libraries and Frameworks — The official AWS SDK for Java - Version 2
 - [barf-project](https://github.com/programa-stic/barf-project) — Libraries and Frameworks — BARF : A multiplatform open source Binary Analysis and Reverse engineering Framework
@@ -100,5 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [ctf\_import](https://github.com/sciencemanx/ctf_import) — Security and Privacy — Run basic functions from stripped binaries cross platform
 - [CTF\_WRITEUPS](https://github.com/smokeleeteveryday/CTF_WRITEUPS) — Security and Privacy — CTF Writeups
 - [CTFd](https://github.com/CTFd/CTFd) — Security and Privacy — CTFs as you need them
-- [CTFWriteupScrapper](https://github.com/abdilahrf/CTFWriteupScrapper) — Web Applications — Website to Scrapping all writeup from http://ctftime.org/ and you can organize which to read first!
-- [cwe\_checker](https://github.com/fkie-cad/cwe_checker) — Security and Privacy — cwe\_checker finds vulnerable patterns in binary executables

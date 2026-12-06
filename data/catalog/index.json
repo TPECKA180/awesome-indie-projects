@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T16:31:13Z",
-  "count": 449,
+  "generated_at": "2026-12-06T16:33:15Z",
+  "count": 454,
   "shard_size": 500,
   "categories": [
     {
@@ -102,11 +102,11 @@
     {
       "category": "Libraries and Frameworks",
       "slug": "libraries-and-frameworks",
-      "count": 69,
+      "count": 71,
       "shards": [
         {
           "path": "data/catalog/shards/libraries-and-frameworks-0001.json",
-          "count": 69
+          "count": 71
         }
       ]
     },
@@ -141,22 +141,22 @@
     {
       "category": "Operating Systems",
       "slug": "operating-systems",
-      "count": 2,
+      "count": 3,
       "shards": [
         {
           "path": "data/catalog/shards/operating-systems-0001.json",
-          "count": 2
+          "count": 3
         }
       ]
     },
     {
       "category": "Other Software",
       "slug": "other-software",
-      "count": 148,
+      "count": 150,
       "shards": [
         {
           "path": "data/catalog/shards/other-software-0001.json",
-          "count": 148
+          "count": 150
         }
       ]
     },

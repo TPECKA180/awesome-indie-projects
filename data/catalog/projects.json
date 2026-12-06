@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T16:31:13Z",
+  "generated_at": "2026-12-06T16:33:15Z",
   "projects": [
     {
       "repository_id": 976661020,
@@ -20619,6 +20619,150 @@
         "javascript"
       ],
       "url": "https://github.com/gqty-dev/gqty",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T16:32:56Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Operating Systems",
+      "description": "Public GitHub software project in Operating Systems.",
+      "name": "Herd",
+      "owner_id": 45057,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T16:32:56Z",
+        "source_commit_sha": "c5e6fcac6b728a6f865cfb9cd04c28d072aa85a0",
+        "source_file": "README.md",
+        "source_license": "GPL-2.0",
+        "source_repository": "cicdops/awesome-ciandcd",
+        "source_url": "https://github.com/cicdops/awesome-ciandcd"
+      },
+      "repository_id": 1546219,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "linux"
+      ],
+      "url": "https://github.com/russss/Herd",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T16:32:56Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Libraries and Frameworks",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "name": "murder",
+      "owner_id": 181018,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T16:32:56Z",
+        "source_commit_sha": "c5e6fcac6b728a6f865cfb9cd04c28d072aa85a0",
+        "source_file": "README.md",
+        "source_license": "GPL-2.0",
+        "source_repository": "cicdops/awesome-ciandcd",
+        "source_url": "https://github.com/cicdops/awesome-ciandcd"
+      },
+      "repository_id": 481811,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "library"
+      ],
+      "url": "https://github.com/lg/murder",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T16:32:56Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "ThreatMapper",
+      "owner_id": 35167630,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T16:32:56Z",
+        "source_commit_sha": "c5e6fcac6b728a6f865cfb9cd04c28d072aa85a0",
+        "source_file": "README.md",
+        "source_license": "GPL-2.0",
+        "source_repository": "cicdops/awesome-ciandcd",
+        "source_url": "https://github.com/cicdops/awesome-ciandcd"
+      },
+      "repository_id": 238662977,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "cloud-native",
+        "cloudsecurity",
+        "cnapp",
+        "compliance",
+        "containers"
+      ],
+      "url": "https://github.com/deepfence/ThreatMapper",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T16:32:56Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Libraries and Frameworks",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "name": "awesome-perl",
+      "owner_id": 5406832,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T16:32:56Z",
+        "source_commit_sha": "c5e6fcac6b728a6f865cfb9cd04c28d072aa85a0",
+        "source_file": "README.md",
+        "source_license": "GPL-2.0",
+        "source_repository": "cicdops/awesome-ciandcd",
+        "source_url": "https://github.com/cicdops/awesome-ciandcd"
+      },
+      "repository_id": 21791812,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "library"
+      ],
+      "url": "https://github.com/hachiojipm/awesome-perl",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T16:32:56Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "awesome-awesomeness",
+      "owner_id": 864213,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T16:32:56Z",
+        "source_commit_sha": "c5e6fcac6b728a6f865cfb9cd04c28d072aa85a0",
+        "source_file": "README.md",
+        "source_license": "GPL-2.0",
+        "source_repository": "cicdops/awesome-ciandcd",
+        "source_url": "https://github.com/cicdops/awesome-ciandcd"
+      },
+      "repository_id": 21600440,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "open-source"
+      ],
+      "url": "https://github.com/bayandin/awesome-awesomeness",
       "verification_status": "Discovered"
     }
   ]
