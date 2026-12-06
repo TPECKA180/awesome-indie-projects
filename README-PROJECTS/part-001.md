@@ -56,6 +56,7 @@ Generated from `data/catalog/projects.json`.
 - [awesome-gbadev](https://github.com/gbadev-org/awesome-gbadev) — Games — Public GitHub software project in Games.
 - [awesome-go](https://github.com/avelino/awesome-go) — Libraries and Frameworks — A curated list of awesome Go frameworks, libraries and software
 - [awesome-java](https://github.com/akullpp/awesome-java) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
+- [Awesome-Microservices-DotNet](https://github.com/mjebrahimi/Awesome-Microservices-DotNet) — Other Software — Public GitHub software project in Other Software.
 - [awesome-perl](https://github.com/hachiojipm/awesome-perl) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [awesome-postgres](https://github.com/dhamaniasad/awesome-postgres) — Data and Databases — Public GitHub software project in Data and Databases.
 - [awesome-python](https://github.com/vinta/awesome-python) — Other Software — The definitive list that answers "I want to do X in Python, which tool should I use?"
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [circuit](https://github.com/slackhq/circuit) — Mobile Applications — Public GitHub software project in Mobile Applications.
 - [clai](https://github.com/baalimago/clai) — Artificial Intelligence — Command line artificial intelligence - Context engineering for terminal powerusers
 - [claude-code-go](https://github.com/lancekrogers/claude-code-go) — Artificial Intelligence — Go SDK for Anthropic Claude Code CLI – unofficial Claude Code Go agent SDK
-- [clear-config-java](https://github.com/japgolly/clear-config-java) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.

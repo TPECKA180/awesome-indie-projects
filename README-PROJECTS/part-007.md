@@ -2,6 +2,11 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [tensorflow-on-raspberry-pi](https://github.com/samjabrahams/tensorflow-on-raspberry-pi) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
+- [Tensorflow-Project-Template](https://github.com/mgsalem/Tensorflow-Project-Template) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
+- [TensorFlow-SIRDS](https://github.com/Mazecreator/TensorFlow-SIRDS) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
+- [TensorFlow-Tutorials](https://github.com/nlintz/TensorFlow-Tutorials) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
+- [TensorFlow-Tutorials](https://github.com/Hvass-Labs/TensorFlow-Tutorials) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
 - [TensorFlow-World](https://github.com/astorfi/TensorFlow-World) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
 - [TensorFlow\_Exercises](https://github.com/terryum/TensorFlow_Exercises) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
 - [tensorflow\_tutorials](https://github.com/pkmital/tensorflow_tutorials) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
@@ -20,8 +25,11 @@ Generated from `data/catalog/projects.json`.
 - [upload-artifact](https://github.com/actions/upload-artifact) — Other Software — Public GitHub software project in Other Software.
 - [urql](https://github.com/urql-graphql/urql) — Other Software — Public GitHub software project in Other Software.
 - [usbrip](https://github.com/snovvcrash/usbrip) — Security and Privacy — Tracking history of USB events on GNU/Linux
+- [uSockets](https://github.com/uNetworking/uSockets) — Other Software — Public GitHub software project in Other Software.
+- [uWebSockets](https://github.com/uNetworking/uWebSockets) — Web Applications — Public GitHub software project in Web Applications.
 - [v0lt](https://github.com/P1kachu/v0lt) — Security and Privacy — Security CTF Toolkit (Not maintained anymore)
 - [veewee](https://github.com/jedi4ever/veewee) — Other Software — Public GitHub software project in Other Software.
+- [vertx-service-discovery](https://github.com/vert-x3/vertx-service-discovery) — Other Software — Public GitHub software project in Other Software.
 - [vico](https://github.com/patrykandpatrick/vico) — Mobile Applications — Public GitHub software project in Mobile Applications.
 - [vim-colors-solarized](https://github.com/altercation/vim-colors-solarized) — Developer Tools — Public GitHub software project in Developer Tools.
 - [vim-hybrid](https://github.com/w0ng/vim-hybrid) — Other Software — Public GitHub software project in Other Software.
@@ -32,8 +40,10 @@ Generated from `data/catalog/projects.json`.
 - [Voxray](https://github.com/Voxray-AI/Voxray) — Artificial Intelligence — Open-source real-time Voice AI infrastructure in Go. Stream audio via WebRTC or WebSocket, connect STT → LLM → TTS pipelines, and build scalable voice agents and conversational AI applications.
 - [w3af](https://github.com/andresriancho/w3af) — Security and Privacy — w3af: web application attack and audit framework, the open source web vulnerability scanner.
 - [wal](https://github.com/dylanaraps/wal) — Other Software — Public GitHub software project in Other Software.
+- [wangle](https://github.com/meta/wangle) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [web-researcher-mcp](https://github.com/zoharbabin/web-researcher-mcp) — Artificial Intelligence — Search the web and primary sources, read full pages, and check every citation. MCP server for Claude, Cursor, Codex and more. Runs on your machine.
 - [wiredoctor](https://github.com/ddsha441981/wiredoctor) — Other Software — 🩺 Zero-intrusion runtime diagnostic and architectural analyzer for Spring Boot. Automatically detects cyclic dependencies, proxy overheads, and startup bottlenecks with an interactive physics-based HTML dashboard.
+- [workflow](https://github.com/sogou/workflow) — Data and Databases — Public GitHub software project in Data and Databases.
 - [wormhole4j](https://github.com/komamitsu/wormhole4j) — Other Software — Public GitHub software project in Other Software.
 - [xortool](https://github.com/hellman/xortool) — Security and Privacy — A tool to analyze multi-byte xor cipher
 - [yash](https://github.com/magicant/yash) — Developer Tools — Public GitHub software project in Developer Tools.

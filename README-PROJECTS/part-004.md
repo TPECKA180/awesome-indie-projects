@@ -2,6 +2,9 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [jacop](https://github.com/radsz/jacop) — Other Software — Public GitHub software project in Other Software.
+- [jadx](https://github.com/skylot/jadx) — Mobile Applications — Dex to Java decompiler
+- [jamjet](https://github.com/jamjet-labs/jamjet) — Artificial Intelligence — The open-source safety layer for AI agents — block unsafe tool calls, require approval, enforce budgets, audit, replay.
 - [jansi](https://github.com/fusesource/jansi) — Libraries and Frameworks — Jansi is a small java library that allows you to use ANSI escape sequences to format your console output which works even on windows.
 - [janusgraph](https://github.com/JanusGraph/janusgraph) — Data and Databases — Public GitHub software project in Data and Databases.
 - [japicmp](https://github.com/siom79/japicmp) — Other Software — Comparison of two versions of a jar archive
@@ -99,6 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [mcfly](https://github.com/cantino/mcfly) — Developer Tools — Public GitHub software project in Developer Tools.
 - [mcp-go](https://github.com/mark3labs/mcp-go) — Artificial Intelligence — A Go implementation of the Model Context Protocol (MCP), enabling seamless integration between LLM applications and external data sources and tools.
 - [mealybug-tearoom-tests](https://github.com/mattcurrie/mealybug-tearoom-tests) — Games — Public GitHub software project in Games.
-- [melange](https://github.com/pthm/melange) — Data and Databases — OpenFGA-to-PostgreSQL authorization compiler. Generates specialized SQL functions from .fga schemas that query your existing tables. Zero sync, always consistent.
-- [mellivora](https://github.com/Nakiami/mellivora) — Security and Privacy — Mellivora is a CTF engine written in PHP
-- [metasploit-framework](https://github.com/rapid7/metasploit-framework) — Libraries and Frameworks — Metasploit Framework

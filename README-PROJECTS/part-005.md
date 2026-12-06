@@ -2,6 +2,9 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [melange](https://github.com/pthm/melange) — Data and Databases — OpenFGA-to-PostgreSQL authorization compiler. Generates specialized SQL functions from .fga schemas that query your existing tables. Zero sync, always consistent.
+- [mellivora](https://github.com/Nakiami/mellivora) — Security and Privacy — Mellivora is a CTF engine written in PHP
+- [metasploit-framework](https://github.com/rapid7/metasploit-framework) — Libraries and Frameworks — Metasploit Framework
 - [micro-graphql-react](https://github.com/arackaf/micro-graphql-react) — Other Software — Public GitHub software project in Other Software.
 - [microconfig](https://github.com/microconfig/microconfig) — Other Software — Public GitHub software project in Other Software.
 - [mini.nvim](https://github.com/nvim-mini/mini.nvim) — Developer Tools — Public GitHub software project in Developer Tools.
@@ -86,7 +89,9 @@ Generated from `data/catalog/projects.json`.
 - [picoCTF](https://github.com/CyLabAcademy/picoCTF) — Other Software — The platform used to run picoCTF 2019. (deprecated)
 - [PINCE](https://github.com/korcankaraokcu/PINCE) — Other Software — Reverse engineering tool for Linux
 - [PinCTF](https://github.com/ChrisTheCoolHut/PinCTF) — Security and Privacy — Using Intel's PIN tool to solve CTF problems
+- [pistache](https://github.com/pistacheio/pistache) — Other Software — Public GitHub software project in Other Software.
 - [plasma](https://github.com/plasma-disassembler/plasma) — Other Software — Plasma is an interactive disassembler for x86/ARM/MIPS. It can generates indented pseudo-code with colored syntax.
+- [plug](https://github.com/elixir-plug/plug) — Web Applications — Public GitHub software project in Web Applications.
 - [plugin-addict.nvim](https://github.com/piersolenski/plugin-addict.nvim) — Developer Tools — Public GitHub software project in Developer Tools.
 - [pmd](https://github.com/pmd/pmd) — Other Software — An extensible multilanguage static code analyzer.
 - [polyglot-maven](https://github.com/takari/polyglot-maven) — Other Software — Support alternative markup for Apache Maven POM files
@@ -97,8 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [protoactor-go](https://github.com/asynkron/protoactor-go) — Other Software — Proto Actor - Ultra fast distributed actors for Go, C# and Java/Kotlin
 - [pushpin](https://github.com/bwhitman/pushpin) — Games — Public GitHub software project in Games.
 - [pwndbg](https://github.com/pwndbg/pwndbg) — Security and Privacy — Exploit Development and Reverse Engineering with GDB & LLDB Made Easy
-- [pwntools](https://github.com/Gallopsled/pwntools) — Security and Privacy — CTF framework and exploit development library
-- [pwntools-write-ups](https://github.com/Gallopsled/pwntools-write-ups) — Security and Privacy — A colleciton of CTF write-ups all using pwntools
-- [PyBoy](https://github.com/Baekalfen/PyBoy) — Games — Public GitHub software project in Games.
-- [q](https://github.com/cal2195/q) — Developer Tools — Public GitHub software project in Developer Tools.
-- [qfc](https://github.com/pindexis/qfc) — Other Software — Public GitHub software project in Other Software.

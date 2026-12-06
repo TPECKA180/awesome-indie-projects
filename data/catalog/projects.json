@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T18:18:30Z",
+  "generated_at": "2026-12-06T18:20:49Z",
   "projects": [
     {
       "repository_id": 976661020,
@@ -26363,6 +26363,311 @@
         "vim"
       ],
       "url": "https://github.com/vim-polyglot/vim-polyglot",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:20:14Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "vertx-service-discovery",
+      "owner_id": 8124623,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:20:14Z",
+        "source_commit_sha": "417c83dc4de7c8e0f2c147b36f12c5e6fbb549b8",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "mfornos/awesome-microservices",
+        "source_url": "https://github.com/mfornos/awesome-microservices"
+      },
+      "repository_id": 54370839,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "open-source"
+      ],
+      "url": "https://github.com/vert-x3/vertx-service-discovery",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:20:14Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Libraries and Frameworks",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "name": "wangle",
+      "owner_id": 69631,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:20:14Z",
+        "source_commit_sha": "417c83dc4de7c8e0f2c147b36f12c5e6fbb549b8",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "mfornos/awesome-microservices",
+        "source_url": "https://github.com/mfornos/awesome-microservices"
+      },
+      "repository_id": 27889694,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "library"
+      ],
+      "url": "https://github.com/meta/wangle",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:20:14Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "uSockets",
+      "owner_id": 28876608,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:20:14Z",
+        "source_commit_sha": "417c83dc4de7c8e0f2c147b36f12c5e6fbb549b8",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "mfornos/awesome-microservices",
+        "source_url": "https://github.com/mfornos/awesome-microservices"
+      },
+      "repository_id": 88219241,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "async",
+        "cross-platform",
+        "miniscule",
+        "ssl",
+        "tcp"
+      ],
+      "url": "https://github.com/uNetworking/uSockets",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:20:14Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "CppMicroServices",
+      "owner_id": 14895880,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:20:14Z",
+        "source_commit_sha": "417c83dc4de7c8e0f2c147b36f12c5e6fbb549b8",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "mfornos/awesome-microservices",
+        "source_url": "https://github.com/mfornos/awesome-microservices"
+      },
+      "repository_id": 3569726,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "boost",
+        "c",
+        "c-plus-plus",
+        "component-architecture",
+        "cpp"
+      ],
+      "url": "https://github.com/CppMicroServices/CppMicroServices",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:20:14Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "endurox",
+      "owner_id": 15660159,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:20:14Z",
+        "source_commit_sha": "417c83dc4de7c8e0f2c147b36f12c5e6fbb549b8",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "mfornos/awesome-microservices",
+        "source_url": "https://github.com/mfornos/awesome-microservices"
+      },
+      "repository_id": 45568107,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "atmi",
+        "cluster",
+        "distributed-transactions",
+        "enduro",
+        "ipc"
+      ],
+      "url": "https://github.com/endurox-dev/endurox",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:20:14Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "pistache",
+      "owner_id": 73073272,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:20:14Z",
+        "source_commit_sha": "417c83dc4de7c8e0f2c147b36f12c5e6fbb549b8",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "mfornos/awesome-microservices",
+        "source_url": "https://github.com/mfornos/awesome-microservices"
+      },
+      "repository_id": 40620758,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "api-rest",
+        "server"
+      ],
+      "url": "https://github.com/pistacheio/pistache",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:20:14Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Data and Databases",
+      "description": "Public GitHub software project in Data and Databases.",
+      "name": "workflow",
+      "owner_id": 15903299,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:20:14Z",
+        "source_commit_sha": "417c83dc4de7c8e0f2c147b36f12c5e6fbb549b8",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "mfornos/awesome-microservices",
+        "source_url": "https://github.com/mfornos/awesome-microservices"
+      },
+      "repository_id": 283410102,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "consul",
+        "dag",
+        "http",
+        "kafka",
+        "mysql"
+      ],
+      "url": "https://github.com/sogou/workflow",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:20:14Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Web Applications",
+      "description": "Public GitHub software project in Web Applications.",
+      "name": "uWebSockets",
+      "owner_id": 28876608,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:20:14Z",
+        "source_commit_sha": "417c83dc4de7c8e0f2c147b36f12c5e6fbb549b8",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "mfornos/awesome-microservices",
+        "source_url": "https://github.com/mfornos/awesome-microservices"
+      },
+      "repository_id": 54360307,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "commercial",
+        "cross-platform",
+        "http",
+        "proxy-protocol",
+        "pubsub"
+      ],
+      "url": "https://github.com/uNetworking/uWebSockets",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:20:14Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "Awesome-Microservices-DotNet",
+      "owner_id": 23256135,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:20:14Z",
+        "source_commit_sha": "417c83dc4de7c8e0f2c147b36f12c5e6fbb549b8",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "mfornos/awesome-microservices",
+        "source_url": "https://github.com/mfornos/awesome-microservices"
+      },
+      "repository_id": 257171786,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "asp-net",
+        "asp-net-core",
+        "aspnet",
+        "aspnet-core",
+        "aspnet-mvc"
+      ],
+      "url": "https://github.com/mjebrahimi/Awesome-Microservices-DotNet",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:20:14Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Web Applications",
+      "description": "Public GitHub software project in Web Applications.",
+      "name": "plug",
+      "owner_id": 30179070,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:20:14Z",
+        "source_commit_sha": "417c83dc4de7c8e0f2c147b36f12c5e6fbb549b8",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "mfornos/awesome-microservices",
+        "source_url": "https://github.com/mfornos/awesome-microservices"
+      },
+      "repository_id": 14421569,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "web"
+      ],
+      "url": "https://github.com/elixir-plug/plug",
       "verification_status": "Discovered"
     }
   ]

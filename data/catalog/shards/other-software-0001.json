@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T18:18:30Z",
+  "generated_at": "2026-12-06T18:20:49Z",
   "category": "Other Software",
   "offset": 0,
-  "count": 223,
+  "count": 229,
   "projects": [
     {
       "repository_id": 132848090,
@@ -863,6 +863,55 @@
         "source_license": "GPL-2.0",
         "source_repository": "cicdops/awesome-ciandcd",
         "source_url": "https://github.com/cicdops/awesome-ciandcd"
+      }
+    },
+    {
+      "repository_id": 257171786,
+      "name": "Awesome-Microservices-DotNet",
+      "url": "https://github.com/mjebrahimi/Awesome-Microservices-DotNet",
+      "description": "Public GitHub software project in Other Software.",
+      "github_description": "",
+      "category": "Other Software",
+      "topics": [
+        "asp-net",
+        "asp-net-core",
+        "aspnet",
+        "aspnet-core",
+        "aspnet-mvc"
+      ],
+      "github_topics": [
+        "asp-net",
+        "asp-net-core",
+        "aspnet",
+        "aspnet-core",
+        "aspnet-mvc"
+      ],
+      "aip_tags": [
+        "asp-net",
+        "asp-net-core",
+        "aspnet",
+        "aspnet-core",
+        "aspnet-mvc"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T18:20:14Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:20:14Z",
+        "source_commit_sha": "417c83dc4de7c8e0f2c147b36f12c5e6fbb549b8",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "mfornos/awesome-microservices",
+        "source_url": "https://github.com/mfornos/awesome-microservices"
       }
     },
     {
@@ -1822,6 +1871,55 @@
       }
     },
     {
+      "repository_id": 3569726,
+      "name": "CppMicroServices",
+      "url": "https://github.com/CppMicroServices/CppMicroServices",
+      "description": "Public GitHub software project in Other Software.",
+      "github_description": "",
+      "category": "Other Software",
+      "topics": [
+        "boost",
+        "c",
+        "c-plus-plus",
+        "component-architecture",
+        "cpp"
+      ],
+      "github_topics": [
+        "boost",
+        "c",
+        "c-plus-plus",
+        "component-architecture",
+        "cpp"
+      ],
+      "aip_tags": [
+        "boost",
+        "c",
+        "c-plus-plus",
+        "component-architecture",
+        "cpp"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T18:20:14Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:20:14Z",
+        "source_commit_sha": "417c83dc4de7c8e0f2c147b36f12c5e6fbb549b8",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "mfornos/awesome-microservices",
+        "source_url": "https://github.com/mfornos/awesome-microservices"
+      }
+    },
+    {
       "repository_id": 1118841733,
       "name": "cqengine-next",
       "url": "https://github.com/MSaifAsif/cqengine-next",
@@ -2308,6 +2406,55 @@
         "source_license": "CC-BY-SA-4.0",
         "discovered_at": "2026-12-05T15:28:48Z",
         "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 45568107,
+      "name": "endurox",
+      "url": "https://github.com/endurox-dev/endurox",
+      "description": "Public GitHub software project in Other Software.",
+      "github_description": "",
+      "category": "Other Software",
+      "topics": [
+        "atmi",
+        "cluster",
+        "distributed-transactions",
+        "enduro",
+        "ipc"
+      ],
+      "github_topics": [
+        "atmi",
+        "cluster",
+        "distributed-transactions",
+        "enduro",
+        "ipc"
+      ],
+      "aip_tags": [
+        "atmi",
+        "cluster",
+        "distributed-transactions",
+        "enduro",
+        "ipc"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T18:20:14Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:20:14Z",
+        "source_commit_sha": "417c83dc4de7c8e0f2c147b36f12c5e6fbb549b8",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "mfornos/awesome-microservices",
+        "source_url": "https://github.com/mfornos/awesome-microservices"
       }
     },
     {
@@ -7416,6 +7563,46 @@
       }
     },
     {
+      "repository_id": 40620758,
+      "name": "pistache",
+      "url": "https://github.com/pistacheio/pistache",
+      "description": "Public GitHub software project in Other Software.",
+      "github_description": "",
+      "category": "Other Software",
+      "topics": [
+        "api-rest",
+        "server"
+      ],
+      "github_topics": [
+        "api-rest",
+        "server"
+      ],
+      "aip_tags": [
+        "api-rest",
+        "server"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T18:20:14Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:20:14Z",
+        "source_commit_sha": "417c83dc4de7c8e0f2c147b36f12c5e6fbb549b8",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "mfornos/awesome-microservices",
+        "source_url": "https://github.com/mfornos/awesome-microservices"
+      }
+    },
+    {
       "repository_id": 31923165,
       "name": "plasma",
       "url": "https://github.com/plasma-disassembler/plasma",
@@ -9408,6 +9595,55 @@
       }
     },
     {
+      "repository_id": 88219241,
+      "name": "uSockets",
+      "url": "https://github.com/uNetworking/uSockets",
+      "description": "Public GitHub software project in Other Software.",
+      "github_description": "",
+      "category": "Other Software",
+      "topics": [
+        "async",
+        "cross-platform",
+        "miniscule",
+        "ssl",
+        "tcp"
+      ],
+      "github_topics": [
+        "async",
+        "cross-platform",
+        "miniscule",
+        "ssl",
+        "tcp"
+      ],
+      "aip_tags": [
+        "async",
+        "cross-platform",
+        "miniscule",
+        "ssl",
+        "tcp"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T18:20:14Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:20:14Z",
+        "source_commit_sha": "417c83dc4de7c8e0f2c147b36f12c5e6fbb549b8",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "mfornos/awesome-microservices",
+        "source_url": "https://github.com/mfornos/awesome-microservices"
+      }
+    },
+    {
       "repository_id": 1066222,
       "name": "veewee",
       "url": "https://github.com/jedi4ever/veewee",
@@ -9442,6 +9678,43 @@
         "source_license": "GPL-2.0",
         "source_repository": "cicdops/awesome-ciandcd",
         "source_url": "https://github.com/cicdops/awesome-ciandcd"
+      }
+    },
+    {
+      "repository_id": 54370839,
+      "name": "vertx-service-discovery",
+      "url": "https://github.com/vert-x3/vertx-service-discovery",
+      "description": "Public GitHub software project in Other Software.",
+      "github_description": "",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "github_topics": [
+        "open-source"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T18:20:14Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:20:14Z",
+        "source_commit_sha": "417c83dc4de7c8e0f2c147b36f12c5e6fbb549b8",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "mfornos/awesome-microservices",
+        "source_url": "https://github.com/mfornos/awesome-microservices"
       }
     },
     {
