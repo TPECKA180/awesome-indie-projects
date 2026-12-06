@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T14:33:08Z",
+  "generated_at": "2026-12-06T14:45:07Z",
   "category": "Other Software",
   "offset": 0,
-  "count": 128,
+  "count": 134,
   "projects": [
     {
       "repository_id": 40328394,
@@ -3042,6 +3042,52 @@
       }
     },
     {
+      "repository_id": 137861,
+      "name": "jellybeans.vim",
+      "url": "https://github.com/nanotech/jellybeans.vim",
+      "description": "Public GitHub software project in Other Software.",
+      "github_description": "",
+      "category": "Other Software",
+      "topics": [
+        "colorscheme",
+        "vim",
+        "vim-colorscheme",
+        "vim-colorschemes"
+      ],
+      "github_topics": [
+        "colorscheme",
+        "vim",
+        "vim-colorscheme",
+        "vim-colorschemes"
+      ],
+      "aip_tags": [
+        "colorscheme",
+        "vim",
+        "vim-colorscheme",
+        "vim-colorschemes"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T14:44:49Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T14:44:49Z",
+        "source_commit_sha": "6b9f209da885e047f4dafa35e21f51655e388d91",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "bnb/awesome-hyper",
+        "source_url": "https://github.com/bnb/awesome-hyper"
+      }
+    },
+    {
       "repository_id": 30818918,
       "name": "jflex",
       "url": "https://github.com/jflex-de/jflex",
@@ -4211,6 +4257,89 @@
         "source_license": "MIT",
         "discovered_at": "2026-12-05T15:42:49Z",
         "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 25939960,
+      "name": "one-dark-syntax",
+      "url": "https://github.com/atom/one-dark-syntax",
+      "description": "Public GitHub software project in Other Software.",
+      "github_description": "",
+      "category": "Other Software",
+      "topics": [
+        "atom",
+        "css",
+        "dark-syntax-theme",
+        "theme"
+      ],
+      "github_topics": [
+        "atom",
+        "css",
+        "dark-syntax-theme",
+        "theme"
+      ],
+      "aip_tags": [
+        "atom",
+        "css",
+        "dark-syntax-theme",
+        "theme"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T14:44:49Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T14:44:49Z",
+        "source_commit_sha": "6b9f209da885e047f4dafa35e21f51655e388d91",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "bnb/awesome-hyper",
+        "source_url": "https://github.com/bnb/awesome-hyper"
+      }
+    },
+    {
+      "repository_id": 25940498,
+      "name": "one-light-syntax",
+      "url": "https://github.com/atom/one-light-syntax",
+      "description": "Public GitHub software project in Other Software.",
+      "github_description": "",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "github_topics": [
+        "open-source"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T14:44:49Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T14:44:49Z",
+        "source_commit_sha": "6b9f209da885e047f4dafa35e21f51655e388d91",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "bnb/awesome-hyper",
+        "source_url": "https://github.com/bnb/awesome-hyper"
       }
     },
     {
@@ -5746,6 +5875,117 @@
         "source_license": "GPL-2.0",
         "source_repository": "cicdops/awesome-ciandcd",
         "source_url": "https://github.com/cicdops/awesome-ciandcd"
+      }
+    },
+    {
+      "repository_id": 5317987,
+      "name": "vim-hybrid",
+      "url": "https://github.com/w0ng/vim-hybrid",
+      "description": "Public GitHub software project in Other Software.",
+      "github_description": "",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "github_topics": [
+        "open-source"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T14:44:49Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T14:44:49Z",
+        "source_commit_sha": "6b9f209da885e047f4dafa35e21f51655e388d91",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "bnb/awesome-hyper",
+        "source_url": "https://github.com/bnb/awesome-hyper"
+      }
+    },
+    {
+      "repository_id": 15554748,
+      "name": "vim-monochrome",
+      "url": "https://github.com/fxn/vim-monochrome",
+      "description": "Public GitHub software project in Other Software.",
+      "github_description": "",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "github_topics": [
+        "open-source"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T14:44:49Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T14:44:49Z",
+        "source_commit_sha": "6b9f209da885e047f4dafa35e21f51655e388d91",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "bnb/awesome-hyper",
+        "source_url": "https://github.com/bnb/awesome-hyper"
+      }
+    },
+    {
+      "repository_id": 2766283,
+      "name": "vim-tomorrow-theme",
+      "url": "https://github.com/chriskempson/vim-tomorrow-theme",
+      "description": "Public GitHub software project in Other Software.",
+      "github_description": "",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "github_topics": [
+        "open-source"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T14:44:49Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T14:44:49Z",
+        "source_commit_sha": "6b9f209da885e047f4dafa35e21f51655e388d91",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "bnb/awesome-hyper",
+        "source_url": "https://github.com/bnb/awesome-hyper"
       }
     },
     {

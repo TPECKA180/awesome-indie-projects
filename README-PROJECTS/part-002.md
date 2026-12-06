@@ -78,6 +78,7 @@ Generated from `data/catalog/projects.json`.
 - [hack-the-arch](https://github.com/mcpa-stlouis/hack-the-arch) — Other Software — Welcome to HackTheArch! A free open source scoring server for cyber Capture the Flag competitions!
 - [hash\_extender](https://github.com/iagox86/hash_extender) — Other Software — Public GitHub software project in Other Software.
 - [hollywood](https://github.com/anthdm/hollywood) — Other Software — Blazingly fast and light-weight Actor engine written in Golang
+- [horizon-theme-vscode](https://github.com/jolaleye/horizon-theme-vscode) — Developer Tools — Public GitHub software project in Developer Tools.
 - [hotplex](https://github.com/hrygo/hotplex) — Artificial Intelligence — HotPlex — Unified access layer for AI Coding Agent.
 - [id3v2](https://github.com/n10v/id3v2) — Multimedia — 🎵 ID3 decoding and encoding library for Go
 - [ImageJ](https://github.com/imagej/ImageJ) — Science — Public GitHub software project in Science.
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [java-genai](https://github.com/googleapis/java-genai) — Artificial Intelligence — Google Gen AI Java SDK provides an interface for developers to integrate Google's generative models into their Java applications.
 - [java-operator-sdk](https://github.com/operator-framework/java-operator-sdk) — Libraries and Frameworks — Java SDK for building Kubernetes Operators
 - [java-sdk](https://github.com/modelcontextprotocol/java-sdk) — Libraries and Frameworks — The official Java SDK for Model Context Protocol servers and clients. Maintained in collaboration with Spring AI
-- [javacc](https://github.com/javacc/javacc) — Other Software — Public GitHub software project in Other Software.

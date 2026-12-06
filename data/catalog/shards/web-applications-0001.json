@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T14:33:08Z",
+  "generated_at": "2026-12-06T14:45:07Z",
   "category": "Web Applications",
   "offset": 0,
-  "count": 11,
+  "count": 12,
   "projects": [
     {
       "repository_id": 71215156,
@@ -501,6 +501,55 @@
         "source_license": "MIT",
         "discovered_at": "2026-12-05T15:42:49Z",
         "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 39651569,
+      "name": "new-moon",
+      "url": "https://github.com/taniarascia/new-moon",
+      "description": "Public GitHub software project in Web Applications.",
+      "github_description": "",
+      "category": "Web Applications",
+      "topics": [
+        "brackets-extension",
+        "chrome-devtools-extension",
+        "dark-theme",
+        "iterm2-theme",
+        "syntax-highlighting"
+      ],
+      "github_topics": [
+        "brackets-extension",
+        "chrome-devtools-extension",
+        "dark-theme",
+        "iterm2-theme",
+        "syntax-highlighting"
+      ],
+      "aip_tags": [
+        "brackets-extension",
+        "chrome-devtools-extension",
+        "dark-theme",
+        "iterm2-theme",
+        "syntax-highlighting"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T14:44:49Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T14:44:49Z",
+        "source_commit_sha": "6b9f209da885e047f4dafa35e21f51655e388d91",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "bnb/awesome-hyper",
+        "source_url": "https://github.com/bnb/awesome-hyper"
       }
     }
   ]

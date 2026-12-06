@@ -1,10 +1,50 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T14:33:08Z",
+  "generated_at": "2026-12-06T14:45:07Z",
   "category": "Design",
   "offset": 0,
-  "count": 1,
+  "count": 2,
   "projects": [
+    {
+      "repository_id": 29762329,
+      "name": "papercolor-theme",
+      "url": "https://github.com/NLKNguyen/papercolor-theme",
+      "description": "Public GitHub software project in Design.",
+      "github_description": "",
+      "category": "Design",
+      "topics": [
+        "theme",
+        "vim"
+      ],
+      "github_topics": [
+        "theme",
+        "vim"
+      ],
+      "aip_tags": [
+        "theme",
+        "vim"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T14:44:49Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T14:44:49Z",
+        "source_commit_sha": "6b9f209da885e047f4dafa35e21f51655e388d91",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "bnb/awesome-hyper",
+        "source_url": "https://github.com/bnb/awesome-hyper"
+      }
+    },
     {
       "repository_id": 23297444,
       "name": "patator",

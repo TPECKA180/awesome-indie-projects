@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T14:33:08Z",
+  "generated_at": "2026-12-06T14:45:07Z",
   "category": "Developer Tools",
   "offset": 0,
-  "count": 40,
+  "count": 42,
   "projects": [
     {
       "repository_id": 1263888224,
@@ -1146,6 +1146,52 @@
       }
     },
     {
+      "repository_id": 145160441,
+      "name": "horizon-theme-vscode",
+      "url": "https://github.com/jolaleye/horizon-theme-vscode",
+      "description": "Public GitHub software project in Developer Tools.",
+      "github_description": "",
+      "category": "Developer Tools",
+      "topics": [
+        "dark-theme",
+        "theme",
+        "vscode",
+        "vscode-theme"
+      ],
+      "github_topics": [
+        "dark-theme",
+        "theme",
+        "vscode",
+        "vscode-theme"
+      ],
+      "aip_tags": [
+        "dark-theme",
+        "theme",
+        "vscode",
+        "vscode-theme"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T14:44:49Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T14:44:49Z",
+        "source_commit_sha": "6b9f209da885e047f4dafa35e21f51655e388d91",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "bnb/awesome-hyper",
+        "source_url": "https://github.com/bnb/awesome-hyper"
+      }
+    },
+    {
       "repository_id": 1272946587,
       "name": "jar-cart",
       "url": "https://github.com/Sudhanshu-Ambastha/jar-cart",
@@ -1305,6 +1351,52 @@
         "source_license": "CC-BY-SA-4.0",
         "discovered_at": "2026-12-05T15:28:48Z",
         "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 46186278,
+      "name": "materialshell",
+      "url": "https://github.com/carloscuesta/materialshell",
+      "description": "Public GitHub software project in Developer Tools.",
+      "github_description": "",
+      "category": "Developer Tools",
+      "topics": [
+        "material-design",
+        "materialshell",
+        "shell",
+        "zsh"
+      ],
+      "github_topics": [
+        "material-design",
+        "materialshell",
+        "shell",
+        "zsh"
+      ],
+      "aip_tags": [
+        "material-design",
+        "materialshell",
+        "shell",
+        "zsh"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T14:44:49Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T14:44:49Z",
+        "source_commit_sha": "6b9f209da885e047f4dafa35e21f51655e388d91",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "bnb/awesome-hyper",
+        "source_url": "https://github.com/bnb/awesome-hyper"
       }
     },
     {

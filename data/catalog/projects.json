@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T14:33:08Z",
+  "generated_at": "2026-12-06T14:45:07Z",
   "projects": [
     {
       "repository_id": 976661020,
@@ -18669,6 +18669,303 @@
         "shell"
       ],
       "url": "https://github.com/direnv/direnv",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T14:44:49Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "vim-hybrid",
+      "owner_id": 960708,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T14:44:49Z",
+        "source_commit_sha": "6b9f209da885e047f4dafa35e21f51655e388d91",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "bnb/awesome-hyper",
+        "source_url": "https://github.com/bnb/awesome-hyper"
+      },
+      "repository_id": 5317987,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "open-source"
+      ],
+      "url": "https://github.com/w0ng/vim-hybrid",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T14:44:49Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Developer Tools",
+      "description": "Public GitHub software project in Developer Tools.",
+      "name": "materialshell",
+      "owner_id": 7629661,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T14:44:49Z",
+        "source_commit_sha": "6b9f209da885e047f4dafa35e21f51655e388d91",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "bnb/awesome-hyper",
+        "source_url": "https://github.com/bnb/awesome-hyper"
+      },
+      "repository_id": 46186278,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "material-design",
+        "materialshell",
+        "shell",
+        "zsh"
+      ],
+      "url": "https://github.com/carloscuesta/materialshell",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T14:44:49Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "vim-monochrome",
+      "owner_id": 3387,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T14:44:49Z",
+        "source_commit_sha": "6b9f209da885e047f4dafa35e21f51655e388d91",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "bnb/awesome-hyper",
+        "source_url": "https://github.com/bnb/awesome-hyper"
+      },
+      "repository_id": 15554748,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "open-source"
+      ],
+      "url": "https://github.com/fxn/vim-monochrome",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T14:44:49Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Web Applications",
+      "description": "Public GitHub software project in Web Applications.",
+      "name": "new-moon",
+      "owner_id": 11951801,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T14:44:49Z",
+        "source_commit_sha": "6b9f209da885e047f4dafa35e21f51655e388d91",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "bnb/awesome-hyper",
+        "source_url": "https://github.com/bnb/awesome-hyper"
+      },
+      "repository_id": 39651569,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "brackets-extension",
+        "chrome-devtools-extension",
+        "dark-theme",
+        "iterm2-theme",
+        "syntax-highlighting"
+      ],
+      "url": "https://github.com/taniarascia/new-moon",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T14:44:49Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "one-light-syntax",
+      "owner_id": 1089146,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T14:44:49Z",
+        "source_commit_sha": "6b9f209da885e047f4dafa35e21f51655e388d91",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "bnb/awesome-hyper",
+        "source_url": "https://github.com/bnb/awesome-hyper"
+      },
+      "repository_id": 25940498,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "open-source"
+      ],
+      "url": "https://github.com/atom/one-light-syntax",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T14:44:49Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Design",
+      "description": "Public GitHub software project in Design.",
+      "name": "papercolor-theme",
+      "owner_id": 4667129,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T14:44:49Z",
+        "source_commit_sha": "6b9f209da885e047f4dafa35e21f51655e388d91",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "bnb/awesome-hyper",
+        "source_url": "https://github.com/bnb/awesome-hyper"
+      },
+      "repository_id": 29762329,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "theme",
+        "vim"
+      ],
+      "url": "https://github.com/NLKNguyen/papercolor-theme",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T14:44:49Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "one-dark-syntax",
+      "owner_id": 1089146,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T14:44:49Z",
+        "source_commit_sha": "6b9f209da885e047f4dafa35e21f51655e388d91",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "bnb/awesome-hyper",
+        "source_url": "https://github.com/bnb/awesome-hyper"
+      },
+      "repository_id": 25939960,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "atom",
+        "css",
+        "dark-syntax-theme",
+        "theme"
+      ],
+      "url": "https://github.com/atom/one-dark-syntax",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T14:44:49Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Developer Tools",
+      "description": "Public GitHub software project in Developer Tools.",
+      "name": "horizon-theme-vscode",
+      "owner_id": 32244714,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T14:44:49Z",
+        "source_commit_sha": "6b9f209da885e047f4dafa35e21f51655e388d91",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "bnb/awesome-hyper",
+        "source_url": "https://github.com/bnb/awesome-hyper"
+      },
+      "repository_id": 145160441,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "dark-theme",
+        "theme",
+        "vscode",
+        "vscode-theme"
+      ],
+      "url": "https://github.com/jolaleye/horizon-theme-vscode",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T14:44:49Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "vim-tomorrow-theme",
+      "owner_id": 473831,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T14:44:49Z",
+        "source_commit_sha": "6b9f209da885e047f4dafa35e21f51655e388d91",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "bnb/awesome-hyper",
+        "source_url": "https://github.com/bnb/awesome-hyper"
+      },
+      "repository_id": 2766283,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "open-source"
+      ],
+      "url": "https://github.com/chriskempson/vim-tomorrow-theme",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T14:44:49Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "jellybeans.vim",
+      "owner_id": 34699,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T14:44:49Z",
+        "source_commit_sha": "6b9f209da885e047f4dafa35e21f51655e388d91",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "bnb/awesome-hyper",
+        "source_url": "https://github.com/bnb/awesome-hyper"
+      },
+      "repository_id": 137861,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "colorscheme",
+        "vim",
+        "vim-colorscheme",
+        "vim-colorschemes"
+      ],
+      "url": "https://github.com/nanotech/jellybeans.vim",
       "verification_status": "Discovered"
     }
   ]
