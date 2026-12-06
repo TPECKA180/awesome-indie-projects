@@ -2,6 +2,8 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [jansi](https://github.com/fusesource/jansi) — Libraries and Frameworks — Jansi is a small java library that allows you to use ANSI escape sequences to format your console output which works even on windows.
+- [janusgraph](https://github.com/JanusGraph/janusgraph) — Data and Databases — Public GitHub software project in Data and Databases.
 - [japicmp](https://github.com/siom79/japicmp) — Other Software — Comparison of two versions of a jar archive
 - [jar-cart](https://github.com/Sudhanshu-Ambastha/jar-cart) — Developer Tools — jar-cart, a lightning-fast, no-build Java dependency manager and CLI tool written in Go. Fetch, cache, and run .jar files instantly without Maven or Gradle.
 - [jargo](https://github.com/gojargo/jargo) — Artificial Intelligence — Real-time voice AI agents in Go: WebRTC, phone and LiveKit, STT → LLM → TTS or speech-to-speech, with turn-taking and barge-in. A Go port of Pipecat.
@@ -100,5 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [melange](https://github.com/pthm/melange) — Data and Databases — OpenFGA-to-PostgreSQL authorization compiler. Generates specialized SQL functions from .fga schemas that query your existing tables. Zero sync, always consistent.
 - [mellivora](https://github.com/Nakiami/mellivora) — Security and Privacy — Mellivora is a CTF engine written in PHP
 - [metasploit-framework](https://github.com/rapid7/metasploit-framework) — Libraries and Frameworks — Metasploit Framework
-- [micro-graphql-react](https://github.com/arackaf/micro-graphql-react) — Other Software — Public GitHub software project in Other Software.
-- [microconfig](https://github.com/microconfig/microconfig) — Other Software — Public GitHub software project in Other Software.

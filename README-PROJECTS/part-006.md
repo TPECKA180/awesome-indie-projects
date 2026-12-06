@@ -2,6 +2,8 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [qira](https://github.com/geohot/qira) — Other Software — QEMU Interactive Runtime Analyser
+- [RABCDAsm](https://github.com/CyberShadow/RABCDAsm) — Other Software — Robust ABC (ActionScript Bytecode) \[Dis-\]Assembler
 - [Raccoon](https://github.com/evyatarmeged/Raccoon) — Security and Privacy — A high performance offensive security tool for reconnaissance and vulnerability scanning
 - [radare2](https://github.com/radareorg/radare2) — Security and Privacy — UNIX-like reverse engineering framework and command-line toolset
 - [rc](https://github.com/rakitzis/rc) — Developer Tools — Public GitHub software project in Developer Tools.
@@ -82,6 +84,12 @@ Generated from `data/catalog/projects.json`.
 - [svelte-apollo](https://github.com/timhall/svelte-apollo) — Other Software — Public GitHub software project in Other Software.
 - [SVGameBoy](https://github.com/kitsuneh/SVGameBoy) — Games — Public GitHub software project in Games.
 - [swift](https://github.com/airbnb/swift) — Mobile Applications — Public GitHub software project in Mobile Applications.
+- [swift-colab](https://github.com/philipturner/swift-colab) — Operating Systems — Public GitHub software project in Operating Systems.
+- [swift-mode](https://github.com/swift-emacs/swift-mode) — Other Software — Public GitHub software project in Other Software.
+- [swift-module-template](https://github.com/fulldecent/swift-module-template) — Mobile Applications — Public GitHub software project in Mobile Applications.
+- [swift-tips](https://github.com/vincent-pradeilles/swift-tips) — Other Software — Public GitHub software project in Other Software.
+- [swift.vim](https://github.com/keith/swift.vim) — Other Software — Public GitHub software project in Other Software.
+- [SwiftGuide](https://github.com/ipader/SwiftGuide) — Other Software — Public GitHub software project in Other Software.
 - [tablesaw](https://github.com/jtablesaw/tablesaw) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
 - [tads-boilerplate](https://github.com/thomvaill/tads-boilerplate) — Other Software — Public GitHub software project in Other Software.
 - [taikai](https://github.com/enofex/taikai) — Libraries and Frameworks — Taikai is an extension of the popular ArchUnit library, offering a comprehensive suite of predefined rules and checks tailored for various technologies.🌟 Star if you like it!
@@ -94,11 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [TensorFlow-SIRDS](https://github.com/Mazecreator/TensorFlow-SIRDS) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
 - [TensorFlow-Tutorials](https://github.com/nlintz/TensorFlow-Tutorials) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
 - [TensorFlow-Tutorials](https://github.com/Hvass-Labs/TensorFlow-Tutorials) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
-- [TensorFlow-World](https://github.com/astorfi/TensorFlow-World) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
-- [TensorFlow\_Exercises](https://github.com/terryum/TensorFlow_Exercises) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
-- [tensorflow\_tutorials](https://github.com/pkmital/tensorflow_tutorials) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
-- [terminal-AdvancedNewFile](https://github.com/tanrax/terminal-AdvancedNewFile) — Other Software — Public GitHub software project in Other Software.
-- [the\_silver\_searcher](https://github.com/ggreer/the_silver_searcher) — Other Software — Public GitHub software project in Other Software.
-- [thermal](https://github.com/jadmadi/thermal) — Developer Tools — Multi-agent terminal heatmap, token FinOps, workload replay, and verifiable receipts for 15+ agents
-- [ThreatMapper](https://github.com/deepfence/ThreatMapper) — Other Software — Public GitHub software project in Other Software.
-- [timefold-solver](https://github.com/TimefoldAI/timefold-solver) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.

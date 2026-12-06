@@ -93,6 +93,8 @@ Generated from `data/catalog/projects.json`.
 - [infer](https://github.com/meta/infer) — Other Software — A static analyzer for Java, C, C++, and Objective-C
 - [infinispan](https://github.com/infinispan/infinispan) — Data and Databases — Infinispan is an open source data grid platform and highly scalable NoSQL cloud data store.
 - [ion](https://github.com/redox-os/ion) — Operating Systems — Public GitHub software project in Operating Systems.
+- [ios-mvp-template](https://github.com/onl1ner/ios-mvp-template) — Mobile Applications — Public GitHub software project in Mobile Applications.
+- [ios-project-template](https://github.com/messeb/ios-project-template) — Mobile Applications — Public GitHub software project in Mobile Applications.
 - [iTerm2-Color-Schemes](https://github.com/mbadolato/iTerm2-Color-Schemes) — Other Software — Public GitHub software project in Other Software.
 - [j2objc](https://github.com/google/j2objc) — Mobile Applications — Public GitHub software project in Mobile Applications.
 - [jackson-dataformats-text](https://github.com/FasterXML/jackson-dataformats-text) — Other Software — Public GitHub software project in Other Software.
@@ -100,5 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [jacop](https://github.com/radsz/jacop) — Other Software — Public GitHub software project in Other Software.
 - [jadx](https://github.com/skylot/jadx) — Mobile Applications — Dex to Java decompiler
 - [jamjet](https://github.com/jamjet-labs/jamjet) — Artificial Intelligence — The open-source safety layer for AI agents — block unsafe tool calls, require approval, enforce budgets, audit, replay.
-- [jansi](https://github.com/fusesource/jansi) — Libraries and Frameworks — Jansi is a small java library that allows you to use ANSI escape sequences to format your console output which works even on windows.
-- [janusgraph](https://github.com/JanusGraph/janusgraph) — Data and Databases — Public GitHub software project in Data and Databases.

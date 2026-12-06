@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T18:16:32Z",
+  "generated_at": "2026-12-06T18:18:30Z",
   "category": "Other Software",
   "offset": 0,
-  "count": 218,
+  "count": 223,
   "projects": [
     {
       "repository_id": 132848090,
@@ -8796,6 +8796,178 @@
       }
     },
     {
+      "repository_id": 20443295,
+      "name": "swift-mode",
+      "url": "https://github.com/swift-emacs/swift-mode",
+      "description": "Public GitHub software project in Other Software.",
+      "github_description": "",
+      "category": "Other Software",
+      "topics": [
+        "elisp",
+        "emacs",
+        "emacs-lisp",
+        "emacs-mode",
+        "swift"
+      ],
+      "github_topics": [
+        "elisp",
+        "emacs",
+        "emacs-lisp",
+        "emacs-mode",
+        "swift"
+      ],
+      "aip_tags": [
+        "elisp",
+        "emacs",
+        "emacs-lisp",
+        "emacs-mode",
+        "swift"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T18:18:13Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:18:13Z",
+        "source_commit_sha": "c18cbf89da283178c038b39f7eb402e0b144b9ec",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "matteocrippa/awesome-swift",
+        "source_url": "https://github.com/matteocrippa/awesome-swift"
+      }
+    },
+    {
+      "repository_id": 127180103,
+      "name": "swift-tips",
+      "url": "https://github.com/vincent-pradeilles/swift-tips",
+      "description": "Public GitHub software project in Other Software.",
+      "github_description": "",
+      "category": "Other Software",
+      "topics": [
+        "swift",
+        "tips"
+      ],
+      "github_topics": [
+        "swift",
+        "tips"
+      ],
+      "aip_tags": [
+        "swift",
+        "tips"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T18:18:13Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:18:13Z",
+        "source_commit_sha": "c18cbf89da283178c038b39f7eb402e0b144b9ec",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "matteocrippa/awesome-swift",
+        "source_url": "https://github.com/matteocrippa/awesome-swift"
+      }
+    },
+    {
+      "repository_id": 20813188,
+      "name": "swift.vim",
+      "url": "https://github.com/keith/swift.vim",
+      "description": "Public GitHub software project in Other Software.",
+      "github_description": "",
+      "category": "Other Software",
+      "topics": [
+        "swift",
+        "vim",
+        "viml"
+      ],
+      "github_topics": [
+        "swift",
+        "vim",
+        "viml"
+      ],
+      "aip_tags": [
+        "swift",
+        "vim",
+        "viml"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T18:18:13Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:18:13Z",
+        "source_commit_sha": "c18cbf89da283178c038b39f7eb402e0b144b9ec",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "matteocrippa/awesome-swift",
+        "source_url": "https://github.com/matteocrippa/awesome-swift"
+      }
+    },
+    {
+      "repository_id": 20822291,
+      "name": "SwiftGuide",
+      "url": "https://github.com/ipader/SwiftGuide",
+      "description": "Public GitHub software project in Other Software.",
+      "github_description": "",
+      "category": "Other Software",
+      "topics": [
+        "swift",
+        "swift-programming-language"
+      ],
+      "github_topics": [
+        "swift",
+        "swift-programming-language"
+      ],
+      "aip_tags": [
+        "swift",
+        "swift-programming-language"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T18:18:13Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:18:13Z",
+        "source_commit_sha": "c18cbf89da283178c038b39f7eb402e0b144b9ec",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "matteocrippa/awesome-swift",
+        "source_url": "https://github.com/matteocrippa/awesome-swift"
+      }
+    },
+    {
       "repository_id": 218020487,
       "name": "tads-boilerplate",
       "url": "https://github.com/thomvaill/tads-boilerplate",
@@ -9344,6 +9516,49 @@
         "source_license": "CC0-1.0",
         "source_repository": "bnb/awesome-hyper",
         "source_url": "https://github.com/bnb/awesome-hyper"
+      }
+    },
+    {
+      "repository_id": 12785573,
+      "name": "vim-polyglot",
+      "url": "https://github.com/vim-polyglot/vim-polyglot",
+      "description": "Public GitHub software project in Other Software.",
+      "github_description": "",
+      "category": "Other Software",
+      "topics": [
+        "language-packs",
+        "plugin",
+        "vim"
+      ],
+      "github_topics": [
+        "language-packs",
+        "plugin",
+        "vim"
+      ],
+      "aip_tags": [
+        "language-packs",
+        "plugin",
+        "vim"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T18:18:13Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:18:13Z",
+        "source_commit_sha": "c18cbf89da283178c038b39f7eb402e0b144b9ec",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "matteocrippa/awesome-swift",
+        "source_url": "https://github.com/matteocrippa/awesome-swift"
       }
     },
     {

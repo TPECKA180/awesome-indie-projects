@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T18:16:32Z",
+  "generated_at": "2026-12-06T18:18:30Z",
   "projects": [
     {
       "repository_id": 976661020,
@@ -26085,6 +26085,284 @@
         "open-source"
       ],
       "url": "https://github.com/anishathalye/neural-style",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:18:13Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "swift-tips",
+      "owner_id": 5090957,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:18:13Z",
+        "source_commit_sha": "c18cbf89da283178c038b39f7eb402e0b144b9ec",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "matteocrippa/awesome-swift",
+        "source_url": "https://github.com/matteocrippa/awesome-swift"
+      },
+      "repository_id": 127180103,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "swift",
+        "tips"
+      ],
+      "url": "https://github.com/vincent-pradeilles/swift-tips",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:18:13Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "SwiftGuide",
+      "owner_id": 373016,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:18:13Z",
+        "source_commit_sha": "c18cbf89da283178c038b39f7eb402e0b144b9ec",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "matteocrippa/awesome-swift",
+        "source_url": "https://github.com/matteocrippa/awesome-swift"
+      },
+      "repository_id": 20822291,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "swift",
+        "swift-programming-language"
+      ],
+      "url": "https://github.com/ipader/SwiftGuide",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:18:13Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Mobile Applications",
+      "description": "Public GitHub software project in Mobile Applications.",
+      "name": "ios-project-template",
+      "owner_id": 626007,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:18:13Z",
+        "source_commit_sha": "c18cbf89da283178c038b39f7eb402e0b144b9ec",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "matteocrippa/awesome-swift",
+        "source_url": "https://github.com/matteocrippa/awesome-swift"
+      },
+      "repository_id": 155116964,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "codecov",
+        "danger",
+        "fastlane",
+        "hockeyapp",
+        "houndci"
+      ],
+      "url": "https://github.com/messeb/ios-project-template",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:18:13Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Mobile Applications",
+      "description": "Public GitHub software project in Mobile Applications.",
+      "name": "ios-mvp-template",
+      "owner_id": 45308586,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:18:13Z",
+        "source_commit_sha": "c18cbf89da283178c038b39f7eb402e0b144b9ec",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "matteocrippa/awesome-swift",
+        "source_url": "https://github.com/matteocrippa/awesome-swift"
+      },
+      "repository_id": 387157206,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "architecture",
+        "builder",
+        "code-generation",
+        "code-generator",
+        "generation"
+      ],
+      "url": "https://github.com/onl1ner/ios-mvp-template",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:18:13Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Mobile Applications",
+      "description": "Public GitHub software project in Mobile Applications.",
+      "name": "swift-module-template",
+      "owner_id": 382183,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:18:13Z",
+        "source_commit_sha": "c18cbf89da283178c038b39f7eb402e0b144b9ec",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "matteocrippa/awesome-swift",
+        "source_url": "https://github.com/matteocrippa/awesome-swift"
+      },
+      "repository_id": 68070155,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "cocoapods",
+        "github-template",
+        "ios",
+        "swift",
+        "swift-package-manager"
+      ],
+      "url": "https://github.com/fulldecent/swift-module-template",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:18:13Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "swift-mode",
+      "owner_id": 22049176,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:18:13Z",
+        "source_commit_sha": "c18cbf89da283178c038b39f7eb402e0b144b9ec",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "matteocrippa/awesome-swift",
+        "source_url": "https://github.com/matteocrippa/awesome-swift"
+      },
+      "repository_id": 20443295,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "elisp",
+        "emacs",
+        "emacs-lisp",
+        "emacs-mode",
+        "swift"
+      ],
+      "url": "https://github.com/swift-emacs/swift-mode",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:18:13Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Operating Systems",
+      "description": "Public GitHub software project in Operating Systems.",
+      "name": "swift-colab",
+      "owner_id": 71743241,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:18:13Z",
+        "source_commit_sha": "c18cbf89da283178c038b39f7eb402e0b144b9ec",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "matteocrippa/awesome-swift",
+        "source_url": "https://github.com/matteocrippa/awesome-swift"
+      },
+      "repository_id": 439478104,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "colab",
+        "jupyter",
+        "linux",
+        "pythonkit",
+        "swift"
+      ],
+      "url": "https://github.com/philipturner/swift-colab",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:18:13Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "swift.vim",
+      "owner_id": 283886,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:18:13Z",
+        "source_commit_sha": "c18cbf89da283178c038b39f7eb402e0b144b9ec",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "matteocrippa/awesome-swift",
+        "source_url": "https://github.com/matteocrippa/awesome-swift"
+      },
+      "repository_id": 20813188,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "swift",
+        "vim",
+        "viml"
+      ],
+      "url": "https://github.com/keith/swift.vim",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T18:18:13Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "vim-polyglot",
+      "owner_id": 283777118,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:18:13Z",
+        "source_commit_sha": "c18cbf89da283178c038b39f7eb402e0b144b9ec",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "matteocrippa/awesome-swift",
+        "source_url": "https://github.com/matteocrippa/awesome-swift"
+      },
+      "repository_id": 12785573,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "language-packs",
+        "plugin",
+        "vim"
+      ],
+      "url": "https://github.com/vim-polyglot/vim-polyglot",
       "verification_status": "Discovered"
     }
   ]

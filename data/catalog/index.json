@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T18:16:32Z",
-  "count": 631,
+  "generated_at": "2026-12-06T18:18:30Z",
+  "count": 640,
   "shard_size": 500,
   "categories": [
     {
@@ -119,11 +119,11 @@
     {
       "category": "Mobile Applications",
       "slug": "mobile-applications",
-      "count": 25,
+      "count": 28,
       "shards": [
         {
           "path": "data/catalog/shards/mobile-applications-0001.json",
-          "count": 25
+          "count": 28
         }
       ]
     },
@@ -141,22 +141,22 @@
     {
       "category": "Operating Systems",
       "slug": "operating-systems",
-      "count": 3,
+      "count": 4,
       "shards": [
         {
           "path": "data/catalog/shards/operating-systems-0001.json",
-          "count": 3
+          "count": 4
         }
       ]
     },
     {
       "category": "Other Software",
       "slug": "other-software",
-      "count": 218,
+      "count": 223,
       "shards": [
         {
           "path": "data/catalog/shards/other-software-0001.json",
-          "count": 218
+          "count": 223
         }
       ]
     },

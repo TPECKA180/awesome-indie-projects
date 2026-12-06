@@ -2,6 +2,8 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [micro-graphql-react](https://github.com/arackaf/micro-graphql-react) — Other Software — Public GitHub software project in Other Software.
+- [microconfig](https://github.com/microconfig/microconfig) — Other Software — Public GitHub software project in Other Software.
 - [mini.nvim](https://github.com/nvim-mini/mini.nvim) — Developer Tools — Public GitHub software project in Developer Tools.
 - [minimp3](https://github.com/tosone/minimp3) — Other Software — Decode mp3 base on https://github.com/lieff/minimp3
 - [minio-java](https://github.com/minio/minio-java) — Libraries and Frameworks — MinIO Client SDK for Java
@@ -100,5 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [PyBoy](https://github.com/Baekalfen/PyBoy) — Games — Public GitHub software project in Games.
 - [q](https://github.com/cal2195/q) — Developer Tools — Public GitHub software project in Developer Tools.
 - [qfc](https://github.com/pindexis/qfc) — Other Software — Public GitHub software project in Other Software.
-- [qira](https://github.com/geohot/qira) — Other Software — QEMU Interactive Runtime Analyser
-- [RABCDAsm](https://github.com/CyberShadow/RABCDAsm) — Other Software — Robust ABC (ActionScript Bytecode) \[Dis-\]Assembler

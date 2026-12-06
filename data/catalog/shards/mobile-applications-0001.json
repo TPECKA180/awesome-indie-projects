@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T18:16:32Z",
+  "generated_at": "2026-12-06T18:18:30Z",
   "category": "Mobile Applications",
   "offset": 0,
-  "count": 25,
+  "count": 28,
   "projects": [
     {
       "repository_id": 23953531,
@@ -542,6 +542,104 @@
         "source_license": "CC-BY-SA-4.0",
         "discovered_at": "2026-12-05T15:28:48Z",
         "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 387157206,
+      "name": "ios-mvp-template",
+      "url": "https://github.com/onl1ner/ios-mvp-template",
+      "description": "Public GitHub software project in Mobile Applications.",
+      "github_description": "",
+      "category": "Mobile Applications",
+      "topics": [
+        "architecture",
+        "builder",
+        "code-generation",
+        "code-generator",
+        "generation"
+      ],
+      "github_topics": [
+        "architecture",
+        "builder",
+        "code-generation",
+        "code-generator",
+        "generation"
+      ],
+      "aip_tags": [
+        "architecture",
+        "builder",
+        "code-generation",
+        "code-generator",
+        "generation"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T18:18:13Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:18:13Z",
+        "source_commit_sha": "c18cbf89da283178c038b39f7eb402e0b144b9ec",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "matteocrippa/awesome-swift",
+        "source_url": "https://github.com/matteocrippa/awesome-swift"
+      }
+    },
+    {
+      "repository_id": 155116964,
+      "name": "ios-project-template",
+      "url": "https://github.com/messeb/ios-project-template",
+      "description": "Public GitHub software project in Mobile Applications.",
+      "github_description": "",
+      "category": "Mobile Applications",
+      "topics": [
+        "codecov",
+        "danger",
+        "fastlane",
+        "hockeyapp",
+        "houndci"
+      ],
+      "github_topics": [
+        "codecov",
+        "danger",
+        "fastlane",
+        "hockeyapp",
+        "houndci"
+      ],
+      "aip_tags": [
+        "codecov",
+        "danger",
+        "fastlane",
+        "hockeyapp",
+        "houndci"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T18:18:13Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:18:13Z",
+        "source_commit_sha": "c18cbf89da283178c038b39f7eb402e0b144b9ec",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "matteocrippa/awesome-swift",
+        "source_url": "https://github.com/matteocrippa/awesome-swift"
       }
     },
     {
@@ -1159,6 +1257,55 @@
       "provenance": {
         "classification_version": "1.1.7",
         "discovered_at": "2026-12-06T17:16:47Z",
+        "source_commit_sha": "c18cbf89da283178c038b39f7eb402e0b144b9ec",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "matteocrippa/awesome-swift",
+        "source_url": "https://github.com/matteocrippa/awesome-swift"
+      }
+    },
+    {
+      "repository_id": 68070155,
+      "name": "swift-module-template",
+      "url": "https://github.com/fulldecent/swift-module-template",
+      "description": "Public GitHub software project in Mobile Applications.",
+      "github_description": "",
+      "category": "Mobile Applications",
+      "topics": [
+        "cocoapods",
+        "github-template",
+        "ios",
+        "swift",
+        "swift-package-manager"
+      ],
+      "github_topics": [
+        "cocoapods",
+        "github-template",
+        "ios",
+        "swift",
+        "swift-package-manager"
+      ],
+      "aip_tags": [
+        "cocoapods",
+        "github-template",
+        "ios",
+        "swift",
+        "swift-package-manager"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T18:18:13Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:18:13Z",
         "source_commit_sha": "c18cbf89da283178c038b39f7eb402e0b144b9ec",
         "source_file": "README.md",
         "source_license": "CC0-1.0",

@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T18:16:32Z",
+  "generated_at": "2026-12-06T18:18:30Z",
   "category": "Operating Systems",
   "offset": 0,
-  "count": 3,
+  "count": 4,
   "projects": [
     {
       "repository_id": 32572504,
@@ -125,6 +125,55 @@
         "source_license": "CC0-1.0",
         "source_repository": "alebcay/awesome-shell",
         "source_url": "https://github.com/alebcay/awesome-shell"
+      }
+    },
+    {
+      "repository_id": 439478104,
+      "name": "swift-colab",
+      "url": "https://github.com/philipturner/swift-colab",
+      "description": "Public GitHub software project in Operating Systems.",
+      "github_description": "",
+      "category": "Operating Systems",
+      "topics": [
+        "colab",
+        "jupyter",
+        "linux",
+        "pythonkit",
+        "swift"
+      ],
+      "github_topics": [
+        "colab",
+        "jupyter",
+        "linux",
+        "pythonkit",
+        "swift"
+      ],
+      "aip_tags": [
+        "colab",
+        "jupyter",
+        "linux",
+        "pythonkit",
+        "swift"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T18:18:13Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T18:18:13Z",
+        "source_commit_sha": "c18cbf89da283178c038b39f7eb402e0b144b9ec",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "matteocrippa/awesome-swift",
+        "source_url": "https://github.com/matteocrippa/awesome-swift"
       }
     }
   ]
