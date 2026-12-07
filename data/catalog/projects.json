@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T15:05:00Z",
+  "generated_at": "2026-12-07T15:07:16Z",
   "projects": [
     {
       "repository_id": 976661020,
@@ -31817,6 +31817,308 @@
         "database"
       ],
       "url": "https://github.com/JetBrains/xodus",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-07T15:06:59Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Developer Tools",
+      "description": "Public GitHub software project in Developer Tools.",
+      "name": "td-cli",
+      "owner_id": 5694851,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-07T15:06:59Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      },
+      "repository_id": 136728438,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "td",
+        "td-cli",
+        "todo",
+        "todolist"
+      ],
+      "url": "https://github.com/darrikonn/td-cli",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-07T15:06:59Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "tere",
+      "owner_id": 20118130,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-07T15:06:59Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      },
+      "repository_id": 305776746,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "file-explorer",
+        "rust",
+        "terminal",
+        "tui"
+      ],
+      "url": "https://github.com/mgunyho/tere",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-07T15:06:59Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Developer Tools",
+      "description": "Public GitHub software project in Developer Tools.",
+      "name": "thefuck",
+      "owner_id": 1114542,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-07T15:06:59Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      },
+      "repository_id": 33614304,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "python",
+        "shell"
+      ],
+      "url": "https://github.com/nvbn/thefuck",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-07T15:06:59Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Developer Tools",
+      "description": "Public GitHub software project in Developer Tools.",
+      "name": "tldr-sh-client",
+      "owner_id": 715888,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-07T15:06:59Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      },
+      "repository_id": 48976785,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "shell",
+        "tldr"
+      ],
+      "url": "https://github.com/raylee/tldr-sh-client",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-07T15:06:59Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "undollar",
+      "owner_id": 6854494,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-07T15:06:59Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      },
+      "repository_id": 115262574,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "command-line",
+        "convenience",
+        "copy-paste",
+        "copying",
+        "shameless"
+      ],
+      "url": "https://github.com/xtyrrell/undollar",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-07T15:06:59Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Data and Databases",
+      "description": "Public GitHub software project in Data and Databases.",
+      "name": "usql",
+      "owner_id": 30761128,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-07T15:06:59Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      },
+      "repository_id": 83678416,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "command-line",
+        "database",
+        "go",
+        "golang",
+        "mariadb"
+      ],
+      "url": "https://github.com/xo/usql",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-07T15:06:59Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "v",
+      "owner_id": 46809,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-07T15:06:59Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      },
+      "repository_id": 1429695,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "open-source"
+      ],
+      "url": "https://github.com/rupa/v",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-07T15:06:59Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "wemux",
+      "owner_id": 454563,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-07T15:06:59Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      },
+      "repository_id": 3645373,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "bash-script",
+        "multiuser",
+        "tmux"
+      ],
+      "url": "https://github.com/zolrath/wemux",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-07T15:06:59Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Developer Tools",
+      "description": "Public GitHub software project in Developer Tools.",
+      "name": "xiki",
+      "owner_id": 11355,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-07T15:06:59Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      },
+      "repository_id": 22361,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "developer-tools"
+      ],
+      "url": "https://github.com/trogdoro/xiki",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-07T15:06:59Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Developer Tools",
+      "description": "Public GitHub software project in Developer Tools.",
+      "name": "xplr",
+      "owner_id": 11632726,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-07T15:06:59Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      },
+      "repository_id": 342030057,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "cli",
+        "command-line",
+        "console",
+        "developer-tools",
+        "file-explorer"
+      ],
+      "url": "https://github.com/sayanarijit/xplr",
       "verification_status": "Discovered"
     }
   ]

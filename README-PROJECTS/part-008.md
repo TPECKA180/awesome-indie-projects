@@ -46,6 +46,7 @@ Generated from `data/catalog/projects.json`.
 - [taikai](https://github.com/enofex/taikai) — Libraries and Frameworks — Taikai is an extension of the popular ArchUnit library, offering a comprehensive suite of predefined rules and checks tailored for various technologies.🌟 Star if you like it!
 - [TapTargetView](https://github.com/KeepSafe/TapTargetView) — Design — Public GitHub software project in Design.
 - [task-manager](https://github.com/lingtalfi/task-manager) — Other Software — Public GitHub software project in Other Software.
+- [td-cli](https://github.com/darrikonn/td-cli) — Developer Tools — Public GitHub software project in Developer Tools.
 - [TelegramBots](https://github.com/rubenlagus/TelegramBots) — Libraries and Frameworks — Java library to create bots using Telegram Bots API
 - [Tensorflow-101](https://github.com/sjchoi86/Tensorflow-101) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
 - [TensorFlow-Examples](https://github.com/aymericdamien/TensorFlow-Examples) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
@@ -58,13 +59,16 @@ Generated from `data/catalog/projects.json`.
 - [TensorFlow-World](https://github.com/astorfi/TensorFlow-World) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
 - [TensorFlow\_Exercises](https://github.com/terryum/TensorFlow_Exercises) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
 - [tensorflow\_tutorials](https://github.com/pkmital/tensorflow_tutorials) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
+- [tere](https://github.com/mgunyho/tere) — Other Software — Public GitHub software project in Other Software.
 - [terminal-AdvancedNewFile](https://github.com/tanrax/terminal-AdvancedNewFile) — Other Software — Public GitHub software project in Other Software.
 - [the\_silver\_searcher](https://github.com/ggreer/the_silver_searcher) — Other Software — Public GitHub software project in Other Software.
+- [thefuck](https://github.com/nvbn/thefuck) — Developer Tools — Public GitHub software project in Developer Tools.
 - [thermal](https://github.com/jadmadi/thermal) — Developer Tools — Multi-agent terminal heatmap, token FinOps, workload replay, and verifiable receipts for 15+ agents
 - [thingscoop](https://github.com/agermanidis/thingscoop) — Other Software — Public GitHub software project in Other Software.
 - [ThreatMapper](https://github.com/deepfence/ThreatMapper) — Other Software — Public GitHub software project in Other Software.
 - [timefold-solver](https://github.com/TimefoldAI/timefold-solver) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
 - [tink-java](https://github.com/tink-crypto/tink-java) — Security and Privacy — Public GitHub software project in Security and Privacy.
+- [tldr-sh-client](https://github.com/raylee/tldr-sh-client) — Developer Tools — Public GitHub software project in Developer Tools.
 - [todo-vue](https://github.com/TODOvue/todo-vue) — Other Software — Public GitHub software project in Other Software.
 - [toolshref-tools](https://github.com/toolshref-tools/toolshref-tools) — Other Software — Whether you’re debugging, formatting, or converting something, our tools help you get it done quickly and without hassle.
 - [trino](https://github.com/trinodb/trino) — Data and Databases — Public GitHub software project in Data and Databases.
@@ -73,6 +77,7 @@ Generated from `data/catalog/projects.json`.
 - [trpc-agent-go](https://github.com/trpc-group/trpc-agent-go) — Artificial Intelligence — A Go framework for building production agent systems with graph workflows, tools, memory, A2A, AG-UI, MCP, evaluation, and observability.
 - [UglifyJS](https://github.com/mishoo/UglifyJS) — Other Software — JavaScript parser / mangler / compressor / beautifier toolkit
 - [uncompyle](https://github.com/gstarnberger/uncompyle) — Other Software — Python decompiler
+- [undollar](https://github.com/xtyrrell/undollar) — Other Software — Public GitHub software project in Other Software.
 - [unplugin-icons](https://github.com/unplugin/unplugin-icons) — Other Software — Public GitHub software project in Other Software.
 - [upload-artifact](https://github.com/actions/upload-artifact) — Other Software — Public GitHub software project in Other Software.
 - [upload-release-asset](https://github.com/actions/upload-release-asset) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
@@ -80,7 +85,9 @@ Generated from `data/catalog/projects.json`.
 - [usbrip](https://github.com/snovvcrash/usbrip) — Security and Privacy — Tracking history of USB events on GNU/Linux
 - [use-omz](https://github.com/getantidote/use-omz) — Other Software — Public GitHub software project in Other Software.
 - [uSockets](https://github.com/uNetworking/uSockets) — Other Software — Public GitHub software project in Other Software.
+- [usql](https://github.com/xo/usql) — Data and Databases — Public GitHub software project in Data and Databases.
 - [uWebSockets](https://github.com/uNetworking/uWebSockets) — Web Applications — Public GitHub software project in Web Applications.
+- [v](https://github.com/rupa/v) — Other Software — Public GitHub software project in Other Software.
 - [v0lt](https://github.com/P1kachu/v0lt) — Security and Privacy — Security CTF Toolkit (Not maintained anymore)
 - [veewee](https://github.com/jedi4ever/veewee) — Other Software — Public GitHub software project in Other Software.
 - [vertx-service-discovery](https://github.com/vert-x3/vertx-service-discovery) — Other Software — Public GitHub software project in Other Software.
@@ -95,10 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [Voxray](https://github.com/Voxray-AI/Voxray) — Artificial Intelligence — Open-source real-time Voice AI infrastructure in Go. Stream audio via WebRTC or WebSocket, connect STT → LLM → TTS pipelines, and build scalable voice agents and conversational AI applications.
 - [vscode](https://github.com/microsoft/vscode) — Developer Tools — Public GitHub software project in Developer Tools.
 - [vscode-language-babel](https://github.com/michaelgmcd/vscode-language-babel) — Developer Tools — Public GitHub software project in Developer Tools.
-- [vscode-recipes](https://github.com/microsoft/vscode-recipes) — Developer Tools — Public GitHub software project in Developer Tools.
-- [vue](https://github.com/vuejs/vue) — Web Applications — Public GitHub software project in Web Applications.
-- [vue-i18n](https://github.com/intlify/vue-i18n) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
-- [w3af](https://github.com/andresriancho/w3af) — Security and Privacy — w3af: web application attack and audit framework, the open source web vulnerability scanner.
-- [wal](https://github.com/dylanaraps/wal) — Other Software — Public GitHub software project in Other Software.
-- [wal-e](https://github.com/wal-e/wal-e) — Data and Databases — Public GitHub software project in Data and Databases.
-- [wal-g](https://github.com/wal-g/wal-g) — Data and Databases — Public GitHub software project in Data and Databases.

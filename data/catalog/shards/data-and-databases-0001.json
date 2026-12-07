@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T15:05:00Z",
+  "generated_at": "2026-12-07T15:07:16Z",
   "category": "Data and Databases",
   "offset": 0,
-  "count": 74,
+  "count": 75,
   "projects": [
     {
       "repository_id": 1275391149,
@@ -2962,6 +2962,55 @@
         "source_license": "CC-BY-SA-4.0",
         "source_repository": "akullpp/awesome-java",
         "source_url": "https://github.com/akullpp/awesome-java"
+      }
+    },
+    {
+      "repository_id": 83678416,
+      "name": "usql",
+      "url": "https://github.com/xo/usql",
+      "description": "Public GitHub software project in Data and Databases.",
+      "github_description": "",
+      "category": "Data and Databases",
+      "topics": [
+        "command-line",
+        "database",
+        "go",
+        "golang",
+        "mariadb"
+      ],
+      "github_topics": [
+        "command-line",
+        "database",
+        "go",
+        "golang",
+        "mariadb"
+      ],
+      "aip_tags": [
+        "command-line",
+        "database",
+        "go",
+        "golang",
+        "mariadb"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-07T15:06:59Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-07T15:06:59Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
       }
     },
     {

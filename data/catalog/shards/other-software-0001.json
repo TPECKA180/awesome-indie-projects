@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T15:05:00Z",
+  "generated_at": "2026-12-07T15:07:16Z",
   "category": "Other Software",
   "offset": 0,
-  "count": 277,
+  "count": 281,
   "projects": [
     {
       "repository_id": 132848090,
@@ -10894,6 +10894,52 @@
       }
     },
     {
+      "repository_id": 305776746,
+      "name": "tere",
+      "url": "https://github.com/mgunyho/tere",
+      "description": "Public GitHub software project in Other Software.",
+      "github_description": "",
+      "category": "Other Software",
+      "topics": [
+        "file-explorer",
+        "rust",
+        "terminal",
+        "tui"
+      ],
+      "github_topics": [
+        "file-explorer",
+        "rust",
+        "terminal",
+        "tui"
+      ],
+      "aip_tags": [
+        "file-explorer",
+        "rust",
+        "terminal",
+        "tui"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-07T15:06:59Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-07T15:06:59Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      }
+    },
+    {
       "repository_id": 105024127,
       "name": "terminal-AdvancedNewFile",
       "url": "https://github.com/tanrax/terminal-AdvancedNewFile",
@@ -11276,6 +11322,55 @@
       }
     },
     {
+      "repository_id": 115262574,
+      "name": "undollar",
+      "url": "https://github.com/xtyrrell/undollar",
+      "description": "Public GitHub software project in Other Software.",
+      "github_description": "",
+      "category": "Other Software",
+      "topics": [
+        "command-line",
+        "convenience",
+        "copy-paste",
+        "copying",
+        "shameless"
+      ],
+      "github_topics": [
+        "command-line",
+        "convenience",
+        "copy-paste",
+        "copying",
+        "shameless"
+      ],
+      "aip_tags": [
+        "command-line",
+        "convenience",
+        "copy-paste",
+        "copying",
+        "shameless"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-07T15:06:59Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-07T15:06:59Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      }
+    },
+    {
       "repository_id": 324073430,
       "name": "unplugin-icons",
       "url": "https://github.com/unplugin/unplugin-icons",
@@ -11500,6 +11595,43 @@
         "source_license": "CC0-1.0",
         "source_repository": "mfornos/awesome-microservices",
         "source_url": "https://github.com/mfornos/awesome-microservices"
+      }
+    },
+    {
+      "repository_id": 1429695,
+      "name": "v",
+      "url": "https://github.com/rupa/v",
+      "description": "Public GitHub software project in Other Software.",
+      "github_description": "",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "github_topics": [
+        "open-source"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-07T15:06:59Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-07T15:06:59Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
       }
     },
     {
@@ -11811,6 +11943,49 @@
         "source_license": "CC0-1.0",
         "source_repository": "bnb/awesome-hyper",
         "source_url": "https://github.com/bnb/awesome-hyper"
+      }
+    },
+    {
+      "repository_id": 3645373,
+      "name": "wemux",
+      "url": "https://github.com/zolrath/wemux",
+      "description": "Public GitHub software project in Other Software.",
+      "github_description": "",
+      "category": "Other Software",
+      "topics": [
+        "bash-script",
+        "multiuser",
+        "tmux"
+      ],
+      "github_topics": [
+        "bash-script",
+        "multiuser",
+        "tmux"
+      ],
+      "aip_tags": [
+        "bash-script",
+        "multiuser",
+        "tmux"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-07T15:06:59Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-07T15:06:59Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
       }
     },
     {
