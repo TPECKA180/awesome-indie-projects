@@ -2,6 +2,16 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [miro-mcp-server](https://github.com/olgasafonova/miro-mcp-server) — Artificial Intelligence — MCP server for controlling Miro whiteboards with AI assistants
+- [mkctf](https://github.com/koromodako/mkctf) — Security and Privacy — A CTF framework to create, build, deploy and monitor challenges
+- [mksh-cvs2git](https://github.com/mirabilos/mksh-cvs2git) — Mobile Applications — Public GitHub software project in Mobile Applications.
+- [mochiweb](https://github.com/mochi/mochiweb) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
+- [modality](https://github.com/arkanovicz/modality) — Web Applications — Public GitHub software project in Web Applications.
+- [modelmapper](https://github.com/modelmapper/modelmapper) — Other Software — Intelligent object mapping
+- [modernizer-maven-plugin](https://github.com/gaul/modernizer-maven-plugin) — Other Software — Detect uses of legacy Java APIs
+- [molecule](https://github.com/cashapp/molecule) — Other Software — Public GitHub software project in Other Software.
+- [mongo-java-driver](https://github.com/mongodb/mongo-java-driver) — Data and Databases — Public GitHub software project in Data and Databases.
+- [motherfucking-ctf](https://github.com/andreafioraldi/motherfucking-ctf) — Security and Privacy — What do we say to JavaScript? Not today! motherfuckingwebsite.com inspired CTF platform.
 - [MotionBook](https://github.com/younatics/MotionBook) — Design — Public GitHub software project in Design.
 - [MPAndroidChart](https://github.com/PhilJay/MPAndroidChart) — Mobile Applications — Public GitHub software project in Mobile Applications.
 - [mst-gql](https://github.com/mobxjs/mst-gql) — Other Software — Public GitHub software project in Other Software.
@@ -92,13 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [polyglot-maven](https://github.com/takari/polyglot-maven) — Other Software — Support alternative markup for Apache Maven POM files
 - [portabase](https://github.com/Portabase/portabase) — Data and Databases — Public GitHub software project in Data and Databases.
 - [portaudio](https://github.com/gordonklaus/portaudio) — Libraries and Frameworks — Go bindings for the PortAudio audio I/O library
-- [postgres-backup-oss](https://github.com/isaced/postgres-backup-oss) — Data and Databases — Public GitHub software project in Data and Databases.
-- [presto](https://github.com/prestodb/presto) — Data and Databases — Public GitHub software project in Data and Databases.
-- [prettier-vscode](https://github.com/prettier/prettier-vscode) — Developer Tools — Public GitHub software project in Developer Tools.
-- [prettytensor](https://github.com/google/prettytensor) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
-- [prezto](https://github.com/sorin-ionescu/prezto) — Developer Tools — Public GitHub software project in Developer Tools.
-- [private-gpt](https://github.com/zylon-ai/private-gpt) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
-- [protege](https://github.com/protegeproject/protege) — Desktop Applications — Protege Desktop
-- [protoactor-go](https://github.com/asynkron/protoactor-go) — Other Software — Proto Actor - Ultra fast distributed actors for Go, C# and Java/Kotlin
-- [pushpin](https://github.com/bwhitman/pushpin) — Games — Public GitHub software project in Games.
-- [pwndbg](https://github.com/pwndbg/pwndbg) — Security and Privacy — Exploit Development and Reverse Engineering with GDB & LLDB Made Easy

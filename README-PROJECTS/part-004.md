@@ -2,6 +2,15 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [gologin](https://github.com/dghubble/gologin) — Other Software — Go login handlers for authentication providers (OAuth1, OAuth2)
+- [GoModel](https://github.com/ENTERPILOT/GoModel) — Artificial Intelligence — AI gateway / AI control plane / AI proxy written in Go. Unified OpenAI-compatible and Anthropic-compatible API for OpenAI, Anthropic, Gemini, Groq, xAI, Ollama, vLLM and more. A LiteLLM alternative with observability, guardrails, streaming,
+- [google-cloud-java](https://github.com/googleapis/google-cloud-java) — Libraries and Frameworks — Google Cloud Client Library for Java
+- [google-java-format](https://github.com/google/google-java-format) — Other Software — Reformats Java source code to comply with Google Java Style.
+- [googler](https://github.com/jarun/googler) — Developer Tools — Public GitHub software project in Developer Tools.
+- [googlr](https://github.com/Astranno/googlr) — Desktop Applications — Public GitHub software project in Desktop Applications.
+- [gorbac](https://github.com/mikespook/gorbac) — Other Software — goRBAC provides a lightweight role-based access control (RBAC) implementation in Golang.
+- [gosamplerate](https://github.com/dh1tw/gosamplerate) — Multimedia — Go Bindings for libsamplerate
+- [gosession](https://github.com/Kwynto/gosession) — Libraries and Frameworks — This is quick session for net/http in golang. This package is perhaps the best implementation of the session mechanism, at least it tries to become one.
 - [goth](https://github.com/markbates/goth) — Web Applications — Package goth provides a simple, clean, and idiomatic way to write authentication packages for Go web applications.
 - [GPU Shield](https://github.com/TPECKA180/gpu-shield) — Desktop Applications — A free Windows utility that monitors NVIDIA GPU temperatures and automatically shuts down the computer when a user-defined temperature threshold is reached.
 - [gql](https://github.com/deno-libs/gql) — Other Software — Public GitHub software project in Other Software.
@@ -93,12 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [jeff](https://github.com/abraithwaite/jeff) — Web Applications — 🍍Jeff provides the simplest way to manage web sessions in Go.
 - [jellybeans.vim](https://github.com/nanotech/jellybeans.vim) — Other Software — Public GitHub software project in Other Software.
 - [jetcache](https://github.com/alibaba/jetcache) — Libraries and Frameworks — JetCache is a Java cache framework.
-- [jetcd](https://github.com/etcd-io/jetcd) — Other Software — Public GitHub software project in Other Software.
-- [jflex](https://github.com/jflex-de/jflex) — Other Software — Public GitHub software project in Other Software.
-- [JHarmonizer](https://github.com/lemon-ant/JHarmonizer) — Developer Tools — Make Java source layout deterministic: reorder class members safely, keep accessors together, format java-source, and enforce style in CI.
-- [jib](https://github.com/GoogleContainerTools/jib) — Other Software — 🏗 Build container images for your Java applications.
-- [Jinq](https://github.com/my2iu/Jinq) — Other Software — Public GitHub software project in Other Software.
-- [jkube](https://github.com/eclipse-jkube/jkube) — Other Software — Build and Deploy java applications on Kubernetes
-- [jline3](https://github.com/jline/jline3) — Developer Tools — JLine is a Java library for handling console input.
-- [jmolecules](https://github.com/xmolecules/jmolecules) — Libraries and Frameworks — Libraries to help developers express architectural abstractions in Java code
-- [joda-beans](https://github.com/JodaOrg/joda-beans) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.

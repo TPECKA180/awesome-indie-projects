@@ -17,6 +17,7 @@ Generated from `data/catalog/projects.json`.
 - [chatbot-ui](https://github.com/mckaywrigley/chatbot-ui) — Design — Public GitHub software project in Design.
 - [checkout](https://github.com/actions/checkout) — Other Software — Public GitHub software project in Other Software.
 - [checkstyle](https://github.com/checkstyle/checkstyle) — Other Software — Checkstyle is a development tool to help programmers write Java code that adheres to a coding standard. By default it supports the Google Java Style Guide and Sun Code Conventions, but is highly configurable. It can be invoked with an ANT t
+- [chi](https://github.com/go-chi/chi) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [choco-solver](https://github.com/chocoteam/choco-solver) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [chocotea](https://github.com/cleopatra27/chocotea) — Libraries and Frameworks — A library that generates postman collection and integration tests from java code
 - [chromem-go](https://github.com/philippgille/chromem-go) — Artificial Intelligence — Embeddable vector database for Go with Chroma-like interface and zero third-party dependencies. In-memory with optional persistence.
@@ -45,6 +46,7 @@ Generated from `data/catalog/projects.json`.
 - [core](https://github.com/Smeldr/core) — Artificial Intelligence — Keeps decisions coherent when people and AI agents move fast. A searchable graph of your decisions: who decided, what is in force, what builds on what. Rights set per domain and area, MCP-native, optional merge gates. Self-hosted and open s
 - [CosId](https://github.com/Ahoo-Wang/CosId) — Other Software — Public GitHub software project in Other Software.
 - [cosmo](https://github.com/wundergraph/cosmo) — Other Software — Public GitHub software project in Other Software.
+- [cowboy](https://github.com/ninenines/cowboy) — Web Applications — Public GitHub software project in Web Applications.
 - [CppMicroServices](https://github.com/CppMicroServices/CppMicroServices) — Other Software — Public GitHub software project in Other Software.
 - [cqengine-next](https://github.com/MSaifAsif/cqengine-next) — Other Software — Public GitHub software project in Other Software.
 - [create-release](https://github.com/actions/create-release) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
@@ -100,5 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [dvcs-ripper](https://github.com/kost/dvcs-ripper) — Web Applications — Rip web accessible (distributed) version control systems: SVN/GIT/HG...
 - [easy-batch](https://github.com/j-easy/easy-batch) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [EasyEntityToDTO](https://github.com/Marcel091004/EasyEntityToDTO) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
-- [echoCTF.RED](https://github.com/echoCTF/echoCTF.RED) — Security and Privacy — A platform to develop, run and administer CTF competitions. This is the online echoCTF.RED platform source code
-- [ehcache3](https://github.com/ehcache/ehcache3) — Other Software — Ehcache 3.x line

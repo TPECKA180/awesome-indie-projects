@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T19:04:33Z",
-  "count": 801,
+  "generated_at": "2026-12-07T15:01:58Z",
+  "count": 811,
   "shard_size": 500,
   "categories": [
     {
@@ -102,11 +102,11 @@
     {
       "category": "Libraries and Frameworks",
       "slug": "libraries-and-frameworks",
-      "count": 94,
+      "count": 102,
       "shards": [
         {
           "path": "data/catalog/shards/libraries-and-frameworks-0001.json",
-          "count": 94
+          "count": 102
         }
       ]
     },
@@ -196,11 +196,11 @@
     {
       "category": "Web Applications",
       "slug": "web-applications",
-      "count": 26,
+      "count": 28,
       "shards": [
         {
           "path": "data/catalog/shards/web-applications-0001.json",
-          "count": 26
+          "count": 28
         }
       ]
     }

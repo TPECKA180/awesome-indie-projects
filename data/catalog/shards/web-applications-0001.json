@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T19:04:33Z",
+  "generated_at": "2026-12-07T15:01:58Z",
   "category": "Web Applications",
   "offset": 0,
-  "count": 26,
+  "count": 28,
   "projects": [
     {
       "repository_id": 399171157,
@@ -178,6 +178,55 @@
       }
     },
     {
+      "repository_id": 1460612,
+      "name": "cowboy",
+      "url": "https://github.com/ninenines/cowboy",
+      "description": "Public GitHub software project in Web Applications.",
+      "github_description": "",
+      "category": "Web Applications",
+      "topics": [
+        "cowboy",
+        "erlang",
+        "functional",
+        "high-performance",
+        "http"
+      ],
+      "github_topics": [
+        "cowboy",
+        "erlang",
+        "functional",
+        "high-performance",
+        "http"
+      ],
+      "aip_tags": [
+        "cowboy",
+        "erlang",
+        "functional",
+        "high-performance",
+        "http"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T19:06:16Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T19:06:16Z",
+        "source_commit_sha": "417c83dc4de7c8e0f2c147b36f12c5e6fbb549b8",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "mfornos/awesome-microservices",
+        "source_url": "https://github.com/mfornos/awesome-microservices"
+      }
+    },
+    {
       "repository_id": 71215156,
       "name": "CTFWriteupScrapper",
       "url": "https://github.com/abdilahrf/CTFWriteupScrapper",
@@ -258,6 +307,55 @@
         "source_license": "CC0-1.0",
         "discovered_at": "2026-12-05T15:37:49Z",
         "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 234231371,
+      "name": "fiber",
+      "url": "https://github.com/gofiber/fiber",
+      "description": "Public GitHub software project in Web Applications.",
+      "github_description": "",
+      "category": "Web Applications",
+      "topics": [
+        "express",
+        "expressjs",
+        "fast",
+        "fiber",
+        "flexible"
+      ],
+      "github_topics": [
+        "express",
+        "expressjs",
+        "fast",
+        "fiber",
+        "flexible"
+      ],
+      "aip_tags": [
+        "express",
+        "expressjs",
+        "fast",
+        "fiber",
+        "flexible"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-06T19:06:16Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T19:06:16Z",
+        "source_commit_sha": "417c83dc4de7c8e0f2c147b36f12c5e6fbb549b8",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "mfornos/awesome-microservices",
+        "source_url": "https://github.com/mfornos/awesome-microservices"
       }
     },
     {

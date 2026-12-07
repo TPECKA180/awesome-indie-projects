@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T19:04:33Z",
+  "generated_at": "2026-12-07T15:01:58Z",
   "projects": [
     {
       "repository_id": 976661020,
@@ -31218,6 +31218,320 @@
         "swift"
       ],
       "url": "https://github.com/Carthage/Carthage",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T19:06:16Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Web Applications",
+      "description": "Public GitHub software project in Web Applications.",
+      "name": "cowboy",
+      "owner_id": 1166740,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T19:06:16Z",
+        "source_commit_sha": "417c83dc4de7c8e0f2c147b36f12c5e6fbb549b8",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "mfornos/awesome-microservices",
+        "source_url": "https://github.com/mfornos/awesome-microservices"
+      },
+      "repository_id": 1460612,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "cowboy",
+        "erlang",
+        "functional",
+        "high-performance",
+        "http"
+      ],
+      "url": "https://github.com/ninenines/cowboy",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T19:06:16Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Libraries and Frameworks",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "name": "mochiweb",
+      "owner_id": 284270,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T19:06:16Z",
+        "source_commit_sha": "417c83dc4de7c8e0f2c147b36f12c5e6fbb549b8",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "mfornos/awesome-microservices",
+        "source_url": "https://github.com/mfornos/awesome-microservices"
+      },
+      "repository_id": 680799,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "library"
+      ],
+      "url": "https://github.com/mochi/mochiweb",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T19:06:16Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Libraries and Frameworks",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "name": "chi",
+      "owner_id": 29575368,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T19:06:16Z",
+        "source_commit_sha": "417c83dc4de7c8e0f2c147b36f12c5e6fbb549b8",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "mfornos/awesome-microservices",
+        "source_url": "https://github.com/mfornos/awesome-microservices"
+      },
+      "repository_id": 44344606,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "api",
+        "context",
+        "go",
+        "golang",
+        "http"
+      ],
+      "url": "https://github.com/go-chi/chi",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T19:06:16Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Web Applications",
+      "description": "Public GitHub software project in Web Applications.",
+      "name": "fiber",
+      "owner_id": 59947262,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T19:06:16Z",
+        "source_commit_sha": "417c83dc4de7c8e0f2c147b36f12c5e6fbb549b8",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "mfornos/awesome-microservices",
+        "source_url": "https://github.com/mfornos/awesome-microservices"
+      },
+      "repository_id": 234231371,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "express",
+        "expressjs",
+        "fast",
+        "fiber",
+        "flexible"
+      ],
+      "url": "https://github.com/gofiber/fiber",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T19:06:16Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Libraries and Frameworks",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "name": "gin",
+      "owner_id": 7894478,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T19:06:16Z",
+        "source_commit_sha": "417c83dc4de7c8e0f2c147b36f12c5e6fbb549b8",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "mfornos/awesome-microservices",
+        "source_url": "https://github.com/mfornos/awesome-microservices"
+      },
+      "repository_id": 20904437,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "framework",
+        "gin",
+        "go",
+        "middleware",
+        "performance"
+      ],
+      "url": "https://github.com/gin-gonic/gin",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T19:06:16Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Libraries and Frameworks",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "name": "goa",
+      "owner_id": 16568515,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T19:06:16Z",
+        "source_commit_sha": "417c83dc4de7c8e0f2c147b36f12c5e6fbb549b8",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "mfornos/awesome-microservices",
+        "source_url": "https://github.com/mfornos/awesome-microservices"
+      },
+      "repository_id": 27579614,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "api",
+        "code-generation",
+        "go",
+        "goa",
+        "golang"
+      ],
+      "url": "https://github.com/goadesign/goa",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T19:06:16Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Libraries and Frameworks",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "name": "gofr",
+      "owner_id": 146108433,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T19:06:16Z",
+        "source_commit_sha": "417c83dc4de7c8e0f2c147b36f12c5e6fbb549b8",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "mfornos/awesome-microservices",
+        "source_url": "https://github.com/mfornos/awesome-microservices"
+      },
+      "repository_id": 709242076,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "framework",
+        "go",
+        "go-framework",
+        "golang",
+        "golang-framework"
+      ],
+      "url": "https://github.com/gofr-dev/gofr",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T19:06:16Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Libraries and Frameworks",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "name": "go-chassis",
+      "owner_id": 38898953,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T19:06:16Z",
+        "source_commit_sha": "417c83dc4de7c8e0f2c147b36f12c5e6fbb549b8",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "mfornos/awesome-microservices",
+        "source_url": "https://github.com/mfornos/awesome-microservices"
+      },
+      "repository_id": 117545507,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "circuit-breaker",
+        "cloud-native",
+        "distributed-systems",
+        "framework",
+        "go"
+      ],
+      "url": "https://github.com/go-chassis/go-chassis",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T19:06:16Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Libraries and Frameworks",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "name": "go-micro",
+      "owner_id": 5161210,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T19:06:16Z",
+        "source_commit_sha": "417c83dc4de7c8e0f2c147b36f12c5e6fbb549b8",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "mfornos/awesome-microservices",
+        "source_url": "https://github.com/mfornos/awesome-microservices"
+      },
+      "repository_id": 29217054,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "go",
+        "golang",
+        "micro"
+      ],
+      "url": "https://github.com/micro/go-micro",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T19:06:16Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Libraries and Frameworks",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "name": "go-zero",
+      "owner_id": 74225106,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-06T19:06:16Z",
+        "source_commit_sha": "417c83dc4de7c8e0f2c147b36f12c5e6fbb549b8",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "mfornos/awesome-microservices",
+        "source_url": "https://github.com/mfornos/awesome-microservices"
+      },
+      "repository_id": 285864199,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "ai-native",
+        "ai-native-development",
+        "cloud-native",
+        "code-generation",
+        "framework"
+      ],
+      "url": "https://github.com/zeromicro/go-zero",
       "verification_status": "Discovered"
     }
   ]
