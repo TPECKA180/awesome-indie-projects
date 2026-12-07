@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T15:01:58Z",
+  "generated_at": "2026-12-07T15:05:00Z",
   "projects": [
     {
       "repository_id": 976661020,
@@ -31532,6 +31532,291 @@
         "framework"
       ],
       "url": "https://github.com/zeromicro/go-zero",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T08:17:25Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Mobile Applications",
+      "description": "Public GitHub software project in Mobile Applications.",
+      "name": "realm-java",
+      "owner_id": 7575099,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.0",
+        "discovered_at": "2026-12-06T08:17:25Z",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_file": "README.md",
+        "source_license": "CC-BY-SA-4.0",
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java"
+      },
+      "repository_id": 4084908,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "android",
+        "database",
+        "ios",
+        "mobile"
+      ],
+      "url": "https://github.com/realm/realm-java",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T08:17:25Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Data and Databases",
+      "description": "Public GitHub software project in Data and Databases.",
+      "name": "redisson",
+      "owner_id": 16851431,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.0",
+        "discovered_at": "2026-12-06T08:17:25Z",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_file": "README.md",
+        "source_license": "CC-BY-SA-4.0",
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java"
+      },
+      "repository_id": 15823460,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "api",
+        "backend"
+      ],
+      "url": "https://github.com/redisson/redisson",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T08:17:25Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Data and Databases",
+      "description": "Public GitHub software project in Data and Databases.",
+      "name": "requery",
+      "owner_id": 15840155,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.0",
+        "discovered_at": "2026-12-06T08:17:25Z",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_file": "README.md",
+        "source_license": "CC-BY-SA-4.0",
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java"
+      },
+      "repository_id": 46154735,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "android",
+        "mobile"
+      ],
+      "url": "https://github.com/requery/requery",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T08:17:25Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Data and Databases",
+      "description": "Public GitHub software project in Data and Databases.",
+      "name": "SchemaCrawler",
+      "owner_id": 58572,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.0",
+        "discovered_at": "2026-12-06T08:17:25Z",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_file": "README.md",
+        "source_license": "CC-BY-SA-4.0",
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java"
+      },
+      "repository_id": 39285768,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "database"
+      ],
+      "url": "https://github.com/schemacrawler/SchemaCrawler",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T08:17:25Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Data and Databases",
+      "description": "Public GitHub software project in Data and Databases.",
+      "name": "spring-data-dynamic-query",
+      "owner_id": 10117616,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.0",
+        "discovered_at": "2026-12-06T08:17:25Z",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_file": "README.md",
+        "source_license": "CC-BY-SA-4.0",
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java"
+      },
+      "repository_id": 356684750,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "database"
+      ],
+      "url": "https://github.com/tdilber/spring-data-dynamic-query",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T08:17:25Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Data and Databases",
+      "description": "Public GitHub software project in Data and Databases.",
+      "name": "spring-data-jpa-mongodb-expressions",
+      "owner_id": 1086049,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.0",
+        "discovered_at": "2026-12-06T08:17:25Z",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_file": "README.md",
+        "source_license": "CC-BY-SA-4.0",
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java"
+      },
+      "repository_id": 338560911,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "database"
+      ],
+      "url": "https://github.com/mhewedy/spring-data-jpa-mongodb-expressions",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T08:17:25Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Data and Databases",
+      "description": "Public GitHub software project in Data and Databases.",
+      "name": "starrocks",
+      "owner_id": 88238841,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.0",
+        "discovered_at": "2026-12-06T08:17:25Z",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_file": "README.md",
+        "source_license": "CC-BY-SA-4.0",
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java"
+      },
+      "repository_id": 402945349,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "database"
+      ],
+      "url": "https://github.com/StarRocks/starrocks",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T08:17:25Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Data and Databases",
+      "description": "Public GitHub software project in Data and Databases.",
+      "name": "trino",
+      "owner_id": 34147222,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.0",
+        "discovered_at": "2026-12-06T08:17:25Z",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_file": "README.md",
+        "source_license": "CC-BY-SA-4.0",
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java"
+      },
+      "repository_id": 166515022,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "database"
+      ],
+      "url": "https://github.com/trinodb/trino",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T08:17:25Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "vibur-dbcp",
+      "owner_id": 10888026,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.0",
+        "discovered_at": "2026-12-06T08:17:25Z",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_file": "README.md",
+        "source_license": "CC-BY-SA-4.0",
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java"
+      },
+      "repository_id": 30431922,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "open-source"
+      ],
+      "url": "https://github.com/vibur/vibur-dbcp",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-06T08:17:25Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Data and Databases",
+      "description": "Public GitHub software project in Data and Databases.",
+      "name": "xodus",
+      "owner_id": 878437,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.0",
+        "discovered_at": "2026-12-06T08:17:25Z",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_file": "README.md",
+        "source_license": "CC-BY-SA-4.0",
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java"
+      },
+      "repository_id": 19271154,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "database"
+      ],
+      "url": "https://github.com/JetBrains/xodus",
       "verification_status": "Discovered"
     }
   ]

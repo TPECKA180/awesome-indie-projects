@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T15:01:58Z",
-  "count": 811,
+  "generated_at": "2026-12-07T15:05:00Z",
+  "count": 821,
   "shard_size": 500,
   "categories": [
     {
@@ -30,11 +30,11 @@
     {
       "category": "Data and Databases",
       "slug": "data-and-databases",
-      "count": 66,
+      "count": 74,
       "shards": [
         {
           "path": "data/catalog/shards/data-and-databases-0001.json",
-          "count": 66
+          "count": 74
         }
       ]
     },
@@ -119,11 +119,11 @@
     {
       "category": "Mobile Applications",
       "slug": "mobile-applications",
-      "count": 40,
+      "count": 41,
       "shards": [
         {
           "path": "data/catalog/shards/mobile-applications-0001.json",
-          "count": 40
+          "count": 41
         }
       ]
     },
@@ -152,11 +152,11 @@
     {
       "category": "Other Software",
       "slug": "other-software",
-      "count": 276,
+      "count": 277,
       "shards": [
         {
           "path": "data/catalog/shards/other-software-0001.json",
-          "count": 276
+          "count": 277
         }
       ]
     },

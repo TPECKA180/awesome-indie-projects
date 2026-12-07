@@ -2,12 +2,18 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [spark.fish](https://github.com/jorgebucaran/spark.fish) — Other Software — Public GitHub software project in Other Software.
+- [spin](https://github.com/spinframework/spin) — Other Software — Public GitHub software project in Other Software.
+- [spock](https://github.com/pgEdge/spock) — Other Software — Public GitHub software project in Other Software.
+- [spoon](https://github.com/INRIA/spoon) — Libraries and Frameworks — Spoon is a metaprogramming library to analyze and transform Java source code. :spoon: is made with :heart:, :beers: and :sparkles:. It parses source files to build a well-designed AST with powerful analysis and transformation API.
 - [spot](https://github.com/rauchg/spot) — Other Software — Public GitHub software project in Other Software.
 - [spotbugs](https://github.com/spotbugs/spotbugs) — Other Software — SpotBugs is FindBugs' successor. A tool for static analysis to look for bugs in Java code.
 - [spotless](https://github.com/diffplug/spotless) — Data and Databases — Keep your code spotless
 - [spring-ai](https://github.com/spring-projects/spring-ai) — Artificial Intelligence — An Application Framework for AI Engineering
 - [spring-ai-alibaba](https://github.com/alibaba/spring-ai-alibaba) — Productivity — Agentic AI Framework for Java Developers
 - [spring-crud-generator](https://github.com/mzivkovicdev/spring-crud-generator) — Data and Databases — Public GitHub software project in Data and Databases.
+- [spring-data-dynamic-query](https://github.com/tdilber/spring-data-dynamic-query) — Data and Databases — Public GitHub software project in Data and Databases.
+- [spring-data-jpa-mongodb-expressions](https://github.com/mhewedy/spring-data-jpa-mongodb-expressions) — Data and Databases — Public GitHub software project in Data and Databases.
 - [sqladmin](https://github.com/smithyhq/sqladmin) — Web Applications — Public GitHub software project in Web Applications.
 - [sqlline](https://github.com/julianhyde/sqlline) — Data and Databases — Public GitHub software project in Data and Databases.
 - [sqlmap](https://github.com/sqlmapproject/sqlmap) — Data and Databases — Automatic SQL injection and database takeover tool
@@ -15,6 +21,7 @@ Generated from `data/catalog/projects.json`.
 - [sshfs](https://github.com/osxfuse/sshfs) — Other Software — Public GitHub software project in Other Software.
 - [stale](https://github.com/actions/stale) — Other Software — Public GitHub software project in Other Software.
 - [starlette-admin](https://github.com/jowilf/starlette-admin) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
+- [starrocks](https://github.com/StarRocks/starrocks) — Data and Databases — Public GitHub software project in Data and Databases.
 - [starter-workflows](https://github.com/actions/starter-workflows) — Other Software — Public GitHub software project in Other Software.
 - [StegCracker](https://github.com/Paradoxis/StegCracker) — Security and Privacy — Steganography brute-force utility to uncover hidden data inside files
 - [stegextract](https://github.com/evyatarmeged/stegextract) — Security and Privacy — Detect hidden files and text in images
@@ -60,6 +67,7 @@ Generated from `data/catalog/projects.json`.
 - [tink-java](https://github.com/tink-crypto/tink-java) — Security and Privacy — Public GitHub software project in Security and Privacy.
 - [todo-vue](https://github.com/TODOvue/todo-vue) — Other Software — Public GitHub software project in Other Software.
 - [toolshref-tools](https://github.com/toolshref-tools/toolshref-tools) — Other Software — Whether you’re debugging, formatting, or converting something, our tools help you get it done quickly and without hassle.
+- [trino](https://github.com/trinodb/trino) — Data and Databases — Public GitHub software project in Data and Databases.
 - [triton](https://github.com/TritonDataCenter/triton) — Other Software — Public GitHub software project in Other Software.
 - [Triton](https://github.com/JonathanSalwan/Triton) — Libraries and Frameworks — Triton is a dynamic binary analysis library. Build your own program analysis tools, automate your reverse engineering, perform software verification or just emulate code.
 - [trpc-agent-go](https://github.com/trpc-group/trpc-agent-go) — Artificial Intelligence — A Go framework for building production agent systems with graph workflows, tools, memory, A2A, AG-UI, MCP, evaluation, and observability.
@@ -76,6 +84,7 @@ Generated from `data/catalog/projects.json`.
 - [v0lt](https://github.com/P1kachu/v0lt) — Security and Privacy — Security CTF Toolkit (Not maintained anymore)
 - [veewee](https://github.com/jedi4ever/veewee) — Other Software — Public GitHub software project in Other Software.
 - [vertx-service-discovery](https://github.com/vert-x3/vertx-service-discovery) — Other Software — Public GitHub software project in Other Software.
+- [vibur-dbcp](https://github.com/vibur/vibur-dbcp) — Other Software — Public GitHub software project in Other Software.
 - [vico](https://github.com/patrykandpatrick/vico) — Mobile Applications — Public GitHub software project in Mobile Applications.
 - [vim-colors-solarized](https://github.com/altercation/vim-colors-solarized) — Developer Tools — Public GitHub software project in Developer Tools.
 - [vim-hybrid](https://github.com/w0ng/vim-hybrid) — Other Software — Public GitHub software project in Other Software.
@@ -93,12 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [wal](https://github.com/dylanaraps/wal) — Other Software — Public GitHub software project in Other Software.
 - [wal-e](https://github.com/wal-e/wal-e) — Data and Databases — Public GitHub software project in Data and Databases.
 - [wal-g](https://github.com/wal-g/wal-g) — Data and Databases — Public GitHub software project in Data and Databases.
-- [wangle](https://github.com/meta/wangle) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
-- [web-researcher-mcp](https://github.com/zoharbabin/web-researcher-mcp) — Artificial Intelligence — Search the web and primary sources, read full pages, and check every citation. MCP server for Claude, Cursor, Codex and more. Runs on your machine.
-- [webtorrent-desktop](https://github.com/webtorrent/webtorrent-desktop) — Desktop Applications — Public GitHub software project in Desktop Applications.
-- [wenyan-lang-vscode](https://github.com/antfu/wenyan-lang-vscode) — Developer Tools — Public GitHub software project in Developer Tools.
-- [wiredoctor](https://github.com/ddsha441981/wiredoctor) — Other Software — 🩺 Zero-intrusion runtime diagnostic and architectural analyzer for Spring Boot. Automatically detects cyclic dependencies, proxy overheads, and startup bottlenecks with an interactive physics-based HTML dashboard.
-- [wiz](https://github.com/wiz-lang/wiz) — Other Software — Public GitHub software project in Other Software.
-- [wla-dx](https://github.com/vhelin/wla-dx) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
-- [workflow](https://github.com/sogou/workflow) — Data and Databases — Public GitHub software project in Data and Databases.
-- [wormhole4j](https://github.com/komamitsu/wormhole4j) — Other Software — Public GitHub software project in Other Software.
