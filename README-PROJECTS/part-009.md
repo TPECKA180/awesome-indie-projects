@@ -2,6 +2,16 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [TensorFlow\_Exercises](https://github.com/terryum/TensorFlow_Exercises) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
+- [tensorflow\_hmm](https://github.com/dwiel/tensorflow_hmm) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
+- [tensorflow\_tutorials](https://github.com/pkmital/tensorflow_tutorials) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
+- [tere](https://github.com/mgunyho/tere) — Other Software — Public GitHub software project in Other Software.
+- [terminal-AdvancedNewFile](https://github.com/tanrax/terminal-AdvancedNewFile) — Other Software — Public GitHub software project in Other Software.
+- [text-to-image](https://github.com/zsdonghao/text-to-image) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
+- [the\_silver\_searcher](https://github.com/ggreer/the_silver_searcher) — Other Software — Public GitHub software project in Other Software.
+- [thefuck](https://github.com/nvbn/thefuck) — Developer Tools — Public GitHub software project in Developer Tools.
+- [thermal](https://github.com/jadmadi/thermal) — Developer Tools — Multi-agent terminal heatmap, token FinOps, workload replay, and verifiable receipts for 15+ agents
+- [thingscoop](https://github.com/agermanidis/thingscoop) — Other Software — Public GitHub software project in Other Software.
 - [ThreatMapper](https://github.com/deepfence/ThreatMapper) — Other Software — Public GitHub software project in Other Software.
 - [timefold-solver](https://github.com/TimefoldAI/timefold-solver) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
 - [tink-java](https://github.com/tink-crypto/tink-java) — Security and Privacy — Public GitHub software project in Security and Privacy.

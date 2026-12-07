@@ -2,6 +2,10 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [jansi](https://github.com/fusesource/jansi) — Libraries and Frameworks — Jansi is a small java library that allows you to use ANSI escape sequences to format your console output which works even on windows.
+- [janusgraph](https://github.com/JanusGraph/janusgraph) — Data and Databases — Public GitHub software project in Data and Databases.
+- [japicmp](https://github.com/siom79/japicmp) — Other Software — Comparison of two versions of a jar archive
+- [jar-cart](https://github.com/Sudhanshu-Ambastha/jar-cart) — Developer Tools — jar-cart, a lightning-fast, no-build Java dependency manager and CLI tool written in Go. Fetch, cache, and run .jar files instantly without Maven or Gradle.
 - [jargo](https://github.com/gojargo/jargo) — Artificial Intelligence — Real-time voice AI agents in Go: WebRTC, phone and LiveKit, STT → LLM → TTS or speech-to-speech, with turn-taking and barge-in. A Go port of Pipecat.
 - [java](https://github.com/kubernetes-client/java) — Libraries and Frameworks — Official Java client library for kubernetes
 - [java-genai](https://github.com/googleapis/java-genai) — Artificial Intelligence — Google Gen AI Java SDK provides an interface for developers to integrate Google's generative models into their Java applications.
@@ -98,7 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [mapstruct](https://github.com/mapstruct/mapstruct) — Other Software — An annotation processor for generating type-safe bean mappers
 - [MariaDB4j](https://github.com/vorburger/MariaDB4j) — Hardware and Embedded — Public GitHub software project in Hardware and Embedded.
 - [markdownlint](https://github.com/DavidAnson/markdownlint) — Other Software — Public GitHub software project in Other Software.
-- [marker](https://github.com/pindexis/marker) — Other Software — Public GitHub software project in Other Software.
-- [masscan](https://github.com/robertdavidgraham/masscan) — Other Software — TCP port scanner, spews SYN packets asynchronously, scanning entire Internet in under 5 minutes.
-- [material-components-android](https://github.com/material-components/material-components-android) — Mobile Applications — Public GitHub software project in Mobile Applications.
-- [MaterialDrawer](https://github.com/mikepenz/MaterialDrawer) — Mobile Applications — Public GitHub software project in Mobile Applications.

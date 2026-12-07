@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [buck2](https://github.com/meta/buck2) — Other Software — Build system, successor to Buck
 - [buku](https://github.com/jarun/buku) — Developer Tools — Public GitHub software project in Developer Tools.
 - [byte-buddy](https://github.com/raphw/byte-buddy) — Other Software — Runtime code generation for the Java virtual machine.
 - [bytecode-viewer](https://github.com/Konloch/bytecode-viewer) — Mobile Applications — A Java 8+ Jar & Android APK Reverse Engineering Suite (Decompiler, Editor, Debugger & More)
@@ -33,6 +34,7 @@ Generated from `data/catalog/projects.json`.
 - [clickhouse-java](https://github.com/ClickHouse/clickhouse-java) — Other Software — Public GitHub software project in Other Software.
 - [CloudClip](https://github.com/skywind3000/CloudClip) — Other Software — Public GitHub software project in Other Software.
 - [clover](https://github.com/openclover/clover) — Other Software — This repository contains source code of OpenClover Core as well as its integrations: Clover-for-Ant, Clover-for-Eclipse and Clover-for-IDEA plugins. Sources are licensed under Apache 2.0 license.
+- [CocoaPods](https://github.com/CocoaPods/CocoaPods) — Mobile Applications — Public GitHub software project in Mobile Applications.
 - [cod](https://github.com/dim-an/cod) — Developer Tools — Public GitHub software project in Developer Tools.
 - [codex-sdk-go](https://github.com/pmenglund/codex-sdk-go) — Libraries and Frameworks — Go SDK for Codex app-server: spawn codex app-server, run threads/turns with streaming, approvals, structured output, and typed JSON-RPC access.
 - [coil](https://github.com/coil-kt/coil) — Mobile Applications — Public GitHub software project in Mobile Applications.
@@ -85,6 +87,7 @@ Generated from `data/catalog/projects.json`.
 - [delta-coverage-plugin](https://github.com/gw-kit/delta-coverage-plugin) — Developer Tools — Gradle plugin and CLI for computing code coverage of new/modified code based on a diff
 - [demovfuscator](https://github.com/leetonidas/demovfuscator) — Other Software — A work-in-progress deobfuscator for movfuscated binaries
 - [dependency-analysis-gradle-plugin](https://github.com/autonomousapps/dependency-analysis-gradle-plugin) — Mobile Applications — Gradle plugin for JVM projects written in Java, Kotlin, Groovy, or Scala; and Android projects written in Java or Kotlin. Provides advice for managing dependencies and other applied plugins
+- [Design-Patterns-In-Swift](https://github.com/ochococo/Design-Patterns-In-Swift) — Design — Public GitHub software project in Design.
 - [desk](https://github.com/jamesob/desk) — Developer Tools — Public GitHub software project in Developer Tools.
 - [developer-roadmap](https://github.com/nilbuild/developer-roadmap) — Other Software — Public GitHub software project in Other Software.
 - [devops-config-generator](https://github.com/Gohar01/devops-config-generator) — Other Software — Public GitHub software project in Other Software.
@@ -99,6 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [dnscat2](https://github.com/iagox86/dnscat2) — Other Software — Public GitHub software project in Other Software.
 - [do.sh](https://github.com/8gears/do.sh) — Developer Tools — Public GitHub software project in Developer Tools.
 - [docker-maven-plugin](https://github.com/fabric8io/docker-maven-plugin) — Other Software — Maven plugin for running and creating Docker images
-- [dokimos](https://github.com/dokimos-dev/dokimos) — Artificial Intelligence — LLM and agent evaluation for Java & Kotlin. Runs in JUnit and CI. Spring AI, LangChain4j, Koog, Embabel, and any LLM client.
-- [domain-transfer-network](https://github.com/yunjey/domain-transfer-network) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
-- [doris](https://github.com/apache/doris) — Data and Databases — Public GitHub software project in Data and Databases.

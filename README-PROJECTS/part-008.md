@@ -2,6 +2,14 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) — Science — Public GitHub software project in Science.
+- [scorebot](https://github.com/legitbs/scorebot) — Other Software — Public GitHub software project in Other Software.
+- [scriptella-etl](https://github.com/scriptella/scriptella-etl) — Data and Databases — Public GitHub software project in Data and Databases.
+- [sealed-env](https://github.com/davidalmeidac/sealed-env) — Security and Privacy — Public GitHub software project in Security and Privacy.
+- [SecGen](https://github.com/cliffe/SecGen) — Security and Privacy — Create randomly insecure VMs
+- [semantic-search](https://github.com/DavidBelicza/semantic-search) — Data and Databases — 👀 Semantic search over PDF, Markdown, and source code; chunks and indexes files into AI embeddings in a vector database for meaning-based search.
+- [seq2seq-chatbot](https://github.com/tensorlayer/seq2seq-chatbot) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
+- [seq2seq-signal-prediction](https://github.com/guillaume-chevalier/seq2seq-signal-prediction) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
 - [server](https://github.com/graphitejs/server) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [setup-go](https://github.com/actions/setup-go) — Productivity — Public GitHub software project in Productivity.
 - [setup-node](https://github.com/actions/setup-node) — Productivity — Public GitHub software project in Productivity.
@@ -71,9 +79,11 @@ Generated from `data/catalog/projects.json`.
 - [swift-colab](https://github.com/philipturner/swift-colab) — Operating Systems — Public GitHub software project in Operating Systems.
 - [swift-mode](https://github.com/swift-emacs/swift-mode) — Other Software — Public GitHub software project in Other Software.
 - [swift-module-template](https://github.com/fulldecent/swift-module-template) — Mobile Applications — Public GitHub software project in Mobile Applications.
+- [swift-package-manager](https://github.com/swiftlang/swift-package-manager) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [swift-tips](https://github.com/vincent-pradeilles/swift-tips) — Other Software — Public GitHub software project in Other Software.
 - [swift.vim](https://github.com/keith/swift.vim) — Other Software — Public GitHub software project in Other Software.
 - [SwiftGuide](https://github.com/ipader/SwiftGuide) — Other Software — Public GitHub software project in Other Software.
+- [swiftly](https://github.com/swiftlang/swiftly) — Other Software — Public GitHub software project in Other Software.
 - [tablesaw](https://github.com/jtablesaw/tablesaw) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
 - [tads-boilerplate](https://github.com/thomvaill/tads-boilerplate) — Other Software — Public GitHub software project in Other Software.
 - [taikai](https://github.com/enofex/taikai) — Libraries and Frameworks — Taikai is an extension of the popular ArchUnit library, offering a comprehensive suite of predefined rules and checks tailored for various technologies.🌟 Star if you like it!
@@ -92,13 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [TensorFlow-Tutorials](https://github.com/nlintz/TensorFlow-Tutorials) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
 - [TensorFlow-Tutorials](https://github.com/Hvass-Labs/TensorFlow-Tutorials) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
 - [TensorFlow-World](https://github.com/astorfi/TensorFlow-World) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
-- [TensorFlow\_Exercises](https://github.com/terryum/TensorFlow_Exercises) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
-- [tensorflow\_hmm](https://github.com/dwiel/tensorflow_hmm) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
-- [tensorflow\_tutorials](https://github.com/pkmital/tensorflow_tutorials) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
-- [tere](https://github.com/mgunyho/tere) — Other Software — Public GitHub software project in Other Software.
-- [terminal-AdvancedNewFile](https://github.com/tanrax/terminal-AdvancedNewFile) — Other Software — Public GitHub software project in Other Software.
-- [text-to-image](https://github.com/zsdonghao/text-to-image) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
-- [the\_silver\_searcher](https://github.com/ggreer/the_silver_searcher) — Other Software — Public GitHub software project in Other Software.
-- [thefuck](https://github.com/nvbn/thefuck) — Developer Tools — Public GitHub software project in Developer Tools.
-- [thermal](https://github.com/jadmadi/thermal) — Developer Tools — Multi-agent terminal heatmap, token FinOps, workload replay, and verifiable receipts for 15+ agents
-- [thingscoop](https://github.com/agermanidis/thingscoop) — Other Software — Public GitHub software project in Other Software.

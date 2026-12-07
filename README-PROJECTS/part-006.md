@@ -2,6 +2,10 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [marker](https://github.com/pindexis/marker) — Other Software — Public GitHub software project in Other Software.
+- [masscan](https://github.com/robertdavidgraham/masscan) — Other Software — TCP port scanner, spews SYN packets asynchronously, scanning entire Internet in under 5 minutes.
+- [material-components-android](https://github.com/material-components/material-components-android) — Mobile Applications — Public GitHub software project in Mobile Applications.
+- [MaterialDrawer](https://github.com/mikepenz/MaterialDrawer) — Mobile Applications — Public GitHub software project in Mobile Applications.
 - [materialshell](https://github.com/carloscuesta/materialshell) — Developer Tools — Public GitHub software project in Developer Tools.
 - [maven](https://github.com/apache/maven) — Other Software — Apache Maven core
 - [maven-wrapper](https://github.com/apache/maven-wrapper) — Other Software — Apache Maven Wrapper
@@ -21,6 +25,7 @@ Generated from `data/catalog/projects.json`.
 - [mini.nvim](https://github.com/nvim-mini/mini.nvim) — Developer Tools — Public GitHub software project in Developer Tools.
 - [minimp3](https://github.com/tosone/minimp3) — Other Software — Decode mp3 base on https://github.com/lieff/minimp3
 - [minio-java](https://github.com/minio/minio-java) — Libraries and Frameworks — MinIO Client SDK for Java
+- [Mint](https://github.com/yonaskolb/Mint) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [mipt-ctf](https://github.com/xairy/mipt-ctf) — Security and Privacy — A small course on CTF (wargames) for beginners \[in Russian\]
 - [miro-mcp-server](https://github.com/olgasafonova/miro-mcp-server) — Artificial Intelligence — MCP server for controlling Miro whiteboards with AI assistants
 - [mkctf](https://github.com/koromodako/mkctf) — Security and Privacy — A CTF framework to create, build, deploy and monitor challenges
@@ -28,6 +33,7 @@ Generated from `data/catalog/projects.json`.
 - [mochiweb](https://github.com/mochi/mochiweb) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [modality](https://github.com/arkanovicz/modality) — Web Applications — Public GitHub software project in Web Applications.
 - [modelmapper](https://github.com/modelmapper/modelmapper) — Other Software — Intelligent object mapping
+- [ModernCleanArchitectureSwiftUI](https://github.com/sergdort/ModernCleanArchitectureSwiftUI) — Mobile Applications — Public GitHub software project in Mobile Applications.
 - [modernizer-maven-plugin](https://github.com/gaul/modernizer-maven-plugin) — Other Software — Detect uses of legacy Java APIs
 - [molecule](https://github.com/cashapp/molecule) — Other Software — Public GitHub software project in Other Software.
 - [mongo-java-driver](https://github.com/mongodb/mongo-java-driver) — Data and Databases — Public GitHub software project in Data and Databases.
@@ -96,9 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [pckr.nvim](https://github.com/lewis6991/pckr.nvim) — Developer Tools — Public GitHub software project in Developer Tools.
 - [pcollections](https://github.com/hrldcpr/pcollections) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [pdd](https://github.com/jarun/pdd) — Developer Tools — Public GitHub software project in Developer Tools.
-- [pear](https://github.com/holepunchto/pear) — Developer Tools — Public GitHub software project in Developer Tools.
-- [peda](https://github.com/longld/peda) — Other Software — PEDA - Python Exploit Development Assistance for GDB
-- [percol](https://github.com/mooz/percol) — Developer Tools — Public GitHub software project in Developer Tools.
-- [pg-backups-to-s3](https://github.com/Saicheg/pg-backups-to-s3) — Other Software — Public GitHub software project in Other Software.
-- [pg-status](https://github.com/krylosov-aa/pg-status) — Data and Databases — Public GitHub software project in Data and Databases.
-- [pg\_auto\_failover](https://github.com/hapostgres/pg_auto_failover) — Data and Databases — Public GitHub software project in Data and Databases.

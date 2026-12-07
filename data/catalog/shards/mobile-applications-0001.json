@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T15:23:19Z",
+  "generated_at": "2026-12-07T15:25:17Z",
   "category": "Mobile Applications",
   "offset": 0,
-  "count": 42,
+  "count": 46,
   "projects": [
     {
       "repository_id": 173737635,
@@ -492,6 +492,55 @@
         "source_license": "CC0-1.0",
         "source_repository": "JStumpp/awesome-android",
         "source_url": "https://github.com/JStumpp/awesome-android"
+      }
+    },
+    {
+      "repository_id": 2203645,
+      "name": "CocoaPods",
+      "url": "https://github.com/CocoaPods/CocoaPods",
+      "description": "Public GitHub software project in Mobile Applications.",
+      "github_description": "",
+      "category": "Mobile Applications",
+      "topics": [
+        "cocoapods",
+        "dependency-manager",
+        "ios",
+        "mac",
+        "objective-c"
+      ],
+      "github_topics": [
+        "cocoapods",
+        "dependency-manager",
+        "ios",
+        "mac",
+        "objective-c"
+      ],
+      "aip_tags": [
+        "cocoapods",
+        "dependency-manager",
+        "ios",
+        "mac",
+        "objective-c"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-07T15:24:59Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-07T15:24:59Z",
+        "source_commit_sha": "c18cbf89da283178c038b39f7eb402e0b144b9ec",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "matteocrippa/awesome-swift",
+        "source_url": "https://github.com/matteocrippa/awesome-swift"
       }
     },
     {
@@ -1560,6 +1609,55 @@
       }
     },
     {
+      "repository_id": 82974632,
+      "name": "ModernCleanArchitectureSwiftUI",
+      "url": "https://github.com/sergdort/ModernCleanArchitectureSwiftUI",
+      "description": "Public GitHub software project in Mobile Applications.",
+      "github_description": "",
+      "category": "Mobile Applications",
+      "topics": [
+        "clean-architecture",
+        "composable-architecture",
+        "ios",
+        "layered-architecture",
+        "mvvm-architecture"
+      ],
+      "github_topics": [
+        "clean-architecture",
+        "composable-architecture",
+        "ios",
+        "layered-architecture",
+        "mvvm-architecture"
+      ],
+      "aip_tags": [
+        "clean-architecture",
+        "composable-architecture",
+        "ios",
+        "layered-architecture",
+        "mvvm-architecture"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-07T15:24:59Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-07T15:24:59Z",
+        "source_commit_sha": "c18cbf89da283178c038b39f7eb402e0b144b9ec",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "matteocrippa/awesome-swift",
+        "source_url": "https://github.com/matteocrippa/awesome-swift"
+      }
+    },
+    {
       "repository_id": 19148949,
       "name": "MPAndroidChart",
       "url": "https://github.com/PhilJay/MPAndroidChart",
@@ -1768,6 +1866,49 @@
       }
     },
     {
+      "repository_id": 67827195,
+      "name": "Reactant",
+      "url": "https://github.com/Brightify/Reactant",
+      "description": "Public GitHub software project in Mobile Applications.",
+      "github_description": "",
+      "category": "Mobile Applications",
+      "topics": [
+        "ios",
+        "rxswift",
+        "swift"
+      ],
+      "github_topics": [
+        "ios",
+        "rxswift",
+        "swift"
+      ],
+      "aip_tags": [
+        "ios",
+        "rxswift",
+        "swift"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-07T15:24:59Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-07T15:24:59Z",
+        "source_commit_sha": "c18cbf89da283178c038b39f7eb402e0b144b9ec",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "matteocrippa/awesome-swift",
+        "source_url": "https://github.com/matteocrippa/awesome-swift"
+      }
+    },
+    {
       "repository_id": 4084908,
       "name": "realm-java",
       "url": "https://github.com/realm/realm-java",
@@ -1811,6 +1952,55 @@
         "source_license": "CC-BY-SA-4.0",
         "source_repository": "akullpp/awesome-java",
         "source_url": "https://github.com/akullpp/awesome-java"
+      }
+    },
+    {
+      "repository_id": 422362984,
+      "name": "ReduxUI",
+      "url": "https://github.com/gre4ixin/ReduxUI",
+      "description": "Public GitHub software project in Mobile Applications.",
+      "github_description": "",
+      "category": "Mobile Applications",
+      "topics": [
+        "architecture",
+        "asyncawait",
+        "combine",
+        "concurrency",
+        "flux"
+      ],
+      "github_topics": [
+        "architecture",
+        "asyncawait",
+        "combine",
+        "concurrency",
+        "flux"
+      ],
+      "aip_tags": [
+        "architecture",
+        "asyncawait",
+        "combine",
+        "concurrency",
+        "flux"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-07T15:24:59Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-07T15:24:59Z",
+        "source_commit_sha": "c18cbf89da283178c038b39f7eb402e0b144b9ec",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "matteocrippa/awesome-swift",
+        "source_url": "https://github.com/matteocrippa/awesome-swift"
       }
     },
     {

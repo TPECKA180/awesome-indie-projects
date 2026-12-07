@@ -41,6 +41,7 @@ Generated from `data/catalog/projects.json`.
 - [apollo-server](https://github.com/apollographql/apollo-server) — Other Software — Public GitHub software project in Other Software.
 - [apollo-server-3-mocked-federation](https://github.com/setchy/apollo-server-3-mocked-federation) — Other Software — Public GitHub software project in Other Software.
 - [apollo-server-4-mocked-federation](https://github.com/setchy/apollo-server-4-mocked-federation) — Other Software — Public GitHub software project in Other Software.
+- [app-architecture](https://github.com/objcio/app-architecture) — Other Software — Public GitHub software project in Other Software.
 - [AppIntro](https://github.com/AppIntro/AppIntro) — Mobile Applications — Public GitHub software project in Mobile Applications.
 - [ara](https://github.com/xmor/ara) — Artificial Intelligence — ARA — Agent Runtime Architecture: Java 21 framework for building autonomous AI agents and multi-agent systems. LLM integration, tool calling, deterministic I/O contracts, RAG and human-in-the-loop. On Maven Central (io.github.xmor).
 - [arangodb-java-driver](https://github.com/arangodb/arangodb-java-driver) — Data and Databases — Public GitHub software project in Data and Databases.
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [branca-spec](https://github.com/tuupola/branca-spec) — Libraries and Frameworks — Authenticated and encrypted API tokens using modern crypto
 - [broot](https://github.com/Canop/broot) — Other Software — Public GitHub software project in Other Software.
 - [browsh](https://github.com/browsh-org/browsh) — Other Software — Public GitHub software project in Other Software.
-- [buck2](https://github.com/meta/buck2) — Other Software — Build system, successor to Buck

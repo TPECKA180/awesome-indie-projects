@@ -2,6 +2,9 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [dokimos](https://github.com/dokimos-dev/dokimos) — Artificial Intelligence — LLM and agent evaluation for Java & Kotlin. Runs in JUnit and CI. Spring AI, LangChain4j, Koog, Embabel, and any LLM client.
+- [domain-transfer-network](https://github.com/yunjey/domain-transfer-network) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
+- [doris](https://github.com/apache/doris) — Data and Databases — Public GitHub software project in Data and Databases.
 - [dotenv](https://github.com/shyiko/dotenv) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [dotsindicator](https://github.com/tommybuonomo/dotsindicator) — Mobile Applications — Public GitHub software project in Mobile Applications.
 - [download-artifact](https://github.com/actions/download-artifact) — Other Software — Public GitHub software project in Other Software.
@@ -99,6 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [go-guardian](https://github.com/shaj13/go-guardian) — Libraries and Frameworks — Go-Guardian is a golang library that provides a simple, clean, and idiomatic way to create powerful modern API and web authentication.
 - [go-iam](https://github.com/melvinodsa/go-iam) — Other Software — iam platform written in golang
 - [go-jose](https://github.com/go-jose/go-jose) — Other Software — An implementation of JOSE standards (JWE, JWS, JWT) in Go
-- [go-jwt](https://github.com/pardnchiu/go-jwt) — Libraries and Frameworks — (module) A Go JWT authentication library with refresh token rotation, Redis-backed revocation, and Gin middleware
-- [go-jwt](https://github.com/deatil/go-jwt) — Web Applications — A JWT (JSON Web Token) library for Go.
-- [go-micro](https://github.com/micro/go-micro) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.

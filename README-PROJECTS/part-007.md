@@ -2,6 +2,12 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [pear](https://github.com/holepunchto/pear) — Developer Tools — Public GitHub software project in Developer Tools.
+- [peda](https://github.com/longld/peda) — Other Software — PEDA - Python Exploit Development Assistance for GDB
+- [percol](https://github.com/mooz/percol) — Developer Tools — Public GitHub software project in Developer Tools.
+- [pg-backups-to-s3](https://github.com/Saicheg/pg-backups-to-s3) — Other Software — Public GitHub software project in Other Software.
+- [pg-status](https://github.com/krylosov-aa/pg-status) — Data and Databases — Public GitHub software project in Data and Databases.
+- [pg\_auto\_failover](https://github.com/hapostgres/pg_auto_failover) — Data and Databases — Public GitHub software project in Data and Databases.
 - [pg\_back](https://github.com/orgrim/pg_back) — Other Software — Public GitHub software project in Other Software.
 - [pg\_probackup](https://github.com/postgrespro/pg_probackup) — Other Software — Public GitHub software project in Other Software.
 - [pgbackup-sidecar](https://github.com/Musab520/pgbackup-sidecar) — Other Software — Public GitHub software project in Other Software.
@@ -58,12 +64,14 @@ Generated from `data/catalog/projects.json`.
 - [Raccoon](https://github.com/evyatarmeged/Raccoon) — Security and Privacy — A high performance offensive security tool for reconnaissance and vulnerability scanning
 - [radare2](https://github.com/radareorg/radare2) — Security and Privacy — UNIX-like reverse engineering framework and command-line toolset
 - [rc](https://github.com/rakitzis/rc) — Developer Tools — Public GitHub software project in Developer Tools.
+- [Reactant](https://github.com/Brightify/Reactant) — Mobile Applications — Public GitHub software project in Mobile Applications.
 - [RealDiff](https://github.com/issacnitin/RealDiff) — Other Software — Runtime behavior diffs for pull requests
 - [realm-java](https://github.com/realm/realm-java) — Mobile Applications — Public GitHub software project in Mobile Applications.
 - [Recaf](https://github.com/Col-E/Recaf) — Developer Tools — The modern Java bytecode editor
 - [record-builder](https://github.com/Randgalt/record-builder) — Other Software — Public GitHub software project in Other Software.
 - [redash](https://github.com/getredash/redash) — Data and Databases — Public GitHub software project in Data and Databases.
 - [redisson](https://github.com/redisson/redisson) — Data and Databases — Public GitHub software project in Data and Databases.
+- [ReduxUI](https://github.com/gre4ixin/ReduxUI) — Mobile Applications — Public GitHub software project in Mobile Applications.
 - [RefactorFirst](https://github.com/refactorfirst/RefactorFirst) — Libraries and Frameworks — Identifies and prioritizes Class and Package Cycles and Anti-pattens in Java & Kotlin codebases you should refactor first.
 - [regulus](https://github.com/neul-labs/regulus) — Other Software — The EU & UK compliance plane for Google ADK.
 - [relay](https://github.com/meta/relay) — Data and Databases — Public GitHub software project in Data and Databases.
@@ -94,11 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [SameSuite](https://github.com/LIJI32/SameSuite) — Games — Public GitHub software project in Games.
 - [scalecube-services](https://github.com/scalecube/scalecube-services) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [SchemaCrawler](https://github.com/schemacrawler/SchemaCrawler) — Data and Databases — Public GitHub software project in Data and Databases.
-- [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) — Science — Public GitHub software project in Science.
-- [scorebot](https://github.com/legitbs/scorebot) — Other Software — Public GitHub software project in Other Software.
-- [scriptella-etl](https://github.com/scriptella/scriptella-etl) — Data and Databases — Public GitHub software project in Data and Databases.
-- [sealed-env](https://github.com/davidalmeidac/sealed-env) — Security and Privacy — Public GitHub software project in Security and Privacy.
-- [SecGen](https://github.com/cliffe/SecGen) — Security and Privacy — Create randomly insecure VMs
-- [semantic-search](https://github.com/DavidBelicza/semantic-search) — Data and Databases — 👀 Semantic search over PDF, Markdown, and source code; chunks and indexes files into AI embeddings in a vector database for meaning-based search.
-- [seq2seq-chatbot](https://github.com/tensorlayer/seq2seq-chatbot) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
-- [seq2seq-signal-prediction](https://github.com/guillaume-chevalier/seq2seq-signal-prediction) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
