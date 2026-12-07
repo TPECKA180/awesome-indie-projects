@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [bytecode-viewer](https://github.com/Konloch/bytecode-viewer) — Mobile Applications — A Java 8+ Jar & Android APK Reverse Engineering Suite (Decompiler, Editor, Debugger & More)
 - [byteman](https://github.com/bytemanproject/byteman) — Other Software — Byteman Project main repo
 - [cache](https://github.com/actions/cache) — Other Software — Public GitHub software project in Other Software.
 - [cache2k](https://github.com/cache2k/cache2k) — Mobile Applications — Lightweight, high performance Java caching
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [druid](https://github.com/apache/druid) — Data and Databases — Public GitHub software project in Data and Databases.
 - [dvcs-ripper](https://github.com/kost/dvcs-ripper) — Web Applications — Rip web accessible (distributed) version control systems: SVN/GIT/HG...
 - [easy-batch](https://github.com/j-easy/easy-batch) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
-- [EasyEntityToDTO](https://github.com/Marcel091004/EasyEntityToDTO) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.

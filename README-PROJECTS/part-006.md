@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [metasploit-framework](https://github.com/rapid7/metasploit-framework) — Libraries and Frameworks — Metasploit Framework
 - [micro-graphql-react](https://github.com/arackaf/micro-graphql-react) — Other Software — Public GitHub software project in Other Software.
 - [microconfig](https://github.com/microconfig/microconfig) — Other Software — Public GitHub software project in Other Software.
 - [min](https://github.com/minbrowser/min) — Security and Privacy — Public GitHub software project in Security and Privacy.
@@ -92,13 +93,12 @@ Generated from `data/catalog/projects.json`.
 - [pg\_probackup](https://github.com/postgrespro/pg_probackup) — Other Software — Public GitHub software project in Other Software.
 - [pgbackup-sidecar](https://github.com/Musab520/pgbackup-sidecar) — Other Software — Public GitHub software project in Other Software.
 - [pgbackweb](https://github.com/eduardolat/pgbackweb) — Data and Databases — Public GitHub software project in Data and Databases.
+- [pgcli](https://github.com/dbcli/pgcli) — Data and Databases — Public GitHub software project in Data and Databases.
 - [pghoard](https://github.com/Aiven-Open/pghoard) — Other Software — Public GitHub software project in Other Software.
 - [pglookout](https://github.com/Aiven-Open/pglookout) — Other Software — Public GitHub software project in Other Software.
 - [pgrwl](https://github.com/pgrwl/pgrwl) — Data and Databases — Public GitHub software project in Data and Databases.
+- [pgweb](https://github.com/sosedoff/pgweb) — Other Software — Public GitHub software project in Other Software.
+- [pgxcli](https://github.com/balajz/pgxcli) — Data and Databases — Public GitHub software project in Data and Databases.
 - [phoenix](https://github.com/apache/phoenix) — Data and Databases — Public GitHub software project in Data and Databases.
 - [php-censor](https://github.com/php-censor/php-censor) — Other Software — Public GitHub software project in Other Software.
-- [piccolo\_admin](https://github.com/piccolo-orm/piccolo_admin) — Data and Databases — Public GitHub software project in Data and Databases.
-- [picocli](https://github.com/remkop/picocli) — Developer Tools — Picocli is a modern framework for building powerful, user-friendly, GraalVM-enabled command line apps with ease. It supports colors, autocompletion, subcommands, and more. In 1 source file so apps can include as source & avoid adding a depe
-- [picoCTF](https://github.com/CyLabAcademy/picoCTF) — Other Software — The platform used to run picoCTF 2019. (deprecated)
-- [PINCE](https://github.com/korcankaraokcu/PINCE) — Other Software — Reverse engineering tool for Linux
-- [PinCTF](https://github.com/ChrisTheCoolHut/PinCTF) — Security and Privacy — Using Intel's PIN tool to solve CTF problems
+- [phppgadmin](https://github.com/phppgadmin/phppgadmin) — Web Applications — Public GitHub software project in Web Applications.

@@ -1,1 +1,1 @@
-{"pg_back":[[1,64]],"pglookout":[[2,22]],"pghoard":[[2,72]],"pg_probackup":[[3,36]],"pg_auto_failover":[[5,50]],"pgbackweb":[[7,29]],"pgbackup":[[7,33]],"pgrwl":[[7,48]],"pg":[[7,52],[7,75]]}
+{"pg_back":[[1,67]],"pgweb":[[2,11]],"pgcli":[[2,13]],"pglookout":[[2,27]],"pghoard":[[2,77]],"pg_probackup":[[3,41]],"pg_auto_failover":[[5,56]],"pgbackweb":[[7,38]],"pgbackup":[[7,42]],"pgrwl":[[7,57]],"pg":[[7,61],[7,84]],"pgx":[[7,85]],"pgxcli":[[7,85]]}

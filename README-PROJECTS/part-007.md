@@ -2,6 +2,12 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [piccolo\_admin](https://github.com/piccolo-orm/piccolo_admin) — Data and Databases — Public GitHub software project in Data and Databases.
+- [picocli](https://github.com/remkop/picocli) — Developer Tools — Picocli is a modern framework for building powerful, user-friendly, GraalVM-enabled command line apps with ease. It supports colors, autocompletion, subcommands, and more. In 1 source file so apps can include as source & avoid adding a depe
+- [picoCTF](https://github.com/CyLabAcademy/picoCTF) — Other Software — The platform used to run picoCTF 2019. (deprecated)
+- [pigsty](https://github.com/pgsty/pigsty) — Data and Databases — Public GitHub software project in Data and Databases.
+- [PINCE](https://github.com/korcankaraokcu/PINCE) — Other Software — Reverse engineering tool for Linux
+- [PinCTF](https://github.com/ChrisTheCoolHut/PinCTF) — Security and Privacy — Using Intel's PIN tool to solve CTF problems
 - [pistache](https://github.com/pistacheio/pistache) — Other Software — Public GitHub software project in Other Software.
 - [plasma](https://github.com/plasma-disassembler/plasma) — Other Software — Plasma is an interactive disassembler for x86/ARM/MIPS. It can generates indented pseudo-code with colored syntax.
 - [plug](https://github.com/elixir-plug/plug) — Web Applications — Public GitHub software project in Web Applications.
@@ -10,6 +16,7 @@ Generated from `data/catalog/projects.json`.
 - [polyglot-maven](https://github.com/takari/polyglot-maven) — Other Software — Support alternative markup for Apache Maven POM files
 - [portabase](https://github.com/Portabase/portabase) — Data and Databases — Public GitHub software project in Data and Databases.
 - [portaudio](https://github.com/gordonklaus/portaudio) — Libraries and Frameworks — Go bindings for the PortAudio audio I/O library
+- [postbird](https://github.com/Paxa/postbird) — Desktop Applications — Public GitHub software project in Desktop Applications.
 - [postgres-backup-oss](https://github.com/isaced/postgres-backup-oss) — Data and Databases — Public GitHub software project in Data and Databases.
 - [pothos](https://github.com/hayes/pothos) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [presto](https://github.com/prestodb/presto) — Data and Databases — Public GitHub software project in Data and Databases.
@@ -42,6 +49,7 @@ Generated from `data/catalog/projects.json`.
 - [realm-java](https://github.com/realm/realm-java) — Mobile Applications — Public GitHub software project in Mobile Applications.
 - [Recaf](https://github.com/Col-E/Recaf) — Developer Tools — The modern Java bytecode editor
 - [record-builder](https://github.com/Randgalt/record-builder) — Other Software — Public GitHub software project in Other Software.
+- [redash](https://github.com/getredash/redash) — Data and Databases — Public GitHub software project in Data and Databases.
 - [redisson](https://github.com/redisson/redisson) — Data and Databases — Public GitHub software project in Data and Databases.
 - [RefactorFirst](https://github.com/refactorfirst/RefactorFirst) — Libraries and Frameworks — Identifies and prioritizes Class and Package Cycles and Anti-pattens in Java & Kotlin codebases you should refactor first.
 - [regulus](https://github.com/neul-labs/regulus) — Other Software — The EU & UK compliance plane for Google ADK.
@@ -94,11 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [show-attend-and-tell](https://github.com/yunjey/show-attend-and-tell) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
 - [Showkase](https://github.com/airbnb/Showkase) — Mobile Applications — Public GitHub software project in Mobile Applications.
 - [siddhi](https://github.com/siddhi-io/siddhi) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
-- [simfinity.js](https://github.com/simtlix/simfinity.js) — Web Applications — Public GitHub software project in Web Applications.
-- [simple-openai](https://github.com/sashirestela/simple-openai) — Artificial Intelligence — A Java library to use the OpenAI Api in the simplest possible way.
-- [simpleci](https://github.com/lewbor/simpleci) — Other Software — Public GitHub software project in Other Software.
-- [simplenote-electron](https://github.com/Automattic/simplenote-electron) — Desktop Applications — Public GitHub software project in Desktop Applications.
-- [skillreaper](https://github.com/thousandflowers/skillreaper) — Developer Tools — Cut context bloat in your AI-agent stack: find and safely prune unused skills, MCP servers and subagents from real transcript evidence
-- [skills](https://github.com/getsentry/skills) — Other Software — Public GitHub software project in Other Software.
-- [skills](https://github.com/trailofbits/skills) — Security and Privacy — Public GitHub software project in Security and Privacy.
-- [skytools-legacy](https://github.com/pgq/skytools-legacy) — Other Software — Public GitHub software project in Other Software.

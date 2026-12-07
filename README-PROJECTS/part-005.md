@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [jbot](https://github.com/rampatra/jbot) — Other Software — Make Slack and Facebook Bots in Java.
 - [jcommander](https://github.com/cbeust/jcommander) — Libraries and Frameworks — Command line parsing framework for Java
 - [JDA](https://github.com/discord-jda/JDA) — Libraries and Frameworks — Java wrapper for the popular chat & VOIP service: Discord https://discord.com
 - [jdbi](https://github.com/jdbi/jdbi) — Data and Databases — Public GitHub software project in Data and Databases.
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [melange](https://github.com/pthm/melange) — Data and Databases — OpenFGA-to-PostgreSQL authorization compiler. Generates specialized SQL functions from .fga schemas that query your existing tables. Zero sync, always consistent.
 - [mellivora](https://github.com/Nakiami/mellivora) — Security and Privacy — Mellivora is a CTF engine written in PHP
 - [mercurius](https://github.com/mercurius-js/mercurius) — Other Software — Public GitHub software project in Other Software.
-- [metasploit-framework](https://github.com/rapid7/metasploit-framework) — Libraries and Frameworks — Metasploit Framework

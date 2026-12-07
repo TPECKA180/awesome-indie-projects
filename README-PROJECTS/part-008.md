@@ -2,6 +2,14 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [simfinity.js](https://github.com/simtlix/simfinity.js) — Web Applications — Public GitHub software project in Web Applications.
+- [simple-openai](https://github.com/sashirestela/simple-openai) — Artificial Intelligence — A Java library to use the OpenAI Api in the simplest possible way.
+- [simpleci](https://github.com/lewbor/simpleci) — Other Software — Public GitHub software project in Other Software.
+- [simplenote-electron](https://github.com/Automattic/simplenote-electron) — Desktop Applications — Public GitHub software project in Desktop Applications.
+- [skillreaper](https://github.com/thousandflowers/skillreaper) — Developer Tools — Cut context bloat in your AI-agent stack: find and safely prune unused skills, MCP servers and subagents from real transcript evidence
+- [skills](https://github.com/getsentry/skills) — Other Software — Public GitHub software project in Other Software.
+- [skills](https://github.com/trailofbits/skills) — Security and Privacy — Public GitHub software project in Security and Privacy.
+- [skytools-legacy](https://github.com/pgq/skytools-legacy) — Other Software — Public GitHub software project in Other Software.
 - [slugify](https://github.com/JabberShare/slugify) — Web Applications — Public GitHub software project in Web Applications.
 - [sman](https://github.com/tokozedg/sman) — Other Software — Public GitHub software project in Other Software.
 - [SmartDeblur](https://github.com/Y-Vladimir/SmartDeblur) — Other Software — Restoration of defocused and blurred photos/images
@@ -56,7 +64,9 @@ Generated from `data/catalog/projects.json`.
 - [TapTargetView](https://github.com/KeepSafe/TapTargetView) — Design — Public GitHub software project in Design.
 - [task-manager](https://github.com/lingtalfi/task-manager) — Other Software — Public GitHub software project in Other Software.
 - [td-cli](https://github.com/darrikonn/td-cli) — Developer Tools — Public GitHub software project in Developer Tools.
+- [teable](https://github.com/teableio/teable) — Data and Databases — Public GitHub software project in Data and Databases.
 - [TelegramBots](https://github.com/rubenlagus/TelegramBots) — Libraries and Frameworks — Java library to create bots using Telegram Bots API
+- [temboard](https://github.com/dalibo/temboard) — Data and Databases — Public GitHub software project in Data and Databases.
 - [Tensorflow-101](https://github.com/sjchoi86/Tensorflow-101) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
 - [TensorFlow-Examples](https://github.com/aymericdamien/TensorFlow-Examples) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
 - [tensorflow-on-raspberry-pi](https://github.com/samjabrahams/tensorflow-on-raspberry-pi) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
@@ -92,13 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [upload-artifact](https://github.com/actions/upload-artifact) — Other Software — Public GitHub software project in Other Software.
 - [upload-release-asset](https://github.com/actions/upload-release-asset) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [urql](https://github.com/urql-graphql/urql) — Other Software — Public GitHub software project in Other Software.
-- [usbrip](https://github.com/snovvcrash/usbrip) — Security and Privacy — Tracking history of USB events on GNU/Linux
-- [use-omz](https://github.com/getantidote/use-omz) — Other Software — Public GitHub software project in Other Software.
-- [uSockets](https://github.com/uNetworking/uSockets) — Other Software — Public GitHub software project in Other Software.
-- [usql](https://github.com/xo/usql) — Data and Databases — Public GitHub software project in Data and Databases.
-- [uWebSockets](https://github.com/uNetworking/uWebSockets) — Web Applications — Public GitHub software project in Web Applications.
-- [v](https://github.com/rupa/v) — Other Software — Public GitHub software project in Other Software.
-- [v0lt](https://github.com/P1kachu/v0lt) — Security and Privacy — Security CTF Toolkit (Not maintained anymore)
-- [veewee](https://github.com/jedi4ever/veewee) — Other Software — Public GitHub software project in Other Software.
-- [vertx-service-discovery](https://github.com/vert-x3/vertx-service-discovery) — Other Software — Public GitHub software project in Other Software.
-- [vibur-dbcp](https://github.com/vibur/vibur-dbcp) — Other Software — Public GitHub software project in Other Software.

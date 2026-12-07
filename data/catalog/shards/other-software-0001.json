@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T15:13:27Z",
+  "generated_at": "2026-12-07T15:17:19Z",
   "category": "Other Software",
   "offset": 0,
-  "count": 285,
+  "count": 287,
   "projects": [
     {
       "repository_id": 132848090,
@@ -694,6 +694,43 @@
         "source_license": "MIT",
         "discovered_at": "2026-12-05T15:42:49Z",
         "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 363232643,
+      "name": "atlas",
+      "url": "https://github.com/ariga/atlas",
+      "description": "Public GitHub software project in Other Software.",
+      "github_description": "",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "github_topics": [
+        "open-source"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-07T15:16:59Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-07T15:16:59Z",
+        "source_commit_sha": "cf91cac12b21903949f054107a6c7b559765764d",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "dhamaniasad/awesome-postgres",
+        "source_url": "https://github.com/dhamaniasad/awesome-postgres"
       }
     },
     {
@@ -8832,6 +8869,52 @@
       "provenance": {
         "classification_version": "1.1.7",
         "discovered_at": "2026-12-06T17:07:47Z",
+        "source_commit_sha": "cf91cac12b21903949f054107a6c7b559765764d",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "dhamaniasad/awesome-postgres",
+        "source_url": "https://github.com/dhamaniasad/awesome-postgres"
+      }
+    },
+    {
+      "repository_id": 24968828,
+      "name": "pgweb",
+      "url": "https://github.com/sosedoff/pgweb",
+      "description": "Public GitHub software project in Other Software.",
+      "github_description": "",
+      "category": "Other Software",
+      "topics": [
+        "cross-platform",
+        "golang",
+        "pgweb",
+        "postgresql"
+      ],
+      "github_topics": [
+        "cross-platform",
+        "golang",
+        "pgweb",
+        "postgresql"
+      ],
+      "aip_tags": [
+        "cross-platform",
+        "golang",
+        "pgweb",
+        "postgresql"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-07T15:16:59Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-07T15:16:59Z",
         "source_commit_sha": "cf91cac12b21903949f054107a6c7b559765764d",
         "source_file": "README.md",
         "source_license": "CC0-1.0",

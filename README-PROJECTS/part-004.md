@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [gofr](https://github.com/gofr-dev/gofr) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [goiabada](https://github.com/leodip/goiabada) — Security and Privacy — Goiabada is an OAuth2 / OpenID Connect server written in Go.
 - [golem](https://github.com/abubakarsiddik31/golem) — Artificial Intelligence — Go-first framework for dependable AI agents: typed dependencies and outputs, explicit tools, composable models, observable runs
 - [gologin](https://github.com/dghubble/gologin) — Other Software — Go login handlers for authentication providers (OAuth1, OAuth2)
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [javageci](https://github.com/verhas/javageci) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [javassist](https://github.com/jboss-javassist/javassist) — Other Software — Java bytecode engineering toolkit
 - [jbock](https://github.com/jbock-java/jbock) — Other Software — Reflectionless command line parser
-- [jbot](https://github.com/rampatra/jbot) — Other Software — Make Slack and Facebook Bots in Java.

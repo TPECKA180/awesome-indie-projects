@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T15:13:27Z",
+  "generated_at": "2026-12-07T15:17:19Z",
   "category": "Data and Databases",
   "offset": 0,
-  "count": 75,
+  "count": 81,
   "projects": [
     {
       "repository_id": 1275391149,
@@ -1837,6 +1837,55 @@
       }
     },
     {
+      "repository_id": 25126616,
+      "name": "pgcli",
+      "url": "https://github.com/dbcli/pgcli",
+      "description": "Public GitHub software project in Data and Databases.",
+      "github_description": "",
+      "category": "Data and Databases",
+      "topics": [
+        "database",
+        "postgres",
+        "postgresql",
+        "psql",
+        "python"
+      ],
+      "github_topics": [
+        "database",
+        "postgres",
+        "postgresql",
+        "psql",
+        "python"
+      ],
+      "aip_tags": [
+        "database",
+        "postgres",
+        "postgresql",
+        "psql",
+        "python"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-07T15:16:59Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-07T15:16:59Z",
+        "source_commit_sha": "cf91cac12b21903949f054107a6c7b559765764d",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "dhamaniasad/awesome-postgres",
+        "source_url": "https://github.com/dhamaniasad/awesome-postgres"
+      }
+    },
+    {
       "repository_id": 988417687,
       "name": "pgrwl",
       "url": "https://github.com/pgrwl/pgrwl",
@@ -1878,6 +1927,55 @@
       "provenance": {
         "classification_version": "1.1.7",
         "discovered_at": "2026-12-06T18:09:13Z",
+        "source_commit_sha": "cf91cac12b21903949f054107a6c7b559765764d",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "dhamaniasad/awesome-postgres",
+        "source_url": "https://github.com/dhamaniasad/awesome-postgres"
+      }
+    },
+    {
+      "repository_id": 1103082049,
+      "name": "pgxcli",
+      "url": "https://github.com/balajz/pgxcli",
+      "description": "Public GitHub software project in Data and Databases.",
+      "github_description": "",
+      "category": "Data and Databases",
+      "topics": [
+        "database",
+        "golang",
+        "pgx",
+        "postgresql",
+        "psql"
+      ],
+      "github_topics": [
+        "database",
+        "golang",
+        "pgx",
+        "postgresql",
+        "psql"
+      ],
+      "aip_tags": [
+        "database",
+        "golang",
+        "pgx",
+        "postgresql",
+        "psql"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-07T15:16:59Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-07T15:16:59Z",
         "source_commit_sha": "cf91cac12b21903949f054107a6c7b559765764d",
         "source_file": "README.md",
         "source_license": "CC0-1.0",
@@ -1969,6 +2067,55 @@
         "source_license": "CC0-1.0",
         "source_repository": "mjhea0/awesome-fastapi",
         "source_url": "https://github.com/mjhea0/awesome-fastapi"
+      }
+    },
+    {
+      "repository_id": 268680961,
+      "name": "pigsty",
+      "url": "https://github.com/pgsty/pigsty",
+      "description": "Public GitHub software project in Data and Databases.",
+      "github_description": "",
+      "category": "Data and Databases",
+      "topics": [
+        "graphics",
+        "infra",
+        "postgres",
+        "service",
+        "toolbox"
+      ],
+      "github_topics": [
+        "graphics",
+        "infra",
+        "postgres",
+        "service",
+        "toolbox"
+      ],
+      "aip_tags": [
+        "graphics",
+        "infra",
+        "postgres",
+        "service",
+        "toolbox"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-07T15:16:59Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-07T15:16:59Z",
+        "source_commit_sha": "cf91cac12b21903949f054107a6c7b559765764d",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "dhamaniasad/awesome-postgres",
+        "source_url": "https://github.com/dhamaniasad/awesome-postgres"
       }
     },
     {
@@ -2129,6 +2276,55 @@
         "source_license": "CC-BY-SA-4.0",
         "source_repository": "akullpp/awesome-java",
         "source_url": "https://github.com/akullpp/awesome-java"
+      }
+    },
+    {
+      "repository_id": 13926404,
+      "name": "redash",
+      "url": "https://github.com/getredash/redash",
+      "description": "Public GitHub software project in Data and Databases.",
+      "github_description": "",
+      "category": "Data and Databases",
+      "topics": [
+        "analytics",
+        "athena",
+        "bi",
+        "bigquery",
+        "business-intelligence"
+      ],
+      "github_topics": [
+        "analytics",
+        "athena",
+        "bi",
+        "bigquery",
+        "business-intelligence"
+      ],
+      "aip_tags": [
+        "analytics",
+        "athena",
+        "bi",
+        "bigquery",
+        "business-intelligence"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-07T15:16:59Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-07T15:16:59Z",
+        "source_commit_sha": "cf91cac12b21903949f054107a6c7b559765764d",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "dhamaniasad/awesome-postgres",
+        "source_url": "https://github.com/dhamaniasad/awesome-postgres"
       }
     },
     {
@@ -2925,6 +3121,104 @@
         "source_license": "CC0-1.0",
         "source_repository": "JStumpp/awesome-android",
         "source_url": "https://github.com/JStumpp/awesome-android"
+      }
+    },
+    {
+      "repository_id": 560299175,
+      "name": "teable",
+      "url": "https://github.com/teableio/teable",
+      "description": "Public GitHub software project in Data and Databases.",
+      "github_description": "",
+      "category": "Data and Databases",
+      "topics": [
+        "ai-agent",
+        "airtable",
+        "airtable-alternative",
+        "app-builder",
+        "database"
+      ],
+      "github_topics": [
+        "ai-agent",
+        "airtable",
+        "airtable-alternative",
+        "app-builder",
+        "database"
+      ],
+      "aip_tags": [
+        "ai-agent",
+        "airtable",
+        "airtable-alternative",
+        "app-builder",
+        "database"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-07T15:16:59Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-07T15:16:59Z",
+        "source_commit_sha": "cf91cac12b21903949f054107a6c7b559765764d",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "dhamaniasad/awesome-postgres",
+        "source_url": "https://github.com/dhamaniasad/awesome-postgres"
+      }
+    },
+    {
+      "repository_id": 68793814,
+      "name": "temboard",
+      "url": "https://github.com/dalibo/temboard",
+      "description": "Public GitHub software project in Data and Databases.",
+      "github_description": "",
+      "category": "Data and Databases",
+      "topics": [
+        "administration",
+        "dashboard",
+        "database",
+        "management",
+        "monitoring"
+      ],
+      "github_topics": [
+        "administration",
+        "dashboard",
+        "database",
+        "management",
+        "monitoring"
+      ],
+      "aip_tags": [
+        "administration",
+        "dashboard",
+        "database",
+        "management",
+        "monitoring"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-07T15:16:59Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-07T15:16:59Z",
+        "source_commit_sha": "cf91cac12b21903949f054107a6c7b559765764d",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "dhamaniasad/awesome-postgres",
+        "source_url": "https://github.com/dhamaniasad/awesome-postgres"
       }
     },
     {

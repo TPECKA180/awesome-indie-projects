@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T15:13:27Z",
+  "generated_at": "2026-12-07T15:17:19Z",
   "category": "Web Applications",
   "offset": 0,
-  "count": 28,
+  "count": 29,
   "projects": [
     {
       "repository_id": 399171157,
@@ -931,6 +931,43 @@
         "source_license": "CC0-1.0",
         "source_repository": "dastergon/awesome-sre",
         "source_url": "https://github.com/dastergon/awesome-sre"
+      }
+    },
+    {
+      "repository_id": 1359920,
+      "name": "phppgadmin",
+      "url": "https://github.com/phppgadmin/phppgadmin",
+      "description": "Public GitHub software project in Web Applications.",
+      "github_description": "",
+      "category": "Web Applications",
+      "topics": [
+        "hacktoberfest"
+      ],
+      "github_topics": [
+        "hacktoberfest"
+      ],
+      "aip_tags": [
+        "hacktoberfest"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-07T15:16:59Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-07T15:16:59Z",
+        "source_commit_sha": "cf91cac12b21903949f054107a6c7b559765764d",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "dhamaniasad/awesome-postgres",
+        "source_url": "https://github.com/dhamaniasad/awesome-postgres"
       }
     },
     {

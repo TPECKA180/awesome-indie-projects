@@ -50,6 +50,7 @@ Generated from `data/catalog/projects.json`.
 - [asmotor](https://github.com/asmotor/asmotor) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [ast](https://github.com/att/ast) — Developer Tools — Public GitHub software project in Developer Tools.
 - [asyncmachine-go](https://github.com/pancsta/asyncmachine-go) — Other Software — state machine which runs code
+- [atlas](https://github.com/ariga/atlas) — Other Software — Public GitHub software project in Other Software.
 - [audax-data-manager](https://github.com/commandprompt/audax-data-manager) — Data and Databases — Public GitHub software project in Data and Databases.
 - [authboss](https://github.com/aarondl/authboss) — Other Software — The boss of http auth.
 - [authula](https://github.com/Authula/authula) — Libraries and Frameworks — An open-source authentication solution that scales with you. Embed it as a library in your Go app, or run it as a standalone auth server with any tech stack.
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [buck2](https://github.com/meta/buck2) — Other Software — Build system, successor to Buck
 - [buku](https://github.com/jarun/buku) — Developer Tools — Public GitHub software project in Developer Tools.
 - [byte-buddy](https://github.com/raphw/byte-buddy) — Other Software — Runtime code generation for the Java virtual machine.
-- [bytecode-viewer](https://github.com/Konloch/bytecode-viewer) — Mobile Applications — A Java 8+ Jar & Android APK Reverse Engineering Suite (Decompiler, Editor, Debugger & More)

@@ -2,6 +2,16 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [usbrip](https://github.com/snovvcrash/usbrip) — Security and Privacy — Tracking history of USB events on GNU/Linux
+- [use-omz](https://github.com/getantidote/use-omz) — Other Software — Public GitHub software project in Other Software.
+- [uSockets](https://github.com/uNetworking/uSockets) — Other Software — Public GitHub software project in Other Software.
+- [usql](https://github.com/xo/usql) — Data and Databases — Public GitHub software project in Data and Databases.
+- [uWebSockets](https://github.com/uNetworking/uWebSockets) — Web Applications — Public GitHub software project in Web Applications.
+- [v](https://github.com/rupa/v) — Other Software — Public GitHub software project in Other Software.
+- [v0lt](https://github.com/P1kachu/v0lt) — Security and Privacy — Security CTF Toolkit (Not maintained anymore)
+- [veewee](https://github.com/jedi4ever/veewee) — Other Software — Public GitHub software project in Other Software.
+- [vertx-service-discovery](https://github.com/vert-x3/vertx-service-discovery) — Other Software — Public GitHub software project in Other Software.
+- [vibur-dbcp](https://github.com/vibur/vibur-dbcp) — Other Software — Public GitHub software project in Other Software.
 - [vico](https://github.com/patrykandpatrick/vico) — Mobile Applications — Public GitHub software project in Mobile Applications.
 - [vim-colors-solarized](https://github.com/altercation/vim-colors-solarized) — Developer Tools — Public GitHub software project in Developer Tools.
 - [vim-hybrid](https://github.com/w0ng/vim-hybrid) — Other Software — Public GitHub software project in Other Software.

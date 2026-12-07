@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [EasyEntityToDTO](https://github.com/Marcel091004/EasyEntityToDTO) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [echoCTF.RED](https://github.com/echoCTF/echoCTF.RED) — Security and Privacy — A platform to develop, run and administer CTF competitions. This is the online echoCTF.RED platform source code
 - [ehcache3](https://github.com/ehcache/ehcache3) — Other Software — Ehcache 3.x line
 - [ember-apollo-client](https://github.com/ember-graphql/ember-apollo-client) — Developer Tools — Public GitHub software project in Developer Tools.
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [GoAudio](https://github.com/DylanMeeus/GoAudio) — Multimedia — Go tools for audio processing & creation 🎶
 - [gocue](https://github.com/iSerganov/gocue) — Developer Tools — CLI utility for fast calculation of track cue points, crossfade overlay, ReplayGain, loudness and more.
 - [godot](https://github.com/godotengine/godot) — Games — Public GitHub software project in Games.
-- [gofr](https://github.com/gofr-dev/gofr) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.

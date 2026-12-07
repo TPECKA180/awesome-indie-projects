@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T15:13:27Z",
+  "generated_at": "2026-12-07T15:17:19Z",
   "category": "Desktop Applications",
   "offset": 0,
-  "count": 16,
+  "count": 17,
   "projects": [
     {
       "repository_id": 1088150246,
@@ -586,6 +586,55 @@
         "source_license": "CC0-1.0",
         "source_repository": "matteocrippa/awesome-swift",
         "source_url": "https://github.com/matteocrippa/awesome-swift"
+      }
+    },
+    {
+      "repository_id": 14712750,
+      "name": "postbird",
+      "url": "https://github.com/Paxa/postbird",
+      "description": "Public GitHub software project in Desktop Applications.",
+      "github_description": "",
+      "category": "Desktop Applications",
+      "topics": [
+        "desktop-app",
+        "electron-app",
+        "javascript",
+        "linux",
+        "macos"
+      ],
+      "github_topics": [
+        "desktop-app",
+        "electron-app",
+        "javascript",
+        "linux",
+        "macos"
+      ],
+      "aip_tags": [
+        "desktop-app",
+        "electron-app",
+        "javascript",
+        "linux",
+        "macos"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-07T15:16:59Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-07T15:16:59Z",
+        "source_commit_sha": "cf91cac12b21903949f054107a6c7b559765764d",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "dhamaniasad/awesome-postgres",
+        "source_url": "https://github.com/dhamaniasad/awesome-postgres"
       }
     },
     {
