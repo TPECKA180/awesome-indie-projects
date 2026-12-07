@@ -2,6 +2,13 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [micro-graphql-react](https://github.com/arackaf/micro-graphql-react) — Other Software — Public GitHub software project in Other Software.
+- [microconfig](https://github.com/microconfig/microconfig) — Other Software — Public GitHub software project in Other Software.
+- [min](https://github.com/minbrowser/min) — Security and Privacy — Public GitHub software project in Security and Privacy.
+- [mini.nvim](https://github.com/nvim-mini/mini.nvim) — Developer Tools — Public GitHub software project in Developer Tools.
+- [minimp3](https://github.com/tosone/minimp3) — Other Software — Decode mp3 base on https://github.com/lieff/minimp3
+- [minio-java](https://github.com/minio/minio-java) — Libraries and Frameworks — MinIO Client SDK for Java
+- [mipt-ctf](https://github.com/xairy/mipt-ctf) — Security and Privacy — A small course on CTF (wargames) for beginners \[in Russian\]
 - [miro-mcp-server](https://github.com/olgasafonova/miro-mcp-server) — Artificial Intelligence — MCP server for controlling Miro whiteboards with AI assistants
 - [mkctf](https://github.com/koromodako/mkctf) — Security and Privacy — A CTF framework to create, build, deploy and monitor challenges
 - [mksh-cvs2git](https://github.com/mirabilos/mksh-cvs2git) — Mobile Applications — Public GitHub software project in Mobile Applications.
@@ -25,6 +32,7 @@ Generated from `data/catalog/projects.json`.
 - [neural-style-tf](https://github.com/cysmith/neural-style-tf) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
 - [neuralart\_tensorflow](https://github.com/ckmarkoh/neuralart_tensorflow) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
 - [new-moon](https://github.com/taniarascia/new-moon) — Web Applications — Public GitHub software project in Web Applications.
+- [nexus](https://github.com/graphql-nexus/nexus) — Other Software — Public GitHub software project in Other Software.
 - [ngs](https://github.com/ngs-lang/ngs) — Developer Tools — Public GitHub software project in Developer Tools.
 - [night-config](https://github.com/TheElectronWill/night-config) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [NightShade](https://github.com/akama/NightShade) — Libraries and Frameworks — A simple capture the flag framework.
@@ -94,11 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [picoCTF](https://github.com/CyLabAcademy/picoCTF) — Other Software — The platform used to run picoCTF 2019. (deprecated)
 - [PINCE](https://github.com/korcankaraokcu/PINCE) — Other Software — Reverse engineering tool for Linux
 - [PinCTF](https://github.com/ChrisTheCoolHut/PinCTF) — Security and Privacy — Using Intel's PIN tool to solve CTF problems
-- [pistache](https://github.com/pistacheio/pistache) — Other Software — Public GitHub software project in Other Software.
-- [plasma](https://github.com/plasma-disassembler/plasma) — Other Software — Plasma is an interactive disassembler for x86/ARM/MIPS. It can generates indented pseudo-code with colored syntax.
-- [plug](https://github.com/elixir-plug/plug) — Web Applications — Public GitHub software project in Web Applications.
-- [plugin-addict.nvim](https://github.com/piersolenski/plugin-addict.nvim) — Developer Tools — Public GitHub software project in Developer Tools.
-- [pmd](https://github.com/pmd/pmd) — Other Software — An extensible multilanguage static code analyzer.
-- [polyglot-maven](https://github.com/takari/polyglot-maven) — Other Software — Support alternative markup for Apache Maven POM files
-- [portabase](https://github.com/Portabase/portabase) — Data and Databases — Public GitHub software project in Data and Databases.
-- [portaudio](https://github.com/gordonklaus/portaudio) — Libraries and Frameworks — Go bindings for the PortAudio audio I/O library

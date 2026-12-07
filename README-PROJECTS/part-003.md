@@ -16,6 +16,7 @@ Generated from `data/catalog/projects.json`.
 - [exist](https://github.com/eXist-db/exist) — Data and Databases — Public GitHub software project in Data and Databases.
 - [externalized-properties](https://github.com/joel-jeremy/externalized-properties) — Developer Tools — Public GitHub software project in Developer Tools.
 - [fasd](https://github.com/clvv/fasd) — Productivity — Public GitHub software project in Productivity.
+- [fast-graphql](https://github.com/salahlalami/fast-graphql) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [fastadmin](https://github.com/vsdudakov/fastadmin) — Other Software — Public GitHub software project in Other Software.
 - [fastapi-admin](https://github.com/fastapi-admin/fastapi-admin) — Design — Public GitHub software project in Design.
 - [fastapi-amis-admin](https://github.com/amisadmin/fastapi-amis-admin) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
@@ -57,6 +58,7 @@ Generated from `data/catalog/projects.json`.
 - [game](https://github.com/xelenonz/game) — Games — ROP Wargame repository
 - [gameboy-doctor](https://github.com/robert/gameboy-doctor) — Other Software — Public GitHub software project in Other Software.
 - [Gameboy-MBC5-MBC1-Hybrid](https://github.com/insidegadgets/Gameboy-MBC5-MBC1-Hybrid) — Other Software — Public GitHub software project in Other Software.
+- [garph](https://github.com/stepci/garph) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [gb-hardware](https://github.com/Gekkio/gb-hardware) — Hardware and Embedded — Public GitHub software project in Hardware and Embedded.
 - [gbcam-rev-engineer](https://github.com/AntonioND/gbcam-rev-engineer) — Hardware and Embedded — Public GitHub software project in Hardware and Embedded.
 - [gbdk-2020](https://github.com/gbdk-2020/gbdk-2020) — Games — Public GitHub software project in Games.
@@ -100,5 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [gocue](https://github.com/iSerganov/gocue) — Developer Tools — CLI utility for fast calculation of track cue points, crossfade overlay, ReplayGain, loudness and more.
 - [godot](https://github.com/godotengine/godot) — Games — Public GitHub software project in Games.
 - [gofr](https://github.com/gofr-dev/gofr) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
-- [goiabada](https://github.com/leodip/goiabada) — Security and Privacy — Goiabada is an OAuth2 / OpenID Connect server written in Go.
-- [golem](https://github.com/abubakarsiddik31/golem) — Artificial Intelligence — Go-first framework for dependable AI agents: typed dependencies and outputs, explicit tools, composable models, observable runs

@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T15:07:16Z",
+  "generated_at": "2026-12-07T15:13:27Z",
   "category": "Libraries and Frameworks",
   "offset": 0,
-  "count": 102,
+  "count": 107,
   "projects": [
     {
       "repository_id": 1180653673,
@@ -1401,6 +1401,55 @@
       }
     },
     {
+      "repository_id": 443825070,
+      "name": "fast-graphql",
+      "url": "https://github.com/salahlalami/fast-graphql",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "github_description": "",
+      "category": "Libraries and Frameworks",
+      "topics": [
+        "apollo-server",
+        "definitions",
+        "graphql-apollo",
+        "graphql-combine-resolvers",
+        "graphql-merge"
+      ],
+      "github_topics": [
+        "apollo-server",
+        "definitions",
+        "graphql-apollo",
+        "graphql-combine-resolvers",
+        "graphql-merge"
+      ],
+      "aip_tags": [
+        "apollo-server",
+        "definitions",
+        "graphql-apollo",
+        "graphql-combine-resolvers",
+        "graphql-merge"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-07T15:13:09Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-07T15:13:09Z",
+        "source_commit_sha": "7a8db79cd27fa0a29fa58398ef8bc7d675331732",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "chentsulin/awesome-graphql",
+        "source_url": "https://github.com/chentsulin/awesome-graphql"
+      }
+    },
+    {
       "repository_id": 448282033,
       "name": "fastapi-amis-admin",
       "url": "https://github.com/amisadmin/fastapi-amis-admin",
@@ -1563,6 +1612,52 @@
         "source_license": "GPL-2.0",
         "source_repository": "cicdops/awesome-ciandcd",
         "source_url": "https://github.com/cicdops/awesome-ciandcd"
+      }
+    },
+    {
+      "repository_id": 604320498,
+      "name": "garph",
+      "url": "https://github.com/stepci/garph",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "github_description": "",
+      "category": "Libraries and Frameworks",
+      "topics": [
+        "graphql",
+        "schema-builder",
+        "trpc",
+        "typescript"
+      ],
+      "github_topics": [
+        "graphql",
+        "schema-builder",
+        "trpc",
+        "typescript"
+      ],
+      "aip_tags": [
+        "graphql",
+        "schema-builder",
+        "trpc",
+        "typescript"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-07T15:13:09Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-07T15:13:09Z",
+        "source_commit_sha": "7a8db79cd27fa0a29fa58398ef8bc7d675331732",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "chentsulin/awesome-graphql",
+        "source_url": "https://github.com/chentsulin/awesome-graphql"
       }
     },
     {
@@ -2399,6 +2494,52 @@
       "provenance": {
         "classification_version": "1.1.7",
         "discovered_at": "2026-12-06T12:57:39Z",
+        "source_commit_sha": "7a8db79cd27fa0a29fa58398ef8bc7d675331732",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "chentsulin/awesome-graphql",
+        "source_url": "https://github.com/chentsulin/awesome-graphql"
+      }
+    },
+    {
+      "repository_id": 94562173,
+      "name": "graphql-scalars",
+      "url": "https://github.com/graphql-hive/graphql-scalars",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "github_description": "",
+      "category": "Libraries and Frameworks",
+      "topics": [
+        "graphql",
+        "graphql-js",
+        "scalar-types",
+        "schema"
+      ],
+      "github_topics": [
+        "graphql",
+        "graphql-js",
+        "scalar-types",
+        "schema"
+      ],
+      "aip_tags": [
+        "graphql",
+        "graphql-js",
+        "scalar-types",
+        "schema"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-07T15:13:09Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-07T15:13:09Z",
         "source_commit_sha": "7a8db79cd27fa0a29fa58398ef8bc7d675331732",
         "source_file": "README.md",
         "source_license": "CC0-1.0",
@@ -3796,6 +3937,46 @@
       }
     },
     {
+      "repository_id": 214364558,
+      "name": "pothos",
+      "url": "https://github.com/hayes/pothos",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "github_description": "",
+      "category": "Libraries and Frameworks",
+      "topics": [
+        "graphql",
+        "typescript"
+      ],
+      "github_topics": [
+        "graphql",
+        "typescript"
+      ],
+      "aip_tags": [
+        "graphql",
+        "typescript"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-07T15:13:09Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-07T15:13:09Z",
+        "source_commit_sha": "7a8db79cd27fa0a29fa58398ef8bc7d675331732",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "chentsulin/awesome-graphql",
+        "source_url": "https://github.com/chentsulin/awesome-graphql"
+      }
+    },
+    {
       "repository_id": 118291728,
       "name": "querystream",
       "url": "https://github.com/querystream/querystream",
@@ -4446,6 +4627,55 @@
         "source_license": "CC0-1.0",
         "discovered_at": "2026-12-05T15:37:49Z",
         "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 116837483,
+      "name": "type-graphql",
+      "url": "https://github.com/MichalLytek/type-graphql",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "github_description": "",
+      "category": "Libraries and Frameworks",
+      "topics": [
+        "api",
+        "controllers",
+        "decorators",
+        "gql",
+        "graphql"
+      ],
+      "github_topics": [
+        "api",
+        "controllers",
+        "decorators",
+        "gql",
+        "graphql"
+      ],
+      "aip_tags": [
+        "api",
+        "controllers",
+        "decorators",
+        "gql",
+        "graphql"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-07T15:13:09Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-07T15:13:09Z",
+        "source_commit_sha": "7a8db79cd27fa0a29fa58398ef8bc7d675331732",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "chentsulin/awesome-graphql",
+        "source_url": "https://github.com/chentsulin/awesome-graphql"
       }
     },
     {

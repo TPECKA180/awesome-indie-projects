@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T15:07:16Z",
+  "generated_at": "2026-12-07T15:13:27Z",
   "projects": [
     {
       "repository_id": 976661020,
@@ -32119,6 +32119,313 @@
         "file-explorer"
       ],
       "url": "https://github.com/sayanarijit/xplr",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-07T15:13:09Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "graphql-ably-pubsub",
+      "owner_id": 73881329,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-07T15:13:09Z",
+        "source_commit_sha": "7a8db79cd27fa0a29fa58398ef8bc7d675331732",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "chentsulin/awesome-graphql",
+        "source_url": "https://github.com/chentsulin/awesome-graphql"
+      },
+      "repository_id": 530744777,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "open-source"
+      ],
+      "url": "https://github.com/ably-labs/graphql-ably-pubsub",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-07T15:13:09Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Libraries and Frameworks",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "name": "graphql-scalars",
+      "owner_id": 182742256,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-07T15:13:09Z",
+        "source_commit_sha": "7a8db79cd27fa0a29fa58398ef8bc7d675331732",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "chentsulin/awesome-graphql",
+        "source_url": "https://github.com/chentsulin/awesome-graphql"
+      },
+      "repository_id": 94562173,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "graphql",
+        "graphql-js",
+        "scalar-types",
+        "schema"
+      ],
+      "url": "https://github.com/graphql-hive/graphql-scalars",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-07T15:13:09Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Libraries and Frameworks",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "name": "type-graphql",
+      "owner_id": 10618781,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-07T15:13:09Z",
+        "source_commit_sha": "7a8db79cd27fa0a29fa58398ef8bc7d675331732",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "chentsulin/awesome-graphql",
+        "source_url": "https://github.com/chentsulin/awesome-graphql"
+      },
+      "repository_id": 116837483,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "api",
+        "controllers",
+        "decorators",
+        "gql",
+        "graphql"
+      ],
+      "url": "https://github.com/MichalLytek/type-graphql",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-07T15:13:09Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "nexus",
+      "owner_id": 45704111,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-07T15:13:09Z",
+        "source_commit_sha": "7a8db79cd27fa0a29fa58398ef8bc7d675331732",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "chentsulin/awesome-graphql",
+        "source_url": "https://github.com/chentsulin/awesome-graphql"
+      },
+      "repository_id": 155921978,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "graphql",
+        "graphql-nexus",
+        "graphql-schema",
+        "nexus",
+        "typescript"
+      ],
+      "url": "https://github.com/graphql-nexus/nexus",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-07T15:13:09Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Libraries and Frameworks",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "name": "pothos",
+      "owner_id": 816527,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-07T15:13:09Z",
+        "source_commit_sha": "7a8db79cd27fa0a29fa58398ef8bc7d675331732",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "chentsulin/awesome-graphql",
+        "source_url": "https://github.com/chentsulin/awesome-graphql"
+      },
+      "repository_id": 214364558,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "graphql",
+        "typescript"
+      ],
+      "url": "https://github.com/hayes/pothos",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-07T15:13:09Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Libraries and Frameworks",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "name": "garph",
+      "owner_id": 61350067,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-07T15:13:09Z",
+        "source_commit_sha": "7a8db79cd27fa0a29fa58398ef8bc7d675331732",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "chentsulin/awesome-graphql",
+        "source_url": "https://github.com/chentsulin/awesome-graphql"
+      },
+      "repository_id": 604320498,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "graphql",
+        "schema-builder",
+        "trpc",
+        "typescript"
+      ],
+      "url": "https://github.com/stepci/garph",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-07T15:13:09Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "gqloom",
+      "owner_id": 177318933,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-07T15:13:09Z",
+        "source_commit_sha": "7a8db79cd27fa0a29fa58398ef8bc7d675331732",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "chentsulin/awesome-graphql",
+        "source_url": "https://github.com/chentsulin/awesome-graphql"
+      },
+      "repository_id": 856747876,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "drizzle-orm",
+        "graphql",
+        "graphql-schema",
+        "graphql-server",
+        "prisma"
+      ],
+      "url": "https://github.com/modevol-com/gqloom",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-07T15:13:09Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Libraries and Frameworks",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "name": "fast-graphql",
+      "owner_id": 136928179,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-07T15:13:09Z",
+        "source_commit_sha": "7a8db79cd27fa0a29fa58398ef8bc7d675331732",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "chentsulin/awesome-graphql",
+        "source_url": "https://github.com/chentsulin/awesome-graphql"
+      },
+      "repository_id": 443825070,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "apollo-server",
+        "definitions",
+        "graphql-apollo",
+        "graphql-combine-resolvers",
+        "graphql-merge"
+      ],
+      "url": "https://github.com/salahlalami/fast-graphql",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-07T15:13:09Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Mobile Applications",
+      "description": "Public GitHub software project in Mobile Applications.",
+      "name": "graphql-code-generator",
+      "owner_id": 3680083,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-07T15:13:09Z",
+        "source_commit_sha": "7a8db79cd27fa0a29fa58398ef8bc7d675331732",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "chentsulin/awesome-graphql",
+        "source_url": "https://github.com/chentsulin/awesome-graphql"
+      },
+      "repository_id": 75657790,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "android",
+        "angular",
+        "code-generator",
+        "codegen",
+        "csharp"
+      ],
+      "url": "https://github.com/dotansimha/graphql-code-generator",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-07T15:13:09Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "graphql-to-type",
+      "owner_id": 10232371,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-07T15:13:09Z",
+        "source_commit_sha": "7a8db79cd27fa0a29fa58398ef8bc7d675331732",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "chentsulin/awesome-graphql",
+        "source_url": "https://github.com/chentsulin/awesome-graphql"
+      },
+      "repository_id": 668032868,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "open-source"
+      ],
+      "url": "https://github.com/lkster/graphql-to-type",
       "verification_status": "Discovered"
     }
   ]

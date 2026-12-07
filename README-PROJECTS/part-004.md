@@ -2,6 +2,8 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [goiabada](https://github.com/leodip/goiabada) — Security and Privacy — Goiabada is an OAuth2 / OpenID Connect server written in Go.
+- [golem](https://github.com/abubakarsiddik31/golem) — Artificial Intelligence — Go-first framework for dependable AI agents: typed dependencies and outputs, explicit tools, composable models, observable runs
 - [gologin](https://github.com/dghubble/gologin) — Other Software — Go login handlers for authentication providers (OAuth1, OAuth2)
 - [GoModel](https://github.com/ENTERPILOT/GoModel) — Artificial Intelligence — AI gateway / AI control plane / AI proxy written in Go. Unified OpenAI-compatible and Anthropic-compatible API for OpenAI, Anthropic, Gemini, Groq, xAI, Ollama, vLLM and more. A LiteLLM alternative with observability, guardrails, streaming,
 - [google-cloud-java](https://github.com/googleapis/google-cloud-java) — Libraries and Frameworks — Google Cloud Client Library for Java
@@ -14,13 +16,16 @@ Generated from `data/catalog/projects.json`.
 - [goth](https://github.com/markbates/goth) — Web Applications — Package goth provides a simple, clean, and idiomatic way to write authentication packages for Go web applications.
 - [GPU Shield](https://github.com/TPECKA180/gpu-shield) — Desktop Applications — A free Windows utility that monitors NVIDIA GPU temperatures and automatically shuts down the computer when a user-defined temperature threshold is reached.
 - [gql](https://github.com/deno-libs/gql) — Other Software — Public GitHub software project in Other Software.
+- [gqloom](https://github.com/modevol-com/gqloom) — Other Software — Public GitHub software project in Other Software.
 - [gqty](https://github.com/gqty-dev/gqty) — Other Software — Public GitHub software project in Other Software.
 - [gracker](https://github.com/Samuirai/gracker) — Other Software — WebEngineering Project
 - [gradle](https://github.com/gradle/gradle) — Other Software — Adaptable, fast automation for all
 - [graffle](https://github.com/graffle-js/graffle) — Other Software — Public GitHub software project in Other Software.
+- [graphql-ably-pubsub](https://github.com/ably-labs/graphql-ably-pubsub) — Other Software — Public GitHub software project in Other Software.
 - [graphql-api-koa](https://github.com/jaydenseric/graphql-api-koa) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [graphql-apis](https://github.com/APIs-guru/graphql-apis) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [graphql-bookshelf](https://github.com/brysgo/graphql-bookshelf) — Other Software — Public GitHub software project in Other Software.
+- [graphql-code-generator](https://github.com/dotansimha/graphql-code-generator) — Mobile Applications — Public GitHub software project in Mobile Applications.
 - [graphql-helix](https://github.com/contra/graphql-helix) — Other Software — Public GitHub software project in Other Software.
 - [graphql-hooks](https://github.com/nearform/graphql-hooks) — Other Software — Public GitHub software project in Other Software.
 - [graphql-java-kickstart-federation-example](https://github.com/setchy/graphql-java-kickstart-federation-example) — Other Software — Public GitHub software project in Other Software.
@@ -30,8 +35,10 @@ Generated from `data/catalog/projects.json`.
 - [graphql-mesh](https://github.com/ardatan/graphql-mesh) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [graphql-orchestrator-java](https://github.com/graph-quilt/graphql-orchestrator-java) — Other Software — Public GitHub software project in Other Software.
 - [graphql-over-http](https://github.com/graphql/graphql-over-http) — Other Software — Public GitHub software project in Other Software.
+- [graphql-scalars](https://github.com/graphql-hive/graphql-scalars) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [graphql-sequelize](https://github.com/mickhansen/graphql-sequelize) — Data and Databases — Public GitHub software project in Data and Databases.
 - [graphql-spec](https://github.com/graphql/graphql-spec) — Web Applications — Public GitHub software project in Web Applications.
+- [graphql-to-type](https://github.com/lkster/graphql-to-type) — Other Software — Public GitHub software project in Other Software.
 - [graphql-yoga](https://github.com/graphql-hive/graphql-yoga) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [graphql-zeus](https://github.com/graphql-editor/graphql-zeus) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [graphqurl](https://github.com/hasura/graphqurl) — Developer Tools — Public GitHub software project in Developer Tools.
@@ -95,10 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [javassist](https://github.com/jboss-javassist/javassist) — Other Software — Java bytecode engineering toolkit
 - [jbock](https://github.com/jbock-java/jbock) — Other Software — Reflectionless command line parser
 - [jbot](https://github.com/rampatra/jbot) — Other Software — Make Slack and Facebook Bots in Java.
-- [jcommander](https://github.com/cbeust/jcommander) — Libraries and Frameworks — Command line parsing framework for Java
-- [JDA](https://github.com/discord-jda/JDA) — Libraries and Frameworks — Java wrapper for the popular chat & VOIP service: Discord https://discord.com
-- [jdbi](https://github.com/jdbi/jdbi) — Data and Databases — Public GitHub software project in Data and Databases.
-- [jedis](https://github.com/redis/jedis) — Other Software — Public GitHub software project in Other Software.
-- [jeff](https://github.com/abraithwaite/jeff) — Web Applications — 🍍Jeff provides the simplest way to manage web sessions in Go.
-- [jellybeans.vim](https://github.com/nanotech/jellybeans.vim) — Other Software — Public GitHub software project in Other Software.
-- [jetcache](https://github.com/alibaba/jetcache) — Libraries and Frameworks — JetCache is a Java cache framework.

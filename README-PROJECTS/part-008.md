@@ -2,6 +2,15 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [slugify](https://github.com/JabberShare/slugify) — Web Applications — Public GitHub software project in Web Applications.
+- [sman](https://github.com/tokozedg/sman) — Other Software — Public GitHub software project in Other Software.
+- [SmartDeblur](https://github.com/Y-Vladimir/SmartDeblur) — Other Software — Restoration of defocused and blurred photos/images
+- [smooks](https://github.com/smooks/smooks) — Data and Databases — Public GitHub software project in Data and Databases.
+- [snip](https://github.com/edouard-claude/snip) — Developer Tools — CLI proxy that reduces LLM token usage by 60-90%. Declarative YAML filters for Claude Code, Cursor, Copilot, Gemini. rtk alternative in Go.
+- [snips](https://github.com/srijanshetty/snips) — Developer Tools — Public GitHub software project in Developer Tools.
+- [sonar-java](https://github.com/SonarSource/sonar-java) — Security and Privacy — :coffee: SonarSource Static Analyzer for Java Code Quality and Security
+- [sourcerer](https://github.com/xero/sourcerer) — Developer Tools — Public GitHub software project in Developer Tools.
+- [spark](https://github.com/holman/spark) — Developer Tools — Public GitHub software project in Developer Tools.
 - [spark.fish](https://github.com/jorgebucaran/spark.fish) — Other Software — Public GitHub software project in Other Software.
 - [spin](https://github.com/spinframework/spin) — Other Software — Public GitHub software project in Other Software.
 - [spock](https://github.com/pgEdge/spock) — Other Software — Public GitHub software project in Other Software.
@@ -75,6 +84,7 @@ Generated from `data/catalog/projects.json`.
 - [triton](https://github.com/TritonDataCenter/triton) — Other Software — Public GitHub software project in Other Software.
 - [Triton](https://github.com/JonathanSalwan/Triton) — Libraries and Frameworks — Triton is a dynamic binary analysis library. Build your own program analysis tools, automate your reverse engineering, perform software verification or just emulate code.
 - [trpc-agent-go](https://github.com/trpc-group/trpc-agent-go) — Artificial Intelligence — A Go framework for building production agent systems with graph workflows, tools, memory, A2A, AG-UI, MCP, evaluation, and observability.
+- [type-graphql](https://github.com/MichalLytek/type-graphql) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [UglifyJS](https://github.com/mishoo/UglifyJS) — Other Software — JavaScript parser / mangler / compressor / beautifier toolkit
 - [uncompyle](https://github.com/gstarnberger/uncompyle) — Other Software — Python decompiler
 - [undollar](https://github.com/xtyrrell/undollar) — Other Software — Public GitHub software project in Other Software.
@@ -92,13 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [veewee](https://github.com/jedi4ever/veewee) — Other Software — Public GitHub software project in Other Software.
 - [vertx-service-discovery](https://github.com/vert-x3/vertx-service-discovery) — Other Software — Public GitHub software project in Other Software.
 - [vibur-dbcp](https://github.com/vibur/vibur-dbcp) — Other Software — Public GitHub software project in Other Software.
-- [vico](https://github.com/patrykandpatrick/vico) — Mobile Applications — Public GitHub software project in Mobile Applications.
-- [vim-colors-solarized](https://github.com/altercation/vim-colors-solarized) — Developer Tools — Public GitHub software project in Developer Tools.
-- [vim-hybrid](https://github.com/w0ng/vim-hybrid) — Other Software — Public GitHub software project in Other Software.
-- [vim-monochrome](https://github.com/fxn/vim-monochrome) — Other Software — Public GitHub software project in Other Software.
-- [vim-polyglot](https://github.com/vim-polyglot/vim-polyglot) — Other Software — Public GitHub software project in Other Software.
-- [vim-tomorrow-theme](https://github.com/chriskempson/vim-tomorrow-theme) — Other Software — Public GitHub software project in Other Software.
-- [volatility](https://github.com/volatilityfoundation/volatility) — Libraries and Frameworks — An advanced memory forensics framework
-- [Voxray](https://github.com/Voxray-AI/Voxray) — Artificial Intelligence — Open-source real-time Voice AI infrastructure in Go. Stream audio via WebRTC or WebSocket, connect STT → LLM → TTS pipelines, and build scalable voice agents and conversational AI applications.
-- [vscode](https://github.com/microsoft/vscode) — Developer Tools — Public GitHub software project in Developer Tools.
-- [vscode-language-babel](https://github.com/michaelgmcd/vscode-language-babel) — Developer Tools — Public GitHub software project in Developer Tools.

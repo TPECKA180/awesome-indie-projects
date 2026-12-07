@@ -2,6 +2,13 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [jcommander](https://github.com/cbeust/jcommander) — Libraries and Frameworks — Command line parsing framework for Java
+- [JDA](https://github.com/discord-jda/JDA) — Libraries and Frameworks — Java wrapper for the popular chat & VOIP service: Discord https://discord.com
+- [jdbi](https://github.com/jdbi/jdbi) — Data and Databases — Public GitHub software project in Data and Databases.
+- [jedis](https://github.com/redis/jedis) — Other Software — Public GitHub software project in Other Software.
+- [jeff](https://github.com/abraithwaite/jeff) — Web Applications — 🍍Jeff provides the simplest way to manage web sessions in Go.
+- [jellybeans.vim](https://github.com/nanotech/jellybeans.vim) — Other Software — Public GitHub software project in Other Software.
+- [jetcache](https://github.com/alibaba/jetcache) — Libraries and Frameworks — JetCache is a Java cache framework.
 - [jetcd](https://github.com/etcd-io/jetcd) — Other Software — Public GitHub software project in Other Software.
 - [jflex](https://github.com/jflex-de/jflex) — Other Software — Public GitHub software project in Other Software.
 - [JHarmonizer](https://github.com/lemon-ant/JHarmonizer) — Developer Tools — Make Java source layout deterministic: reorder class members safely, keep accessors together, format java-source, and enforce style in CI.
@@ -95,10 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [mellivora](https://github.com/Nakiami/mellivora) — Security and Privacy — Mellivora is a CTF engine written in PHP
 - [mercurius](https://github.com/mercurius-js/mercurius) — Other Software — Public GitHub software project in Other Software.
 - [metasploit-framework](https://github.com/rapid7/metasploit-framework) — Libraries and Frameworks — Metasploit Framework
-- [micro-graphql-react](https://github.com/arackaf/micro-graphql-react) — Other Software — Public GitHub software project in Other Software.
-- [microconfig](https://github.com/microconfig/microconfig) — Other Software — Public GitHub software project in Other Software.
-- [min](https://github.com/minbrowser/min) — Security and Privacy — Public GitHub software project in Security and Privacy.
-- [mini.nvim](https://github.com/nvim-mini/mini.nvim) — Developer Tools — Public GitHub software project in Developer Tools.
-- [minimp3](https://github.com/tosone/minimp3) — Other Software — Decode mp3 base on https://github.com/lieff/minimp3
-- [minio-java](https://github.com/minio/minio-java) — Libraries and Frameworks — MinIO Client SDK for Java
-- [mipt-ctf](https://github.com/xairy/mipt-ctf) — Security and Privacy — A small course on CTF (wargames) for beginners \[in Russian\]

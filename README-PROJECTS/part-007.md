@@ -2,7 +2,16 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [pistache](https://github.com/pistacheio/pistache) — Other Software — Public GitHub software project in Other Software.
+- [plasma](https://github.com/plasma-disassembler/plasma) — Other Software — Plasma is an interactive disassembler for x86/ARM/MIPS. It can generates indented pseudo-code with colored syntax.
+- [plug](https://github.com/elixir-plug/plug) — Web Applications — Public GitHub software project in Web Applications.
+- [plugin-addict.nvim](https://github.com/piersolenski/plugin-addict.nvim) — Developer Tools — Public GitHub software project in Developer Tools.
+- [pmd](https://github.com/pmd/pmd) — Other Software — An extensible multilanguage static code analyzer.
+- [polyglot-maven](https://github.com/takari/polyglot-maven) — Other Software — Support alternative markup for Apache Maven POM files
+- [portabase](https://github.com/Portabase/portabase) — Data and Databases — Public GitHub software project in Data and Databases.
+- [portaudio](https://github.com/gordonklaus/portaudio) — Libraries and Frameworks — Go bindings for the PortAudio audio I/O library
 - [postgres-backup-oss](https://github.com/isaced/postgres-backup-oss) — Data and Databases — Public GitHub software project in Data and Databases.
+- [pothos](https://github.com/hayes/pothos) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [presto](https://github.com/prestodb/presto) — Data and Databases — Public GitHub software project in Data and Databases.
 - [prettier-vscode](https://github.com/prettier/prettier-vscode) — Developer Tools — Public GitHub software project in Developer Tools.
 - [prettytensor](https://github.com/google/prettytensor) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
@@ -93,12 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [skills](https://github.com/getsentry/skills) — Other Software — Public GitHub software project in Other Software.
 - [skills](https://github.com/trailofbits/skills) — Security and Privacy — Public GitHub software project in Security and Privacy.
 - [skytools-legacy](https://github.com/pgq/skytools-legacy) — Other Software — Public GitHub software project in Other Software.
-- [slugify](https://github.com/JabberShare/slugify) — Web Applications — Public GitHub software project in Web Applications.
-- [sman](https://github.com/tokozedg/sman) — Other Software — Public GitHub software project in Other Software.
-- [SmartDeblur](https://github.com/Y-Vladimir/SmartDeblur) — Other Software — Restoration of defocused and blurred photos/images
-- [smooks](https://github.com/smooks/smooks) — Data and Databases — Public GitHub software project in Data and Databases.
-- [snip](https://github.com/edouard-claude/snip) — Developer Tools — CLI proxy that reduces LLM token usage by 60-90%. Declarative YAML filters for Claude Code, Cursor, Copilot, Gemini. rtk alternative in Go.
-- [snips](https://github.com/srijanshetty/snips) — Developer Tools — Public GitHub software project in Developer Tools.
-- [sonar-java](https://github.com/SonarSource/sonar-java) — Security and Privacy — :coffee: SonarSource Static Analyzer for Java Code Quality and Security
-- [sourcerer](https://github.com/xero/sourcerer) — Developer Tools — Public GitHub software project in Developer Tools.
-- [spark](https://github.com/holman/spark) — Developer Tools — Public GitHub software project in Developer Tools.

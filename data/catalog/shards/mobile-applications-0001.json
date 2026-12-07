@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T15:07:16Z",
+  "generated_at": "2026-12-07T15:13:27Z",
   "category": "Mobile Applications",
   "offset": 0,
-  "count": 41,
+  "count": 42,
   "projects": [
     {
       "repository_id": 173737635,
@@ -898,6 +898,55 @@
         "source_license": "CC0-1.0",
         "source_repository": "JStumpp/awesome-android",
         "source_url": "https://github.com/JStumpp/awesome-android"
+      }
+    },
+    {
+      "repository_id": 75657790,
+      "name": "graphql-code-generator",
+      "url": "https://github.com/dotansimha/graphql-code-generator",
+      "description": "Public GitHub software project in Mobile Applications.",
+      "github_description": "",
+      "category": "Mobile Applications",
+      "topics": [
+        "android",
+        "angular",
+        "code-generator",
+        "codegen",
+        "csharp"
+      ],
+      "github_topics": [
+        "android",
+        "angular",
+        "code-generator",
+        "codegen",
+        "csharp"
+      ],
+      "aip_tags": [
+        "android",
+        "angular",
+        "code-generator",
+        "codegen",
+        "csharp"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-07T15:13:09Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-07T15:13:09Z",
+        "source_commit_sha": "7a8db79cd27fa0a29fa58398ef8bc7d675331732",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "chentsulin/awesome-graphql",
+        "source_url": "https://github.com/chentsulin/awesome-graphql"
       }
     },
     {
