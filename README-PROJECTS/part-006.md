@@ -2,6 +2,11 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [materialshell](https://github.com/carloscuesta/materialshell) — Developer Tools — Public GitHub software project in Developer Tools.
+- [maven](https://github.com/apache/maven) — Other Software — Apache Maven core
+- [maven-wrapper](https://github.com/apache/maven-wrapper) — Other Software — Apache Maven Wrapper
+- [mcfly](https://github.com/cantino/mcfly) — Developer Tools — Public GitHub software project in Developer Tools.
+- [mcp-go](https://github.com/mark3labs/mcp-go) — Artificial Intelligence — A Go implementation of the Model Context Protocol (MCP), enabling seamless integration between LLM applications and external data sources and tools.
 - [mealybug-tearoom-tests](https://github.com/mattcurrie/mealybug-tearoom-tests) — Games — Public GitHub software project in Games.
 - [media](https://github.com/androidx/media) — Mobile Applications — Public GitHub software project in Mobile Applications.
 - [medis](https://github.com/luin/medis) — Desktop Applications — Public GitHub software project in Desktop Applications.
@@ -97,8 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [pg-backups-to-s3](https://github.com/Saicheg/pg-backups-to-s3) — Other Software — Public GitHub software project in Other Software.
 - [pg-status](https://github.com/krylosov-aa/pg-status) — Data and Databases — Public GitHub software project in Data and Databases.
 - [pg\_auto\_failover](https://github.com/hapostgres/pg_auto_failover) — Data and Databases — Public GitHub software project in Data and Databases.
-- [pg\_back](https://github.com/orgrim/pg_back) — Other Software — Public GitHub software project in Other Software.
-- [pg\_probackup](https://github.com/postgrespro/pg_probackup) — Other Software — Public GitHub software project in Other Software.
-- [pgbackup-sidecar](https://github.com/Musab520/pgbackup-sidecar) — Other Software — Public GitHub software project in Other Software.
-- [pgbackweb](https://github.com/eduardolat/pgbackweb) — Data and Databases — Public GitHub software project in Data and Databases.
-- [pgcli](https://github.com/dbcli/pgcli) — Data and Databases — Public GitHub software project in Data and Databases.

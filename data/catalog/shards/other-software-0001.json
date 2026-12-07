@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T15:19:19Z",
+  "generated_at": "2026-12-07T15:23:19Z",
   "category": "Other Software",
   "offset": 0,
-  "count": 292,
+  "count": 294,
   "projects": [
     {
       "repository_id": 132848090,
@@ -2096,6 +2096,43 @@
       }
     },
     {
+      "repository_id": 56582693,
+      "name": "colornet",
+      "url": "https://github.com/pavelgonchar/colornet",
+      "description": "Public GitHub software project in Other Software.",
+      "github_description": "",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "github_topics": [
+        "open-source"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-07T15:22:59Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-07T15:22:59Z",
+        "source_commit_sha": "2c1780ae4ce541d5abb9b8a3bd5976a9ab3bfb29",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "jtoy/awesome-tensorflow",
+        "source_url": "https://github.com/jtoy/awesome-tensorflow"
+      }
+    },
+    {
       "repository_id": 106274784,
       "name": "cookiestxt",
       "url": "https://github.com/mengzhuo/cookiestxt",
@@ -2380,6 +2417,52 @@
         "source_license": "CC-BY-SA-4.0",
         "source_repository": "akullpp/awesome-java",
         "source_url": "https://github.com/akullpp/awesome-java"
+      }
+    },
+    {
+      "repository_id": 104489821,
+      "name": "CycleGAN_Tensorlayer",
+      "url": "https://github.com/luoxier/CycleGAN_Tensorlayer",
+      "description": "Public GitHub software project in Other Software.",
+      "github_description": "",
+      "category": "Other Software",
+      "topics": [
+        "cyclegan",
+        "gan",
+        "resize-convolution",
+        "tensorlayer"
+      ],
+      "github_topics": [
+        "cyclegan",
+        "gan",
+        "resize-convolution",
+        "tensorlayer"
+      ],
+      "aip_tags": [
+        "cyclegan",
+        "gan",
+        "resize-convolution",
+        "tensorlayer"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-07T15:22:59Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-07T15:22:59Z",
+        "source_commit_sha": "2c1780ae4ce541d5abb9b8a3bd5976a9ab3bfb29",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "jtoy/awesome-tensorflow",
+        "source_url": "https://github.com/jtoy/awesome-tensorflow"
       }
     },
     {

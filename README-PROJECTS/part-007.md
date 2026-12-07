@@ -2,6 +2,11 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [pg\_back](https://github.com/orgrim/pg_back) — Other Software — Public GitHub software project in Other Software.
+- [pg\_probackup](https://github.com/postgrespro/pg_probackup) — Other Software — Public GitHub software project in Other Software.
+- [pgbackup-sidecar](https://github.com/Musab520/pgbackup-sidecar) — Other Software — Public GitHub software project in Other Software.
+- [pgbackweb](https://github.com/eduardolat/pgbackweb) — Data and Databases — Public GitHub software project in Data and Databases.
+- [pgcli](https://github.com/dbcli/pgcli) — Data and Databases — Public GitHub software project in Data and Databases.
 - [pghoard](https://github.com/Aiven-Open/pghoard) — Other Software — Public GitHub software project in Other Software.
 - [pglookout](https://github.com/Aiven-Open/pglookout) — Other Software — Public GitHub software project in Other Software.
 - [pgrwl](https://github.com/pgrwl/pgrwl) — Data and Databases — Public GitHub software project in Data and Databases.
@@ -97,8 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [semantic-search](https://github.com/DavidBelicza/semantic-search) — Data and Databases — 👀 Semantic search over PDF, Markdown, and source code; chunks and indexes files into AI embeddings in a vector database for meaning-based search.
 - [seq2seq-chatbot](https://github.com/tensorlayer/seq2seq-chatbot) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
 - [seq2seq-signal-prediction](https://github.com/guillaume-chevalier/seq2seq-signal-prediction) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
-- [server](https://github.com/graphitejs/server) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
-- [setup-go](https://github.com/actions/setup-go) — Productivity — Public GitHub software project in Productivity.
-- [setup-node](https://github.com/actions/setup-node) — Productivity — Public GitHub software project in Productivity.
-- [setup-python](https://github.com/actions/setup-python) — Productivity — Public GitHub software project in Productivity.
-- [shadow](https://github.com/GradleUp/shadow) — Other Software — Gradle plugin for creating fat/uber JARs, transforming files, relocating packages, and optimizing with R8/ProGuard. The Gradle counterpart to Maven Shade Plugin.

@@ -36,6 +36,7 @@ Generated from `data/catalog/projects.json`.
 - [cod](https://github.com/dim-an/cod) — Developer Tools — Public GitHub software project in Developer Tools.
 - [codex-sdk-go](https://github.com/pmenglund/codex-sdk-go) — Libraries and Frameworks — Go SDK for Codex app-server: spawn codex app-server, run threads/turns with streaming, approvals, structured output, and typed JSON-RPC access.
 - [coil](https://github.com/coil-kt/coil) — Mobile Applications — Public GitHub software project in Mobile Applications.
+- [colornet](https://github.com/pavelgonchar/colornet) — Other Software — Public GitHub software project in Other Software.
 - [colors](https://github.com/IBM-Design/colors) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [commix](https://github.com/commixproject/commix) — Operating Systems — Automated Αll-in-One OS command injection exploitation tool.
 - [Compressor](https://github.com/zetbaitsu/Compressor) — Mobile Applications — Public GitHub software project in Mobile Applications.
@@ -67,13 +68,17 @@ Generated from `data/catalog/projects.json`.
 - [CTFd](https://github.com/CTFd/CTFd) — Security and Privacy — CTFs as you need them
 - [CTFWriteupScrapper](https://github.com/abdilahrf/CTFWriteupScrapper) — Web Applications — Website to Scrapping all writeup from http://ctftime.org/ and you can organize which to read first!
 - [cwe\_checker](https://github.com/fkie-cad/cwe_checker) — Security and Privacy — cwe\_checker finds vulnerable patterns in binary executables
+- [CycleGAN\_Tensorlayer](https://github.com/luoxier/CycleGAN_Tensorlayer) — Other Software — Public GitHub software project in Other Software.
 - [cynative](https://github.com/cynative/cynative) — Artificial Intelligence — Open-source AI agent framework for security engineering across AWS, GCP, Azure, Kubernetes, GitHub & GitLab: AI-powered security review, findings triage, detection and response.
+- [DAGAN](https://github.com/tensorlayer/DAGAN) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
 - [dagger](https://github.com/google/dagger) — Mobile Applications — Public GitHub software project in Mobile Applications.
 - [dakera-go](https://github.com/Dakera-AI/dakera-go) — Artificial Intelligence — Go SDK for Dakera AI agent memory — self-hosted, 88.2% LoCoMo. Vectors, hybrid search, knowledge graphs, sessions.
 - [DCGAN](https://github.com/tensorlayer/DCGAN) — Other Software — Public GitHub software project in Other Software.
+- [dcn.tf](https://github.com/jazzsaxmafia/dcn.tf) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
 - [ddgr](https://github.com/jarun/ddgr) — Developer Tools — Public GitHub software project in Developer Tools.
 - [debezium](https://github.com/debezium/debezium) — Data and Databases — Public GitHub software project in Data and Databases.
 - [Decompose](https://github.com/arkivanov/Decompose) — Mobile Applications — Public GitHub software project in Mobile Applications.
+- [DeepOSM](https://github.com/trailbehind/DeepOSM) — Education — Public GitHub software project in Education.
 - [DeepQA](https://github.com/Conchylicultor/DeepQA) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
 - [dekart](https://github.com/dekart-xyz/dekart) — Data and Databases — Public GitHub software project in Data and Databases.
 - [delete-package-versions](https://github.com/actions/delete-package-versions) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
@@ -97,8 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [dokimos](https://github.com/dokimos-dev/dokimos) — Artificial Intelligence — LLM and agent evaluation for Java & Kotlin. Runs in JUnit and CI. Spring AI, LangChain4j, Koog, Embabel, and any LLM client.
 - [domain-transfer-network](https://github.com/yunjey/domain-transfer-network) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
 - [doris](https://github.com/apache/doris) — Data and Databases — Public GitHub software project in Data and Databases.
-- [dotenv](https://github.com/shyiko/dotenv) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
-- [dotsindicator](https://github.com/tommybuonomo/dotsindicator) — Mobile Applications — Public GitHub software project in Mobile Applications.
-- [download-artifact](https://github.com/actions/download-artifact) — Other Software — Public GitHub software project in Other Software.
-- [drill](https://github.com/apache/drill) — Data and Databases — Public GitHub software project in Data and Databases.
-- [druid](https://github.com/apache/druid) — Data and Databases — Public GitHub software project in Data and Databases.

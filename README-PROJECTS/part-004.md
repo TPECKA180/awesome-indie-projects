@@ -2,6 +2,11 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [go-mpris](https://github.com/leberKleber/go-mpris) — Other Software — go mpris implementation
+- [go-opus](https://github.com/tphakala/go-opus) — Multimedia — Pure-Go Opus codec (RFC 6716), zero cgo. A bit-exact port of libopus, differential-tested against the C reference: the decoder passes all 12 RFC conformance vectors, and the CELT encoder produces byte-identical packets.
+- [go-resample](https://github.com/gojargo/go-resample) — Multimedia — Pure-Go high-quality audio sample-rate converter
+- [go-wav](https://github.com/tphakala/go-wav) — Multimedia — Pure-Go WAV/RIFF reader and writer with RF64 and BW64 support for files past 4 GiB
+- [go-zero](https://github.com/zeromicro/go-zero) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [goa](https://github.com/goadesign/goa) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [goai](https://github.com/zendev-sh/goai) — Artificial Intelligence — Go AI SDK, the Go way. One unified API across 21+ providers. Streaming, structured output, MCP support, stdlib only. Go AI SDK for AI applications inspired by Vercel AI SDK.
 - [goakt](https://github.com/Tochemey/goakt) — Libraries and Frameworks — \[Go\]Distributed Actor/Grain framework for Golang with goodies
@@ -97,8 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [janusgraph](https://github.com/JanusGraph/janusgraph) — Data and Databases — Public GitHub software project in Data and Databases.
 - [japicmp](https://github.com/siom79/japicmp) — Other Software — Comparison of two versions of a jar archive
 - [jar-cart](https://github.com/Sudhanshu-Ambastha/jar-cart) — Developer Tools — jar-cart, a lightning-fast, no-build Java dependency manager and CLI tool written in Go. Fetch, cache, and run .jar files instantly without Maven or Gradle.
-- [jargo](https://github.com/gojargo/jargo) — Artificial Intelligence — Real-time voice AI agents in Go: WebRTC, phone and LiveKit, STT → LLM → TTS or speech-to-speech, with turn-taking and barge-in. A Go port of Pipecat.
-- [java](https://github.com/kubernetes-client/java) — Libraries and Frameworks — Official Java client library for kubernetes
-- [java-genai](https://github.com/googleapis/java-genai) — Artificial Intelligence — Google Gen AI Java SDK provides an interface for developers to integrate Google's generative models into their Java applications.
-- [java-operator-sdk](https://github.com/operator-framework/java-operator-sdk) — Libraries and Frameworks — Java SDK for building Kubernetes Operators
-- [java-sdk](https://github.com/modelcontextprotocol/java-sdk) — Libraries and Frameworks — The official Java SDK for Model Context Protocol servers and clients. Maintained in collaboration with Spring AI

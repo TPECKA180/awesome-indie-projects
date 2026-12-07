@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-07T15:23:19Z",
+  "category": "Education",
+  "offset": 0,
+  "count": 1,
+  "projects": [
+    {
+      "repository_id": 51717338,
+      "name": "DeepOSM",
+      "url": "https://github.com/trailbehind/DeepOSM",
+      "description": "Public GitHub software project in Education.",
+      "github_description": "",
+      "category": "Education",
+      "topics": [
+        "education"
+      ],
+      "github_topics": [
+        "education"
+      ],
+      "aip_tags": [
+        "education"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-07T15:22:59Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-07T15:22:59Z",
+        "source_commit_sha": "2c1780ae4ce541d5abb9b8a3bd5976a9ab3bfb29",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "jtoy/awesome-tensorflow",
+        "source_url": "https://github.com/jtoy/awesome-tensorflow"
+      }
+    }
+  ]
+}

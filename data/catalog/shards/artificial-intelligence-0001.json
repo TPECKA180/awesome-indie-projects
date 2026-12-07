@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T15:19:19Z",
+  "generated_at": "2026-12-07T15:23:19Z",
   "category": "Artificial Intelligence",
   "offset": 0,
-  "count": 81,
+  "count": 88,
   "projects": [
     {
       "repository_id": 110535597,
@@ -812,6 +812,52 @@
       }
     },
     {
+      "repository_id": 114147603,
+      "name": "DAGAN",
+      "url": "https://github.com/tensorlayer/DAGAN",
+      "description": "Public GitHub software project in Artificial Intelligence.",
+      "github_description": "",
+      "category": "Artificial Intelligence",
+      "topics": [
+        "computer-vision",
+        "deep-learning",
+        "generative-adversarial-network",
+        "mri-reconstruction"
+      ],
+      "github_topics": [
+        "computer-vision",
+        "deep-learning",
+        "generative-adversarial-network",
+        "mri-reconstruction"
+      ],
+      "aip_tags": [
+        "computer-vision",
+        "deep-learning",
+        "generative-adversarial-network",
+        "mri-reconstruction"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-07T15:22:59Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-07T15:22:59Z",
+        "source_commit_sha": "2c1780ae4ce541d5abb9b8a3bd5976a9ab3bfb29",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "jtoy/awesome-tensorflow",
+        "source_url": "https://github.com/jtoy/awesome-tensorflow"
+      }
+    },
+    {
       "repository_id": 1182256971,
       "name": "dakera-go",
       "url": "https://github.com/Dakera-AI/dakera-go",
@@ -866,6 +912,43 @@
         "source_license": "MIT",
         "discovered_at": "2026-12-05T15:42:49Z",
         "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 58010782,
+      "name": "dcn.tf",
+      "url": "https://github.com/jazzsaxmafia/dcn.tf",
+      "description": "Public GitHub software project in Artificial Intelligence.",
+      "github_description": "",
+      "category": "Artificial Intelligence",
+      "topics": [
+        "open-source"
+      ],
+      "github_topics": [
+        "open-source"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-07T15:22:59Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-07T15:22:59Z",
+        "source_commit_sha": "2c1780ae4ce541d5abb9b8a3bd5976a9ab3bfb29",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "jtoy/awesome-tensorflow",
+        "source_url": "https://github.com/jtoy/awesome-tensorflow"
       }
     },
     {
@@ -3135,6 +3218,43 @@
       }
     },
     {
+      "repository_id": 46280894,
+      "name": "show_attend_and_tell.tensorflow",
+      "url": "https://github.com/jazzsaxmafia/show_attend_and_tell.tensorflow",
+      "description": "Public GitHub software project in Artificial Intelligence.",
+      "github_description": "",
+      "category": "Artificial Intelligence",
+      "topics": [
+        "open-source"
+      ],
+      "github_topics": [
+        "open-source"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-07T15:22:59Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-07T15:22:59Z",
+        "source_commit_sha": "2c1780ae4ce541d5abb9b8a3bd5976a9ab3bfb29",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "jtoy/awesome-tensorflow",
+        "source_url": "https://github.com/jtoy/awesome-tensorflow"
+      }
+    },
+    {
       "repository_id": 671751674,
       "name": "simple-openai",
       "url": "https://github.com/sashirestela/simple-openai",
@@ -3788,6 +3908,52 @@
       }
     },
     {
+      "repository_id": 53764752,
+      "name": "tensorflow_hmm",
+      "url": "https://github.com/dwiel/tensorflow_hmm",
+      "description": "Public GitHub software project in Artificial Intelligence.",
+      "github_description": "",
+      "category": "Artificial Intelligence",
+      "topics": [
+        "hmm",
+        "tensorflow",
+        "tensorflow-hmm",
+        "viterbi"
+      ],
+      "github_topics": [
+        "hmm",
+        "tensorflow",
+        "tensorflow-hmm",
+        "viterbi"
+      ],
+      "aip_tags": [
+        "hmm",
+        "tensorflow",
+        "tensorflow-hmm",
+        "viterbi"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-07T15:22:59Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-07T15:22:59Z",
+        "source_commit_sha": "2c1780ae4ce541d5abb9b8a3bd5976a9ab3bfb29",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "jtoy/awesome-tensorflow",
+        "source_url": "https://github.com/jtoy/awesome-tensorflow"
+      }
+    },
+    {
       "repository_id": 50972789,
       "name": "tensorflow_tutorials",
       "url": "https://github.com/pkmital/tensorflow_tutorials",
@@ -3817,6 +3983,52 @@
       "provenance": {
         "classification_version": "1.1.7",
         "discovered_at": "2026-12-06T17:14:48Z",
+        "source_commit_sha": "2c1780ae4ce541d5abb9b8a3bd5976a9ab3bfb29",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "jtoy/awesome-tensorflow",
+        "source_url": "https://github.com/jtoy/awesome-tensorflow"
+      }
+    },
+    {
+      "repository_id": 72644375,
+      "name": "text-to-image",
+      "url": "https://github.com/zsdonghao/text-to-image",
+      "description": "Public GitHub software project in Artificial Intelligence.",
+      "github_description": "",
+      "category": "Artificial Intelligence",
+      "topics": [
+        "gan",
+        "tensorflow",
+        "tensorlayer",
+        "text-to-image"
+      ],
+      "github_topics": [
+        "gan",
+        "tensorflow",
+        "tensorlayer",
+        "text-to-image"
+      ],
+      "aip_tags": [
+        "gan",
+        "tensorflow",
+        "tensorlayer",
+        "text-to-image"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-07T15:22:59Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-07T15:22:59Z",
         "source_commit_sha": "2c1780ae4ce541d5abb9b8a3bd5976a9ab3bfb29",
         "source_file": "README.md",
         "source_license": "CC0-1.0",
@@ -3925,6 +4137,55 @@
       }
     },
     {
+      "repository_id": 76729432,
+      "name": "Unsup-Im2Im",
+      "url": "https://github.com/zsdonghao/Unsup-Im2Im",
+      "description": "Public GitHub software project in Artificial Intelligence.",
+      "github_description": "",
+      "category": "Artificial Intelligence",
+      "topics": [
+        "deep-learning",
+        "gan",
+        "generative-adversarial-network",
+        "image-to-image",
+        "tensorflow"
+      ],
+      "github_topics": [
+        "deep-learning",
+        "gan",
+        "generative-adversarial-network",
+        "image-to-image",
+        "tensorflow"
+      ],
+      "aip_tags": [
+        "deep-learning",
+        "gan",
+        "generative-adversarial-network",
+        "image-to-image",
+        "tensorflow"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-07T15:22:59Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-07T15:22:59Z",
+        "source_commit_sha": "2c1780ae4ce541d5abb9b8a3bd5976a9ab3bfb29",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "jtoy/awesome-tensorflow",
+        "source_url": "https://github.com/jtoy/awesome-tensorflow"
+      }
+    },
+    {
       "repository_id": 1154619863,
       "name": "Voxray",
       "url": "https://github.com/Voxray-AI/Voxray",
@@ -3987,6 +4248,43 @@
         "source_license": "MIT",
         "discovered_at": "2026-12-05T15:42:49Z",
         "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 55826596,
+      "name": "Weakly_detector",
+      "url": "https://github.com/jazzsaxmafia/Weakly_detector",
+      "description": "Public GitHub software project in Artificial Intelligence.",
+      "github_description": "",
+      "category": "Artificial Intelligence",
+      "topics": [
+        "open-source"
+      ],
+      "github_topics": [
+        "open-source"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-07T15:22:59Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-07T15:22:59Z",
+        "source_commit_sha": "2c1780ae4ce541d5abb9b8a3bd5976a9ab3bfb29",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "jtoy/awesome-tensorflow",
+        "source_url": "https://github.com/jtoy/awesome-tensorflow"
       }
     },
     {

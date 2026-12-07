@@ -2,6 +2,11 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [dotenv](https://github.com/shyiko/dotenv) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
+- [dotsindicator](https://github.com/tommybuonomo/dotsindicator) — Mobile Applications — Public GitHub software project in Mobile Applications.
+- [download-artifact](https://github.com/actions/download-artifact) — Other Software — Public GitHub software project in Other Software.
+- [drill](https://github.com/apache/drill) — Data and Databases — Public GitHub software project in Data and Databases.
+- [druid](https://github.com/apache/druid) — Data and Databases — Public GitHub software project in Data and Databases.
 - [dvcs-ripper](https://github.com/kost/dvcs-ripper) — Web Applications — Rip web accessible (distributed) version control systems: SVN/GIT/HG...
 - [easy-batch](https://github.com/j-easy/easy-batch) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [EasyEntityToDTO](https://github.com/Marcel091004/EasyEntityToDTO) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
@@ -97,8 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [go-jwt](https://github.com/pardnchiu/go-jwt) — Libraries and Frameworks — (module) A Go JWT authentication library with refresh token rotation, Redis-backed revocation, and Gin middleware
 - [go-jwt](https://github.com/deatil/go-jwt) — Web Applications — A JWT (JSON Web Token) library for Go.
 - [go-micro](https://github.com/micro/go-micro) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
-- [go-mpris](https://github.com/leberKleber/go-mpris) — Other Software — go mpris implementation
-- [go-opus](https://github.com/tphakala/go-opus) — Multimedia — Pure-Go Opus codec (RFC 6716), zero cgo. A bit-exact port of libopus, differential-tested against the C reference: the decoder passes all 12 RFC conformance vectors, and the CELT encoder produces byte-identical packets.
-- [go-resample](https://github.com/gojargo/go-resample) — Multimedia — Pure-Go high-quality audio sample-rate converter
-- [go-wav](https://github.com/tphakala/go-wav) — Multimedia — Pure-Go WAV/RIFF reader and writer with RF64 and BW64 support for files past 4 GiB
-- [go-zero](https://github.com/zeromicro/go-zero) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.

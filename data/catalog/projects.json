@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T15:19:19Z",
+  "generated_at": "2026-12-07T15:23:19Z",
   "projects": [
     {
       "repository_id": 976661020,
@@ -33043,6 +33043,302 @@
         "open-source"
       ],
       "url": "https://github.com/gb-archive/gambatte",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-07T15:22:59Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Artificial Intelligence",
+      "description": "Public GitHub software project in Artificial Intelligence.",
+      "name": "text-to-image",
+      "owner_id": 10713581,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-07T15:22:59Z",
+        "source_commit_sha": "2c1780ae4ce541d5abb9b8a3bd5976a9ab3bfb29",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "jtoy/awesome-tensorflow",
+        "source_url": "https://github.com/jtoy/awesome-tensorflow"
+      },
+      "repository_id": 72644375,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "gan",
+        "tensorflow",
+        "tensorlayer",
+        "text-to-image"
+      ],
+      "url": "https://github.com/zsdonghao/text-to-image",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-07T15:22:59Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Artificial Intelligence",
+      "description": "Public GitHub software project in Artificial Intelligence.",
+      "name": "Unsup-Im2Im",
+      "owner_id": 10713581,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-07T15:22:59Z",
+        "source_commit_sha": "2c1780ae4ce541d5abb9b8a3bd5976a9ab3bfb29",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "jtoy/awesome-tensorflow",
+        "source_url": "https://github.com/jtoy/awesome-tensorflow"
+      },
+      "repository_id": 76729432,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "deep-learning",
+        "gan",
+        "generative-adversarial-network",
+        "image-to-image",
+        "tensorflow"
+      ],
+      "url": "https://github.com/zsdonghao/Unsup-Im2Im",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-07T15:22:59Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "CycleGAN_Tensorlayer",
+      "owner_id": 5254259,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-07T15:22:59Z",
+        "source_commit_sha": "2c1780ae4ce541d5abb9b8a3bd5976a9ab3bfb29",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "jtoy/awesome-tensorflow",
+        "source_url": "https://github.com/jtoy/awesome-tensorflow"
+      },
+      "repository_id": 104489821,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "cyclegan",
+        "gan",
+        "resize-convolution",
+        "tensorlayer"
+      ],
+      "url": "https://github.com/luoxier/CycleGAN_Tensorlayer",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-07T15:22:59Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Artificial Intelligence",
+      "description": "Public GitHub software project in Artificial Intelligence.",
+      "name": "DAGAN",
+      "owner_id": 32261543,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-07T15:22:59Z",
+        "source_commit_sha": "2c1780ae4ce541d5abb9b8a3bd5976a9ab3bfb29",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "jtoy/awesome-tensorflow",
+        "source_url": "https://github.com/jtoy/awesome-tensorflow"
+      },
+      "repository_id": 114147603,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "computer-vision",
+        "deep-learning",
+        "generative-adversarial-network",
+        "mri-reconstruction"
+      ],
+      "url": "https://github.com/tensorlayer/DAGAN",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-07T15:22:59Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "colornet",
+      "owner_id": 16557697,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-07T15:22:59Z",
+        "source_commit_sha": "2c1780ae4ce541d5abb9b8a3bd5976a9ab3bfb29",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "jtoy/awesome-tensorflow",
+        "source_url": "https://github.com/jtoy/awesome-tensorflow"
+      },
+      "repository_id": 56582693,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "open-source"
+      ],
+      "url": "https://github.com/pavelgonchar/colornet",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-07T15:22:59Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Artificial Intelligence",
+      "description": "Public GitHub software project in Artificial Intelligence.",
+      "name": "show_attend_and_tell.tensorflow",
+      "owner_id": 8408608,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-07T15:22:59Z",
+        "source_commit_sha": "2c1780ae4ce541d5abb9b8a3bd5976a9ab3bfb29",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "jtoy/awesome-tensorflow",
+        "source_url": "https://github.com/jtoy/awesome-tensorflow"
+      },
+      "repository_id": 46280894,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "open-source"
+      ],
+      "url": "https://github.com/jazzsaxmafia/show_attend_and_tell.tensorflow",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-07T15:22:59Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Artificial Intelligence",
+      "description": "Public GitHub software project in Artificial Intelligence.",
+      "name": "Weakly_detector",
+      "owner_id": 8408608,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-07T15:22:59Z",
+        "source_commit_sha": "2c1780ae4ce541d5abb9b8a3bd5976a9ab3bfb29",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "jtoy/awesome-tensorflow",
+        "source_url": "https://github.com/jtoy/awesome-tensorflow"
+      },
+      "repository_id": 55826596,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "open-source"
+      ],
+      "url": "https://github.com/jazzsaxmafia/Weakly_detector",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-07T15:22:59Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Artificial Intelligence",
+      "description": "Public GitHub software project in Artificial Intelligence.",
+      "name": "dcn.tf",
+      "owner_id": 8408608,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-07T15:22:59Z",
+        "source_commit_sha": "2c1780ae4ce541d5abb9b8a3bd5976a9ab3bfb29",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "jtoy/awesome-tensorflow",
+        "source_url": "https://github.com/jtoy/awesome-tensorflow"
+      },
+      "repository_id": 58010782,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "open-source"
+      ],
+      "url": "https://github.com/jazzsaxmafia/dcn.tf",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-07T15:22:59Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Artificial Intelligence",
+      "description": "Public GitHub software project in Artificial Intelligence.",
+      "name": "tensorflow_hmm",
+      "owner_id": 29542,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-07T15:22:59Z",
+        "source_commit_sha": "2c1780ae4ce541d5abb9b8a3bd5976a9ab3bfb29",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "jtoy/awesome-tensorflow",
+        "source_url": "https://github.com/jtoy/awesome-tensorflow"
+      },
+      "repository_id": 53764752,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "hmm",
+        "tensorflow",
+        "tensorflow-hmm",
+        "viterbi"
+      ],
+      "url": "https://github.com/dwiel/tensorflow_hmm",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-07T15:22:59Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Education",
+      "description": "Public GitHub software project in Education.",
+      "name": "DeepOSM",
+      "owner_id": 113243,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-07T15:22:59Z",
+        "source_commit_sha": "2c1780ae4ce541d5abb9b8a3bd5976a9ab3bfb29",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "jtoy/awesome-tensorflow",
+        "source_url": "https://github.com/jtoy/awesome-tensorflow"
+      },
+      "repository_id": 51717338,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "education"
+      ],
+      "url": "https://github.com/trailbehind/DeepOSM",
       "verification_status": "Discovered"
     }
   ]
