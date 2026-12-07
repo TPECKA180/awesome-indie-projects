@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T15:17:19Z",
+  "generated_at": "2026-12-07T15:19:19Z",
   "category": "Other Software",
   "offset": 0,
-  "count": 287,
+  "count": 292,
   "projects": [
     {
       "repository_id": 132848090,
@@ -632,6 +632,43 @@
         "source_license": "CC0-1.0",
         "source_repository": "chentsulin/awesome-graphql",
         "source_url": "https://github.com/chentsulin/awesome-graphql"
+      }
+    },
+    {
+      "repository_id": 67873744,
+      "name": "Assembler",
+      "url": "https://github.com/ulrikdamm/Assembler",
+      "description": "Public GitHub software project in Other Software.",
+      "github_description": "",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "github_topics": [
+        "open-source"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-07T15:18:59Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-07T15:18:59Z",
+        "source_commit_sha": "ce51ba2f7c6e44d8e4018379e07b205e3bfcd023",
+        "source_file": "README.md",
+        "source_license": "GPL-3.0",
+        "source_repository": "gbdev/awesome-gbdev",
+        "source_url": "https://github.com/gbdev/awesome-gbdev"
       }
     },
     {
@@ -1324,6 +1361,55 @@
         "source_license": "CC-BY-SA-4.0",
         "discovered_at": "2026-12-05T15:28:48Z",
         "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 60131146,
+      "name": "binjgb",
+      "url": "https://github.com/binji/binjgb",
+      "description": "Public GitHub software project in Other Software.",
+      "github_description": "",
+      "category": "Other Software",
+      "topics": [
+        "emulator",
+        "gameboy",
+        "gameboy-emulator",
+        "gb-emulator",
+        "wasm"
+      ],
+      "github_topics": [
+        "emulator",
+        "gameboy",
+        "gameboy-emulator",
+        "gb-emulator",
+        "wasm"
+      ],
+      "aip_tags": [
+        "emulator",
+        "gameboy",
+        "gameboy-emulator",
+        "gb-emulator",
+        "wasm"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-07T15:18:59Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-07T15:18:59Z",
+        "source_commit_sha": "ce51ba2f7c6e44d8e4018379e07b205e3bfcd023",
+        "source_file": "README.md",
+        "source_license": "GPL-3.0",
+        "source_repository": "gbdev/awesome-gbdev",
+        "source_url": "https://github.com/gbdev/awesome-gbdev"
       }
     },
     {
@@ -3489,6 +3575,43 @@
       }
     },
     {
+      "repository_id": 383616287,
+      "name": "gambatte",
+      "url": "https://github.com/gb-archive/gambatte",
+      "description": "Public GitHub software project in Other Software.",
+      "github_description": "",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "github_topics": [
+        "open-source"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-07T15:18:59Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-07T15:18:59Z",
+        "source_commit_sha": "ce51ba2f7c6e44d8e4018379e07b205e3bfcd023",
+        "source_file": "README.md",
+        "source_license": "GPL-3.0",
+        "source_repository": "gbdev/awesome-gbdev",
+        "source_url": "https://github.com/gbdev/awesome-gbdev"
+      }
+    },
+    {
       "repository_id": 573396262,
       "name": "gameboy-doctor",
       "url": "https://github.com/robert/gameboy-doctor",
@@ -3555,6 +3678,92 @@
       "provenance": {
         "classification_version": "1.1.7",
         "discovered_at": "2026-12-06T18:11:14Z",
+        "source_commit_sha": "ce51ba2f7c6e44d8e4018379e07b205e3bfcd023",
+        "source_file": "README.md",
+        "source_license": "GPL-3.0",
+        "source_repository": "gbdev/awesome-gbdev",
+        "source_url": "https://github.com/gbdev/awesome-gbdev"
+      }
+    },
+    {
+      "repository_id": 21670740,
+      "name": "gbasm",
+      "url": "https://github.com/BonsaiDen/gbasm",
+      "description": "Public GitHub software project in Other Software.",
+      "github_description": "",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "github_topics": [
+        "open-source"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-07T15:18:59Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-07T15:18:59Z",
+        "source_commit_sha": "ce51ba2f7c6e44d8e4018379e07b205e3bfcd023",
+        "source_file": "README.md",
+        "source_license": "GPL-3.0",
+        "source_repository": "gbdev/awesome-gbdev",
+        "source_url": "https://github.com/gbdev/awesome-gbdev"
+      }
+    },
+    {
+      "repository_id": 278456151,
+      "name": "gbdk-go",
+      "url": "https://github.com/akatsuki105/gbdk-go",
+      "description": "Public GitHub software project in Other Software.",
+      "github_description": "",
+      "category": "Other Software",
+      "topics": [
+        "gameboy",
+        "gbdev",
+        "gbdk",
+        "go",
+        "golang"
+      ],
+      "github_topics": [
+        "gameboy",
+        "gbdev",
+        "gbdk",
+        "go",
+        "golang"
+      ],
+      "aip_tags": [
+        "gameboy",
+        "gbdev",
+        "gbdk",
+        "go",
+        "golang"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-07T15:18:59Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-07T15:18:59Z",
         "source_commit_sha": "ce51ba2f7c6e44d8e4018379e07b205e3bfcd023",
         "source_file": "README.md",
         "source_license": "GPL-3.0",

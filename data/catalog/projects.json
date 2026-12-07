@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T15:17:19Z",
+  "generated_at": "2026-12-07T15:19:19Z",
   "projects": [
     {
       "repository_id": 976661020,
@@ -32737,6 +32737,312 @@
         "psql"
       ],
       "url": "https://github.com/balajz/pgxcli",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-07T15:18:59Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Games",
+      "description": "Public GitHub software project in Games.",
+      "name": "gbforth",
+      "owner_id": 38763717,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-07T15:18:59Z",
+        "source_commit_sha": "ce51ba2f7c6e44d8e4018379e07b205e3bfcd023",
+        "source_file": "README.md",
+        "source_license": "GPL-3.0",
+        "source_repository": "gbdev/awesome-gbdev",
+        "source_url": "https://github.com/gbdev/awesome-gbdev"
+      },
+      "repository_id": 131185431,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "dmg",
+        "forth",
+        "game-development",
+        "gameboy",
+        "retro"
+      ],
+      "url": "https://github.com/ams-hackers/gbforth",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-07T15:18:59Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "gbasm",
+      "owner_id": 124674,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-07T15:18:59Z",
+        "source_commit_sha": "ce51ba2f7c6e44d8e4018379e07b205e3bfcd023",
+        "source_file": "README.md",
+        "source_license": "GPL-3.0",
+        "source_repository": "gbdev/awesome-gbdev",
+        "source_url": "https://github.com/gbdev/awesome-gbdev"
+      },
+      "repository_id": 21670740,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "open-source"
+      ],
+      "url": "https://github.com/BonsaiDen/gbasm",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-07T15:18:59Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "Assembler",
+      "owner_id": 404118,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-07T15:18:59Z",
+        "source_commit_sha": "ce51ba2f7c6e44d8e4018379e07b205e3bfcd023",
+        "source_file": "README.md",
+        "source_license": "GPL-3.0",
+        "source_repository": "gbdev/awesome-gbdev",
+        "source_url": "https://github.com/gbdev/awesome-gbdev"
+      },
+      "repository_id": 67873744,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "open-source"
+      ],
+      "url": "https://github.com/ulrikdamm/Assembler",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-07T15:18:59Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "gbdk-go",
+      "owner_id": 37920078,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-07T15:18:59Z",
+        "source_commit_sha": "ce51ba2f7c6e44d8e4018379e07b205e3bfcd023",
+        "source_file": "README.md",
+        "source_license": "GPL-3.0",
+        "source_repository": "gbdev/awesome-gbdev",
+        "source_url": "https://github.com/gbdev/awesome-gbdev"
+      },
+      "repository_id": 278456151,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "gameboy",
+        "gbdev",
+        "gbdk",
+        "go",
+        "golang"
+      ],
+      "url": "https://github.com/akatsuki105/gbdk-go",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-07T15:18:59Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Hardware and Embedded",
+      "description": "Public GitHub software project in Hardware and Embedded.",
+      "name": "rust-gb",
+      "owner_id": 33383685,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-07T15:18:59Z",
+        "source_commit_sha": "ce51ba2f7c6e44d8e4018379e07b205e3bfcd023",
+        "source_file": "README.md",
+        "source_license": "GPL-3.0",
+        "source_repository": "gbdev/awesome-gbdev",
+        "source_url": "https://github.com/gbdev/awesome-gbdev"
+      },
+      "repository_id": 855346786,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "8-bit",
+        "embedded",
+        "game-boy",
+        "game-development",
+        "gameboy"
+      ],
+      "url": "https://github.com/zlfn/rust-gb",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-07T15:18:59Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Games",
+      "description": "Public GitHub software project in Games.",
+      "name": "SameBoy",
+      "owner_id": 2345928,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-07T15:18:59Z",
+        "source_commit_sha": "ce51ba2f7c6e44d8e4018379e07b205e3bfcd023",
+        "source_file": "README.md",
+        "source_license": "GPL-3.0",
+        "source_repository": "gbdev/awesome-gbdev",
+        "source_url": "https://github.com/gbdev/awesome-gbdev"
+      },
+      "repository_id": 55260928,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "emulator",
+        "gameboy",
+        "gameboy-color"
+      ],
+      "url": "https://github.com/LIJI32/SameBoy",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-07T15:18:59Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Games",
+      "description": "Public GitHub software project in Games.",
+      "name": "mooneye-gb",
+      "owner_id": 94033,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-07T15:18:59Z",
+        "source_commit_sha": "ce51ba2f7c6e44d8e4018379e07b205e3bfcd023",
+        "source_file": "README.md",
+        "source_license": "GPL-3.0",
+        "source_repository": "gbdev/awesome-gbdev",
+        "source_url": "https://github.com/gbdev/awesome-gbdev"
+      },
+      "repository_id": 28192577,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "emulator",
+        "game-boy",
+        "gameboy",
+        "gameboy-emulator",
+        "rust"
+      ],
+      "url": "https://github.com/Gekkio/mooneye-gb",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-07T15:18:59Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Games",
+      "description": "Public GitHub software project in Games.",
+      "name": "mgba",
+      "owner_id": 10085927,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-07T15:18:59Z",
+        "source_commit_sha": "ce51ba2f7c6e44d8e4018379e07b205e3bfcd023",
+        "source_file": "README.md",
+        "source_license": "GPL-3.0",
+        "source_repository": "gbdev/awesome-gbdev",
+        "source_url": "https://github.com/gbdev/awesome-gbdev"
+      },
+      "repository_id": 27788471,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "emulator",
+        "game-boy",
+        "game-boy-advance",
+        "game-boy-color",
+        "game-boy-emulator"
+      ],
+      "url": "https://github.com/mgba-emu/mgba",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-07T15:18:59Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "binjgb",
+      "owner_id": 1245315,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-07T15:18:59Z",
+        "source_commit_sha": "ce51ba2f7c6e44d8e4018379e07b205e3bfcd023",
+        "source_file": "README.md",
+        "source_license": "GPL-3.0",
+        "source_repository": "gbdev/awesome-gbdev",
+        "source_url": "https://github.com/gbdev/awesome-gbdev"
+      },
+      "repository_id": 60131146,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "emulator",
+        "gameboy",
+        "gameboy-emulator",
+        "gb-emulator",
+        "wasm"
+      ],
+      "url": "https://github.com/binji/binjgb",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-07T15:18:59Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "gambatte",
+      "owner_id": 33226824,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-07T15:18:59Z",
+        "source_commit_sha": "ce51ba2f7c6e44d8e4018379e07b205e3bfcd023",
+        "source_file": "README.md",
+        "source_license": "GPL-3.0",
+        "source_repository": "gbdev/awesome-gbdev",
+        "source_url": "https://github.com/gbdev/awesome-gbdev"
+      },
+      "repository_id": 383616287,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "open-source"
+      ],
+      "url": "https://github.com/gb-archive/gambatte",
       "verification_status": "Discovered"
     }
   ]

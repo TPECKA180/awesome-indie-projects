@@ -2,6 +2,8 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [dvcs-ripper](https://github.com/kost/dvcs-ripper) — Web Applications — Rip web accessible (distributed) version control systems: SVN/GIT/HG...
+- [easy-batch](https://github.com/j-easy/easy-batch) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [EasyEntityToDTO](https://github.com/Marcel091004/EasyEntityToDTO) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [echoCTF.RED](https://github.com/echoCTF/echoCTF.RED) — Security and Privacy — A platform to develop, run and administer CTF competitions. This is the online echoCTF.RED platform source code
 - [ehcache3](https://github.com/ehcache/ehcache3) — Other Software — Ehcache 3.x line
@@ -56,15 +58,19 @@ Generated from `data/catalog/projects.json`.
 - [fzf-marks](https://github.com/urbainvaes/fzf-marks) — Other Software — Public GitHub software project in Other Software.
 - [fzf-widgets](https://github.com/ytet5uy4/fzf-widgets) — Other Software — Public GitHub software project in Other Software.
 - [gaad](https://github.com/Comcast/gaad) — Multimedia — GAAD (Go Advanced Audio Decoder)
+- [gambatte](https://github.com/gb-archive/gambatte) — Other Software — Public GitHub software project in Other Software.
 - [game](https://github.com/xelenonz/game) — Games — ROP Wargame repository
 - [gameboy-doctor](https://github.com/robert/gameboy-doctor) — Other Software — Public GitHub software project in Other Software.
 - [Gameboy-MBC5-MBC1-Hybrid](https://github.com/insidegadgets/Gameboy-MBC5-MBC1-Hybrid) — Other Software — Public GitHub software project in Other Software.
 - [garph](https://github.com/stepci/garph) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [gb-hardware](https://github.com/Gekkio/gb-hardware) — Hardware and Embedded — Public GitHub software project in Hardware and Embedded.
+- [gbasm](https://github.com/BonsaiDen/gbasm) — Other Software — Public GitHub software project in Other Software.
 - [gbcam-rev-engineer](https://github.com/AntonioND/gbcam-rev-engineer) — Hardware and Embedded — Public GitHub software project in Hardware and Embedded.
 - [gbdk-2020](https://github.com/gbdk-2020/gbdk-2020) — Games — Public GitHub software project in Games.
+- [gbdk-go](https://github.com/akatsuki105/gbdk-go) — Other Software — Public GitHub software project in Other Software.
 - [gbdk\_playground](https://github.com/mrombout/gbdk_playground) — Other Software — Public GitHub software project in Other Software.
 - [gbe-plus](https://github.com/shonumi/gbe-plus) — Other Software — Public GitHub software project in Other Software.
+- [gbforth](https://github.com/ams-hackers/gbforth) — Games — Public GitHub software project in Games.
 - [gef](https://github.com/hugsy/gef) — Security and Privacy — GEF (GDB Enhanced Features) - a modern experience for GDB with advanced debugging capabilities for exploit devs & reverse engineers on Linux
 - [generator-jhipster](https://github.com/jhipster/generator-jhipster) — Web Applications — Public GitHub software project in Web Applications.
 - [genieacs-mcp](https://github.com/GeiserX/genieacs-mcp) — Other Software — MCP Server for GenieACS written in Go
@@ -96,9 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [go-resample](https://github.com/gojargo/go-resample) — Multimedia — Pure-Go high-quality audio sample-rate converter
 - [go-wav](https://github.com/tphakala/go-wav) — Multimedia — Pure-Go WAV/RIFF reader and writer with RF64 and BW64 support for files past 4 GiB
 - [go-zero](https://github.com/zeromicro/go-zero) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
-- [goa](https://github.com/goadesign/goa) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
-- [goai](https://github.com/zendev-sh/goai) — Artificial Intelligence — Go AI SDK, the Go way. One unified API across 21+ providers. Streaming, structured output, MCP support, stdlib only. Go AI SDK for AI applications inspired by Vercel AI SDK.
-- [goakt](https://github.com/Tochemey/goakt) — Libraries and Frameworks — \[Go\]Distributed Actor/Grain framework for Golang with goodies
-- [GoAudio](https://github.com/DylanMeeus/GoAudio) — Multimedia — Go tools for audio processing & creation 🎶
-- [gocue](https://github.com/iSerganov/gocue) — Developer Tools — CLI utility for fast calculation of track cue points, crossfade overlay, ReplayGain, loudness and more.
-- [godot](https://github.com/godotengine/godot) — Games — Public GitHub software project in Games.

@@ -2,6 +2,16 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [shardingsphere](https://github.com/apache/shardingsphere) — Data and Databases — Public GitHub software project in Data and Databases.
+- [sheet](https://github.com/oscardelben/sheet) — Other Software — Public GitHub software project in Other Software.
+- [shell-plus-plus](https://github.com/alexst07/shell-plus-plus) — Developer Tools — Public GitHub software project in Developer Tools.
+- [shellbags](https://github.com/williballenthin/shellbags) — Other Software — Cross-platform, open-source shellbag parser
+- [shellhistory](https://github.com/pawamoy/shellhistory) — Web Applications — Public GitHub software project in Web Applications.
+- [shenv](https://github.com/shenv/shenv) — Developer Tools — Public GitHub software project in Developer Tools.
+- [shml](https://github.com/odb/shml) — Developer Tools — Public GitHub software project in Developer Tools.
+- [show-attend-and-tell](https://github.com/yunjey/show-attend-and-tell) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
+- [Showkase](https://github.com/airbnb/Showkase) — Mobile Applications — Public GitHub software project in Mobile Applications.
+- [siddhi](https://github.com/siddhi-io/siddhi) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [simfinity.js](https://github.com/simtlix/simfinity.js) — Web Applications — Public GitHub software project in Web Applications.
 - [simple-openai](https://github.com/sashirestela/simple-openai) — Artificial Intelligence — A Java library to use the OpenAI Api in the simplest possible way.
 - [simpleci](https://github.com/lewbor/simpleci) — Other Software — Public GitHub software project in Other Software.
@@ -92,13 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [toolshref-tools](https://github.com/toolshref-tools/toolshref-tools) — Other Software — Whether you’re debugging, formatting, or converting something, our tools help you get it done quickly and without hassle.
 - [trino](https://github.com/trinodb/trino) — Data and Databases — Public GitHub software project in Data and Databases.
 - [triton](https://github.com/TritonDataCenter/triton) — Other Software — Public GitHub software project in Other Software.
-- [Triton](https://github.com/JonathanSalwan/Triton) — Libraries and Frameworks — Triton is a dynamic binary analysis library. Build your own program analysis tools, automate your reverse engineering, perform software verification or just emulate code.
-- [trpc-agent-go](https://github.com/trpc-group/trpc-agent-go) — Artificial Intelligence — A Go framework for building production agent systems with graph workflows, tools, memory, A2A, AG-UI, MCP, evaluation, and observability.
-- [type-graphql](https://github.com/MichalLytek/type-graphql) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
-- [UglifyJS](https://github.com/mishoo/UglifyJS) — Other Software — JavaScript parser / mangler / compressor / beautifier toolkit
-- [uncompyle](https://github.com/gstarnberger/uncompyle) — Other Software — Python decompiler
-- [undollar](https://github.com/xtyrrell/undollar) — Other Software — Public GitHub software project in Other Software.
-- [unplugin-icons](https://github.com/unplugin/unplugin-icons) — Other Software — Public GitHub software project in Other Software.
-- [upload-artifact](https://github.com/actions/upload-artifact) — Other Software — Public GitHub software project in Other Software.
-- [upload-release-asset](https://github.com/actions/upload-release-asset) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
-- [urql](https://github.com/urql-graphql/urql) — Other Software — Public GitHub software project in Other Software.

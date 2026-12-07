@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T15:17:19Z",
+  "generated_at": "2026-12-07T15:19:19Z",
   "category": "Games",
   "offset": 0,
-  "count": 16,
+  "count": 20,
   "projects": [
     {
       "repository_id": 161929146,
@@ -268,6 +268,55 @@
       }
     },
     {
+      "repository_id": 131185431,
+      "name": "gbforth",
+      "url": "https://github.com/ams-hackers/gbforth",
+      "description": "Public GitHub software project in Games.",
+      "github_description": "",
+      "category": "Games",
+      "topics": [
+        "dmg",
+        "forth",
+        "game-development",
+        "gameboy",
+        "retro"
+      ],
+      "github_topics": [
+        "dmg",
+        "forth",
+        "game-development",
+        "gameboy",
+        "retro"
+      ],
+      "aip_tags": [
+        "dmg",
+        "forth",
+        "game-development",
+        "gameboy",
+        "retro"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-07T15:18:59Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-07T15:18:59Z",
+        "source_commit_sha": "ce51ba2f7c6e44d8e4018379e07b205e3bfcd023",
+        "source_file": "README.md",
+        "source_license": "GPL-3.0",
+        "source_repository": "gbdev/awesome-gbdev",
+        "source_url": "https://github.com/gbdev/awesome-gbdev"
+      }
+    },
+    {
       "repository_id": 15634981,
       "name": "godot",
       "url": "https://github.com/godotengine/godot",
@@ -480,6 +529,104 @@
       }
     },
     {
+      "repository_id": 27788471,
+      "name": "mgba",
+      "url": "https://github.com/mgba-emu/mgba",
+      "description": "Public GitHub software project in Games.",
+      "github_description": "",
+      "category": "Games",
+      "topics": [
+        "emulator",
+        "game-boy",
+        "game-boy-advance",
+        "game-boy-color",
+        "game-boy-emulator"
+      ],
+      "github_topics": [
+        "emulator",
+        "game-boy",
+        "game-boy-advance",
+        "game-boy-color",
+        "game-boy-emulator"
+      ],
+      "aip_tags": [
+        "emulator",
+        "game-boy",
+        "game-boy-advance",
+        "game-boy-color",
+        "game-boy-emulator"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-07T15:18:59Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-07T15:18:59Z",
+        "source_commit_sha": "ce51ba2f7c6e44d8e4018379e07b205e3bfcd023",
+        "source_file": "README.md",
+        "source_license": "GPL-3.0",
+        "source_repository": "gbdev/awesome-gbdev",
+        "source_url": "https://github.com/gbdev/awesome-gbdev"
+      }
+    },
+    {
+      "repository_id": 28192577,
+      "name": "mooneye-gb",
+      "url": "https://github.com/Gekkio/mooneye-gb",
+      "description": "Public GitHub software project in Games.",
+      "github_description": "",
+      "category": "Games",
+      "topics": [
+        "emulator",
+        "game-boy",
+        "gameboy",
+        "gameboy-emulator",
+        "rust"
+      ],
+      "github_topics": [
+        "emulator",
+        "game-boy",
+        "gameboy",
+        "gameboy-emulator",
+        "rust"
+      ],
+      "aip_tags": [
+        "emulator",
+        "game-boy",
+        "gameboy",
+        "gameboy-emulator",
+        "rust"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-07T15:18:59Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-07T15:18:59Z",
+        "source_commit_sha": "ce51ba2f7c6e44d8e4018379e07b205e3bfcd023",
+        "source_file": "README.md",
+        "source_license": "GPL-3.0",
+        "source_repository": "gbdev/awesome-gbdev",
+        "source_url": "https://github.com/gbdev/awesome-gbdev"
+      }
+    },
+    {
       "repository_id": 7246636,
       "name": "pushpin",
       "url": "https://github.com/bwhitman/pushpin",
@@ -644,6 +791,49 @@
       "provenance": {
         "classification_version": "1.1.7",
         "discovered_at": "2026-12-06T18:11:14Z",
+        "source_commit_sha": "ce51ba2f7c6e44d8e4018379e07b205e3bfcd023",
+        "source_file": "README.md",
+        "source_license": "GPL-3.0",
+        "source_repository": "gbdev/awesome-gbdev",
+        "source_url": "https://github.com/gbdev/awesome-gbdev"
+      }
+    },
+    {
+      "repository_id": 55260928,
+      "name": "SameBoy",
+      "url": "https://github.com/LIJI32/SameBoy",
+      "description": "Public GitHub software project in Games.",
+      "github_description": "",
+      "category": "Games",
+      "topics": [
+        "emulator",
+        "gameboy",
+        "gameboy-color"
+      ],
+      "github_topics": [
+        "emulator",
+        "gameboy",
+        "gameboy-color"
+      ],
+      "aip_tags": [
+        "emulator",
+        "gameboy",
+        "gameboy-color"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-07T15:18:59Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-07T15:18:59Z",
         "source_commit_sha": "ce51ba2f7c6e44d8e4018379e07b205e3bfcd023",
         "source_file": "README.md",
         "source_license": "GPL-3.0",

@@ -48,6 +48,7 @@ Generated from `data/catalog/projects.json`.
 - [ArchUnit](https://github.com/TNG/ArchUnit) — Libraries and Frameworks — A Java architecture test library, to specify and assert architecture rules in plain Java
 - [arttime](https://github.com/poetaman/arttime) — Developer Tools — Public GitHub software project in Developer Tools.
 - [asmotor](https://github.com/asmotor/asmotor) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
+- [Assembler](https://github.com/ulrikdamm/Assembler) — Other Software — Public GitHub software project in Other Software.
 - [ast](https://github.com/att/ast) — Developer Tools — Public GitHub software project in Developer Tools.
 - [asyncmachine-go](https://github.com/pancsta/asyncmachine-go) — Other Software — state machine which runs code
 - [atlas](https://github.com/ariga/atlas) — Other Software — Public GitHub software project in Other Software.
@@ -89,6 +90,7 @@ Generated from `data/catalog/projects.json`.
 - [bdr](https://github.com/2ndQuadrant/bdr) — Web Applications — Public GitHub software project in Web Applications.
 - [beep](https://github.com/gopxl/beep) — Libraries and Frameworks — A little package that brings sound to any Go application. Suitable for playback and audio-processing.
 - [bettercap](https://github.com/bettercap/bettercap) — Security and Privacy — The Swiss Army knife for 802.11, BLE, HID, CAN-bus, IPv4 and IPv6 networks reconnaissance and MITM attacks.
+- [binjgb](https://github.com/binji/binjgb) — Other Software — Public GitHub software project in Other Software.
 - [binwalk](https://github.com/ReFirmLabs/binwalk) — Hardware and Embedded — Firmware Analysis Tool
 - [boilr](https://github.com/tmrts/boilr) — Developer Tools — Public GitHub software project in Developer Tools.
 - [BoofCV](https://github.com/lessthanoptimal/BoofCV) — Mobile Applications — Public GitHub software project in Mobile Applications.
@@ -100,5 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [broot](https://github.com/Canop/broot) — Other Software — Public GitHub software project in Other Software.
 - [browsh](https://github.com/browsh-org/browsh) — Other Software — Public GitHub software project in Other Software.
 - [buck2](https://github.com/meta/buck2) — Other Software — Build system, successor to Buck
-- [buku](https://github.com/jarun/buku) — Developer Tools — Public GitHub software project in Developer Tools.
-- [byte-buddy](https://github.com/raphw/byte-buddy) — Other Software — Runtime code generation for the Java virtual machine.

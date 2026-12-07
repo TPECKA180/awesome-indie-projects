@@ -2,7 +2,14 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [mealybug-tearoom-tests](https://github.com/mattcurrie/mealybug-tearoom-tests) — Games — Public GitHub software project in Games.
+- [media](https://github.com/androidx/media) — Mobile Applications — Public GitHub software project in Mobile Applications.
+- [medis](https://github.com/luin/medis) — Desktop Applications — Public GitHub software project in Desktop Applications.
+- [melange](https://github.com/pthm/melange) — Data and Databases — OpenFGA-to-PostgreSQL authorization compiler. Generates specialized SQL functions from .fga schemas that query your existing tables. Zero sync, always consistent.
+- [mellivora](https://github.com/Nakiami/mellivora) — Security and Privacy — Mellivora is a CTF engine written in PHP
+- [mercurius](https://github.com/mercurius-js/mercurius) — Other Software — Public GitHub software project in Other Software.
 - [metasploit-framework](https://github.com/rapid7/metasploit-framework) — Libraries and Frameworks — Metasploit Framework
+- [mgba](https://github.com/mgba-emu/mgba) — Games — Public GitHub software project in Games.
 - [micro-graphql-react](https://github.com/arackaf/micro-graphql-react) — Other Software — Public GitHub software project in Other Software.
 - [microconfig](https://github.com/microconfig/microconfig) — Other Software — Public GitHub software project in Other Software.
 - [min](https://github.com/minbrowser/min) — Security and Privacy — Public GitHub software project in Security and Privacy.
@@ -19,6 +26,7 @@ Generated from `data/catalog/projects.json`.
 - [modernizer-maven-plugin](https://github.com/gaul/modernizer-maven-plugin) — Other Software — Detect uses of legacy Java APIs
 - [molecule](https://github.com/cashapp/molecule) — Other Software — Public GitHub software project in Other Software.
 - [mongo-java-driver](https://github.com/mongodb/mongo-java-driver) — Data and Databases — Public GitHub software project in Data and Databases.
+- [mooneye-gb](https://github.com/Gekkio/mooneye-gb) — Games — Public GitHub software project in Games.
 - [motherfucking-ctf](https://github.com/andreafioraldi/motherfucking-ctf) — Security and Privacy — What do we say to JavaScript? Not today! motherfuckingwebsite.com inspired CTF platform.
 - [MotionBook](https://github.com/younatics/MotionBook) — Design — Public GitHub software project in Design.
 - [MPAndroidChart](https://github.com/PhilJay/MPAndroidChart) — Mobile Applications — Public GitHub software project in Mobile Applications.
@@ -94,11 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [pgbackup-sidecar](https://github.com/Musab520/pgbackup-sidecar) — Other Software — Public GitHub software project in Other Software.
 - [pgbackweb](https://github.com/eduardolat/pgbackweb) — Data and Databases — Public GitHub software project in Data and Databases.
 - [pgcli](https://github.com/dbcli/pgcli) — Data and Databases — Public GitHub software project in Data and Databases.
-- [pghoard](https://github.com/Aiven-Open/pghoard) — Other Software — Public GitHub software project in Other Software.
-- [pglookout](https://github.com/Aiven-Open/pglookout) — Other Software — Public GitHub software project in Other Software.
-- [pgrwl](https://github.com/pgrwl/pgrwl) — Data and Databases — Public GitHub software project in Data and Databases.
-- [pgweb](https://github.com/sosedoff/pgweb) — Other Software — Public GitHub software project in Other Software.
-- [pgxcli](https://github.com/balajz/pgxcli) — Data and Databases — Public GitHub software project in Data and Databases.
-- [phoenix](https://github.com/apache/phoenix) — Data and Databases — Public GitHub software project in Data and Databases.
-- [php-censor](https://github.com/php-censor/php-censor) — Other Software — Public GitHub software project in Other Software.
-- [phppgadmin](https://github.com/phppgadmin/phppgadmin) — Web Applications — Public GitHub software project in Web Applications.

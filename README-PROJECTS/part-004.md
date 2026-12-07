@@ -2,6 +2,12 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [goa](https://github.com/goadesign/goa) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
+- [goai](https://github.com/zendev-sh/goai) — Artificial Intelligence — Go AI SDK, the Go way. One unified API across 21+ providers. Streaming, structured output, MCP support, stdlib only. Go AI SDK for AI applications inspired by Vercel AI SDK.
+- [goakt](https://github.com/Tochemey/goakt) — Libraries and Frameworks — \[Go\]Distributed Actor/Grain framework for Golang with goodies
+- [GoAudio](https://github.com/DylanMeeus/GoAudio) — Multimedia — Go tools for audio processing & creation 🎶
+- [gocue](https://github.com/iSerganov/gocue) — Developer Tools — CLI utility for fast calculation of track cue points, crossfade overlay, ReplayGain, loudness and more.
+- [godot](https://github.com/godotengine/godot) — Games — Public GitHub software project in Games.
 - [gofr](https://github.com/gofr-dev/gofr) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [goiabada](https://github.com/leodip/goiabada) — Security and Privacy — Goiabada is an OAuth2 / OpenID Connect server written in Go.
 - [golem](https://github.com/abubakarsiddik31/golem) — Artificial Intelligence — Go-first framework for dependable AI agents: typed dependencies and outputs, explicit tools, composable models, observable runs
@@ -96,9 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [java-genai](https://github.com/googleapis/java-genai) — Artificial Intelligence — Google Gen AI Java SDK provides an interface for developers to integrate Google's generative models into their Java applications.
 - [java-operator-sdk](https://github.com/operator-framework/java-operator-sdk) — Libraries and Frameworks — Java SDK for building Kubernetes Operators
 - [java-sdk](https://github.com/modelcontextprotocol/java-sdk) — Libraries and Frameworks — The official Java SDK for Model Context Protocol servers and clients. Maintained in collaboration with Spring AI
-- [javacc](https://github.com/javacc/javacc) — Other Software — Public GitHub software project in Other Software.
-- [javacv](https://github.com/bytedeco/javacv) — Other Software — Public GitHub software project in Other Software.
-- [Javadoc-publisher.yml](https://github.com/MathieuSoysal/Javadoc-publisher.yml) — Other Software — Generate Javadoc from your maven/gradle project and deploy it with GitHub Page.
-- [javageci](https://github.com/verhas/javageci) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
-- [javassist](https://github.com/jboss-javassist/javassist) — Other Software — Java bytecode engineering toolkit
-- [jbock](https://github.com/jbock-java/jbock) — Other Software — Reflectionless command line parser

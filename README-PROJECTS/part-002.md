@@ -2,6 +2,8 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [buku](https://github.com/jarun/buku) — Developer Tools — Public GitHub software project in Developer Tools.
+- [byte-buddy](https://github.com/raphw/byte-buddy) — Other Software — Runtime code generation for the Java virtual machine.
 - [bytecode-viewer](https://github.com/Konloch/bytecode-viewer) — Mobile Applications — A Java 8+ Jar & Android APK Reverse Engineering Suite (Decompiler, Editor, Debugger & More)
 - [byteman](https://github.com/bytemanproject/byteman) — Other Software — Byteman Project main repo
 - [cache](https://github.com/actions/cache) — Other Software — Public GitHub software project in Other Software.
@@ -100,5 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [download-artifact](https://github.com/actions/download-artifact) — Other Software — Public GitHub software project in Other Software.
 - [drill](https://github.com/apache/drill) — Data and Databases — Public GitHub software project in Data and Databases.
 - [druid](https://github.com/apache/druid) — Data and Databases — Public GitHub software project in Data and Databases.
-- [dvcs-ripper](https://github.com/kost/dvcs-ripper) — Web Applications — Rip web accessible (distributed) version control systems: SVN/GIT/HG...
-- [easy-batch](https://github.com/j-easy/easy-batch) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.

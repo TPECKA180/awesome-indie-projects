@@ -2,6 +2,14 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [pghoard](https://github.com/Aiven-Open/pghoard) — Other Software — Public GitHub software project in Other Software.
+- [pglookout](https://github.com/Aiven-Open/pglookout) — Other Software — Public GitHub software project in Other Software.
+- [pgrwl](https://github.com/pgrwl/pgrwl) — Data and Databases — Public GitHub software project in Data and Databases.
+- [pgweb](https://github.com/sosedoff/pgweb) — Other Software — Public GitHub software project in Other Software.
+- [pgxcli](https://github.com/balajz/pgxcli) — Data and Databases — Public GitHub software project in Data and Databases.
+- [phoenix](https://github.com/apache/phoenix) — Data and Databases — Public GitHub software project in Data and Databases.
+- [php-censor](https://github.com/php-censor/php-censor) — Other Software — Public GitHub software project in Other Software.
+- [phppgadmin](https://github.com/phppgadmin/phppgadmin) — Web Applications — Public GitHub software project in Web Applications.
 - [piccolo\_admin](https://github.com/piccolo-orm/piccolo_admin) — Data and Databases — Public GitHub software project in Data and Databases.
 - [picocli](https://github.com/remkop/picocli) — Developer Tools — Picocli is a modern framework for building powerful, user-friendly, GraalVM-enabled command line apps with ease. It supports colors, autocompletion, subcommands, and more. In 1 source file so apps can include as source & avoid adding a depe
 - [picoCTF](https://github.com/CyLabAcademy/picoCTF) — Other Software — The platform used to run picoCTF 2019. (deprecated)
@@ -76,6 +84,8 @@ Generated from `data/catalog/projects.json`.
 - [run-book-template](https://github.com/SkeltonThatcher/run-book-template) — Other Software — Public GitHub software project in Other Software.
 - [runner](https://github.com/actions/runner) — Other Software — Public GitHub software project in Other Software.
 - [runner-images](https://github.com/actions/runner-images) — Other Software — Public GitHub software project in Other Software.
+- [rust-gb](https://github.com/zlfn/rust-gb) — Hardware and Embedded — Public GitHub software project in Hardware and Embedded.
+- [SameBoy](https://github.com/LIJI32/SameBoy) — Games — Public GitHub software project in Games.
 - [SameSuite](https://github.com/LIJI32/SameSuite) — Games — Public GitHub software project in Games.
 - [scalecube-services](https://github.com/scalecube/scalecube-services) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [SchemaCrawler](https://github.com/schemacrawler/SchemaCrawler) — Data and Databases — Public GitHub software project in Data and Databases.
@@ -92,13 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [setup-node](https://github.com/actions/setup-node) — Productivity — Public GitHub software project in Productivity.
 - [setup-python](https://github.com/actions/setup-python) — Productivity — Public GitHub software project in Productivity.
 - [shadow](https://github.com/GradleUp/shadow) — Other Software — Gradle plugin for creating fat/uber JARs, transforming files, relocating packages, and optimizing with R8/ProGuard. The Gradle counterpart to Maven Shade Plugin.
-- [shardingsphere](https://github.com/apache/shardingsphere) — Data and Databases — Public GitHub software project in Data and Databases.
-- [sheet](https://github.com/oscardelben/sheet) — Other Software — Public GitHub software project in Other Software.
-- [shell-plus-plus](https://github.com/alexst07/shell-plus-plus) — Developer Tools — Public GitHub software project in Developer Tools.
-- [shellbags](https://github.com/williballenthin/shellbags) — Other Software — Cross-platform, open-source shellbag parser
-- [shellhistory](https://github.com/pawamoy/shellhistory) — Web Applications — Public GitHub software project in Web Applications.
-- [shenv](https://github.com/shenv/shenv) — Developer Tools — Public GitHub software project in Developer Tools.
-- [shml](https://github.com/odb/shml) — Developer Tools — Public GitHub software project in Developer Tools.
-- [show-attend-and-tell](https://github.com/yunjey/show-attend-and-tell) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
-- [Showkase](https://github.com/airbnb/Showkase) — Mobile Applications — Public GitHub software project in Mobile Applications.
-- [siddhi](https://github.com/siddhi-io/siddhi) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.

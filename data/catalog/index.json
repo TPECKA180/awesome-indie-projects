@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T15:17:19Z",
-  "count": 851,
+  "generated_at": "2026-12-07T15:19:19Z",
+  "count": 861,
   "shard_size": 500,
   "categories": [
     {
@@ -80,22 +80,22 @@
     {
       "category": "Games",
       "slug": "games",
-      "count": 16,
+      "count": 20,
       "shards": [
         {
           "path": "data/catalog/shards/games-0001.json",
-          "count": 16
+          "count": 20
         }
       ]
     },
     {
       "category": "Hardware and Embedded",
       "slug": "hardware-and-embedded",
-      "count": 4,
+      "count": 5,
       "shards": [
         {
           "path": "data/catalog/shards/hardware-and-embedded-0001.json",
-          "count": 4
+          "count": 5
         }
       ]
     },
@@ -152,11 +152,11 @@
     {
       "category": "Other Software",
       "slug": "other-software",
-      "count": 287,
+      "count": 292,
       "shards": [
         {
           "path": "data/catalog/shards/other-software-0001.json",
-          "count": 287
+          "count": 292
         }
       ]
     },
