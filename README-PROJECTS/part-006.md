@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [MariaDB4j](https://github.com/vorburger/MariaDB4j) — Hardware and Embedded — Public GitHub software project in Hardware and Embedded.
 - [markdownlint](https://github.com/DavidAnson/markdownlint) — Other Software — Public GitHub software project in Other Software.
 - [marker](https://github.com/pindexis/marker) — Other Software — Public GitHub software project in Other Software.
 - [masscan](https://github.com/robertdavidgraham/masscan) — Other Software — TCP port scanner, spews SYN packets asynchronously, scanning entire Internet in under 5 minutes.
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [PathPicker](https://github.com/meta/PathPicker) — Developer Tools — Public GitHub software project in Developer Tools.
 - [patroni](https://github.com/patroni/patroni) — Other Software — Public GitHub software project in Other Software.
 - [pckr.nvim](https://github.com/lewis6991/pckr.nvim) — Developer Tools — Public GitHub software project in Developer Tools.
-- [pcollections](https://github.com/hrldcpr/pcollections) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.

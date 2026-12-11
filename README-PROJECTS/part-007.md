@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [pcollections](https://github.com/hrldcpr/pcollections) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [pdd](https://github.com/jarun/pdd) — Developer Tools — Public GitHub software project in Developer Tools.
 - [pear](https://github.com/holepunchto/pear) — Developer Tools — Public GitHub software project in Developer Tools.
 - [peda](https://github.com/longld/peda) — Other Software — PEDA - Python Exploit Development Assistance for GDB
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [rust-gb](https://github.com/zlfn/rust-gb) — Hardware and Embedded — Public GitHub software project in Hardware and Embedded.
 - [SameBoy](https://github.com/LIJI32/SameBoy) — Games — Public GitHub software project in Games.
 - [SameSuite](https://github.com/LIJI32/SameSuite) — Games — Public GitHub software project in Games.
-- [scalecube-services](https://github.com/scalecube/scalecube-services) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.

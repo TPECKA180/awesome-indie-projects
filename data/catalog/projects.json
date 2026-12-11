@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T19:01:05Z",
+  "generated_at": "2026-12-11T19:09:12Z",
   "projects": [
     {
       "repository_id": 976661020,
@@ -33682,6 +33682,53 @@
         "windows"
       ],
       "url": "https://github.com/Colligatio-org/Mallette"
+    },
+    {
+      "added_at": "2026-12-11T19:09:12Z",
+      "author_login": "alessio-locatelli",
+      "author_profile_url": "https://github.com/alessio-locatelli",
+      "author_user_id": 148966056,
+      "category": "Libraries and Frameworks",
+      "description": "A Python library that speeds up repeated PyMongo queries with client-side caching, using MongoDB change streams for automatic cache invalidation; especially useful for read-heavy applications.",
+      "github_description": "",
+      "github_topics": [
+        "asyncio",
+        "cache",
+        "caching",
+        "change-streams",
+        "client-side-caching",
+        "concurrency",
+        "database",
+        "mongodb",
+        "mongodb-change-streams",
+        "multiprocessing",
+        "performance",
+        "pymongo",
+        "python",
+        "query-cache"
+      ],
+      "languages": [
+        "Dockerfile",
+        "Just",
+        "Python",
+        "Rust",
+        "Shell"
+      ],
+      "license": {
+        "name": "Apache License 2.0",
+        "spdx_id": "Apache-2.0"
+      },
+      "name": "client-query-cache",
+      "repository_id": 746569994,
+      "status": "active",
+      "topics": [
+        "caching",
+        "change-streams",
+        "mongodb",
+        "pymongo",
+        "python"
+      ],
+      "url": "https://github.com/alessio-locatelli/client-query-cache"
     }
   ]
 }

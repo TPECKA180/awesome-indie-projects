@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [docker-maven-plugin](https://github.com/fabric8io/docker-maven-plugin) — Other Software — Maven plugin for running and creating Docker images
 - [dokimos](https://github.com/dokimos-dev/dokimos) — Artificial Intelligence — LLM and agent evaluation for Java & Kotlin. Runs in JUnit and CI. Spring AI, LangChain4j, Koog, Embabel, and any LLM client.
 - [domain-transfer-network](https://github.com/yunjey/domain-transfer-network) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
 - [doris](https://github.com/apache/doris) — Data and Databases — Public GitHub software project in Data and Databases.
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [go-githubauth](https://github.com/jferrl/go-githubauth) — Other Software — GitHub App authentication for Go: installation tokens, JWTs and PATs as oauth2.TokenSource, plus webhook signature verification and KMS/HSM signing
 - [go-guardian](https://github.com/shaj13/go-guardian) — Libraries and Frameworks — Go-Guardian is a golang library that provides a simple, clean, and idiomatic way to create powerful modern API and web authentication.
 - [go-iam](https://github.com/melvinodsa/go-iam) — Other Software — iam platform written in golang
-- [go-jose](https://github.com/go-jose/go-jose) — Other Software — An implementation of JOSE standards (JWE, JWS, JWT) in Go

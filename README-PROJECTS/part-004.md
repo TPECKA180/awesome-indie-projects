@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [go-jose](https://github.com/go-jose/go-jose) — Other Software — An implementation of JOSE standards (JWE, JWS, JWT) in Go
 - [go-jwt](https://github.com/pardnchiu/go-jwt) — Libraries and Frameworks — (module) A Go JWT authentication library with refresh token rotation, Redis-backed revocation, and Gin middleware
 - [go-jwt](https://github.com/deatil/go-jwt) — Web Applications — A JWT (JSON Web Token) library for Go.
 - [go-micro](https://github.com/micro/go-micro) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [jacoco](https://github.com/jacoco/jacoco) — Libraries and Frameworks — :microscope: Java Code Coverage Library
 - [jacop](https://github.com/radsz/jacop) — Other Software — Public GitHub software project in Other Software.
 - [jadx](https://github.com/skylot/jadx) — Mobile Applications — Dex to Java decompiler
-- [jamjet](https://github.com/jamjet-labs/jamjet) — Artificial Intelligence — The open-source safety layer for AI agents — block unsafe tool calls, require approval, enforce budgets, audit, replay.

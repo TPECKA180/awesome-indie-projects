@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [jamjet](https://github.com/jamjet-labs/jamjet) — Artificial Intelligence — The open-source safety layer for AI agents — block unsafe tool calls, require approval, enforce budgets, audit, replay.
 - [jansi](https://github.com/fusesource/jansi) — Libraries and Frameworks — Jansi is a small java library that allows you to use ANSI escape sequences to format your console output which works even on windows.
 - [janusgraph](https://github.com/JanusGraph/janusgraph) — Data and Databases — Public GitHub software project in Data and Databases.
 - [japicmp](https://github.com/siom79/japicmp) — Other Software — Comparison of two versions of a jar archive
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [Mallette](https://github.com/Colligatio-org/Mallette) — Developer Tools — An offline Windows toolbox that formats JSON, tests regular expressions, computes hashes and Base64, and converts timestamps, with no installation and no network calls.
 - [mapdb](https://github.com/jankotek/mapdb) — Data and Databases — Public GitHub software project in Data and Databases.
 - [mapstruct](https://github.com/mapstruct/mapstruct) — Other Software — An annotation processor for generating type-safe bean mappers
-- [MariaDB4j](https://github.com/vorburger/MariaDB4j) — Hardware and Embedded — Public GitHub software project in Hardware and Embedded.

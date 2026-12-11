@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T19:01:05Z",
+  "generated_at": "2026-12-11T19:09:12Z",
   "category": "Libraries and Frameworks",
   "offset": 0,
-  "count": 110,
+  "count": 111,
   "projects": [
     {
       "repository_id": 1180653673,
@@ -969,6 +969,61 @@
         "source_repository": "akullpp/awesome-java",
         "source_url": "https://github.com/akullpp/awesome-java"
       }
+    },
+    {
+      "repository_id": 746569994,
+      "name": "client-query-cache",
+      "url": "https://github.com/alessio-locatelli/client-query-cache",
+      "description": "A Python library that speeds up repeated PyMongo queries with client-side caching, using MongoDB change streams for automatic cache invalidation; especially useful for read-heavy applications.",
+      "github_description": "",
+      "category": "Libraries and Frameworks",
+      "topics": [
+        "caching",
+        "change-streams",
+        "mongodb",
+        "pymongo",
+        "python"
+      ],
+      "github_topics": [
+        "asyncio",
+        "cache",
+        "caching",
+        "change-streams",
+        "client-side-caching",
+        "concurrency",
+        "database",
+        "mongodb",
+        "mongodb-change-streams",
+        "multiprocessing",
+        "performance",
+        "pymongo",
+        "python",
+        "query-cache"
+      ],
+      "aip_tags": [
+        "caching",
+        "change-streams",
+        "mongodb",
+        "pymongo",
+        "python"
+      ],
+      "languages": [
+        "Dockerfile",
+        "Just",
+        "Python",
+        "Rust",
+        "Shell"
+      ],
+      "license": {
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
+      },
+      "status": "active",
+      "added_at": "2026-12-11T19:09:12Z",
+      "author_user_id": 148966056,
+      "author_login": "alessio-locatelli",
+      "author_profile_url": "https://github.com/alessio-locatelli",
+      "verification_status": "Owner Verified"
     },
     {
       "repository_id": 1151557572,
