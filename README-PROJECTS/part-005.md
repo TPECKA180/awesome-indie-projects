@@ -98,7 +98,7 @@ Generated from `data/catalog/projects.json`.
 - [mackup](https://github.com/lra/mackup) — Other Software — Public GitHub software project in Other Software.
 - [Maker](https://github.com/cojen/Maker) — Other Software — Cojen/Maker is a lightweight, full-featured, low-level dynamic Java class generator designed for ease of use.
 - [malgo](https://github.com/gen2brain/malgo) — Multimedia — Mini audio library
+- [Mallette](https://github.com/Colligatio-org/Mallette) — Developer Tools — An offline Windows toolbox that formats JSON, tests regular expressions, computes hashes and Base64, and converts timestamps, with no installation and no network calls.
 - [mapdb](https://github.com/jankotek/mapdb) — Data and Databases — Public GitHub software project in Data and Databases.
 - [mapstruct](https://github.com/mapstruct/mapstruct) — Other Software — An annotation processor for generating type-safe bean mappers
 - [MariaDB4j](https://github.com/vorburger/MariaDB4j) — Hardware and Embedded — Public GitHub software project in Hardware and Embedded.
-- [markdownlint](https://github.com/DavidAnson/markdownlint) — Other Software — Public GitHub software project in Other Software.

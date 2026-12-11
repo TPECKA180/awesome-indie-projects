@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T15:25:17Z",
+  "generated_at": "2026-12-11T19:01:05Z",
   "category": "Developer Tools",
   "offset": 0,
-  "count": 100,
+  "count": 101,
   "projects": [
     {
       "repository_id": 46560339,
@@ -2553,6 +2553,50 @@
         "source_repository": "alebcay/awesome-shell",
         "source_url": "https://github.com/alebcay/awesome-shell"
       }
+    },
+    {
+      "repository_id": 1489961253,
+      "name": "Mallette",
+      "url": "https://github.com/Colligatio-org/Mallette",
+      "description": "An offline Windows toolbox that formats JSON, tests regular expressions, computes hashes and Base64, and converts timestamps, with no installation and no network calls.",
+      "github_description": "",
+      "category": "Developer Tools",
+      "topics": [
+        "developer-tools",
+        "json",
+        "rust",
+        "win7",
+        "windows"
+      ],
+      "github_topics": [
+        "developer-tools",
+        "json",
+        "rust",
+        "win7",
+        "windows"
+      ],
+      "aip_tags": [
+        "developer-tools",
+        "json",
+        "rust",
+        "win7",
+        "windows"
+      ],
+      "languages": [
+        "PowerShell",
+        "Rust",
+        "Shell"
+      ],
+      "license": {
+        "spdx_id": "GPL-3.0",
+        "name": "GNU General Public License v3.0"
+      },
+      "status": "active",
+      "added_at": "2026-12-11T19:01:05Z",
+      "author_user_id": 234931168,
+      "author_login": "Colligatio-org",
+      "author_profile_url": "https://github.com/Colligatio-org",
+      "verification_status": "Owner Verified"
     },
     {
       "repository_id": 46186278,

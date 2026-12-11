@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [pdd](https://github.com/jarun/pdd) — Developer Tools — Public GitHub software project in Developer Tools.
 - [pear](https://github.com/holepunchto/pear) — Developer Tools — Public GitHub software project in Developer Tools.
 - [peda](https://github.com/longld/peda) — Other Software — PEDA - Python Exploit Development Assistance for GDB
 - [percol](https://github.com/mooz/percol) — Developer Tools — Public GitHub software project in Developer Tools.
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [SameBoy](https://github.com/LIJI32/SameBoy) — Games — Public GitHub software project in Games.
 - [SameSuite](https://github.com/LIJI32/SameSuite) — Games — Public GitHub software project in Games.
 - [scalecube-services](https://github.com/scalecube/scalecube-services) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
-- [SchemaCrawler](https://github.com/schemacrawler/SchemaCrawler) — Data and Databases — Public GitHub software project in Data and Databases.

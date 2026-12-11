@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T15:25:17Z",
+  "generated_at": "2026-12-11T19:01:05Z",
   "projects": [
     {
       "repository_id": 976661020,
@@ -33646,6 +33646,42 @@
       ],
       "url": "https://github.com/gre4ixin/ReduxUI",
       "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-11T19:01:05Z",
+      "author_login": "Colligatio-org",
+      "author_profile_url": "https://github.com/Colligatio-org",
+      "author_user_id": 234931168,
+      "category": "Developer Tools",
+      "description": "An offline Windows toolbox that formats JSON, tests regular expressions, computes hashes and Base64, and converts timestamps, with no installation and no network calls.",
+      "github_description": "",
+      "github_topics": [
+        "developer-tools",
+        "json",
+        "rust",
+        "win7",
+        "windows"
+      ],
+      "languages": [
+        "PowerShell",
+        "Rust",
+        "Shell"
+      ],
+      "license": {
+        "name": "GNU General Public License v3.0",
+        "spdx_id": "GPL-3.0"
+      },
+      "name": "Mallette",
+      "repository_id": 1489961253,
+      "status": "active",
+      "topics": [
+        "developer-tools",
+        "json",
+        "rust",
+        "win7",
+        "windows"
+      ],
+      "url": "https://github.com/Colligatio-org/Mallette"
     }
   ]
 }
