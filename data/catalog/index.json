@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T08:32:38Z",
-  "count": 984,
+  "generated_at": "2026-12-12T08:35:36Z",
+  "count": 994,
   "shard_size": 500,
   "categories": [
     {
@@ -30,11 +30,11 @@
     {
       "category": "Data and Databases",
       "slug": "data-and-databases",
-      "count": 91,
+      "count": 92,
       "shards": [
         {
           "path": "data/catalog/shards/data-and-databases-0001.json",
-          "count": 91
+          "count": 92
         }
       ]
     },
@@ -52,22 +52,22 @@
     {
       "category": "Desktop Applications",
       "slug": "desktop-applications",
-      "count": 18,
+      "count": 22,
       "shards": [
         {
           "path": "data/catalog/shards/desktop-applications-0001.json",
-          "count": 18
+          "count": 22
         }
       ]
     },
     {
       "category": "Developer Tools",
       "slug": "developer-tools",
-      "count": 114,
+      "count": 115,
       "shards": [
         {
           "path": "data/catalog/shards/developer-tools-0001.json",
-          "count": 114
+          "count": 115
         }
       ]
     },
@@ -96,11 +96,11 @@
     {
       "category": "Hardware and Embedded",
       "slug": "hardware-and-embedded",
-      "count": 5,
+      "count": 6,
       "shards": [
         {
           "path": "data/catalog/shards/hardware-and-embedded-0001.json",
-          "count": 5
+          "count": 6
         }
       ]
     },
@@ -157,11 +157,11 @@
     {
       "category": "Other Software",
       "slug": "other-software",
-      "count": 326,
+      "count": 327,
       "shards": [
         {
           "path": "data/catalog/shards/other-software-0001.json",
-          "count": 326
+          "count": 327
         }
       ]
     },
@@ -190,22 +190,22 @@
     {
       "category": "Security and Privacy",
       "slug": "security-and-privacy",
-      "count": 58,
+      "count": 59,
       "shards": [
         {
           "path": "data/catalog/shards/security-and-privacy-0001.json",
-          "count": 58
+          "count": 59
         }
       ]
     },
     {
       "category": "Web Applications",
       "slug": "web-applications",
-      "count": 34,
+      "count": 35,
       "shards": [
         {
           "path": "data/catalog/shards/web-applications-0001.json",
-          "count": 34
+          "count": 35
         }
       ]
     }

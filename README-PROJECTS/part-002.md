@@ -3,6 +3,7 @@
 Generated from `data/catalog/projects.json`.
 
 - [Beak](https://github.com/yonaskolb/Beak) — Developer Tools — Public GitHub software project in Developer Tools.
+- [beaker](https://github.com/beakerbrowser/beaker) — Desktop Applications — Public GitHub software project in Desktop Applications.
 - [beep](https://github.com/gopxl/beep) — Libraries and Frameworks — A little package that brings sound to any Go application. Suitable for playback and audio-processing.
 - [berrydb-desktop](https://github.com/berry-apps/berrydb-desktop) — Data and Databases — Public GitHub software project in Data and Databases.
 - [bettercap](https://github.com/bettercap/bettercap) — Security and Privacy — The Swiss Army knife for 802.11, BLE, HID, CAN-bus, IPv4 and IPv6 networks reconnaissance and MITM attacks.
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [dakera-go](https://github.com/Dakera-AI/dakera-go) — Artificial Intelligence — Go SDK for Dakera AI agent memory — self-hosted, 88.2% LoCoMo. Vectors, hybrid search, knowledge graphs, sessions.
 - [DCGAN](https://github.com/tensorlayer/DCGAN) — Other Software — Public GitHub software project in Other Software.
 - [dcn.tf](https://github.com/jazzsaxmafia/dcn.tf) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
-- [ddgr](https://github.com/jarun/ddgr) — Developer Tools — Public GitHub software project in Developer Tools.

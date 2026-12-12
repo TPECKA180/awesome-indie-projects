@@ -2,6 +2,16 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [text-to-image](https://github.com/zsdonghao/text-to-image) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
+- [the\_silver\_searcher](https://github.com/ggreer/the_silver_searcher) — Other Software — Public GitHub software project in Other Software.
+- [thefuck](https://github.com/nvbn/thefuck) — Developer Tools — Public GitHub software project in Developer Tools.
+- [thermal](https://github.com/jadmadi/thermal) — Developer Tools — Multi-agent terminal heatmap, token FinOps, workload replay, and verifiable receipts for 15+ agents
+- [thingscoop](https://github.com/agermanidis/thingscoop) — Other Software — Public GitHub software project in Other Software.
+- [ThreatMapper](https://github.com/deepfence/ThreatMapper) — Other Software — Public GitHub software project in Other Software.
+- [threeten-extra](https://github.com/ThreeTen/threeten-extra) — Other Software — Public GitHub software project in Other Software.
+- [Time4J](https://github.com/MenoData/Time4J) — Productivity — Public GitHub software project in Productivity.
+- [timefold-solver](https://github.com/TimefoldAI/timefold-solver) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
+- [tink-java](https://github.com/tink-crypto/tink-java) — Security and Privacy — Public GitHub software project in Security and Privacy.
 - [tldr-sh-client](https://github.com/raylee/tldr-sh-client) — Developer Tools — Public GitHub software project in Developer Tools.
 - [todo-vue](https://github.com/TODOvue/todo-vue) — Other Software — Public GitHub software project in Other Software.
 - [toolkit](https://github.com/actions/toolkit) — Other Software — Public GitHub software project in Other Software.

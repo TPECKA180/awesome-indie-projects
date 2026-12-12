@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T08:32:38Z",
+  "generated_at": "2026-12-12T08:35:36Z",
   "projects": [
     {
       "repository_id": 976661020,
@@ -36833,6 +36833,317 @@
         "typescript"
       ],
       "url": "https://github.com/actions/typescript-action",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-12T08:35:19Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Hardware and Embedded",
+      "description": "Public GitHub software project in Hardware and Embedded.",
+      "name": "smart-mirror",
+      "owner_id": 1198365,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:35:19Z",
+        "source_commit_sha": "8a8126103752fe4e47cc0aa36711286e58ba7864",
+        "source_file": "readme.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "sindresorhus/awesome-electron",
+        "source_url": "https://github.com/sindresorhus/awesome-electron"
+      },
+      "repository_id": 42341942,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "diy",
+        "home-automation",
+        "raspberry-pi",
+        "smart-home",
+        "voice-control"
+      ],
+      "url": "https://github.com/evancohen/smart-mirror",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-12T08:35:19Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Desktop Applications",
+      "description": "Public GitHub software project in Desktop Applications.",
+      "name": "beaker",
+      "owner_id": 22504804,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:35:19Z",
+        "source_commit_sha": "8a8126103752fe4e47cc0aa36711286e58ba7864",
+        "source_file": "readme.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "sindresorhus/awesome-electron",
+        "source_url": "https://github.com/sindresorhus/awesome-electron"
+      },
+      "repository_id": 59700207,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "beaker",
+        "browser",
+        "decentralized",
+        "electron",
+        "hypercore"
+      ],
+      "url": "https://github.com/beakerbrowser/beaker",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-12T08:35:19Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Security and Privacy",
+      "description": "Public GitHub software project in Security and Privacy.",
+      "name": "keeweb",
+      "owner_id": 18244763,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:35:19Z",
+        "source_commit_sha": "8a8126103752fe4e47cc0aa36711286e58ba7864",
+        "source_file": "readme.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "sindresorhus/awesome-electron",
+        "source_url": "https://github.com/sindresorhus/awesome-electron"
+      },
+      "repository_id": 44455683,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "electron",
+        "javascript",
+        "keepass",
+        "keeweb",
+        "password"
+      ],
+      "url": "https://github.com/keeweb/keeweb",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-12T08:35:19Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Desktop Applications",
+      "description": "Public GitHub software project in Desktop Applications.",
+      "name": "gitify",
+      "owner_id": 133795385,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:35:19Z",
+        "source_commit_sha": "8a8126103752fe4e47cc0aa36711286e58ba7864",
+        "source_file": "readme.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "sindresorhus/awesome-electron",
+        "source_url": "https://github.com/sindresorhus/awesome-electron"
+      },
+      "repository_id": 36029706,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "bitbucket",
+        "codeberg",
+        "electron",
+        "electron-menubar",
+        "forgejo"
+      ],
+      "url": "https://github.com/gitify-app/gitify",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-12T08:35:19Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "space-radar",
+      "owner_id": 314997,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:35:19Z",
+        "source_commit_sha": "8a8126103752fe4e47cc0aa36711286e58ba7864",
+        "source_file": "readme.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "sindresorhus/awesome-electron",
+        "source_url": "https://github.com/sindresorhus/awesome-electron"
+      },
+      "repository_id": 44453199,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "charts",
+        "diskspace",
+        "memory",
+        "space",
+        "visualization"
+      ],
+      "url": "https://github.com/zz85/space-radar",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-12T08:35:19Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Desktop Applications",
+      "description": "Public GitHub software project in Desktop Applications.",
+      "name": "desktop-app",
+      "owner_id": 6499273,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:35:19Z",
+        "source_commit_sha": "8a8126103752fe4e47cc0aa36711286e58ba7864",
+        "source_file": "readme.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "sindresorhus/awesome-electron",
+        "source_url": "https://github.com/sindresorhus/awesome-electron"
+      },
+      "repository_id": 24135832,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "desktop",
+        "electron",
+        "leanote",
+        "leanote-desktop"
+      ],
+      "url": "https://github.com/leanote/desktop-app",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-12T08:35:19Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Web Applications",
+      "description": "Public GitHub software project in Web Applications.",
+      "name": "loop-drop-app",
+      "owner_id": 66834,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:35:19Z",
+        "source_commit_sha": "8a8126103752fe4e47cc0aa36711286e58ba7864",
+        "source_file": "readme.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "sindresorhus/awesome-electron",
+        "source_url": "https://github.com/sindresorhus/awesome-electron"
+      },
+      "repository_id": 12895517,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "web"
+      ],
+      "url": "https://github.com/mmckegg/loop-drop-app",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-12T08:35:19Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Desktop Applications",
+      "description": "Public GitHub software project in Desktop Applications.",
+      "name": "pomodoro",
+      "owner_id": 6943514,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:35:19Z",
+        "source_commit_sha": "8a8126103752fe4e47cc0aa36711286e58ba7864",
+        "source_file": "readme.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "sindresorhus/awesome-electron",
+        "source_url": "https://github.com/sindresorhus/awesome-electron"
+      },
+      "repository_id": 43559489,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "macos",
+        "pomodoro",
+        "rust",
+        "tauri",
+        "timer"
+      ],
+      "url": "https://github.com/G07cha/pomodoro",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-12T08:35:19Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Developer Tools",
+      "description": "Public GitHub software project in Developer Tools.",
+      "name": "markright",
+      "owner_id": 688326,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:35:19Z",
+        "source_commit_sha": "8a8126103752fe4e47cc0aa36711286e58ba7864",
+        "source_file": "readme.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "sindresorhus/awesome-electron",
+        "source_url": "https://github.com/sindresorhus/awesome-electron"
+      },
+      "repository_id": 44099607,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "developer-tools"
+      ],
+      "url": "https://github.com/dvcrn/markright",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-12T08:35:19Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Data and Databases",
+      "description": "Public GitHub software project in Data and Databases.",
+      "name": "sqlectron",
+      "owner_id": 14129064,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:35:19Z",
+        "source_commit_sha": "8a8126103752fe4e47cc0aa36711286e58ba7864",
+        "source_file": "readme.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "sindresorhus/awesome-electron",
+        "source_url": "https://github.com/sindresorhus/awesome-electron"
+      },
+      "repository_id": 41959825,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "cross-database",
+        "cross-platform",
+        "database",
+        "electron",
+        "electron-app"
+      ],
+      "url": "https://github.com/sqlectron/sqlectron",
       "verification_status": "Discovered"
     }
   ]

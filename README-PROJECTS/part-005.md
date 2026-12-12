@@ -2,6 +2,9 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [gruvbox](https://github.com/morhetz/gruvbox) — Other Software — Public GitHub software project in Other Software.
+- [gson](https://github.com/google/gson) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
+- [guice](https://github.com/google/guice) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [gym\_torcs](https://github.com/ugo-nama-kun/gym_torcs) — Other Software — Public GitHub software project in Other Software.
 - [h2database](https://github.com/h2database/h2database) — Data and Databases — Public GitHub software project in Data and Databases.
 - [haaukins](https://github.com/aau-network-security/haaukins) — Games — A Highly Accessible and Automated Virtualization Platform for Security Education
@@ -99,6 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [jwt](https://github.com/golang-jwt/jwt) — Security and Privacy — Go implementation of JSON Web Tokens (JWT).
 - [jwt-auth](https://github.com/adam-hanna/jwt-auth) — Web Applications — This package provides json web token (jwt) middleware for goLang http servers
 - [jwx](https://github.com/lestrrat-go/jwx) — Security and Privacy — Complete implementation of JWx (Javascript Object Signing and Encryption/JOSE) technologies for Go. #golang #jwt #jws #jwk #jwe
-- [k](https://github.com/supercrabtree/k) — Other Software — Public GitHub software project in Other Software.
-- [k](https://github.com/lingtalfi/k) — Other Software — Public GitHub software project in Other Software.
-- [kaconf](https://github.com/mariomac/kaconf) — Other Software — Public GitHub software project in Other Software.

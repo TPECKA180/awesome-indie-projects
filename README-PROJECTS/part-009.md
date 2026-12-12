@@ -2,6 +2,13 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [shellhistory](https://github.com/pawamoy/shellhistory) — Web Applications — Public GitHub software project in Web Applications.
+- [shenv](https://github.com/shenv/shenv) — Developer Tools — Public GitHub software project in Developer Tools.
+- [shml](https://github.com/odb/shml) — Developer Tools — Public GitHub software project in Developer Tools.
+- [show-attend-and-tell](https://github.com/yunjey/show-attend-and-tell) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
+- [show\_attend\_and\_tell.tensorflow](https://github.com/jazzsaxmafia/show_attend_and_tell.tensorflow) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
+- [Showkase](https://github.com/airbnb/Showkase) — Mobile Applications — Public GitHub software project in Mobile Applications.
+- [siddhi](https://github.com/siddhi-io/siddhi) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [simfinity.js](https://github.com/simtlix/simfinity.js) — Web Applications — Public GitHub software project in Web Applications.
 - [simple-openai](https://github.com/sashirestela/simple-openai) — Artificial Intelligence — A Java library to use the OpenAI Api in the simplest possible way.
 - [simpleci](https://github.com/lewbor/simpleci) — Other Software — Public GitHub software project in Other Software.
@@ -12,12 +19,14 @@ Generated from `data/catalog/projects.json`.
 - [skytools-legacy](https://github.com/pgq/skytools-legacy) — Other Software — Public GitHub software project in Other Software.
 - [slugify](https://github.com/JabberShare/slugify) — Web Applications — Public GitHub software project in Web Applications.
 - [sman](https://github.com/tokozedg/sman) — Other Software — Public GitHub software project in Other Software.
+- [smart-mirror](https://github.com/evancohen/smart-mirror) — Hardware and Embedded — Public GitHub software project in Hardware and Embedded.
 - [SmartDeblur](https://github.com/Y-Vladimir/SmartDeblur) — Other Software — Restoration of defocused and blurred photos/images
 - [smooks](https://github.com/smooks/smooks) — Data and Databases — Public GitHub software project in Data and Databases.
 - [snip](https://github.com/edouard-claude/snip) — Developer Tools — CLI proxy that reduces LLM token usage by 60-90%. Declarative YAML filters for Claude Code, Cursor, Copilot, Gemini. rtk alternative in Go.
 - [snips](https://github.com/srijanshetty/snips) — Developer Tools — Public GitHub software project in Developer Tools.
 - [sonar-java](https://github.com/SonarSource/sonar-java) — Security and Privacy — :coffee: SonarSource Static Analyzer for Java Code Quality and Security
 - [sourcerer](https://github.com/xero/sourcerer) — Developer Tools — Public GitHub software project in Developer Tools.
+- [space-radar](https://github.com/zz85/space-radar) — Other Software — Public GitHub software project in Other Software.
 - [spark](https://github.com/holman/spark) — Developer Tools — Public GitHub software project in Developer Tools.
 - [spark.fish](https://github.com/jorgebucaran/spark.fish) — Other Software — Public GitHub software project in Other Software.
 - [spin](https://github.com/spinframework/spin) — Other Software — Public GitHub software project in Other Software.
@@ -33,6 +42,7 @@ Generated from `data/catalog/projects.json`.
 - [spring-data-dynamic-query](https://github.com/tdilber/spring-data-dynamic-query) — Data and Databases — Public GitHub software project in Data and Databases.
 - [spring-data-jpa-mongodb-expressions](https://github.com/mhewedy/spring-data-jpa-mongodb-expressions) — Data and Databases — Public GitHub software project in Data and Databases.
 - [sqladmin](https://github.com/smithyhq/sqladmin) — Web Applications — Public GitHub software project in Web Applications.
+- [sqlectron](https://github.com/sqlectron/sqlectron) — Data and Databases — Public GitHub software project in Data and Databases.
 - [sqlline](https://github.com/julianhyde/sqlline) — Data and Databases — Public GitHub software project in Data and Databases.
 - [sqlmap](https://github.com/sqlmapproject/sqlmap) — Data and Databases — Automatic SQL injection and database takeover tool
 - [squix](https://github.com/eduardofuncao/squix) — Data and Databases — Public GitHub software project in Data and Databases.
@@ -92,13 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [tere](https://github.com/mgunyho/tere) — Other Software — Public GitHub software project in Other Software.
 - [terminal-AdvancedNewFile](https://github.com/tanrax/terminal-AdvancedNewFile) — Other Software — Public GitHub software project in Other Software.
 - [tesla-microservice](https://github.com/otto-de/tesla-microservice) — Other Software — Public GitHub software project in Other Software.
-- [text-to-image](https://github.com/zsdonghao/text-to-image) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
-- [the\_silver\_searcher](https://github.com/ggreer/the_silver_searcher) — Other Software — Public GitHub software project in Other Software.
-- [thefuck](https://github.com/nvbn/thefuck) — Developer Tools — Public GitHub software project in Developer Tools.
-- [thermal](https://github.com/jadmadi/thermal) — Developer Tools — Multi-agent terminal heatmap, token FinOps, workload replay, and verifiable receipts for 15+ agents
-- [thingscoop](https://github.com/agermanidis/thingscoop) — Other Software — Public GitHub software project in Other Software.
-- [ThreatMapper](https://github.com/deepfence/ThreatMapper) — Other Software — Public GitHub software project in Other Software.
-- [threeten-extra](https://github.com/ThreeTen/threeten-extra) — Other Software — Public GitHub software project in Other Software.
-- [Time4J](https://github.com/MenoData/Time4J) — Productivity — Public GitHub software project in Productivity.
-- [timefold-solver](https://github.com/TimefoldAI/timefold-solver) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
-- [tink-java](https://github.com/tink-crypto/tink-java) — Security and Privacy — Public GitHub software project in Security and Privacy.

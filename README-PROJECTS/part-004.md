@@ -2,6 +2,8 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [fzf-widgets](https://github.com/ytet5uy4/fzf-widgets) — Other Software — Public GitHub software project in Other Software.
+- [gaad](https://github.com/Comcast/gaad) — Multimedia — GAAD (Go Advanced Audio Decoder)
 - [gambatte](https://github.com/gb-archive/gambatte) — Other Software — Public GitHub software project in Other Software.
 - [game](https://github.com/xelenonz/game) — Games — ROP Wargame repository
 - [gameboy-doctor](https://github.com/robert/gameboy-doctor) — Other Software — Public GitHub software project in Other Software.
@@ -27,6 +29,7 @@ Generated from `data/catalog/projects.json`.
 - [git-it-electron](https://github.com/jlord/git-it-electron) — Desktop Applications — Public GitHub software project in Desktop Applications.
 - [github-script](https://github.com/actions/github-script) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [github-vscode-theme](https://github.com/primer/github-vscode-theme) — Developer Tools — Public GitHub software project in Developer Tools.
+- [gitify](https://github.com/gitify-app/gitify) — Desktop Applications — Public GitHub software project in Desktop Applications.
 - [gitmux](https://github.com/arl/gitmux) — Developer Tools — Public GitHub software project in Developer Tools.
 - [glassfish-hk2](https://github.com/eclipse-ee4j/glassfish-hk2) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [gleann](https://github.com/tevfik/gleann) — Artificial Intelligence — A lightweight, high-performance AI/RAG workspace and autonomous agent framework implemented in Go. Inspired by the Leann RAG backend architecture
@@ -99,6 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [graphqurl](https://github.com/hasura/graphqurl) — Developer Tools — Public GitHub software project in Developer Tools.
 - [graymatter](https://github.com/angelnicolasc/graymatter) — Developer Tools — 30 sec to give your AI agents persistent memory. Reduce 90% token consumption while also maintaining quality.
 - [grok-1](https://github.com/xai-org/grok-1) — Other Software — Public GitHub software project in Other Software.
-- [gruvbox](https://github.com/morhetz/gruvbox) — Other Software — Public GitHub software project in Other Software.
-- [gson](https://github.com/google/gson) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
-- [guice](https://github.com/google/guice) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.

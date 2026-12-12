@@ -2,6 +2,13 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [portabase](https://github.com/Portabase/portabase) — Data and Databases — Public GitHub software project in Data and Databases.
+- [portaudio](https://github.com/gordonklaus/portaudio) — Libraries and Frameworks — Go bindings for the PortAudio audio I/O library
+- [postbird](https://github.com/Paxa/postbird) — Desktop Applications — Public GitHub software project in Desktop Applications.
+- [postgres-backup-oss](https://github.com/isaced/postgres-backup-oss) — Data and Databases — Public GitHub software project in Data and Databases.
+- [pothos](https://github.com/hayes/pothos) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
+- [presto](https://github.com/prestodb/presto) — Data and Databases — Public GitHub software project in Data and Databases.
+- [prettier-vscode](https://github.com/prettier/prettier-vscode) — Developer Tools — Public GitHub software project in Developer Tools.
 - [prettytensor](https://github.com/google/prettytensor) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
 - [prezto](https://github.com/sorin-ionescu/prezto) — Developer Tools — Public GitHub software project in Developer Tools.
 - [private-gpt](https://github.com/zylon-ai/private-gpt) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
@@ -95,10 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [sheet](https://github.com/oscardelben/sheet) — Other Software — Public GitHub software project in Other Software.
 - [shell-plus-plus](https://github.com/alexst07/shell-plus-plus) — Developer Tools — Public GitHub software project in Developer Tools.
 - [shellbags](https://github.com/williballenthin/shellbags) — Other Software — Cross-platform, open-source shellbag parser
-- [shellhistory](https://github.com/pawamoy/shellhistory) — Web Applications — Public GitHub software project in Web Applications.
-- [shenv](https://github.com/shenv/shenv) — Developer Tools — Public GitHub software project in Developer Tools.
-- [shml](https://github.com/odb/shml) — Developer Tools — Public GitHub software project in Developer Tools.
-- [show-attend-and-tell](https://github.com/yunjey/show-attend-and-tell) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
-- [show\_attend\_and\_tell.tensorflow](https://github.com/jazzsaxmafia/show_attend_and_tell.tensorflow) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
-- [Showkase](https://github.com/airbnb/Showkase) — Mobile Applications — Public GitHub software project in Mobile Applications.
-- [siddhi](https://github.com/siddhi-io/siddhi) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.

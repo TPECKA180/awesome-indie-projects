@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T08:32:38Z",
+  "generated_at": "2026-12-12T08:35:36Z",
   "category": "Desktop Applications",
   "offset": 0,
-  "count": 18,
+  "count": 22,
   "projects": [
     {
       "repository_id": 1088150246,
@@ -114,6 +114,55 @@
         "source_license": "CC0-1.0",
         "source_repository": "matteocrippa/awesome-swift",
         "source_url": "https://github.com/matteocrippa/awesome-swift"
+      }
+    },
+    {
+      "repository_id": 59700207,
+      "name": "beaker",
+      "url": "https://github.com/beakerbrowser/beaker",
+      "description": "Public GitHub software project in Desktop Applications.",
+      "github_description": "",
+      "category": "Desktop Applications",
+      "topics": [
+        "beaker",
+        "browser",
+        "decentralized",
+        "electron",
+        "hypercore"
+      ],
+      "github_topics": [
+        "beaker",
+        "browser",
+        "decentralized",
+        "electron",
+        "hypercore"
+      ],
+      "aip_tags": [
+        "beaker",
+        "browser",
+        "decentralized",
+        "electron",
+        "hypercore"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-12T08:35:19Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:35:19Z",
+        "source_commit_sha": "8a8126103752fe4e47cc0aa36711286e58ba7864",
+        "source_file": "readme.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "sindresorhus/awesome-electron",
+        "source_url": "https://github.com/sindresorhus/awesome-electron"
       }
     },
     {
@@ -264,6 +313,52 @@
       }
     },
     {
+      "repository_id": 24135832,
+      "name": "desktop-app",
+      "url": "https://github.com/leanote/desktop-app",
+      "description": "Public GitHub software project in Desktop Applications.",
+      "github_description": "",
+      "category": "Desktop Applications",
+      "topics": [
+        "desktop",
+        "electron",
+        "leanote",
+        "leanote-desktop"
+      ],
+      "github_topics": [
+        "desktop",
+        "electron",
+        "leanote",
+        "leanote-desktop"
+      ],
+      "aip_tags": [
+        "desktop",
+        "electron",
+        "leanote",
+        "leanote-desktop"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-12T08:35:19Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:35:19Z",
+        "source_commit_sha": "8a8126103752fe4e47cc0aa36711286e58ba7864",
+        "source_file": "readme.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "sindresorhus/awesome-electron",
+        "source_url": "https://github.com/sindresorhus/awesome-electron"
+      }
+    },
+    {
       "repository_id": 35256589,
       "name": "git-it-electron",
       "url": "https://github.com/jlord/git-it-electron",
@@ -293,6 +388,55 @@
       "provenance": {
         "classification_version": "1.1.7",
         "discovered_at": "2026-12-06T18:29:13Z",
+        "source_commit_sha": "8a8126103752fe4e47cc0aa36711286e58ba7864",
+        "source_file": "readme.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "sindresorhus/awesome-electron",
+        "source_url": "https://github.com/sindresorhus/awesome-electron"
+      }
+    },
+    {
+      "repository_id": 36029706,
+      "name": "gitify",
+      "url": "https://github.com/gitify-app/gitify",
+      "description": "Public GitHub software project in Desktop Applications.",
+      "github_description": "",
+      "category": "Desktop Applications",
+      "topics": [
+        "bitbucket",
+        "codeberg",
+        "electron",
+        "electron-menubar",
+        "forgejo"
+      ],
+      "github_topics": [
+        "bitbucket",
+        "codeberg",
+        "electron",
+        "electron-menubar",
+        "forgejo"
+      ],
+      "aip_tags": [
+        "bitbucket",
+        "codeberg",
+        "electron",
+        "electron-menubar",
+        "forgejo"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-12T08:35:19Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:35:19Z",
         "source_commit_sha": "8a8126103752fe4e47cc0aa36711286e58ba7864",
         "source_file": "readme.md",
         "source_license": "CC0-1.0",
@@ -631,6 +775,55 @@
         "source_license": "CC0-1.0",
         "source_repository": "matteocrippa/awesome-swift",
         "source_url": "https://github.com/matteocrippa/awesome-swift"
+      }
+    },
+    {
+      "repository_id": 43559489,
+      "name": "pomodoro",
+      "url": "https://github.com/G07cha/pomodoro",
+      "description": "Public GitHub software project in Desktop Applications.",
+      "github_description": "",
+      "category": "Desktop Applications",
+      "topics": [
+        "macos",
+        "pomodoro",
+        "rust",
+        "tauri",
+        "timer"
+      ],
+      "github_topics": [
+        "macos",
+        "pomodoro",
+        "rust",
+        "tauri",
+        "timer"
+      ],
+      "aip_tags": [
+        "macos",
+        "pomodoro",
+        "rust",
+        "tauri",
+        "timer"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-12T08:35:19Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:35:19Z",
+        "source_commit_sha": "8a8126103752fe4e47cc0aa36711286e58ba7864",
+        "source_file": "readme.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "sindresorhus/awesome-electron",
+        "source_url": "https://github.com/sindresorhus/awesome-electron"
       }
     },
     {

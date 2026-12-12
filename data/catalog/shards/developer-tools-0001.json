@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T08:32:38Z",
+  "generated_at": "2026-12-12T08:35:36Z",
   "category": "Developer Tools",
   "offset": 0,
-  "count": 114,
+  "count": 115,
   "projects": [
     {
       "repository_id": 46560339,
@@ -2809,6 +2809,43 @@
       "author_login": "Colligatio-org",
       "author_profile_url": "https://github.com/Colligatio-org",
       "verification_status": "Owner Verified"
+    },
+    {
+      "repository_id": 44099607,
+      "name": "markright",
+      "url": "https://github.com/dvcrn/markright",
+      "description": "Public GitHub software project in Developer Tools.",
+      "github_description": "",
+      "category": "Developer Tools",
+      "topics": [
+        "developer-tools"
+      ],
+      "github_topics": [
+        "developer-tools"
+      ],
+      "aip_tags": [
+        "developer-tools"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-12T08:35:19Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:35:19Z",
+        "source_commit_sha": "8a8126103752fe4e47cc0aa36711286e58ba7864",
+        "source_file": "readme.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "sindresorhus/awesome-electron",
+        "source_url": "https://github.com/sindresorhus/awesome-electron"
+      }
     },
     {
       "repository_id": 46186278,

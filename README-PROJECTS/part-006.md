@@ -2,9 +2,13 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [k](https://github.com/supercrabtree/k) — Other Software — Public GitHub software project in Other Software.
+- [k](https://github.com/lingtalfi/k) — Other Software — Public GitHub software project in Other Software.
+- [kaconf](https://github.com/mariomac/kaconf) — Other Software — Public GitHub software project in Other Software.
 - [KafClaw](https://github.com/KafClaw/KafClaw) — Artificial Intelligence — 🦾 Ultra-compact agent framework for Kafka in Go. Operate a distributed swarm.
 - [Kap](https://github.com/wulkano/Kap) — Desktop Applications — Public GitHub software project in Desktop Applications.
 - [keen-code](https://github.com/mochow13/keen-code) — Other Software — A context-aware terminal-based coding agent written in Go. Supports multiple-providers, MCPs, Subagents, Agent Skills, controllable tool output retention, hashline edits, and more.
+- [keeweb](https://github.com/keeweb/keeweb) — Security and Privacy — Public GitHub software project in Security and Privacy.
 - [keto](https://github.com/ory/keto) — Libraries and Frameworks — The most scalable and customizable permission server on the market. Fix your slow or broken permission system with Google's proven "Zanzibar" approach. Supports ACL, RBAC, and more. Written in Go, cloud native, headless, API-first. Availabl
 - [kitql](https://github.com/jycouet/kitql) — Other Software — Public GitHub software project in Other Software.
 - [Klakk](https://github.com/levindong2026/klakk-downloads) — Desktop Applications — Official downloads, checksums, and setup guides for Klakk, a keyboard sound app for Windows and macOS with a three-day trial and a one-time purchase per platform.
@@ -43,6 +47,7 @@ Generated from `data/catalog/projects.json`.
 - [loginsrv](https://github.com/qvest-digital/loginsrv) — Other Software — JWT login microservice with plugable backends such as OAuth2, Google, Github, htpasswd, osiam, ..
 - [lombok](https://github.com/projectlombok/lombok) — Other Software — Public GitHub software project in Other Software.
 - [Loop](https://github.com/Miserlou/Loop) — Other Software — Public GitHub software project in Other Software.
+- [loop-drop-app](https://github.com/mmckegg/loop-drop-app) — Web Applications — Public GitHub software project in Web Applications.
 - [lottie-android](https://github.com/airbnb/lottie-android) — Mobile Applications — Public GitHub software project in Mobile Applications.
 - [lowcharts](https://github.com/juan-leon/lowcharts) — Developer Tools — Public GitHub software project in Developer Tools.
 - [lstm-char-cnn-tensorflow](https://github.com/carpedm20/lstm-char-cnn-tensorflow) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
@@ -59,6 +64,7 @@ Generated from `data/catalog/projects.json`.
 - [MariaDB4j](https://github.com/vorburger/MariaDB4j) — Hardware and Embedded — Public GitHub software project in Hardware and Embedded.
 - [markdownlint](https://github.com/DavidAnson/markdownlint) — Other Software — Public GitHub software project in Other Software.
 - [marker](https://github.com/pindexis/marker) — Other Software — Public GitHub software project in Other Software.
+- [markright](https://github.com/dvcrn/markright) — Developer Tools — Public GitHub software project in Developer Tools.
 - [masscan](https://github.com/robertdavidgraham/masscan) — Other Software — TCP port scanner, spews SYN packets asynchronously, scanning entire Internet in under 5 minutes.
 - [material-components-android](https://github.com/material-components/material-components-android) — Mobile Applications — Public GitHub software project in Mobile Applications.
 - [MaterialDrawer](https://github.com/mikepenz/MaterialDrawer) — Mobile Applications — Public GitHub software project in Mobile Applications.
@@ -96,9 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [molecule](https://github.com/cashapp/molecule) — Other Software — Public GitHub software project in Other Software.
 - [mongo-java-driver](https://github.com/mongodb/mongo-java-driver) — Data and Databases — Public GitHub software project in Data and Databases.
 - [mooneye-gb](https://github.com/Gekkio/mooneye-gb) — Games — Public GitHub software project in Games.
-- [motherfucking-ctf](https://github.com/andreafioraldi/motherfucking-ctf) — Security and Privacy — What do we say to JavaScript? Not today! motherfuckingwebsite.com inspired CTF platform.
-- [MotionBook](https://github.com/younatics/MotionBook) — Design — Public GitHub software project in Design.
-- [MPAndroidChart](https://github.com/PhilJay/MPAndroidChart) — Mobile Applications — Public GitHub software project in Mobile Applications.
-- [mst-gql](https://github.com/mobxjs/mst-gql) — Other Software — Public GitHub software project in Other Software.
-- [murder](https://github.com/lg/murder) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
-- [murex](https://github.com/lmorg/murex) — Developer Tools — Public GitHub software project in Developer Tools.

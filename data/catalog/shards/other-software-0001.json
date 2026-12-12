@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T08:32:38Z",
+  "generated_at": "2026-12-12T08:35:36Z",
   "category": "Other Software",
   "offset": 0,
-  "count": 326,
+  "count": 327,
   "projects": [
     {
       "repository_id": 132848090,
@@ -11582,6 +11582,55 @@
         "source_license": "CC0-1.0",
         "discovered_at": "2026-12-05T15:37:49Z",
         "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 44453199,
+      "name": "space-radar",
+      "url": "https://github.com/zz85/space-radar",
+      "description": "Public GitHub software project in Other Software.",
+      "github_description": "",
+      "category": "Other Software",
+      "topics": [
+        "charts",
+        "diskspace",
+        "memory",
+        "space",
+        "visualization"
+      ],
+      "github_topics": [
+        "charts",
+        "diskspace",
+        "memory",
+        "space",
+        "visualization"
+      ],
+      "aip_tags": [
+        "charts",
+        "diskspace",
+        "memory",
+        "space",
+        "visualization"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-12T08:35:19Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:35:19Z",
+        "source_commit_sha": "8a8126103752fe4e47cc0aa36711286e58ba7864",
+        "source_file": "readme.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "sindresorhus/awesome-electron",
+        "source_url": "https://github.com/sindresorhus/awesome-electron"
       }
     },
     {

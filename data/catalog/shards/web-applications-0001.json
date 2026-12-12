@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T08:32:38Z",
+  "generated_at": "2026-12-12T08:35:36Z",
   "category": "Web Applications",
   "offset": 0,
-  "count": 34,
+  "count": 35,
   "projects": [
     {
       "repository_id": 267619299,
@@ -906,6 +906,43 @@
         "source_license": "GPL-3.0",
         "source_repository": "gbdev/awesome-gbdev",
         "source_url": "https://github.com/gbdev/awesome-gbdev"
+      }
+    },
+    {
+      "repository_id": 12895517,
+      "name": "loop-drop-app",
+      "url": "https://github.com/mmckegg/loop-drop-app",
+      "description": "Public GitHub software project in Web Applications.",
+      "github_description": "",
+      "category": "Web Applications",
+      "topics": [
+        "web"
+      ],
+      "github_topics": [
+        "web"
+      ],
+      "aip_tags": [
+        "web"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-12T08:35:19Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:35:19Z",
+        "source_commit_sha": "8a8126103752fe4e47cc0aa36711286e58ba7864",
+        "source_file": "readme.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "sindresorhus/awesome-electron",
+        "source_url": "https://github.com/sindresorhus/awesome-electron"
       }
     },
     {
