@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T19:09:12Z",
-  "count": 883,
+  "generated_at": "2026-12-12T07:25:18Z",
+  "count": 884,
   "shard_size": 500,
   "categories": [
     {
@@ -41,11 +41,11 @@
     {
       "category": "Design",
       "slug": "design",
-      "count": 7,
+      "count": 8,
       "shards": [
         {
           "path": "data/catalog/shards/design-0001.json",
-          "count": 7
+          "count": 8
         }
       ]
     },

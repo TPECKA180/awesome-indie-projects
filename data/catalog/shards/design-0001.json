@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T19:09:12Z",
+  "generated_at": "2026-12-12T07:25:18Z",
   "category": "Design",
   "offset": 0,
-  "count": 7,
+  "count": 8,
   "projects": [
     {
       "repository_id": 612640604,
@@ -319,6 +319,66 @@
         "source_repository": "JStumpp/awesome-android",
         "source_url": "https://github.com/JStumpp/awesome-android"
       }
+    },
+    {
+      "repository_id": 1473695101,
+      "name": "TrueDraft CAD",
+      "url": "https://github.com/truedraftcad/truedraft-cad",
+      "description": "Open-source browser 2D/3D architectural floor plan CAD studio with AutoCAD DXF, Blueprint PDF, and watertight 3D-print STL export.",
+      "github_description": "",
+      "category": "Design",
+      "topics": [
+        "architecture",
+        "cad",
+        "floor-plan",
+        "threejs",
+        "typescript"
+      ],
+      "github_topics": [
+        "3d",
+        "3d-printing",
+        "agpl-3-0",
+        "architectural-model",
+        "architecture",
+        "autocad",
+        "blueprint",
+        "cad",
+        "dxf",
+        "floor-plan",
+        "home-design",
+        "interior-design",
+        "open-source",
+        "pdf-generator",
+        "sketchup-alternative",
+        "stl",
+        "sveltekit",
+        "threejs",
+        "typescript",
+        "webgl"
+      ],
+      "aip_tags": [
+        "architecture",
+        "cad",
+        "floor-plan",
+        "threejs",
+        "typescript"
+      ],
+      "languages": [
+        "CSS",
+        "HTML",
+        "Svelte",
+        "TypeScript"
+      ],
+      "license": {
+        "spdx_id": "AGPL-3.0",
+        "name": "GNU Affero General Public License v3.0"
+      },
+      "status": "active",
+      "added_at": "2026-12-12T07:25:18Z",
+      "author_user_id": 361725157,
+      "author_login": "truedraftcad",
+      "author_profile_url": "https://github.com/truedraftcad",
+      "verification_status": "Owner Verified"
     }
   ]
 }
