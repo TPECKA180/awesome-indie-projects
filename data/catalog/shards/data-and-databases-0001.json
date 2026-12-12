@@ -1,36 +1,64 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T08:37:36Z",
+  "generated_at": "2026-12-12T12:50:18Z",
   "category": "Data and Databases",
   "offset": 0,
-  "count": 92,
+  "count": 93,
   "projects": [
     {
       "repository_id": 1275391149,
-      "name": "actual-schema-gradle-plugin",
-      "url": "https://github.com/YRashid/actual-schema-gradle-plugin",
-      "description": "Public GitHub software project in Data and Databases.",
-      "github_description": "",
+      "name": "actual-schema",
+      "url": "https://github.com/YRashid/actual-schema",
+      "description": "Generate and verify PostgreSQL schema snapshots from Liquibase migrations with Gradle or Maven.",
+      "github_description": "Generate and verify PostgreSQL schema snapshots from Liquibase migrations with Gradle or Maven.",
       "category": "Data and Databases",
       "topics": [
         "database"
       ],
       "github_topics": [
-        "database"
+        "database",
+        "gradle-plugin",
+        "java",
+        "liquibase",
+        "maven-plugin",
+        "migration",
+        "postgresql",
+        "schema",
+        "spring-boot"
       ],
       "aip_tags": [
-        "database"
+        "database",
+        "gradle-plugin",
+        "java",
+        "liquibase",
+        "maven-plugin"
       ],
-      "languages": [],
+      "languages": [
+        "Java",
+        "Kotlin",
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
       },
       "status": "active",
       "added_at": "2026-12-06T08:17:25Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 19,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Java": 7105,
+        "Kotlin": 63394,
+        "Shell": 1353
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2026-06-20T16:18:41Z",
+      "pushed_at": "2026-12-11T22:26:28Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.0",
@@ -73,7 +101,11 @@
         "runtime-security"
       ],
       "aip_tags": [
-        "database"
+        "agent-governance",
+        "ai-agent-security",
+        "claude-code",
+        "coding-agents",
+        "cursor"
       ],
       "languages": [
         "Dockerfile",
@@ -95,6 +127,24 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 45,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Dockerfile": 1027,
+        "Go": 1815336,
+        "HCL": 5769,
+        "HTML": 121992,
+        "JavaScript": 18710,
+        "Lua": 1255,
+        "Makefile": 1131,
+        "Python": 26665,
+        "Shell": 81495
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2026-03-24T22:28:12Z",
+      "pushed_at": "2026-12-08T18:44:31Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "avelino/awesome-go",
@@ -110,8 +160,8 @@
       "repository_id": 105590837,
       "name": "amplify-js",
       "url": "https://github.com/aws-amplify/amplify-js",
-      "description": "Public GitHub software project in Data and Databases.",
-      "github_description": "",
+      "description": "A declarative JavaScript library for application development using cloud services.",
+      "github_description": "A declarative JavaScript library for application development using cloud services.",
       "category": "Data and Databases",
       "topics": [
         "amazon-cognito",
@@ -125,7 +175,20 @@
         "analytics",
         "aws",
         "aws-amplify",
-        "aws-apigateway"
+        "aws-apigateway",
+        "aws-cognito",
+        "aws-mobile",
+        "aws-s3",
+        "cloud-service",
+        "cognito",
+        "javascript",
+        "metrics",
+        "mobile-analytics",
+        "pinpoint",
+        "pwa",
+        "react",
+        "react-native",
+        "storage"
       ],
       "aip_tags": [
         "amazon-cognito",
@@ -134,16 +197,46 @@
         "aws-amplify",
         "aws-apigateway"
       ],
-      "languages": [],
+      "languages": [
+        "C",
+        "Java",
+        "JavaScript",
+        "Kotlin",
+        "Objective-C",
+        "Objective-C++",
+        "Ruby",
+        "Shell",
+        "Swift",
+        "TypeScript"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
       },
       "status": "active",
       "added_at": "2026-12-06T16:30:56Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 9555,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "C": 194543,
+        "Java": 452,
+        "JavaScript": 69758,
+        "Kotlin": 82380,
+        "Objective-C": 25551,
+        "Objective-C++": 4039,
+        "Ruby": 10009,
+        "Shell": 7173,
+        "Swift": 46851,
+        "TypeScript": 6439389
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2017-10-02T22:17:14Z",
+      "pushed_at": "2026-12-10T19:36:47Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -159,28 +252,51 @@
       "repository_id": 24499665,
       "name": "arangodb-java-driver",
       "url": "https://github.com/arangodb/arangodb-java-driver",
-      "description": "Public GitHub software project in Data and Databases.",
-      "github_description": "",
+      "description": "The official ArangoDB Java driver.",
+      "github_description": "The official ArangoDB Java driver.",
       "category": "Data and Databases",
       "topics": [
         "database"
       ],
       "github_topics": [
-        "database"
+        "arangodb",
+        "database",
+        "driver",
+        "java",
+        "nosql",
+        "vpack"
       ],
       "aip_tags": [
-        "database"
+        "arangodb",
+        "database",
+        "driver",
+        "java",
+        "nosql"
       ],
-      "languages": [],
+      "languages": [
+        "Java",
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
       },
       "status": "active",
       "added_at": "2026-12-06T08:17:25Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 210,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Java": 2953763,
+        "Shell": 5235
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2014-09-26T13:04:47Z",
+      "pushed_at": "2026-12-09T13:26:33Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.0",
@@ -196,28 +312,93 @@
       "repository_id": 396867188,
       "name": "arcadedb",
       "url": "https://github.com/ArcadeData/arcadedb",
-      "description": "Public GitHub software project in Data and Databases.",
-      "github_description": "",
+      "description": "ArcadeDB Multi-Model Database, one DBMS that supports SQL, Cypher, Gremlin, HTTP/JSON, MongoDB and Redis. ArcadeDB is a conceptual fork of OrientDB, the first Multi-Model DBMS. ArcadeDB supports Vector Embeddings.",
+      "github_description": "ArcadeDB Multi-Model Database, one DBMS that supports SQL, Cypher, Gremlin, HTTP/JSON, MongoDB and Redis. ArcadeDB is a conceptual fork of OrientDB, the first Multi-Model DBMS. ArcadeDB supports Vector Embeddings.",
       "category": "Data and Databases",
       "topics": [
         "database"
       ],
       "github_topics": [
-        "database"
+        "arcadedb",
+        "database",
+        "dbms",
+        "distributed",
+        "docker",
+        "document",
+        "embedded",
+        "graph",
+        "k8s",
+        "key-value",
+        "kubernetes",
+        "multi-model",
+        "orientdb",
+        "search-engine",
+        "similarity-search",
+        "time-series",
+        "vector-database",
+        "vector-search"
       ],
       "aip_tags": [
-        "database"
+        "arcadedb",
+        "database",
+        "dbms",
+        "distributed",
+        "docker"
       ],
-      "languages": [],
+      "languages": [
+        "ANTLR",
+        "Batchfile",
+        "C#",
+        "CSS",
+        "Cypher",
+        "Dockerfile",
+        "Gherkin",
+        "Go",
+        "Groovy",
+        "HTML",
+        "Java",
+        "JavaScript",
+        "Lua",
+        "Python",
+        "Ruby",
+        "Shell",
+        "TypeScript"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
       },
       "status": "active",
       "added_at": "2026-12-06T08:17:25Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 1293,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "ANTLR": 156310,
+        "Batchfile": 10561,
+        "C#": 67037,
+        "CSS": 97937,
+        "Cypher": 1066,
+        "Dockerfile": 3806,
+        "Gherkin": 1471104,
+        "Go": 52135,
+        "Groovy": 3040,
+        "HTML": 200043,
+        "Java": 122773971,
+        "JavaScript": 1578694,
+        "Lua": 20,
+        "Python": 174722,
+        "Ruby": 2912,
+        "Shell": 197433,
+        "TypeScript": 219489
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2021-08-16T16:01:29Z",
+      "pushed_at": "2026-12-12T12:31:46Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.0",
@@ -233,8 +414,8 @@
       "repository_id": 535584328,
       "name": "audax-data-manager",
       "url": "https://github.com/commandprompt/audax-data-manager",
-      "description": "Public GitHub software project in Data and Databases.",
-      "github_description": "",
+      "description": "Web tool for database management",
+      "github_description": "Web tool for database management",
       "category": "Data and Databases",
       "topics": [
         "autocomplete",
@@ -248,7 +429,18 @@
         "database",
         "database-backup",
         "database-client",
-        "database-management"
+        "database-management",
+        "dba",
+        "django-application",
+        "erdiagram",
+        "mariadb",
+        "mysql",
+        "nwjs-application",
+        "postgres",
+        "postgres-config",
+        "postgresql",
+        "sqlite3",
+        "vuejs-application"
       ],
       "aip_tags": [
         "autocomplete",
@@ -257,16 +449,46 @@
         "database-client",
         "database-management"
       ],
-      "languages": [],
+      "languages": [
+        "CSS",
+        "Dockerfile",
+        "Go Template",
+        "HTML",
+        "JavaScript",
+        "NSIS",
+        "Python",
+        "SCSS",
+        "Shell",
+        "Vue"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "NOASSERTION",
+        "name": "Other"
       },
       "status": "active",
       "added_at": "2026-12-06T18:54:13Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 1035,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "CSS": 1541,
+        "Dockerfile": 14860,
+        "Go Template": 663,
+        "HTML": 42333,
+        "JavaScript": 726360,
+        "NSIS": 3008,
+        "Python": 2323176,
+        "SCSS": 159102,
+        "Shell": 77660,
+        "Vue": 1066923
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2022-09-12T08:58:08Z",
+      "pushed_at": "2026-12-03T13:07:35Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -282,8 +504,8 @@
       "repository_id": 190206784,
       "name": "autobase",
       "url": "https://github.com/autobase-tech/autobase",
-      "description": "Public GitHub software project in Data and Databases.",
-      "github_description": "",
+      "description": "Automated database platform for PostgreSQL® - Your own DBaaS.",
+      "github_description": "Automated database platform for PostgreSQL® - Your own DBaaS.",
       "category": "Data and Databases",
       "topics": [
         "auto-failover",
@@ -293,29 +515,59 @@
         "database"
       ],
       "github_topics": [
+        "ansible",
         "auto-failover",
         "autobase",
         "automation",
         "cluster",
-        "database"
+        "database",
+        "database-platform",
+        "dbaas",
+        "high-availability",
+        "internal-developer-platform",
+        "patroni",
+        "postgres",
+        "postgres-ha",
+        "postgresql",
+        "self-hosted"
       ],
       "aip_tags": [
+        "ansible",
         "auto-failover",
         "autobase",
         "automation",
-        "cluster",
-        "database"
+        "cluster"
       ],
-      "languages": [],
+      "languages": [
+        "Dockerfile",
+        "Jinja",
+        "Makefile",
+        "Python",
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-06T17:07:47Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 4459,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Dockerfile": 1904,
+        "Jinja": 151645,
+        "Makefile": 15137,
+        "Python": 126180,
+        "Shell": 13775
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2019-06-04T13:26:17Z",
+      "pushed_at": "2026-12-09T21:07:26Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -331,8 +583,8 @@
       "repository_id": 40072159,
       "name": "awesome-postgres",
       "url": "https://github.com/dhamaniasad/awesome-postgres",
-      "description": "Public GitHub software project in Data and Databases.",
-      "github_description": "",
+      "description": "A curated list of awesome PostgreSQL software, libraries, tools and resources, inspired by awesome-mysql",
+      "github_description": "A curated list of awesome PostgreSQL software, libraries, tools and resources, inspired by awesome-mysql",
       "category": "Data and Databases",
       "topics": [
         "database",
@@ -351,14 +603,22 @@
       ],
       "languages": [],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "CC0-1.0",
+        "name": "Creative Commons Zero v1.0 Universal"
       },
       "status": "active",
       "added_at": "2026-12-06T17:07:47Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 12206,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": null,
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2015-08-02T07:27:17Z",
+      "pushed_at": "2026-12-01T08:35:14Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -374,8 +634,8 @@
       "repository_id": 1370827784,
       "name": "berrydb-desktop",
       "url": "https://github.com/berry-apps/berrydb-desktop",
-      "description": "Public GitHub software project in Data and Databases.",
-      "github_description": "",
+      "description": "Open-source (Apache 2.0) macOS database client in Swift & AppKit for PostgreSQL, MySQL, SQL Server, SQLite, Redis/Valkey, MongoDB, DynamoDB, Elasticsearch and Qdrant, with an optional AI assistant.",
+      "github_description": "Open-source (Apache 2.0) macOS database client in Swift & AppKit for PostgreSQL, MySQL, SQL Server, SQLite, Redis/Valkey, MongoDB, DynamoDB, Elasticsearch and Qdrant, with an optional AI assistant.",
       "category": "Data and Databases",
       "topics": [
         "appkit",
@@ -389,7 +649,22 @@
         "apple-intelligence",
         "apple-silicon",
         "database",
-        "database-client"
+        "database-client",
+        "developer-tools",
+        "dynamodb",
+        "elasticsearch",
+        "macos",
+        "mongodb",
+        "mysql",
+        "open-source",
+        "postgresql",
+        "qdrant",
+        "redis",
+        "sql-client",
+        "sql-server",
+        "sqlite",
+        "swift",
+        "valkey"
       ],
       "aip_tags": [
         "appkit",
@@ -398,16 +673,38 @@
         "database",
         "database-client"
       ],
-      "languages": [],
+      "languages": [
+        "C",
+        "HTML",
+        "Makefile",
+        "Python",
+        "Shell",
+        "Swift"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
       },
       "status": "active",
       "added_at": "2026-12-12T08:24:20Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 29,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "C": 321875,
+        "HTML": 202877,
+        "Makefile": 2419,
+        "Python": 100200,
+        "Shell": 128019,
+        "Swift": 7329609
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2026-09-15T03:28:31Z",
+      "pushed_at": "2026-12-12T11:24:59Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -423,28 +720,69 @@
       "repository_id": 21193524,
       "name": "calcite",
       "url": "https://github.com/apache/calcite",
-      "description": "Public GitHub software project in Data and Databases.",
-      "github_description": "",
+      "description": "Apache Calcite",
+      "github_description": "Apache Calcite",
       "category": "Data and Databases",
       "topics": [
         "database"
       ],
       "github_topics": [
-        "database"
+        "big-data",
+        "calcite",
+        "geospatial",
+        "hadoop",
+        "java",
+        "sql"
       ],
       "aip_tags": [
-        "database"
+        "big-data",
+        "calcite",
+        "geospatial",
+        "hadoop",
+        "java"
       ],
-      "languages": [],
+      "languages": [
+        "Batchfile",
+        "CQL",
+        "FreeMarker",
+        "HTML",
+        "Java",
+        "Kotlin",
+        "PigLatin",
+        "Python",
+        "Ruby",
+        "SCSS",
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
       },
       "status": "active",
       "added_at": "2026-12-06T08:17:25Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 5222,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Batchfile": 3375,
+        "CQL": 94703,
+        "FreeMarker": 34183,
+        "HTML": 41720,
+        "Java": 28885900,
+        "Kotlin": 37584,
+        "PigLatin": 1419,
+        "Python": 8325,
+        "Ruby": 2914,
+        "SCSS": 41832,
+        "Shell": 7418
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2014-06-25T07:00:07Z",
+      "pushed_at": "2026-12-12T05:52:57Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.0",
@@ -460,28 +798,64 @@
       "repository_id": 206424,
       "name": "cassandra",
       "url": "https://github.com/apache/cassandra",
-      "description": "Public GitHub software project in Data and Databases.",
-      "github_description": "",
+      "description": "Open source transactional distributed database. Linear scalability and proven fault-tolerance on commodity hardware or cloud infrastructure without compromising performance.",
+      "github_description": "Open source transactional distributed database. Linear scalability and proven fault-tolerance on commodity hardware or cloud infrastructure without compromising performance.",
       "category": "Data and Databases",
       "topics": [
         "database"
       ],
       "github_topics": [
-        "database"
+        "cassandra",
+        "database",
+        "java"
       ],
       "aip_tags": [
-        "database"
+        "cassandra",
+        "database",
+        "java"
       ],
-      "languages": [],
+      "languages": [
+        "AMPL",
+        "CQL",
+        "GAP",
+        "Groovy",
+        "HTML",
+        "Java",
+        "Lean",
+        "Lex",
+        "Python",
+        "Shell",
+        "TLA"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
       },
       "status": "active",
       "added_at": "2026-12-06T08:17:25Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 10176,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "AMPL": 801,
+        "CQL": 15413,
+        "GAP": 117863,
+        "Groovy": 11476,
+        "HTML": 265026,
+        "Java": 61503276,
+        "Lean": 32228,
+        "Lex": 10152,
+        "Python": 941875,
+        "Shell": 339616,
+        "TLA": 85249
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2009-05-21T02:10:09Z",
+      "pushed_at": "2026-12-11T22:58:02Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.0",
@@ -494,11 +868,80 @@
       }
     },
     {
+      "repository_id": 746569994,
+      "name": "client-query-cache",
+      "url": "https://github.com/alessio-locatelli/client-query-cache",
+      "description": "Client-side query caching for PyMongo. Reduce read latency and MongoDB traffic in high-throughput, read-heavy Python applications, with automatic change-stream invalidation and optional caching shared across workers.",
+      "github_description": "Client-side query caching for PyMongo. Reduce read latency and MongoDB traffic in high-throughput, read-heavy Python applications, with automatic change-stream invalidation and optional caching shared across workers.",
+      "category": "Data and Databases",
+      "topics": [
+        "caching",
+        "change-streams",
+        "mongodb",
+        "pymongo",
+        "python"
+      ],
+      "github_topics": [
+        "asyncio",
+        "cache",
+        "caching",
+        "change-streams",
+        "client-side-caching",
+        "concurrency",
+        "database",
+        "mongodb",
+        "mongodb-change-streams",
+        "multiprocessing",
+        "performance",
+        "pymongo",
+        "python",
+        "query-cache"
+      ],
+      "aip_tags": [
+        "asyncio",
+        "cache",
+        "caching",
+        "change-streams",
+        "client-side-caching"
+      ],
+      "languages": [
+        "Dockerfile",
+        "Just",
+        "Python",
+        "Rust",
+        "Shell"
+      ],
+      "license": {
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
+      },
+      "status": "active",
+      "added_at": "2026-12-11T19:09:12Z",
+      "author_user_id": 148966056,
+      "author_login": "alessio-locatelli",
+      "author_profile_url": "https://github.com/alessio-locatelli",
+      "stargazers_count": 3,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Dockerfile": 3577,
+        "Just": 29841,
+        "Python": 3586188,
+        "Rust": 304766,
+        "Shell": 10538
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2024-01-22T09:20:25Z",
+      "pushed_at": "2026-12-11T08:29:21Z",
+      "verification_status": "Owner Verified"
+    },
+    {
       "repository_id": 644742603,
       "name": "cloudberry",
       "url": "https://github.com/apache/cloudberry",
-      "description": "Public GitHub software project in Data and Databases.",
-      "github_description": "",
+      "description": "One advanced and mature open-source MPP (Massively Parallel Processing) database. Open source alternative to Greenplum Database.",
+      "github_description": "One advanced and mature open-source MPP (Massively Parallel Processing) database. Open source alternative to Greenplum Database.",
       "category": "Data and Databases",
       "topics": [
         "ai",
@@ -512,7 +955,16 @@
         "big-data",
         "c",
         "cloudberry",
-        "data-analysis"
+        "data-analysis",
+        "data-warehouse",
+        "database",
+        "distributed-database",
+        "greenplum",
+        "mpp",
+        "olap",
+        "postgres",
+        "postgresql",
+        "sql"
       ],
       "aip_tags": [
         "ai",
@@ -521,16 +973,80 @@
         "cloudberry",
         "data-analysis"
       ],
-      "languages": [],
+      "languages": [
+        "Assembly",
+        "Batchfile",
+        "BitBake",
+        "C",
+        "C++",
+        "CMake",
+        "Dockerfile",
+        "DTrace",
+        "Emacs Lisp",
+        "Fortran",
+        "GDB",
+        "Gherkin",
+        "Lex",
+        "M4",
+        "Makefile",
+        "Meson",
+        "Perl",
+        "PLpgSQL",
+        "PLSQL",
+        "Python",
+        "Roff",
+        "Ruby",
+        "sed",
+        "Shell",
+        "XS",
+        "XSLT",
+        "Yacc"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
       },
       "status": "active",
       "added_at": "2026-12-12T08:17:19Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 1456,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Assembly": 2468,
+        "Batchfile": 13225,
+        "BitBake": 458,
+        "C": 59179535,
+        "C++": 16223274,
+        "CMake": 112052,
+        "DTrace": 3845,
+        "Dockerfile": 86966,
+        "Emacs Lisp": 4724,
+        "Fortran": 14873,
+        "GDB": 2016,
+        "Gherkin": 601438,
+        "Lex": 256185,
+        "M4": 243832,
+        "Makefile": 617359,
+        "Meson": 346147,
+        "PLSQL": 110261,
+        "PLpgSQL": 18534926,
+        "Perl": 2541315,
+        "Python": 4361624,
+        "Roff": 17741,
+        "Ruby": 148151,
+        "Shell": 623725,
+        "XS": 7022,
+        "XSLT": 448,
+        "Yacc": 798028,
+        "sed": 1834
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2023-05-24T06:58:16Z",
+      "pushed_at": "2026-12-11T15:41:51Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -546,28 +1062,74 @@
       "repository_id": 50205233,
       "name": "debezium",
       "url": "https://github.com/debezium/debezium",
-      "description": "Public GitHub software project in Data and Databases.",
-      "github_description": "",
+      "description": "Change data capture for a variety of databases. Please log issues at https://github.com/debezium/dbz/issues.",
+      "github_description": "Change data capture for a variety of databases. Please log issues at https://github.com/debezium/dbz/issues.",
       "category": "Data and Databases",
       "topics": [
         "database"
       ],
       "github_topics": [
-        "database"
+        "apache-kafka",
+        "cdc",
+        "change-data-capture",
+        "data-pipeline",
+        "database",
+        "debezium",
+        "event-streaming",
+        "hacktoberfest",
+        "kafka",
+        "kafka-connect",
+        "kafka-producer"
       ],
       "aip_tags": [
+        "apache-kafka",
+        "cdc",
+        "change-data-capture",
+        "data-pipeline",
         "database"
       ],
-      "languages": [],
+      "languages": [
+        "ANTLR",
+        "Dockerfile",
+        "Go",
+        "Groovy",
+        "Java",
+        "JavaScript",
+        "PLSQL",
+        "Python",
+        "Shell",
+        "TSQL",
+        "XSLT"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
       },
       "status": "active",
       "added_at": "2026-12-06T08:17:25Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 13430,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "ANTLR": 924827,
+        "Dockerfile": 5532,
+        "Go": 7338,
+        "Groovy": 222292,
+        "Java": 24311118,
+        "JavaScript": 10312,
+        "PLSQL": 128851,
+        "Python": 15668,
+        "Shell": 68663,
+        "TSQL": 4852,
+        "XSLT": 522
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2016-01-22T20:17:05Z",
+      "pushed_at": "2026-12-11T21:04:41Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.0",
@@ -583,8 +1145,8 @@
       "repository_id": 325733195,
       "name": "dekart",
       "url": "https://github.com/dekart-xyz/dekart",
-      "description": "Public GitHub software project in Data and Databases.",
-      "github_description": "",
+      "description": "Open-source backend for Kepler.gl. Self-hosted alternative to CARTO and Foursquare Studio.",
+      "github_description": "Open-source backend for Kepler.gl. Self-hosted alternative to CARTO and Foursquare Studio.",
       "category": "Data and Databases",
       "topics": [
         "analytics",
@@ -598,7 +1160,14 @@
         "athena",
         "bigquey",
         "deck-gl",
-        "gis-platform"
+        "gis-platform",
+        "keplergl",
+        "maps",
+        "snowflakedb",
+        "spatial-analysis",
+        "sql",
+        "vizualisation",
+        "webgl"
       ],
       "aip_tags": [
         "analytics",
@@ -607,16 +1176,44 @@
         "deck-gl",
         "gis-platform"
       ],
-      "languages": [],
+      "languages": [
+        "CSS",
+        "Dockerfile",
+        "Go",
+        "HCL",
+        "HTML",
+        "JavaScript",
+        "Makefile",
+        "Shell",
+        "TypeScript"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "AGPL-3.0",
+        "name": "GNU Affero General Public License v3.0"
       },
       "status": "active",
       "added_at": "2026-12-06T18:54:13Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 450,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "CSS": 90000,
+        "Dockerfile": 5610,
+        "Go": 1193689,
+        "HCL": 15558,
+        "HTML": 4270,
+        "JavaScript": 2196257,
+        "Makefile": 20301,
+        "Shell": 7626,
+        "TypeScript": 52811
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2020-12-31T06:36:28Z",
+      "pushed_at": "2026-12-06T13:57:14Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -632,28 +1229,113 @@
       "repository_id": 99919302,
       "name": "doris",
       "url": "https://github.com/apache/doris",
-      "description": "Public GitHub software project in Data and Databases.",
-      "github_description": "",
+      "description": "Apache Doris is a real-time analytics and hybrid search database for AI agents.",
+      "github_description": "Apache Doris is a real-time analytics and hybrid search database for AI agents.",
       "category": "Data and Databases",
       "topics": [
         "database"
       ],
       "github_topics": [
-        "database"
+        "agent",
+        "ai",
+        "bigquery",
+        "database",
+        "delta-lake",
+        "hudi",
+        "iceberg",
+        "lakehouse",
+        "observability",
+        "olap",
+        "paimon",
+        "query-engine",
+        "real-time",
+        "redshift",
+        "search",
+        "snowflake",
+        "sql",
+        "vector"
       ],
       "aip_tags": [
-        "database"
+        "agent",
+        "ai",
+        "bigquery",
+        "database",
+        "delta-lake"
       ],
-      "languages": [],
+      "languages": [
+        "ANTLR",
+        "Assembly",
+        "C",
+        "C++",
+        "CMake",
+        "CSS",
+        "Dockerfile",
+        "Go",
+        "Go Template",
+        "HiveQL",
+        "HTML",
+        "Java",
+        "JavaScript",
+        "Lex",
+        "Makefile",
+        "Mustache",
+        "Perl",
+        "PLpgSQL",
+        "Python",
+        "R",
+        "Ruby",
+        "Shell",
+        "Smarty",
+        "Thrift",
+        "TSQL",
+        "TypeScript",
+        "Yacc"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
       },
       "status": "active",
       "added_at": "2026-12-06T08:17:25Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 16308,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "ANTLR": 313399,
+        "Assembly": 1647,
+        "C": 350576,
+        "C++": 82189782,
+        "CMake": 210933,
+        "CSS": 34024,
+        "Dockerfile": 34214,
+        "Go": 50054,
+        "Go Template": 8940,
+        "HTML": 2871,
+        "HiveQL": 258303,
+        "Java": 93163615,
+        "JavaScript": 32249,
+        "Lex": 1956,
+        "Makefile": 9806,
+        "Mustache": 4947,
+        "PLpgSQL": 12285,
+        "Perl": 235970,
+        "Python": 6279730,
+        "R": 8217,
+        "Ruby": 25486,
+        "Shell": 1710097,
+        "Smarty": 118790,
+        "TSQL": 15598,
+        "Thrift": 476018,
+        "TypeScript": 392464,
+        "Yacc": 8063
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2017-08-10T12:13:30Z",
+      "pushed_at": "2026-12-12T09:31:23Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.0",
@@ -669,28 +1351,77 @@
       "repository_id": 5683653,
       "name": "drill",
       "url": "https://github.com/apache/drill",
-      "description": "Public GitHub software project in Data and Databases.",
-      "github_description": "",
+      "description": "Apache Drill is a distributed MPP query layer for self describing data",
+      "github_description": "Apache Drill is a distributed MPP query layer for self describing data",
       "category": "Data and Databases",
       "topics": [
         "database"
       ],
       "github_topics": [
-        "database"
+        "big-data",
+        "drill",
+        "hadoop",
+        "hive",
+        "java",
+        "jdbc",
+        "parquet",
+        "sql"
       ],
       "aip_tags": [
-        "database"
+        "big-data",
+        "drill",
+        "hadoop",
+        "hive",
+        "java"
       ],
-      "languages": [],
+      "languages": [
+        "ANTLR",
+        "Batchfile",
+        "C",
+        "C++",
+        "CMake",
+        "CQL",
+        "CSS",
+        "Dockerfile",
+        "FreeMarker",
+        "HCL",
+        "HTML",
+        "Java",
+        "JavaScript",
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
       },
       "status": "active",
       "added_at": "2026-12-06T08:17:25Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 2024,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "ANTLR": 23216,
+        "Batchfile": 7541,
+        "C": 32938,
+        "C++": 595697,
+        "CMake": 25162,
+        "CQL": 7168,
+        "CSS": 1557,
+        "Dockerfile": 9485,
+        "FreeMarker": 214844,
+        "HCL": 848,
+        "HTML": 1398,
+        "Java": 36375091,
+        "JavaScript": 83288,
+        "Shell": 119820
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2012-09-05T07:00:26Z",
+      "pushed_at": "2026-12-07T22:04:20Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.0",
@@ -706,28 +1437,88 @@
       "repository_id": 6358188,
       "name": "druid",
       "url": "https://github.com/apache/druid",
-      "description": "Public GitHub software project in Data and Databases.",
-      "github_description": "",
+      "description": "Apache Druid: a high performance real-time analytics database.",
+      "github_description": "Apache Druid: a high performance real-time analytics database.",
       "category": "Data and Databases",
       "topics": [
         "database"
       ],
       "github_topics": [
-        "database"
+        "druid"
       ],
       "aip_tags": [
-        "database"
+        "druid"
       ],
-      "languages": [],
+      "languages": [
+        "ANTLR",
+        "CSS",
+        "Dockerfile",
+        "E",
+        "Eiffel",
+        "Euphoria",
+        "FreeMarker",
+        "Go",
+        "HiveQL",
+        "HTML",
+        "Java",
+        "JavaScript",
+        "Makefile",
+        "MDX",
+        "Open Policy Agent",
+        "PostScript",
+        "Python",
+        "q",
+        "R",
+        "ReScript",
+        "SCSS",
+        "Shell",
+        "TeX",
+        "Thrift",
+        "TypeScript"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
       },
       "status": "active",
       "added_at": "2026-12-06T08:17:25Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 14104,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "ANTLR": 5562,
+        "CSS": 5035,
+        "Dockerfile": 5498,
+        "E": 1178620,
+        "Eiffel": 99653,
+        "Euphoria": 330344,
+        "FreeMarker": 18606,
+        "Go": 1617,
+        "HTML": 4167,
+        "HiveQL": 160260,
+        "Java": 73962001,
+        "JavaScript": 55489,
+        "MDX": 2145,
+        "Makefile": 659,
+        "Open Policy Agent": 2469,
+        "PostScript": 5,
+        "Python": 128185,
+        "R": 17002,
+        "ReScript": 7276427,
+        "SCSS": 292663,
+        "Shell": 83795,
+        "TeX": 399468,
+        "Thrift": 1003,
+        "TypeScript": 3733408,
+        "q": 15798
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2012-10-23T19:08:07Z",
+      "pushed_at": "2026-12-12T08:33:18Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.0",
@@ -743,8 +1534,8 @@
       "repository_id": 635408274,
       "name": "edgy",
       "url": "https://github.com/dymmond/edgy",
-      "description": "Public GitHub software project in Data and Databases.",
-      "github_description": "",
+      "description": "The perfect ORM to work with complex databases",
+      "github_description": "The perfect ORM to work with complex databases",
       "category": "Data and Databases",
       "topics": [
         "anyio",
@@ -758,7 +1549,17 @@
         "asyncio",
         "database",
         "mysql",
-        "orm"
+        "orm",
+        "orm-framework",
+        "orm-model",
+        "postgres",
+        "postgresql",
+        "pydantic",
+        "python",
+        "python3",
+        "sqlite",
+        "sqlite3",
+        "sqlserver"
       ],
       "aip_tags": [
         "anyio",
@@ -767,16 +1568,34 @@
         "mysql",
         "orm"
       ],
-      "languages": [],
+      "languages": [
+        "Jinja",
+        "Mako",
+        "Python",
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "BSD-3-Clause",
+        "name": "BSD 3-Clause \"New\" or \"Revised\" License"
       },
       "status": "active",
       "added_at": "2026-12-12T08:28:20Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 440,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Jinja": 31589,
+        "Mako": 17993,
+        "Python": 3043967,
+        "Shell": 1095
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2023-05-02T16:21:04Z",
+      "pushed_at": "2026-09-29T23:52:19Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -792,28 +1611,50 @@
       "repository_id": 24084730,
       "name": "embulk",
       "url": "https://github.com/embulk/embulk",
-      "description": "Public GitHub software project in Data and Databases.",
-      "github_description": "",
+      "description": "Embulk: Pluggable Bulk Data Loader.",
+      "github_description": "Embulk: Pluggable Bulk Data Loader.",
       "category": "Data and Databases",
       "topics": [
         "database"
       ],
       "github_topics": [
-        "database"
+        "bulk-loader",
+        "embulk"
       ],
       "aip_tags": [
-        "database"
+        "bulk-loader",
+        "embulk"
       ],
-      "languages": [],
+      "languages": [
+        "Batchfile",
+        "HTML",
+        "Java",
+        "Ruby",
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
       },
       "status": "active",
       "added_at": "2026-12-06T08:17:25Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 1781,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Batchfile": 4257,
+        "HTML": 538,
+        "Java": 1255388,
+        "Ruby": 102994,
+        "Shell": 3118
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2014-09-16T03:58:52Z",
+      "pushed_at": "2026-10-08T15:31:26Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.0",
@@ -829,28 +1670,82 @@
       "repository_id": 11695619,
       "name": "exist",
       "url": "https://github.com/eXist-db/exist",
-      "description": "Public GitHub software project in Data and Databases.",
-      "github_description": "",
+      "description": "eXist Native XML Database and Application Platform",
+      "github_description": "eXist Native XML Database and Application Platform",
       "category": "Data and Databases",
       "topics": [
         "database"
       ],
       "github_topics": [
-        "database"
+        "application-server",
+        "exist-db",
+        "java",
+        "native-xml-database",
+        "nosql",
+        "tei-xml",
+        "xml",
+        "xml-database",
+        "xml-schema",
+        "xpath",
+        "xproc",
+        "xquery",
+        "xslt"
       ],
       "aip_tags": [
-        "database"
+        "application-server",
+        "exist-db",
+        "java",
+        "native-xml-database",
+        "nosql"
       ],
-      "languages": [],
+      "languages": [
+        "AMPL",
+        "Batchfile",
+        "CSS",
+        "Dockerfile",
+        "GAP",
+        "Go Template",
+        "HTML",
+        "Java",
+        "JavaScript",
+        "Perl",
+        "Python",
+        "Shell",
+        "XQuery",
+        "XSLT"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "LGPL-2.1",
+        "name": "GNU Lesser General Public License v2.1"
       },
       "status": "active",
       "added_at": "2026-12-06T08:17:25Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 474,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "AMPL": 4949,
+        "Batchfile": 6908,
+        "CSS": 17059,
+        "Dockerfile": 2894,
+        "GAP": 241046,
+        "Go Template": 217,
+        "HTML": 51514,
+        "Java": 24796895,
+        "JavaScript": 8609,
+        "Perl": 8288,
+        "Python": 1796,
+        "Shell": 45449,
+        "XQuery": 2301118,
+        "XSLT": 179833
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2013-07-26T21:53:48Z",
+      "pushed_at": "2026-12-12T10:23:40Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.0",
@@ -866,28 +1761,53 @@
       "repository_id": 16687794,
       "name": "flexy-pool",
       "url": "https://github.com/vladmihalcea/flexy-pool",
-      "description": "Public GitHub software project in Data and Databases.",
-      "github_description": "",
+      "description": "FlexyPool adds metrics and failover strategies to a given Connection Pool, allowing it to resize on demand.",
+      "github_description": "FlexyPool adds metrics and failover strategies to a given Connection Pool, allowing it to resize on demand.",
       "category": "Data and Databases",
       "topics": [
         "database"
       ],
       "github_topics": [
-        "database"
+        "connection-pool",
+        "database",
+        "dbcp",
+        "flexy-pool",
+        "hikaricp",
+        "histogram",
+        "java",
+        "monitoring"
       ],
       "aip_tags": [
-        "database"
+        "connection-pool",
+        "database",
+        "dbcp",
+        "flexy-pool",
+        "hikaricp"
       ],
-      "languages": [],
+      "languages": [
+        "Batchfile",
+        "Java"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
       },
       "status": "active",
       "added_at": "2026-12-06T08:17:25Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 1181,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Batchfile": 353,
+        "Java": 328057
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2014-02-10T07:31:08Z",
+      "pushed_at": "2026-02-25T18:40:07Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.0",
@@ -903,28 +1823,79 @@
       "repository_id": 20587599,
       "name": "flink",
       "url": "https://github.com/apache/flink",
-      "description": "Public GitHub software project in Data and Databases.",
-      "github_description": "",
+      "description": "Apache Flink",
+      "github_description": "Apache Flink",
       "category": "Data and Databases",
       "topics": [
         "python"
       ],
       "github_topics": [
-        "python"
+        "big-data",
+        "flink",
+        "java",
+        "python",
+        "scala",
+        "sql"
       ],
       "aip_tags": [
-        "python"
+        "big-data",
+        "flink",
+        "java",
+        "python",
+        "scala"
       ],
-      "languages": [],
+      "languages": [
+        "ANTLR",
+        "Batchfile",
+        "Cython",
+        "Dockerfile",
+        "FreeMarker",
+        "HiveQL",
+        "HTML",
+        "Java",
+        "JavaScript",
+        "Less",
+        "Makefile",
+        "Python",
+        "q",
+        "Scala",
+        "Shell",
+        "TypeScript"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
       },
       "status": "active",
       "added_at": "2026-12-06T08:17:25Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 26518,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "ANTLR": 20596,
+        "Batchfile": 1863,
+        "Cython": 140334,
+        "Dockerfile": 7023,
+        "FreeMarker": 102838,
+        "HTML": 268137,
+        "HiveQL": 400597,
+        "Java": 115792649,
+        "JavaScript": 7841,
+        "Less": 105083,
+        "Makefile": 5760,
+        "Python": 4876209,
+        "Scala": 10126427,
+        "Shell": 566623,
+        "TypeScript": 819150,
+        "q": 7865
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2014-06-07T07:00:10Z",
+      "pushed_at": "2026-12-11T19:36:10Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.0",
@@ -940,28 +1911,74 @@
       "repository_id": 7170058,
       "name": "flyway",
       "url": "https://github.com/flyway/flyway",
-      "description": "Public GitHub software project in Data and Databases.",
-      "github_description": "",
+      "description": "Flyway by Redgate • Database Migrations Made Easy.",
+      "github_description": "Flyway by Redgate • Database Migrations Made Easy.",
       "category": "Data and Databases",
       "topics": [
         "database"
       ],
       "github_topics": [
-        "database"
+        "aurora",
+        "continuous-delivery",
+        "continuous-deployment",
+        "database",
+        "database-administration",
+        "database-deployment",
+        "database-management",
+        "database-migrations",
+        "db2",
+        "devops",
+        "flyway",
+        "java",
+        "java-library",
+        "mariadb",
+        "mysql",
+        "postgresql",
+        "redgate",
+        "sql",
+        "sqlserver"
       ],
       "aip_tags": [
-        "database"
+        "aurora",
+        "continuous-delivery",
+        "continuous-deployment",
+        "database",
+        "database-administration"
       ],
-      "languages": [],
+      "languages": [
+        "Batchfile",
+        "Dockerfile",
+        "HTML",
+        "Java",
+        "JavaScript",
+        "Python",
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
       },
       "status": "active",
       "added_at": "2026-12-06T08:17:25Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 10250,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Batchfile": 1393,
+        "Dockerfile": 6806,
+        "HTML": 8268,
+        "Java": 3438340,
+        "JavaScript": 42,
+        "Python": 30849,
+        "Shell": 4183
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2012-12-14T18:43:22Z",
+      "pushed_at": "2026-12-10T10:37:56Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.0",
@@ -977,8 +1994,8 @@
       "repository_id": 119048105,
       "name": "fselect",
       "url": "https://github.com/jhspetersson/fselect",
-      "description": "Public GitHub software project in Data and Databases.",
-      "github_description": "",
+      "description": "Find files with SQL-like queries",
+      "github_description": "Find files with SQL-like queries",
       "category": "Data and Databases",
       "topics": [
         "cli",
@@ -992,7 +2009,14 @@
         "command-line",
         "files",
         "filesystem",
-        "find"
+        "find",
+        "hacktoberfest",
+        "query",
+        "rust",
+        "sql",
+        "sql-like",
+        "tool",
+        "utility"
       ],
       "aip_tags": [
         "cli",
@@ -1001,16 +2025,32 @@
         "filesystem",
         "find"
       ],
-      "languages": [],
+      "languages": [
+        "Dockerfile",
+        "Rust",
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
       },
       "status": "active",
       "added_at": "2026-12-06T15:34:16Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 4484,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Dockerfile": 147,
+        "Rust": 1864210,
+        "Shell": 671
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2018-01-26T12:17:59Z",
+      "pushed_at": "2026-12-10T14:28:44Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -1026,8 +2066,8 @@
       "repository_id": 35042996,
       "name": "graphql-sequelize",
       "url": "https://github.com/mickhansen/graphql-sequelize",
-      "description": "Public GitHub software project in Data and Databases.",
-      "github_description": "",
+      "description": "GraphQL & Relay for MySQL & Postgres via Sequelize",
+      "github_description": "GraphQL & Relay for MySQL & Postgres via Sequelize",
       "category": "Data and Databases",
       "topics": [
         "database"
@@ -1038,16 +2078,30 @@
       "aip_tags": [
         "database"
       ],
-      "languages": [],
+      "languages": [
+        "Dockerfile",
+        "JavaScript"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-06T18:50:13Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 1880,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Dockerfile": 95,
+        "JavaScript": 172040
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2015-05-04T15:31:41Z",
+      "pushed_at": "2022-11-16T09:28:09Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -1063,28 +2117,64 @@
       "repository_id": 33745913,
       "name": "h2database",
       "url": "https://github.com/h2database/h2database",
-      "description": "Public GitHub software project in Data and Databases.",
-      "github_description": "",
+      "description": "H2 is an embeddable RDBMS written in Java.",
+      "github_description": "H2 is an embeddable RDBMS written in Java.",
       "category": "Data and Databases",
       "topics": [
         "database"
       ],
       "github_topics": [
-        "database"
+        "database",
+        "java",
+        "jdbc",
+        "sql"
       ],
       "aip_tags": [
-        "database"
+        "database",
+        "java",
+        "jdbc",
+        "sql"
       ],
-      "languages": [],
+      "languages": [
+        "Batchfile",
+        "CSS",
+        "HTML",
+        "Java",
+        "JavaScript",
+        "METAFONT",
+        "NSIS",
+        "PLpgSQL",
+        "PLSQL",
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "NOASSERTION",
+        "name": "Other"
       },
       "status": "active",
       "added_at": "2026-12-06T08:17:25Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 4645,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Batchfile": 5472,
+        "CSS": 18588,
+        "HTML": 506306,
+        "Java": 12045162,
+        "JavaScript": 26268,
+        "METAFONT": 488,
+        "NSIS": 6439,
+        "PLSQL": 16538,
+        "PLpgSQL": 21877,
+        "Shell": 1164
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2015-04-10T19:09:09Z",
+      "pushed_at": "2026-12-10T18:05:43Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.0",
@@ -1100,8 +2190,8 @@
       "repository_id": 420032474,
       "name": "hyper-fetch",
       "url": "https://github.com/BetterTyped/hyper-fetch",
-      "description": "Public GitHub software project in Data and Databases.",
-      "github_description": "",
+      "description": "⚡ Fetching and realtime data exchange framework.",
+      "github_description": "⚡ Fetching and realtime data exchange framework.",
       "category": "Data and Databases",
       "topics": [
         "api-client",
@@ -1115,7 +2205,22 @@
         "axios",
         "cache",
         "data-fetching",
-        "fetch"
+        "fetch",
+        "firebase",
+        "graphql",
+        "http-client",
+        "nextjs",
+        "offline",
+        "openapi",
+        "openapi3",
+        "react",
+        "react-hooks",
+        "react-query",
+        "realtime",
+        "sse",
+        "trpc",
+        "typescript",
+        "websockets"
       ],
       "aip_tags": [
         "api-client",
@@ -1124,16 +2229,36 @@
         "data-fetching",
         "fetch"
       ],
-      "languages": [],
+      "languages": [
+        "CSS",
+        "HTML",
+        "JavaScript",
+        "Shell",
+        "TypeScript"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
       },
       "status": "active",
       "added_at": "2026-12-06T17:01:48Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 1357,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "CSS": 10888,
+        "HTML": 372,
+        "JavaScript": 175206,
+        "Shell": 3564,
+        "TypeScript": 9319127
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2021-10-22T09:02:45Z",
+      "pushed_at": "2026-12-11T12:55:15Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -1168,7 +2293,11 @@
         "vector-database"
       ],
       "aip_tags": [
-        "database"
+        "datagrid",
+        "infinispan",
+        "infinispan-server",
+        "inmemory-cache",
+        "key-value-store"
       ],
       "languages": [
         "ANTLR",
@@ -1193,6 +2322,27 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 1367,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "ANTLR": 21648,
+        "Batchfile": 26164,
+        "CSS": 4942,
+        "Dockerfile": 6628,
+        "Go Template": 3984,
+        "Groovy": 3360,
+        "HTML": 38,
+        "Java": 36174985,
+        "JavaScript": 9797,
+        "Python": 33321,
+        "Shell": 58424,
+        "XSLT": 37392
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2010-11-04T12:33:19Z",
+      "pushed_at": "2026-12-11T20:46:24Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "akullpp/awesome-java",
@@ -1208,28 +2358,63 @@
       "repository_id": 77385607,
       "name": "janusgraph",
       "url": "https://github.com/JanusGraph/janusgraph",
-      "description": "Public GitHub software project in Data and Databases.",
-      "github_description": "",
+      "description": "JanusGraph: an open-source, distributed graph database",
+      "github_description": "JanusGraph: an open-source, distributed graph database",
       "category": "Data and Databases",
       "topics": [
         "database"
       ],
       "github_topics": [
-        "database"
+        "bigtable",
+        "cassandra",
+        "elasticsearch",
+        "graph",
+        "graph-database",
+        "graphdb",
+        "gremlin",
+        "hbase",
+        "solr",
+        "tinkerpop"
       ],
       "aip_tags": [
-        "database"
+        "bigtable",
+        "cassandra",
+        "elasticsearch",
+        "graph",
+        "graph-database"
       ],
-      "languages": [],
+      "languages": [
+        "Batchfile",
+        "Dockerfile",
+        "Groovy",
+        "Java",
+        "Python",
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "NOASSERTION",
+        "name": "Other"
       },
       "status": "active",
       "added_at": "2026-12-06T08:17:25Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 5877,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Batchfile": 7671,
+        "Dockerfile": 6172,
+        "Groovy": 23103,
+        "Java": 10396244,
+        "Python": 2554,
+        "Shell": 49377
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2016-12-26T13:26:29Z",
+      "pushed_at": "2026-10-28T23:51:25Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.0",
@@ -1245,8 +2430,8 @@
       "repository_id": 229738,
       "name": "jdbi",
       "url": "https://github.com/jdbi/jdbi",
-      "description": "Public GitHub software project in Data and Databases.",
-      "github_description": "",
+      "description": "The Jdbi library provides convenient, idiomatic access to relational databases in Java and other JVM technologies such as Kotlin, Clojure or Scala.",
+      "github_description": "The Jdbi library provides convenient, idiomatic access to relational databases in Java and other JVM technologies such as Kotlin, Clojure or Scala.",
       "category": "Data and Databases",
       "topics": [
         "database",
@@ -1255,24 +2440,53 @@
       ],
       "github_topics": [
         "database",
-        "library",
-        "open-source"
+        "hacktoberfest",
+        "java",
+        "java11",
+        "jdbc",
+        "jdbi",
+        "kotlin",
+        "sql"
       ],
       "aip_tags": [
         "database",
-        "library",
-        "open-source"
+        "hacktoberfest",
+        "java",
+        "java11",
+        "jdbc"
       ],
-      "languages": [],
+      "languages": [
+        "ANTLR",
+        "FreeMarker",
+        "Java",
+        "Kotlin",
+        "Makefile",
+        "PLSQL"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
       },
       "status": "active",
       "added_at": "2026-12-06T08:17:25Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 2150,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "ANTLR": 5404,
+        "FreeMarker": 7959,
+        "Java": 4609195,
+        "Kotlin": 197220,
+        "Makefile": 3787,
+        "PLSQL": 2801
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2009-06-17T16:36:36Z",
+      "pushed_at": "2026-12-10T00:46:54Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.0",
@@ -1288,8 +2502,8 @@
       "repository_id": 68319821,
       "name": "join-monster",
       "url": "https://github.com/join-monster/join-monster",
-      "description": "Public GitHub software project in Data and Databases.",
-      "github_description": "",
+      "description": "A GraphQL to SQL query execution layer for query planning and batch data fetching.",
+      "github_description": "A GraphQL to SQL query execution layer for query planning and batch data fetching.",
       "category": "Data and Databases",
       "topics": [
         "graphql",
@@ -1303,7 +2517,8 @@
         "graphql-js",
         "join",
         "nodejs",
-        "sql"
+        "sql",
+        "sql-query"
       ],
       "aip_tags": [
         "graphql",
@@ -1312,16 +2527,34 @@
         "nodejs",
         "sql"
       ],
-      "languages": [],
+      "languages": [
+        "HTML",
+        "JavaScript",
+        "Shell",
+        "TypeScript"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-06T18:50:13Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 2693,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "HTML": 4331,
+        "JavaScript": 317571,
+        "Shell": 4400,
+        "TypeScript": 6947
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2016-09-15T18:22:09Z",
+      "pushed_at": "2025-08-06T00:23:00Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -1337,28 +2570,71 @@
       "repository_id": 1625986,
       "name": "jOOQ",
       "url": "https://github.com/jOOQ/jOOQ",
-      "description": "Public GitHub software project in Data and Databases.",
-      "github_description": "",
+      "description": "jOOQ is the best way to write SQL in Java",
+      "github_description": "jOOQ is the best way to write SQL in Java",
       "category": "Data and Databases",
       "topics": [
         "database"
       ],
       "github_topics": [
-        "database"
+        "code-generator",
+        "database",
+        "db2",
+        "hibernate",
+        "java",
+        "jdbc",
+        "jdbc-utilities",
+        "jooq",
+        "jpa",
+        "mysql",
+        "oracle",
+        "orm",
+        "postgresql",
+        "sql",
+        "sql-builder",
+        "sql-formatter",
+        "sql-query",
+        "sql-query-builder",
+        "sql-query-formatter",
+        "sqlserver"
       ],
       "aip_tags": [
-        "database"
+        "code-generator",
+        "database",
+        "db2",
+        "hibernate",
+        "java"
       ],
-      "languages": [],
+      "languages": [
+        "Java",
+        "Kotlin",
+        "Scala",
+        "XSLT",
+        "Xtend"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "NOASSERTION",
+        "name": "Other"
       },
       "status": "active",
       "added_at": "2026-12-06T08:17:25Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 6813,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Java": 24439556,
+        "Kotlin": 58952,
+        "Scala": 72810,
+        "XSLT": 2928,
+        "Xtend": 104362
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2011-04-17T10:43:33Z",
+      "pushed_at": "2026-12-11T16:21:17Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.0",
@@ -1374,8 +2650,8 @@
       "repository_id": 1006121879,
       "name": "jquick-sql",
       "url": "https://github.com/paohaijiao/jquick-sql",
-      "description": "Public GitHub software project in Data and Databases.",
-      "github_description": "",
+      "description": "JQuick-SQL is a lightweight, open-source SQL parsing tool developed for Java projects, licensed under Apache 2.0. Built based on Grpc, it focuses on efficient and standard SQL syntax parsing, providing reliable basic SQL processing capabilities for Java applications.",
+      "github_description": "JQuick-SQL is a lightweight, open-source SQL parsing tool developed for Java projects, licensed under Apache 2.0. Built based on Grpc, it focuses on efficient and standard SQL syntax parsing, providing reliable basic SQL processing capabilities for Java applications.",
       "category": "Data and Databases",
       "topics": [
         "database"
@@ -1386,7 +2662,9 @@
       "aip_tags": [
         "database"
       ],
-      "languages": [],
+      "languages": [
+        "Java"
+      ],
       "license": {
         "spdx_id": "Unknown",
         "name": "Unknown"
@@ -1396,6 +2674,16 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 240,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Java": 2973758
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2025-06-21T14:43:08Z",
+      "pushed_at": "2026-11-13T23:50:04Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.0",
@@ -1411,28 +2699,56 @@
       "repository_id": 10873724,
       "name": "jsonschema2pojo",
       "url": "https://github.com/joelittlejohn/jsonschema2pojo",
-      "description": "Public GitHub software project in Data and Databases.",
-      "github_description": "",
+      "description": "Generate Java types from JSON or JSON Schema and annotate those types for data-binding with Jackson, Gson, etc",
+      "github_description": "Generate Java types from JSON or JSON Schema and annotate those types for data-binding with Jackson, Gson, etc",
       "category": "Data and Databases",
       "topics": [
         "database"
       ],
       "github_topics": [
-        "database"
+        "gradle-plugin",
+        "gson",
+        "jackson",
+        "java",
+        "json",
+        "json-schema",
+        "maven-plugin"
       ],
       "aip_tags": [
-        "database"
+        "gradle-plugin",
+        "gson",
+        "jackson",
+        "java",
+        "json"
       ],
-      "languages": [],
+      "languages": [
+        "Batchfile",
+        "Groovy",
+        "Java",
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
       },
       "status": "active",
       "added_at": "2026-12-06T08:17:25Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 6383,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Batchfile": 715,
+        "Groovy": 22891,
+        "Java": 1204000,
+        "Shell": 7016
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2013-06-22T22:28:53Z",
+      "pushed_at": "2026-05-02T01:04:21Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.0",
@@ -1448,28 +2764,80 @@
       "repository_id": 2019791,
       "name": "liquibase",
       "url": "https://github.com/liquibase/liquibase",
-      "description": "Public GitHub software project in Data and Databases.",
-      "github_description": "",
+      "description": "Main Liquibase Source",
+      "github_description": "Main Liquibase Source",
       "category": "Data and Databases",
       "topics": [
         "database"
       ],
       "github_topics": [
-        "database"
+        "continuous-delivery",
+        "continuous-deployment",
+        "database",
+        "database-administration",
+        "database-management",
+        "database-migrations",
+        "db2",
+        "devops",
+        "hacktoberfest",
+        "java",
+        "java-library",
+        "liquibase",
+        "mariadb",
+        "mysql",
+        "oracle",
+        "sql",
+        "sqlserver"
       ],
       "aip_tags": [
-        "database"
+        "continuous-delivery",
+        "continuous-deployment",
+        "database",
+        "database-administration",
+        "database-management"
       ],
-      "languages": [],
+      "languages": [
+        "Batchfile",
+        "CSS",
+        "Dockerfile",
+        "Groovy",
+        "HTML",
+        "Inno Setup",
+        "Java",
+        "PLpgSQL",
+        "Shell",
+        "SQLPL",
+        "TSQL"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "NOASSERTION",
+        "name": "Other"
       },
       "status": "active",
       "added_at": "2026-12-06T08:17:25Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 5656,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Batchfile": 3704,
+        "CSS": 1315,
+        "Dockerfile": 3323,
+        "Groovy": 2425240,
+        "HTML": 2114,
+        "Inno Setup": 2522,
+        "Java": 6947117,
+        "PLpgSQL": 1891,
+        "SQLPL": 2790,
+        "Shell": 17103,
+        "TSQL": 33092
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2011-07-08T20:08:20Z",
+      "pushed_at": "2026-12-12T06:53:56Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.0",
@@ -1485,8 +2853,8 @@
       "repository_id": 5453989,
       "name": "mapdb",
       "url": "https://github.com/jankotek/mapdb",
-      "description": "Public GitHub software project in Data and Databases.",
-      "github_description": "",
+      "description": "MapDB provides concurrent Maps, Sets and Queues backed by disk storage or off-heap-memory. It is a fast and easy to use embedded Java database engine.",
+      "github_description": "MapDB provides concurrent Maps, Sets and Queues backed by disk storage or off-heap-memory. It is a fast and easy to use embedded Java database engine.",
       "category": "Data and Databases",
       "topics": [
         "database"
@@ -1497,16 +2865,30 @@
       "aip_tags": [
         "database"
       ],
-      "languages": [],
+      "languages": [
+        "Java",
+        "Kotlin"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
       },
       "status": "active",
       "added_at": "2026-12-06T08:17:25Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 5053,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Java": 2085732,
+        "Kotlin": 866176
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2012-08-17T15:28:54Z",
+      "pushed_at": "2026-11-03T01:24:12Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.0",
@@ -1541,7 +2923,11 @@
         "zanzibar"
       ],
       "aip_tags": [
-        "database"
+        "authorization",
+        "database",
+        "fga",
+        "fine-grained-authorization",
+        "openfga"
       ],
       "languages": [
         "CSS",
@@ -1561,6 +2947,22 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 124,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "CSS": 30711,
+        "Go": 3900020,
+        "JavaScript": 5204,
+        "Just": 37538,
+        "Shell": 38856,
+        "TypeScript": 139761,
+        "templ": 70065
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2026-01-03T05:42:40Z",
+      "pushed_at": "2026-12-09T19:00:20Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "avelino/awesome-go",
@@ -1576,8 +2978,8 @@
       "repository_id": 1155939219,
       "name": "migrationpilot",
       "url": "https://github.com/mickelsamuel/migrationpilot",
-      "description": "Public GitHub software project in Data and Databases.",
-      "github_description": "",
+      "description": "PostgreSQL migration linter. Blocks unsafe migrations before merge: 112 rules, the real Postgres parser, lock analysis, auto-fix. CLI, GitHub Action, MCP.",
+      "github_description": "PostgreSQL migration linter. Blocks unsafe migrations before merge: 112 rules, the real Postgres parser, lock analysis, auto-fix. CLI, GitHub Action, MCP.",
       "category": "Data and Databases",
       "topics": [
         "ai",
@@ -1591,7 +2993,22 @@
         "cli",
         "database",
         "ddl",
-        "developer-tools"
+        "developer-tools",
+        "devops",
+        "github-action",
+        "linter",
+        "mcp",
+        "migration",
+        "postgres",
+        "postgresql",
+        "pre-commit",
+        "safety",
+        "schema",
+        "sql",
+        "sql-linter",
+        "static-analysis",
+        "vscode-extension",
+        "zero-downtime"
       ],
       "aip_tags": [
         "ai",
@@ -1600,16 +3017,42 @@
         "ddl",
         "developer-tools"
       ],
-      "languages": [],
+      "languages": [
+        "CSS",
+        "Dockerfile",
+        "JavaScript",
+        "PLpgSQL",
+        "Python",
+        "Ruby",
+        "Shell",
+        "TypeScript"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-12T08:17:19Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 10,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "CSS": 3305,
+        "Dockerfile": 2089,
+        "JavaScript": 147539,
+        "PLpgSQL": 10642,
+        "Python": 9162,
+        "Ruby": 1044,
+        "Shell": 11725,
+        "TypeScript": 3367857
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2026-02-12T04:28:35Z",
+      "pushed_at": "2026-11-18T14:39:46Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -1625,28 +3068,60 @@
       "repository_id": 108050,
       "name": "mongo-java-driver",
       "url": "https://github.com/mongodb/mongo-java-driver",
-      "description": "Public GitHub software project in Data and Databases.",
-      "github_description": "",
+      "description": "The official MongoDB drivers for Java, Kotlin, and Scala",
+      "github_description": "The official MongoDB drivers for Java, Kotlin, and Scala",
       "category": "Data and Databases",
       "topics": [
         "database"
       ],
       "github_topics": [
-        "database"
+        "database",
+        "java",
+        "java-library",
+        "jvm",
+        "kotlin",
+        "kotlin-coroutines",
+        "kotlin-library",
+        "mongodb",
+        "scala"
       ],
       "aip_tags": [
-        "database"
+        "database",
+        "java",
+        "java-library",
+        "jvm",
+        "kotlin"
       ],
-      "languages": [],
+      "languages": [
+        "Groovy",
+        "Java",
+        "Kotlin",
+        "Scala",
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
       },
       "status": "active",
       "added_at": "2026-12-06T08:17:25Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 2663,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Groovy": 2658895,
+        "Java": 13963078,
+        "Kotlin": 1259981,
+        "Scala": 1536498,
+        "Shell": 67713
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2009-01-15T15:16:29Z",
+      "pushed_at": "2026-12-11T00:09:51Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.0",
@@ -1662,8 +3137,8 @@
       "repository_id": 79901405,
       "name": "objectbox-java",
       "url": "https://github.com/objectbox/objectbox-java",
-      "description": "Public GitHub software project in Data and Databases.",
-      "github_description": "",
+      "description": "Database for Android and JVM - first and fast, lightweight on-device vector database",
+      "github_description": "Database for Android and JVM - first and fast, lightweight on-device vector database",
       "category": "Data and Databases",
       "topics": [
         "android",
@@ -1674,25 +3149,56 @@
       "github_topics": [
         "android",
         "database",
-        "ios",
-        "mobile"
+        "edge",
+        "embedded",
+        "java",
+        "kotlin",
+        "mobile",
+        "nosql",
+        "sqlite",
+        "sustainable",
+        "sync",
+        "vector"
       ],
       "aip_tags": [
         "android",
         "database",
-        "ios",
-        "mobile"
+        "edge",
+        "embedded",
+        "java"
       ],
-      "languages": [],
+      "languages": [
+        "CSS",
+        "Groovy",
+        "HTML",
+        "Java",
+        "Kotlin",
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
       },
       "status": "active",
       "added_at": "2026-12-06T08:17:25Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 4632,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "CSS": 2674,
+        "Groovy": 3057,
+        "HTML": 581,
+        "Java": 1880524,
+        "Kotlin": 50215,
+        "Shell": 12517
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2017-01-24T10:29:48Z",
+      "pushed_at": "2026-11-17T06:10:17Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.0",
@@ -1708,8 +3214,8 @@
       "repository_id": 124584593,
       "name": "opencrud",
       "url": "https://github.com/opencrud/opencrud",
-      "description": "Public GitHub software project in Data and Databases.",
-      "github_description": "",
+      "description": "OpenCRUD is a GraphQL CRUD API specification for databases",
+      "github_description": "OpenCRUD is a GraphQL CRUD API specification for databases",
       "category": "Data and Databases",
       "topics": [
         "crud",
@@ -1731,14 +3237,22 @@
       ],
       "languages": [],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-06T12:57:39Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 391,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": null,
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2018-03-09T19:32:54Z",
+      "pushed_at": "2022-07-21T07:32:15Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -1754,28 +3268,75 @@
       "repository_id": 6220644,
       "name": "OpenRefine",
       "url": "https://github.com/OpenRefine/OpenRefine",
-      "description": "Public GitHub software project in Data and Databases.",
-      "github_description": "",
+      "description": "OpenRefine is a free, open source power tool for working with messy data and improving it",
+      "github_description": "OpenRefine is a free, open source power tool for working with messy data and improving it",
       "category": "Data and Databases",
       "topics": [
         "database"
       ],
       "github_topics": [
-        "database"
+        "data-analysis",
+        "data-science",
+        "data-wrangling",
+        "datacleaning",
+        "datacleansing",
+        "datajournalism",
+        "datamining",
+        "java",
+        "journalism",
+        "opendata",
+        "reconciliation",
+        "wikidata"
       ],
       "aip_tags": [
-        "database"
+        "data-analysis",
+        "data-science",
+        "data-wrangling",
+        "datacleaning",
+        "datacleansing"
       ],
-      "languages": [],
+      "languages": [
+        "Batchfile",
+        "CSS",
+        "HTML",
+        "Inno Setup",
+        "Java",
+        "JavaScript",
+        "Less",
+        "METAFONT",
+        "mIRC Script",
+        "Shell",
+        "Velocity Template Language"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "BSD-3-Clause",
+        "name": "BSD 3-Clause \"New\" or \"Revised\" License"
       },
       "status": "active",
       "added_at": "2026-12-06T08:17:25Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 12180,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Batchfile": 9794,
+        "CSS": 158645,
+        "HTML": 682234,
+        "Inno Setup": 4512,
+        "Java": 6033708,
+        "JavaScript": 1860697,
+        "Less": 139,
+        "METAFONT": 82,
+        "Shell": 22745,
+        "Velocity Template Language": 12392,
+        "mIRC Script": 762
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2012-10-15T02:22:48Z",
+      "pushed_at": "2026-12-11T18:53:06Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.0",
@@ -1791,8 +3352,8 @@
       "repository_id": 960994846,
       "name": "orca-q",
       "url": "https://github.com/cin12211/orca-q",
-      "description": "Public GitHub software project in Data and Databases.",
-      "github_description": "",
+      "description": "The open source | Next Generation database editor",
+      "github_description": "The open source | Next Generation database editor",
       "category": "Data and Databases",
       "topics": [
         "dbms",
@@ -1806,7 +3367,10 @@
         "electron",
         "mariadb",
         "mysql",
-        "nuxt"
+        "nuxt",
+        "postgresql",
+        "redis",
+        "sql"
       ],
       "aip_tags": [
         "dbms",
@@ -1815,16 +3379,40 @@
         "mysql",
         "nuxt"
       ],
-      "languages": [],
+      "languages": [
+        "CSS",
+        "Dockerfile",
+        "HTML",
+        "JavaScript",
+        "Shell",
+        "TypeScript",
+        "Vue"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-06T18:54:13Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 232,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "CSS": 45342,
+        "Dockerfile": 1357,
+        "HTML": 21009,
+        "JavaScript": 56938,
+        "Shell": 37471,
+        "TypeScript": 4618863,
+        "Vue": 1952514
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2025-04-05T14:27:15Z",
+      "pushed_at": "2026-12-07T03:30:07Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -1840,8 +3428,8 @@
       "repository_id": 51014260,
       "name": "PAF",
       "url": "https://github.com/ClusterLabs/PAF",
-      "description": "Public GitHub software project in Data and Databases.",
-      "github_description": "",
+      "description": "PostgreSQL Automatic Failover: High-Availibility for Postgres, based on Pacemaker and Corosync.",
+      "github_description": "PostgreSQL Automatic Failover: High-Availibility for Postgres, based on Pacemaker and Corosync.",
       "category": "Data and Databases",
       "topics": [
         "failover",
@@ -1855,7 +3443,9 @@
         "high-availability",
         "pacemaker",
         "paf",
-        "postgres"
+        "postgres",
+        "postgresql",
+        "resource-agent"
       ],
       "aip_tags": [
         "failover",
@@ -1864,16 +3454,32 @@
         "paf",
         "postgres"
       ],
-      "languages": [],
+      "languages": [
+        "Makefile",
+        "Perl",
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "NOASSERTION",
+        "name": "Other"
       },
       "status": "active",
       "added_at": "2026-12-06T17:07:47Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 351,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Makefile": 2283,
+        "Perl": 107298,
+        "Shell": 50157
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2016-02-03T16:45:11Z",
+      "pushed_at": "2024-06-13T10:03:18Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -1889,8 +3495,8 @@
       "repository_id": 979480,
       "name": "peewee",
       "url": "https://github.com/coleifer/peewee",
-      "description": "Public GitHub software project in Data and Databases.",
-      "github_description": "",
+      "description": "a small, expressive orm -- supports postgresql, mysql, sqlite, now with asyncio",
+      "github_description": "a small, expressive orm -- supports postgresql, mysql, sqlite, now with asyncio",
       "category": "Data and Databases",
       "topics": [
         "asyncio",
@@ -1904,7 +3510,10 @@
         "dank",
         "fastapi",
         "flask",
-        "gametight"
+        "gametight",
+        "peewee",
+        "python",
+        "sqlite"
       ],
       "aip_tags": [
         "asyncio",
@@ -1913,16 +3522,32 @@
         "flask",
         "gametight"
       ],
-      "languages": [],
+      "languages": [
+        "Cython",
+        "Python",
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-12T08:28:20Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 12016,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Cython": 11346,
+        "Python": 2500175,
+        "Shell": 1033
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2010-10-11T20:14:11Z",
+      "pushed_at": "2026-12-06T16:25:05Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -1938,8 +3563,8 @@
       "repository_id": 626497456,
       "name": "pg-schema-diff",
       "url": "https://github.com/stripe/pg-schema-diff",
-      "description": "Public GitHub software project in Data and Databases.",
-      "github_description": "",
+      "description": "Go library for diffing Postgres schemas and generating SQL migrations",
+      "github_description": "Go library for diffing Postgres schemas and generating SQL migrations",
       "category": "Data and Databases",
       "topics": [
         "golang",
@@ -1959,16 +3584,32 @@
         "postgres-schema",
         "postgres-schema-diff"
       ],
-      "languages": [],
+      "languages": [
+        "Go",
+        "Makefile",
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-12T08:17:19Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 913,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Go": 934946,
+        "Makefile": 617,
+        "Shell": 332
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2023-04-11T15:28:16Z",
+      "pushed_at": "2026-12-08T06:00:03Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -1984,8 +3625,8 @@
       "repository_id": 1102562115,
       "name": "pg-status",
       "url": "https://github.com/krylosov-aa/pg-status",
-      "description": "Public GitHub software project in Data and Databases.",
-      "github_description": "",
+      "description": "A microservice (sidecar) that helps instantly determine the status of your PostgreSQL hosts including whether they are alive, which one is the master, which ones are replicas, and how far each replica is lagging behind the master.",
+      "github_description": "A microservice (sidecar) that helps instantly determine the status of your PostgreSQL hosts including whether they are alive, which one is the master, which ones are replicas, and how far each replica is lagging behind the master.",
       "category": "Data and Databases",
       "topics": [
         "c",
@@ -1999,7 +3640,19 @@
         "docker",
         "high-availability",
         "high-load",
-        "http-api"
+        "http-api",
+        "lightweight",
+        "master-replica",
+        "microservice",
+        "monitoring",
+        "observability",
+        "performance",
+        "pg",
+        "postgresql",
+        "replication",
+        "service-discovery",
+        "sidecar",
+        "sql"
       ],
       "aip_tags": [
         "c",
@@ -2008,16 +3661,42 @@
         "high-load",
         "http-api"
       ],
-      "languages": [],
+      "languages": [
+        "C",
+        "CMake",
+        "Dockerfile",
+        "Go",
+        "Lua",
+        "Makefile",
+        "Python",
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-06T18:09:13Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 82,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "C": 584292,
+        "CMake": 43979,
+        "Dockerfile": 5813,
+        "Go": 12332,
+        "Lua": 4647,
+        "Makefile": 21751,
+        "Python": 189861,
+        "Shell": 20690
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2025-11-23T17:22:40Z",
+      "pushed_at": "2026-10-18T22:30:07Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -2033,8 +3712,8 @@
       "repository_id": 184734634,
       "name": "pg_auto_failover",
       "url": "https://github.com/hapostgres/pg_auto_failover",
-      "description": "Public GitHub software project in Data and Databases.",
-      "github_description": "",
+      "description": "Postgres extension and service for automated failover and high-availability",
+      "github_description": "Postgres extension and service for automated failover and high-availability",
       "category": "Data and Databases",
       "topics": [
         "auto-failover",
@@ -2057,16 +3736,48 @@
         "postgresql",
         "postgresql-extension"
       ],
-      "languages": [],
+      "languages": [
+        "C",
+        "CMake",
+        "Dockerfile",
+        "Lex",
+        "Makefile",
+        "Meson",
+        "PLpgSQL",
+        "Python",
+        "Ruby",
+        "Shell",
+        "Yacc"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "NOASSERTION",
+        "name": "Other"
       },
       "status": "active",
       "added_at": "2026-12-06T18:09:13Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 1401,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "C": 3454815,
+        "CMake": 835,
+        "Dockerfile": 7495,
+        "Lex": 14042,
+        "Makefile": 27112,
+        "Meson": 753,
+        "PLpgSQL": 132321,
+        "Python": 261493,
+        "Ruby": 56508,
+        "Shell": 8403,
+        "Yacc": 47276
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2019-05-03T10:03:21Z",
+      "pushed_at": "2026-12-03T02:39:41Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -2082,8 +3793,8 @@
       "repository_id": 831205985,
       "name": "pgbackweb",
       "url": "https://github.com/eduardolat/pgbackweb",
-      "description": "Public GitHub software project in Data and Databases.",
-      "github_description": "",
+      "description": "🐘 Effortless PostgreSQL backups with a user-friendly web interface! 🌐💾",
+      "github_description": "🐘 Effortless PostgreSQL backups with a user-friendly web interface! 🌐💾",
       "category": "Data and Databases",
       "topics": [
         "backup",
@@ -2097,7 +3808,9 @@
         "backups",
         "database",
         "postgres",
-        "postgresql"
+        "postgresql",
+        "restore",
+        "s3"
       ],
       "aip_tags": [
         "backup",
@@ -2106,16 +3819,40 @@
         "postgres",
         "postgresql"
       ],
-      "languages": [],
+      "languages": [
+        "CSS",
+        "Dockerfile",
+        "Go",
+        "JavaScript",
+        "PLpgSQL",
+        "Shell",
+        "TypeScript"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "AGPL-3.0",
+        "name": "GNU Affero General Public License v3.0"
       },
       "status": "active",
       "added_at": "2026-12-06T18:09:13Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 2662,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "CSS": 2245,
+        "Dockerfile": 4473,
+        "Go": 437140,
+        "JavaScript": 19752,
+        "PLpgSQL": 1518,
+        "Shell": 4373,
+        "TypeScript": 5206
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2024-07-19T23:23:47Z",
+      "pushed_at": "2026-12-08T01:25:36Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -2131,8 +3868,8 @@
       "repository_id": 25126616,
       "name": "pgcli",
       "url": "https://github.com/dbcli/pgcli",
-      "description": "Public GitHub software project in Data and Databases.",
-      "github_description": "",
+      "description": "Postgres CLI with autocompletion and syntax highlighting",
+      "github_description": "Postgres CLI with autocompletion and syntax highlighting",
       "category": "Data and Databases",
       "topics": [
         "database",
@@ -2155,16 +3892,34 @@
         "psql",
         "python"
       ],
-      "languages": [],
+      "languages": [
+        "Dockerfile",
+        "Gherkin",
+        "Python",
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "BSD-3-Clause",
+        "name": "BSD 3-Clause \"New\" or \"Revised\" License"
       },
       "status": "active",
       "added_at": "2026-12-07T15:16:59Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 13466,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Dockerfile": 73,
+        "Gherkin": 9716,
+        "Python": 544118,
+        "Shell": 2265
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2014-10-12T17:32:33Z",
+      "pushed_at": "2026-11-28T13:55:39Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -2180,8 +3935,8 @@
       "repository_id": 988417687,
       "name": "pgrwl",
       "url": "https://github.com/pgrwl/pgrwl",
-      "description": "Public GitHub software project in Data and Databases.",
-      "github_description": "",
+      "description": "Cloud-native continuous backup for PostgreSQL - WAL/base-backup streaming, compression, encryption, retention, and monitoring in a single binary.",
+      "github_description": "Cloud-native continuous backup for PostgreSQL - WAL/base-backup streaming, compression, encryption, retention, and monitoring in a single binary.",
       "category": "Data and Databases",
       "topics": [
         "archiving",
@@ -2195,7 +3950,22 @@
         "aws",
         "aws-s3",
         "backup",
-        "backup-tool"
+        "backup-tool",
+        "cloud",
+        "cloud-native",
+        "contributions-welcome",
+        "database",
+        "database-management",
+        "devops",
+        "disaster-recovery",
+        "go",
+        "golang",
+        "k8s",
+        "kubernetes",
+        "postgres",
+        "postgresql",
+        "recovery",
+        "s3"
       ],
       "aip_tags": [
         "archiving",
@@ -2204,16 +3974,32 @@
         "backup",
         "backup-tool"
       ],
-      "languages": [],
+      "languages": [
+        "Dockerfile",
+        "Go",
+        "Makefile"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-06T18:09:13Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 186,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Dockerfile": 563,
+        "Go": 517730,
+        "Makefile": 9374
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2025-05-22T14:14:18Z",
+      "pushed_at": "2026-12-10T21:20:44Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -2229,8 +4015,8 @@
       "repository_id": 1103082049,
       "name": "pgxcli",
       "url": "https://github.com/balajz/pgxcli",
-      "description": "Public GitHub software project in Data and Databases.",
-      "github_description": "",
+      "description": "Postgres CLI with autocompletion and syntax highlighting",
+      "github_description": "Postgres CLI with autocompletion and syntax highlighting",
       "category": "Data and Databases",
       "topics": [
         "database",
@@ -2253,16 +4039,34 @@
         "postgresql",
         "psql"
       ],
-      "languages": [],
+      "languages": [
+        "Dockerfile",
+        "Go",
+        "Makefile",
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-07T15:16:59Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 77,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Dockerfile": 146,
+        "Go": 422385,
+        "Makefile": 2349,
+        "Shell": 1246
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2025-11-24T12:04:45Z",
+      "pushed_at": "2026-12-09T16:53:11Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -2278,28 +4082,62 @@
       "repository_id": 20473418,
       "name": "phoenix",
       "url": "https://github.com/apache/phoenix",
-      "description": "Public GitHub software project in Data and Databases.",
-      "github_description": "",
+      "description": "Apache Phoenix",
+      "github_description": "Apache Phoenix",
       "category": "Data and Databases",
       "topics": [
         "database"
       ],
       "github_topics": [
-        "database"
+        "database",
+        "hbase",
+        "java",
+        "phoenix",
+        "sql"
       ],
       "aip_tags": [
-        "database"
+        "database",
+        "hbase",
+        "java",
+        "phoenix",
+        "sql"
       ],
-      "languages": [],
+      "languages": [
+        "Dockerfile",
+        "GAP",
+        "Go Template",
+        "HTML",
+        "Java",
+        "JavaScript",
+        "Python",
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
       },
       "status": "active",
       "added_at": "2026-12-06T08:17:25Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 1055,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Dockerfile": 7266,
+        "GAP": 80286,
+        "Go Template": 944,
+        "HTML": 18971,
+        "Java": 27963969,
+        "JavaScript": 217517,
+        "Python": 199975,
+        "Shell": 174079
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2014-06-04T07:00:08Z",
+      "pushed_at": "2026-12-12T05:46:56Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.0",
@@ -2315,8 +4153,8 @@
       "repository_id": 193770368,
       "name": "piccolo_admin",
       "url": "https://github.com/piccolo-orm/piccolo_admin",
-      "description": "Public GitHub software project in Data and Databases.",
-      "github_description": "",
+      "description": "A powerful web admin for your database.",
+      "github_description": "A powerful web admin for your database.",
       "category": "Data and Databases",
       "topics": [
         "admin",
@@ -2330,7 +4168,18 @@
         "asgi",
         "asyncio",
         "cms",
-        "content-management-system"
+        "content-management-system",
+        "dashboard",
+        "database",
+        "fastapi",
+        "hacktoberfest",
+        "piccolo",
+        "postgresql",
+        "python",
+        "python3",
+        "sqlite",
+        "starlette",
+        "vuejs"
       ],
       "aip_tags": [
         "admin",
@@ -2339,16 +4188,40 @@
         "cms",
         "content-management-system"
       ],
-      "languages": [],
+      "languages": [
+        "HTML",
+        "JavaScript",
+        "Less",
+        "Python",
+        "Shell",
+        "TypeScript",
+        "Vue"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-06T17:20:47Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 466,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "HTML": 467,
+        "JavaScript": 600,
+        "Less": 5785,
+        "Python": 229841,
+        "Shell": 1091,
+        "TypeScript": 35052,
+        "Vue": 205181
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2019-06-25T19:24:31Z",
+      "pushed_at": "2026-06-19T22:00:19Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -2364,8 +4237,8 @@
       "repository_id": 268680961,
       "name": "pigsty",
       "url": "https://github.com/pgsty/pigsty",
-      "description": "Public GitHub software project in Data and Databases.",
-      "github_description": "",
+      "description": "Enterprise-Grade OSS PostgreSQL Distribution with HA, PITR, IaC, Monitor, 13 kernel forks and 632 PG extensions. Best-of-breed products integrated as a platform. Self-host Postgres like a Pro!",
+      "github_description": "Enterprise-Grade OSS PostgreSQL Distribution with HA, PITR, IaC, Monitor, 13 kernel forks and 632 PG extensions. Best-of-breed products integrated as a platform. Self-host Postgres like a Pro!",
       "category": "Data and Databases",
       "topics": [
         "graphics",
@@ -2379,7 +4252,8 @@
         "infra",
         "postgres",
         "service",
-        "toolbox"
+        "toolbox",
+        "yours"
       ],
       "aip_tags": [
         "graphics",
@@ -2388,16 +4262,52 @@
         "service",
         "toolbox"
       ],
-      "languages": [],
+      "languages": [
+        "Awk",
+        "Dockerfile",
+        "HCL",
+        "HTML",
+        "JavaScript",
+        "Jinja",
+        "Makefile",
+        "Perl",
+        "PLpgSQL",
+        "Python",
+        "Ruby",
+        "Shell",
+        "TypeScript"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
       },
       "status": "active",
       "added_at": "2026-12-07T15:16:59Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 5996,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Awk": 4000,
+        "Dockerfile": 5432,
+        "HCL": 119499,
+        "HTML": 1630,
+        "JavaScript": 10961,
+        "Jinja": 314799,
+        "Makefile": 82493,
+        "PLpgSQL": 138700,
+        "Perl": 13256,
+        "Python": 205071,
+        "Ruby": 22069,
+        "Shell": 397425,
+        "TypeScript": 26892
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2020-06-02T02:22:09Z",
+      "pushed_at": "2026-12-12T03:10:08Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -2413,8 +4323,8 @@
       "repository_id": 875146326,
       "name": "portabase",
       "url": "https://github.com/Portabase/portabase",
-      "description": "Public GitHub software project in Data and Databases.",
-      "github_description": "",
+      "description": "Portabase - Database backup & restore tool for PostgreSQL, MySQL, MsSQL, MariaDB, Firebird SQL, SQLite, MongoDB, Redis, Files and Docker Volume",
+      "github_description": "Portabase - Database backup & restore tool for PostgreSQL, MySQL, MsSQL, MariaDB, Firebird SQL, SQLite, MongoDB, Redis, Files and Docker Volume",
       "category": "Data and Databases",
       "topics": [
         "backup",
@@ -2428,7 +4338,22 @@
         "backup-tool",
         "database",
         "devops",
-        "docker"
+        "docker",
+        "docker-backup",
+        "docker-volumes",
+        "firebirdsql",
+        "mariadb",
+        "mongodb",
+        "mssql-database",
+        "mysql",
+        "nextjs",
+        "postgresql",
+        "rclone",
+        "redis",
+        "restic",
+        "selfhosted",
+        "sqlite-database",
+        "valkey"
       ],
       "aip_tags": [
         "backup",
@@ -2437,16 +4362,42 @@
         "devops",
         "docker"
       ],
-      "languages": [],
+      "languages": [
+        "CSS",
+        "Dockerfile",
+        "Go Template",
+        "JavaScript",
+        "Makefile",
+        "PLpgSQL",
+        "Shell",
+        "TypeScript"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
       },
       "status": "active",
       "added_at": "2026-12-06T18:09:13Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 1967,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "CSS": 5906,
+        "Dockerfile": 4746,
+        "Go Template": 1759,
+        "JavaScript": 15430,
+        "Makefile": 3612,
+        "PLpgSQL": 6613,
+        "Shell": 75420,
+        "TypeScript": 2517088
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2024-10-19T08:04:10Z",
+      "pushed_at": "2026-12-11T19:57:33Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -2462,8 +4413,8 @@
       "repository_id": 884043225,
       "name": "postgres-backup-oss",
       "url": "https://github.com/isaced/postgres-backup-oss",
-      "description": "Public GitHub software project in Data and Databases.",
-      "github_description": "",
+      "description": "A handy Docker container to periodically backup PostgreSQL to Alibaba Cloud Object Storage Service (OSS)",
+      "github_description": "A handy Docker container to periodically backup PostgreSQL to Alibaba Cloud Object Storage Service (OSS)",
       "category": "Data and Databases",
       "topics": [
         "database"
@@ -2474,16 +4425,30 @@
       "aip_tags": [
         "database"
       ],
-      "languages": [],
+      "languages": [
+        "Dockerfile",
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-06T18:54:13Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 1,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Dockerfile": 557,
+        "Shell": 1240
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2024-11-06T03:09:34Z",
+      "pushed_at": "2025-05-12T09:21:08Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -2499,28 +4464,82 @@
       "repository_id": 5349565,
       "name": "presto",
       "url": "https://github.com/prestodb/presto",
-      "description": "Public GitHub software project in Data and Databases.",
-      "github_description": "",
+      "description": "The official home of the Presto distributed SQL query engine for big data",
+      "github_description": "The official home of the Presto distributed SQL query engine for big data",
       "category": "Data and Databases",
       "topics": [
         "database"
       ],
       "github_topics": [
-        "database"
+        "big-data",
+        "data",
+        "hadoop",
+        "hive",
+        "java",
+        "lakehouse",
+        "presto",
+        "query",
+        "sql"
       ],
       "aip_tags": [
-        "database"
+        "big-data",
+        "data",
+        "hadoop",
+        "hive",
+        "java"
       ],
-      "languages": [],
+      "languages": [
+        "ANTLR",
+        "Batchfile",
+        "C++",
+        "CMake",
+        "CSS",
+        "Dockerfile",
+        "HTML",
+        "Java",
+        "JavaScript",
+        "Makefile",
+        "Mustache",
+        "NASL",
+        "Python",
+        "Shell",
+        "Thrift",
+        "TypeScript"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
       },
       "status": "active",
       "added_at": "2026-12-06T08:17:25Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 16783,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "ANTLR": 38906,
+        "Batchfile": 795,
+        "C++": 3649401,
+        "CMake": 83790,
+        "CSS": 16609,
+        "Dockerfile": 14796,
+        "HTML": 46160,
+        "Java": 74757251,
+        "JavaScript": 1152868,
+        "Makefile": 20196,
+        "Mustache": 67971,
+        "NASL": 4636,
+        "Python": 76013,
+        "Shell": 57590,
+        "Thrift": 50618,
+        "TypeScript": 222490
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2012-08-09T01:03:37Z",
+      "pushed_at": "2026-12-12T04:48:19Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.0",
@@ -2536,8 +4555,8 @@
       "repository_id": 41854441,
       "name": "psql2csv",
       "url": "https://github.com/fphilipe/psql2csv",
-      "description": "Public GitHub software project in Data and Databases.",
-      "github_description": "",
+      "description": "Run a query in psql and output the result as CSV.",
+      "github_description": "Run a query in psql and output the result as CSV.",
       "category": "Data and Databases",
       "topics": [
         "cli",
@@ -2551,7 +4570,9 @@
         "csv",
         "homebrew",
         "homebrew-formula",
-        "postgres"
+        "postgres",
+        "postgresql",
+        "psql"
       ],
       "aip_tags": [
         "cli",
@@ -2560,16 +4581,28 @@
         "homebrew-formula",
         "postgres"
       ],
-      "languages": [],
+      "languages": [
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-12T08:17:19Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 186,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Shell": 5552
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2015-09-03T10:39:08Z",
+      "pushed_at": "2022-02-23T17:40:42Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -2585,28 +4618,95 @@
       "repository_id": 19257422,
       "name": "questdb",
       "url": "https://github.com/questdb/questdb",
-      "description": "Public GitHub software project in Data and Databases.",
-      "github_description": "",
+      "description": "QuestDB is a high performance, open-source, time-series database",
+      "github_description": "QuestDB is a high performance, open-source, time-series database",
       "category": "Data and Databases",
       "topics": [
         "database"
       ],
       "github_topics": [
-        "database"
+        "apache-arrow",
+        "capital-markets",
+        "database",
+        "historian",
+        "kdb",
+        "low-latency",
+        "market-data",
+        "parquet",
+        "quantitative-finance",
+        "questdb",
+        "real-time-analytics",
+        "robotics",
+        "scada",
+        "sql",
+        "stream-processing",
+        "telemetry",
+        "tick-data",
+        "time-series",
+        "time-series-database",
+        "tsdb"
       ],
       "aip_tags": [
-        "database"
+        "apache-arrow",
+        "capital-markets",
+        "database",
+        "historian",
+        "kdb"
       ],
-      "languages": [],
+      "languages": [
+        "Assembly",
+        "C",
+        "C#",
+        "C++",
+        "CMake",
+        "Dockerfile",
+        "DTrace",
+        "Go",
+        "HTML",
+        "Java",
+        "JavaScript",
+        "Makefile",
+        "PHP",
+        "Python",
+        "R",
+        "Rust",
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
       },
       "status": "active",
       "added_at": "2026-12-06T08:17:25Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 17603,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Assembly": 333093,
+        "C": 337258,
+        "C#": 25232,
+        "C++": 2701330,
+        "CMake": 26477,
+        "DTrace": 300,
+        "Dockerfile": 7842,
+        "Go": 28953,
+        "HTML": 5333,
+        "Java": 163307251,
+        "JavaScript": 56580,
+        "Makefile": 1070,
+        "PHP": 11038,
+        "Python": 243551,
+        "R": 3087,
+        "Rust": 6092036,
+        "Shell": 414041
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2014-04-28T23:29:15Z",
+      "pushed_at": "2026-12-12T12:18:47Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.0",
@@ -2622,8 +4722,8 @@
       "repository_id": 13926404,
       "name": "redash",
       "url": "https://github.com/getredash/redash",
-      "description": "Public GitHub software project in Data and Databases.",
-      "github_description": "",
+      "description": "Make Your Company Data Driven. Connect to any data source, easily visualize, dashboard and share your data.",
+      "github_description": "Make Your Company Data Driven. Connect to any data source, easily visualize, dashboard and share your data.",
       "category": "Data and Databases",
       "topics": [
         "analytics",
@@ -2637,7 +4737,21 @@
         "athena",
         "bi",
         "bigquery",
-        "business-intelligence"
+        "business-intelligence",
+        "dashboard",
+        "databricks",
+        "hacktoberfest",
+        "javascript",
+        "mariadb",
+        "mysql",
+        "postgresql",
+        "python",
+        "redash",
+        "redshift",
+        "snowflake",
+        "spark",
+        "spark-sql",
+        "visualization"
       ],
       "aip_tags": [
         "analytics",
@@ -2646,16 +4760,50 @@
         "bigquery",
         "business-intelligence"
       ],
-      "languages": [],
+      "languages": [
+        "Astro",
+        "CSS",
+        "Dockerfile",
+        "HTML",
+        "JavaScript",
+        "Less",
+        "Makefile",
+        "Mako",
+        "Python",
+        "SCSS",
+        "Shell",
+        "TypeScript"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "BSD-2-Clause",
+        "name": "BSD 2-Clause \"Simplified\" License"
       },
       "status": "active",
       "added_at": "2026-12-07T15:16:59Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 28922,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Astro": 17530,
+        "CSS": 5233,
+        "Dockerfile": 6960,
+        "HTML": 34670,
+        "JavaScript": 1004078,
+        "Less": 199464,
+        "Makefile": 1929,
+        "Mako": 494,
+        "Python": 1619810,
+        "SCSS": 48858,
+        "Shell": 7228,
+        "TypeScript": 1704773
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2013-10-28T13:19:39Z",
+      "pushed_at": "2026-12-06T01:23:02Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -2671,31 +4819,64 @@
       "repository_id": 15823460,
       "name": "redisson",
       "url": "https://github.com/redisson/redisson",
-      "description": "Public GitHub software project in Data and Databases.",
-      "github_description": "",
+      "description": "Redisson: Valkey & Redis Java Client and Real-Time Data Platform. Sync/Async/RxJava/Reactive API. Extends Valkey and Redis with over 60 objects and services: Set, Multimap, SortedSet, Map, List, Queue, Deque, Semaphore, Lock, AtomicLong, Map Reduce, Bloom filter, Spring, Tomcat, Scheduler, JCache API, Hibernate, RPC, local cache..",
+      "github_description": "Redisson: Valkey & Redis Java Client and Real-Time Data Platform. Sync/Async/RxJava/Reactive API. Extends Valkey and Redis with over 60 objects and services: Set, Multimap, SortedSet, Map, List, Queue, Deque, Semaphore, Lock, AtomicLong, Map Reduce, Bloom filter, Spring, Tomcat, Scheduler, JCache API, Hibernate, RPC, local cache..",
       "category": "Data and Databases",
       "topics": [
         "api",
         "backend"
       ],
       "github_topics": [
-        "api",
-        "backend"
+        "cache",
+        "distributed",
+        "distributed-locks",
+        "executor",
+        "hibernate",
+        "java",
+        "json",
+        "lock",
+        "map",
+        "micronaut",
+        "quarkus",
+        "queue",
+        "redis",
+        "redis-client",
+        "scheduler",
+        "session",
+        "spring",
+        "tomcat",
+        "valkey",
+        "valkey-client"
       ],
       "aip_tags": [
-        "api",
-        "backend"
+        "cache",
+        "distributed",
+        "distributed-locks",
+        "executor",
+        "hibernate"
       ],
-      "languages": [],
+      "languages": [
+        "Java"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
       },
       "status": "active",
       "added_at": "2026-12-06T08:17:25Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 24442,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Java": 27639511
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2014-01-11T14:06:25Z",
+      "pushed_at": "2026-12-11T08:37:50Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.0",
@@ -2711,8 +4892,8 @@
       "repository_id": 40508605,
       "name": "relay",
       "url": "https://github.com/meta/relay",
-      "description": "Public GitHub software project in Data and Databases.",
-      "github_description": "",
+      "description": "Relay is a JavaScript framework for building data-driven React applications.",
+      "github_description": "Relay is a JavaScript framework for building data-driven React applications.",
       "category": "Data and Databases",
       "topics": [
         "database"
@@ -2723,16 +4904,42 @@
       "aip_tags": [
         "database"
       ],
-      "languages": [],
+      "languages": [
+        "CSS",
+        "HTML",
+        "JavaScript",
+        "MDX",
+        "Python",
+        "Rust",
+        "Shell",
+        "TypeScript"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-06T17:01:48Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 18987,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "CSS": 45038,
+        "HTML": 103086,
+        "JavaScript": 4623231,
+        "MDX": 1868829,
+        "Python": 1724,
+        "Rust": 6738289,
+        "Shell": 2031,
+        "TypeScript": 40404
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2015-08-10T22:09:16Z",
+      "pushed_at": "2026-12-11T22:20:12Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -2748,8 +4955,8 @@
       "repository_id": 2180048,
       "name": "repmgr",
       "url": "https://github.com/EnterpriseDB/repmgr",
-      "description": "Public GitHub software project in Data and Databases.",
-      "github_description": "",
+      "description": "A lightweight replication manager for PostgreSQL (Postgres)",
+      "github_description": "A lightweight replication manager for PostgreSQL (Postgres)",
       "category": "Data and Databases",
       "topics": [
         "autofailover",
@@ -2763,7 +4970,11 @@
         "cluster",
         "failover",
         "ha",
-        "postgres"
+        "postgres",
+        "postgresql",
+        "replication",
+        "replication-manager",
+        "repmgr"
       ],
       "aip_tags": [
         "autofailover",
@@ -2772,16 +4983,36 @@
         "ha",
         "postgres"
       ],
-      "languages": [],
+      "languages": [
+        "C",
+        "Lex",
+        "Makefile",
+        "Perl",
+        "PLpgSQL"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "NOASSERTION",
+        "name": "Other"
       },
       "status": "active",
       "added_at": "2026-12-06T17:07:47Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 1721,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "C": 1159410,
+        "Lex": 15930,
+        "Makefile": 5060,
+        "PLpgSQL": 75834,
+        "Perl": 1972
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2011-08-09T15:35:43Z",
+      "pushed_at": "2026-11-30T14:42:28Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -2797,8 +5028,8 @@
       "repository_id": 46154735,
       "name": "requery",
       "url": "https://github.com/requery/requery",
-      "description": "Public GitHub software project in Data and Databases.",
-      "github_description": "",
+      "description": "requery - modern SQL based query & persistence for Java / Kotlin / Android",
+      "github_description": "requery - modern SQL based query & persistence for Java / Kotlin / Android",
       "category": "Data and Databases",
       "topics": [
         "android",
@@ -2806,22 +5037,48 @@
       ],
       "github_topics": [
         "android",
-        "mobile"
+        "java",
+        "jdbc",
+        "kotlin",
+        "mysql",
+        "oracle",
+        "persistence",
+        "postgres",
+        "rxjava",
+        "sql",
+        "sqlite"
       ],
       "aip_tags": [
         "android",
-        "mobile"
+        "java",
+        "jdbc",
+        "kotlin",
+        "mysql"
       ],
-      "languages": [],
+      "languages": [
+        "Java",
+        "Kotlin"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
       },
       "status": "active",
       "added_at": "2026-12-06T08:17:25Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 3118,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Java": 1525075,
+        "Kotlin": 249019
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2015-11-14T00:45:31Z",
+      "pushed_at": "2026-02-09T08:58:28Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.0",
@@ -2837,8 +5094,8 @@
       "repository_id": 1312820588,
       "name": "restoredrill",
       "url": "https://github.com/ahmadpiran/restoredrill",
-      "description": "Public GitHub software project in Data and Databases.",
-      "github_description": "",
+      "description": "Proves your PostgreSQL and MySQL backups actually restore, before you find out the hard way.",
+      "github_description": "Proves your PostgreSQL and MySQL backups actually restore, before you find out the hard way.",
       "category": "Data and Databases",
       "topics": [
         "backup",
@@ -2852,7 +5109,11 @@
         "cli",
         "compliance",
         "devops",
-        "disaster-recovery"
+        "disaster-recovery",
+        "golang",
+        "mysql",
+        "postgresql",
+        "soc2"
       ],
       "aip_tags": [
         "backup",
@@ -2861,16 +5122,28 @@
         "devops",
         "disaster-recovery"
       ],
-      "languages": [],
+      "languages": [
+        "Go"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-06T18:54:13Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 116,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Go": 148965
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2026-07-26T13:22:56Z",
+      "pushed_at": "2026-11-15T21:29:18Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -2886,8 +5159,8 @@
       "repository_id": 1123541397,
       "name": "sabiql",
       "url": "https://github.com/riii111/sabiql",
-      "description": "Public GitHub software project in Data and Databases.",
-      "github_description": "",
+      "description": "Fast, safe-by-design, Vim-first TUI for PostgreSQL, MySQL, and SQLite, built in Rust.",
+      "github_description": "Fast, safe-by-design, Vim-first TUI for PostgreSQL, MySQL, and SQLite, built in Rust.",
       "category": "Data and Databases",
       "topics": [
         "mysql",
@@ -2901,7 +5174,8 @@
         "postgresql",
         "ratatui-rs",
         "rust-lang",
-        "sqlite"
+        "sqlite",
+        "tui"
       ],
       "aip_tags": [
         "mysql",
@@ -2910,16 +5184,40 @@
         "rust-lang",
         "sqlite"
       ],
-      "languages": [],
+      "languages": [
+        "Nix",
+        "PLpgSQL",
+        "Python",
+        "Ruby",
+        "Rust",
+        "Shell",
+        "Tape"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-12T08:17:19Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 330,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Nix": 2897,
+        "PLpgSQL": 35232,
+        "Python": 11168,
+        "Ruby": 27399,
+        "Rust": 5005680,
+        "Shell": 49897,
+        "Tape": 1814
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2025-12-27T05:01:13Z",
+      "pushed_at": "2026-12-12T09:47:46Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -2935,28 +5233,86 @@
       "repository_id": 39285768,
       "name": "SchemaCrawler",
       "url": "https://github.com/schemacrawler/SchemaCrawler",
-      "description": "Public GitHub software project in Data and Databases.",
-      "github_description": "",
+      "description": "Free database schema discovery and comprehension tool",
+      "github_description": "Free database schema discovery and comprehension tool",
       "category": "Data and Databases",
       "topics": [
         "database"
       ],
       "github_topics": [
-        "database"
+        "database",
+        "database-diagrams",
+        "database-document",
+        "database-documentation",
+        "database-schema",
+        "documentation",
+        "driver",
+        "e-r-diagram",
+        "entity-relationship-diagram",
+        "er-diagram",
+        "java",
+        "jdbc",
+        "metadata-extraction",
+        "reverse-engineering",
+        "schema",
+        "schemacrawler",
+        "schemaspy"
       ],
       "aip_tags": [
-        "database"
+        "database",
+        "database-diagrams",
+        "database-document",
+        "database-documentation",
+        "database-schema"
       ],
-      "languages": [],
+      "languages": [
+        "Batchfile",
+        "CSS",
+        "Dockerfile",
+        "FreeMarker",
+        "HTML",
+        "Java",
+        "JavaScript",
+        "Mustache",
+        "PLSQL",
+        "Python",
+        "Ruby",
+        "Shell",
+        "SQLPL",
+        "TSQL"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "NOASSERTION",
+        "name": "Other"
       },
       "status": "active",
       "added_at": "2026-12-06T08:17:25Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 1841,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Batchfile": 473,
+        "CSS": 3257,
+        "Dockerfile": 2589,
+        "FreeMarker": 20139,
+        "HTML": 1569388,
+        "Java": 2453475,
+        "JavaScript": 825,
+        "Mustache": 119,
+        "PLSQL": 10412,
+        "Python": 12139,
+        "Ruby": 365,
+        "SQLPL": 11721,
+        "Shell": 800,
+        "TSQL": 53189
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2015-07-18T03:54:56Z",
+      "pushed_at": "2026-12-12T05:02:21Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.0",
@@ -2972,8 +5328,8 @@
       "repository_id": 64106157,
       "name": "schemaspy",
       "url": "https://github.com/schemaspy/schemaspy",
-      "description": "Public GitHub software project in Data and Databases.",
-      "github_description": "",
+      "description": "Database documentation built easy",
+      "github_description": "Database documentation built easy",
       "category": "Data and Databases",
       "topics": [
         "data-dictionary",
@@ -2987,7 +5343,14 @@
         "database",
         "database-diagrams",
         "database-documentation",
-        "database-schemas"
+        "database-schemas",
+        "documentation",
+        "entity-relationship-diagram",
+        "er-diagram",
+        "java",
+        "reverse-engineering",
+        "schema",
+        "schemaspy"
       ],
       "aip_tags": [
         "data-dictionary",
@@ -2996,16 +5359,42 @@
         "database-documentation",
         "database-schemas"
       ],
-      "languages": [],
+      "languages": [
+        "CSS",
+        "Dockerfile",
+        "HCL",
+        "HTML",
+        "Java",
+        "JavaScript",
+        "PLpgSQL",
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "LGPL-3.0",
+        "name": "GNU Lesser General Public License v3.0"
       },
       "status": "active",
       "added_at": "2026-12-12T08:17:19Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 3748,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "CSS": 85015,
+        "Dockerfile": 1736,
+        "HCL": 1570,
+        "HTML": 1373219,
+        "Java": 1271195,
+        "JavaScript": 602462,
+        "PLpgSQL": 56662,
+        "Shell": 723
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2016-07-25T05:30:58Z",
+      "pushed_at": "2026-03-05T20:31:40Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -3021,8 +5410,8 @@
       "repository_id": 22564264,
       "name": "scriptella-etl",
       "url": "https://github.com/scriptella/scriptella-etl",
-      "description": "Public GitHub software project in Data and Databases.",
-      "github_description": "",
+      "description": "Lightweight, open-source Java ETL and script execution tool for data integration, database migration, and SQL automation using simple XML configuration.",
+      "github_description": "Lightweight, open-source Java ETL and script execution tool for data integration, database migration, and SQL automation using simple XML configuration.",
       "category": "Data and Databases",
       "topics": [
         "cli",
@@ -3031,24 +5420,56 @@
       ],
       "github_topics": [
         "cli",
-        "database",
-        "developer-tools"
+        "csv",
+        "data-engineering",
+        "data-integration",
+        "data-migration",
+        "data-pipeline",
+        "database-migration",
+        "database-migrations",
+        "etl",
+        "java",
+        "jdbc",
+        "json",
+        "scripting",
+        "sql",
+        "xml"
       ],
       "aip_tags": [
         "cli",
-        "database",
-        "developer-tools"
+        "csv",
+        "data-engineering",
+        "data-integration",
+        "data-migration"
       ],
-      "languages": [],
+      "languages": [
+        "Batchfile",
+        "HTML",
+        "Java",
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
       },
       "status": "active",
       "added_at": "2026-12-06T08:17:25Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 143,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Batchfile": 1790,
+        "HTML": 110577,
+        "Java": 1973852,
+        "Shell": 50488
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2014-08-03T02:04:21Z",
+      "pushed_at": "2026-12-11T21:37:51Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.0",
@@ -3087,7 +5508,11 @@
         "sqlite"
       ],
       "aip_tags": [
-        "database"
+        "ai",
+        "ai-embeddings",
+        "embedding-search",
+        "go",
+        "hnsw"
       ],
       "languages": [
         "Go",
@@ -3102,6 +5527,17 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 12,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Go": 624707,
+        "Makefile": 72
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2026-06-29T09:46:43Z",
+      "pushed_at": "2026-08-18T11:06:25Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "avelino/awesome-go",
@@ -3117,8 +5553,8 @@
       "repository_id": 49876476,
       "name": "shardingsphere",
       "url": "https://github.com/apache/shardingsphere",
-      "description": "Public GitHub software project in Data and Databases.",
-      "github_description": "",
+      "description": "Empowering Data Intelligence with Distributed SQL for Sharding, Scalability, and Security Across All Databases.",
+      "github_description": "Empowering Data Intelligence with Distributed SQL for Sharding, Scalability, and Security Across All Databases.",
       "category": "Data and Databases",
       "topics": [
         "database",
@@ -3126,25 +5562,66 @@
         "security"
       ],
       "github_topics": [
+        "bigdata",
+        "data-encryption",
+        "data-pipeline",
         "database",
-        "privacy",
-        "security"
+        "database-cluster",
+        "database-gateway",
+        "database-middleware",
+        "distributed-database",
+        "distributed-sql-database",
+        "distributed-transaction",
+        "encrypt",
+        "mysql",
+        "postgresql",
+        "read-write-splitting",
+        "shard",
+        "sql"
       ],
       "aip_tags": [
+        "bigdata",
+        "data-encryption",
+        "data-pipeline",
         "database",
-        "privacy",
-        "security"
+        "database-cluster"
       ],
-      "languages": [],
+      "languages": [
+        "ANTLR",
+        "Batchfile",
+        "Dockerfile",
+        "FreeMarker",
+        "Java",
+        "PowerShell",
+        "Python",
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
       },
       "status": "active",
       "added_at": "2026-12-06T08:17:25Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 20847,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "ANTLR": 1555902,
+        "Batchfile": 5610,
+        "Dockerfile": 8758,
+        "FreeMarker": 122950,
+        "Java": 41543364,
+        "PowerShell": 4506,
+        "Python": 694897,
+        "Shell": 33318
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2016-01-18T12:49:26Z",
+      "pushed_at": "2026-12-12T12:22:33Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.0",
@@ -3160,31 +5637,67 @@
       "repository_id": 1194243,
       "name": "smooks",
       "url": "https://github.com/smooks/smooks",
-      "description": "Public GitHub software project in Data and Databases.",
-      "github_description": "",
+      "description": "An extensible Java framework for building event-driven applications that break up XML and non-XML data into chunks for data integration",
+      "github_description": "An extensible Java framework for building event-driven applications that break up XML and non-XML data into chunks for data integration",
       "category": "Data and Databases",
       "topics": [
         "library",
         "open-source"
       ],
       "github_topics": [
-        "library",
-        "open-source"
+        "analytics",
+        "chunking",
+        "enterprise-integration",
+        "etl",
+        "event-driven",
+        "java",
+        "pipelines",
+        "sax",
+        "smooks",
+        "stream-processing",
+        "xml"
       ],
       "aip_tags": [
-        "library",
-        "open-source"
+        "analytics",
+        "chunking",
+        "enterprise-integration",
+        "etl",
+        "event-driven"
       ],
-      "languages": [],
+      "languages": [
+        "CSS",
+        "FreeMarker",
+        "Gherkin",
+        "HTML",
+        "Java",
+        "JavaScript",
+        "ReScript"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "NOASSERTION",
+        "name": "Other"
       },
       "status": "active",
       "added_at": "2026-12-06T08:17:25Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 421,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "CSS": 19608,
+        "FreeMarker": 4126,
+        "Gherkin": 7401,
+        "HTML": 50653,
+        "Java": 11109141,
+        "JavaScript": 21983,
+        "ReScript": 3206
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2010-12-23T21:24:49Z",
+      "pushed_at": "2025-11-24T19:27:32Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.0",
@@ -3224,8 +5737,11 @@
         "typescript"
       ],
       "aip_tags": [
-        "javascript",
-        "typescript"
+        "css",
+        "formatter",
+        "gradle",
+        "groovy",
+        "java"
       ],
       "languages": [
         "ANTLR",
@@ -3250,6 +5766,27 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 5755,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "ANTLR": 487,
+        "C": 63,
+        "C#": 316,
+        "CSS": 210,
+        "Gherkin": 4397,
+        "Java": 2913359,
+        "JavaScript": 11654,
+        "Kotlin": 1166,
+        "MATLAB": 67,
+        "Mustache": 6301,
+        "Shell": 12054,
+        "TypeScript": 1309
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2015-04-27T19:10:58Z",
+      "pushed_at": "2026-12-12T03:19:13Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "akullpp/awesome-java",
@@ -3265,8 +5802,8 @@
       "repository_id": 1027703532,
       "name": "spring-crud-generator",
       "url": "https://github.com/mzivkovicdev/spring-crud-generator",
-      "description": "Public GitHub software project in Data and Databases.",
-      "github_description": "",
+      "description": "Generate production-ready Spring Boot backend boilerplate from a single YAML or JSON spec.",
+      "github_description": "Generate production-ready Spring Boot backend boilerplate from a single YAML or JSON spec.",
       "category": "Data and Databases",
       "topics": [
         "api",
@@ -3274,22 +5811,57 @@
       ],
       "github_topics": [
         "api",
-        "backend"
+        "apis",
+        "crud",
+        "crud-generator",
+        "docker",
+        "generator",
+        "graphql",
+        "graphql-codegen",
+        "graphql-java",
+        "java",
+        "maven-plugin",
+        "nosql",
+        "rest",
+        "rest-api",
+        "spring",
+        "spring-boot",
+        "springboot",
+        "springboot3",
+        "springboot4",
+        "sql"
       ],
       "aip_tags": [
         "api",
-        "backend"
+        "apis",
+        "crud",
+        "crud-generator",
+        "docker"
       ],
-      "languages": [],
+      "languages": [
+        "FreeMarker",
+        "Java"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
       },
       "status": "active",
       "added_at": "2026-12-06T08:17:25Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 39,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "FreeMarker": 339959,
+        "Java": 3658193
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2025-07-28T12:06:11Z",
+      "pushed_at": "2026-09-19T11:46:48Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.0",
@@ -3305,28 +5877,52 @@
       "repository_id": 356684750,
       "name": "spring-data-dynamic-query",
       "url": "https://github.com/tdilber/spring-data-dynamic-query",
-      "description": "Public GitHub software project in Data and Databases.",
-      "github_description": "",
+      "description": "Unified Object base Dynamic Query for Sql, MongoDb, Elasticsearch with Auto Join, Auto Projection and so many advanced feature. ",
+      "github_description": "Unified Object base Dynamic Query for Sql, MongoDb, Elasticsearch with Auto Join, Auto Projection and so many advanced feature. ",
       "category": "Data and Databases",
       "topics": [
         "database"
       ],
       "github_topics": [
-        "database"
+        "java",
+        "jpa",
+        "jpa-criteria-api",
+        "jpa-hibernate",
+        "spring-boot",
+        "spring-data",
+        "spring-data-elasticsearch",
+        "spring-data-jpa",
+        "spring-data-mongodb"
       ],
       "aip_tags": [
-        "database"
+        "java",
+        "jpa",
+        "jpa-criteria-api",
+        "jpa-hibernate",
+        "spring-boot"
       ],
-      "languages": [],
+      "languages": [
+        "Java"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
       },
       "status": "active",
       "added_at": "2026-12-06T08:17:25Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 40,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Java": 916236
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2021-04-10T20:15:44Z",
+      "pushed_at": "2025-11-17T19:41:06Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.0",
@@ -3342,28 +5938,50 @@
       "repository_id": 338560911,
       "name": "spring-data-jpa-mongodb-expressions",
       "url": "https://github.com/mhewedy/spring-data-jpa-mongodb-expressions",
-      "description": "Public GitHub software project in Data and Databases.",
-      "github_description": "",
+      "description": "Use the MongoDB query language to query your relational database, typically from frontend.",
+      "github_description": "Use the MongoDB query language to query your relational database, typically from frontend.",
       "category": "Data and Databases",
       "topics": [
         "database"
       ],
       "github_topics": [
-        "database"
+        "hibernate",
+        "java",
+        "jpa",
+        "mongodb",
+        "spring",
+        "spring-boot",
+        "spring-data-jpa"
       ],
       "aip_tags": [
-        "database"
+        "hibernate",
+        "java",
+        "jpa",
+        "mongodb",
+        "spring"
       ],
-      "languages": [],
+      "languages": [
+        "Java"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
       },
       "status": "active",
       "added_at": "2026-12-06T08:17:25Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 106,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Java": 91599
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2021-02-13T11:37:59Z",
+      "pushed_at": "2026-01-21T19:07:10Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.0",
@@ -3379,8 +5997,8 @@
       "repository_id": 41959825,
       "name": "sqlectron",
       "url": "https://github.com/sqlectron/sqlectron",
-      "description": "Public GitHub software project in Data and Databases.",
-      "github_description": "",
+      "description": "A simple and lightweight SQL client desktop with cross database and platform support.",
+      "github_description": "A simple and lightweight SQL client desktop with cross database and platform support.",
       "category": "Data and Databases",
       "topics": [
         "cross-database",
@@ -3394,7 +6012,11 @@
         "cross-platform",
         "database",
         "electron",
-        "electron-app"
+        "electron-app",
+        "gui",
+        "javascript",
+        "react",
+        "sqlectron"
       ],
       "aip_tags": [
         "cross-database",
@@ -3403,16 +6025,40 @@
         "electron",
         "electron-app"
       ],
-      "languages": [],
+      "languages": [
+        "CSS",
+        "Dockerfile",
+        "HTML",
+        "JavaScript",
+        "SCSS",
+        "Shell",
+        "TypeScript"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-12T08:35:19Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 4757,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "CSS": 6133,
+        "Dockerfile": 414,
+        "HTML": 1961,
+        "JavaScript": 11834,
+        "SCSS": 2316,
+        "Shell": 1765,
+        "TypeScript": 385299
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2015-09-05T12:22:51Z",
+      "pushed_at": "2026-06-22T07:20:05Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -3428,8 +6074,8 @@
       "repository_id": 8804093,
       "name": "sqlline",
       "url": "https://github.com/julianhyde/sqlline",
-      "description": "Public GitHub software project in Data and Databases.",
-      "github_description": "",
+      "description": "Shell for issuing SQL to relational databases via JDBC",
+      "github_description": "Shell for issuing SQL to relational databases via JDBC",
       "category": "Data and Databases",
       "topics": [
         "database"
@@ -3440,16 +6086,32 @@
       "aip_tags": [
         "database"
       ],
-      "languages": [],
+      "languages": [
+        "Batchfile",
+        "Java",
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "BSD-3-Clause",
+        "name": "BSD 3-Clause \"New\" or \"Revised\" License"
       },
       "status": "active",
       "added_at": "2026-12-06T18:44:13Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 661,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Batchfile": 130,
+        "Java": 645434,
+        "Shell": 172
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2013-03-15T16:45:40Z",
+      "pushed_at": "2023-07-07T21:54:21Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -3490,8 +6152,11 @@
         "webappsec"
       ],
       "aip_tags": [
+        "api-security",
+        "appsec",
         "database",
-        "python"
+        "database-security",
+        "dbms"
       ],
       "languages": [
         "C",
@@ -3513,6 +6178,24 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 39218,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "C": 13331,
+        "C++": 1587,
+        "Dockerfile": 232,
+        "PLSQL": 397,
+        "PLpgSQL": 536,
+        "Perl": 2137,
+        "Python": 5938921,
+        "Shell": 14769,
+        "TSQL": 466
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2012-06-26T09:52:15Z",
+      "pushed_at": "2026-12-09T09:22:35Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "apsdehal/awesome-ctf",
@@ -3528,8 +6211,8 @@
       "repository_id": 1071782362,
       "name": "squix",
       "url": "https://github.com/eduardofuncao/squix",
-      "description": "Public GitHub software project in Data and Databases.",
-      "github_description": "",
+      "description": "A CLI tool for managing and executing SQL queries across multiple databases. Written in Go, made beautiful with BubbleTea",
+      "github_description": "A CLI tool for managing and executing SQL queries across multiple databases. Written in Go, made beautiful with BubbleTea",
       "category": "Data and Databases",
       "topics": [
         "cli",
@@ -3552,16 +6235,40 @@
         "golang",
         "sql"
       ],
-      "languages": [],
+      "languages": [
+        "Astro",
+        "CSS",
+        "Go",
+        "Makefile",
+        "Nix",
+        "Shell",
+        "TypeScript"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-12T08:17:19Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 276,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Astro": 12545,
+        "CSS": 3411,
+        "Go": 575433,
+        "Makefile": 777,
+        "Nix": 3362,
+        "Shell": 3407,
+        "TypeScript": 443
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2025-10-07T20:02:15Z",
+      "pushed_at": "2026-12-09T20:56:54Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -3577,28 +6284,101 @@
       "repository_id": 402945349,
       "name": "starrocks",
       "url": "https://github.com/StarRocks/starrocks",
-      "description": "Public GitHub software project in Data and Databases.",
-      "github_description": "",
+      "description": "The world's fastest open query engine for sub-second analytics both on and off the data lakehouse. With the flexibility to support nearly any scenario, StarRocks provides best-in-class performance for multi-dimensional analytics, real-time analytics, and ad-hoc queries. A Linux Foundation project.",
+      "github_description": "The world's fastest open query engine for sub-second analytics both on and off the data lakehouse. With the flexibility to support nearly any scenario, StarRocks provides best-in-class performance for multi-dimensional analytics, real-time analytics, and ad-hoc queries. A Linux Foundation project.",
       "category": "Data and Databases",
       "topics": [
         "database"
       ],
       "github_topics": [
-        "database"
+        "analytics",
+        "big-data",
+        "cloudnative",
+        "database",
+        "datalake",
+        "delta-lake",
+        "distributed-database",
+        "hudi",
+        "iceberg",
+        "join",
+        "lakehouse",
+        "lakehouse-platform",
+        "mpp",
+        "olap",
+        "real-time-analytics",
+        "real-time-updates",
+        "realtime-database",
+        "sql",
+        "star-schema",
+        "vectorized"
       ],
       "aip_tags": [
-        "database"
+        "analytics",
+        "big-data",
+        "cloudnative",
+        "database",
+        "datalake"
       ],
-      "languages": [],
+      "languages": [
+        "ANTLR",
+        "Berry",
+        "C",
+        "C++",
+        "CMake",
+        "CSS",
+        "Dockerfile",
+        "HTML",
+        "Java",
+        "JavaScript",
+        "Lex",
+        "Linker Script",
+        "Makefile",
+        "Mustache",
+        "Nix",
+        "PLpgSQL",
+        "Python",
+        "Shell",
+        "Thrift",
+        "Yacc"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
       },
       "status": "active",
       "added_at": "2026-12-06T08:17:25Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 12340,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "ANTLR": 113428,
+        "Berry": 416,
+        "C": 388173,
+        "C++": 66848246,
+        "CMake": 394122,
+        "CSS": 8244,
+        "Dockerfile": 40852,
+        "HTML": 27860,
+        "Java": 90423790,
+        "JavaScript": 18210,
+        "Lex": 1752,
+        "Linker Script": 44,
+        "Makefile": 9614,
+        "Mustache": 959,
+        "Nix": 64389,
+        "PLpgSQL": 16573,
+        "Python": 2520229,
+        "Shell": 323266,
+        "Thrift": 411568,
+        "Yacc": 4338
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2021-09-04T02:29:35Z",
+      "pushed_at": "2026-12-12T10:39:41Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.0",
@@ -3614,8 +6394,8 @@
       "repository_id": 226169258,
       "name": "Store",
       "url": "https://github.com/MobileNativeFoundation/Store",
-      "description": "Public GitHub software project in Data and Databases.",
-      "github_description": "",
+      "description": "A library for reading and writing data that lives in network, disk, and memory.",
+      "github_description": "A library for reading and writing data that lives in network, disk, and memory.",
       "category": "Data and Databases",
       "topics": [
         "cache",
@@ -3629,7 +6409,12 @@
         "fetch",
         "kmp",
         "kotlin-flow",
-        "kotlin-multiplatform"
+        "kotlin-multiplatform",
+        "kotlin-multiplatform-mobile",
+        "kotlin-native",
+        "offline-first",
+        "repository-pattern",
+        "update"
       ],
       "aip_tags": [
         "cache",
@@ -3638,16 +6423,28 @@
         "kotlin-flow",
         "kotlin-multiplatform"
       ],
-      "languages": [],
+      "languages": [
+        "Kotlin"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
       },
       "status": "active",
       "added_at": "2026-12-06T17:12:47Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 3433,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Kotlin": 469727
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2019-12-05T18:58:10Z",
+      "pushed_at": "2026-12-11T01:46:44Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -3663,8 +6460,8 @@
       "repository_id": 560299175,
       "name": "teable",
       "url": "https://github.com/teableio/teable",
-      "description": "Public GitHub software project in Data and Databases.",
-      "github_description": "",
+      "description": "✨ AI Spreadsheet for Business",
+      "github_description": "✨ AI Spreadsheet for Business",
       "category": "Data and Databases",
       "topics": [
         "ai-agent",
@@ -3678,7 +6475,14 @@
         "airtable",
         "airtable-alternative",
         "app-builder",
-        "database"
+        "database",
+        "internal-tool",
+        "low-code",
+        "no-code",
+        "postgres",
+        "postgresql",
+        "sandbox",
+        "spreadsheet"
       ],
       "aip_tags": [
         "ai-agent",
@@ -3687,16 +6491,50 @@
         "app-builder",
         "database"
       ],
-      "languages": [],
+      "languages": [
+        "ANTLR",
+        "CSS",
+        "Dockerfile",
+        "Handlebars",
+        "HCL",
+        "HTML",
+        "JavaScript",
+        "Makefile",
+        "MDX",
+        "PLpgSQL",
+        "Shell",
+        "TypeScript"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "NOASSERTION",
+        "name": "Other"
       },
       "status": "active",
       "added_at": "2026-12-07T15:16:59Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 22090,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "ANTLR": 13594,
+        "CSS": 59758,
+        "Dockerfile": 6044,
+        "HCL": 646,
+        "HTML": 6062,
+        "Handlebars": 7719,
+        "JavaScript": 384786,
+        "MDX": 5241,
+        "Makefile": 10481,
+        "PLpgSQL": 83194,
+        "Shell": 6304,
+        "TypeScript": 70320898
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2022-11-01T07:02:49Z",
+      "pushed_at": "2026-12-12T11:12:29Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -3712,8 +6550,8 @@
       "repository_id": 68793814,
       "name": "temboard",
       "url": "https://github.com/dalibo/temboard",
-      "description": "Public GitHub software project in Data and Databases.",
-      "github_description": "",
+      "description": "PostgreSQL Remote Control",
+      "github_description": "PostgreSQL Remote Control",
       "category": "Data and Databases",
       "topics": [
         "administration",
@@ -3727,7 +6565,9 @@
         "dashboard",
         "database",
         "management",
-        "monitoring"
+        "monitoring",
+        "postgresql",
+        "rdbms"
       ],
       "aip_tags": [
         "administration",
@@ -3736,16 +6576,46 @@
         "management",
         "monitoring"
       ],
-      "languages": [],
+      "languages": [
+        "CSS",
+        "Dockerfile",
+        "HTML",
+        "JavaScript",
+        "Makefile",
+        "PLpgSQL",
+        "Python",
+        "SCSS",
+        "Shell",
+        "Vue"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "NOASSERTION",
+        "name": "Other"
       },
       "status": "active",
       "added_at": "2026-12-07T15:16:59Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 770,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "CSS": 2642,
+        "Dockerfile": 2879,
+        "HTML": 40040,
+        "JavaScript": 29802,
+        "Makefile": 10603,
+        "PLpgSQL": 108573,
+        "Python": 791403,
+        "SCSS": 9579,
+        "Shell": 46284,
+        "Vue": 262944
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2016-09-21T07:57:13Z",
+      "pushed_at": "2026-12-11T14:35:00Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -3761,28 +6631,82 @@
       "repository_id": 166515022,
       "name": "trino",
       "url": "https://github.com/trinodb/trino",
-      "description": "Public GitHub software project in Data and Databases.",
-      "github_description": "",
+      "description": "Official repository of Trino, the distributed SQL query engine for big data, formerly known as PrestoSQL (https://trino.io)",
+      "github_description": "Official repository of Trino, the distributed SQL query engine for big data, formerly known as PrestoSQL (https://trino.io)",
       "category": "Data and Databases",
       "topics": [
         "database"
       ],
       "github_topics": [
-        "database"
+        "analytics",
+        "big-data",
+        "data-science",
+        "database",
+        "databases",
+        "datalake",
+        "delta-lake",
+        "distributed-database",
+        "distributed-systems",
+        "hadoop",
+        "hive",
+        "iceberg",
+        "java",
+        "jdbc",
+        "presto",
+        "prestodb",
+        "query-engine",
+        "sql",
+        "trino"
       ],
       "aip_tags": [
-        "database"
+        "analytics",
+        "big-data",
+        "data-science",
+        "database",
+        "databases"
       ],
-      "languages": [],
+      "languages": [
+        "ANTLR",
+        "CSS",
+        "Dockerfile",
+        "HTML",
+        "Java",
+        "JavaScript",
+        "PLpgSQL",
+        "Python",
+        "Scala",
+        "Shell",
+        "TypeScript"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
       },
       "status": "active",
       "added_at": "2026-12-06T08:17:25Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 13583,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "ANTLR": 69677,
+        "CSS": 16634,
+        "Dockerfile": 3661,
+        "HTML": 21330,
+        "Java": 93730044,
+        "JavaScript": 276587,
+        "PLpgSQL": 848,
+        "Python": 7380,
+        "Scala": 10145,
+        "Shell": 18600,
+        "TypeScript": 382125
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2019-01-19T06:38:14Z",
+      "pushed_at": "2026-12-12T07:08:20Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.0",
@@ -3798,8 +6722,8 @@
       "repository_id": 83678416,
       "name": "usql",
       "url": "https://github.com/xo/usql",
-      "description": "Public GitHub software project in Data and Databases.",
-      "github_description": "",
+      "description": "Universal command-line interface for SQL databases",
+      "github_description": "Universal command-line interface for SQL databases",
       "category": "Data and Databases",
       "topics": [
         "command-line",
@@ -3813,7 +6737,16 @@
         "database",
         "go",
         "golang",
-        "mariadb"
+        "mariadb",
+        "microsoft-sql-server",
+        "mysql",
+        "oracle",
+        "oracle-database",
+        "postgres",
+        "postgresql",
+        "sql",
+        "sqlite",
+        "sqlite3"
       ],
       "aip_tags": [
         "command-line",
@@ -3822,16 +6755,34 @@
         "golang",
         "mariadb"
       ],
-      "languages": [],
+      "languages": [
+        "Go",
+        "PLpgSQL",
+        "Shell",
+        "TSQL"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-07T15:06:59Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 10201,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Go": 1310368,
+        "PLpgSQL": 2962,
+        "Shell": 19317,
+        "TSQL": 1008
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2017-03-02T13:03:21Z",
+      "pushed_at": "2026-12-12T06:45:15Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -3847,8 +6798,8 @@
       "repository_id": 7695747,
       "name": "wal-e",
       "url": "https://github.com/wal-e/wal-e",
-      "description": "Public GitHub software project in Data and Databases.",
-      "github_description": "",
+      "description": "Continuous Archiving for Postgres",
+      "github_description": "Continuous Archiving for Postgres",
       "category": "Data and Databases",
       "topics": [
         "archiving",
@@ -3862,7 +6813,16 @@
         "azure-blob",
         "backup",
         "backups",
-        "blob-store"
+        "blob-store",
+        "google-cloud-storage",
+        "openstack-swift",
+        "pitr",
+        "postgres",
+        "postgresql",
+        "python",
+        "recovery",
+        "replication",
+        "s3"
       ],
       "aip_tags": [
         "archiving",
@@ -3871,16 +6831,30 @@
         "backups",
         "blob-store"
       ],
-      "languages": [],
+      "languages": [
+        "Makefile",
+        "Python"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "BSD-3-Clause",
+        "name": "BSD 3-Clause \"New\" or \"Revised\" License"
       },
       "status": "active",
       "added_at": "2026-12-06T18:54:13Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 3468,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Makefile": 986,
+        "Python": 381297
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2013-01-18T22:35:56Z",
+      "pushed_at": "2023-12-20T06:01:14Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -3896,8 +6870,8 @@
       "repository_id": 95143992,
       "name": "wal-g",
       "url": "https://github.com/wal-g/wal-g",
-      "description": "Public GitHub software project in Data and Databases.",
-      "github_description": "",
+      "description": "Archival and Restoration for databases in the Cloud",
+      "github_description": "Archival and Restoration for databases in the Cloud",
       "category": "Data and Databases",
       "topics": [
         "archiving",
@@ -3911,7 +6885,20 @@
         "aws",
         "aws-s3",
         "azure",
-        "azure-storage"
+        "azure-storage",
+        "backup",
+        "cloud",
+        "go",
+        "golang",
+        "greenplum",
+        "mariadb",
+        "mongodb",
+        "mysql",
+        "postgres",
+        "postgresql",
+        "redis",
+        "s3",
+        "sqlserver"
       ],
       "aip_tags": [
         "archiving",
@@ -3920,16 +6907,40 @@
         "azure",
         "azure-storage"
       ],
-      "languages": [],
+      "languages": [
+        "Dockerfile",
+        "Gherkin",
+        "Go",
+        "Makefile",
+        "PLpgSQL",
+        "Python",
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "NOASSERTION",
+        "name": "Other"
       },
       "status": "active",
       "added_at": "2026-12-06T18:54:13Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 4363,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Dockerfile": 34063,
+        "Gherkin": 27627,
+        "Go": 4321163,
+        "Makefile": 20086,
+        "PLpgSQL": 1010,
+        "Python": 8164,
+        "Shell": 466458
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2017-06-22T18:16:19Z",
+      "pushed_at": "2026-12-11T22:40:49Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -3945,8 +6956,8 @@
       "repository_id": 283410102,
       "name": "workflow",
       "url": "https://github.com/sogou/workflow",
-      "description": "Public GitHub software project in Data and Databases.",
-      "github_description": "",
+      "description": "C++ Parallel Computing and Asynchronous Networking Framework",
+      "github_description": "C++ Parallel Computing and Asynchronous Networking Framework",
       "category": "Data and Databases",
       "topics": [
         "consul",
@@ -3960,7 +6971,10 @@
         "dag",
         "http",
         "kafka",
-        "mysql"
+        "mysql",
+        "redis",
+        "sogou",
+        "tasking"
       ],
       "aip_tags": [
         "consul",
@@ -3969,16 +6983,38 @@
         "kafka",
         "mysql"
       ],
-      "languages": [],
+      "languages": [
+        "C",
+        "C++",
+        "CMake",
+        "Makefile",
+        "Starlark",
+        "Xmake"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
       },
       "status": "active",
       "added_at": "2026-12-06T18:20:14Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 14443,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "C": 276353,
+        "C++": 1071860,
+        "CMake": 19770,
+        "Makefile": 4066,
+        "Starlark": 8087,
+        "Xmake": 10814
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2020-07-29T05:47:01Z",
+      "pushed_at": "2026-12-09T12:54:12Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -3994,28 +7030,61 @@
       "repository_id": 19271154,
       "name": "xodus",
       "url": "https://github.com/JetBrains/xodus",
-      "description": "Public GitHub software project in Data and Databases.",
-      "github_description": "",
+      "description": "Transactional schema-less embedded database used by JetBrains YouTrack and JetBrains Hub.",
+      "github_description": "Transactional schema-less embedded database used by JetBrains YouTrack and JetBrains Hub.",
       "category": "Data and Databases",
       "topics": [
         "database"
       ],
       "github_topics": [
-        "database"
+        "database",
+        "db",
+        "embedded-database",
+        "entity-store",
+        "java",
+        "key-value",
+        "kotlin",
+        "log-structured",
+        "nosql",
+        "schema-less",
+        "snapshot-isolation",
+        "transactional",
+        "xodus",
+        "youtrack"
       ],
       "aip_tags": [
-        "database"
+        "database",
+        "db",
+        "embedded-database",
+        "entity-store",
+        "java"
       ],
-      "languages": [],
+      "languages": [
+        "FreeMarker",
+        "Java",
+        "Kotlin"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
       },
       "status": "active",
       "added_at": "2026-12-06T08:17:25Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 1260,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "FreeMarker": 567,
+        "Java": 2924503,
+        "Kotlin": 987027
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2014-04-29T09:36:04Z",
+      "pushed_at": "2026-12-11T13:35:25Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.0",
@@ -4055,6 +7124,16 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 1635,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Ruby": 88125
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2013-01-06T22:12:11Z",
+      "pushed_at": "2026-01-28T08:51:42Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "apsdehal/awesome-ctf",

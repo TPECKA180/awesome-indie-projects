@@ -2,103 +2,103 @@
 
 Generated from `data/catalog/projects.json`.
 
-- [setup-node](https://github.com/actions/setup-node) — Productivity — Public GitHub software project in Productivity.
-- [setup-python](https://github.com/actions/setup-python) — Productivity — Public GitHub software project in Productivity.
-- [setup-ruby](https://github.com/actions/setup-ruby) — Productivity — Public GitHub software project in Productivity.
+- [setup-node](https://github.com/actions/setup-node) — Productivity — Set up your GitHub Actions workflow with a specific version of node.js
+- [setup-python](https://github.com/actions/setup-python) — Productivity — Set up your GitHub Actions workflow with a specific version of Python
+- [setup-ruby](https://github.com/actions/setup-ruby) — Productivity — Set up your GitHub Actions workflow with a specific version of Ruby
 - [shadow](https://github.com/GradleUp/shadow) — Other Software — Gradle plugin for creating fat/uber JARs, transforming files, relocating packages, and optimizing with R8/ProGuard. The Gradle counterpart to Maven Shade Plugin.
-- [shardingsphere](https://github.com/apache/shardingsphere) — Data and Databases — Public GitHub software project in Data and Databases.
-- [sheet](https://github.com/oscardelben/sheet) — Other Software — Public GitHub software project in Other Software.
-- [shell-plus-plus](https://github.com/alexst07/shell-plus-plus) — Developer Tools — Public GitHub software project in Developer Tools.
+- [shardingsphere](https://github.com/apache/shardingsphere) — Data and Databases — Empowering Data Intelligence with Distributed SQL for Sharding, Scalability, and Security Across All Databases.
+- [sheet](https://github.com/oscardelben/sheet) — Other Software — Text snippets for the command line
+- [shell-plus-plus](https://github.com/alexst07/shell-plus-plus) — Developer Tools — A friendly and modern functional object oriented language for shell script.
 - [shellbags](https://github.com/williballenthin/shellbags) — Other Software — Cross-platform, open-source shellbag parser
-- [shellhistory](https://github.com/pawamoy/shellhistory) — Web Applications — Public GitHub software project in Web Applications.
-- [shenv](https://github.com/shenv/shenv) — Developer Tools — Public GitHub software project in Developer Tools.
-- [shml](https://github.com/odb/shml) — Developer Tools — Public GitHub software project in Developer Tools.
-- [show-attend-and-tell](https://github.com/yunjey/show-attend-and-tell) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
+- [shellhistory](https://github.com/pawamoy/shellhistory) — Web Applications — Visualize your shell usage with Highcharts!
+- [shenv](https://github.com/shenv/shenv) — Developer Tools — Simple shell version management
+- [shml](https://github.com/odb/shml) — Developer Tools — SHell Markup Language \| Style Framework for The Terminal
+- [show-attend-and-tell](https://github.com/yunjey/show-attend-and-tell) — Artificial Intelligence — TensorFlow Implementation of "Show, Attend and Tell"
 - [show\_attend\_and\_tell.tensorflow](https://github.com/jazzsaxmafia/show_attend_and_tell.tensorflow) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
-- [Showkase](https://github.com/airbnb/Showkase) — Mobile Applications — Public GitHub software project in Mobile Applications.
-- [siddhi](https://github.com/siddhi-io/siddhi) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
-- [simfinity.js](https://github.com/simtlix/simfinity.js) — Web Applications — Public GitHub software project in Web Applications.
+- [Showkase](https://github.com/airbnb/Showkase) — Mobile Applications — 🔦 Showkase is an annotation-processor based Android library that helps you organize, discover, search and visualize Jetpack Compose UI elements
+- [siddhi](https://github.com/siddhi-io/siddhi) — Libraries and Frameworks — Stream Processing and Complex Event Processing Engine
+- [simfinity.js](https://github.com/simtlix/simfinity.js) — Web Applications — Generate GraphQL APIs, relationships and database storage from GraphQL object types. Node.js, MongoDB/Mongoose or PostgreSQL, with validation, authorization hooks and optional MCP tools.
 - [simple-openai](https://github.com/sashirestela/simple-openai) — Artificial Intelligence — A Java library to use the OpenAI Api in the simplest possible way.
-- [simpleci](https://github.com/lewbor/simpleci) — Other Software — Public GitHub software project in Other Software.
-- [simplenote-electron](https://github.com/Automattic/simplenote-electron) — Desktop Applications — Public GitHub software project in Desktop Applications.
+- [simpleci](https://github.com/lewbor/simpleci) — Other Software — Simple docker-based continuous integration system
+- [simplenote-electron](https://github.com/Automattic/simplenote-electron) — Desktop Applications — Simplenote for Web, Windows, and Linux
 - [skillreaper](https://github.com/thousandflowers/skillreaper) — Developer Tools — Cut context bloat in your AI-agent stack: find and safely prune unused skills, MCP servers and subagents from real transcript evidence
-- [skills](https://github.com/getsentry/skills) — Other Software — Public GitHub software project in Other Software.
-- [skills](https://github.com/trailofbits/skills) — Security and Privacy — Public GitHub software project in Security and Privacy.
-- [skytools-legacy](https://github.com/pgq/skytools-legacy) — Other Software — Public GitHub software project in Other Software.
-- [slugify](https://github.com/JabberShare/slugify) — Web Applications — Public GitHub software project in Web Applications.
-- [sman](https://github.com/tokozedg/sman) — Other Software — Public GitHub software project in Other Software.
-- [smart-mirror](https://github.com/evancohen/smart-mirror) — Hardware and Embedded — Public GitHub software project in Hardware and Embedded.
+- [skills](https://github.com/getsentry/skills) — Other Software — Agent Skills used by the Sentry team for development.
+- [skills](https://github.com/trailofbits/skills) — Security and Privacy — Trail of Bits skills for security research, vulnerability detection, and audit workflows
+- [skytools-legacy](https://github.com/pgq/skytools-legacy) — Other Software — Obsolete, see https://github.com/pgq/ for maintained code.
+- [slugify](https://github.com/JabberShare/slugify) — Web Applications — Bash command that converts filenames and directories to a web friendly format.
+- [sman](https://github.com/tokozedg/sman) — Other Software — :bug: Command-line snippet manager
+- [smart-mirror](https://github.com/evancohen/smart-mirror) — Hardware and Embedded — The fairest of them all. A DIY voice controlled smart mirror with IoT integration.
 - [SmartDeblur](https://github.com/Y-Vladimir/SmartDeblur) — Other Software — Restoration of defocused and blurred photos/images
-- [smooks](https://github.com/smooks/smooks) — Data and Databases — Public GitHub software project in Data and Databases.
+- [smooks](https://github.com/smooks/smooks) — Data and Databases — An extensible Java framework for building event-driven applications that break up XML and non-XML data into chunks for data integration
 - [snip](https://github.com/edouard-claude/snip) — Developer Tools — CLI proxy that reduces LLM token usage by 60-90%. Declarative YAML filters for Claude Code, Cursor, Copilot, Gemini. rtk alternative in Go.
-- [snips](https://github.com/srijanshetty/snips) — Developer Tools — Public GitHub software project in Developer Tools.
+- [snips](https://github.com/srijanshetty/snips) — Developer Tools — Easily stash snippets of text and invoke them when needed
 - [sonar-java](https://github.com/SonarSource/sonar-java) — Security and Privacy — :coffee: SonarSource Static Analyzer for Java Code Quality and Security
-- [sourcerer](https://github.com/xero/sourcerer) — Developer Tools — Public GitHub software project in Developer Tools.
-- [space-radar](https://github.com/zz85/space-radar) — Other Software — Public GitHub software project in Other Software.
-- [spark](https://github.com/holman/spark) — Developer Tools — Public GitHub software project in Developer Tools.
-- [spark.fish](https://github.com/jorgebucaran/spark.fish) — Other Software — Public GitHub software project in Other Software.
-- [spin](https://github.com/spinframework/spin) — Other Software — Public GitHub software project in Other Software.
-- [Spin.Swift](https://github.com/Spinners/Spin.Swift) — Other Software — Public GitHub software project in Other Software.
-- [spock](https://github.com/pgEdge/spock) — Other Software — Public GitHub software project in Other Software.
+- [sourcerer](https://github.com/xero/sourcerer) — Developer Tools — read code like a wizard. a 16bit color scheme for hackers
+- [space-radar](https://github.com/zz85/space-radar) — Other Software — Fast Disk And Memory Space Visualization App for Mac, Windows and Ubuntu
+- [spark](https://github.com/holman/spark) — Developer Tools — ▁▂▃▅▂▇ in your shell.
+- [spark.fish](https://github.com/jorgebucaran/spark.fish) — Other Software — Sparklines for Fish ▁▃▆
+- [spin](https://github.com/spinframework/spin) — Other Software — Spin is the open source developer tool for building and running serverless applications powered by WebAssembly.
+- [Spin.Swift](https://github.com/Spinners/Spin.Swift) — Other Software — Spin aims to provide a versatile Feedback Loop implementation working with the three main reactive frameworks available in the Swift community (RxSwift, ReactiveSwift and Combine)
+- [spock](https://github.com/pgEdge/spock) — Other Software — Logical multi-master PostgreSQL replication
 - [spoon](https://github.com/INRIA/spoon) — Libraries and Frameworks — Spoon is a metaprogramming library to analyze and transform Java source code. :spoon: is made with :heart:, :beers: and :sparkles:. It parses source files to build a well-designed AST with powerful analysis and transformation API.
-- [spot](https://github.com/rauchg/spot) — Other Software — Public GitHub software project in Other Software.
+- [spot](https://github.com/rauchg/spot) — Other Software — Tiny file search utility (bash)
 - [spotbugs](https://github.com/spotbugs/spotbugs) — Other Software — SpotBugs is FindBugs' successor. A tool for static analysis to look for bugs in Java code.
 - [spotless](https://github.com/diffplug/spotless) — Data and Databases — Keep your code spotless
 - [spring-ai](https://github.com/spring-projects/spring-ai) — Artificial Intelligence — An Application Framework for AI Engineering
 - [spring-ai-alibaba](https://github.com/alibaba/spring-ai-alibaba) — Productivity — Agentic AI Framework for Java Developers
-- [spring-crud-generator](https://github.com/mzivkovicdev/spring-crud-generator) — Data and Databases — Public GitHub software project in Data and Databases.
-- [spring-data-dynamic-query](https://github.com/tdilber/spring-data-dynamic-query) — Data and Databases — Public GitHub software project in Data and Databases.
-- [spring-data-jpa-mongodb-expressions](https://github.com/mhewedy/spring-data-jpa-mongodb-expressions) — Data and Databases — Public GitHub software project in Data and Databases.
-- [sqladmin](https://github.com/smithyhq/sqladmin) — Web Applications — Public GitHub software project in Web Applications.
-- [sqlectron](https://github.com/sqlectron/sqlectron) — Data and Databases — Public GitHub software project in Data and Databases.
-- [sqlline](https://github.com/julianhyde/sqlline) — Data and Databases — Public GitHub software project in Data and Databases.
+- [spring-crud-generator](https://github.com/mzivkovicdev/spring-crud-generator) — Data and Databases — Generate production-ready Spring Boot backend boilerplate from a single YAML or JSON spec.
+- [spring-data-dynamic-query](https://github.com/tdilber/spring-data-dynamic-query) — Data and Databases — Unified Object base Dynamic Query for Sql, MongoDb, Elasticsearch with Auto Join, Auto Projection and so many advanced feature.
+- [spring-data-jpa-mongodb-expressions](https://github.com/mhewedy/spring-data-jpa-mongodb-expressions) — Data and Databases — Use the MongoDB query language to query your relational database, typically from frontend.
+- [sqladmin](https://github.com/smithyhq/sqladmin) — Web Applications — SQLAlchemy Admin for FastAPI and Starlette
+- [sqlectron](https://github.com/sqlectron/sqlectron) — Data and Databases — A simple and lightweight SQL client desktop with cross database and platform support.
+- [sqlline](https://github.com/julianhyde/sqlline) — Data and Databases — Shell for issuing SQL to relational databases via JDBC
 - [sqlmap](https://github.com/sqlmapproject/sqlmap) — Data and Databases — Automatic SQL injection and database takeover tool
-- [squix](https://github.com/eduardofuncao/squix) — Data and Databases — Public GitHub software project in Data and Databases.
-- [SRGAN](https://github.com/tensorlayer/SRGAN) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
-- [sshfs](https://github.com/osxfuse/sshfs) — Other Software — Public GitHub software project in Other Software.
-- [stale](https://github.com/actions/stale) — Other Software — Public GitHub software project in Other Software.
-- [starlette-admin](https://github.com/jowilf/starlette-admin) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
-- [starrocks](https://github.com/StarRocks/starrocks) — Data and Databases — Public GitHub software project in Data and Databases.
-- [starter-workflows](https://github.com/actions/starter-workflows) — Other Software — Public GitHub software project in Other Software.
-- [StateViewController](https://github.com/davidask/StateViewController) — Mobile Applications — Public GitHub software project in Mobile Applications.
+- [squix](https://github.com/eduardofuncao/squix) — Data and Databases — A CLI tool for managing and executing SQL queries across multiple databases. Written in Go, made beautiful with BubbleTea
+- [SRGAN](https://github.com/tensorlayer/SRGAN) — Artificial Intelligence — Photo-Realistic Single Image Super-Resolution Using a Generative Adversarial Network
+- [sshfs](https://github.com/osxfuse/sshfs) — Other Software — File system based on the SSH File Transfer Protocol
+- [stale](https://github.com/actions/stale) — Other Software — Marks issues and pull requests that have not had recent interaction
+- [starlette-admin](https://github.com/jowilf/starlette-admin) — Libraries and Frameworks — Fast, beautiful and extensible administrative interface framework for FastApi & Starlette applications
+- [starrocks](https://github.com/StarRocks/starrocks) — Data and Databases — The world's fastest open query engine for sub-second analytics both on and off the data lakehouse. With the flexibility to support nearly any scenario, StarRocks provides best-in-class performance for multi-dimensional analytics, real-time 
+- [starter-workflows](https://github.com/actions/starter-workflows) — Other Software — Accelerating new GitHub Actions workflows
+- [StateViewController](https://github.com/davidask/StateViewController) — Mobile Applications — Stateful view controller containment for iOS and tvOS
 - [StegCracker](https://github.com/Paradoxis/StegCracker) — Security and Privacy — Steganography brute-force utility to uncover hidden data inside files
 - [stegextract](https://github.com/evyatarmeged/stegextract) — Security and Privacy — Detect hidden files and text in images
-- [stolon](https://github.com/sorintlab/stolon) — Other Software — Public GitHub software project in Other Software.
-- [Store](https://github.com/MobileNativeFoundation/Store) — Data and Databases — Public GitHub software project in Data and Databases.
-- [store.nvim](https://github.com/alex-popov-tech/store.nvim) — Developer Tools — Public GitHub software project in Developer Tools.
-- [storm](https://github.com/apache/storm) — Other Software — Public GitHub software project in Other Software.
-- [storm](https://github.com/stanford-oval/storm) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
-- [Sudocabulary](https://github.com/badarsh2/Sudocabulary) — Other Software — Public GitHub software project in Other Software.
-- [super\_lazy.nvim](https://github.com/cosmicbuffalo/super_lazy.nvim) — Other Software — Public GitHub software project in Other Software.
-- [supercov](https://github.com/supercorp-ai/supercov) — Security and Privacy — Coverage for coding agents
-- [svelte-apollo](https://github.com/timhall/svelte-apollo) — Other Software — Public GitHub software project in Other Software.
-- [SVGameBoy](https://github.com/kitsuneh/SVGameBoy) — Games — Public GitHub software project in Games.
-- [swift](https://github.com/airbnb/swift) — Mobile Applications — Public GitHub software project in Mobile Applications.
-- [swift-colab](https://github.com/philipturner/swift-colab) — Operating Systems — Public GitHub software project in Operating Systems.
-- [swift-composable-architecture](https://github.com/pointfreeco/swift-composable-architecture) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
-- [swift-mode](https://github.com/swift-emacs/swift-mode) — Other Software — Public GitHub software project in Other Software.
-- [swift-module-template](https://github.com/fulldecent/swift-module-template) — Mobile Applications — Public GitHub software project in Mobile Applications.
-- [swift-package-manager](https://github.com/swiftlang/swift-package-manager) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
-- [swift-tips](https://github.com/vincent-pradeilles/swift-tips) — Other Software — Public GitHub software project in Other Software.
-- [swift.vim](https://github.com/keith/swift.vim) — Other Software — Public GitHub software project in Other Software.
-- [SwiftGuide](https://github.com/ipader/SwiftGuide) — Other Software — Public GitHub software project in Other Software.
-- [swiftly](https://github.com/swiftlang/swiftly) — Other Software — Public GitHub software project in Other Software.
-- [swiftui-atom-properties](https://github.com/ra1028/swiftui-atom-properties) — Other Software — Public GitHub software project in Other Software.
-- [swiftui-simplex-architecture](https://github.com/Ryu0118/swiftui-simplex-architecture) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
-- [system](https://github.com/danielsz/system) — Other Software — Public GitHub software project in Other Software.
-- [tablesaw](https://github.com/jtablesaw/tablesaw) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
-- [tads-boilerplate](https://github.com/thomvaill/tads-boilerplate) — Other Software — Public GitHub software project in Other Software.
+- [stolon](https://github.com/sorintlab/stolon) — Other Software — PostgreSQL cloud native High Availability and more.
+- [Store](https://github.com/MobileNativeFoundation/Store) — Data and Databases — A library for reading and writing data that lives in network, disk, and memory.
+- [store.nvim](https://github.com/alex-popov-tech/store.nvim) — Developer Tools — 🤖 6200+ neovim plugins database with automatic installation! 🚀
+- [storm](https://github.com/apache/storm) — Other Software — Apache Storm
+- [storm](https://github.com/stanford-oval/storm) — Artificial Intelligence — An LLM-powered knowledge curation system that researches a topic and generates a full-length report with citations.
+- [Sudocabulary](https://github.com/badarsh2/Sudocabulary) — Other Software — Vocabulary on your terminal
+- [super\_lazy.nvim](https://github.com/cosmicbuffalo/super_lazy.nvim) — Other Software — Extension for lazy.nvim to enable management of multiple lockfiles across multiple configuration repos
+- [supercov](https://github.com/supercorp-ai/supercov) — Security and Privacy — Free, open-source coverage for coding agents: finds the lines your tests miss, per test, with branch and MC/DC
+- [svelte-apollo](https://github.com/timhall/svelte-apollo) — Other Software — Svelte integration for Apollo GraphQL
+- [SVGameBoy](https://github.com/kitsuneh/SVGameBoy) — Games — A systemVerilog implementation of Game Boy on DE1-SoC
+- [swift](https://github.com/airbnb/swift) — Mobile Applications — Airbnb's Swift Style Guide
+- [swift-colab](https://github.com/philipturner/swift-colab) — Operating Systems — Swift kernel for Google Colaboratory
+- [swift-composable-architecture](https://github.com/pointfreeco/swift-composable-architecture) — Libraries and Frameworks — A library for building applications in a consistent and understandable way, with composition, testing, and ergonomics in mind.
+- [swift-mode](https://github.com/swift-emacs/swift-mode) — Other Software — Emacs support for Apple's Swift programming language.
+- [swift-module-template](https://github.com/fulldecent/swift-module-template) — Mobile Applications — An opinionated starting point for awesome, reusable Swift 6 modules
+- [swift-package-manager](https://github.com/swiftlang/swift-package-manager) — Libraries and Frameworks — The Package Manager for the Swift Programming Language
+- [swift-tips](https://github.com/vincent-pradeilles/swift-tips) — Other Software — A collection useful tips for the Swift language
+- [swift.vim](https://github.com/keith/swift.vim) — Other Software — Vim runtime files for Swift
+- [SwiftGuide](https://github.com/ipader/SwiftGuide) — Other Software — Swift Featured Projects in brain Mapping
+- [swiftly](https://github.com/swiftlang/swiftly) — Other Software — A Swift toolchain installer and manager, written in Swift.
+- [swiftui-atom-properties](https://github.com/ra1028/swiftui-atom-properties) — Other Software — ⚛️ Atomic approach state management and dependency injection for SwiftUI
+- [swiftui-simplex-architecture](https://github.com/Ryu0118/swiftui-simplex-architecture) — Libraries and Frameworks — A Library of simple architecture that decouples state changes from SwiftUI's View
+- [system](https://github.com/danielsz/system) — Other Software — Reloaded components à la carte
+- [tablesaw](https://github.com/jtablesaw/tablesaw) — Artificial Intelligence — Java dataframe and visualization library
+- [tads-boilerplate](https://github.com/thomvaill/tads-boilerplate) — Other Software — Terraform + Ansible + Docker Swarm boilerplate = DevOps on :fire::fire::fire: \| Infrastructure as Code
 - [taikai](https://github.com/enofex/taikai) — Libraries and Frameworks — Taikai is an extension of the popular ArchUnit library, offering a comprehensive suite of predefined rules and checks tailored for various technologies.🌟 Star if you like it!
-- [TapTargetView](https://github.com/KeepSafe/TapTargetView) — Design — Public GitHub software project in Design.
-- [task-manager](https://github.com/lingtalfi/task-manager) — Other Software — Public GitHub software project in Other Software.
-- [td-cli](https://github.com/darrikonn/td-cli) — Developer Tools — Public GitHub software project in Developer Tools.
-- [teable](https://github.com/teableio/teable) — Data and Databases — Public GitHub software project in Data and Databases.
+- [TapTargetView](https://github.com/KeepSafe/TapTargetView) — Design — An implementation of tap targets from the Material Design guidelines for feature discovery.
+- [task-manager](https://github.com/lingtalfi/task-manager) — Other Software — A task manager for your daily tasks
+- [td-cli](https://github.com/darrikonn/td-cli) — Developer Tools — A todo command line todo manager ✔️
+- [teable](https://github.com/teableio/teable) — Data and Databases — ✨ AI Spreadsheet for Business
 - [TelegramBots](https://github.com/rubenlagus/TelegramBots) — Libraries and Frameworks — Java library to create bots using Telegram Bots API
-- [temboard](https://github.com/dalibo/temboard) — Data and Databases — Public GitHub software project in Data and Databases.
-- [Tensorflow-101](https://github.com/sjchoi86/Tensorflow-101) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
-- [TensorFlow-Examples](https://github.com/aymericdamien/TensorFlow-Examples) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
-- [tensorflow-on-raspberry-pi](https://github.com/samjabrahams/tensorflow-on-raspberry-pi) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
-- [Tensorflow-Project-Template](https://github.com/mgsalem/Tensorflow-Project-Template) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
-- [tensorflow-shakespeare](https://github.com/tokestermw/tensorflow-shakespeare) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
-- [TensorFlow-SIRDS](https://github.com/Mazecreator/TensorFlow-SIRDS) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
-- [TensorFlow-Tutorials](https://github.com/nlintz/TensorFlow-Tutorials) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
+- [temboard](https://github.com/dalibo/temboard) — Data and Databases — PostgreSQL Remote Control
+- [Tensorflow-101](https://github.com/sjchoi86/Tensorflow-101) — Artificial Intelligence — TensorFlow Tutorials
+- [TensorFlow-Examples](https://github.com/aymericdamien/TensorFlow-Examples) — Artificial Intelligence — TensorFlow Tutorial and Examples for Beginners (support TF v1 & v2)
+- [tensorflow-on-raspberry-pi](https://github.com/samjabrahams/tensorflow-on-raspberry-pi) — Artificial Intelligence — TensorFlow for Raspberry Pi
+- [Tensorflow-Project-Template](https://github.com/mgsalem/Tensorflow-Project-Template) — Artificial Intelligence — A best practice for tensorflow project template architecture.
+- [tensorflow-shakespeare](https://github.com/tokestermw/tensorflow-shakespeare) — Artificial Intelligence — Neural machine translation between the writings of Shakespeare and modern English using TensorFlow
+- [TensorFlow-SIRDS](https://github.com/Mazecreator/TensorFlow-SIRDS) — Artificial Intelligence — Single Image Random Dot Stereogram for Tensorflow
+- [TensorFlow-Tutorials](https://github.com/nlintz/TensorFlow-Tutorials) — Artificial Intelligence — Simple tutorials using Google's TensorFlow Framework

@@ -1,0 +1,257 @@
+{
+  "formatVersion": 1,
+  "catalogVersion": "2026-12-12T12:50:18Z",
+  "generatedAt": "2026-12-12T12:50:18Z",
+  "projectCount": 1004,
+  "constellationCount": 18,
+  "connectionCount": 2113,
+  "summary": {
+    "projectCount": 1004,
+    "constellationCount": 18,
+    "connectionCount": 2113,
+    "minimumDegree": 1,
+    "maximumDegree": 5,
+    "averageDegree": 4.209,
+    "isolatedCount": 0,
+    "languageBytesCoverage": 985,
+    "starCountCoverage": 1004,
+    "missingLanguageBytes": 19,
+    "missingStarCounts": 0
+  },
+  "constellations": [
+    {
+      "name": "Artificial Intelligence",
+      "id": "artificial intelligence",
+      "color": "#36dbd6",
+      "center": [
+        -123.871,
+        161.483,
+        145.187
+      ],
+      "count": 102
+    },
+    {
+      "name": "Communication",
+      "id": "communication",
+      "color": "#c2dd3e",
+      "center": [
+        188.643,
+        114.932,
+        -117.066
+      ],
+      "count": 1
+    },
+    {
+      "name": "Data and Databases",
+      "id": "data and databases",
+      "color": "#a2e335",
+      "center": [
+        -232.983,
+        -19.892,
+        88.448
+      ],
+      "count": 93
+    },
+    {
+      "name": "Design",
+      "id": "design",
+      "color": "#db3289",
+      "center": [
+        -169.893,
+        172.166,
+        -63.208
+      ],
+      "count": 8
+    },
+    {
+      "name": "Desktop Applications",
+      "id": "desktop applications",
+      "color": "#42df65",
+      "center": [
+        -204.721,
+        129.812,
+        -61.141
+      ],
+      "count": 21
+    },
+    {
+      "name": "Developer Tools",
+      "id": "developer tools",
+      "color": "#55e12a",
+      "center": [
+        220.455,
+        -31.688,
+        -113.558
+      ],
+      "count": 115
+    },
+    {
+      "name": "Education",
+      "id": "education",
+      "color": "#df3942",
+      "center": [
+        198.29,
+        91.883,
+        -121.403
+      ],
+      "count": 4
+    },
+    {
+      "name": "Games",
+      "id": "games",
+      "color": "#4fdf30",
+      "center": [
+        -144.307,
+        66.37,
+        -193.055
+      ],
+      "count": 20
+    },
+    {
+      "name": "Hardware and Embedded",
+      "id": "hardware and embedded",
+      "color": "#e13644",
+      "center": [
+        73.702,
+        -234.204,
+        -47.079
+      ],
+      "count": 6
+    },
+    {
+      "name": "Libraries and Frameworks",
+      "id": "libraries and frameworks",
+      "color": "#3533db",
+      "center": [
+        108.905,
+        -213.097,
+        -72.314
+      ],
+      "count": 125
+    },
+    {
+      "name": "Mobile Applications",
+      "id": "mobile applications",
+      "color": "#3ec8e4",
+      "center": [
+        135.267,
+        88.567,
+        -190.68
+      ],
+      "count": 50
+    },
+    {
+      "name": "Multimedia",
+      "id": "multimedia",
+      "color": "#db6743",
+      "center": [
+        -139.471,
+        129.701,
+        -161.942
+      ],
+      "count": 13
+    },
+    {
+      "name": "Operating Systems",
+      "id": "operating systems",
+      "color": "#df3e60",
+      "center": [
+        -57.969,
+        -240.303,
+        -37.334
+      ],
+      "count": 4
+    },
+    {
+      "name": "Other Software",
+      "id": "other software",
+      "color": "#3a97e6",
+      "center": [
+        -114.377,
+        -20.505,
+        221.354
+      ],
+      "count": 329
+    },
+    {
+      "name": "Productivity",
+      "id": "productivity",
+      "color": "#e29a2b",
+      "center": [
+        240.918,
+        -48.272,
+        46.136
+      ],
+      "count": 16
+    },
+    {
+      "name": "Science",
+      "id": "science",
+      "color": "#d93488",
+      "center": [
+        171.121,
+        -121.585,
+        135.775
+      ],
+      "count": 2
+    },
+    {
+      "name": "Security and Privacy",
+      "id": "security and privacy",
+      "color": "#e33142",
+      "center": [
+        164.392,
+        -98.868,
+        -160.313
+      ],
+      "count": 60
+    },
+    {
+      "name": "Web Applications",
+      "id": "web applications",
+      "color": "#83e132",
+      "center": [
+        141.353,
+        -200.943,
+        -46.272
+      ],
+      "count": 35
+    }
+  ],
+  "files": {
+    "stars": {
+      "path": "stars.json.gz.b64",
+      "bytes": 89280,
+      "sha256": "795c175f23702c0c731a9e30b5a38e4ebc60f517f618f88e56933b76f990327a",
+      "encoding": "base64+gzip",
+      "uncompressedBytes": 455496
+    },
+    "connections": {
+      "path": "connections.json.gz.b64",
+      "bytes": 16544,
+      "sha256": "c45a080f804feb80ead73947374f21d24b81ecf3bb588b44982ab4fdc539af16",
+      "encoding": "base64+gzip",
+      "uncompressedBytes": 35104
+    },
+    "history": {
+      "path": "history.json",
+      "bytes": 10736,
+      "sha256": "43dba591f05573e83bbb7f6d56c81729d1037c7b9f846cfcb8b487b252cdc386"
+    },
+    "catalogIndex": {
+      "path": "../catalog/index.json",
+      "bytes": 6679,
+      "sha256": "994e8928f2c4b2040da68d9deae59c5f95c3649d2114b362e1fe81739dfae589"
+    }
+  },
+  "initialDataBytes": 112503,
+  "historySnapshotCount": 1,
+  "historyAvailableFrom": "2026-12-12",
+  "catalogShardCount": 18,
+  "catalogDetailBytes": 1926511,
+  "coordinateRule": "Stable ID/topic/category hash; stars and language weights never affect position.",
+  "colorRule": "40% category + 60% byte-weighted GitHub Linguist languages in OKLab; missing byte data is reported and uses category color.",
+  "luminosityRule": "Logarithmic GitHub star count; missing counts use minimum visible luminosity and are reported.",
+  "siteBytes": 16502850,
+  "siteBudgetState": "ok"
+}

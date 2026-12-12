@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T08:37:36Z",
+  "generated_at": "2026-12-12T12:50:18Z",
   "category": "Libraries and Frameworks",
   "offset": 0,
-  "count": 126,
+  "count": 125,
   "projects": [
     {
       "repository_id": 1180653673,
@@ -39,8 +39,11 @@
         "workflow"
       ],
       "aip_tags": [
-        "library",
-        "open-source"
+        "a2a",
+        "ag-ui",
+        "agent-harness",
+        "agent-sdk",
+        "agent-sdk-go"
       ],
       "languages": [
         "Go",
@@ -56,6 +59,18 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 70,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Go": 2721175,
+        "Python": 4324,
+        "Shell": 3081
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2026-03-13T09:11:14Z",
+      "pushed_at": "2026-12-09T06:53:26Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "avelino/awesome-go",
@@ -71,8 +86,8 @@
       "repository_id": 17676010,
       "name": "alf",
       "url": "https://github.com/psyrendust/alf",
-      "description": "Public GitHub software project in Libraries and Frameworks.",
-      "github_description": "",
+      "description": "Alf is an out of this world super fast and configurable framework for zsh; it's modeled after Prezto and Antigen while utilizing Oh My Zsh under the covers; and offers standard defaults, aliases, functions, auto completion, automated updates and installable prompt themes and plugins.",
+      "github_description": "Alf is an out of this world super fast and configurable framework for zsh; it's modeled after Prezto and Antigen while utilizing Oh My Zsh under the covers; and offers standard defaults, aliases, functions, auto completion, automated updates and installable prompt themes and plugins.",
       "category": "Libraries and Frameworks",
       "topics": [
         "library"
@@ -83,7 +98,16 @@
       "aip_tags": [
         "library"
       ],
-      "languages": [],
+      "languages": [
+        "AutoHotkey",
+        "Batchfile",
+        "JavaScript",
+        "Makefile",
+        "PowerShell",
+        "Roff",
+        "Shell",
+        "VBScript"
+      ],
       "license": {
         "spdx_id": "Unknown",
         "name": "Unknown"
@@ -93,6 +117,23 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 122,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "AutoHotkey": 2174,
+        "Batchfile": 7944,
+        "JavaScript": 1067,
+        "Makefile": 1075,
+        "PowerShell": 941,
+        "Roff": 4719,
+        "Shell": 264592,
+        "VBScript": 968
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2014-03-12T17:26:22Z",
+      "pushed_at": "2024-04-24T04:24:05Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -120,8 +161,7 @@
         "open-source"
       ],
       "aip_tags": [
-        "library",
-        "open-source"
+        "library"
       ],
       "languages": [
         "Java"
@@ -135,6 +175,16 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 10,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Java": 658096
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2026-03-27T19:11:54Z",
+      "pushed_at": "2026-04-03T04:28:16Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "akullpp/awesome-java",
@@ -162,8 +212,7 @@
         "open-source"
       ],
       "aip_tags": [
-        "library",
-        "open-source"
+        "library"
       ],
       "languages": [
         "Java",
@@ -178,6 +227,17 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 3931,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Java": 6039101,
+        "Shell": 1522
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2017-04-21T08:39:20Z",
+      "pushed_at": "2026-12-11T14:55:45Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "akullpp/awesome-java",
@@ -193,8 +253,8 @@
       "repository_id": 24956079,
       "name": "asmotor",
       "url": "https://github.com/asmotor/asmotor",
-      "description": "Public GitHub software project in Libraries and Frameworks.",
-      "github_description": "",
+      "description": "Powerful macro (cross) assembler package for several CPUs",
+      "github_description": "Powerful macro (cross) assembler package for several CPUs",
       "category": "Libraries and Frameworks",
       "topics": [
         "680x0",
@@ -208,7 +268,13 @@
         "68k",
         "amiga",
         "assembler",
-        "commodore"
+        "commodore",
+        "gameboy",
+        "genesis",
+        "megadrive",
+        "retro",
+        "rgbds",
+        "sega"
       ],
       "aip_tags": [
         "680x0",
@@ -217,16 +283,44 @@
         "assembler",
         "commodore"
       ],
-      "languages": [],
+      "languages": [
+        "Assembly",
+        "BitBake",
+        "C",
+        "CMake",
+        "Just",
+        "NSIS",
+        "PowerShell",
+        "R",
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "GPL-3.0",
+        "name": "GNU General Public License v3.0"
       },
       "status": "active",
       "added_at": "2026-12-06T18:56:14Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 91,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Assembly": 140633,
+        "BitBake": 94,
+        "C": 1301879,
+        "CMake": 47581,
+        "Just": 7858,
+        "NSIS": 5118,
+        "PowerShell": 1054,
+        "R": 1707,
+        "Shell": 15964
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2014-10-08T19:06:11Z",
+      "pushed_at": "2026-11-09T10:49:29Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -266,11 +360,10 @@
       ],
       "aip_tags": [
         "api",
+        "authentication",
+        "authorization",
         "backend",
-        "library",
-        "open-source",
-        "privacy",
-        "security"
+        "go"
       ],
       "languages": [
         "Dockerfile",
@@ -288,6 +381,20 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 284,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Dockerfile": 3411,
+        "Go": 5399073,
+        "Go Template": 3323,
+        "Makefile": 5264,
+        "Shell": 4370
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2025-10-20T11:14:38Z",
+      "pushed_at": "2026-12-09T00:00:02Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "avelino/awesome-go",
@@ -318,7 +425,11 @@
         "hacktoberfest"
       ],
       "aip_tags": [
-        "library"
+        "awesome",
+        "awesome-list",
+        "go",
+        "golang",
+        "golang-library"
       ],
       "languages": [
         "Go"
@@ -332,6 +443,16 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 199129,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Go": 53560
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2014-07-06T13:42:15Z",
+      "pushed_at": "2026-12-12T11:20:18Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "avelino/awesome-go",
@@ -347,8 +468,8 @@
       "repository_id": 21648001,
       "name": "awesome-java",
       "url": "https://github.com/akullpp/awesome-java",
-      "description": "Public GitHub software project in Libraries and Frameworks.",
-      "github_description": "",
+      "description": "A curated list of awesome frameworks, libraries and software for the Java programming language.",
+      "github_description": "A curated list of awesome frameworks, libraries and software for the Java programming language.",
       "category": "Libraries and Frameworks",
       "topics": [
         "awesome",
@@ -364,14 +485,22 @@
       ],
       "languages": [],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "CC-BY-SA-4.0",
+        "name": "Creative Commons Attribution Share Alike 4.0 International"
       },
       "status": "active",
       "added_at": "2026-12-06T17:12:47Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 49755,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": null,
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2014-07-09T10:12:43Z",
+      "pushed_at": "2026-09-23T10:50:49Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -387,8 +516,8 @@
       "repository_id": 21791812,
       "name": "awesome-perl",
       "url": "https://github.com/hachiojipm/awesome-perl",
-      "description": "Public GitHub software project in Libraries and Frameworks.",
-      "github_description": "",
+      "description": "A curated list of awesome Perl frameworks and libraries. Come on Pull Requests!",
+      "github_description": "A curated list of awesome Perl frameworks and libraries. Come on Pull Requests!",
       "category": "Libraries and Frameworks",
       "topics": [
         "library"
@@ -399,16 +528,28 @@
       "aip_tags": [
         "library"
       ],
-      "languages": [],
+      "languages": [
+        "Perl"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-06T16:32:56Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 713,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Perl": 3936
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2014-07-13T14:07:10Z",
+      "pushed_at": "2024-08-07T13:32:26Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -438,7 +579,11 @@
         "java"
       ],
       "aip_tags": [
-        "library"
+        "amazon",
+        "aws",
+        "aws-sdk",
+        "hacktoberfest",
+        "java"
       ],
       "languages": [
         "Batchfile",
@@ -459,6 +604,23 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 2633,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Batchfile": 756,
+        "CSS": 1704,
+        "Gherkin": 22313,
+        "HTML": 5589,
+        "Java": 39931864,
+        "Python": 63038,
+        "Scilab": 1326,
+        "Shell": 10763
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2017-06-23T18:56:01Z",
+      "pushed_at": "2026-12-11T22:17:15Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "akullpp/awesome-java",
@@ -491,9 +653,11 @@
         "x86"
       ],
       "aip_tags": [
-        "library",
-        "open-source",
-        "python"
+        "arm",
+        "binary-analysis",
+        "python",
+        "reil",
+        "reverse-engineering"
       ],
       "languages": [
         "C",
@@ -510,6 +674,19 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 1453,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "C": 4766,
+        "Dockerfile": 327,
+        "Makefile": 1359,
+        "Python": 1105738
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2014-10-23T14:33:24Z",
+      "pushed_at": "2019-11-24T16:06:27Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "apsdehal/awesome-ctf",
@@ -549,6 +726,16 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 609,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Go": 130964
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2023-10-06T19:01:04Z",
+      "pushed_at": "2025-07-16T20:38:10Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "avelino/awesome-go",
@@ -564,8 +751,8 @@
       "repository_id": 14514251,
       "name": "bitcoinj",
       "url": "https://github.com/bitcoinj/bitcoinj",
-      "description": "Public GitHub software project in Libraries and Frameworks.",
-      "github_description": "",
+      "description": "A library for working with Bitcoin",
+      "github_description": "A library for working with Bitcoin",
       "category": "Libraries and Frameworks",
       "topics": [
         "bech32",
@@ -579,7 +766,17 @@
         "bip141",
         "bip143",
         "bip144",
-        "bip173"
+        "bip173",
+        "bip32",
+        "bip37",
+        "bip70",
+        "bitcoin",
+        "bitcoinj",
+        "blockchain",
+        "java",
+        "library",
+        "segwit",
+        "taproot"
       ],
       "aip_tags": [
         "bech32",
@@ -588,16 +785,36 @@
         "bip144",
         "bip173"
       ],
-      "languages": [],
+      "languages": [
+        "CSS",
+        "Dockerfile",
+        "Java",
+        "Kotlin",
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
       },
       "status": "active",
       "added_at": "2026-12-12T07:53:28Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 5243,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "CSS": 1838,
+        "Dockerfile": 1924,
+        "Java": 4023592,
+        "Kotlin": 8774,
+        "Shell": 698
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2013-11-19T04:33:23Z",
+      "pushed_at": "2026-12-07T13:46:31Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -627,8 +844,10 @@
         "tokens"
       ],
       "aip_tags": [
-        "api",
-        "backend"
+        "branca",
+        "golang",
+        "jwt",
+        "tokens"
       ],
       "languages": [
         "Go",
@@ -643,6 +862,17 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 100,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Go": 19601,
+        "Makefile": 4692
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2018-12-29T15:38:30Z",
+      "pushed_at": "2026-12-08T03:04:48Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "avelino/awesome-go",
@@ -673,7 +903,9 @@
       ],
       "aip_tags": [
         "api",
-        "backend"
+        "jwt",
+        "token-authentication",
+        "xchacha20-poly1305"
       ],
       "languages": [],
       "license": {
@@ -685,6 +917,14 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 236,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": null,
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2017-07-23T09:40:49Z",
+      "pushed_at": "2025-05-06T10:45:03Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "avelino/awesome-go",
@@ -712,15 +952,15 @@
         "open-source"
       ],
       "aip_tags": [
-        "library",
-        "open-source"
+        "library"
       ],
       "languages": [
         "HTML",
         "Java",
         "Kotlin",
         "Python",
-        "Shell"
+        "Shell",
+        "TLA"
       ],
       "license": {
         "spdx_id": "Apache-2.0",
@@ -731,6 +971,21 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 17964,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "HTML": 479571,
+        "Java": 1960925,
+        "Kotlin": 6841,
+        "Python": 467153,
+        "Shell": 12729,
+        "TLA": 24720
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2014-12-13T08:45:11Z",
+      "pushed_at": "2026-12-11T02:40:53Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "akullpp/awesome-java",
@@ -774,8 +1029,11 @@
         "sso"
       ],
       "aip_tags": [
-        "library",
-        "open-source"
+        "abac",
+        "access-control",
+        "acl",
+        "apache",
+        "auth"
       ],
       "languages": [
         "Go",
@@ -790,6 +1048,17 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 20546,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Go": 988463,
+        "Makefile": 919
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2017-04-08T07:51:23Z",
+      "pushed_at": "2026-12-12T12:17:53Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "avelino/awesome-go",
@@ -805,8 +1074,8 @@
       "repository_id": 44344606,
       "name": "chi",
       "url": "https://github.com/go-chi/chi",
-      "description": "Public GitHub software project in Libraries and Frameworks.",
-      "github_description": "",
+      "description": "lightweight, idiomatic and composable router for building Go HTTP services",
+      "github_description": "lightweight, idiomatic and composable router for building Go HTTP services",
       "category": "Libraries and Frameworks",
       "topics": [
         "api",
@@ -820,7 +1089,11 @@
         "context",
         "go",
         "golang",
-        "http"
+        "http",
+        "microservices",
+        "middleware",
+        "rest-api",
+        "router"
       ],
       "aip_tags": [
         "api",
@@ -829,16 +1102,30 @@
         "golang",
         "http"
       ],
-      "languages": [],
+      "languages": [
+        "Go",
+        "Makefile"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-06T19:06:16Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 23346,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Go": 407648,
+        "Makefile": 490
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2015-10-15T20:46:29Z",
+      "pushed_at": "2026-12-07T13:51:39Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -854,31 +1141,73 @@
       "repository_id": 2708082,
       "name": "choco-solver",
       "url": "https://github.com/chocoteam/choco-solver",
-      "description": "Public GitHub software project in Libraries and Frameworks.",
-      "github_description": "",
+      "description": "An open-source Java library for Constraint Programming",
+      "github_description": "An open-source Java library for Constraint Programming",
       "category": "Libraries and Frameworks",
       "topics": [
         "library",
         "open-source"
       ],
       "github_topics": [
-        "library",
-        "open-source"
+        "constraint-optimisation-problem",
+        "constraint-programming",
+        "constraint-satisfaction-problem",
+        "constraint-solver",
+        "constraints",
+        "copr",
+        "csp",
+        "java",
+        "solver"
       ],
       "aip_tags": [
-        "library",
-        "open-source"
+        "constraint-optimisation-problem",
+        "constraint-programming",
+        "constraint-satisfaction-problem",
+        "constraint-solver",
+        "constraints"
       ],
-      "languages": [],
+      "languages": [
+        "ANTLR",
+        "Batchfile",
+        "HTML",
+        "Java",
+        "Makefile",
+        "Mathematical Programming System",
+        "MiniZinc",
+        "Python",
+        "R",
+        "Shell",
+        "TeX"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "BSD-3-Clause",
+        "name": "BSD 3-Clause \"New\" or \"Revised\" License"
       },
       "status": "active",
       "added_at": "2026-12-06T08:17:25Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 784,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "ANTLR": 9628,
+        "Batchfile": 119,
+        "HTML": 1233,
+        "Java": 8573707,
+        "Makefile": 3656,
+        "Mathematical Programming System": 597,
+        "MiniZinc": 40393,
+        "Python": 47582,
+        "R": 1393,
+        "Shell": 21803,
+        "TeX": 43146
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2011-11-04T09:09:18Z",
+      "pushed_at": "2026-12-11T14:03:56Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.0",
@@ -915,9 +1244,10 @@
       ],
       "aip_tags": [
         "api",
-        "backend",
-        "library",
-        "open-source"
+        "insomnia-collections",
+        "integration-testing",
+        "jakartaee",
+        "postman"
       ],
       "languages": [
         "Java"
@@ -931,6 +1261,16 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 47,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Java": 90938
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2022-12-20T08:31:16Z",
+      "pushed_at": "2023-01-20T00:04:50Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "akullpp/awesome-java",
@@ -958,16 +1298,30 @@
       "aip_tags": [
         "library"
       ],
-      "languages": [],
+      "languages": [
+        "Python",
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-06T18:38:16Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 8777,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Python": 1966002,
+        "Shell": 8627
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2025-06-11T21:33:43Z",
+      "pushed_at": "2026-12-11T22:20:31Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -983,31 +1337,49 @@
       "repository_id": 1189091963,
       "name": "clear-config-java",
       "url": "https://github.com/japgolly/clear-config-java",
-      "description": "Public GitHub software project in Libraries and Frameworks.",
-      "github_description": "",
+      "description": "A modern, type-safe, and highly-composable configuration library with a focus on runtime clarity",
+      "github_description": "A modern, type-safe, and highly-composable configuration library with a focus on runtime clarity",
       "category": "Libraries and Frameworks",
       "topics": [
         "library",
         "open-source"
       ],
       "github_topics": [
-        "library",
-        "open-source"
+        "config",
+        "configuration",
+        "configuration-management",
+        "java"
       ],
       "aip_tags": [
-        "library",
-        "open-source"
+        "config",
+        "configuration",
+        "configuration-management",
+        "java"
       ],
-      "languages": [],
+      "languages": [
+        "Java",
+        "Makefile"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
       },
       "status": "active",
       "added_at": "2026-12-06T08:17:25Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 11,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Java": 182757,
+        "Makefile": 127
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2026-03-23T01:00:05Z",
+      "pushed_at": "2026-08-27T16:03:53Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.0",
@@ -1018,61 +1390,6 @@
         "source_repository": "akullpp/awesome-java",
         "source_url": "https://github.com/akullpp/awesome-java"
       }
-    },
-    {
-      "repository_id": 746569994,
-      "name": "client-query-cache",
-      "url": "https://github.com/alessio-locatelli/client-query-cache",
-      "description": "A Python library that speeds up repeated PyMongo queries with client-side caching, using MongoDB change streams for automatic cache invalidation; especially useful for read-heavy applications.",
-      "github_description": "",
-      "category": "Libraries and Frameworks",
-      "topics": [
-        "caching",
-        "change-streams",
-        "mongodb",
-        "pymongo",
-        "python"
-      ],
-      "github_topics": [
-        "asyncio",
-        "cache",
-        "caching",
-        "change-streams",
-        "client-side-caching",
-        "concurrency",
-        "database",
-        "mongodb",
-        "mongodb-change-streams",
-        "multiprocessing",
-        "performance",
-        "pymongo",
-        "python",
-        "query-cache"
-      ],
-      "aip_tags": [
-        "caching",
-        "change-streams",
-        "mongodb",
-        "pymongo",
-        "python"
-      ],
-      "languages": [
-        "Dockerfile",
-        "Just",
-        "Python",
-        "Rust",
-        "Shell"
-      ],
-      "license": {
-        "spdx_id": "Apache-2.0",
-        "name": "Apache License 2.0"
-      },
-      "status": "active",
-      "added_at": "2026-12-11T19:09:12Z",
-      "author_user_id": 148966056,
-      "author_login": "alessio-locatelli",
-      "author_profile_url": "https://github.com/alessio-locatelli",
-      "verification_status": "Owner Verified"
     },
     {
       "repository_id": 1151557572,
@@ -1103,6 +1420,17 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 25,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Go": 1757633,
+        "Shell": 5288
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2026-02-06T16:05:10Z",
+      "pushed_at": "2026-12-09T21:13:52Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "avelino/awesome-go",
@@ -1118,8 +1446,8 @@
       "repository_id": 31617693,
       "name": "colors",
       "url": "https://github.com/IBM-Design/colors",
-      "description": "Public GitHub software project in Libraries and Frameworks.",
-      "github_description": "",
+      "description": "IBM Design Language Color Library",
+      "github_description": "IBM Design Language Color Library",
       "category": "Libraries and Frameworks",
       "topics": [
         "library"
@@ -1130,16 +1458,32 @@
       "aip_tags": [
         "library"
       ],
-      "languages": [],
+      "languages": [
+        "CSS",
+        "HTML",
+        "JavaScript"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "NOASSERTION",
+        "name": "Other"
       },
       "status": "active",
       "added_at": "2026-12-06T11:50:08Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 168,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "CSS": 13498,
+        "HTML": 790,
+        "JavaScript": 16203
+      },
+      "languages_bytes": null,
+      "archived": true,
+      "created_at": "2015-03-03T19:47:00Z",
+      "pushed_at": "2020-06-30T22:42:38Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -1155,8 +1499,8 @@
       "repository_id": 13677,
       "name": "compojure",
       "url": "https://github.com/weavejester/compojure",
-      "description": "Public GitHub software project in Libraries and Frameworks.",
-      "github_description": "",
+      "description": "A concise routing library for Ring/Clojure",
+      "github_description": "A concise routing library for Ring/Clojure",
       "category": "Libraries and Frameworks",
       "topics": [
         "clojure",
@@ -1176,16 +1520,30 @@
         "ring",
         "routing"
       ],
-      "languages": [],
+      "languages": [
+        "Clojure",
+        "HTML"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "EPL-1.0",
+        "name": "Eclipse Public License 1.0"
       },
       "status": "active",
       "added_at": "2026-12-12T08:26:20Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 4115,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Clojure": 48967,
+        "HTML": 31
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2008-05-01T00:31:39Z",
+      "pushed_at": "2025-09-15T14:44:43Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -1201,22 +1559,28 @@
       "repository_id": 2923236,
       "name": "config",
       "url": "https://github.com/lightbend/config",
-      "description": "Public GitHub software project in Libraries and Frameworks.",
-      "github_description": "",
+      "description": "configuration library for JVM languages using HOCON files",
+      "github_description": "configuration library for JVM languages using HOCON files",
       "category": "Libraries and Frameworks",
       "topics": [
         "library",
         "open-source"
       ],
       "github_topics": [
-        "library",
-        "open-source"
+        "configuration-library",
+        "hocon",
+        "supported"
       ],
       "aip_tags": [
-        "library",
-        "open-source"
+        "configuration-library",
+        "hocon",
+        "supported"
       ],
-      "languages": [],
+      "languages": [
+        "HTML",
+        "Java",
+        "Scala"
+      ],
       "license": {
         "spdx_id": "Unknown",
         "name": "Unknown"
@@ -1226,6 +1590,18 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 6325,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "HTML": 4858,
+        "Java": 719797,
+        "Scala": 459138
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2011-12-06T08:02:29Z",
+      "pushed_at": "2026-11-06T07:10:44Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.0",
@@ -1241,31 +1617,61 @@
       "repository_id": 28556746,
       "name": "Configurate",
       "url": "https://github.com/SpongePowered/Configurate",
-      "description": "Public GitHub software project in Libraries and Frameworks.",
-      "github_description": "",
+      "description": "A simple configuration library for Java applications providing a node structure, a variety of formats, and tools for transformation",
+      "github_description": "A simple configuration library for Java applications providing a node structure, a variety of formats, and tools for transformation",
       "category": "Libraries and Frameworks",
       "topics": [
         "library",
         "open-source"
       ],
       "github_topics": [
-        "library",
-        "open-source"
+        "configuration",
+        "gson",
+        "hacktoberfest",
+        "hocon",
+        "java",
+        "json",
+        "kotlin",
+        "xml",
+        "yaml"
       ],
       "aip_tags": [
-        "library",
-        "open-source"
+        "configuration",
+        "gson",
+        "hacktoberfest",
+        "hocon",
+        "java"
       ],
-      "languages": [],
+      "languages": [
+        "Groovy",
+        "HTML",
+        "Java",
+        "Kotlin",
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
       },
       "status": "active",
       "added_at": "2026-12-06T08:17:25Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 469,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Groovy": 12514,
+        "HTML": 1902,
+        "Java": 1300465,
+        "Kotlin": 46820,
+        "Shell": 183
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2014-12-28T07:48:56Z",
+      "pushed_at": "2026-12-12T05:59:20Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.0",
@@ -1281,8 +1687,8 @@
       "repository_id": 208154123,
       "name": "create-release",
       "url": "https://github.com/actions/create-release",
-      "description": "Public GitHub software project in Libraries and Frameworks.",
-      "github_description": "",
+      "description": "An Action to create releases via the GitHub Release API",
+      "github_description": "An Action to create releases via the GitHub Release API",
       "category": "Libraries and Frameworks",
       "topics": [
         "actions",
@@ -1305,16 +1711,28 @@
         "release",
         "release-automation"
       ],
-      "languages": [],
+      "languages": [
+        "JavaScript"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-06T18:26:13Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 1385,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "JavaScript": 7900
+      },
+      "languages_bytes": null,
+      "archived": true,
+      "created_at": "2019-09-12T22:06:28Z",
+      "pushed_at": "2021-03-03T19:02:36Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -1342,16 +1760,30 @@
       "aip_tags": [
         "library"
       ],
-      "languages": [],
+      "languages": [
+        "JavaScript",
+        "TypeScript"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-06T18:26:13Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 444,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "JavaScript": 235,
+        "TypeScript": 36232
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2020-01-29T15:13:04Z",
+      "pushed_at": "2025-06-06T08:18:19Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -1367,8 +1799,8 @@
       "repository_id": 1087528036,
       "name": "dimension-di",
       "url": "https://github.com/akardapolov/dimension-di",
-      "description": "Public GitHub software project in Libraries and Frameworks.",
-      "github_description": "",
+      "description": "Ultra-lightweight Java DI framework with JSR-330 support, fast classpath scanning, and zero boilerplate. Minimal alternative to Spring/Guice.",
+      "github_description": "Ultra-lightweight Java DI framework with JSR-330 support, fast classpath scanning, and zero boilerplate. Minimal alternative to Spring/Guice.",
       "category": "Libraries and Frameworks",
       "topics": [
         "dependency-injection",
@@ -1382,7 +1814,9 @@
         "dependency-management",
         "di-framework",
         "ioc-container",
-        "java"
+        "java",
+        "jsr-330",
+        "service-locator"
       ],
       "aip_tags": [
         "dependency-injection",
@@ -1391,16 +1825,28 @@
         "ioc-container",
         "java"
       ],
-      "languages": [],
+      "languages": [
+        "Java"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
       },
       "status": "active",
       "added_at": "2026-12-12T08:04:20Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 23,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Java": 137708
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2025-11-01T05:02:37Z",
+      "pushed_at": "2026-12-05T12:44:13Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -1416,8 +1862,8 @@
       "repository_id": 97261581,
       "name": "dotenv",
       "url": "https://github.com/shyiko/dotenv",
-      "description": "Public GitHub software project in Libraries and Frameworks.",
-      "github_description": "",
+      "description": "A twelve-factor configuration (12factor.net/config) library for Java 8+",
+      "github_description": "A twelve-factor configuration (12factor.net/config) library for Java 8+",
       "category": "Libraries and Frameworks",
       "topics": [
         "library",
@@ -1428,10 +1874,13 @@
         "open-source"
       ],
       "aip_tags": [
-        "library",
-        "open-source"
+        "library"
       ],
-      "languages": [],
+      "languages": [
+        "Batchfile",
+        "Java",
+        "Shell"
+      ],
       "license": {
         "spdx_id": "Unknown",
         "name": "Unknown"
@@ -1441,6 +1890,18 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 51,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Batchfile": 3012,
+        "Java": 5950,
+        "Shell": 4925
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2017-07-14T18:20:08Z",
+      "pushed_at": "2018-02-07T21:02:54Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.0",
@@ -1456,31 +1917,45 @@
       "repository_id": 5402462,
       "name": "easy-batch",
       "url": "https://github.com/j-easy/easy-batch",
-      "description": "Public GitHub software project in Libraries and Frameworks.",
-      "github_description": "",
+      "description": "The simple, stupid batch framework for Java",
+      "github_description": "The simple, stupid batch framework for Java",
       "category": "Libraries and Frameworks",
       "topics": [
         "library",
         "open-source"
       ],
       "github_topics": [
-        "library",
-        "open-source"
+        "batch",
+        "batch-processing",
+        "java"
       ],
       "aip_tags": [
-        "library",
-        "open-source"
+        "batch",
+        "batch-processing",
+        "java"
       ],
-      "languages": [],
+      "languages": [
+        "Java"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-06T08:17:25Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 622,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Java": 1192822
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2012-08-13T17:49:51Z",
+      "pushed_at": "2023-03-20T21:49:34Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.0",
@@ -1496,8 +1971,8 @@
       "repository_id": 964829737,
       "name": "EasyEntityToDTO",
       "url": "https://github.com/Marcel091004/EasyEntityToDTO",
-      "description": "Public GitHub software project in Libraries and Frameworks.",
-      "github_description": "",
+      "description": "A small library to easily map Entitys to DTOs and back for your API",
+      "github_description": "A small library to easily map Entitys to DTOs and back for your API",
       "category": "Libraries and Frameworks",
       "topics": [
         "api",
@@ -1506,27 +1981,47 @@
         "open-source"
       ],
       "github_topics": [
-        "api",
-        "backend",
-        "library",
-        "open-source"
+        "annotation-processor",
+        "automatic-mapper",
+        "boilerplate-reduction",
+        "dto",
+        "dto-entity-mapper",
+        "dto-generator",
+        "java",
+        "lightweight",
+        "open-source-project",
+        "reflection",
+        "reflection-library"
       ],
       "aip_tags": [
-        "api",
-        "backend",
-        "library",
-        "open-source"
+        "annotation-processor",
+        "automatic-mapper",
+        "boilerplate-reduction",
+        "dto",
+        "dto-entity-mapper"
       ],
-      "languages": [],
+      "languages": [
+        "Java"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-06T08:17:25Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 14,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Java": 47612
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2025-04-11T21:27:25Z",
+      "pushed_at": "2026-02-13T08:29:22Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.0",
@@ -1572,8 +2067,11 @@
         "workflow-engine"
       ],
       "aip_tags": [
-        "library",
-        "open-source"
+        "actor-model",
+        "actors",
+        "distributed",
+        "distributed-systems",
+        "elixir"
       ],
       "languages": [
         "Go",
@@ -1588,6 +2086,17 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 4716,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Go": 3042414,
+        "Makefile": 3759
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2017-09-21T06:00:22Z",
+      "pushed_at": "2026-11-28T08:11:46Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "avelino/awesome-go",
@@ -1603,8 +2112,8 @@
       "repository_id": 443825070,
       "name": "fast-graphql",
       "url": "https://github.com/salahlalami/fast-graphql",
-      "description": "Public GitHub software project in Libraries and Frameworks.",
-      "github_description": "",
+      "description": "Node.js Package to Combine Resolvers & Merge Graphql Schema",
+      "github_description": "Node.js Package to Combine Resolvers & Merge Graphql Schema",
       "category": "Libraries and Frameworks",
       "topics": [
         "apollo-server",
@@ -1618,7 +2127,14 @@
         "definitions",
         "graphql-apollo",
         "graphql-combine-resolvers",
-        "graphql-merge"
+        "graphql-merge",
+        "graphql-merge-schema",
+        "graphql-resolver",
+        "graphql-schema",
+        "graphql-schema-generator",
+        "graphql-typedefs",
+        "graphql-typescript",
+        "nodejs-server"
       ],
       "aip_tags": [
         "apollo-server",
@@ -1627,16 +2143,30 @@
         "graphql-combine-resolvers",
         "graphql-merge"
       ],
-      "languages": [],
+      "languages": [
+        "JavaScript",
+        "TypeScript"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-07T15:13:09Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 5,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "JavaScript": 2525,
+        "TypeScript": 1803
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2022-01-02T17:15:39Z",
+      "pushed_at": "2023-06-11T17:00:32Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -1652,8 +2182,8 @@
       "repository_id": 448282033,
       "name": "fastapi-amis-admin",
       "url": "https://github.com/amisadmin/fastapi-amis-admin",
-      "description": "Public GitHub software project in Libraries and Frameworks.",
-      "github_description": "",
+      "description": "FastAPI-Amis-Admin is a high-performance, efficient and easily extensible FastAPI admin framework. Inspired by django-admin, and has as many powerful functions as django-admin.",
+      "github_description": "FastAPI-Amis-Admin is a high-performance, efficient and easily extensible FastAPI admin framework. Inspired by django-admin, and has as many powerful functions as django-admin.",
       "category": "Libraries and Frameworks",
       "topics": [
         "amis",
@@ -1667,7 +2197,10 @@
         "django-admin",
         "fastapi",
         "fastapi-admin",
-        "fastapi-amis-admin"
+        "fastapi-amis-admin",
+        "sqlalchemy",
+        "sqlmodel",
+        "starlette"
       ],
       "aip_tags": [
         "amis",
@@ -1676,16 +2209,30 @@
         "fastapi-admin",
         "fastapi-amis-admin"
       ],
-      "languages": [],
+      "languages": [
+        "HTML",
+        "Python"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
       },
       "status": "active",
       "added_at": "2026-12-06T17:20:47Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 1570,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "HTML": 7917,
+        "Python": 461224
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2022-01-15T13:16:34Z",
+      "pushed_at": "2025-12-15T02:03:44Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -1701,8 +2248,8 @@
       "repository_id": 838357935,
       "name": "fastapi-guard",
       "url": "https://github.com/Guard-Core/fastapi-guard",
-      "description": "Public GitHub software project in Libraries and Frameworks.",
-      "github_description": "",
+      "description": "A security library for FastAPI that provides middleware to control IPs, log requests, detect penetration attempts, honeypot setup, behavioural analysis, emergency mode lockdown, block Cloud Provider IPs, country blocking, and much more... It integrates seamlessly with FastAPI to offer robust protection against various security threats.",
+      "github_description": "A security library for FastAPI that provides middleware to control IPs, log requests, detect penetration attempts, honeypot setup, behavioural analysis, emergency mode lockdown, block Cloud Provider IPs, country blocking, and much more... It integrates seamlessly with FastAPI to offer robust protection against various security threats.",
       "category": "Libraries and Frameworks",
       "topics": [
         "api",
@@ -1716,7 +2263,9 @@
         "fastapi",
         "ip",
         "middleware",
-        "python"
+        "python",
+        "rest",
+        "security"
       ],
       "aip_tags": [
         "api",
@@ -1725,16 +2274,32 @@
         "middleware",
         "python"
       ],
-      "languages": [],
+      "languages": [
+        "Dockerfile",
+        "Makefile",
+        "Python"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-12T08:28:20Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 829,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Dockerfile": 2168,
+        "Makefile": 9986,
+        "Python": 619089
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2024-08-05T13:29:12Z",
+      "pushed_at": "2026-12-02T09:20:16Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -1750,8 +2315,8 @@
       "repository_id": 298082175,
       "name": "fastapi-sqla",
       "url": "https://github.com/dialoguemd/fastapi-sqla",
-      "description": "Public GitHub software project in Libraries and Frameworks.",
-      "github_description": "",
+      "description": "SQLAlchemy extension for FastAPI with support for pagination, asyncio, SQLModel and pytest, ready for production.",
+      "github_description": "SQLAlchemy extension for FastAPI with support for pagination, asyncio, SQLModel and pytest, ready for production.",
       "category": "Libraries and Frameworks",
       "topics": [
         "fastapi",
@@ -1774,16 +2339,30 @@
         "library",
         "sqlalchemy"
       ],
-      "languages": [],
+      "languages": [
+        "Makefile",
+        "Python"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-12T08:28:20Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 450,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Makefile": 165,
+        "Python": 96784
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2020-09-23T20:07:18Z",
+      "pushed_at": "2026-12-12T08:14:38Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -1799,31 +2378,59 @@
       "repository_id": 21088826,
       "name": "FastCSV",
       "url": "https://github.com/osiegmar/FastCSV",
-      "description": "Public GitHub software project in Libraries and Frameworks.",
-      "github_description": "",
+      "description": "Fast, lightweight, and RFC 4180 compliant CSV library for Java. Zero dependencies, ~90 KiB. Trusted by Apache NiFi, JUnit, and Neo4j.",
+      "github_description": "Fast, lightweight, and RFC 4180 compliant CSV library for Java. Zero dependencies, ~90 KiB. Trusted by Apache NiFi, JUnit, and Neo4j.",
       "category": "Libraries and Frameworks",
       "topics": [
         "library",
         "open-source"
       ],
       "github_topics": [
-        "library",
-        "open-source"
+        "csv",
+        "csv-parser",
+        "csv-reader",
+        "java",
+        "zero-dependency"
       ],
       "aip_tags": [
-        "library",
-        "open-source"
+        "csv",
+        "csv-parser",
+        "csv-reader",
+        "java",
+        "zero-dependency"
       ],
-      "languages": [],
+      "languages": [
+        "Astro",
+        "Go Template",
+        "Java",
+        "JavaScript",
+        "MDX",
+        "TypeScript"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-06T08:17:25Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 695,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Astro": 565,
+        "Go Template": 42,
+        "Java": 559464,
+        "JavaScript": 11312,
+        "MDX": 35226,
+        "TypeScript": 366
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2014-06-22T08:10:16Z",
+      "pushed_at": "2026-12-09T22:20:55Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.0",
@@ -1863,6 +2470,16 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 368,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Go": 328806
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2012-11-01T20:13:58Z",
+      "pushed_at": "2026-12-03T11:31:42Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "avelino/awesome-go",
@@ -1878,8 +2495,8 @@
       "repository_id": 1217404,
       "name": "fpm",
       "url": "https://github.com/jordansissel/fpm",
-      "description": "Public GitHub software project in Libraries and Frameworks.",
-      "github_description": "",
+      "description": "Effing package management! Build packages for multiple platforms (deb, rpm, etc) with great ease and sanity.",
+      "github_description": "Effing package management! Build packages for multiple platforms (deb, rpm, etc) with great ease and sanity.",
       "category": "Libraries and Frameworks",
       "topics": [
         "packaging"
@@ -1890,16 +2507,40 @@
       "aip_tags": [
         "packaging"
       ],
-      "languages": [],
+      "languages": [
+        "Dockerfile",
+        "HTML",
+        "Makefile",
+        "Puppet",
+        "Python",
+        "Ruby",
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "NOASSERTION",
+        "name": "Other"
       },
       "status": "active",
       "added_at": "2026-12-06T13:05:40Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 11524,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Dockerfile": 3078,
+        "HTML": 16393,
+        "Makefile": 1709,
+        "Puppet": 2126,
+        "Python": 893,
+        "Ruby": 426549,
+        "Shell": 24550
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2011-01-03T20:07:59Z",
+      "pushed_at": "2026-12-10T02:52:50Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -1915,8 +2556,8 @@
       "repository_id": 604320498,
       "name": "garph",
       "url": "https://github.com/stepci/garph",
-      "description": "Public GitHub software project in Libraries and Frameworks.",
-      "github_description": "",
+      "description": "Fullstack GraphQL Framework for TypeScript",
+      "github_description": "Fullstack GraphQL Framework for TypeScript",
       "category": "Libraries and Frameworks",
       "topics": [
         "graphql",
@@ -1936,16 +2577,32 @@
         "trpc",
         "typescript"
       ],
-      "languages": [],
+      "languages": [
+        "CSS",
+        "JavaScript",
+        "TypeScript"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-07T15:13:09Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 1310,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "CSS": 1753,
+        "JavaScript": 4285,
+        "TypeScript": 31257
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2023-02-20T20:09:27Z",
+      "pushed_at": "2024-03-01T21:55:54Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -1961,8 +2618,8 @@
       "repository_id": 264020206,
       "name": "genql",
       "url": "https://github.com/remorses/genql",
-      "description": "Public GitHub software project in Libraries and Frameworks.",
-      "github_description": "",
+      "description": "Type safe TypeScript client for any GraphQL API",
+      "github_description": "Type safe TypeScript client for any GraphQL API",
       "category": "Libraries and Frameworks",
       "topics": [
         "library"
@@ -1973,16 +2630,34 @@
       "aip_tags": [
         "library"
       ],
-      "languages": [],
+      "languages": [
+        "CSS",
+        "JavaScript",
+        "MDX",
+        "TypeScript"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-06T17:01:48Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 979,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "CSS": 280,
+        "JavaScript": 6282,
+        "MDX": 20384,
+        "TypeScript": 687706
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2020-05-14T20:39:29Z",
+      "pushed_at": "2026-10-06T07:12:15Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -1998,31 +2673,62 @@
       "repository_id": 324226039,
       "name": "gestalt",
       "url": "https://github.com/gestalt-config/gestalt",
-      "description": "Public GitHub software project in Libraries and Frameworks.",
-      "github_description": "",
+      "description": "A Java configuration library",
+      "github_description": "A Java configuration library",
       "category": "Libraries and Frameworks",
       "topics": [
         "library",
         "open-source"
       ],
       "github_topics": [
-        "library",
-        "open-source"
+        "12-factor",
+        "config",
+        "configuration",
+        "gradle",
+        "java",
+        "java-configuration",
+        "java-library",
+        "kotlin",
+        "kotlin-library",
+        "properties",
+        "properties-file",
+        "yaml"
       ],
       "aip_tags": [
-        "library",
-        "open-source"
+        "12-factor",
+        "config",
+        "configuration",
+        "gradle",
+        "java"
       ],
-      "languages": [],
+      "languages": [
+        "Java",
+        "Kotlin",
+        "PowerShell",
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
       },
       "status": "active",
       "added_at": "2026-12-06T08:17:25Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 104,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Java": 3508973,
+        "Kotlin": 186333,
+        "PowerShell": 919,
+        "Shell": 347
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2020-12-24T19:47:17Z",
+      "pushed_at": "2026-10-07T06:15:49Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.0",
@@ -2038,8 +2744,8 @@
       "repository_id": 20904437,
       "name": "gin",
       "url": "https://github.com/gin-gonic/gin",
-      "description": "Public GitHub software project in Libraries and Frameworks.",
-      "github_description": "",
+      "description": "Gin is a high-performance HTTP web framework written in Go. It provides a Martini-like API but with significantly better performance—up to 40 times faster—thanks to httprouter. Gin is designed for building REST APIs, web applications, and microservices.",
+      "github_description": "Gin is a high-performance HTTP web framework written in Go. It provides a Martini-like API but with significantly better performance—up to 40 times faster—thanks to httprouter. Gin is designed for building REST APIs, web applications, and microservices.",
       "category": "Libraries and Frameworks",
       "topics": [
         "framework",
@@ -2053,7 +2759,9 @@
         "gin",
         "go",
         "middleware",
-        "performance"
+        "performance",
+        "router",
+        "server"
       ],
       "aip_tags": [
         "framework",
@@ -2062,16 +2770,30 @@
         "middleware",
         "performance"
       ],
-      "languages": [],
+      "languages": [
+        "Go",
+        "Makefile"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-06T19:06:16Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 89763,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Go": 697100,
+        "Makefile": 3010
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2014-06-16T23:57:25Z",
+      "pushed_at": "2026-11-28T07:49:37Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -2087,8 +2809,8 @@
       "repository_id": 205262760,
       "name": "github-script",
       "url": "https://github.com/actions/github-script",
-      "description": "Public GitHub software project in Libraries and Frameworks.",
-      "github_description": "",
+      "description": "Write workflows scripting the GitHub API in JavaScript",
+      "github_description": "Write workflows scripting the GitHub API in JavaScript",
       "category": "Libraries and Frameworks",
       "topics": [
         "actions",
@@ -2105,16 +2827,28 @@
         "github-api",
         "javascript"
       ],
-      "languages": [],
+      "languages": [
+        "TypeScript"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-06T18:26:13Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 5073,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "TypeScript": 26520
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2019-08-29T22:46:51Z",
+      "pushed_at": "2026-04-09T22:46:34Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -2130,8 +2864,8 @@
       "repository_id": 146574601,
       "name": "glassfish-hk2",
       "url": "https://github.com/eclipse-ee4j/glassfish-hk2",
-      "description": "Public GitHub software project in Libraries and Frameworks.",
-      "github_description": "",
+      "description": "Dynamic dependency injection framework",
+      "github_description": "Dynamic dependency injection framework",
       "category": "Libraries and Frameworks",
       "topics": [
         "dependency-injection",
@@ -2154,16 +2888,30 @@
         "hk2",
         "java"
       ],
-      "languages": [],
+      "languages": [
+        "Java",
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "NOASSERTION",
+        "name": "Other"
       },
       "status": "active",
       "added_at": "2026-12-12T08:04:20Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 94,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Java": 8946193,
+        "Shell": 1397
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2018-08-29T09:09:37Z",
+      "pushed_at": "2026-10-15T02:02:55Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -2179,8 +2927,8 @@
       "repository_id": 117545507,
       "name": "go-chassis",
       "url": "https://github.com/go-chassis/go-chassis",
-      "description": "Public GitHub software project in Libraries and Frameworks.",
-      "github_description": "",
+      "description": "a cloud native application framework for Go with rich eco-system",
+      "github_description": "a cloud native application framework for Go with rich eco-system",
       "category": "Libraries and Frameworks",
       "topics": [
         "circuit-breaker",
@@ -2194,7 +2942,15 @@
         "cloud-native",
         "distributed-systems",
         "framework",
-        "go"
+        "go",
+        "go-restful",
+        "grpc",
+        "istio",
+        "kubernetes",
+        "microservice",
+        "restful",
+        "servicecomb",
+        "servicemesh"
       ],
       "aip_tags": [
         "circuit-breaker",
@@ -2203,16 +2959,30 @@
         "framework",
         "go"
       ],
-      "languages": [],
+      "languages": [
+        "Go",
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
       },
       "status": "active",
       "added_at": "2026-12-06T19:06:16Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 2726,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Go": 788242,
+        "Shell": 3068
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2018-01-15T12:57:10Z",
+      "pushed_at": "2026-08-24T21:29:38Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -2262,12 +3032,11 @@
         "x509"
       ],
       "aip_tags": [
-        "api",
-        "backend",
-        "frontend",
-        "library",
-        "open-source",
-        "web"
+        "2fa",
+        "auth",
+        "authentication",
+        "authenticator",
+        "bearer-tokens"
       ],
       "languages": [
         "Go",
@@ -2282,6 +3051,17 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 613,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Go": 292745,
+        "Makefile": 1173
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2020-05-14T12:15:56Z",
+      "pushed_at": "2024-07-25T18:04:35Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "avelino/awesome-go",
@@ -2318,8 +3098,11 @@
         "redis"
       ],
       "aip_tags": [
-        "library",
-        "open-source"
+        "authentication",
+        "awesome-go",
+        "gin",
+        "go",
+        "golang"
       ],
       "languages": [
         "Go"
@@ -2333,6 +3116,16 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 19,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Go": 270400
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2025-05-24T06:40:32Z",
+      "pushed_at": "2026-10-30T21:31:17Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "avelino/awesome-go",
@@ -2348,8 +3141,8 @@
       "repository_id": 29217054,
       "name": "go-micro",
       "url": "https://github.com/micro/go-micro",
-      "description": "Public GitHub software project in Libraries and Frameworks.",
-      "github_description": "",
+      "description": "A framework for agents, tools and services",
+      "github_description": "A framework for agents, tools and services",
       "category": "Libraries and Frameworks",
       "topics": [
         "go",
@@ -2366,16 +3159,46 @@
         "golang",
         "micro"
       ],
-      "languages": [],
+      "languages": [
+        "CSS",
+        "Dockerfile",
+        "Go",
+        "Go Template",
+        "HTML",
+        "JavaScript",
+        "Makefile",
+        "Python",
+        "SCSS",
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
       },
       "status": "active",
       "added_at": "2026-12-06T19:06:16Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 23074,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "CSS": 4051,
+        "Dockerfile": 725,
+        "Go": 3364921,
+        "Go Template": 19324,
+        "HTML": 49257,
+        "JavaScript": 2924,
+        "Makefile": 8357,
+        "Python": 78535,
+        "SCSS": 17015,
+        "Shell": 34785
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2015-01-13T23:30:18Z",
+      "pushed_at": "2026-12-10T17:37:20Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -2391,8 +3214,8 @@
       "repository_id": 285864199,
       "name": "go-zero",
       "url": "https://github.com/zeromicro/go-zero",
-      "description": "Public GitHub software project in Libraries and Frameworks.",
-      "github_description": "",
+      "description": "A cloud-native Go microservices framework with cli tool for productivity.",
+      "github_description": "A cloud-native Go microservices framework with cli tool for productivity.",
       "category": "Libraries and Frameworks",
       "topics": [
         "ai-native",
@@ -2406,7 +3229,22 @@
         "ai-native-development",
         "cloud-native",
         "code-generation",
-        "framework"
+        "framework",
+        "gateway",
+        "go",
+        "golang",
+        "grpc-gateway",
+        "microservice",
+        "microservice-framework",
+        "microservices",
+        "microservices-architecture",
+        "rest-api",
+        "restful",
+        "restful-api",
+        "rpc",
+        "rpc-framework",
+        "spec-driven-development",
+        "web-framework"
       ],
       "aip_tags": [
         "ai-native",
@@ -2415,16 +3253,44 @@
         "code-generation",
         "framework"
       ],
-      "languages": [],
+      "languages": [
+        "ANTLR",
+        "Dockerfile",
+        "Go",
+        "Go Template",
+        "Lua",
+        "Makefile",
+        "Shell",
+        "Smarty",
+        "TypeScript"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-06T19:06:16Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 33467,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "ANTLR": 3927,
+        "Dockerfile": 1635,
+        "Go": 3689916,
+        "Go Template": 43662,
+        "Lua": 1826,
+        "Makefile": 1900,
+        "Shell": 44447,
+        "Smarty": 1336,
+        "TypeScript": 3080
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2020-08-07T15:37:57Z",
+      "pushed_at": "2026-12-07T19:52:27Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -2440,8 +3306,8 @@
       "repository_id": 27579614,
       "name": "goa",
       "url": "https://github.com/goadesign/goa",
-      "description": "Public GitHub software project in Libraries and Frameworks.",
-      "github_description": "",
+      "description": "Design-first Go framework that generates API code, documentation, and clients. Define once in an elegant DSL, deploy as HTTP and gRPC services with zero drift between code and docs.",
+      "github_description": "Design-first Go framework that generates API code, documentation, and clients. Define once in an elegant DSL, deploy as HTTP and gRPC services with zero drift between code and docs.",
       "category": "Libraries and Frameworks",
       "topics": [
         "api",
@@ -2455,7 +3321,11 @@
         "code-generation",
         "go",
         "goa",
-        "golang"
+        "golang",
+        "microservices",
+        "openapi",
+        "rest",
+        "swagger"
       ],
       "aip_tags": [
         "api",
@@ -2464,16 +3334,34 @@
         "goa",
         "golang"
       ],
-      "languages": [],
+      "languages": [
+        "Go",
+        "Go Template",
+        "Makefile",
+        "Smarty"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-06T19:06:16Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 6122,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Go": 6845334,
+        "Go Template": 422051,
+        "Makefile": 13912,
+        "Smarty": 973
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2014-12-05T07:17:53Z",
+      "pushed_at": "2026-12-04T16:52:51Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -2518,8 +3406,11 @@
         "virtual-actors"
       ],
       "aip_tags": [
-        "library",
-        "open-source"
+        "actor-framework",
+        "actor-model",
+        "actors",
+        "actorsystem",
+        "cloud-computing"
       ],
       "languages": [
         "Dockerfile",
@@ -2538,6 +3429,21 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 398,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Dockerfile": 894,
+        "Go": 10408471,
+        "JavaScript": 2616,
+        "Makefile": 9554,
+        "Python": 25962,
+        "Shell": 25893
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2022-11-06T20:54:14Z",
+      "pushed_at": "2026-12-11T07:59:54Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "avelino/awesome-go",
@@ -2553,8 +3459,8 @@
       "repository_id": 709242076,
       "name": "gofr",
       "url": "https://github.com/gofr-dev/gofr",
-      "description": "Public GitHub software project in Libraries and Frameworks.",
-      "github_description": "",
+      "description": "An opinionated GoLang framework for accelerated microservice development. Built in support for databases and observability.",
+      "github_description": "An opinionated GoLang framework for accelerated microservice development. Built in support for databases and observability.",
       "category": "Libraries and Frameworks",
       "topics": [
         "framework",
@@ -2568,7 +3474,22 @@
         "go",
         "go-framework",
         "golang",
-        "golang-framework"
+        "golang-framework",
+        "grpc",
+        "grpc-go",
+        "grpc-golang",
+        "hacktoberfest",
+        "http-server",
+        "logging",
+        "metrics",
+        "microservice",
+        "microservice-framework",
+        "opentelemetry",
+        "performance",
+        "rest-api",
+        "server",
+        "tracing",
+        "web-framework"
       ],
       "aip_tags": [
         "framework",
@@ -2577,16 +3498,34 @@
         "golang",
         "golang-framework"
       ],
-      "languages": [],
+      "languages": [
+        "CSS",
+        "Dockerfile",
+        "Go",
+        "HTML"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
       },
       "status": "active",
       "added_at": "2026-12-06T19:06:16Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 20759,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "CSS": 202,
+        "Dockerfile": 310,
+        "Go": 6336256,
+        "HTML": 4013
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2023-10-24T10:14:48Z",
+      "pushed_at": "2026-12-11T05:28:35Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -2602,8 +3541,8 @@
       "repository_id": 593150568,
       "name": "GoodReactor",
       "url": "https://github.com/GoodRequest/GoodReactor",
-      "description": "Public GitHub software project in Libraries and Frameworks.",
-      "github_description": "",
+      "description": "⚛️ GoodReactor is a Redux-inspired Reactor framework for iOS developed using Swift. It enables seamless communication between the View Model, View Controller, and Coordinator through state and navigation functions. It ensures no side-effects by interacting with dependencies outside of the Reduce function. Integrate it with using SPM!",
+      "github_description": "⚛️ GoodReactor is a Redux-inspired Reactor framework for iOS developed using Swift. It enables seamless communication between the View Model, View Controller, and Coordinator through state and navigation functions. It ensures no side-effects by interacting with dependencies outside of the Reduce function. Integrate it with using SPM!",
       "category": "Libraries and Frameworks",
       "topics": [
         "ios",
@@ -2623,16 +3562,28 @@
         "reactorkit",
         "swift"
       ],
-      "languages": [],
+      "languages": [
+        "Swift"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-07T15:24:59Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 33,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Swift": 148829
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2023-01-25T11:05:22Z",
+      "pushed_at": "2026-07-08T07:17:11Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -2665,8 +3616,11 @@
         "java"
       ],
       "aip_tags": [
-        "library",
-        "open-source"
+        "artisanal",
+        "cloud-bigquery",
+        "cloud-datastore",
+        "cloud-storage",
+        "gcp"
       ],
       "languages": [
         "CSS",
@@ -2692,6 +3646,28 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 2112,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "CSS": 3456,
+        "Dockerfile": 10357,
+        "FreeMarker": 8255,
+        "Go Template": 6569,
+        "HCL": 10357,
+        "Java": 2372401571,
+        "JavaScript": 7023,
+        "Makefile": 9694,
+        "PLpgSQL": 23855,
+        "PureBasic": 268,
+        "Python": 70772,
+        "Shell": 249452,
+        "Starlark": 79960
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2014-11-04T17:57:16Z",
+      "pushed_at": "2026-12-12T04:22:36Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "akullpp/awesome-java",
@@ -2719,7 +3695,9 @@
         "session"
       ],
       "aip_tags": [
-        "library"
+        "go",
+        "golang",
+        "session"
       ],
       "languages": [
         "CSS",
@@ -2735,6 +3713,18 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 278,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "CSS": 5863,
+        "Go": 38504,
+        "JavaScript": 224
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2022-06-03T17:37:13Z",
+      "pushed_at": "2024-07-31T19:15:59Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "avelino/awesome-go",
@@ -2750,8 +3740,8 @@
       "repository_id": 4941867,
       "name": "governator",
       "url": "https://github.com/Netflix/governator",
-      "description": "Public GitHub software project in Libraries and Frameworks.",
-      "github_description": "",
+      "description": "Governator is a library of extensions and utilities that enhance Google Guice to provide: classpath scanning and automatic binding, lifecycle management, configuration to field mapping, field validation and parallelized object warmup.",
+      "github_description": "Governator is a library of extensions and utilities that enhance Google Guice to provide: classpath scanning and automatic binding, lifecycle management, configuration to field mapping, field validation and parallelized object warmup.",
       "category": "Libraries and Frameworks",
       "topics": [
         "library"
@@ -2762,16 +3752,32 @@
       "aip_tags": [
         "library"
       ],
-      "languages": [],
+      "languages": [
+        "Groovy",
+        "HTML",
+        "Java"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
       },
       "status": "active",
       "added_at": "2026-12-12T08:04:20Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 828,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Groovy": 8236,
+        "HTML": 43444,
+        "Java": 1063857
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2012-07-07T22:28:42Z",
+      "pushed_at": "2026-11-03T05:42:24Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -2787,8 +3793,8 @@
       "repository_id": 133024258,
       "name": "graphql-api-koa",
       "url": "https://github.com/jaydenseric/graphql-api-koa",
-      "description": "Public GitHub software project in Libraries and Frameworks.",
-      "github_description": "",
+      "description": "GraphQL execution and error handling middleware written from scratch for Koa.",
+      "github_description": "GraphQL execution and error handling middleware written from scratch for Koa.",
       "category": "Libraries and Frameworks",
       "topics": [
         "api",
@@ -2802,7 +3808,8 @@
         "graphql",
         "koa",
         "maintained",
-        "node"
+        "node",
+        "npm"
       ],
       "aip_tags": [
         "api",
@@ -2811,16 +3818,28 @@
         "maintained",
         "node"
       ],
-      "languages": [],
+      "languages": [
+        "JavaScript"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-06T18:04:51Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 53,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "JavaScript": 96764
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2018-05-11T10:11:26Z",
+      "pushed_at": "2022-11-06T23:56:15Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -2836,8 +3855,8 @@
       "repository_id": 74040767,
       "name": "graphql-apis",
       "url": "https://github.com/APIs-guru/graphql-apis",
-      "description": "Public GitHub software project in Libraries and Frameworks.",
-      "github_description": "",
+      "description": "📜 A collective list of public GraphQL APIs",
+      "github_description": "📜 A collective list of public GraphQL APIs",
       "category": "Libraries and Frameworks",
       "topics": [
         "api",
@@ -2851,7 +3870,9 @@
         "api-catalog",
         "api-directory",
         "graphiql",
-        "graphql"
+        "graphql",
+        "graphql-apis",
+        "public-api"
       ],
       "aip_tags": [
         "api",
@@ -2862,14 +3883,22 @@
       ],
       "languages": [],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-06T16:30:56Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 4707,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": null,
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2016-11-17T15:34:31Z",
+      "pushed_at": "2024-09-26T16:56:07Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -2885,8 +3914,8 @@
       "repository_id": 233597517,
       "name": "graphql-mesh",
       "url": "https://github.com/ardatan/graphql-mesh",
-      "description": "Public GitHub software project in Libraries and Frameworks.",
-      "github_description": "",
+      "description": "🕸️ GraphQL Federation Framework for any API services such as REST, OpenAPI, Swagger, SOAP, gRPC and more...",
+      "github_description": "🕸️ GraphQL Federation Framework for any API services such as REST, OpenAPI, Swagger, SOAP, gRPC and more...",
       "category": "Libraries and Frameworks",
       "topics": [
         "gateway",
@@ -2900,7 +3929,12 @@
         "graphql",
         "grpc",
         "grpc-gateway",
-        "odata"
+        "odata",
+        "openapi",
+        "rest-api",
+        "soap",
+        "swagger",
+        "thrift"
       ],
       "aip_tags": [
         "gateway",
@@ -2909,16 +3943,44 @@
         "grpc-gateway",
         "odata"
       ],
-      "languages": [],
+      "languages": [
+        "CSS",
+        "Cypher",
+        "Dockerfile",
+        "HTML",
+        "JavaScript",
+        "MDX",
+        "Shell",
+        "Thrift",
+        "TypeScript"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-06T12:57:39Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 3516,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "CSS": 6164,
+        "Cypher": 27786,
+        "Dockerfile": 912,
+        "HTML": 1964,
+        "JavaScript": 228573,
+        "MDX": 1100588,
+        "Shell": 2360,
+        "Thrift": 421,
+        "TypeScript": 11577801
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2020-01-13T13:06:15Z",
+      "pushed_at": "2026-12-12T12:10:36Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -2934,8 +3996,8 @@
       "repository_id": 94562173,
       "name": "graphql-scalars",
       "url": "https://github.com/graphql-hive/graphql-scalars",
-      "description": "Public GitHub software project in Libraries and Frameworks.",
-      "github_description": "",
+      "description": "A library of custom GraphQL Scalars for creating precise type-safe GraphQL schemas.",
+      "github_description": "A library of custom GraphQL Scalars for creating precise type-safe GraphQL schemas.",
       "category": "Libraries and Frameworks",
       "topics": [
         "graphql",
@@ -2955,16 +4017,34 @@
         "scalar-types",
         "schema"
       ],
-      "languages": [],
+      "languages": [
+        "JavaScript",
+        "MDX",
+        "Shell",
+        "TypeScript"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-07T15:13:09Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 1932,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "JavaScript": 21109,
+        "MDX": 39675,
+        "Shell": 40,
+        "TypeScript": 509868
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2017-06-16T16:29:24Z",
+      "pushed_at": "2026-10-15T08:28:02Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -2980,8 +4060,8 @@
       "repository_id": 110819939,
       "name": "graphql-yoga",
       "url": "https://github.com/graphql-hive/graphql-yoga",
-      "description": "Public GitHub software project in Libraries and Frameworks.",
-      "github_description": "",
+      "description": "🧘 Rewrite of a fully-featured GraphQL Server with focus on easy setup, performance & great developer experience.  The core of Yoga implements WHATWG Fetch API and can run/deploy on any JS environment.",
+      "github_description": "🧘 Rewrite of a fully-featured GraphQL Server with focus on easy setup, performance & great developer experience.  The core of Yoga implements WHATWG Fetch API and can run/deploy on any JS environment.",
       "category": "Libraries and Frameworks",
       "topics": [
         "bun",
@@ -2995,7 +4075,13 @@
         "deno",
         "fetch",
         "graphql",
-        "graphql-server"
+        "graphql-server",
+        "javascript",
+        "nodejs",
+        "the-guild",
+        "typescript",
+        "w3c",
+        "whatwg"
       ],
       "aip_tags": [
         "bun",
@@ -3004,16 +4090,36 @@
         "graphql",
         "graphql-server"
       ],
-      "languages": [],
+      "languages": [
+        "CSS",
+        "HTML",
+        "JavaScript",
+        "MDX",
+        "TypeScript"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-06T18:50:13Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 8539,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "CSS": 86,
+        "HTML": 20961,
+        "JavaScript": 41366,
+        "MDX": 1687682,
+        "TypeScript": 2017987
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2017-11-15T10:35:08Z",
+      "pushed_at": "2026-12-09T15:52:22Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -3029,8 +4135,8 @@
       "repository_id": 197209898,
       "name": "graphql-zeus",
       "url": "https://github.com/graphql-editor/graphql-zeus",
-      "description": "Public GitHub software project in Libraries and Frameworks.",
-      "github_description": "",
+      "description": "GraphQL client and GraphQL code generator with GraphQL autocomplete library generation ⚡⚡⚡ for browser,nodejs and react native ( apollo compatible ) ",
+      "github_description": "GraphQL client and GraphQL code generator with GraphQL autocomplete library generation ⚡⚡⚡ for browser,nodejs and react native ( apollo compatible ) ",
       "category": "Libraries and Frameworks",
       "topics": [
         "client",
@@ -3050,16 +4156,36 @@
         "graphql",
         "schema"
       ],
-      "languages": [],
+      "languages": [
+        "CSS",
+        "HTML",
+        "JavaScript",
+        "Shell",
+        "TypeScript"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-06T16:30:56Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 1976,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "CSS": 46,
+        "HTML": 357,
+        "JavaScript": 9372,
+        "Shell": 44,
+        "TypeScript": 172183
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2019-07-16T14:28:43Z",
+      "pushed_at": "2026-04-07T14:56:06Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -3075,8 +4201,8 @@
       "repository_id": 32538871,
       "name": "gson",
       "url": "https://github.com/google/gson",
-      "description": "Public GitHub software project in Libraries and Frameworks.",
-      "github_description": "",
+      "description": "A Java serialization/deserialization library to convert Java Objects into JSON and back",
+      "github_description": "A Java serialization/deserialization library to convert Java Objects into JSON and back",
       "category": "Libraries and Frameworks",
       "topics": [
         "library"
@@ -3087,16 +4213,28 @@
       "aip_tags": [
         "library"
       ],
-      "languages": [],
+      "languages": [
+        "Java"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
       },
       "status": "active",
       "added_at": "2026-12-06T18:59:13Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 24239,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Java": 2145418
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2015-03-19T18:21:20Z",
+      "pushed_at": "2026-12-08T18:29:22Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -3112,8 +4250,8 @@
       "repository_id": 20275545,
       "name": "guice",
       "url": "https://github.com/google/guice",
-      "description": "Public GitHub software project in Libraries and Frameworks.",
-      "github_description": "",
+      "description": "Guice (pronounced 'juice') is a lightweight dependency injection framework for Java 11 and above, brought to you by Google.",
+      "github_description": "Guice (pronounced 'juice') is a lightweight dependency injection framework for Java 11 and above, brought to you by Google.",
       "category": "Libraries and Frameworks",
       "topics": [
         "library"
@@ -3124,16 +4262,34 @@
       "aip_tags": [
         "library"
       ],
-      "languages": [],
+      "languages": [
+        "HTML",
+        "Java",
+        "Shell",
+        "Starlark"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
       },
       "status": "active",
       "added_at": "2026-12-12T08:04:20Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 12739,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "HTML": 1059,
+        "Java": 3940147,
+        "Shell": 6896,
+        "Starlark": 60733
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2014-05-28T23:18:53Z",
+      "pushed_at": "2026-12-10T23:17:16Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -3149,8 +4305,8 @@
       "repository_id": 3436093,
       "name": "Homebrew-Gameboy-Cartridge",
       "url": "https://github.com/dwaq/Homebrew-Gameboy-Cartridge",
-      "description": "Public GitHub software project in Libraries and Frameworks.",
-      "github_description": "",
+      "description": "Eagle library, schematic, and board files for a Homebrew Gameboy Cartridge PCB.",
+      "github_description": "Eagle library, schematic, and board files for a Homebrew Gameboy Cartridge PCB.",
       "category": "Libraries and Frameworks",
       "topics": [
         "library"
@@ -3171,6 +4327,14 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 139,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": null,
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2012-02-14T01:41:11Z",
+      "pushed_at": "2020-02-13T12:53:17Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -3186,8 +4350,8 @@
       "repository_id": 12554522,
       "name": "ical4j",
       "url": "https://github.com/ical4j/ical4j",
-      "description": "Public GitHub software project in Libraries and Frameworks.",
-      "github_description": "",
+      "description": "A Java library for parsing and building iCalendar data models",
+      "github_description": "A Java library for parsing and building iCalendar data models",
       "category": "Libraries and Frameworks",
       "topics": [
         "icalendar",
@@ -3207,16 +4371,36 @@
         "library",
         "scheduling"
       ],
-      "languages": [],
+      "languages": [
+        "Groovy",
+        "HTML",
+        "Java",
+        "Makefile",
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "BSD-3-Clause",
+        "name": "BSD 3-Clause \"New\" or \"Revised\" License"
       },
       "status": "active",
       "added_at": "2026-12-12T07:53:28Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 846,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Groovy": 645432,
+        "HTML": 6874,
+        "Java": 3141304,
+        "Makefile": 1719,
+        "Shell": 485
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2013-09-03T03:52:25Z",
+      "pushed_at": "2026-12-09T21:11:12Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -3258,8 +4442,11 @@
         "kotlin"
       ],
       "aip_tags": [
-        "library",
-        "open-source"
+        "bytecode",
+        "coverage",
+        "groovy",
+        "instrumentation",
+        "jacoco"
       ],
       "languages": [
         "CSS",
@@ -3280,6 +4467,23 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 4626,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "CSS": 8114,
+        "Groovy": 8998,
+        "HTML": 261210,
+        "Java": 2342322,
+        "JavaScript": 63013,
+        "Kotlin": 84429,
+        "Scala": 2716,
+        "XSLT": 21946
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2012-07-08T21:45:13Z",
+      "pushed_at": "2026-12-12T01:46:30Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "akullpp/awesome-java",
@@ -3307,8 +4511,7 @@
         "open-source"
       ],
       "aip_tags": [
-        "library",
-        "open-source"
+        "library"
       ],
       "languages": [
         "C",
@@ -3325,6 +4528,19 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 1203,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "C": 69657,
+        "Java": 214840,
+        "Makefile": 8746,
+        "Shell": 24582
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2009-09-05T10:10:52Z",
+      "pushed_at": "2026-03-27T13:33:16Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "akullpp/awesome-java",
@@ -3352,8 +4568,7 @@
         "open-source"
       ],
       "aip_tags": [
-        "library",
-        "open-source"
+        "library"
       ],
       "languages": [
         "Dockerfile",
@@ -3371,6 +4586,20 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 4020,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Dockerfile": 614,
+        "Java": 42703823,
+        "Python": 10199,
+        "Shell": 14822,
+        "Starlark": 16540
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2017-05-08T21:52:58Z",
+      "pushed_at": "2026-12-11T02:03:32Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "akullpp/awesome-java",
@@ -3399,7 +4628,10 @@
         "kubernetes-operator"
       ],
       "aip_tags": [
-        "library"
+        "hacktoberfest",
+        "java",
+        "java-library",
+        "kubernetes-operator"
       ],
       "languages": [
         "Go Template",
@@ -3416,6 +4648,19 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 952,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Go Template": 2305,
+        "Java": 4135201,
+        "Kotlin": 14376,
+        "Shell": 14219
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2019-05-25T17:11:25Z",
+      "pushed_at": "2026-12-11T07:30:44Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "akullpp/awesome-java",
@@ -3444,7 +4689,10 @@
         "mcp-server"
       ],
       "aip_tags": [
-        "library"
+        "java",
+        "mcp",
+        "mcp-client",
+        "mcp-server"
       ],
       "languages": [
         "Java"
@@ -3458,6 +4706,16 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 3776,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Java": 3405488
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2025-01-20T17:52:58Z",
+      "pushed_at": "2026-12-11T17:03:39Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "akullpp/awesome-java",
@@ -3473,31 +4731,43 @@
       "repository_id": 151435201,
       "name": "javageci",
       "url": "https://github.com/verhas/javageci",
-      "description": "Public GitHub software project in Libraries and Frameworks.",
-      "github_description": "",
+      "description": "Java Code Generation Framework",
+      "github_description": "Java Code Generation Framework",
       "category": "Libraries and Frameworks",
       "topics": [
         "library",
         "open-source"
       ],
       "github_topics": [
-        "library",
-        "open-source"
+        "java"
       ],
       "aip_tags": [
-        "library",
-        "open-source"
+        "java"
       ],
-      "languages": [],
+      "languages": [
+        "Java",
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
       },
       "status": "active",
       "added_at": "2026-12-06T08:17:25Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 139,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Java": 1206596,
+        "Shell": 2394
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2018-10-03T15:28:10Z",
+      "pushed_at": "2026-01-26T22:00:21Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.0",
@@ -3525,8 +4795,7 @@
         "open-source"
       ],
       "aip_tags": [
-        "library",
-        "open-source"
+        "library"
       ],
       "languages": [
         "Java",
@@ -3542,6 +4811,18 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 2023,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Java": 476548,
+        "Kotlin": 1451,
+        "Shell": 6083
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2010-07-13T05:40:31Z",
+      "pushed_at": "2026-12-10T14:01:03Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "akullpp/awesome-java",
@@ -3580,7 +4861,10 @@
       ],
       "aip_tags": [
         "api",
-        "backend"
+        "api-wrapper",
+        "bot",
+        "bot-api",
+        "discord"
       ],
       "languages": [
         "HTML",
@@ -3596,6 +4880,18 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 4687,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "HTML": 2751,
+        "Java": 8263380,
+        "Kotlin": 57425
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2015-12-12T13:57:32Z",
+      "pushed_at": "2026-10-23T19:15:26Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "akullpp/awesome-java",
@@ -3627,8 +4923,11 @@
         "spring-cache"
       ],
       "aip_tags": [
-        "library",
-        "open-source"
+        "cache",
+        "java",
+        "jcache",
+        "redis",
+        "spring"
       ],
       "languages": [
         "Java"
@@ -3642,6 +4941,16 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 5610,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Java": 910463
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2017-04-12T07:48:23Z",
+      "pushed_at": "2026-10-24T07:31:40Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "akullpp/awesome-java",
@@ -3669,7 +4978,9 @@
         "java"
       ],
       "aip_tags": [
-        "library"
+        "architecture",
+        "domain-driven-design",
+        "java"
       ],
       "languages": [
         "Java",
@@ -3684,6 +4995,17 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 1576,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Java": 128824,
+        "Kotlin": 27919
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2020-02-03T13:08:24Z",
+      "pushed_at": "2026-11-27T16:12:53Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "akullpp/awesome-java",
@@ -3699,8 +5021,8 @@
       "repository_id": 1729311,
       "name": "joda-beans",
       "url": "https://github.com/JodaOrg/joda-beans",
-      "description": "Public GitHub software project in Libraries and Frameworks.",
-      "github_description": "",
+      "description": "Java library to provide an API for beans and properties.",
+      "github_description": "Java library to provide an API for beans and properties.",
       "category": "Libraries and Frameworks",
       "topics": [
         "api",
@@ -3709,27 +5031,43 @@
         "open-source"
       ],
       "github_topics": [
-        "api",
-        "backend",
-        "library",
-        "open-source"
+        "java",
+        "java-bean",
+        "joda",
+        "joda-beans"
       ],
       "aip_tags": [
-        "api",
-        "backend",
-        "library",
-        "open-source"
+        "java",
+        "java-bean",
+        "joda",
+        "joda-beans"
       ],
-      "languages": [],
+      "languages": [
+        "CSS",
+        "HTML",
+        "Java"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
       },
       "status": "active",
       "added_at": "2026-12-06T08:17:25Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 151,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "CSS": 1682,
+        "HTML": 153,
+        "Java": 3504943
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2011-05-10T18:05:07Z",
+      "pushed_at": "2025-09-07T23:26:26Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.0",
@@ -3745,28 +5083,49 @@
       "repository_id": 1018439699,
       "name": "jspecify-packageinfo-generator",
       "url": "https://github.com/bcaillard/jspecify-packageinfo-generator",
-      "description": "Public GitHub software project in Libraries and Frameworks.",
-      "github_description": "",
+      "description": "This Maven plugin automatically generates package-info.java files with JSpecify annotations (@NullMarked or @NullUnmarked), helping you manage nullness boundaries in your Java projects without manual boilerplate.",
+      "github_description": "This Maven plugin automatically generates package-info.java files with JSpecify annotations (@NullMarked or @NullUnmarked), helping you manage nullness boundaries in your Java projects without manual boilerplate.",
       "category": "Libraries and Frameworks",
       "topics": [
         "library"
       ],
       "github_topics": [
-        "library"
+        "generator",
+        "java",
+        "jspecify",
+        "maven-plugin",
+        "null-safety",
+        "package-info"
       ],
       "aip_tags": [
-        "library"
+        "generator",
+        "java",
+        "jspecify",
+        "maven-plugin",
+        "null-safety"
       ],
-      "languages": [],
+      "languages": [
+        "Java"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
       },
       "status": "active",
       "added_at": "2026-12-06T08:17:25Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 4,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Java": 76017
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2025-07-12T09:07:07Z",
+      "pushed_at": "2025-11-28T18:25:57Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.0",
@@ -3806,8 +5165,11 @@
         "zanzibar"
       ],
       "aip_tags": [
-        "api",
-        "backend"
+        "abac",
+        "access-control",
+        "acl",
+        "authorization",
+        "fine-grained-permissions"
       ],
       "languages": [
         "Dockerfile",
@@ -3831,6 +5193,26 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 5428,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Dockerfile": 1007,
+        "Go": 1485981,
+        "Go Template": 4103,
+        "HTML": 1168,
+        "JavaScript": 61251,
+        "Jsonnet": 15,
+        "Makefile": 9528,
+        "Mustache": 90479,
+        "PLpgSQL": 30,
+        "Shell": 39794,
+        "TypeScript": 3866
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2018-03-17T10:40:15Z",
+      "pushed_at": "2026-09-04T03:43:52Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "avelino/awesome-go",
@@ -3858,8 +5240,7 @@
         "open-source"
       ],
       "aip_tags": [
-        "library",
-        "open-source"
+        "library"
       ],
       "languages": [
         "Java"
@@ -3873,6 +5254,16 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 2643,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Java": 2369602
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2015-06-29T06:06:29Z",
+      "pushed_at": "2026-07-07T12:30:20Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "akullpp/awesome-java",
@@ -3888,8 +5279,8 @@
       "repository_id": 67836637,
       "name": "light-4j",
       "url": "https://github.com/networknt/light-4j",
-      "description": "Public GitHub software project in Libraries and Frameworks.",
-      "github_description": "",
+      "description": "A fast, lightweight and more productive microservices framework",
+      "github_description": "A fast, lightweight and more productive microservices framework",
       "category": "Libraries and Frameworks",
       "topics": [
         "cloud",
@@ -3903,7 +5294,18 @@
         "cloud-native",
         "consul",
         "docker",
-        "fast"
+        "fast",
+        "java",
+        "java11",
+        "java8",
+        "lightweight",
+        "microservice",
+        "microservice-framework",
+        "msa",
+        "openapi",
+        "service-mesh",
+        "swagger",
+        "zookeeper"
       ],
       "aip_tags": [
         "cloud",
@@ -3912,16 +5314,36 @@
         "docker",
         "fast"
       ],
-      "languages": [],
+      "languages": [
+        "Jasmin",
+        "Java",
+        "Objective-J",
+        "Python",
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
       },
       "status": "active",
       "added_at": "2026-12-06T17:18:47Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 3673,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Jasmin": 10207,
+        "Java": 6064580,
+        "Objective-J": 8402,
+        "Python": 140694,
+        "Shell": 9842
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2016-09-09T22:28:14Z",
+      "pushed_at": "2026-12-11T20:58:59Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -3937,8 +5359,8 @@
       "repository_id": 72875399,
       "name": "lura",
       "url": "https://github.com/luraproject/lura",
-      "description": "Public GitHub software project in Libraries and Frameworks.",
-      "github_description": "",
+      "description": "Ultra performant API Gateway with middlewares. A project hosted at The Linux Foundation",
+      "github_description": "Ultra performant API Gateway with middlewares. A project hosted at The Linux Foundation",
       "category": "Libraries and Frameworks",
       "topics": [
         "api-gateway",
@@ -3952,7 +5374,15 @@
         "apis",
         "backend-services",
         "gateway",
-        "gateway-api"
+        "gateway-api",
+        "go",
+        "golang",
+        "krakend",
+        "load-balancer",
+        "microservice",
+        "middleware",
+        "proxies",
+        "router"
       ],
       "aip_tags": [
         "api-gateway",
@@ -3961,16 +5391,30 @@
         "gateway",
         "gateway-api"
       ],
-      "languages": [],
+      "languages": [
+        "Go",
+        "Makefile"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "NOASSERTION",
+        "name": "Other"
       },
       "status": "active",
       "added_at": "2026-12-12T08:26:20Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 6809,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Go": 605547,
+        "Makefile": 496
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2016-11-04T18:37:13Z",
+      "pushed_at": "2026-12-09T08:12:29Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -3997,8 +5441,7 @@
         "hacktoberfest"
       ],
       "aip_tags": [
-        "library",
-        "open-source"
+        "hacktoberfest"
       ],
       "languages": [
         "ActionScript",
@@ -4038,6 +5481,42 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 39805,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "ActionScript": 636,
+        "Assembly": 48954,
+        "Batchfile": 1383,
+        "C": 698993,
+        "C++": 14544,
+        "CSS": 5308,
+        "DIGITAL Command Language": 68,
+        "Dockerfile": 19268,
+        "Emacs Lisp": 429,
+        "Go": 16286,
+        "Go Template": 5336,
+        "HTML": 138130,
+        "Handlebars": 24560,
+        "Java": 22146,
+        "JavaScript": 60607,
+        "Makefile": 11486,
+        "Mustache": 1566,
+        "Objective-C": 6387,
+        "PHP": 9112,
+        "PostScript": 13148,
+        "PowerShell": 1383670,
+        "Python": 238042,
+        "Rich Text Format": 36885,
+        "Ruby": 52321131,
+        "Shell": 17160,
+        "VBScript": 2362,
+        "Vim Script": 312
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2011-08-30T06:13:20Z",
+      "pushed_at": "2026-12-12T03:38:06Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "apsdehal/awesome-ctf",
@@ -4068,7 +5547,11 @@
         "sdk"
       ],
       "aip_tags": [
-        "library"
+        "aws-s3",
+        "client-sdk",
+        "libraries",
+        "minio-java",
+        "s3-bucket"
       ],
       "languages": [
         "Java"
@@ -4082,6 +5565,16 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 1309,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Java": 1297076
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2015-05-02T23:01:03Z",
+      "pushed_at": "2026-10-30T21:28:41Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "akullpp/awesome-java",
@@ -4097,8 +5590,8 @@
       "repository_id": 104940019,
       "name": "Mint",
       "url": "https://github.com/yonaskolb/Mint",
-      "description": "Public GitHub software project in Libraries and Frameworks.",
-      "github_description": "",
+      "description": "A package manager that installs and runs executable Swift packages",
+      "github_description": "A package manager that installs and runs executable Swift packages",
       "category": "Libraries and Frameworks",
       "topics": [
         "command-line-tool",
@@ -4112,7 +5605,8 @@
         "dependency-manager",
         "installer",
         "package-manager",
-        "spm"
+        "spm",
+        "swift"
       ],
       "aip_tags": [
         "command-line-tool",
@@ -4121,16 +5615,30 @@
         "package-manager",
         "spm"
       ],
-      "languages": [],
+      "languages": [
+        "Makefile",
+        "Swift"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-07T15:24:59Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 2522,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Makefile": 1202,
+        "Swift": 74682
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2017-09-26T21:34:12Z",
+      "pushed_at": "2026-01-03T07:18:29Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -4146,8 +5654,8 @@
       "repository_id": 680799,
       "name": "mochiweb",
       "url": "https://github.com/mochi/mochiweb",
-      "description": "Public GitHub software project in Libraries and Frameworks.",
-      "github_description": "",
+      "description": "MochiWeb is an Erlang library for building lightweight HTTP servers.",
+      "github_description": "MochiWeb is an Erlang library for building lightweight HTTP servers.",
       "category": "Libraries and Frameworks",
       "topics": [
         "library"
@@ -4158,16 +5666,32 @@
       "aip_tags": [
         "library"
       ],
-      "languages": [],
+      "languages": [
+        "Erlang",
+        "Makefile",
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "NOASSERTION",
+        "name": "Other"
       },
       "status": "active",
       "added_at": "2026-12-06T19:06:16Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 1890,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Erlang": 547897,
+        "Makefile": 237,
+        "Shell": 290
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2010-05-22T17:48:06Z",
+      "pushed_at": "2026-11-13T18:48:37Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -4183,8 +5707,8 @@
       "repository_id": 481811,
       "name": "murder",
       "url": "https://github.com/lg/murder",
-      "description": "Public GitHub software project in Libraries and Frameworks.",
-      "github_description": "",
+      "description": "Large scale server deploys using BitTorrent and the BitTornado library (NOTE: project no longer maintained)",
+      "github_description": "Large scale server deploys using BitTorrent and the BitTornado library (NOTE: project no longer maintained)",
       "category": "Libraries and Frameworks",
       "topics": [
         "library"
@@ -4195,16 +5719,28 @@
       "aip_tags": [
         "library"
       ],
-      "languages": [],
+      "languages": [
+        "Ruby"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "NOASSERTION",
+        "name": "Other"
       },
       "status": "active",
       "added_at": "2026-12-06T16:32:56Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 2506,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Ruby": 17185
+      },
+      "languages_bytes": null,
+      "archived": true,
+      "created_at": "2010-01-21T07:05:36Z",
+      "pushed_at": "2017-01-04T02:33:40Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -4220,31 +5756,61 @@
       "repository_id": 74285105,
       "name": "night-config",
       "url": "https://github.com/TheElectronWill/night-config",
-      "description": "Public GitHub software project in Libraries and Frameworks.",
-      "github_description": "",
+      "description": "Powerful java configuration library for toml, yaml, hocon, json and in-memory configurations. Serialization/deserialization framework.",
+      "github_description": "Powerful java configuration library for toml, yaml, hocon, json and in-memory configurations. Serialization/deserialization framework.",
       "category": "Libraries and Frameworks",
       "topics": [
         "library",
         "open-source"
       ],
       "github_topics": [
-        "library",
-        "open-source"
+        "configuration",
+        "configuration-management",
+        "deserialization",
+        "hocon",
+        "inotify",
+        "java-11",
+        "java-8",
+        "java-9",
+        "java-library",
+        "json",
+        "minecraft-forge",
+        "serde",
+        "serialization",
+        "toml",
+        "yaml"
       ],
       "aip_tags": [
-        "library",
-        "open-source"
+        "configuration",
+        "configuration-management",
+        "deserialization",
+        "hocon",
+        "inotify"
       ],
-      "languages": [],
+      "languages": [
+        "HTML",
+        "Java"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "LGPL-3.0",
+        "name": "GNU Lesser General Public License v3.0"
       },
       "status": "active",
       "added_at": "2026-12-06T08:17:25Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 292,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "HTML": 74,
+        "Java": 1126276
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2016-11-20T15:52:01Z",
+      "pushed_at": "2026-11-30T13:23:01Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.0",
@@ -4272,8 +5838,7 @@
         "open-source"
       ],
       "aip_tags": [
-        "library",
-        "open-source"
+        "library"
       ],
       "languages": [
         "CSS",
@@ -4290,6 +5855,19 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 127,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "CSS": 49723,
+        "HTML": 18343,
+        "JavaScript": 382474,
+        "Python": 32039
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2013-09-01T17:14:32Z",
+      "pushed_at": "2017-05-28T16:37:13Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "apsdehal/awesome-ctf",
@@ -4320,8 +5898,9 @@
         "python"
       ],
       "aip_tags": [
-        "library",
-        "open-source",
+        "bruteforce",
+        "infosec",
+        "pentesting",
         "python"
       ],
       "languages": [
@@ -4336,6 +5915,16 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 66,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Python": 21903
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2017-03-08T00:02:39Z",
+      "pushed_at": "2023-01-11T21:59:41Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "apsdehal/awesome-ctf",
@@ -4373,10 +5962,11 @@
         "virtual-threads"
       ],
       "aip_tags": [
-        "api",
-        "backend",
-        "library",
-        "open-source"
+        "bot-framework",
+        "java",
+        "java17",
+        "java21",
+        "spring"
       ],
       "languages": [
         "Java"
@@ -4390,6 +5980,16 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 13,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Java": 1527302
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2026-01-25T21:27:26Z",
+      "pushed_at": "2026-12-02T19:47:46Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "akullpp/awesome-java",
@@ -4434,8 +6034,11 @@
         "standard"
       ],
       "aip_tags": [
-        "library",
-        "open-source"
+        "certified",
+        "client",
+        "code-flow",
+        "code-flow-pkce",
+        "discovery"
       ],
       "languages": [
         "Go",
@@ -4452,6 +6055,19 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 1936,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Go": 1170898,
+        "Go Template": 852,
+        "HTML": 3287,
+        "JavaScript": 268
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2019-11-15T12:13:21Z",
+      "pushed_at": "2026-12-09T09:04:13Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "avelino/awesome-go",
@@ -4467,8 +6083,8 @@
       "repository_id": 17937004,
       "name": "pcollections",
       "url": "https://github.com/hrldcpr/pcollections",
-      "description": "Public GitHub software project in Libraries and Frameworks.",
-      "github_description": "",
+      "description": "A Persistent Java Collections Library",
+      "github_description": "A Persistent Java Collections Library",
       "category": "Libraries and Frameworks",
       "topics": [
         "library",
@@ -4479,19 +6095,32 @@
         "open-source"
       ],
       "aip_tags": [
-        "library",
-        "open-source"
+        "library"
       ],
-      "languages": [],
+      "languages": [
+        "HTML",
+        "Java"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "NOASSERTION",
+        "name": "Other"
       },
       "status": "active",
       "added_at": "2026-12-06T08:17:25Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 790,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "HTML": 464,
+        "Java": 329263
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2014-03-20T09:28:01Z",
+      "pushed_at": "2026-11-11T03:19:52Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.0",
@@ -4519,8 +6148,7 @@
         "open-source"
       ],
       "aip_tags": [
-        "library",
-        "open-source"
+        "library"
       ],
       "languages": [
         "C",
@@ -4535,6 +6163,17 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 845,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "C": 444,
+        "Go": 34677
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2015-09-16T07:59:23Z",
+      "pushed_at": "2026-11-21T08:56:58Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "avelino/awesome-go",
@@ -4550,8 +6189,8 @@
       "repository_id": 214364558,
       "name": "pothos",
       "url": "https://github.com/hayes/pothos",
-      "description": "Public GitHub software project in Libraries and Frameworks.",
-      "github_description": "",
+      "description": "Pothos GraphQL is library for creating GraphQL schemas in typescript using a strongly typed code first approach",
+      "github_description": "Pothos GraphQL is library for creating GraphQL schemas in typescript using a strongly typed code first approach",
       "category": "Libraries and Frameworks",
       "topics": [
         "graphql",
@@ -4565,16 +6204,38 @@
         "graphql",
         "typescript"
       ],
-      "languages": [],
+      "languages": [
+        "CSS",
+        "JavaScript",
+        "MDX",
+        "PLpgSQL",
+        "Shell",
+        "TypeScript"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "ISC",
+        "name": "ISC License"
       },
       "status": "active",
       "added_at": "2026-12-07T15:13:09Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 2630,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "CSS": 29406,
+        "JavaScript": 132641,
+        "MDX": 592060,
+        "PLpgSQL": 1697,
+        "Shell": 589,
+        "TypeScript": 6467415
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2019-10-11T06:51:46Z",
+      "pushed_at": "2026-12-02T07:04:52Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -4590,31 +6251,55 @@
       "repository_id": 118291728,
       "name": "querystream",
       "url": "https://github.com/querystream/querystream",
-      "description": "Public GitHub software project in Libraries and Frameworks.",
-      "github_description": "",
+      "description": "Build JPA Criteria queries using a Stream-like API",
+      "github_description": "Build JPA Criteria queries using a Stream-like API",
       "category": "Libraries and Frameworks",
       "topics": [
         "api",
         "backend"
       ],
       "github_topics": [
-        "api",
-        "backend"
+        "java",
+        "jpa",
+        "jpa-criteria-api",
+        "persistence",
+        "streams"
       ],
       "aip_tags": [
-        "api",
-        "backend"
+        "java",
+        "jpa",
+        "jpa-criteria-api",
+        "persistence",
+        "streams"
       ],
-      "languages": [],
+      "languages": [
+        "CSS",
+        "HTML",
+        "Java",
+        "JavaScript"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
       },
       "status": "active",
       "added_at": "2026-12-06T08:17:25Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 22,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "CSS": 42977,
+        "HTML": 6199673,
+        "Java": 408449,
+        "JavaScript": 18919
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2018-01-21T00:19:07Z",
+      "pushed_at": "2025-05-06T15:35:10Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.0",
@@ -4649,7 +6334,11 @@
         "static-analysis"
       ],
       "aip_tags": [
-        "library"
+        "cycle-analysis",
+        "cycle-detection",
+        "java",
+        "kotlin",
+        "maven"
       ],
       "languages": [
         "C#",
@@ -4669,6 +6358,22 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 549,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "C#": 87470,
+        "CSS": 37711,
+        "HTML": 2097803,
+        "Java": 2866075,
+        "JavaScript": 328044,
+        "Kotlin": 53853,
+        "Mustache": 93641
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2020-10-01T13:48:21Z",
+      "pushed_at": "2026-12-11T16:24:43Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "akullpp/awesome-java",
@@ -4697,8 +6402,9 @@
         "transform-functions"
       ],
       "aip_tags": [
-        "library",
-        "open-source"
+        "mapper-instance",
+        "remap",
+        "transform-functions"
       ],
       "languages": [
         "Java"
@@ -4712,6 +6418,16 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 128,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Java": 589118
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2017-09-08T10:02:42Z",
+      "pushed_at": "2026-07-15T06:48:26Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "akullpp/awesome-java",
@@ -4744,7 +6460,10 @@
       ],
       "aip_tags": [
         "api",
-        "backend"
+        "api-analyzer",
+        "compatibility",
+        "java",
+        "maven-plugin"
       ],
       "languages": [
         "Batchfile",
@@ -4765,6 +6484,23 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 223,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Batchfile": 918,
+        "CSS": 4797,
+        "FreeMarker": 4304,
+        "Groovy": 13368,
+        "Handlebars": 9025,
+        "Java": 2256328,
+        "JavaScript": 12133,
+        "Shell": 21143
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2014-11-11T13:50:08Z",
+      "pushed_at": "2025-11-08T15:12:37Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "akullpp/awesome-java",
@@ -4796,7 +6532,10 @@
       ],
       "aip_tags": [
         "api",
-        "backend"
+        "backward-compatibility",
+        "breaking-changes",
+        "diff",
+        "java"
       ],
       "languages": [
         "HTML",
@@ -4812,6 +6551,18 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 46,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "HTML": 215,
+        "Java": 1289098,
+        "Python": 13013
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2023-06-03T09:50:57Z",
+      "pushed_at": "2026-11-30T06:56:49Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "akullpp/awesome-java",
@@ -4827,8 +6578,8 @@
       "repository_id": 59101986,
       "name": "rpcx",
       "url": "https://github.com/smallnest/rpcx",
-      "description": "Public GitHub software project in Libraries and Frameworks.",
-      "github_description": "",
+      "description": "Best microservices framework in Go, like alibaba Dubbo, but with more features, Scale easily. Try it. Test it. If you feel it's better, use it! 𝐉𝐚𝐯𝐚有𝐝𝐮𝐛𝐛𝐨, 𝐆𝐨𝐥𝐚𝐧𝐠有𝐫𝐩𝐜𝐱! build for cloud!",
+      "github_description": "Best microservices framework in Go, like alibaba Dubbo, but with more features, Scale easily. Try it. Test it. If you feel it's better, use it! 𝐉𝐚𝐯𝐚有𝐝𝐮𝐛𝐛𝐨, 𝐆𝐨𝐥𝐚𝐧𝐠有𝐫𝐩𝐜𝐱! build for cloud!",
       "category": "Libraries and Frameworks",
       "topics": [
         "dubbo",
@@ -4842,7 +6593,8 @@
         "grpc",
         "microservice",
         "microservices",
-        "rpc"
+        "rpc",
+        "service-discovery"
       ],
       "aip_tags": [
         "dubbo",
@@ -4851,16 +6603,32 @@
         "microservices",
         "rpc"
       ],
-      "languages": [],
+      "languages": [
+        "Go",
+        "Makefile",
+        "Thrift"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "NOASSERTION",
+        "name": "Other"
       },
       "status": "active",
       "added_at": "2026-12-12T08:26:20Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 8314,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Go": 351132,
+        "Makefile": 897,
+        "Thrift": 88
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2016-05-18T09:34:05Z",
+      "pushed_at": "2026-09-03T01:49:44Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -4876,8 +6644,8 @@
       "repository_id": 40714460,
       "name": "scalecube-services",
       "url": "https://github.com/scalecube/scalecube-services",
-      "description": "Public GitHub software project in Libraries and Frameworks.",
-      "github_description": "",
+      "description": "Microservices library - scalecube-services is a high throughput, low latency reactive microservices library built to scale. It features: API-Gateways, service-discovery, service-load-balancing, the architecture supports plug-and-play service communication modules and features. built to provide performance and low-latency real-time stream-processing",
+      "github_description": "Microservices library - scalecube-services is a high throughput, low latency reactive microservices library built to scale. It features: API-Gateways, service-discovery, service-load-balancing, the architecture supports plug-and-play service communication modules and features. built to provide performance and low-latency real-time stream-processing",
       "category": "Libraries and Frameworks",
       "topics": [
         "actor-model",
@@ -4891,7 +6659,22 @@
         "aeron",
         "api-gateway",
         "backpressure",
-        "cluster"
+        "cluster",
+        "cluster-membership",
+        "distributed-systems",
+        "gossip-protocol",
+        "ipc",
+        "k8s",
+        "low-latency",
+        "microservices",
+        "multicast-streams",
+        "reactive-microservices",
+        "reactive-streams",
+        "reactor-aeron",
+        "reactor-netty",
+        "service-discovery",
+        "service-mesh",
+        "swim-protocol"
       ],
       "aip_tags": [
         "actor-model",
@@ -4900,16 +6683,28 @@
         "backpressure",
         "cluster"
       ],
-      "languages": [],
+      "languages": [
+        "Java"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
       },
       "status": "active",
       "added_at": "2026-12-06T17:18:47Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 636,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Java": 1185314
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2015-08-14T12:44:39Z",
+      "pushed_at": "2026-12-08T10:17:40Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -4925,8 +6720,8 @@
       "repository_id": 85720242,
       "name": "server",
       "url": "https://github.com/graphitejs/server",
-      "description": "Public GitHub software project in Libraries and Frameworks.",
-      "github_description": "",
+      "description": "Framework NodeJS for GraphQl",
+      "github_description": "Framework NodeJS for GraphQl",
       "category": "Libraries and Frameworks",
       "topics": [
         "framework",
@@ -4949,16 +6744,28 @@
         "javascript",
         "nodejs"
       ],
-      "languages": [],
+      "languages": [
+        "JavaScript"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-06T18:50:13Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 122,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "JavaScript": 18173
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2017-03-21T15:39:19Z",
+      "pushed_at": "2026-12-12T06:15:19Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -4974,8 +6781,8 @@
       "repository_id": 192625306,
       "name": "setup-dotnet",
       "url": "https://github.com/actions/setup-dotnet",
-      "description": "Public GitHub software project in Libraries and Frameworks.",
-      "github_description": "",
+      "description": "Set up your GitHub Actions workflow with a specific version of the .NET core sdk",
+      "github_description": "Set up your GitHub Actions workflow with a specific version of the .NET core sdk",
       "category": "Libraries and Frameworks",
       "topics": [
         "library"
@@ -4986,16 +6793,36 @@
       "aip_tags": [
         "library"
       ],
-      "languages": [],
+      "languages": [
+        "C#",
+        "JavaScript",
+        "PowerShell",
+        "Shell",
+        "TypeScript"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-12T08:32:20Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 1223,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "C#": 521,
+        "JavaScript": 2047,
+        "PowerShell": 4485,
+        "Shell": 249,
+        "TypeScript": 204030
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2019-06-18T23:27:54Z",
+      "pushed_at": "2026-12-09T18:22:26Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -5011,31 +6838,59 @@
       "repository_id": 18988631,
       "name": "siddhi",
       "url": "https://github.com/siddhi-io/siddhi",
-      "description": "Public GitHub software project in Libraries and Frameworks.",
-      "github_description": "",
+      "description": "Stream Processing and Complex Event Processing Engine",
+      "github_description": "Stream Processing and Complex Event Processing Engine",
       "category": "Libraries and Frameworks",
       "topics": [
         "library",
         "open-source"
       ],
       "github_topics": [
+        "cep",
+        "cloud",
+        "cloud-native",
+        "cncf",
+        "complex-event-processing",
         "library",
-        "open-source"
+        "online-learning",
+        "stream-processing",
+        "streaming-data-processing"
       ],
       "aip_tags": [
-        "library",
-        "open-source"
+        "cep",
+        "cloud",
+        "cloud-native",
+        "cncf",
+        "complex-event-processing"
       ],
-      "languages": [],
+      "languages": [
+        "ANTLR",
+        "FreeMarker",
+        "Java",
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
       },
       "status": "active",
       "added_at": "2026-12-06T08:17:25Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 1595,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "ANTLR": 20378,
+        "FreeMarker": 11849,
+        "Java": 8798708,
+        "Shell": 455
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2014-04-21T09:51:36Z",
+      "pushed_at": "2026-10-08T09:56:42Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.0",
@@ -5079,10 +6934,11 @@
         "static-analysis"
       ],
       "aip_tags": [
-        "api",
-        "backend",
-        "library",
-        "open-source"
+        "abstract-syntax-tree",
+        "ast",
+        "code-analysis",
+        "code-generation",
+        "code-transformation"
       ],
       "languages": [
         "FreeMarker",
@@ -5101,6 +6957,21 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 1966,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "FreeMarker": 4448,
+        "HTML": 354,
+        "Java": 8879653,
+        "Nix": 8003,
+        "Python": 28753,
+        "Shell": 10034
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2013-11-06T15:29:59Z",
+      "pushed_at": "2026-12-11T04:46:29Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "akullpp/awesome-java",
@@ -5116,8 +6987,8 @@
       "repository_id": 530277810,
       "name": "starlette-admin",
       "url": "https://github.com/jowilf/starlette-admin",
-      "description": "Public GitHub software project in Libraries and Frameworks.",
-      "github_description": "",
+      "description": "Fast, beautiful and extensible administrative interface framework for FastApi & Starlette applications",
+      "github_description": "Fast, beautiful and extensible administrative interface framework for FastApi & Starlette applications",
       "category": "Libraries and Frameworks",
       "topics": [
         "admin",
@@ -5131,7 +7002,9 @@
         "admin-dashboard",
         "datatables",
         "fastapi",
-        "mongoengine"
+        "mongoengine",
+        "sqlalchemy",
+        "starlette"
       ],
       "aip_tags": [
         "admin",
@@ -5140,16 +7013,36 @@
         "fastapi",
         "mongoengine"
       ],
-      "languages": [],
+      "languages": [
+        "CSS",
+        "HTML",
+        "JavaScript",
+        "Makefile",
+        "Python"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-06T17:20:47Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 1072,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "CSS": 11858,
+        "HTML": 153332,
+        "JavaScript": 81560,
+        "Makefile": 1632,
+        "Python": 2034219
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2022-08-29T15:22:50Z",
+      "pushed_at": "2026-12-07T16:41:33Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -5165,8 +7058,8 @@
       "repository_id": 261039251,
       "name": "swift-composable-architecture",
       "url": "https://github.com/pointfreeco/swift-composable-architecture",
-      "description": "Public GitHub software project in Libraries and Frameworks.",
-      "github_description": "",
+      "description": "A library for building applications in a consistent and understandable way, with composition, testing, and ergonomics in mind.",
+      "github_description": "A library for building applications in a consistent and understandable way, with composition, testing, and ergonomics in mind.",
       "category": "Libraries and Frameworks",
       "topics": [
         "architecture",
@@ -5180,7 +7073,8 @@
         "composition",
         "modularity",
         "swiftui",
-        "testability"
+        "testability",
+        "uikit"
       ],
       "aip_tags": [
         "architecture",
@@ -5189,16 +7083,30 @@
         "swiftui",
         "testability"
       ],
-      "languages": [],
+      "languages": [
+        "Makefile",
+        "Swift"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-12T08:24:20Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 15042,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Makefile": 2072,
+        "Swift": 1682515
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2020-05-03T23:18:40Z",
+      "pushed_at": "2026-11-05T06:02:49Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -5214,8 +7122,8 @@
       "repository_id": 44840041,
       "name": "swift-package-manager",
       "url": "https://github.com/swiftlang/swift-package-manager",
-      "description": "Public GitHub software project in Libraries and Frameworks.",
-      "github_description": "",
+      "description": "The Package Manager for the Swift Programming Language",
+      "github_description": "The Package Manager for the Swift Programming Language",
       "category": "Libraries and Frameworks",
       "topics": [
         "library"
@@ -5226,16 +7134,52 @@
       "aip_tags": [
         "library"
       ],
-      "languages": [],
+      "languages": [
+        "Batchfile",
+        "C",
+        "C++",
+        "CMake",
+        "Dockerfile",
+        "Emacs Lisp",
+        "Makefile",
+        "Metal",
+        "Objective-C",
+        "Objective-C++",
+        "Python",
+        "Shell",
+        "Swift"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
       },
       "status": "active",
       "added_at": "2026-12-07T15:24:59Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 10264,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Batchfile": 507,
+        "C": 9240,
+        "C++": 210164,
+        "CMake": 70597,
+        "Dockerfile": 1472,
+        "Emacs Lisp": 216,
+        "Makefile": 4092,
+        "Metal": 384,
+        "Objective-C": 6990,
+        "Objective-C++": 457,
+        "Python": 63714,
+        "Shell": 18388,
+        "Swift": 14625942
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2015-10-23T21:41:12Z",
+      "pushed_at": "2026-12-12T06:46:40Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -5251,8 +7195,8 @@
       "repository_id": 665096885,
       "name": "swiftui-simplex-architecture",
       "url": "https://github.com/Ryu0118/swiftui-simplex-architecture",
-      "description": "Public GitHub software project in Libraries and Frameworks.",
-      "github_description": "",
+      "description": "A Library of simple architecture that decouples state changes from SwiftUI's View",
+      "github_description": "A Library of simple architecture that decouples state changes from SwiftUI's View",
       "category": "Libraries and Frameworks",
       "topics": [
         "library"
@@ -5263,16 +7207,30 @@
       "aip_tags": [
         "library"
       ],
-      "languages": [],
+      "languages": [
+        "Makefile",
+        "Swift"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-12T08:24:20Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 55,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Makefile": 687,
+        "Swift": 155538
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2023-07-11T12:31:14Z",
+      "pushed_at": "2026-12-07T01:58:52Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -5306,8 +7264,11 @@
         "testing"
       ],
       "aip_tags": [
-        "library",
-        "open-source"
+        "architecture-tests",
+        "archunit",
+        "java",
+        "junit6",
+        "logging"
       ],
       "languages": [
         "HTML",
@@ -5324,6 +7285,19 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 300,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "HTML": 23986,
+        "Java": 1488295,
+        "Kotlin": 79884,
+        "Python": 6577
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2024-05-31T09:56:25Z",
+      "pushed_at": "2026-12-11T22:45:15Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "akullpp/awesome-java",
@@ -5361,10 +7335,11 @@
         "webhook"
       ],
       "aip_tags": [
-        "api",
-        "backend",
-        "library",
-        "open-source"
+        "java",
+        "java-library",
+        "jitpack",
+        "maven",
+        "polling"
       ],
       "languages": [
         "Java"
@@ -5378,6 +7353,16 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 5573,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Java": 3121961
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2016-01-14T00:13:07Z",
+      "pushed_at": "2026-12-06T01:03:13Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "akullpp/awesome-java",
@@ -5393,8 +7378,8 @@
       "repository_id": 453467434,
       "name": "transformer-api",
       "url": "https://github.com/nbauma109/transformer-api",
-      "description": "Public GitHub software project in Libraries and Frameworks.",
-      "github_description": "",
+      "description": "Unified Java API for multiple decompilers (Fernflower, Vineflower, Procyon, CFR, JD-Core, JADX)",
+      "github_description": "Unified Java API for multiple decompilers (Fernflower, Vineflower, Procyon, CFR, JD-Core, JADX)",
       "category": "Libraries and Frameworks",
       "topics": [
         "bytecode",
@@ -5408,7 +7393,15 @@
         "cfr",
         "decompilation",
         "decompiler",
-        "fernflower"
+        "fernflower",
+        "jadx",
+        "java",
+        "java-decompiler",
+        "jd-core",
+        "jvm",
+        "procyon",
+        "reverse-engineering",
+        "vineflower"
       ],
       "aip_tags": [
         "bytecode",
@@ -5417,16 +7410,28 @@
         "decompiler",
         "fernflower"
       ],
-      "languages": [],
+      "languages": [
+        "Java"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
       },
       "status": "active",
       "added_at": "2026-12-12T08:04:20Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 3,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Java": 245082
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2022-01-29T17:25:39Z",
+      "pushed_at": "2026-12-12T07:20:55Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -5463,8 +7468,11 @@
         "taint-analysis"
       ],
       "aip_tags": [
-        "library",
-        "open-source"
+        "binary-analysis",
+        "binary-translation",
+        "deobfuscation",
+        "dynamic-analysis",
+        "emulator"
       ],
       "languages": [
         "C",
@@ -5486,6 +7494,24 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 4393,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "C": 246683,
+        "C++": 7289973,
+        "CMake": 48038,
+        "Dockerfile": 4982,
+        "Makefile": 833,
+        "Python": 1951077,
+        "Ruby": 164057,
+        "SMT": 3094,
+        "Shell": 5745
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2015-01-25T10:59:16Z",
+      "pushed_at": "2026-12-04T13:59:59Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "apsdehal/awesome-ctf",
@@ -5501,8 +7527,8 @@
       "repository_id": 116837483,
       "name": "type-graphql",
       "url": "https://github.com/MichalLytek/type-graphql",
-      "description": "Public GitHub software project in Libraries and Frameworks.",
-      "github_description": "",
+      "description": "Create GraphQL schema and resolvers with TypeScript, using classes and decorators!",
+      "github_description": "Create GraphQL schema and resolvers with TypeScript, using classes and decorators!",
       "category": "Libraries and Frameworks",
       "topics": [
         "api",
@@ -5516,7 +7542,13 @@
         "controllers",
         "decorators",
         "gql",
-        "graphql"
+        "graphql",
+        "graphql-js",
+        "graphql-schema",
+        "hacktoberfest",
+        "resolvers",
+        "schema",
+        "typescript"
       ],
       "aip_tags": [
         "api",
@@ -5525,16 +7557,34 @@
         "gql",
         "graphql"
       ],
-      "languages": [],
+      "languages": [
+        "CSS",
+        "JavaScript",
+        "Shell",
+        "TypeScript"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-07T15:13:09Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 8091,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "CSS": 6954,
+        "JavaScript": 30733,
+        "Shell": 160,
+        "TypeScript": 654241
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2018-01-09T15:58:38Z",
+      "pushed_at": "2026-11-17T18:16:57Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -5550,8 +7600,8 @@
       "repository_id": 208154141,
       "name": "upload-release-asset",
       "url": "https://github.com/actions/upload-release-asset",
-      "description": "Public GitHub software project in Libraries and Frameworks.",
-      "github_description": "",
+      "description": "An Action to upload a release asset via the GitHub Release API",
+      "github_description": "An Action to upload a release asset via the GitHub Release API",
       "category": "Libraries and Frameworks",
       "topics": [
         "actions",
@@ -5574,16 +7624,28 @@
         "release",
         "release-automation"
       ],
-      "languages": [],
+      "languages": [
+        "JavaScript"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-06T18:26:13Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 721,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "JavaScript": 4582
+      },
+      "languages_bytes": null,
+      "archived": true,
+      "created_at": "2019-09-12T22:06:39Z",
+      "pushed_at": "2021-03-03T19:05:40Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -5615,9 +7677,11 @@
         "volatility-framework"
       ],
       "aip_tags": [
-        "library",
-        "open-source",
-        "python"
+        "malware",
+        "memory",
+        "python",
+        "ram",
+        "volatility-framework"
       ],
       "languages": [
         "C",
@@ -5634,6 +7698,19 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 8060,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "C": 143255,
+        "HTML": 4449,
+        "Makefile": 669,
+        "Python": 33934781
+      },
+      "languages_bytes": null,
+      "archived": true,
+      "created_at": "2014-04-24T15:45:26Z",
+      "pushed_at": "2025-05-16T13:40:55Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "apsdehal/awesome-ctf",
@@ -5649,8 +7726,8 @@
       "repository_id": 231953283,
       "name": "vue-i18n",
       "url": "https://github.com/intlify/vue-i18n",
-      "description": "Public GitHub software project in Libraries and Frameworks.",
-      "github_description": "",
+      "description": "Vue I18n for Vue 3",
+      "github_description": "Vue I18n for Vue 3",
       "category": "Libraries and Frameworks",
       "topics": [
         "i18n",
@@ -5664,7 +7741,9 @@
         "internationalization",
         "library",
         "plugin",
-        "vue"
+        "vue",
+        "vue3",
+        "vuejs"
       ],
       "aip_tags": [
         "i18n",
@@ -5673,16 +7752,36 @@
         "plugin",
         "vue"
       ],
-      "languages": [],
+      "languages": [
+        "HTML",
+        "JavaScript",
+        "Shell",
+        "TypeScript",
+        "Vue"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-06T18:40:13Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 2724,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "HTML": 3365,
+        "JavaScript": 37590,
+        "Shell": 4736,
+        "TypeScript": 1248971,
+        "Vue": 15265
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2020-01-05T17:38:06Z",
+      "pushed_at": "2026-12-12T12:21:20Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -5698,8 +7797,8 @@
       "repository_id": 27889694,
       "name": "wangle",
       "url": "https://github.com/meta/wangle",
-      "description": "Public GitHub software project in Libraries and Frameworks.",
-      "github_description": "",
+      "description": "Wangle is a framework providing a set of common client/server abstractions for building services in a consistent, modular, and composable way.",
+      "github_description": "Wangle is a framework providing a set of common client/server abstractions for building services in a consistent, modular, and composable way.",
       "category": "Libraries and Frameworks",
       "topics": [
         "library"
@@ -5710,16 +7809,40 @@
       "aip_tags": [
         "library"
       ],
-      "languages": [],
+      "languages": [
+        "C",
+        "C++",
+        "CMake",
+        "Jinja",
+        "Python",
+        "Shell",
+        "Starlark"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
       },
       "status": "active",
       "added_at": "2026-12-06T18:20:14Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 3097,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "C": 4134,
+        "C++": 1171337,
+        "CMake": 202813,
+        "Jinja": 5761,
+        "Python": 519344,
+        "Shell": 1734,
+        "Starlark": 7448
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2014-12-11T20:12:30Z",
+      "pushed_at": "2026-12-11T17:36:07Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -5735,8 +7858,8 @@
       "repository_id": 15962445,
       "name": "wla-dx",
       "url": "https://github.com/vhelin/wla-dx",
-      "description": "Public GitHub software project in Libraries and Frameworks.",
-      "github_description": "",
+      "description": "WLA DX - Yet Another ANSI C GB-Z80/Z80/Z80N/eZ80/6502/65C02/65CE02/65816/68000/6800/6801/6809/8008/8080/HUC6280/SPC-700/SuperFX/Cx4/SH-2/CP1610 Multi Platform Cross Assembler Package",
+      "github_description": "WLA DX - Yet Another ANSI C GB-Z80/Z80/Z80N/eZ80/6502/65C02/65CE02/65816/68000/6800/6801/6809/8008/8080/HUC6280/SPC-700/SuperFX/Cx4/SH-2/CP1610 Multi Platform Cross Assembler Package",
       "category": "Libraries and Frameworks",
       "topics": [
         "library"
@@ -5747,16 +7870,48 @@
       "aip_tags": [
         "library"
       ],
-      "languages": [],
+      "languages": [
+        "AGS Script",
+        "Assembly",
+        "Batchfile",
+        "C",
+        "CMake",
+        "HLASM",
+        "Makefile",
+        "Pawn",
+        "Python",
+        "Shell",
+        "SWIG"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "NOASSERTION",
+        "name": "Other"
       },
       "status": "active",
       "added_at": "2026-12-06T18:56:14Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 617,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "AGS Script": 35,
+        "Assembly": 2893106,
+        "Batchfile": 3197,
+        "C": 2978043,
+        "CMake": 14363,
+        "HLASM": 323,
+        "Makefile": 99125,
+        "Pawn": 201,
+        "Python": 12604,
+        "SWIG": 930,
+        "Shell": 18991
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2014-01-16T08:39:58Z",
+      "pushed_at": "2026-12-09T23:35:15Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -5784,8 +7939,7 @@
         "open-source"
       ],
       "aip_tags": [
-        "library",
-        "open-source"
+        "library"
       ],
       "languages": [
         "C",
@@ -5803,6 +7957,20 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 884,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "C": 1099080,
+        "M4": 28728,
+        "Makefile": 1335,
+        "Roff": 12390,
+        "Shell": 4737
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2013-05-15T19:10:09Z",
+      "pushed_at": "2023-09-15T16:01:47Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "apsdehal/awesome-ctf",
@@ -5818,8 +7986,8 @@
       "repository_id": 1298231809,
       "name": "zodql",
       "url": "https://github.com/mattiasahlsen/zodql",
-      "description": "Public GitHub software project in Libraries and Frameworks.",
-      "github_description": "",
+      "description": "Generate GraphQL queries directly from decorated Zod schemas — no code generation, no duplicate types. Annotate your Zod schemas with GraphQL metadata (variables, arguments, aliases, fragments, and more) and let the library derive fully-formed queries at runtime, keeping your schema as the single source of truth.",
+      "github_description": "Generate GraphQL queries directly from decorated Zod schemas — no code generation, no duplicate types. Annotate your Zod schemas with GraphQL metadata (variables, arguments, aliases, fragments, and more) and let the library derive fully-formed queries at runtime, keeping your schema as the single source of truth.",
       "category": "Libraries and Frameworks",
       "topics": [
         "library"
@@ -5830,16 +7998,30 @@
       "aip_tags": [
         "library"
       ],
-      "languages": [],
+      "languages": [
+        "JavaScript",
+        "TypeScript"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-06T17:01:48Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 3,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "JavaScript": 334,
+        "TypeScript": 147376
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2026-07-12T11:42:24Z",
+      "pushed_at": "2026-09-21T17:05:43Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",

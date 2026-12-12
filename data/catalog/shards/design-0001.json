@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T08:37:36Z",
+  "generated_at": "2026-12-12T12:50:18Z",
   "category": "Design",
   "offset": 0,
-  "count": 9,
+  "count": 8,
   "projects": [
     {
       "repository_id": 612640604,
       "name": "chatbot-ui",
       "url": "https://github.com/mckaywrigley/chatbot-ui",
-      "description": "Public GitHub software project in Design.",
-      "github_description": "",
+      "description": "AI chat for any model.",
+      "github_description": "AI chat for any model.",
       "category": "Design",
       "topics": [
         "open-source"
@@ -21,16 +21,36 @@
       "aip_tags": [
         "open-source"
       ],
-      "languages": [],
+      "languages": [
+        "CSS",
+        "JavaScript",
+        "PLpgSQL",
+        "Shell",
+        "TypeScript"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-06T18:31:12Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 33288,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "CSS": 1798,
+        "JavaScript": 2012,
+        "PLpgSQL": 31996,
+        "Shell": 108,
+        "TypeScript": 775185
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2023-03-11T14:53:14Z",
+      "pushed_at": "2024-08-03T00:38:07Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -46,8 +66,8 @@
       "repository_id": 21796955,
       "name": "Design-Patterns-In-Swift",
       "url": "https://github.com/ochococo/Design-Patterns-In-Swift",
-      "description": "Public GitHub software project in Design.",
-      "github_description": "",
+      "description": "📖 Design Patterns implemented in Swift 5.0",
+      "github_description": "📖 Design Patterns implemented in Swift 5.0",
       "category": "Design",
       "topics": [
         "computer-science",
@@ -61,7 +81,9 @@
         "design-patterns",
         "gang-of-four",
         "good-practices",
-        "playground"
+        "playground",
+        "swift",
+        "swift-5"
       ],
       "aip_tags": [
         "computer-science",
@@ -70,16 +92,30 @@
         "good-practices",
         "playground"
       ],
-      "languages": [],
+      "languages": [
+        "Shell",
+        "Swift"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "GPL-3.0",
+        "name": "GNU General Public License v3.0"
       },
       "status": "active",
       "added_at": "2026-12-07T15:24:59Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 15227,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Shell": 3041,
+        "Swift": 132497
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2014-07-13T18:15:14Z",
+      "pushed_at": "2024-08-03T07:30:28Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -95,8 +131,8 @@
       "repository_id": 253400556,
       "name": "fastapi-admin",
       "url": "https://github.com/fastapi-admin/fastapi-admin",
-      "description": "Public GitHub software project in Design.",
-      "github_description": "",
+      "description": "A fast admin dashboard based on FastAPI and TortoiseORM with tabler ui, inspired by Django admin",
+      "github_description": "A fast admin dashboard based on FastAPI and TortoiseORM with tabler ui, inspired by Django admin",
       "category": "Design",
       "topics": [
         "admin",
@@ -110,7 +146,9 @@
         "admin-dashboard",
         "dashboard",
         "fastapi",
-        "fastapi-admin"
+        "fastapi-admin",
+        "tabler",
+        "tortoise-orm"
       ],
       "aip_tags": [
         "admin",
@@ -119,16 +157,34 @@
         "fastapi",
         "fastapi-admin"
       ],
-      "languages": [],
+      "languages": [
+        "Dockerfile",
+        "HTML",
+        "Makefile",
+        "Python"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
       },
       "status": "active",
       "added_at": "2026-12-06T17:20:47Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 3827,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Dockerfile": 580,
+        "HTML": 55884,
+        "Makefile": 748,
+        "Python": 57917
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2020-04-06T05:09:44Z",
+      "pushed_at": "2025-04-05T06:11:16Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -144,8 +200,8 @@
       "repository_id": 639095114,
       "name": "gpt-code-ui",
       "url": "https://github.com/ricklamers/gpt-code-ui",
-      "description": "Public GitHub software project in Design.",
-      "github_description": "",
+      "description": "An open source implementation of OpenAI's ChatGPT Code interpreter",
+      "github_description": "An open source implementation of OpenAI's ChatGPT Code interpreter",
       "category": "Design",
       "topics": [
         "chatgpt",
@@ -165,16 +221,40 @@
         "llms",
         "openai"
       ],
-      "languages": [],
+      "languages": [
+        "CSS",
+        "HTML",
+        "JavaScript",
+        "Makefile",
+        "Python",
+        "Shell",
+        "TypeScript"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-12T08:37:21Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 3525,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "CSS": 3916,
+        "HTML": 372,
+        "JavaScript": 391,
+        "Makefile": 1215,
+        "Python": 26086,
+        "Shell": 667,
+        "TypeScript": 15686
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2023-05-10T18:46:08Z",
+      "pushed_at": "2024-03-20T12:34:34Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -190,8 +270,8 @@
       "repository_id": 81450548,
       "name": "MotionBook",
       "url": "https://github.com/younatics/MotionBook",
-      "description": "Public GitHub software project in Design.",
-      "github_description": "",
+      "description": "📖 103 open-source iOS motion, transition and UI libraries, catalogued for people and agents (catalog.json + llms.txt); 59 run live in the MotionBook app",
+      "github_description": "📖 103 open-source iOS motion, transition and UI libraries, catalogued for people and agents (catalog.json + llms.txt); 59 run live in the MotionBook app",
       "category": "Design",
       "topics": [
         "animation",
@@ -205,7 +285,11 @@
         "catalog",
         "ios-animation",
         "llms-txt",
-        "motion"
+        "motion",
+        "swift-package-manager",
+        "swiftui",
+        "ui",
+        "ux-animation-book"
       ],
       "aip_tags": [
         "animation",
@@ -214,16 +298,30 @@
         "llms-txt",
         "motion"
       ],
-      "languages": [],
+      "languages": [
+        "Python",
+        "Swift"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-06T19:04:14Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 1476,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Python": 26813,
+        "Swift": 2506
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2017-02-09T12:59:27Z",
+      "pushed_at": "2026-12-07T08:24:54Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -239,8 +337,8 @@
       "repository_id": 29762329,
       "name": "papercolor-theme",
       "url": "https://github.com/NLKNguyen/papercolor-theme",
-      "description": "Public GitHub software project in Design.",
-      "github_description": "",
+      "description": ":art: Light & Dark Vim color schemes inspired by Google's Material Design",
+      "github_description": ":art: Light & Dark Vim color schemes inspired by Google's Material Design",
       "category": "Design",
       "topics": [
         "theme",
@@ -254,16 +352,32 @@
         "theme",
         "vim"
       ],
-      "languages": [],
+      "languages": [
+        "Dockerfile",
+        "Shell",
+        "Vim Script"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-06T14:44:49Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 2848,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Dockerfile": 307,
+        "Shell": 1114,
+        "Vim Script": 93468
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2015-01-24T02:11:16Z",
+      "pushed_at": "2024-07-26T16:36:04Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -290,7 +404,8 @@
         "pentest"
       ],
       "aip_tags": [
-        "open-source"
+        "brute-force",
+        "pentest"
       ],
       "languages": [
         "Dockerfile",
@@ -306,6 +421,18 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 3956,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Dockerfile": 10434,
+        "Python": 139701,
+        "Shell": 5207
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2014-08-25T00:56:21Z",
+      "pushed_at": "2026-11-14T04:14:18Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "apsdehal/awesome-ctf",
@@ -321,8 +448,8 @@
       "repository_id": 67920599,
       "name": "TapTargetView",
       "url": "https://github.com/KeepSafe/TapTargetView",
-      "description": "Public GitHub software project in Design.",
-      "github_description": "",
+      "description": "An implementation of tap targets from the Material Design guidelines for feature discovery.",
+      "github_description": "An implementation of tap targets from the Material Design guidelines for feature discovery.",
       "category": "Design",
       "topics": [
         "android",
@@ -336,7 +463,8 @@
         "feature-discovery",
         "material",
         "material-components",
-        "material-design"
+        "material-design",
+        "ui"
       ],
       "aip_tags": [
         "android",
@@ -345,16 +473,28 @@
         "material-components",
         "material-design"
       ],
-      "languages": [],
+      "languages": [
+        "Java"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
       },
       "status": "active",
       "added_at": "2026-12-06T18:14:13Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 5452,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Java": 87417
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2016-09-11T09:07:36Z",
+      "pushed_at": "2024-10-08T20:23:47Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -365,66 +505,6 @@
         "source_repository": "JStumpp/awesome-android",
         "source_url": "https://github.com/JStumpp/awesome-android"
       }
-    },
-    {
-      "repository_id": 1473695101,
-      "name": "TrueDraft CAD",
-      "url": "https://github.com/truedraftcad/truedraft-cad",
-      "description": "Open-source browser 2D/3D architectural floor plan CAD studio with AutoCAD DXF, Blueprint PDF, and watertight 3D-print STL export.",
-      "github_description": "",
-      "category": "Design",
-      "topics": [
-        "architecture",
-        "cad",
-        "floor-plan",
-        "threejs",
-        "typescript"
-      ],
-      "github_topics": [
-        "3d",
-        "3d-printing",
-        "agpl-3-0",
-        "architectural-model",
-        "architecture",
-        "autocad",
-        "blueprint",
-        "cad",
-        "dxf",
-        "floor-plan",
-        "home-design",
-        "interior-design",
-        "open-source",
-        "pdf-generator",
-        "sketchup-alternative",
-        "stl",
-        "sveltekit",
-        "threejs",
-        "typescript",
-        "webgl"
-      ],
-      "aip_tags": [
-        "architecture",
-        "cad",
-        "floor-plan",
-        "threejs",
-        "typescript"
-      ],
-      "languages": [
-        "CSS",
-        "HTML",
-        "Svelte",
-        "TypeScript"
-      ],
-      "license": {
-        "spdx_id": "AGPL-3.0",
-        "name": "GNU Affero General Public License v3.0"
-      },
-      "status": "active",
-      "added_at": "2026-12-12T07:25:18Z",
-      "author_user_id": 361725157,
-      "author_login": "truedraftcad",
-      "author_profile_url": "https://github.com/truedraftcad",
-      "verification_status": "Owner Verified"
     }
   ]
 }

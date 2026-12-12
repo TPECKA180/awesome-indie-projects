@@ -2,103 +2,103 @@
 
 Generated from `data/catalog/projects.json`.
 
-- [1backend](https://github.com/1backend/1backend) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
-- [240p-test-mini](https://github.com/pinobatch/240p-test-mini) — Other Software — Public GitHub software project in Other Software.
-- [30DaysofSwift](https://github.com/allenwong/30DaysofSwift) — Other Software — Public GitHub software project in Other Software.
+- [1backend](https://github.com/1backend/1backend) — Artificial Intelligence — Build AI (or any) apps with scalable microservices & microfrontends.
+- [240p-test-mini](https://github.com/pinobatch/240p-test-mini) — Other Software — Size-optimized ports of Artemio's 240p Test Suite to 8-bit consoles
+- [30DaysofSwift](https://github.com/allenwong/30DaysofSwift) — Other Software — A self-taught project to learn Swift.
 - [a2a-java](https://github.com/a2aproject/a2a-java) — Artificial Intelligence — Official Java SDK for the Agent2Agent (A2A) Protocol
-- [about-swift](https://github.com/NicolaLancellotti/about-swift) — Other Software — Public GitHub software project in Other Software.
-- [abricotine](https://github.com/brrd/abricotine) — Developer Tools — Public GitHub software project in Developer Tools.
-- [Accio](https://github.com/JamitLabs/Accio) — Mobile Applications — Public GitHub software project in Mobile Applications.
-- [acra](https://github.com/cossacklabs/acra) — Security and Privacy — Public GitHub software project in Security and Privacy.
-- [activej](https://github.com/activej/activej) — Web Applications — Public GitHub software project in Web Applications.
-- [actual-schema-gradle-plugin](https://github.com/YRashid/actual-schema-gradle-plugin) — Data and Databases — Public GitHub software project in Data and Databases.
+- [about-swift](https://github.com/NicolaLancellotti/about-swift) — Other Software — A project about the Swift programming language
+- [abricotine](https://github.com/brrd/abricotine) — Developer Tools — Markdown editor with inline preview
+- [Accio](https://github.com/JamitLabs/Accio) — Mobile Applications — A dependency manager driven by SwiftPM that works for iOS/tvOS/watchOS/macOS projects.
+- [acra](https://github.com/cossacklabs/acra) — Security and Privacy — Database security suite. Database proxy with field-level encryption, search through encrypted data, SQL injections prevention, intrusion detection, honeypots. Supports client-side and proxy-side ("transparent") encryption. SQL, NoSQL.
+- [activej](https://github.com/activej/activej) — Web Applications — ActiveJ is an alternative Java platform built from the ground up. ActiveJ redefines core, web and high-load programming in Java, providing simplicity, maximum performance and scalability
+- [actual-schema](https://github.com/YRashid/actual-schema) — Data and Databases — Generate and verify PostgreSQL schema snapshots from Liquibase migrations with Gradle or Maven.
 - [AegisFlow](https://github.com/saivedant169/AegisFlow) — Data and Databases — Local-first policy gateway for coding agents. Allow, review, or block MCP, shell, SQL, GitHub, and HTTP actions with scoped credentials and signed evidence.
 - [Aetheris](https://github.com/Colin4k1024/Aetheris) — Productivity — Execution runtime for intelligent agents with event-sourced, recoverable task orchestration.
 - [aflare](https://github.com/alib8b8/aflare) — Artificial Intelligence — Local-first automation Agent & deterministic workflow engine — the secure control layer between AI and your data. Data stays local. Connect your own LLM / files / notes / databases via Connector API. ReAct reasoning · DAG/WAL/Saga/idempoten
 - [agent-sdk-go](https://github.com/agenticenv/agent-sdk-go) — Libraries and Frameworks — Durable execution framework for AI agents in Go. Keeps agent state, tool calls, and execution loops resilient across process crashes.
-- [agents](https://github.com/wshobson/agents) — Developer Tools — Public GitHub software project in Developer Tools.
+- [agents](https://github.com/wshobson/agents) — Developer Tools — Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCode, Antigravity CLI, GitHub Copilot, and Pi, written once in Markdown and adapted to each tool by generators with validation and evals.
 - [agentscope-java](https://github.com/agentscope-ai/agentscope-java) — Artificial Intelligence — Build distributed, production-grade, long-running agents.
 - [agy-mcp](https://github.com/tphakala/agy-mcp) — Developer Tools — agy-mcp: Model Context Protocol (MCP) server for Google Antigravity CLI (agy) with async supervision and completion wakes.
 - [ai](https://github.com/JoakimCarlsson/ai) — Artificial Intelligence — A Go toolkit for building AI agents and applications across multiple providers. Unified LLM client, agent framework with handoffs, tool calling, streaming, structured output, MCP integration, and cost tracking.
 - [ai-gateway](https://github.com/ferro-labs/ai-gateway) — Artificial Intelligence — Unified AI Gateway for 30+ LLMs (OpenAI, Anthropic, Bedrock, Azure etc) with Caching, Guardrails, A/B test & cost controls. Go-native Fastest & Scalable AI Gateway LiteLLM & Kong AI Gateway alternative.
 - [airline](https://github.com/rvesse/airline) — Developer Tools — Java annotation-based framework for parsing Git like command line structures with deep extensibility
-- [AlexNet3D](https://github.com/denti/AlexNet3D) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
-- [alf](https://github.com/psyrendust/alf) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
-- [aliases](https://github.com/sebglazebrook/aliases) — Developer Tools — Public GitHub software project in Developer Tools.
-- [aliasme](https://github.com/Jintin/aliasme) — Developer Tools — Public GitHub software project in Developer Tools.
+- [AlexNet3D](https://github.com/denti/AlexNet3D) — Artificial Intelligence — This is implementation of AlexNet(2012) with 3D Convolution on TensorFlow (AlexNet 3D).
+- [alf](https://github.com/psyrendust/alf) — Libraries and Frameworks — Alf is an out of this world super fast and configurable framework for zsh; it's modeled after Prezto and Antigen while utilizing Oh My Zsh under the covers; and offers standard defaults, aliases, functions, auto completion, automated update
+- [aliases](https://github.com/sebglazebrook/aliases) — Developer Tools — Contextual, dynamic aliases for the bash shell
+- [aliasme](https://github.com/Jintin/aliasme) — Developer Tools — A shell script to memorize your command in command line.
 - [alivejTUI](https://github.com/yehorsyrin/alivejTUI) — Libraries and Frameworks — Declarative TUI library for Java
-- [amplify-js](https://github.com/aws-amplify/amplify-js) — Data and Databases — Public GitHub software project in Data and Databases.
+- [amplify-js](https://github.com/aws-amplify/amplify-js) — Data and Databases — A declarative JavaScript library for application development using cloud services.
 - [anahata-asi](https://github.com/anahata-os/anahata-asi) — Desktop Applications — Anahata ASI - Artificial Super Intelligence - Cross-Platform, Modular, Enterprise Ready, Open Source, Pure Java, AGI and ASI Containers. Context Window Garbage Collector, Stateful Toolkits, Flight Recorder. Autonomous Observable Auditable J
 - [androguard](https://github.com/androguard/androguard) — Mobile Applications — Reverse engineering and pentesting for Android applications
 - [angr](https://github.com/angr/angr) — Other Software — A powerful and user-friendly binary analysis platform!
-- [ansible-role-zsh](https://github.com/viasite-ansible/ansible-role-zsh) — Other Software — Public GitHub software project in Other Software.
-- [ant-zsh](https://github.com/anthraxx/ant-zsh) — Other Software — Public GitHub software project in Other Software.
-- [antibody](https://github.com/getantibody/antibody) — Developer Tools — Public GitHub software project in Developer Tools.
-- [antigen](https://github.com/zsh-users/antigen) — Developer Tools — Public GitHub software project in Developer Tools.
-- [antlr4](https://github.com/antlr/antlr4) — Other Software — Public GitHub software project in Other Software.
-- [aphrodite-terminal-theme](https://github.com/win0err/aphrodite-terminal-theme) — Other Software — Public GitHub software project in Other Software.
+- [ansible-role-zsh](https://github.com/viasite-ansible/ansible-role-zsh) — Other Software — Setup antigen with oh-my-zsh, powerlevel10k theme, fzf, autosuggestions, syntax-highlighting
+- [ant-zsh](https://github.com/anthraxx/ant-zsh) — Other Software — Tiny and lightweight zsh configuration environment for special customization needs. It includes plugins, themes and a basic convenient setup.
+- [antibody](https://github.com/getantibody/antibody) — Developer Tools — The fastest shell plugin manager.
+- [antigen](https://github.com/zsh-users/antigen) — Developer Tools — The plugin manager for zsh.
+- [antlr4](https://github.com/antlr/antlr4) — Other Software — ANTLR (ANother Tool for Language Recognition) is a powerful parser generator for reading, processing, executing, or translating structured text or binary files.
+- [aphrodite-terminal-theme](https://github.com/win0err/aphrodite-terminal-theme) — Other Software — A minimalistic terminal theme (prompt) for sexy terminals that works in bash, fish and zsh
 - [apk2gold](https://github.com/lxdvs/apk2gold) — Mobile Applications — CLI tool for decompiling Android apps to Java. It does resources! It does Java! Its real easy!
-- [apollo](https://github.com/vuejs/apollo) — Other Software — Public GitHub software project in Other Software.
-- [apollo-angular](https://github.com/the-guild-org/apollo-angular) — Other Software — Public GitHub software project in Other Software.
-- [apollo-client](https://github.com/apollographql/apollo-client) — Other Software — Public GitHub software project in Other Software.
-- [apollo-elements](https://github.com/apollo-elements/apollo-elements) — Other Software — Public GitHub software project in Other Software.
-- [apollo-server](https://github.com/apollographql/apollo-server) — Other Software — Public GitHub software project in Other Software.
-- [apollo-server-3-mocked-federation](https://github.com/setchy/apollo-server-3-mocked-federation) — Other Software — Public GitHub software project in Other Software.
-- [apollo-server-4-mocked-federation](https://github.com/setchy/apollo-server-4-mocked-federation) — Other Software — Public GitHub software project in Other Software.
-- [app-architecture](https://github.com/objcio/app-architecture) — Other Software — Public GitHub software project in Other Software.
-- [AppIntro](https://github.com/AppIntro/AppIntro) — Mobile Applications — Public GitHub software project in Mobile Applications.
+- [apollo](https://github.com/vuejs/apollo) — Other Software — 🚀 Apollo/GraphQL integration for VueJS
+- [apollo-angular](https://github.com/the-guild-org/apollo-angular) — Other Software — A fully-featured, production ready caching GraphQL client for Angular and every GraphQL server 🎁
+- [apollo-client](https://github.com/apollographql/apollo-client) — Other Software — The industry-leading GraphQL client for TypeScript, JavaScript, React, Vue, Angular, and more. Apollo Client delivers powerful caching, intuitive APIs, and comprehensive developer tools to accelerate your app development.
+- [apollo-elements](https://github.com/apollo-elements/apollo-elements) — Other Software — 🚀🌛 Use the Launch Platform 👩‍🚀👨‍🚀
+- [apollo-server](https://github.com/apollographql/apollo-server) — Other Software — 🌍 Spec-compliant and production ready JavaScript GraphQL server that lets you develop in a schema-first way. Built for Express, Connect, Hapi, Koa, and more.
+- [apollo-server-3-mocked-federation](https://github.com/setchy/apollo-server-3-mocked-federation) — Other Software — An example of using Apollo Server 3 with a mock managed federation gateway
+- [apollo-server-4-mocked-federation](https://github.com/setchy/apollo-server-4-mocked-federation) — Other Software — An example of using Apollo Server 4 with a mock managed federation gateway
+- [app-architecture](https://github.com/objcio/app-architecture) — Other Software — Sample Code of the App Architecture Book
+- [AppIntro](https://github.com/AppIntro/AppIntro) — Mobile Applications — Make a cool intro for your Android app.
 - [ara](https://github.com/xmor/ara) — Artificial Intelligence — ARA — Agent Runtime Architecture: Java 21 framework for building autonomous AI agents and multi-agent systems. LLM integration, tool calling, deterministic I/O contracts, RAG and human-in-the-loop. On Maven Central (io.github.xmor).
-- [arangodb-java-driver](https://github.com/arangodb/arangodb-java-driver) — Data and Databases — Public GitHub software project in Data and Databases.
-- [arcadedb](https://github.com/ArcadeData/arcadedb) — Data and Databases — Public GitHub software project in Data and Databases.
+- [arangodb-java-driver](https://github.com/arangodb/arangodb-java-driver) — Data and Databases — The official ArangoDB Java driver.
+- [arcadedb](https://github.com/ArcadeData/arcadedb) — Data and Databases — ArcadeDB Multi-Model Database, one DBMS that supports SQL, Cypher, Gremlin, HTTP/JSON, MongoDB and Redis. ArcadeDB is a conceptual fork of OrientDB, the first Multi-Model DBMS. ArcadeDB supports Vector Embeddings.
 - [ArchUnit](https://github.com/TNG/ArchUnit) — Libraries and Frameworks — A Java architecture test library, to specify and assert architecture rules in plain Java
-- [arttime](https://github.com/poetaman/arttime) — Developer Tools — Public GitHub software project in Developer Tools.
-- [asmotor](https://github.com/asmotor/asmotor) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
+- [arttime](https://github.com/poetaman/arttime) — Developer Tools — arttime is a CLI application that blends beauty of ASCII / text art with functionality of clock / timer / pattern-based time manager in terminal ⏰
+- [asmotor](https://github.com/asmotor/asmotor) — Libraries and Frameworks — Powerful macro (cross) assembler package for several CPUs
 - [aspectj](https://github.com/eclipse-aspectj/aspectj) — Other Software — Public GitHub software project in Other Software.
-- [asreview](https://github.com/asreview/asreview) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
-- [Assembler](https://github.com/ulrikdamm/Assembler) — Other Software — Public GitHub software project in Other Software.
-- [ast](https://github.com/att/ast) — Developer Tools — Public GitHub software project in Developer Tools.
+- [asreview](https://github.com/asreview/asreview) — Artificial Intelligence — Active learning for systematic reviews
+- [Assembler](https://github.com/ulrikdamm/Assembler) — Other Software — Assembler for Gameboy games
+- [ast](https://github.com/att/ast) — Developer Tools — AST - AT&T Software Technology
 - [asyncmachine-go](https://github.com/pancsta/asyncmachine-go) — Other Software — state machine which runs code
-- [atlas](https://github.com/ariga/atlas) — Other Software — Public GitHub software project in Other Software.
-- [audax-data-manager](https://github.com/commandprompt/audax-data-manager) — Data and Databases — Public GitHub software project in Data and Databases.
+- [atlas](https://github.com/ariga/atlas) — Other Software — Declarative schema migrations with schema-as-code workflows
+- [audax-data-manager](https://github.com/commandprompt/audax-data-manager) — Data and Databases — Web tool for database management
 - [authboss](https://github.com/aarondl/authboss) — Other Software — The boss of http auth.
 - [authula](https://github.com/Authula/authula) — Libraries and Frameworks — An open-source authentication solution that scales with you. Embed it as a library in your Go app, or run it as a standalone auth server with any tech stack.
-- [authx](https://github.com/yezz123/authx) — Web Applications — Public GitHub software project in Web Applications.
+- [authx](https://github.com/yezz123/authx) — Web Applications — Ready-to-use and customizable Authentications and Oauth2 management for FastAPI ✨
 - [auto](https://github.com/google/auto) — Other Software — A collection of source code generators for Java.
-- [autobase](https://github.com/autobase-tech/autobase) — Data and Databases — Public GitHub software project in Data and Databases.
-- [autoenv](https://github.com/hyperupcall/autoenv) — Developer Tools — Public GitHub software project in Developer Tools.
-- [autojump](https://github.com/wting/autojump) — Other Software — Public GitHub software project in Other Software.
-- [ava](https://github.com/avajs/ava) — Developer Tools — Public GitHub software project in Developer Tools.
-- [avaje-config](https://github.com/avaje/avaje-config) — Other Software — Public GitHub software project in Other Software.
+- [autobase](https://github.com/autobase-tech/autobase) — Data and Databases — Automated database platform for PostgreSQL® - Your own DBaaS.
+- [autoenv](https://github.com/hyperupcall/autoenv) — Developer Tools — Directory-based environments.
+- [autojump](https://github.com/wting/autojump) — Other Software — A cd command that learns - easily navigate directories from the command line
+- [ava](https://github.com/avajs/ava) — Developer Tools — Node.js test runner that lets you develop with confidence 🚀
+- [avaje-config](https://github.com/avaje/avaje-config) — Other Software — Application configuration / properties loading for JVM applications
 - [avaje-http](https://github.com/avaje/avaje-http) — Other Software — Controller generation for Javalin, Jex, and Helidon SE
-- [avaje-inject](https://github.com/avaje/avaje-inject) — Other Software — Public GitHub software project in Other Software.
-- [await](https://github.com/slavaGanzin/await) — Developer Tools — Public GitHub software project in Developer Tools.
-- [awesome-awesomeness](https://github.com/bayandin/awesome-awesomeness) — Other Software — Public GitHub software project in Other Software.
-- [awesome-ci](https://github.com/ligurio/awesome-ci) — Developer Tools — Public GitHub software project in Developer Tools.
+- [avaje-inject](https://github.com/avaje/avaje-inject) — Other Software — Dependency injection via source code generation
+- [await](https://github.com/slavaGanzin/await) — Developer Tools — 40K, small memory footprint, single binary that run list of commands in parallel and waits for their termination
+- [awesome-awesomeness](https://github.com/bayandin/awesome-awesomeness) — Other Software — A curated list of awesome awesomeness
+- [awesome-ci](https://github.com/ligurio/awesome-ci) — Developer Tools — The list of continuous integration services and tools
 - [awesome-ctf](https://github.com/apsdehal/awesome-ctf) — Security and Privacy — A curated list of CTF frameworks, libraries, resources and softwares
-- [awesome-ctf-cheatsheet](https://github.com/uppusaikiran/awesome-ctf-cheatsheet) — Security and Privacy — Public GitHub software project in Security and Privacy.
-- [awesome-docker](https://github.com/veggiemonk/awesome-docker) — Other Software — Public GitHub software project in Other Software.
-- [awesome-gbadev](https://github.com/gbadev-org/awesome-gbadev) — Games — Public GitHub software project in Games.
+- [awesome-ctf-cheatsheet](https://github.com/uppusaikiran/awesome-ctf-cheatsheet) — Security and Privacy — A single-page, copy-paste CTF cheatsheet — recon, web, crypto, forensics, stego, reversing, pwn, cracking and privesc.
+- [awesome-docker](https://github.com/veggiemonk/awesome-docker) — Other Software — :whale: A curated list of Docker resources and projects
+- [awesome-gbadev](https://github.com/gbadev-org/awesome-gbadev) — Games — A curated list of Game Boy Advance development resources
 - [awesome-go](https://github.com/avelino/awesome-go) — Libraries and Frameworks — A curated list of awesome Go frameworks, libraries and software
-- [awesome-ios-interview](https://github.com/dashvlas/awesome-ios-interview) — Mobile Applications — Public GitHub software project in Mobile Applications.
-- [awesome-java](https://github.com/akullpp/awesome-java) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
-- [awesome-macOS](https://github.com/iCHAIT/awesome-macOS) — Desktop Applications — Public GitHub software project in Desktop Applications.
-- [Awesome-Microservices-DotNet](https://github.com/mjebrahimi/Awesome-Microservices-DotNet) — Other Software — Public GitHub software project in Other Software.
-- [awesome-perl](https://github.com/hachiojipm/awesome-perl) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
-- [awesome-postgres](https://github.com/dhamaniasad/awesome-postgres) — Data and Databases — Public GitHub software project in Data and Databases.
+- [awesome-ios-interview](https://github.com/dashvlas/awesome-ios-interview) — Mobile Applications — 📲 The curated list of iOS Developer interview questions and answers, Swift & Objective-C
+- [awesome-java](https://github.com/akullpp/awesome-java) — Libraries and Frameworks — A curated list of awesome frameworks, libraries and software for the Java programming language.
+- [awesome-macOS](https://github.com/iCHAIT/awesome-macOS) — Desktop Applications —  A curated list of awesome applications, softwares, tools and shiny things for macOS.
+- [Awesome-Microservices-DotNet](https://github.com/mjebrahimi/Awesome-Microservices-DotNet) — Other Software — 💎 A collection of awesome training series, articles, videos, books, courses, sample projects, and tools for Microservices in .NET
+- [awesome-perl](https://github.com/hachiojipm/awesome-perl) — Libraries and Frameworks — A curated list of awesome Perl frameworks and libraries. Come on Pull Requests!
+- [awesome-postgres](https://github.com/dhamaniasad/awesome-postgres) — Data and Databases — A curated list of awesome PostgreSQL software, libraries, tools and resources, inspired by awesome-mysql
 - [awesome-python](https://github.com/vinta/awesome-python) — Other Software — The definitive list that answers "I want to do X in Python, which tool should I use?"
-- [awesome-sre-tools](https://github.com/SquadcastHub/awesome-sre-tools) — Other Software — Public GitHub software project in Other Software.
-- [awesome-swift](https://github.com/matteocrippa/awesome-swift) — Mobile Applications — Public GitHub software project in Mobile Applications.
-- [awesome-vite](https://github.com/vitejs/awesome-vite) — Other Software — Public GitHub software project in Other Software.
-- [awesome-vscode](https://github.com/viatsko/awesome-vscode) — Developer Tools — Public GitHub software project in Developer Tools.
-- [awesome-zsh-plugins](https://github.com/unixorn/awesome-zsh-plugins) — Other Software — Public GitHub software project in Other Software.
-- [awesomecicd](https://github.com/awsomecicd/awesomecicd) — Other Software — Public GitHub software project in Other Software.
+- [awesome-sre-tools](https://github.com/SquadcastHub/awesome-sre-tools) — Other Software — A curated list of Site Reliability and Production Engineering Tools
+- [awesome-swift](https://github.com/matteocrippa/awesome-swift) — Mobile Applications — A collaborative list of awesome Swift libraries and resources. Feel free to contribute!
+- [awesome-vite](https://github.com/vitejs/awesome-vite) — Other Software — ⚡️ A curated list of awesome things related to Vite.js
+- [awesome-vscode](https://github.com/viatsko/awesome-vscode) — Developer Tools — 🎨 A curated list of delightful VS Code packages and resources.
+- [awesome-zsh-plugins](https://github.com/unixorn/awesome-zsh-plugins) — Other Software — A collection of ZSH frameworks, plugins, themes and tutorials.
+- [awesomecicd](https://github.com/awsomecicd/awesomecicd) — Other Software — Opensource code for automation
 - [aws-sdk-java-v2](https://github.com/aws/aws-sdk-java-v2) — Libraries and Frameworks — The official AWS SDK for Java - Version 2
 - [barf-project](https://github.com/programa-stic/barf-project) — Libraries and Frameworks — BARF : A multiplatform open source Binary Analysis and Reverse engineering Framework
-- [bartib](https://github.com/nikolassv/bartib) — Developer Tools — Public GitHub software project in Developer Tools.
-- [base16-builder](https://github.com/base16-builder/base16-builder) — Other Software — Public GitHub software project in Other Software.
-- [bash-full-of-colors](https://github.com/slomkowski/bash-full-of-colors) — Other Software — Public GitHub software project in Other Software.
-- [bash-git-prompt](https://github.com/magicmonty/bash-git-prompt) — Developer Tools — Public GitHub software project in Developer Tools.
-- [bashhub-client](https://github.com/rcaloras/bashhub-client) — Developer Tools — Public GitHub software project in Developer Tools.
-- [bashmarks](https://github.com/huyng/bashmarks) — Developer Tools — Public GitHub software project in Developer Tools.
+- [bartib](https://github.com/nikolassv/bartib) — Developer Tools — A simple timetracker for the command line. It saves a log of all tracked activities as a plaintext file and allows you to create flexible reports.
+- [base16-builder](https://github.com/base16-builder/base16-builder) — Other Software — :hammer: Base16 Builder is a nimble command-line tool that generates themes for your favourite programs.
+- [bash-full-of-colors](https://github.com/slomkowski/bash-full-of-colors) — Other Software — Advanced .bashrc and .bash\_profile coming together with colorful output.
+- [bash-git-prompt](https://github.com/magicmonty/bash-git-prompt) — Developer Tools — An informative and fancy bash prompt for Git users
+- [bashhub-client](https://github.com/rcaloras/bashhub-client) — Developer Tools — :cloud: Bash history in the cloud. Indexed and searchable.
+- [bashmarks](https://github.com/huyng/bashmarks) — Developer Tools — Directory bookmarks for the shell
 - [bazel](https://github.com/bazelbuild/bazel) — Other Software — a fast, scalable, multi-language and extensible build system
-- [bd](https://github.com/vigneshwaranr/bd) — Other Software — Public GitHub software project in Other Software.
+- [bd](https://github.com/vigneshwaranr/bd) — Other Software — Quickly go back to a parent directory in linux instead of typing "cd ../../.." repeatedly

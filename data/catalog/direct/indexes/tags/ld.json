@@ -1,1 +1,1 @@
-{"ldap":[[7,33]],"ldap-authentication":[[7,33]]}
+{"ldap":[[5,61],[7,33]],"ldap-client":[[5,61]],"ldap-server":[[5,61]],"ldap-service":[[5,61]],"ldap-authentication":[[7,33]]}

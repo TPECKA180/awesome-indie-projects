@@ -3,102 +3,102 @@
 Generated from `data/catalog/projects.json`.
 
 - [plasma](https://github.com/plasma-disassembler/plasma) — Other Software — Plasma is an interactive disassembler for x86/ARM/MIPS. It can generates indented pseudo-code with colored syntax.
-- [plug](https://github.com/elixir-plug/plug) — Web Applications — Public GitHub software project in Web Applications.
-- [plugin-addict.nvim](https://github.com/piersolenski/plugin-addict.nvim) — Developer Tools — Public GitHub software project in Developer Tools.
+- [plug](https://github.com/elixir-plug/plug) — Web Applications — Compose web applications with functions
+- [plugin-addict.nvim](https://github.com/piersolenski/plugin-addict.nvim) — Developer Tools — For those who just can't help themselves
 - [pmd](https://github.com/pmd/pmd) — Other Software — An extensible multilanguage static code analyzer.
 - [polyglot-maven](https://github.com/takari/polyglot-maven) — Other Software — Support alternative markup for Apache Maven POM files
-- [pomodoro](https://github.com/G07cha/pomodoro) — Desktop Applications — Public GitHub software project in Desktop Applications.
-- [portabase](https://github.com/Portabase/portabase) — Data and Databases — Public GitHub software project in Data and Databases.
+- [pomodoro](https://github.com/G07cha/pomodoro) — Desktop Applications — A classic time management tool in your menubar
+- [portabase](https://github.com/Portabase/portabase) — Data and Databases — Portabase - Database backup & restore tool for PostgreSQL, MySQL, MsSQL, MariaDB, Firebird SQL, SQLite, MongoDB, Redis, Files and Docker Volume
 - [portaudio](https://github.com/gordonklaus/portaudio) — Libraries and Frameworks — Go bindings for the PortAudio audio I/O library
-- [postbird](https://github.com/Paxa/postbird) — Desktop Applications — Public GitHub software project in Desktop Applications.
-- [postgres-backup-oss](https://github.com/isaced/postgres-backup-oss) — Data and Databases — Public GitHub software project in Data and Databases.
-- [pothos](https://github.com/hayes/pothos) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
-- [pr-agent](https://github.com/The-PR-Agent/pr-agent) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
-- [presto](https://github.com/prestodb/presto) — Data and Databases — Public GitHub software project in Data and Databases.
-- [prettier-vscode](https://github.com/prettier/prettier-vscode) — Developer Tools — Public GitHub software project in Developer Tools.
-- [prettytensor](https://github.com/google/prettytensor) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
-- [prezto](https://github.com/sorin-ionescu/prezto) — Developer Tools — Public GitHub software project in Developer Tools.
-- [private-gpt](https://github.com/zylon-ai/private-gpt) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
+- [postbird](https://github.com/Paxa/postbird) — Desktop Applications — Open source PostgreSQL GUI client for macOS, Linux and Windows
+- [postgres-backup-oss](https://github.com/isaced/postgres-backup-oss) — Data and Databases — A handy Docker container to periodically backup PostgreSQL to Alibaba Cloud Object Storage Service (OSS)
+- [pothos](https://github.com/hayes/pothos) — Libraries and Frameworks — Pothos GraphQL is library for creating GraphQL schemas in typescript using a strongly typed code first approach
+- [pr-agent](https://github.com/The-PR-Agent/pr-agent) — Artificial Intelligence — 🚀 PR Agent: The Original Open-Source PR Reviewer. This project is not the Qodo free tier.
+- [presto](https://github.com/prestodb/presto) — Data and Databases — The official home of the Presto distributed SQL query engine for big data
+- [prettier-vscode](https://github.com/prettier/prettier-vscode) — Developer Tools — Visual Studio Code extension for Prettier
+- [prettytensor](https://github.com/google/prettytensor) — Artificial Intelligence — Pretty Tensor: Fluent Networks in TensorFlow
+- [prezto](https://github.com/sorin-ionescu/prezto) — Developer Tools — The configuration framework for Zsh
+- [private-gpt](https://github.com/zylon-ai/private-gpt) — Artificial Intelligence — Complete API layer for private AI applications on local models: RAG, skills, tools, MCP, text-to-sql, and more. Works with any OpenAI-compatible inference server.
 - [protege](https://github.com/protegeproject/protege) — Desktop Applications — Protege Desktop
 - [protoactor-go](https://github.com/asynkron/protoactor-go) — Other Software — Proto Actor - Ultra fast distributed actors for Go, C# and Java/Kotlin
-- [psql2csv](https://github.com/fphilipe/psql2csv) — Data and Databases — Public GitHub software project in Data and Databases.
-- [pushpin](https://github.com/bwhitman/pushpin) — Games — Public GitHub software project in Games.
+- [psql2csv](https://github.com/fphilipe/psql2csv) — Data and Databases — Run a query in psql and output the result as CSV.
+- [pushpin](https://github.com/bwhitman/pushpin) — Games — MIDI synthesizer for the Game Boy Color
 - [pwndbg](https://github.com/pwndbg/pwndbg) — Security and Privacy — Exploit Development and Reverse Engineering with GDB & LLDB Made Easy
 - [pwntools](https://github.com/Gallopsled/pwntools) — Security and Privacy — CTF framework and exploit development library
 - [pwntools-write-ups](https://github.com/Gallopsled/pwntools-write-ups) — Security and Privacy — A colleciton of CTF write-ups all using pwntools
-- [PyBoy](https://github.com/Baekalfen/PyBoy) — Games — Public GitHub software project in Games.
-- [pydantic-ai](https://github.com/pydantic/pydantic-ai) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
-- [pylon](https://github.com/getcronit/pylon) — Other Software — Public GitHub software project in Other Software.
-- [q](https://github.com/cal2195/q) — Developer Tools — Public GitHub software project in Developer Tools.
-- [qfc](https://github.com/pindexis/qfc) — Other Software — Public GitHub software project in Other Software.
+- [PyBoy](https://github.com/Baekalfen/PyBoy) — Games — Game Boy emulator written in Python
+- [pydantic-ai](https://github.com/pydantic/pydantic-ai) — Artificial Intelligence — How Python does AI. Agents, realtime voice, image generation, embeddings. Every model, every interface, typed end to end.
+- [pylon](https://github.com/getcronit/pylon) — Other Software — Enables TypeScript developers to easily build GraphQL APIs
+- [q](https://github.com/cal2195/q) — Developer Tools — q - vim like macro registers for your bash and zsh shell!
+- [qfc](https://github.com/pindexis/qfc) — Other Software — Quick Command-line File Completion
 - [qira](https://github.com/geohot/qira) — Other Software — QEMU Interactive Runtime Analyser
-- [querydsl](https://github.com/querydsl/querydsl) — Other Software — Public GitHub software project in Other Software.
-- [querystream](https://github.com/querystream/querystream) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
-- [questdb](https://github.com/questdb/questdb) — Data and Databases — Public GitHub software project in Data and Databases.
-- [quivr](https://github.com/The-Vibe-Company/quivr) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
-- [Qwen](https://github.com/QwenLM/Qwen) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
+- [querydsl](https://github.com/querydsl/querydsl) — Other Software — Unified Queries for Java
+- [querystream](https://github.com/querystream/querystream) — Libraries and Frameworks — Build JPA Criteria queries using a Stream-like API
+- [questdb](https://github.com/questdb/questdb) — Data and Databases — QuestDB is a high performance, open-source, time-series database
+- [quivr](https://github.com/The-Vibe-Company/quivr) — Artificial Intelligence — An open-source engine that turns continuous content streams into search and monitoring. Durable ingestion, hybrid search, alerts, and plugins for formats, models and business rules.
+- [Qwen](https://github.com/QwenLM/Qwen) — Artificial Intelligence — The official repo of Qwen (通义千问) chat & pretrained large language model proposed by Alibaba Cloud.
 - [RABCDAsm](https://github.com/CyberShadow/RABCDAsm) — Other Software — Robust ABC (ActionScript Bytecode) \[Dis-\]Assembler
 - [Raccoon](https://github.com/evyatarmeged/Raccoon) — Security and Privacy — A high performance offensive security tool for reconnaissance and vulnerability scanning
 - [radare2](https://github.com/radareorg/radare2) — Security and Privacy — UNIX-like reverse engineering framework and command-line toolset
-- [rc](https://github.com/rakitzis/rc) — Developer Tools — Public GitHub software project in Developer Tools.
-- [Reactant](https://github.com/Brightify/Reactant) — Mobile Applications — Public GitHub software project in Mobile Applications.
+- [rc](https://github.com/rakitzis/rc) — Developer Tools — rc shell -- independent re-implementation for Unix of the Plan 9 shell (from circa 1992)
+- [Reactant](https://github.com/Brightify/Reactant) — Mobile Applications — Reactant is a reactive architecture for iOS
 - [RealDiff](https://github.com/issacnitin/RealDiff) — Other Software — Runtime behavior diffs for pull requests
-- [realm-java](https://github.com/realm/realm-java) — Mobile Applications — Public GitHub software project in Mobile Applications.
+- [realm-java](https://github.com/realm/realm-java) — Mobile Applications — Realm is a mobile database: a replacement for SQLite & ORMs
 - [Recaf](https://github.com/Col-E/Recaf) — Developer Tools — The modern Java bytecode editor
-- [record-builder](https://github.com/Randgalt/record-builder) — Other Software — Public GitHub software project in Other Software.
-- [redash](https://github.com/getredash/redash) — Data and Databases — Public GitHub software project in Data and Databases.
-- [redisson](https://github.com/redisson/redisson) — Data and Databases — Public GitHub software project in Data and Databases.
-- [ReduxUI](https://github.com/gre4ixin/ReduxUI) — Mobile Applications — Public GitHub software project in Mobile Applications.
+- [record-builder](https://github.com/Randgalt/record-builder) — Other Software — Record builder generator for Java records
+- [redash](https://github.com/getredash/redash) — Data and Databases — Make Your Company Data Driven. Connect to any data source, easily visualize, dashboard and share your data.
+- [redisson](https://github.com/redisson/redisson) — Data and Databases — Redisson: Valkey & Redis Java Client and Real-Time Data Platform. Sync/Async/RxJava/Reactive API. Extends Valkey and Redis with over 60 objects and services: Set, Multimap, SortedSet, Map, List, Queue, Deque, Semaphore, Lock, AtomicLong, Ma
+- [ReduxUI](https://github.com/gre4ixin/ReduxUI) — Mobile Applications — 💎 Redux like architecture for SwiftUI
 - [RefactorFirst](https://github.com/refactorfirst/RefactorFirst) — Libraries and Frameworks — Identifies and prioritizes Class and Package Cycles and Anti-pattens in Java & Kotlin codebases you should refactor first.
 - [regulus](https://github.com/neul-labs/regulus) — Other Software — The EU & UK compliance plane for Google ADK.
-- [relay](https://github.com/meta/relay) — Data and Databases — Public GitHub software project in Data and Databases.
+- [relay](https://github.com/meta/relay) — Data and Databases — Relay is a JavaScript framework for building data-driven React applications.
 - [releaserun-cli](https://github.com/Releaserun/releaserun-cli) — Security and Privacy — CLI tool that scans dependency files for EOL status, CVE risk, and health grade
 - [remap](https://github.com/remondis-it/remap) — Libraries and Frameworks — A declarative mapping library to simplify testable object mappings.
-- [repmgr](https://github.com/EnterpriseDB/repmgr) — Data and Databases — Public GitHub software project in Data and Databases.
-- [requery](https://github.com/requery/requery) — Data and Databases — Public GitHub software project in Data and Databases.
-- [resh](https://github.com/curusarn/resh) — Desktop Applications — Public GitHub software project in Desktop Applications.
-- [restoredrill](https://github.com/ahmadpiran/restoredrill) — Data and Databases — Public GitHub software project in Data and Databases.
+- [repmgr](https://github.com/EnterpriseDB/repmgr) — Data and Databases — A lightweight replication manager for PostgreSQL (Postgres)
+- [requery](https://github.com/requery/requery) — Data and Databases — requery - modern SQL based query & persistence for Java / Kotlin / Android
+- [resh](https://github.com/curusarn/resh) — Desktop Applications — RESH ❯❯ Contextual shell history for zsh and bash
+- [restoredrill](https://github.com/ahmadpiran/restoredrill) — Data and Databases — Proves your PostgreSQL and MySQL backups actually restore, before you find out the hard way.
 - [revapi](https://github.com/revapi/revapi) — Libraries and Frameworks — Revapi is an API analysis and change tracking tool written in Java. Its focus is mainly on Java language itself but it has been specifically designed to not be limited to just Java. API is much more than just java classes - also various con
 - [rewrite](https://github.com/openrewrite/rewrite) — Other Software — Automated mass refactoring of source code.
-- [rgbds](https://github.com/gbdev/rgbds) — Games — Public GitHub software project in Games.
-- [ripgrep](https://github.com/BurntSushi/ripgrep) — Developer Tools — Public GitHub software project in Developer Tools.
-- [RL\_toolbox](https://github.com/jjkke88/RL_toolbox) — Education — Public GitHub software project in Education.
-- [RoaringBitmap](https://github.com/RoaringBitmap/RoaringBitmap) — Other Software — Public GitHub software project in Other Software.
-- [rocks.nvim](https://github.com/lumen-oss/rocks.nvim) — Developer Tools — Public GitHub software project in Developer Tools.
+- [rgbds](https://github.com/gbdev/rgbds) — Games — Rednex Game Boy Development System - An assembly toolchain for the Nintendo Game Boy and Game Boy Color
+- [ripgrep](https://github.com/BurntSushi/ripgrep) — Developer Tools — ripgrep recursively searches directories for a regex pattern while respecting your gitignore
+- [RL\_toolbox](https://github.com/jjkke88/RL_toolbox) — Education — reinfore learning tool box, contains trpo, a3c algorithm for continous action space
+- [RoaringBitmap](https://github.com/RoaringBitmap/RoaringBitmap) — Other Software — A better compressed bitset in Java: used by Apache Spark, Netflix Atlas, Apache Pinot, Tablesaw, and many others
+- [rocks.nvim](https://github.com/lumen-oss/rocks.nvim) — Developer Tools — 🌒 Neovim plugin management inspired by Cargo, powered by luarocks
 - [RootTheBox](https://github.com/moloch--/RootTheBox) — Security and Privacy — A Game of Hackers (CTF Scoreboard & Game Manager)
 - [ROPgadget](https://github.com/JonathanSalwan/ROPgadget) — Other Software — This tool lets you search your gadgets on your binaries to facilitate your ROP exploitation. ROPgadget supports ELF, PE and Mach-O format on x86, x64, ARM, ARM64, PowerPC, SPARC, MIPS, RISC-V 64, and RISC-V Compressed architectures.
 - [roseau](https://github.com/alien-tools/roseau) — Libraries and Frameworks — Fast and accurate API breaking change and compatibility analysis of Java libraries.
 - [routex](https://github.com/Ad3bay0c/routex) — Artificial Intelligence — Lightweight AI agent runtime for Go. Define multi-agent crews in YAML, run them with goroutines and channels, and let the runtime handle scheduling, parallelism, retries, and observability — without leaving the Go ecosystem.
-- [rpcx](https://github.com/smallnest/rpcx) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
+- [rpcx](https://github.com/smallnest/rpcx) — Libraries and Frameworks — Best microservices framework in Go, like alibaba Dubbo, but with more features, Scale easily. Try it. Test it. If you feel it's better, use it! 𝐉𝐚𝐯𝐚有𝐝𝐮𝐛𝐛𝐨, 𝐆𝐨𝐥𝐚𝐧𝐠有𝐫𝐩𝐜𝐱! build for cloud!
 - [RsaCtfTool](https://github.com/RsaCtfTool/RsaCtfTool) — Security and Privacy — RSA attack tool (mainly for ctf) - retrieve private key from weak public key and/or uncipher data
 - [rsatool](https://github.com/ius/rsatool) — Other Software — rsatool can be used to calculate RSA and RSA-CRT parameters
-- [rtc3test](https://github.com/aaaaaa123456789/rtc3test) — Games — Public GitHub software project in Games.
-- [run-book-template](https://github.com/SkeltonThatcher/run-book-template) — Other Software — Public GitHub software project in Other Software.
-- [runner](https://github.com/actions/runner) — Other Software — Public GitHub software project in Other Software.
-- [runner-images](https://github.com/actions/runner-images) — Other Software — Public GitHub software project in Other Software.
-- [rust-gb](https://github.com/zlfn/rust-gb) — Hardware and Embedded — Public GitHub software project in Hardware and Embedded.
-- [sabiql](https://github.com/riii111/sabiql) — Data and Databases — Public GitHub software project in Data and Databases.
-- [SameBoy](https://github.com/LIJI32/SameBoy) — Games — Public GitHub software project in Games.
-- [SameSuite](https://github.com/LIJI32/SameSuite) — Games — Public GitHub software project in Games.
-- [scalecube-services](https://github.com/scalecube/scalecube-services) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
-- [SchemaCrawler](https://github.com/schemacrawler/SchemaCrawler) — Data and Databases — Public GitHub software project in Data and Databases.
-- [schemaspy](https://github.com/schemaspy/schemaspy) — Data and Databases — Public GitHub software project in Data and Databases.
-- [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) — Science — Public GitHub software project in Science.
+- [rtc3test](https://github.com/aaaaaa123456789/rtc3test) — Games — MBC3 RTC test for Game Boy flash carts and emulators
+- [run-book-template](https://github.com/SkeltonThatcher/run-book-template) — Other Software — Run Book / Operations Manual template for modern software systems
+- [runner](https://github.com/actions/runner) — Other Software — The Runner for GitHub Actions :rocket:
+- [runner-images](https://github.com/actions/runner-images) — Other Software — GitHub Actions runner images
+- [rust-gb](https://github.com/zlfn/rust-gb) — Hardware and Embedded — Write Game Boy programs in Rust
+- [sabiql](https://github.com/riii111/sabiql) — Data and Databases — Fast, safe-by-design, Vim-first TUI for PostgreSQL, MySQL, and SQLite, built in Rust.
+- [SameBoy](https://github.com/LIJI32/SameBoy) — Games — Game Boy and Game Boy Color emulator written in C
+- [SameSuite](https://github.com/LIJI32/SameSuite) — Games — A suite of Game Boy tests, used for hardware research and emulator testing
+- [scalecube-services](https://github.com/scalecube/scalecube-services) — Libraries and Frameworks — Microservices library - scalecube-services is a high throughput, low latency reactive microservices library built to scale. It features: API-Gateways, service-discovery, service-load-balancing, the architecture supports plug-and-play servic
+- [SchemaCrawler](https://github.com/schemacrawler/SchemaCrawler) — Data and Databases — Free database schema discovery and comprehension tool
+- [schemaspy](https://github.com/schemaspy/schemaspy) — Data and Databases — Database documentation built easy
+- [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) — Science — Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use validated skills plus 100+ scientific databases covering biology, chemistry, medicine, and drug discove
 - [scorebot](https://github.com/legitbs/scorebot) — Other Software — Public GitHub software project in Other Software.
-- [scotty](https://github.com/scotty-web/scotty) — Web Applications — Public GitHub software project in Web Applications.
-- [screenpipe](https://github.com/screenpipe/screenpipe) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
-- [scriptella-etl](https://github.com/scriptella/scriptella-etl) — Data and Databases — Public GitHub software project in Data and Databases.
-- [sealed-env](https://github.com/davidalmeidac/sealed-env) — Security and Privacy — Public GitHub software project in Security and Privacy.
+- [scotty](https://github.com/scotty-web/scotty) — Web Applications — Haskell web framework inspired by Ruby's Sinatra, using WAI and Warp (Official Repository)
+- [screenpipe](https://github.com/screenpipe/screenpipe) — Artificial Intelligence — YC (S26) \| Screenpipe finds the work worth automating \| Continuously record computer work locally, discover recurring workflows, and hand the result to any agent you already use.
+- [scriptella-etl](https://github.com/scriptella/scriptella-etl) — Data and Databases — Lightweight, open-source Java ETL and script execution tool for data integration, database migration, and SQL automation using simple XML configuration.
+- [sealed-env](https://github.com/davidalmeidac/sealed-env) — Security and Privacy — Encrypted .env files with TOTP unsealing for production deploys. Cross-stack (Node + Java). Zero deps. Defends against npm supply-chain attacks.
 - [SecGen](https://github.com/cliffe/SecGen) — Security and Privacy — Create randomly insecure VMs
-- [secure](https://github.com/TypeError/secure) — Security and Privacy — Public GitHub software project in Security and Privacy.
+- [secure](https://github.com/TypeError/secure) — Security and Privacy — Modern Python library for HTTP security headers with safe defaults, configurable presets, and first-class ASGI/WSGI middleware (FastAPI, Django, Flask, Shiny, and more).
 - [semantic-search](https://github.com/DavidBelicza/semantic-search) — Data and Databases — 👀 Semantic search over PDF, Markdown, and source code; chunks and indexes files into AI embeddings in a vector database for meaning-based search.
-- [seq2seq-chatbot](https://github.com/tensorlayer/seq2seq-chatbot) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
-- [seq2seq-signal-prediction](https://github.com/guillaume-chevalier/seq2seq-signal-prediction) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
-- [servant](https://github.com/haskell-servant/servant) — Web Applications — Public GitHub software project in Web Applications.
-- [server](https://github.com/graphitejs/server) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
-- [setup-dotnet](https://github.com/actions/setup-dotnet) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
-- [setup-elixir](https://github.com/actions/setup-elixir) — Productivity — Public GitHub software project in Productivity.
-- [setup-go](https://github.com/actions/setup-go) — Productivity — Public GitHub software project in Productivity.
-- [setup-haskell](https://github.com/actions/setup-haskell) — Productivity — Public GitHub software project in Productivity.
-- [setup-java](https://github.com/actions/setup-java) — Productivity — Public GitHub software project in Productivity.
-- [setup-julia](https://github.com/julia-actions/setup-julia) — Other Software — Public GitHub software project in Other Software.
+- [seq2seq-chatbot](https://github.com/tensorlayer/seq2seq-chatbot) — Artificial Intelligence — Chatbot in 200 lines of code using TensorLayer
+- [seq2seq-signal-prediction](https://github.com/guillaume-chevalier/seq2seq-signal-prediction) — Artificial Intelligence — Signal forecasting with a Sequence-to-Sequence (seq2seq) Recurrent Neural Network (RNN) model in TensorFlow - Guillaume Chevalier
+- [servant](https://github.com/haskell-servant/servant) — Web Applications — Servant is a Haskell DSL for describing, serving, querying, mocking, documenting web applications and more!
+- [server](https://github.com/graphitejs/server) — Libraries and Frameworks — Framework NodeJS for GraphQl
+- [setup-dotnet](https://github.com/actions/setup-dotnet) — Libraries and Frameworks — Set up your GitHub Actions workflow with a specific version of the .NET core sdk
+- [setup-elixir](https://github.com/actions/setup-elixir) — Productivity — Set up your GitHub Actions workflow with OTP and Elixir
+- [setup-go](https://github.com/actions/setup-go) — Productivity — Set up your GitHub Actions workflow with a specific version of Go
+- [setup-haskell](https://github.com/actions/setup-haskell) — Productivity — Set up your GitHub Actions workflow with a specific version of Haskell (GHC and Cabal)
+- [setup-java](https://github.com/actions/setup-java) — Productivity — Set up your GitHub Actions workflow with a specific version of Java
+- [setup-julia](https://github.com/julia-actions/setup-julia) — Other Software — This action sets up a Julia environment for use in actions by downloading a specified version of Julia and adding it to PATH.

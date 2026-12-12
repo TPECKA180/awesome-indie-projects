@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T08:37:36Z",
+  "generated_at": "2026-12-12T12:50:18Z",
   "category": "Desktop Applications",
   "offset": 0,
-  "count": 22,
+  "count": 21,
   "projects": [
     {
       "repository_id": 1088150246,
@@ -38,14 +38,18 @@
         "zhipu"
       ],
       "aip_tags": [
-        "cross-platform",
-        "desktop"
+        "claude",
+        "deepseek-harness",
+        "gemini",
+        "glm",
+        "grok"
       ],
       "languages": [
         "CSS",
         "HTML",
         "Java",
-        "JavaScript"
+        "JavaScript",
+        "METAFONT"
       ],
       "license": {
         "spdx_id": "Apache-2.0",
@@ -56,6 +60,20 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 29,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "CSS": 15880,
+        "HTML": 987341,
+        "Java": 6240823,
+        "JavaScript": 35998,
+        "METAFONT": 47711
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2025-11-02T12:18:13Z",
+      "pushed_at": "2026-12-10T22:38:03Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "akullpp/awesome-java",
@@ -71,8 +89,8 @@
       "repository_id": 36241619,
       "name": "awesome-macOS",
       "url": "https://github.com/iCHAIT/awesome-macOS",
-      "description": "Public GitHub software project in Desktop Applications.",
-      "github_description": "",
+      "description": "  A curated list of awesome applications, softwares, tools and shiny things for macOS.",
+      "github_description": "  A curated list of awesome applications, softwares, tools and shiny things for macOS.",
       "category": "Desktop Applications",
       "topics": [
         "apple",
@@ -86,7 +104,9 @@
         "awesome",
         "awesome-list",
         "awesome-lists",
-        "list"
+        "list",
+        "mac",
+        "macos"
       ],
       "aip_tags": [
         "apple",
@@ -105,6 +125,14 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 19594,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": null,
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2015-05-25T16:24:12Z",
+      "pushed_at": "2026-10-21T09:12:04Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -120,8 +148,8 @@
       "repository_id": 59700207,
       "name": "beaker",
       "url": "https://github.com/beakerbrowser/beaker",
-      "description": "Public GitHub software project in Desktop Applications.",
-      "github_description": "",
+      "description": "An experimental peer-to-peer Web browser",
+      "github_description": "An experimental peer-to-peer Web browser",
       "category": "Desktop Applications",
       "topics": [
         "beaker",
@@ -135,7 +163,11 @@
         "browser",
         "decentralized",
         "electron",
-        "hypercore"
+        "hypercore",
+        "hyperdrive",
+        "hyperspace",
+        "p2p",
+        "web"
       ],
       "aip_tags": [
         "beaker",
@@ -144,16 +176,34 @@
         "electron",
         "hypercore"
       ],
-      "languages": [],
+      "languages": [
+        "CSS",
+        "HTML",
+        "JavaScript",
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-12T08:35:19Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 6729,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "CSS": 42248,
+        "HTML": 24565,
+        "JavaScript": 1564040,
+        "Shell": 1580
+      },
+      "languages_bytes": null,
+      "archived": true,
+      "created_at": "2016-05-25T21:51:48Z",
+      "pushed_at": "2022-12-27T21:47:18Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -169,8 +219,8 @@
       "repository_id": 42574339,
       "name": "caprine",
       "url": "https://github.com/sindresorhus/caprine",
-      "description": "Public GitHub software project in Desktop Applications.",
-      "github_description": "",
+      "description": "Elegant Facebook Messenger desktop app",
+      "github_description": "Elegant Facebook Messenger desktop app",
       "category": "Desktop Applications",
       "topics": [
         "app",
@@ -184,7 +234,13 @@
         "caprine",
         "chat",
         "electron",
-        "electron-app"
+        "electron-app",
+        "facebook",
+        "facebook-messenger",
+        "macos",
+        "macos-app",
+        "messenger",
+        "nodejs"
       ],
       "aip_tags": [
         "app",
@@ -193,16 +249,32 @@
         "electron",
         "electron-app"
       ],
-      "languages": [],
+      "languages": [
+        "CSS",
+        "Shell",
+        "TypeScript"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-06T18:29:13Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 7427,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "CSS": 26145,
+        "Shell": 3471,
+        "TypeScript": 114558
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2015-09-16T08:20:12Z",
+      "pushed_at": "2026-01-02T00:12:38Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -218,8 +290,8 @@
       "repository_id": 170032698,
       "name": "Conferences.digital",
       "url": "https://github.com/zagahr/Conferences.digital",
-      "description": "Public GitHub software project in Desktop Applications.",
-      "github_description": "",
+      "description": "👨‍💻Watch the latest and greatest conference videos on your Mac ",
+      "github_description": "👨‍💻Watch the latest and greatest conference videos on your Mac ",
       "category": "Desktop Applications",
       "topics": [
         "conferences-talk",
@@ -233,7 +305,10 @@
         "developer-experience",
         "developer-tools",
         "learning",
-        "macos"
+        "macos",
+        "osx",
+        "swift",
+        "video"
       ],
       "aip_tags": [
         "conferences-talk",
@@ -242,16 +317,34 @@
         "learning",
         "macos"
       ],
-      "languages": [],
+      "languages": [
+        "Objective-C",
+        "Ruby",
+        "Shell",
+        "Swift"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "BSD-2-Clause",
+        "name": "BSD 2-Clause \"Simplified\" License"
       },
       "status": "active",
       "added_at": "2026-12-06T17:16:47Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 758,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Objective-C": 1719,
+        "Ruby": 6320,
+        "Shell": 232,
+        "Swift": 317041
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2019-02-10T22:04:34Z",
+      "pushed_at": "2021-01-09T05:10:27Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -267,8 +360,8 @@
       "repository_id": 14614344,
       "name": "cool-retro-term",
       "url": "https://github.com/Swordfish90/cool-retro-term",
-      "description": "Public GitHub software project in Desktop Applications.",
-      "github_description": "",
+      "description": "A good looking terminal emulator which mimics the old cathode display...",
+      "github_description": "A good looking terminal emulator which mimics the old cathode display...",
       "category": "Desktop Applications",
       "topics": [
         "linux",
@@ -282,7 +375,8 @@
         "macos",
         "qml",
         "qt",
-        "retro"
+        "retro",
+        "terminal"
       ],
       "aip_tags": [
         "linux",
@@ -291,7 +385,17 @@
         "qt",
         "retro"
       ],
-      "languages": [],
+      "languages": [
+        "C++",
+        "GLSL",
+        "JavaScript",
+        "Makefile",
+        "Python",
+        "QMake",
+        "QML",
+        "Roff",
+        "Shell"
+      ],
       "license": {
         "spdx_id": "Unknown",
         "name": "Unknown"
@@ -301,6 +405,24 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 26623,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "C++": 29551,
+        "GLSL": 16659,
+        "JavaScript": 4016,
+        "Makefile": 30,
+        "Python": 1072,
+        "QML": 128808,
+        "QMake": 4809,
+        "Roff": 1429,
+        "Shell": 4146
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2013-11-22T09:59:57Z",
+      "pushed_at": "2026-05-31T10:12:54Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -316,8 +438,8 @@
       "repository_id": 24135832,
       "name": "desktop-app",
       "url": "https://github.com/leanote/desktop-app",
-      "description": "Public GitHub software project in Desktop Applications.",
-      "github_description": "",
+      "description": "Leanote Desktop App, based on  Electron(atom-shell) http://leanote.org",
+      "github_description": "Leanote Desktop App, based on  Electron(atom-shell) http://leanote.org",
       "category": "Desktop Applications",
       "topics": [
         "desktop",
@@ -337,16 +459,36 @@
         "leanote",
         "leanote-desktop"
       ],
-      "languages": [],
+      "languages": [
+        "CSS",
+        "HTML",
+        "JavaScript",
+        "Less",
+        "Smarty"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "NOASSERTION",
+        "name": "Other"
       },
       "status": "active",
       "added_at": "2026-12-12T08:35:19Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 1557,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "CSS": 16245,
+        "HTML": 50142,
+        "JavaScript": 9617736,
+        "Less": 298622,
+        "Smarty": 16205
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2014-09-17T08:11:03Z",
+      "pushed_at": "2024-01-12T15:04:01Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -362,8 +504,8 @@
       "repository_id": 35256589,
       "name": "git-it-electron",
       "url": "https://github.com/jlord/git-it-electron",
-      "description": "Public GitHub software project in Desktop Applications.",
-      "github_description": "",
+      "description": ":computer: :mortar_board: Git-it is a (Mac, Win, Linux) Desktop App for Learning Git and GitHub",
+      "github_description": ":computer: :mortar_board: Git-it is a (Mac, Win, Linux) Desktop App for Learning Git and GitHub",
       "category": "Desktop Applications",
       "topics": [
         "desktop"
@@ -374,16 +516,70 @@
       "aip_tags": [
         "desktop"
       ],
-      "languages": [],
+      "languages": [
+        "AL",
+        "Awk",
+        "Batchfile",
+        "CSS",
+        "Emacs Lisp",
+        "Handlebars",
+        "HTML",
+        "JavaScript",
+        "Makefile",
+        "NewLisp",
+        "Perl",
+        "PostScript",
+        "Prolog",
+        "Python",
+        "Raku",
+        "Roff",
+        "Ruby",
+        "Shell",
+        "Smalltalk",
+        "SystemVerilog",
+        "Tcl",
+        "Vim Script"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "BSD-2-Clause",
+        "name": "BSD 2-Clause \"Simplified\" License"
       },
       "status": "active",
       "added_at": "2026-12-06T18:29:13Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 4882,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "AL": 13449,
+        "Awk": 484,
+        "Batchfile": 4138,
+        "CSS": 41825,
+        "Emacs Lisp": 30222,
+        "HTML": 11132952,
+        "Handlebars": 1527,
+        "JavaScript": 135838,
+        "Makefile": 111,
+        "NewLisp": 37316,
+        "Perl": 16565033,
+        "PostScript": 64070,
+        "Prolog": 62866,
+        "Python": 125135,
+        "Raku": 2230499,
+        "Roff": 4264,
+        "Ruby": 36023,
+        "Shell": 522731,
+        "Smalltalk": 25677,
+        "SystemVerilog": 27798,
+        "Tcl": 2249391,
+        "Vim Script": 8078247
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2015-05-08T03:27:37Z",
+      "pushed_at": "2024-04-10T10:28:06Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -399,8 +595,8 @@
       "repository_id": 36029706,
       "name": "gitify",
       "url": "https://github.com/gitify-app/gitify",
-      "description": "Public GitHub software project in Desktop Applications.",
-      "github_description": "",
+      "description": "Git notifications on your menu bar. Available on macOS, Windows & Linux.",
+      "github_description": "Git notifications on your menu bar. Available on macOS, Windows & Linux.",
       "category": "Desktop Applications",
       "topics": [
         "bitbucket",
@@ -414,7 +610,18 @@
         "codeberg",
         "electron",
         "electron-menubar",
-        "forgejo"
+        "forgejo",
+        "git",
+        "gitea",
+        "github",
+        "github-api",
+        "gitify",
+        "gitlab",
+        "menubar",
+        "node",
+        "notifications",
+        "react",
+        "tailwindcss"
       ],
       "aip_tags": [
         "bitbucket",
@@ -423,16 +630,36 @@
         "electron-menubar",
         "forgejo"
       ],
-      "languages": [],
+      "languages": [
+        "CSS",
+        "HTML",
+        "JavaScript",
+        "Shell",
+        "TypeScript"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-12T08:35:19Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 5427,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "CSS": 28218,
+        "HTML": 400,
+        "JavaScript": 41208,
+        "Shell": 6525,
+        "TypeScript": 2210748
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2015-05-21T18:15:28Z",
+      "pushed_at": "2026-12-12T11:37:20Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -448,8 +675,8 @@
       "repository_id": 145660742,
       "name": "googlr",
       "url": "https://github.com/Astranno/googlr",
-      "description": "Public GitHub software project in Desktop Applications.",
-      "github_description": "",
+      "description": "Googlr is a command line tool that lets you search Google from your terminal.",
+      "github_description": "Googlr is a command line tool that lets you search Google from your terminal.",
       "category": "Desktop Applications",
       "topics": [
         "awesome",
@@ -463,7 +690,14 @@
         "cli",
         "command-line",
         "command-line-interface",
-        "command-line-tool"
+        "command-line-tool",
+        "google",
+        "googlr",
+        "macos",
+        "osx",
+        "search",
+        "swift",
+        "terminal"
       ],
       "aip_tags": [
         "awesome",
@@ -472,16 +706,30 @@
         "command-line-interface",
         "command-line-tool"
       ],
-      "languages": [],
+      "languages": [
+        "Shell",
+        "Swift"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-06T16:24:55Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 51,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Shell": 613,
+        "Swift": 4098
+      },
+      "languages_bytes": null,
+      "archived": true,
+      "created_at": "2018-08-22T05:32:58Z",
+      "pushed_at": "2019-04-10T22:06:17Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -494,54 +742,11 @@
       }
     },
     {
-      "repository_id": 1441989634,
-      "name": "GPU Shield",
-      "url": "https://github.com/TPECKA180/gpu-shield",
-      "description": "A free Windows utility that monitors NVIDIA GPU temperatures and automatically shuts down the computer when a user-defined temperature threshold is reached.",
-      "github_description": "",
-      "category": "Desktop Applications",
-      "topics": [
-        "gpu-monitoring",
-        "gpu-programming",
-        "gpu-temperature",
-        "gpu-temperature-monitor",
-        "gpu-temperature-monitor-windows"
-      ],
-      "github_topics": [
-        "gpu-monitoring",
-        "gpu-programming",
-        "gpu-temperature",
-        "gpu-temperature-monitor",
-        "gpu-temperature-monitor-windows"
-      ],
-      "aip_tags": [
-        "gpu-monitoring",
-        "gpu-programming",
-        "gpu-temperature",
-        "gpu-temperature-monitor",
-        "gpu-temperature-monitor-windows"
-      ],
-      "languages": [
-        "PowerShell",
-        "Python"
-      ],
-      "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
-      },
-      "status": "active",
-      "added_at": "2026-12-06T15:43:11Z",
-      "author_user_id": 350457386,
-      "author_login": "TPECKA180",
-      "author_profile_url": "https://github.com/TPECKA180",
-      "verification_status": "Owner Verified"
-    },
-    {
       "repository_id": 62367558,
       "name": "hyper",
       "url": "https://github.com/vercel/hyper",
-      "description": "Public GitHub software project in Desktop Applications.",
-      "github_description": "",
+      "description": "A terminal built on web technologies",
+      "github_description": "A terminal built on web technologies",
       "category": "Desktop Applications",
       "topics": [
         "css",
@@ -555,7 +760,11 @@
         "html",
         "hyper",
         "javascript",
-        "linux"
+        "linux",
+        "macos",
+        "react",
+        "terminal",
+        "terminal-emulators"
       ],
       "aip_tags": [
         "css",
@@ -564,16 +773,38 @@
         "javascript",
         "linux"
       ],
-      "languages": [],
+      "languages": [
+        "Batchfile",
+        "HTML",
+        "JavaScript",
+        "NSIS",
+        "Shell",
+        "TypeScript"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-06T17:28:47Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 44729,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Batchfile": 119,
+        "HTML": 836,
+        "JavaScript": 624,
+        "NSIS": 1242,
+        "Shell": 2976,
+        "TypeScript": 309298
+      },
+      "languages_bytes": null,
+      "archived": true,
+      "created_at": "2016-07-01T06:01:21Z",
+      "pushed_at": "2026-11-04T19:31:46Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -589,8 +820,8 @@
       "repository_id": 65411043,
       "name": "Kap",
       "url": "https://github.com/wulkano/Kap",
-      "description": "Public GitHub software project in Desktop Applications.",
-      "github_description": "",
+      "description": "An open-source screen recorder built with web technology",
+      "github_description": "An open-source screen recorder built with web technology",
       "category": "Desktop Applications",
       "topics": [
         "aperture",
@@ -604,7 +835,18 @@
         "app",
         "capture",
         "communication",
-        "electron"
+        "electron",
+        "javascript",
+        "kap",
+        "mac",
+        "macos",
+        "nextjs",
+        "open-source",
+        "oss",
+        "productivity",
+        "record",
+        "screen-capture",
+        "screen-recorder"
       ],
       "aip_tags": [
         "aperture",
@@ -613,16 +855,30 @@
         "communication",
         "electron"
       ],
-      "languages": [],
+      "languages": [
+        "JavaScript",
+        "TypeScript"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-06T18:29:13Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 19447,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "JavaScript": 161377,
+        "TypeScript": 323140
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2016-08-10T19:37:08Z",
+      "pushed_at": "2024-11-12T15:32:40Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -636,10 +892,10 @@
     },
     {
       "repository_id": 1409464137,
-      "name": "Klakk",
+      "name": "klakk-downloads",
       "url": "https://github.com/levindong2026/klakk-downloads",
-      "description": "Official downloads, checksums, and setup guides for Klakk, a keyboard sound app for Windows and macOS with a three-day trial and a one-time purchase per platform.",
-      "github_description": "",
+      "description": "Official Klakk keyboard sound app downloads for Windows and macOS, setup guides and checksums.",
+      "github_description": "Official Klakk keyboard sound app downloads for Windows and macOS, setup guides and checksums.",
       "category": "Desktop Applications",
       "topics": [
         "keyboard-sounds",
@@ -659,10 +915,10 @@
       ],
       "aip_tags": [
         "keyboard-sounds",
+        "klakk",
         "macos",
-        "typing-sounds",
-        "windows",
-        "windows-on-arm"
+        "scoop-bucket",
+        "typing-sounds"
       ],
       "languages": [
         "Inno Setup",
@@ -677,14 +933,25 @@
       "author_user_id": 274470964,
       "author_login": "levindong2026",
       "author_profile_url": "https://github.com/levindong2026",
+      "stargazers_count": 0,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Inno Setup": 1651,
+        "PowerShell": 52059
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2026-10-07T22:57:17Z",
+      "pushed_at": "2026-12-12T12:11:27Z",
       "verification_status": "Owner Verified"
     },
     {
       "repository_id": 44111975,
       "name": "medis",
       "url": "https://github.com/luin/medis",
-      "description": "Public GitHub software project in Desktop Applications.",
-      "github_description": "",
+      "description": "💻 Medis is a beautiful, easy-to-use Mac database management application for Redis.",
+      "github_description": "💻 Medis is a beautiful, easy-to-use Mac database management application for Redis.",
       "category": "Desktop Applications",
       "topics": [
         "electron",
@@ -698,7 +965,10 @@
         "gui",
         "mac",
         "redis",
-        "redis-cluster"
+        "redis-cluster",
+        "redis-desktop-manager",
+        "redis-gui",
+        "redis-sentinel"
       ],
       "aip_tags": [
         "electron",
@@ -707,16 +977,34 @@
         "redis",
         "redis-cluster"
       ],
-      "languages": [],
+      "languages": [
+        "CSS",
+        "JavaScript",
+        "SCSS",
+        "TypeScript"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-06T18:29:13Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 11707,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "CSS": 33114,
+        "JavaScript": 139039,
+        "SCSS": 17568,
+        "TypeScript": 11253
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2015-10-12T14:19:35Z",
+      "pushed_at": "2024-02-21T05:21:54Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -732,8 +1020,8 @@
       "repository_id": 109343098,
       "name": "open-source-mac-os-apps",
       "url": "https://github.com/serhii-londar/open-source-mac-os-apps",
-      "description": "Public GitHub software project in Desktop Applications.",
-      "github_description": "",
+      "description": "🚀 Awesome list of open source applications for macOS. https://serhii-londar.github.io/open-source-mac-os-apps https://t.me/s/opensourcemacosapps",
+      "github_description": "🚀 Awesome list of open source applications for macOS. https://serhii-londar.github.io/open-source-mac-os-apps https://t.me/s/opensourcemacosapps",
       "category": "Desktop Applications",
       "topics": [
         "applications",
@@ -747,7 +1035,20 @@
         "apps",
         "awesome",
         "awesome-list",
-        "c"
+        "c",
+        "c-plus-plus",
+        "hacktoberfest",
+        "javascript",
+        "mac",
+        "macos",
+        "macos-application",
+        "macosx",
+        "objective-c",
+        "open-source",
+        "opensource",
+        "python",
+        "ruby",
+        "swift"
       ],
       "aip_tags": [
         "applications",
@@ -756,16 +1057,32 @@
         "awesome-list",
         "c"
       ],
-      "languages": [],
+      "languages": [
+        "CSS",
+        "HTML",
+        "JavaScript"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "CC0-1.0",
+        "name": "Creative Commons Zero v1.0 Universal"
       },
       "status": "active",
       "added_at": "2026-12-06T19:04:14Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 52264,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "CSS": 72987,
+        "HTML": 48985,
+        "JavaScript": 136326
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2017-11-03T02:35:33Z",
+      "pushed_at": "2026-12-12T06:24:20Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -781,8 +1098,8 @@
       "repository_id": 43559489,
       "name": "pomodoro",
       "url": "https://github.com/G07cha/pomodoro",
-      "description": "Public GitHub software project in Desktop Applications.",
-      "github_description": "",
+      "description": "A classic time management tool in your menubar",
+      "github_description": "A classic time management tool in your menubar",
       "category": "Desktop Applications",
       "topics": [
         "macos",
@@ -796,7 +1113,9 @@
         "pomodoro",
         "rust",
         "tauri",
-        "timer"
+        "timer",
+        "typescript",
+        "windows"
       ],
       "aip_tags": [
         "macos",
@@ -805,16 +1124,34 @@
         "tauri",
         "timer"
       ],
-      "languages": [],
+      "languages": [
+        "HTML",
+        "Less",
+        "Rust",
+        "TypeScript"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-12T08:35:19Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 474,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "HTML": 6818,
+        "Less": 5211,
+        "Rust": 32606,
+        "TypeScript": 26521
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2015-10-02T15:08:40Z",
+      "pushed_at": "2026-02-03T21:25:39Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -830,8 +1167,8 @@
       "repository_id": 14712750,
       "name": "postbird",
       "url": "https://github.com/Paxa/postbird",
-      "description": "Public GitHub software project in Desktop Applications.",
-      "github_description": "",
+      "description": "Open source PostgreSQL GUI client for macOS, Linux and Windows",
+      "github_description": "Open source PostgreSQL GUI client for macOS, Linux and Windows",
       "category": "Desktop Applications",
       "topics": [
         "desktop-app",
@@ -842,28 +1179,60 @@
       ],
       "github_topics": [
         "desktop-app",
-        "electron-app",
+        "electrobun",
         "javascript",
         "linux",
-        "macos"
+        "macos",
+        "postgresql",
+        "windows"
       ],
       "aip_tags": [
         "desktop-app",
-        "electron-app",
+        "electrobun",
         "javascript",
         "linux",
         "macos"
       ],
-      "languages": [],
+      "languages": [
+        "CSS",
+        "HTML",
+        "JavaScript",
+        "Pug",
+        "Python",
+        "Ruby",
+        "SCSS",
+        "Shell",
+        "Swift",
+        "TypeScript"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-07T15:16:59Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 1729,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "CSS": 223601,
+        "HTML": 49135,
+        "JavaScript": 1236494,
+        "Pug": 57683,
+        "Python": 12622,
+        "Ruby": 1457,
+        "SCSS": 166115,
+        "Shell": 31562,
+        "Swift": 907,
+        "TypeScript": 1264932
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2013-11-26T09:44:26Z",
+      "pushed_at": "2026-12-11T07:31:29Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -901,8 +1270,11 @@
         "semantics"
       ],
       "aip_tags": [
-        "cross-platform",
-        "desktop"
+        "java",
+        "knowledge-graph",
+        "knowledge-management",
+        "obo",
+        "ontology"
       ],
       "languages": [
         "HTML",
@@ -917,6 +1289,17 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 1682,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "HTML": 2068,
+        "Java": 4289721
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2013-08-20T01:26:26Z",
+      "pushed_at": "2026-11-27T05:49:21Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "akullpp/awesome-java",
@@ -932,8 +1315,8 @@
       "repository_id": 178674981,
       "name": "resh",
       "url": "https://github.com/curusarn/resh",
-      "description": "Public GitHub software project in Desktop Applications.",
-      "github_description": "",
+      "description": "RESH ❯❯ Contextual shell history for zsh and bash",
+      "github_description": "RESH ❯❯ Contextual shell history for zsh and bash",
       "category": "Desktop Applications",
       "topics": [
         "bash",
@@ -947,7 +1330,13 @@
         "context",
         "contextual",
         "history",
-        "linux"
+        "linux",
+        "macos",
+        "metadata",
+        "productivity",
+        "shell-history",
+        "thesis",
+        "zsh"
       ],
       "aip_tags": [
         "bash",
@@ -956,16 +1345,32 @@
         "history",
         "linux"
       ],
-      "languages": [],
+      "languages": [
+        "Go",
+        "Makefile",
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-06T17:58:51Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 1061,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Go": 143428,
+        "Makefile": 2188,
+        "Shell": 22776
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2019-03-31T10:47:40Z",
+      "pushed_at": "2023-05-13T20:48:53Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -981,8 +1386,8 @@
       "repository_id": 41199577,
       "name": "simplenote-electron",
       "url": "https://github.com/Automattic/simplenote-electron",
-      "description": "Public GitHub software project in Desktop Applications.",
-      "github_description": "",
+      "description": "Simplenote for Web, Windows, and Linux",
+      "github_description": "Simplenote for Web, Windows, and Linux",
       "category": "Desktop Applications",
       "topics": [
         "desktop"
@@ -993,16 +1398,42 @@
       "aip_tags": [
         "desktop"
       ],
-      "languages": [],
+      "languages": [
+        "EJS",
+        "JavaScript",
+        "Makefile",
+        "PowerShell",
+        "Ruby",
+        "SCSS",
+        "Shell",
+        "TypeScript"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "GPL-2.0",
+        "name": "GNU General Public License v2.0"
       },
       "status": "active",
       "added_at": "2026-12-06T18:29:13Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 5304,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "EJS": 599,
+        "JavaScript": 73687,
+        "Makefile": 6081,
+        "PowerShell": 1510,
+        "Ruby": 4102,
+        "SCSS": 86793,
+        "Shell": 2795,
+        "TypeScript": 623420
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2015-08-22T09:06:44Z",
+      "pushed_at": "2026-12-12T11:00:03Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -1018,8 +1449,8 @@
       "repository_id": 35015575,
       "name": "webtorrent-desktop",
       "url": "https://github.com/webtorrent/webtorrent-desktop",
-      "description": "Public GitHub software project in Desktop Applications.",
-      "github_description": "",
+      "description": "❤️ Streaming torrent app for Mac, Windows, and Linux",
+      "github_description": "❤️ Streaming torrent app for Mac, Windows, and Linux",
       "category": "Desktop Applications",
       "topics": [
         "bittorrent",
@@ -1033,7 +1464,14 @@
         "electron",
         "hacktoberfest",
         "javascript",
-        "linux"
+        "linux",
+        "macos",
+        "nodejs",
+        "p2p",
+        "streaming",
+        "webrtc",
+        "webtorrent",
+        "windows"
       ],
       "aip_tags": [
         "bittorrent",
@@ -1042,16 +1480,36 @@
         "javascript",
         "linux"
       ],
-      "languages": [],
+      "languages": [
+        "CSS",
+        "EJS",
+        "HTML",
+        "JavaScript",
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-06T17:28:47Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 10157,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "CSS": 15594,
+        "EJS": 1164,
+        "HTML": 1943,
+        "JavaScript": 317581,
+        "Shell": 624
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2015-05-04T05:21:35Z",
+      "pushed_at": "2026-12-09T22:30:48Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",

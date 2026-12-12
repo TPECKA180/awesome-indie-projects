@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T08:37:36Z",
+  "generated_at": "2026-12-12T12:50:18Z",
   "category": "Developer Tools",
   "offset": 0,
   "count": 115,
@@ -9,8 +9,8 @@
       "repository_id": 46560339,
       "name": "abricotine",
       "url": "https://github.com/brrd/abricotine",
-      "description": "Public GitHub software project in Developer Tools.",
-      "github_description": "",
+      "description": "Markdown editor with inline preview",
+      "github_description": "Markdown editor with inline preview",
       "category": "Developer Tools",
       "topics": [
         "abricotine",
@@ -24,7 +24,9 @@
         "electron-app",
         "gfm",
         "inline-preview",
-        "markdown"
+        "markdown",
+        "markdown-editor",
+        "text-editor"
       ],
       "aip_tags": [
         "abricotine",
@@ -33,16 +35,34 @@
         "inline-preview",
         "markdown"
       ],
-      "languages": [],
+      "languages": [
+        "CSS",
+        "HTML",
+        "JavaScript",
+        "Less"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "GPL-3.0",
+        "name": "GNU General Public License v3.0"
       },
       "status": "active",
       "added_at": "2026-12-06T18:29:13Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 2617,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "CSS": 14818,
+        "HTML": 7436,
+        "JavaScript": 157569,
+        "Less": 24474
+      },
+      "languages_bytes": null,
+      "archived": true,
+      "created_at": "2015-11-20T12:21:51Z",
+      "pushed_at": "2023-07-19T08:49:21Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -58,8 +78,8 @@
       "repository_id": 1025856648,
       "name": "agents",
       "url": "https://github.com/wshobson/agents",
-      "description": "Public GitHub software project in Developer Tools.",
-      "github_description": "",
+      "description": "Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCode, Antigravity CLI, GitHub Copilot, and Pi, written once in Markdown and adapted to each tool by generators with validation and evals.",
+      "github_description": "Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCode, Antigravity CLI, GitHub Copilot, and Pi, written once in Markdown and adapted to each tool by generators with validation and evals.",
       "category": "Developer Tools",
       "topics": [
         "agent-skills",
@@ -73,7 +93,22 @@
         "agentic-ai",
         "ai-agents",
         "anthropic",
-        "antigravity"
+        "antigravity",
+        "claude",
+        "claude-code",
+        "claude-code-marketplace",
+        "claude-code-plugin",
+        "claude-skills",
+        "codex",
+        "coding-agents",
+        "cursor",
+        "cursor-rules",
+        "github-copilot",
+        "mcp",
+        "multi-agent",
+        "opencode",
+        "pi-coding-agent",
+        "subagents"
       ],
       "aip_tags": [
         "agent-skills",
@@ -82,16 +117,40 @@
         "anthropic",
         "antigravity"
       ],
-      "languages": [],
+      "languages": [
+        "C#",
+        "Cedar",
+        "JavaScript",
+        "Makefile",
+        "Python",
+        "Shell",
+        "Tape"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-06T18:38:16Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 43488,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "C#": 29255,
+        "Cedar": 12835,
+        "JavaScript": 16751,
+        "Makefile": 13594,
+        "Python": 931175,
+        "Shell": 46455,
+        "Tape": 751
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2025-07-24T23:28:14Z",
+      "pushed_at": "2026-12-12T01:19:51Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -132,8 +191,11 @@
         "model-context-protocol-server"
       ],
       "aip_tags": [
-        "cli",
-        "developer-tools"
+        "agy",
+        "ai-agents",
+        "antigravity",
+        "awesome-mcp-servers",
+        "claude"
       ],
       "languages": [
         "Go"
@@ -147,6 +209,16 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 35,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Go": 1490877
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2026-06-09T11:07:26Z",
+      "pushed_at": "2026-12-04T09:40:34Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "avelino/awesome-go",
@@ -179,10 +251,11 @@
         "library"
       ],
       "aip_tags": [
+        "annotations",
         "cli",
-        "developer-tools",
-        "library",
-        "open-source"
+        "command-line",
+        "java",
+        "library"
       ],
       "languages": [
         "Batchfile",
@@ -198,6 +271,18 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 144,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Batchfile": 91,
+        "Java": 2194044,
+        "Shell": 4550
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2013-11-13T12:34:10Z",
+      "pushed_at": "2026-07-16T11:06:52Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "akullpp/awesome-java",
@@ -213,8 +298,8 @@
       "repository_id": 49164741,
       "name": "aliases",
       "url": "https://github.com/sebglazebrook/aliases",
-      "description": "Public GitHub software project in Developer Tools.",
-      "github_description": "",
+      "description": "Contextual, dynamic aliases for the bash shell",
+      "github_description": "Contextual, dynamic aliases for the bash shell",
       "category": "Developer Tools",
       "topics": [
         "developer-tools"
@@ -225,7 +310,13 @@
       "aip_tags": [
         "developer-tools"
       ],
-      "languages": [],
+      "languages": [
+        "Dockerfile",
+        "RenderScript",
+        "Ruby",
+        "Rust",
+        "Shell"
+      ],
       "license": {
         "spdx_id": "Unknown",
         "name": "Unknown"
@@ -235,6 +326,20 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 631,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Dockerfile": 829,
+        "RenderScript": 5,
+        "Ruby": 23045,
+        "Rust": 79439,
+        "Shell": 2519
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2016-01-06T22:07:45Z",
+      "pushed_at": "2026-09-18T00:00:20Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -250,8 +355,8 @@
       "repository_id": 49169614,
       "name": "aliasme",
       "url": "https://github.com/Jintin/aliasme",
-      "description": "Public GitHub software project in Developer Tools.",
-      "github_description": "",
+      "description": "A shell script to memorize your command in command line.",
+      "github_description": "A shell script to memorize your command in command line.",
       "category": "Developer Tools",
       "topics": [
         "command-line-tool",
@@ -265,16 +370,30 @@
         "command-line-tool",
         "shortcut"
       ],
-      "languages": [],
+      "languages": [
+        "Makefile",
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-12T07:55:45Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 132,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Makefile": 184,
+        "Shell": 7414
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2016-01-07T00:08:51Z",
+      "pushed_at": "2026-08-03T00:11:14Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -290,8 +409,8 @@
       "repository_id": 36897199,
       "name": "antibody",
       "url": "https://github.com/getantibody/antibody",
-      "description": "Public GitHub software project in Developer Tools.",
-      "github_description": "",
+      "description": "The fastest shell plugin manager.",
+      "github_description": "The fastest shell plugin manager.",
       "category": "Developer Tools",
       "topics": [
         "antibody",
@@ -311,16 +430,32 @@
         "golang",
         "zsh"
       ],
-      "languages": [],
+      "languages": [
+        "Go",
+        "Makefile",
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-06T18:33:16Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 1673,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Go": 28077,
+        "Makefile": 1629,
+        "Shell": 1024
+      },
+      "languages_bytes": null,
+      "archived": true,
+      "created_at": "2015-06-04T21:48:31Z",
+      "pushed_at": "2022-05-27T16:22:56Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -336,8 +471,8 @@
       "repository_id": 4445324,
       "name": "antigen",
       "url": "https://github.com/zsh-users/antigen",
-      "description": "Public GitHub software project in Developer Tools.",
-      "github_description": "",
+      "description": "The plugin manager for zsh.",
+      "github_description": "The plugin manager for zsh.",
       "category": "Developer Tools",
       "topics": [
         "package-manager",
@@ -357,16 +492,32 @@
         "shell",
         "zsh"
       ],
-      "languages": [],
+      "languages": [
+        "Makefile",
+        "Raku",
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-06T18:33:16Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 8371,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Makefile": 9636,
+        "Raku": 37594,
+        "Shell": 132635
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2012-05-25T12:57:01Z",
+      "pushed_at": "2026-10-09T23:01:00Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -382,8 +533,8 @@
       "repository_id": 494321512,
       "name": "arttime",
       "url": "https://github.com/poetaman/arttime",
-      "description": "Public GitHub software project in Developer Tools.",
-      "github_description": "",
+      "description": "arttime is a CLI application that blends beauty of ASCII / text art with functionality of clock / timer / pattern-based time manager in terminal ⏰",
+      "github_description": "arttime is a CLI application that blends beauty of ASCII / text art with functionality of clock / timer / pattern-based time manager in terminal ⏰",
       "category": "Developer Tools",
       "topics": [
         "ansi",
@@ -397,7 +548,22 @@
         "ansi-art",
         "ascii",
         "ascii-art",
-        "cli"
+        "cli",
+        "clock",
+        "console",
+        "countdown",
+        "dashboard",
+        "human-computer-interaction",
+        "linux",
+        "linux-application",
+        "macos",
+        "pomodoro",
+        "productivity",
+        "shell",
+        "terminal",
+        "time-management",
+        "timer",
+        "unix"
       ],
       "aip_tags": [
         "ansi",
@@ -406,16 +572,30 @@
         "ascii-art",
         "cli"
       ],
-      "languages": [],
+      "languages": [
+        "Dockerfile",
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "NOASSERTION",
+        "name": "Other"
       },
       "status": "active",
       "added_at": "2026-12-06T11:38:08Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 1406,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Dockerfile": 438,
+        "Shell": 125415
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2022-05-20T04:37:46Z",
+      "pushed_at": "2026-08-18T16:24:35Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -431,8 +611,8 @@
       "repository_id": 8364396,
       "name": "ast",
       "url": "https://github.com/att/ast",
-      "description": "Public GitHub software project in Developer Tools.",
-      "github_description": "",
+      "description": "AST - AT&T Software Technology",
+      "github_description": "AST - AT&T Software Technology",
       "category": "Developer Tools",
       "topics": [
         "kornshell",
@@ -446,7 +626,8 @@
         "ksh",
         "ksh93",
         "linux",
-        "shell"
+        "shell",
+        "unix"
       ],
       "aip_tags": [
         "kornshell",
@@ -455,16 +636,56 @@
         "linux",
         "shell"
       ],
-      "languages": [],
+      "languages": [
+        "Awk",
+        "C",
+        "C++",
+        "HTML",
+        "Makefile",
+        "Objective-C",
+        "Objective-C++",
+        "PostScript",
+        "Rich Text Format",
+        "Roff",
+        "Scheme",
+        "Scilab",
+        "Shell",
+        "Tcl",
+        "Yacc"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "EPL-1.0",
+        "name": "Eclipse Public License 1.0"
       },
       "status": "active",
       "added_at": "2026-12-06T10:11:16Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 608,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Awk": 48110,
+        "C": 19412504,
+        "C++": 84773,
+        "HTML": 950601,
+        "Makefile": 382565,
+        "Objective-C": 53249,
+        "Objective-C++": 3600,
+        "PostScript": 130465,
+        "Rich Text Format": 173803,
+        "Roff": 1768949,
+        "Scheme": 2724,
+        "Scilab": 4386683,
+        "Shell": 1369277,
+        "Tcl": 477448,
+        "Yacc": 26557
+      },
+      "languages_bytes": null,
+      "archived": true,
+      "created_at": "2013-02-22T19:38:58Z",
+      "pushed_at": "2023-04-07T01:45:55Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -480,8 +701,8 @@
       "repository_id": 3421292,
       "name": "autoenv",
       "url": "https://github.com/hyperupcall/autoenv",
-      "description": "Public GitHub software project in Developer Tools.",
-      "github_description": "",
+      "description": "Directory-based environments.",
+      "github_description": "Directory-based environments.",
       "category": "Developer Tools",
       "topics": [
         "bash",
@@ -495,7 +716,11 @@
         "cd",
         "environment",
         "shell",
-        "shell-extension"
+        "shell-extension",
+        "shell-script",
+        "shell-scripts",
+        "terminal",
+        "zsh"
       ],
       "aip_tags": [
         "bash",
@@ -504,16 +729,30 @@
         "shell",
         "shell-extension"
       ],
-      "languages": [],
+      "languages": [
+        "Makefile",
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-06T11:38:08Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 6064,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Makefile": 300,
+        "Shell": 28231
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2012-02-12T10:41:55Z",
+      "pushed_at": "2025-11-20T09:05:30Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -529,8 +768,8 @@
       "repository_id": 26820798,
       "name": "ava",
       "url": "https://github.com/avajs/ava",
-      "description": "Public GitHub software project in Developer Tools.",
-      "github_description": "",
+      "description": "Node.js test runner that lets you develop with confidence 🚀",
+      "github_description": "Node.js test runner that lets you develop with confidence 🚀",
       "category": "Developer Tools",
       "topics": [
         "assert",
@@ -544,7 +783,20 @@
         "async",
         "async-functions",
         "ava",
-        "cli"
+        "cli",
+        "cli-app",
+        "concurrency",
+        "javascript",
+        "node",
+        "nodejs",
+        "performance",
+        "tap",
+        "tdd",
+        "test-framework",
+        "test-runner",
+        "testing",
+        "unicorns",
+        "unit-testing"
       ],
       "aip_tags": [
         "assert",
@@ -553,16 +805,32 @@
         "ava",
         "cli"
       ],
-      "languages": [],
+      "languages": [
+        "JavaScript",
+        "Shell",
+        "TypeScript"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-06T18:36:20Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 20822,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "JavaScript": 701756,
+        "Shell": 775,
+        "TypeScript": 15573
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2014-11-18T17:20:26Z",
+      "pushed_at": "2026-11-29T20:23:25Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -578,8 +846,8 @@
       "repository_id": 324334605,
       "name": "await",
       "url": "https://github.com/slavaGanzin/await",
-      "description": "Public GitHub software project in Developer Tools.",
-      "github_description": "",
+      "description": "40K, small memory footprint, single binary that run list of commands in parallel and waits for their termination",
+      "github_description": "40K, small memory footprint, single binary that run list of commands in parallel and waits for their termination",
       "category": "Developer Tools",
       "topics": [
         "async",
@@ -593,7 +861,15 @@
         "bash",
         "ci",
         "cli",
-        "command-line-tool"
+        "command-line-tool",
+        "devops",
+        "fish",
+        "parallel",
+        "posix",
+        "runner",
+        "util",
+        "wait",
+        "zsh"
       ],
       "aip_tags": [
         "async",
@@ -602,16 +878,38 @@
         "cli",
         "command-line-tool"
       ],
-      "languages": [],
+      "languages": [
+        "C",
+        "CMake",
+        "Nix",
+        "Python",
+        "Ruby",
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-06T11:38:08Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 290,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "C": 103256,
+        "CMake": 3055,
+        "Nix": 1948,
+        "Python": 167356,
+        "Ruby": 1911,
+        "Shell": 21036
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2020-12-25T09:49:00Z",
+      "pushed_at": "2026-09-27T22:51:49Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -627,8 +925,8 @@
       "repository_id": 25857175,
       "name": "awesome-ci",
       "url": "https://github.com/ligurio/awesome-ci",
-      "description": "Public GitHub software project in Developer Tools.",
-      "github_description": "",
+      "description": "The list of continuous integration services and tools",
+      "github_description": "The list of continuous integration services and tools",
       "category": "Developer Tools",
       "topics": [
         "awesome",
@@ -642,7 +940,9 @@
         "ci",
         "comparison",
         "continuous-integration",
-        "developer-tools"
+        "developer-tools",
+        "development",
+        "devops"
       ],
       "aip_tags": [
         "awesome",
@@ -653,14 +953,22 @@
       ],
       "languages": [],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "NOASSERTION",
+        "name": "Other"
       },
       "status": "active",
       "added_at": "2026-12-06T17:03:47Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 4190,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": null,
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2014-10-28T07:07:56Z",
+      "pushed_at": "2026-10-06T14:59:44Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -676,8 +984,8 @@
       "repository_id": 51270739,
       "name": "awesome-vscode",
       "url": "https://github.com/viatsko/awesome-vscode",
-      "description": "Public GitHub software project in Developer Tools.",
-      "github_description": "",
+      "description": "🎨 A curated list of delightful VS Code packages and resources.",
+      "github_description": "🎨 A curated list of delightful VS Code packages and resources.",
       "category": "Developer Tools",
       "topics": [
         "awesome",
@@ -691,7 +999,13 @@
         "awesome-list",
         "list",
         "visual-studio",
-        "visual-studio-code"
+        "visual-studio-code",
+        "visual-studio-code-extension",
+        "visual-studio-code-theme",
+        "visualstudio",
+        "vscode",
+        "vscode-extension",
+        "vscode-theme"
       ],
       "aip_tags": [
         "awesome",
@@ -700,16 +1014,28 @@
         "visual-studio",
         "visual-studio-code"
       ],
-      "languages": [],
+      "languages": [
+        "JavaScript"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "CC0-1.0",
+        "name": "Creative Commons Zero v1.0 Universal"
       },
       "status": "active",
       "added_at": "2026-12-06T18:36:20Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 29306,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "JavaScript": 250
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2016-02-07T23:02:45Z",
+      "pushed_at": "2026-06-21T09:36:55Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -725,8 +1051,8 @@
       "repository_id": 336082137,
       "name": "bartib",
       "url": "https://github.com/nikolassv/bartib",
-      "description": "Public GitHub software project in Developer Tools.",
-      "github_description": "",
+      "description": "A simple timetracker for the command line. It saves a log of all tracked activities as a plaintext file and allows you to create flexible reports.",
+      "github_description": "A simple timetracker for the command line. It saves a log of all tracked activities as a plaintext file and allows you to create flexible reports.",
       "category": "Developer Tools",
       "topics": [
         "cli",
@@ -740,7 +1066,15 @@
         "cli-app",
         "cli-apps",
         "command-line",
-        "command-line-app"
+        "command-line-app",
+        "command-line-application",
+        "command-line-tool",
+        "productivity",
+        "rust",
+        "time-tracker",
+        "time-tracking",
+        "time-tracking-tool",
+        "time-tracking-tools"
       ],
       "aip_tags": [
         "cli",
@@ -749,16 +1083,30 @@
         "command-line",
         "command-line-app"
       ],
-      "languages": [],
+      "languages": [
+        "Rust",
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "GPL-3.0",
+        "name": "GNU General Public License v3.0"
       },
       "status": "active",
       "added_at": "2026-12-06T11:38:08Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 858,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Rust": 111552,
+        "Shell": 10500
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2021-02-04T21:04:45Z",
+      "pushed_at": "2026-03-25T10:22:10Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -774,8 +1122,8 @@
       "repository_id": 7006572,
       "name": "bash-git-prompt",
       "url": "https://github.com/magicmonty/bash-git-prompt",
-      "description": "Public GitHub software project in Developer Tools.",
-      "github_description": "",
+      "description": "An informative and fancy bash prompt for Git users",
+      "github_description": "An informative and fancy bash prompt for Git users",
       "category": "Developer Tools",
       "topics": [
         "developer-tools"
@@ -786,16 +1134,32 @@
       "aip_tags": [
         "developer-tools"
       ],
-      "languages": [],
+      "languages": [
+        "Python",
+        "Ruby",
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "BSD-2-Clause",
+        "name": "BSD 2-Clause \"Simplified\" License"
       },
       "status": "active",
       "added_at": "2026-12-12T08:08:19Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 6941,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Python": 4857,
+        "Ruby": 1105,
+        "Shell": 73701
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2012-12-04T20:44:35Z",
+      "pushed_at": "2026-11-16T06:57:37Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -811,8 +1175,8 @@
       "repository_id": 12858849,
       "name": "bashhub-client",
       "url": "https://github.com/rcaloras/bashhub-client",
-      "description": "Public GitHub software project in Developer Tools.",
-      "github_description": "",
+      "description": ":cloud: Bash history in the cloud. Indexed and searchable. ",
+      "github_description": ":cloud: Bash history in the cloud. Indexed and searchable. ",
       "category": "Developer Tools",
       "topics": [
         "bash",
@@ -826,7 +1190,9 @@
         "cloud",
         "history",
         "shell",
-        "shell-extension"
+        "shell-extension",
+        "terminal",
+        "zsh"
       ],
       "aip_tags": [
         "bash",
@@ -835,16 +1201,30 @@
         "shell",
         "shell-extension"
       ],
-      "languages": [],
+      "languages": [
+        "Python",
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
       },
       "status": "active",
       "added_at": "2026-12-06T11:38:08Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 1309,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Python": 110362,
+        "Shell": 60020
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2013-09-16T04:54:15Z",
+      "pushed_at": "2026-10-26T04:03:54Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -860,8 +1240,8 @@
       "repository_id": 782118,
       "name": "bashmarks",
       "url": "https://github.com/huyng/bashmarks",
-      "description": "Public GitHub software project in Developer Tools.",
-      "github_description": "",
+      "description": "Directory bookmarks for the shell",
+      "github_description": "Directory bookmarks for the shell",
       "category": "Developer Tools",
       "topics": [
         "developer-tools"
@@ -872,16 +1252,30 @@
       "aip_tags": [
         "developer-tools"
       ],
-      "languages": [],
+      "languages": [
+        "Makefile",
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "BSD-3-Clause",
+        "name": "BSD 3-Clause \"New\" or \"Revised\" License"
       },
       "status": "active",
       "added_at": "2026-12-12T07:55:45Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 1974,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Makefile": 649,
+        "Shell": 5357
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2010-07-18T17:35:17Z",
+      "pushed_at": "2026-10-06T16:20:33Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -897,8 +1291,8 @@
       "repository_id": 115804874,
       "name": "Beak",
       "url": "https://github.com/yonaskolb/Beak",
-      "description": "Public GitHub software project in Developer Tools.",
-      "github_description": "",
+      "description": "A command line interface for your Swift scripts",
+      "github_description": "A command line interface for your Swift scripts",
       "category": "Developer Tools",
       "topics": [
         "cli",
@@ -921,16 +1315,30 @@
         "script",
         "swift"
       ],
-      "languages": [],
+      "languages": [
+        "Ruby",
+        "Swift"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-12T08:24:20Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 588,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Ruby": 756,
+        "Swift": 46821
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2017-12-30T15:18:07Z",
+      "pushed_at": "2020-04-28T10:35:21Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -946,8 +1354,8 @@
       "repository_id": 48290019,
       "name": "boilr",
       "url": "https://github.com/tmrts/boilr",
-      "description": "Public GitHub software project in Developer Tools.",
-      "github_description": "",
+      "description": ":zap: boilerplate template manager that generates files or directories from template repositories",
+      "github_description": ":zap: boilerplate template manager that generates files or directories from template repositories",
       "category": "Developer Tools",
       "topics": [
         "boilerplate",
@@ -961,7 +1369,9 @@
         "boilerplate-template",
         "cli",
         "go",
-        "golang"
+        "golang",
+        "template",
+        "tool"
       ],
       "aip_tags": [
         "boilerplate",
@@ -970,16 +1380,30 @@
         "go",
         "golang"
       ],
-      "languages": [],
+      "languages": [
+        "Go",
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
       },
       "status": "active",
       "added_at": "2026-12-06T11:38:08Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 1768,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Go": 59808,
+        "Shell": 3100
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2015-12-19T16:57:26Z",
+      "pushed_at": "2023-03-07T19:46:12Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -995,8 +1419,8 @@
       "repository_id": 67892585,
       "name": "borg",
       "url": "https://github.com/ok-borg/borg",
-      "description": "Public GitHub software project in Developer Tools.",
-      "github_description": "",
+      "description": "Search and save shell snippets without leaving your terminal",
+      "github_description": "Search and save shell snippets without leaving your terminal",
       "category": "Developer Tools",
       "topics": [
         "bash",
@@ -1013,16 +1437,30 @@
         "command-line-tool",
         "snippets"
       ],
-      "languages": [],
+      "languages": [
+        "Go",
+        "Makefile"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
       },
       "status": "active",
       "added_at": "2026-12-06T14:32:50Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 1605,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Go": 19126,
+        "Makefile": 2837
+      },
+      "languages_bytes": null,
+      "archived": true,
+      "created_at": "2016-09-10T20:20:42Z",
+      "pushed_at": "2018-02-07T19:40:06Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -1038,8 +1476,8 @@
       "repository_id": 45355064,
       "name": "buku",
       "url": "https://github.com/jarun/buku",
-      "description": "Public GitHub software project in Developer Tools.",
-      "github_description": "",
+      "description": ":bookmark: Personal mini-web in text",
+      "github_description": ":bookmark: Personal mini-web in text",
       "category": "Developer Tools",
       "topics": [
         "bookmark",
@@ -1053,7 +1491,13 @@
         "bookmark-manager",
         "bookmarks",
         "cli",
-        "command-line"
+        "command-line",
+        "console",
+        "organizer",
+        "privacy-aware",
+        "search",
+        "standalone",
+        "terminal"
       ],
       "aip_tags": [
         "bookmark",
@@ -1062,16 +1506,44 @@
         "cli",
         "command-line"
       ],
-      "languages": [],
+      "languages": [
+        "Batchfile",
+        "CSS",
+        "Dockerfile",
+        "HTML",
+        "JavaScript",
+        "Makefile",
+        "Python",
+        "Roff",
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "GPL-3.0",
+        "name": "GNU General Public License v3.0"
       },
       "status": "active",
       "added_at": "2026-12-06T14:32:50Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 7265,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Batchfile": 63,
+        "CSS": 2907,
+        "Dockerfile": 680,
+        "HTML": 34293,
+        "JavaScript": 8630,
+        "Makefile": 508,
+        "Python": 555670,
+        "Roff": 35381,
+        "Shell": 6569
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2015-11-01T19:53:18Z",
+      "pushed_at": "2026-12-12T03:59:21Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -1087,28 +1559,70 @@
       "repository_id": 101732174,
       "name": "centraldogma",
       "url": "https://github.com/line/centraldogma",
-      "description": "Public GitHub software project in Developer Tools.",
-      "github_description": "",
+      "description": "Highly-available version-controlled service configuration repository based on Git, ZooKeeper and HTTP/2",
+      "github_description": "Highly-available version-controlled service configuration repository based on Git, ZooKeeper and HTTP/2",
       "category": "Developer Tools",
       "topics": [
         "developer-tools"
       ],
       "github_topics": [
-        "developer-tools"
+        "config",
+        "config-server",
+        "configuration",
+        "configuration-management",
+        "configuration-server",
+        "git",
+        "repository",
+        "service-configuration",
+        "vcs",
+        "version-control",
+        "zookeeper"
       ],
       "aip_tags": [
-        "developer-tools"
+        "config",
+        "config-server",
+        "configuration",
+        "configuration-management",
+        "configuration-server"
       ],
-      "languages": [],
+      "languages": [
+        "CSS",
+        "HTML",
+        "Java",
+        "JavaScript",
+        "MDX",
+        "Python",
+        "Shell",
+        "Thrift",
+        "TypeScript"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
       },
       "status": "active",
       "added_at": "2026-12-06T08:17:25Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 675,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "CSS": 22945,
+        "HTML": 2916,
+        "Java": 6286361,
+        "JavaScript": 22871,
+        "MDX": 148833,
+        "Python": 9171,
+        "Shell": 303,
+        "Thrift": 13770,
+        "TypeScript": 1074542
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2017-08-29T07:23:31Z",
+      "pushed_at": "2026-12-11T01:30:03Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.0",
@@ -1124,8 +1638,8 @@
       "repository_id": 231380500,
       "name": "cod",
       "url": "https://github.com/dim-an/cod",
-      "description": "Public GitHub software project in Developer Tools.",
-      "github_description": "",
+      "description": "cod is a completion daemon for bash/fish/zsh",
+      "github_description": "cod is a completion daemon for bash/fish/zsh",
       "category": "Developer Tools",
       "topics": [
         "bash",
@@ -1148,16 +1662,34 @@
         "shell",
         "zsh"
       ],
-      "languages": [],
+      "languages": [
+        "Go",
+        "Makefile",
+        "Python",
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
       },
       "status": "active",
       "added_at": "2026-12-06T14:32:50Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 557,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Go": 191655,
+        "Makefile": 360,
+        "Python": 4691,
+        "Shell": 909
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2020-01-02T12:46:25Z",
+      "pushed_at": "2026-09-03T17:00:06Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -1173,8 +1705,8 @@
       "repository_id": 961397640,
       "name": "core",
       "url": "https://github.com/NexQL-OSS/core",
-      "description": "Public GitHub software project in Developer Tools.",
-      "github_description": "",
+      "description": "Intelligent PostgreSQL tooling for VS Code | Build, explore, and query Postgres faster",
+      "github_description": "Intelligent PostgreSQL tooling for VS Code | Build, explore, and query Postgres faster",
       "category": "Developer Tools",
       "topics": [
         "ai-agents",
@@ -1188,7 +1720,8 @@
         "database-management",
         "mcp-server",
         "postgresql-extension",
-        "vscode"
+        "vscode",
+        "vscode-extension"
       ],
       "aip_tags": [
         "ai-agents",
@@ -1197,16 +1730,40 @@
         "postgresql-extension",
         "vscode"
       ],
-      "languages": [],
+      "languages": [
+        "Batchfile",
+        "CSS",
+        "HTML",
+        "JavaScript",
+        "Makefile",
+        "Shell",
+        "TypeScript"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-06T18:54:13Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 14,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Batchfile": 4528,
+        "CSS": 106449,
+        "HTML": 119843,
+        "JavaScript": 218362,
+        "Makefile": 10042,
+        "Shell": 6934,
+        "TypeScript": 3511309
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2025-04-06T12:44:14Z",
+      "pushed_at": "2026-12-12T03:14:51Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -1222,8 +1779,8 @@
       "repository_id": 62723181,
       "name": "ddgr",
       "url": "https://github.com/jarun/ddgr",
-      "description": "Public GitHub software project in Developer Tools.",
-      "github_description": "",
+      "description": ":duck: DuckDuckGo from the terminal",
+      "github_description": ":duck: DuckDuckGo from the terminal",
       "category": "Developer Tools",
       "topics": [
         "cli",
@@ -1237,7 +1794,11 @@
         "command-line",
         "console",
         "duckduckgo",
-        "duckduckgo-bang"
+        "duckduckgo-bang",
+        "privacy-aware",
+        "standalone",
+        "terminal",
+        "web-search"
       ],
       "aip_tags": [
         "cli",
@@ -1246,16 +1807,34 @@
         "duckduckgo",
         "duckduckgo-bang"
       ],
-      "languages": [],
+      "languages": [
+        "Makefile",
+        "Python",
+        "Roff",
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "GPL-3.0",
+        "name": "GNU General Public License v3.0"
       },
       "status": "active",
       "added_at": "2026-12-06T14:32:50Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 3586,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Makefile": 621,
+        "Python": 84929,
+        "Roff": 9721,
+        "Shell": 10781
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2016-07-06T13:30:54Z",
+      "pushed_at": "2026-12-08T00:16:40Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -1288,8 +1867,11 @@
         "kotlin"
       ],
       "aip_tags": [
-        "cli",
-        "developer-tools"
+        "code-coverage",
+        "diff",
+        "gradle-plugin",
+        "intellij-coverage",
+        "jacoco"
       ],
       "languages": [
         "Java",
@@ -1304,6 +1886,17 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 41,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Java": 3158,
+        "Kotlin": 511533
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2023-03-14T21:12:24Z",
+      "pushed_at": "2026-12-11T11:05:55Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "akullpp/awesome-java",
@@ -1319,8 +1912,8 @@
       "repository_id": 44887812,
       "name": "desk",
       "url": "https://github.com/jamesob/desk",
-      "description": "Public GitHub software project in Developer Tools.",
-      "github_description": "",
+      "description": "A lightweight workspace manager for the shell",
+      "github_description": "A lightweight workspace manager for the shell",
       "category": "Developer Tools",
       "topics": [
         "bash",
@@ -1334,7 +1927,8 @@
         "desk",
         "shell",
         "shell-script",
-        "workspace-manager"
+        "workspace-manager",
+        "zsh"
       ],
       "aip_tags": [
         "bash",
@@ -1343,16 +1937,32 @@
         "shell-script",
         "workspace-manager"
       ],
-      "languages": [],
+      "languages": [
+        "Dockerfile",
+        "Makefile",
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-06T14:32:50Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 2571,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Dockerfile": 660,
+        "Makefile": 624,
+        "Shell": 21191
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2015-10-24T22:42:23Z",
+      "pushed_at": "2022-07-07T17:57:09Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -1368,8 +1978,8 @@
       "repository_id": 686004733,
       "name": "devtools",
       "url": "https://github.com/vuejs/devtools",
-      "description": "Public GitHub software project in Developer Tools.",
-      "github_description": "",
+      "description": "⚙️ Devtools for debugging Vue.js applications.",
+      "github_description": "⚙️ Devtools for debugging Vue.js applications.",
       "category": "Developer Tools",
       "topics": [
         "developer-tools"
@@ -1380,16 +1990,36 @@
       "aip_tags": [
         "developer-tools"
       ],
-      "languages": [],
+      "languages": [
+        "CSS",
+        "HTML",
+        "JavaScript",
+        "TypeScript",
+        "Vue"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-06T18:40:13Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 2956,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "CSS": 13154,
+        "HTML": 4022,
+        "JavaScript": 4006,
+        "TypeScript": 1181152,
+        "Vue": 282542
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2023-09-01T14:05:16Z",
+      "pushed_at": "2026-12-12T09:48:07Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -1405,8 +2035,8 @@
       "repository_id": 1219305,
       "name": "direnv",
       "url": "https://github.com/direnv/direnv",
-      "description": "Public GitHub software project in Developer Tools.",
-      "github_description": "",
+      "description": "unclutter your .profile",
+      "github_description": "unclutter your .profile",
       "category": "Developer Tools",
       "topics": [
         "bash",
@@ -1420,7 +2050,10 @@
         "direnv",
         "environment",
         "fish",
-        "shell"
+        "shell",
+        "shell-extension",
+        "tcsh",
+        "zsh"
       ],
       "aip_tags": [
         "bash",
@@ -1429,16 +2062,42 @@
         "fish",
         "shell"
       ],
-      "languages": [],
+      "languages": [
+        "Elvish",
+        "Go",
+        "HTML",
+        "Makefile",
+        "Nix",
+        "PowerShell",
+        "Ruby",
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-06T14:32:50Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 15587,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Elvish": 2299,
+        "Go": 148992,
+        "HTML": 127,
+        "Makefile": 5792,
+        "Nix": 6960,
+        "PowerShell": 8113,
+        "Ruby": 173,
+        "Shell": 86161
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2011-01-04T12:46:15Z",
+      "pushed_at": "2026-11-30T07:16:08Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -1454,8 +2113,8 @@
       "repository_id": 86756976,
       "name": "dnote",
       "url": "https://github.com/dnote/dnote",
-      "description": "Public GitHub software project in Developer Tools.",
-      "github_description": "",
+      "description": "A shared memory for you and your agents",
+      "github_description": "A shared memory for you and your agents",
       "category": "Developer Tools",
       "topics": [
         "agentic-coding",
@@ -1469,7 +2128,11 @@
         "claude",
         "cli",
         "command-line-tool",
-        "developer-tools"
+        "developer-tools",
+        "dnote",
+        "note-taking",
+        "notebook",
+        "personal-knowledge-base"
       ],
       "aip_tags": [
         "agentic-coding",
@@ -1478,16 +2141,44 @@
         "command-line-tool",
         "developer-tools"
       ],
-      "languages": [],
+      "languages": [
+        "Dockerfile",
+        "Go",
+        "Go Template",
+        "HTML",
+        "JavaScript",
+        "Makefile",
+        "SCSS",
+        "Shell",
+        "TypeScript"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
       },
       "status": "active",
       "added_at": "2026-12-06T15:34:16Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 3107,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Dockerfile": 1167,
+        "Go": 1557458,
+        "Go Template": 46089,
+        "HTML": 2182,
+        "JavaScript": 1998,
+        "Makefile": 3129,
+        "SCSS": 23797,
+        "Shell": 20541,
+        "TypeScript": 12734
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2017-03-30T23:07:25Z",
+      "pushed_at": "2026-12-05T23:47:12Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -1503,8 +2194,8 @@
       "repository_id": 139195792,
       "name": "do.sh",
       "url": "https://github.com/8gears/do.sh",
-      "description": "Public GitHub software project in Developer Tools.",
-      "github_description": "",
+      "description": "The simplest build tool on earth. An all-purpose build tool and a build file all in one. It's trying to be better than the usual  home-grown Shell hell.",
+      "github_description": "The simplest build tool on earth. An all-purpose build tool and a build file all in one. It's trying to be better than the usual  home-grown Shell hell.",
       "category": "Developer Tools",
       "topics": [
         "build",
@@ -1518,7 +2209,10 @@
         "build-automation",
         "build-script",
         "build-system",
-        "build-tool"
+        "build-tool",
+        "build-tools",
+        "make",
+        "makefile"
       ],
       "aip_tags": [
         "build",
@@ -1527,16 +2221,28 @@
         "build-system",
         "build-tool"
       ],
-      "languages": [],
+      "languages": [
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
       },
       "status": "active",
       "added_at": "2026-12-06T13:05:40Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 41,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Shell": 735
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2018-06-29T21:01:51Z",
+      "pushed_at": "2025-10-29T12:28:47Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -1552,8 +2258,8 @@
       "repository_id": 78405075,
       "name": "ember-apollo-client",
       "url": "https://github.com/ember-graphql/ember-apollo-client",
-      "description": "Public GitHub software project in Developer Tools.",
-      "github_description": "",
+      "description": "🚀 An ember-cli addon for Apollo Client and GraphQL",
+      "github_description": "🚀 An ember-cli addon for Apollo Client and GraphQL",
       "category": "Developer Tools",
       "topics": [
         "apollo-client",
@@ -1576,16 +2282,34 @@
         "emberjs",
         "graphql"
       ],
-      "languages": [],
+      "languages": [
+        "CSS",
+        "Handlebars",
+        "HTML",
+        "JavaScript"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-06T17:01:48Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 279,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "CSS": 1605,
+        "HTML": 1877,
+        "Handlebars": 3849,
+        "JavaScript": 84087
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2017-01-09T07:36:20Z",
+      "pushed_at": "2026-10-30T20:48:59Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -1601,8 +2325,8 @@
       "repository_id": 26896068,
       "name": "enhancd",
       "url": "https://github.com/babarot/enhancd",
-      "description": "Public GitHub software project in Developer Tools.",
-      "github_description": "",
+      "description": ":rocket: A next-generation cd command with your interactive filter",
+      "github_description": ":rocket: A next-generation cd command with your interactive filter",
       "category": "Developer Tools",
       "topics": [
         "autojump",
@@ -1616,7 +2340,19 @@
         "bash",
         "cd",
         "cli",
-        "command-line-interface"
+        "command-line-interface",
+        "command-line-tool",
+        "fasd",
+        "fuzzy-search",
+        "fzf",
+        "fzf-scripts",
+        "jump",
+        "shell",
+        "shell-extension",
+        "shell-scripts",
+        "z",
+        "zplug",
+        "zsh"
       ],
       "aip_tags": [
         "autojump",
@@ -1625,7 +2361,11 @@
         "cli",
         "command-line-interface"
       ],
-      "languages": [],
+      "languages": [
+        "Awk",
+        "Makefile",
+        "Shell"
+      ],
       "license": {
         "spdx_id": "Unknown",
         "name": "Unknown"
@@ -1635,6 +2375,18 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 2731,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Awk": 20010,
+        "Makefile": 226,
+        "Shell": 67938
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2014-11-20T04:41:51Z",
+      "pushed_at": "2026-12-12T11:39:47Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -1650,8 +2402,8 @@
       "repository_id": 111455319,
       "name": "eureka",
       "url": "https://github.com/simeg/eureka",
-      "description": "Public GitHub software project in Developer Tools.",
-      "github_description": "",
+      "description": "💡 CLI tool to input and store your ideas without leaving the terminal",
+      "github_description": "💡 CLI tool to input and store your ideas without leaving the terminal",
       "category": "Developer Tools",
       "topics": [
         "cli",
@@ -1665,7 +2417,9 @@
         "command-line",
         "idea",
         "ideas",
-        "productivity"
+        "productivity",
+        "rust",
+        "terminal"
       ],
       "aip_tags": [
         "cli",
@@ -1674,16 +2428,30 @@
         "ideas",
         "productivity"
       ],
-      "languages": [],
+      "languages": [
+        "Makefile",
+        "Rust"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-06T15:34:16Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 889,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Makefile": 525,
+        "Rust": 85673
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2017-11-20T19:45:20Z",
+      "pushed_at": "2026-08-28T09:51:33Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -1699,31 +2467,52 @@
       "repository_id": 422685668,
       "name": "externalized-properties",
       "url": "https://github.com/joel-jeremy/externalized-properties",
-      "description": "Public GitHub software project in Developer Tools.",
-      "github_description": "",
+      "description": "Externalized Properties is powerful configuration library which supports resolution of properties from external sources such as files, databases, git repositories, and any custom sources",
+      "github_description": "Externalized Properties is powerful configuration library which supports resolution of properties from external sources such as files, databases, git repositories, and any custom sources",
       "category": "Developer Tools",
       "topics": [
         "library",
         "open-source"
       ],
       "github_topics": [
-        "library",
-        "open-source"
+        "configuration",
+        "feature-flags",
+        "feature-toggles",
+        "java",
+        "jvm",
+        "properties"
       ],
       "aip_tags": [
-        "library",
-        "open-source"
+        "configuration",
+        "feature-flags",
+        "feature-toggles",
+        "java",
+        "jvm"
       ],
-      "languages": [],
+      "languages": [
+        "Java",
+        "Kotlin"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
       },
       "status": "active",
       "added_at": "2026-12-06T08:17:25Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 49,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Java": 1158310,
+        "Kotlin": 476
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2021-10-29T19:04:28Z",
+      "pushed_at": "2026-09-02T17:43:27Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.0",
@@ -1739,8 +2528,8 @@
       "repository_id": 90793418,
       "name": "fd",
       "url": "https://github.com/sharkdp/fd",
-      "description": "Public GitHub software project in Developer Tools.",
-      "github_description": "",
+      "description": "A simple, fast and user-friendly alternative to 'find'",
+      "github_description": "A simple, fast and user-friendly alternative to 'find'",
       "category": "Developer Tools",
       "topics": [
         "cli",
@@ -1754,7 +2543,11 @@
         "command-line",
         "filesystem",
         "hacktoberfest",
-        "regex"
+        "regex",
+        "rust",
+        "search",
+        "terminal",
+        "tool"
       ],
       "aip_tags": [
         "cli",
@@ -1763,16 +2556,34 @@
         "hacktoberfest",
         "regex"
       ],
-      "languages": [],
+      "languages": [
+        "Awk",
+        "Makefile",
+        "Rust",
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
       },
       "status": "active",
       "added_at": "2026-12-06T15:34:16Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 45423,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Awk": 618,
+        "Makefile": 1885,
+        "Rust": 303024,
+        "Shell": 19622
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2017-05-09T21:27:10Z",
+      "pushed_at": "2026-12-09T09:21:02Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -1788,8 +2599,8 @@
       "repository_id": 14831231,
       "name": "foxy",
       "url": "https://github.com/s-p-k/foxy",
-      "description": "Public GitHub software project in Developer Tools.",
-      "github_description": "",
+      "description": "A simple script that handles bookmarks stored in a txt file.",
+      "github_description": "A simple script that handles bookmarks stored in a txt file.",
       "category": "Developer Tools",
       "topics": [
         "bookmark",
@@ -1803,7 +2614,11 @@
         "chrome",
         "cli",
         "dmenu",
-        "firefox"
+        "firefox",
+        "foxy",
+        "store-bookmarks",
+        "surf",
+        "sync"
       ],
       "aip_tags": [
         "bookmark",
@@ -1812,16 +2627,32 @@
         "dmenu",
         "firefox"
       ],
-      "languages": [],
+      "languages": [
+        "Makefile",
+        "Roff",
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-06T15:34:16Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 45,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Makefile": 807,
+        "Roff": 1560,
+        "Shell": 5993
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2013-12-01T00:41:56Z",
+      "pushed_at": "2018-06-10T00:14:49Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -1837,8 +2668,8 @@
       "repository_id": 84404550,
       "name": "funky",
       "url": "https://github.com/bbugyi200/funky",
-      "description": "Public GitHub software project in Developer Tools.",
-      "github_description": "",
+      "description": "Funky takes shell functions to the next level by making them easier to define, more flexible, and more interactive.",
+      "github_description": "Funky takes shell functions to the next level by making them easier to define, more flexible, and more interactive.",
       "category": "Developer Tools",
       "topics": [
         "aliases",
@@ -1852,7 +2683,9 @@
         "bash",
         "function",
         "linux",
-        "shell"
+        "shell",
+        "terminal",
+        "zsh"
       ],
       "aip_tags": [
         "aliases",
@@ -1861,16 +2694,32 @@
         "linux",
         "shell"
       ],
-      "languages": [],
+      "languages": [
+        "Makefile",
+        "Python",
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-06T15:34:16Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 671,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Makefile": 2402,
+        "Python": 50885,
+        "Shell": 6850
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2017-03-09T06:05:40Z",
+      "pushed_at": "2025-07-15T06:51:31Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -1886,8 +2735,8 @@
       "repository_id": 85383270,
       "name": "fz.sh",
       "url": "https://github.com/johannjahng/fz.sh",
-      "description": "Public GitHub software project in Developer Tools.",
-      "github_description": "",
+      "description": "Cli shell plugin, the missing fuzzy tab completion feature for the z jump around command.",
+      "github_description": "Cli shell plugin, the missing fuzzy tab completion feature for the z jump around command.",
       "category": "Developer Tools",
       "topics": [
         "autocompletion",
@@ -1901,7 +2750,21 @@
         "autojump",
         "bash",
         "bash-completion",
-        "cd"
+        "cd",
+        "completion",
+        "fasd",
+        "fuzzy",
+        "fuzzy-search",
+        "j",
+        "jump",
+        "oh-my-zsh",
+        "pluging",
+        "tab-completion",
+        "z",
+        "zplug",
+        "zsh",
+        "zsh-completion",
+        "zsh-plugin"
       ],
       "aip_tags": [
         "autocompletion",
@@ -1910,16 +2773,28 @@
         "bash-completion",
         "cd"
       ],
-      "languages": [],
+      "languages": [
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MPL-2.0",
+        "name": "Mozilla Public License 2.0"
       },
       "status": "active",
       "added_at": "2026-12-06T15:34:16Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 574,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Shell": 9599
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2017-03-18T07:20:32Z",
+      "pushed_at": "2026-11-24T12:00:34Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -1935,8 +2810,8 @@
       "repository_id": 13807606,
       "name": "fzf",
       "url": "https://github.com/junegunn/fzf",
-      "description": "Public GitHub software project in Developer Tools.",
-      "github_description": "",
+      "description": ":cherry_blossom: A command-line fuzzy finder",
+      "github_description": ":cherry_blossom: A command-line fuzzy finder",
       "category": "Developer Tools",
       "topics": [
         "bash",
@@ -1950,7 +2825,12 @@
         "cli",
         "fish",
         "fzf",
-        "go"
+        "go",
+        "neovim",
+        "tmux",
+        "unix",
+        "vim",
+        "zsh"
       ],
       "aip_tags": [
         "bash",
@@ -1959,16 +2839,44 @@
         "fzf",
         "go"
       ],
-      "languages": [],
+      "languages": [
+        "Assembly",
+        "Dockerfile",
+        "Go",
+        "Makefile",
+        "Nushell",
+        "PowerShell",
+        "Ruby",
+        "Shell",
+        "Vim Script"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-06T15:34:16Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 84938,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Assembly": 12754,
+        "Dockerfile": 917,
+        "Go": 975075,
+        "Makefile": 5876,
+        "Nushell": 33634,
+        "PowerShell": 1882,
+        "Ruby": 327807,
+        "Shell": 104774,
+        "Vim Script": 41280
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2013-10-23T16:04:23Z",
+      "pushed_at": "2026-12-12T12:03:26Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -1999,7 +2907,11 @@
         "versioning"
       ],
       "aip_tags": [
-        "developer-tools"
+        "build-automation",
+        "continuous-delivery",
+        "git",
+        "maven",
+        "maven-plugin"
       ],
       "languages": [
         "Java"
@@ -2013,6 +2925,16 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 1721,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Java": 263389
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2011-02-13T13:55:14Z",
+      "pushed_at": "2026-12-11T09:54:38Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "akullpp/awesome-java",
@@ -2028,8 +2950,8 @@
       "repository_id": 249617978,
       "name": "github-vscode-theme",
       "url": "https://github.com/primer/github-vscode-theme",
-      "description": "Public GitHub software project in Developer Tools.",
-      "github_description": "",
+      "description": "GitHub's VS Code themes",
+      "github_description": "GitHub's VS Code themes",
       "category": "Developer Tools",
       "topics": [
         "dark",
@@ -2052,16 +2974,28 @@
         "theme",
         "vscode"
       ],
-      "languages": [],
+      "languages": [
+        "JavaScript"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-06T11:50:08Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 2058,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "JavaScript": 39732
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2020-03-24T05:07:30Z",
+      "pushed_at": "2026-12-11T07:05:54Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -2077,8 +3011,8 @@
       "repository_id": 217990741,
       "name": "gitmux",
       "url": "https://github.com/arl/gitmux",
-      "description": "Public GitHub software project in Developer Tools.",
-      "github_description": "",
+      "description": ":computer: Git in your tmux status bar",
+      "github_description": ":computer: Git in your tmux status bar",
       "category": "Developer Tools",
       "topics": [
         "bash",
@@ -2092,7 +3026,9 @@
         "cli",
         "fish",
         "git",
-        "tmux"
+        "tmux",
+        "tmux-status",
+        "zsh"
       ],
       "aip_tags": [
         "bash",
@@ -2101,16 +3037,30 @@
         "git",
         "tmux"
       ],
-      "languages": [],
+      "languages": [
+        "Go",
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-06T15:34:16Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 803,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Go": 54988,
+        "Shell": 2122
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2019-10-28T07:38:40Z",
+      "pushed_at": "2026-11-08T11:15:19Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -2138,7 +3088,6 @@
         "developer-tools"
       ],
       "aip_tags": [
-        "cli",
         "developer-tools"
       ],
       "languages": [
@@ -2158,6 +3107,21 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 1,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "C": 13781,
+        "Dockerfile": 1428,
+        "Go": 101737,
+        "Liquidsoap": 53478,
+        "Makefile": 2057,
+        "Shell": 3750
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2025-07-08T03:59:00Z",
+      "pushed_at": "2026-10-14T07:01:01Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "avelino/awesome-go",
@@ -2173,8 +3137,8 @@
       "repository_id": 40797633,
       "name": "googler",
       "url": "https://github.com/jarun/googler",
-      "description": "Public GitHub software project in Developer Tools.",
-      "github_description": "",
+      "description": ":mag: Google from the terminal",
+      "github_description": ":mag: Google from the terminal",
       "category": "Developer Tools",
       "topics": [
         "cli",
@@ -2188,7 +3152,13 @@
         "command-line",
         "console",
         "google",
-        "google-news"
+        "google-news",
+        "google-search",
+        "google-site-search",
+        "search",
+        "standalone",
+        "terminal",
+        "web-search"
       ],
       "aip_tags": [
         "cli",
@@ -2197,16 +3167,34 @@
         "google",
         "google-news"
       ],
-      "languages": [],
+      "languages": [
+        "Makefile",
+        "Python",
+        "Roff",
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "GPL-3.0",
+        "name": "GNU General Public License v3.0"
       },
       "status": "active",
       "added_at": "2026-12-06T16:24:55Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 6207,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Makefile": 856,
+        "Python": 140238,
+        "Roff": 11762,
+        "Shell": 4836
+      },
+      "languages_bytes": null,
+      "archived": true,
+      "created_at": "2015-08-16T03:33:02Z",
+      "pushed_at": "2021-11-13T08:09:20Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -2222,8 +3210,8 @@
       "repository_id": 141697449,
       "name": "graphqurl",
       "url": "https://github.com/hasura/graphqurl",
-      "description": "Public GitHub software project in Developer Tools.",
-      "github_description": "",
+      "description": "curl for GraphQL with autocomplete, subscriptions and GraphiQL. Also a dead-simple universal javascript GraphQL client.",
+      "github_description": "curl for GraphQL with autocomplete, subscriptions and GraphiQL. Also a dead-simple universal javascript GraphQL client.",
       "category": "Developer Tools",
       "topics": [
         "autocomplete",
@@ -2237,7 +3225,9 @@
         "cli",
         "curl",
         "graphql",
-        "mutations"
+        "mutations",
+        "query",
+        "subscription"
       ],
       "aip_tags": [
         "autocomplete",
@@ -2246,16 +3236,38 @@
         "graphql",
         "mutations"
       ],
-      "languages": [],
+      "languages": [
+        "Batchfile",
+        "CSS",
+        "HTML",
+        "JavaScript",
+        "Less",
+        "SCSS"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
       },
       "status": "active",
       "added_at": "2026-12-06T16:30:56Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 3376,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Batchfile": 31,
+        "CSS": 84075,
+        "HTML": 1569,
+        "JavaScript": 136839,
+        "Less": 98,
+        "SCSS": 38046
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2018-07-20T10:15:46Z",
+      "pushed_at": "2025-02-13T17:21:19Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -2292,8 +3304,11 @@
         "self-hosted"
       ],
       "aip_tags": [
-        "cli",
-        "developer-tools"
+        "agent-memory",
+        "ai-agents",
+        "ai-tools",
+        "claude-code",
+        "cli"
       ],
       "languages": [
         "Go",
@@ -2308,6 +3323,17 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 498,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Go": 4804592,
+        "TypeScript": 401
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2026-04-08T20:04:36Z",
+      "pushed_at": "2026-11-27T00:36:22Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "avelino/awesome-go",
@@ -2323,8 +3349,8 @@
       "repository_id": 17026370,
       "name": "has",
       "url": "https://github.com/kdabir/has",
-      "description": "Public GitHub software project in Developer Tools.",
-      "github_description": "",
+      "description": "✅ checks presence of various command line tools and their versions on the path ",
+      "github_description": "✅ checks presence of various command line tools and their versions on the path ",
       "category": "Developer Tools",
       "topics": [
         "bash",
@@ -2338,7 +3364,12 @@
         "check",
         "cli",
         "commands",
-        "hacktoberfest"
+        "hacktoberfest",
+        "hacktoberfest2021",
+        "linux",
+        "macos",
+        "shell",
+        "terminal"
       ],
       "aip_tags": [
         "bash",
@@ -2347,16 +3378,32 @@
         "commands",
         "hacktoberfest"
       ],
-      "languages": [],
+      "languages": [
+        "Dockerfile",
+        "Makefile",
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-06T16:24:55Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 829,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Dockerfile": 13202,
+        "Makefile": 2746,
+        "Shell": 32194
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2014-02-20T16:09:25Z",
+      "pushed_at": "2026-09-11T04:25:13Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -2372,8 +3419,8 @@
       "repository_id": 145160441,
       "name": "horizon-theme-vscode",
       "url": "https://github.com/jolaleye/horizon-theme-vscode",
-      "description": "Public GitHub software project in Developer Tools.",
-      "github_description": "",
+      "description": ":art: A beautifully warm dual theme for Visual Studio Code",
+      "github_description": ":art: A beautifully warm dual theme for Visual Studio Code",
       "category": "Developer Tools",
       "topics": [
         "dark-theme",
@@ -2393,16 +3440,28 @@
         "vscode",
         "vscode-theme"
       ],
-      "languages": [],
+      "languages": [
+        "JavaScript"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-06T14:44:49Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 621,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "JavaScript": 995
+      },
+      "languages_bytes": null,
+      "archived": true,
+      "created_at": "2018-08-17T19:47:10Z",
+      "pushed_at": "2021-11-29T15:08:38Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -2418,8 +3477,8 @@
       "repository_id": 16707319,
       "name": "hr",
       "url": "https://github.com/LuRsT/hr",
-      "description": "Public GitHub software project in Developer Tools.",
-      "github_description": "",
+      "description": " A horizontal :straight_ruler: for your terminal",
+      "github_description": " A horizontal :straight_ruler: for your terminal",
       "category": "Developer Tools",
       "topics": [
         "cli",
@@ -2436,16 +3495,32 @@
         "shell",
         "utils"
       ],
-      "languages": [],
+      "languages": [
+        "Makefile",
+        "Roff",
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-06T16:24:55Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 1304,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Makefile": 256,
+        "Roff": 1894,
+        "Shell": 1417
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2014-02-10T19:54:39Z",
+      "pushed_at": "2025-03-08T15:57:53Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -2461,8 +3536,8 @@
       "repository_id": 14877272,
       "name": "hstr",
       "url": "https://github.com/dvorka/hstr",
-      "description": "Public GitHub software project in Developer Tools.",
-      "github_description": "",
+      "description": "Bash and Zsh shell history TUI suggest box - easily view, navigate, search and manage your command history.",
+      "github_description": "Bash and Zsh shell history TUI suggest box - easily view, navigate, search and manage your command history.",
       "category": "Developer Tools",
       "topics": [
         "bash",
@@ -2476,7 +3551,10 @@
         "c",
         "cli",
         "command-history",
-        "history"
+        "history",
+        "linux",
+        "ubuntu",
+        "zsh"
       ],
       "aip_tags": [
         "bash",
@@ -2485,16 +3563,42 @@
         "command-history",
         "history"
       ],
-      "languages": [],
+      "languages": [
+        "C",
+        "HTML",
+        "M4",
+        "Makefile",
+        "Python",
+        "QMake",
+        "Ruby",
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
       },
       "status": "active",
       "added_at": "2026-12-06T16:24:55Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 4472,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "C": 403709,
+        "HTML": 76690,
+        "M4": 5256,
+        "Makefile": 6083,
+        "Python": 9448,
+        "QMake": 3721,
+        "Ruby": 18728,
+        "Shell": 90639
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2013-12-02T22:47:51Z",
+      "pushed_at": "2026-11-26T23:04:17Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -2530,8 +3634,11 @@
         "prototyping"
       ],
       "aip_tags": [
-        "cli",
-        "developer-tools"
+        "cli-tool",
+        "dependency-manager",
+        "golang",
+        "jar-files",
+        "javalang"
       ],
       "languages": [
         "Go",
@@ -2547,6 +3654,18 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 5,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Go": 126999,
+        "PowerShell": 11167,
+        "Shell": 10504
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2026-06-18T04:33:33Z",
+      "pushed_at": "2026-12-10T10:59:23Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "akullpp/awesome-java",
@@ -2587,7 +3706,11 @@
         "static-analysis"
       ],
       "aip_tags": [
-        "developer-tools"
+        "ci-cd-automation",
+        "code-formatter",
+        "code-quality",
+        "developer-tools",
+        "development-tools"
       ],
       "languages": [
         "Groovy",
@@ -2602,6 +3725,17 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 30,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Groovy": 4438,
+        "Java": 2308782
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2025-07-12T10:40:46Z",
+      "pushed_at": "2026-12-10T06:49:16Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "akullpp/awesome-java",
@@ -2633,9 +3767,8 @@
       ],
       "aip_tags": [
         "cli",
-        "developer-tools",
-        "library",
-        "open-source"
+        "console",
+        "java"
       ],
       "languages": [
         "Batchfile",
@@ -2657,6 +3790,24 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 1817,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Batchfile": 14586,
+        "C": 63867,
+        "CSS": 2921,
+        "Groovy": 5844,
+        "Java": 6273764,
+        "JavaScript": 14171,
+        "Makefile": 11711,
+        "Shell": 26363,
+        "TypeScript": 13217
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2016-05-31T18:00:01Z",
+      "pushed_at": "2026-12-05T09:33:02Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "akullpp/awesome-java",
@@ -2672,8 +3823,8 @@
       "repository_id": 568549346,
       "name": "lazy.nvim",
       "url": "https://github.com/folke/lazy.nvim",
-      "description": "Public GitHub software project in Developer Tools.",
-      "github_description": "",
+      "description": "💤 A modern plugin manager for Neovim",
+      "github_description": "💤 A modern plugin manager for Neovim",
       "category": "Developer Tools",
       "topics": [
         "neovim",
@@ -2696,16 +3847,30 @@
         "package-manager",
         "plugin-manager"
       ],
-      "languages": [],
+      "languages": [
+        "Lua",
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
       },
       "status": "active",
       "added_at": "2026-12-06T17:23:47Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 21944,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Lua": 385446,
+        "Shell": 61
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2022-11-20T21:36:02Z",
+      "pushed_at": "2026-06-29T18:23:04Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -2721,8 +3886,8 @@
       "repository_id": 359171406,
       "name": "lowcharts",
       "url": "https://github.com/juan-leon/lowcharts",
-      "description": "Public GitHub software project in Developer Tools.",
-      "github_description": "",
+      "description": "Tool to draw low-resolution graphs in terminal",
+      "github_description": "Tool to draw low-resolution graphs in terminal",
       "category": "Developer Tools",
       "topics": [
         "analysis",
@@ -2736,7 +3901,10 @@
         "command-line",
         "log",
         "plot",
-        "shell"
+        "shell",
+        "statistics",
+        "stats",
+        "troubleshooting"
       ],
       "aip_tags": [
         "analysis",
@@ -2745,16 +3913,30 @@
         "plot",
         "shell"
       ],
-      "languages": [],
+      "languages": [
+        "Makefile",
+        "Rust"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-06T16:55:47Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 256,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Makefile": 381,
+        "Rust": 116231
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2021-04-18T14:50:09Z",
+      "pushed_at": "2025-12-22T13:27:04Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -2770,8 +3952,8 @@
       "repository_id": 1489961253,
       "name": "Mallette",
       "url": "https://github.com/Colligatio-org/Mallette",
-      "description": "An offline Windows toolbox that formats JSON, tests regular expressions, computes hashes and Base64, and converts timestamps, with no installation and no network calls.",
-      "github_description": "",
+      "description": "Offline developer toolbox for Windows. Free, open-source, GPL-3.0.",
+      "github_description": "Offline developer toolbox for Windows. Free, open-source, GPL-3.0.",
       "category": "Developer Tools",
       "topics": [
         "developer-tools",
@@ -2808,14 +3990,26 @@
       "author_user_id": 234931168,
       "author_login": "Colligatio-org",
       "author_profile_url": "https://github.com/Colligatio-org",
+      "stargazers_count": 0,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "PowerShell": 4053,
+        "Rust": 66667,
+        "Shell": 2350
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2026-12-09T13:51:17Z",
+      "pushed_at": "2026-12-11T14:39:50Z",
       "verification_status": "Owner Verified"
     },
     {
       "repository_id": 44099607,
       "name": "markright",
       "url": "https://github.com/dvcrn/markright",
-      "description": "Public GitHub software project in Developer Tools.",
-      "github_description": "",
+      "description": "➡ Tauri powered markdown editor with live preview",
+      "github_description": "➡ Tauri powered markdown editor with live preview",
       "category": "Developer Tools",
       "topics": [
         "developer-tools"
@@ -2826,16 +4020,38 @@
       "aip_tags": [
         "developer-tools"
       ],
-      "languages": [],
+      "languages": [
+        "Clojure",
+        "CSS",
+        "HTML",
+        "JavaScript",
+        "Rust",
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "GPL-3.0",
+        "name": "GNU General Public License v3.0"
       },
       "status": "active",
       "added_at": "2026-12-12T08:35:19Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 915,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "CSS": 20531,
+        "Clojure": 26478,
+        "HTML": 3015,
+        "JavaScript": 800,
+        "Rust": 3417,
+        "Shell": 232
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2015-10-12T10:08:36Z",
+      "pushed_at": "2025-12-09T00:58:37Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -2851,8 +4067,8 @@
       "repository_id": 46186278,
       "name": "materialshell",
       "url": "https://github.com/carloscuesta/materialshell",
-      "description": "Public GitHub software project in Developer Tools.",
-      "github_description": "",
+      "description": "A material design theme for your terminal. ✨",
+      "github_description": "A material design theme for your terminal. ✨",
       "category": "Developer Tools",
       "topics": [
         "material-design",
@@ -2872,16 +4088,28 @@
         "shell",
         "zsh"
       ],
-      "languages": [],
+      "languages": [
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-06T14:44:49Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 838,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Shell": 1787
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2015-11-14T18:17:42Z",
+      "pushed_at": "2025-12-12T21:06:35Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -2897,8 +4125,8 @@
       "repository_id": 141060161,
       "name": "mcfly",
       "url": "https://github.com/cantino/mcfly",
-      "description": "Public GitHub software project in Developer Tools.",
-      "github_description": "",
+      "description": "Fly through your shell history. Great Scott!",
+      "github_description": "Fly through your shell history. Great Scott!",
       "category": "Developer Tools",
       "topics": [
         "history",
@@ -2918,16 +4146,34 @@
         "search",
         "shell"
       ],
-      "languages": [],
+      "languages": [
+        "PowerShell",
+        "Ruby",
+        "Rust",
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-06T16:55:47Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 7838,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "PowerShell": 4232,
+        "Ruby": 1062,
+        "Rust": 204175,
+        "Shell": 22381
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2018-07-15T21:37:37Z",
+      "pushed_at": "2026-12-10T23:42:15Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -2943,8 +4189,8 @@
       "repository_id": 378088544,
       "name": "mini.nvim",
       "url": "https://github.com/nvim-mini/mini.nvim",
-      "description": "Public GitHub software project in Developer Tools.",
-      "github_description": "",
+      "description": "Library of 45+ independent Lua modules improving Neovim experience with minimal effort",
+      "github_description": "Library of 45+ independent Lua modules improving Neovim experience with minimal effort",
       "category": "Developer Tools",
       "topics": [
         "lua",
@@ -2964,16 +4210,34 @@
         "neovim",
         "neovim-plugin"
       ],
-      "languages": [],
+      "languages": [
+        "Lua",
+        "Makefile",
+        "Shell",
+        "Vim Script"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-06T17:23:47Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 9707,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Lua": 6348961,
+        "Makefile": 2061,
+        "Shell": 10773,
+        "Vim Script": 399
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2021-06-18T08:43:57Z",
+      "pushed_at": "2026-12-11T17:18:47Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -2989,8 +4253,8 @@
       "repository_id": 86249374,
       "name": "murex",
       "url": "https://github.com/lmorg/murex",
-      "description": "Public GitHub software project in Developer Tools.",
-      "github_description": "",
+      "description": "A smarter shell and scripting environment with advanced features designed for usability, safety and productivity (eg smarter DevOps tooling)",
+      "github_description": "A smarter shell and scripting environment with advanced features designed for usability, safety and productivity (eg smarter DevOps tooling)",
       "category": "Developer Tools",
       "topics": [
         "bash",
@@ -3004,7 +4268,22 @@
         "console",
         "csv",
         "developer-tools",
-        "devops"
+        "devops",
+        "fish",
+        "go",
+        "json",
+        "language",
+        "linux",
+        "macos",
+        "murex",
+        "repl",
+        "scripting",
+        "shell",
+        "sql",
+        "terminal",
+        "tmux",
+        "yaml",
+        "zsh"
       ],
       "aip_tags": [
         "bash",
@@ -3013,16 +4292,44 @@
         "developer-tools",
         "devops"
       ],
-      "languages": [],
+      "languages": [
+        "CSS",
+        "Go",
+        "Go Template",
+        "HTML",
+        "Makefile",
+        "SCSS",
+        "Shell",
+        "Tape",
+        "TypeScript"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "GPL-2.0",
+        "name": "GNU General Public License v2.0"
       },
       "status": "active",
       "added_at": "2026-12-06T10:11:16Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 1931,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "CSS": 6915,
+        "Go": 2263611,
+        "Go Template": 21631,
+        "HTML": 10367,
+        "Makefile": 4893,
+        "SCSS": 6662,
+        "Shell": 4024,
+        "Tape": 21350,
+        "TypeScript": 8228
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2017-03-26T17:01:02Z",
+      "pushed_at": "2026-11-10T18:06:22Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -3038,8 +4345,8 @@
       "repository_id": 209799228,
       "name": "navi",
       "url": "https://github.com/denisidoro/navi",
-      "description": "Public GitHub software project in Developer Tools.",
-      "github_description": "",
+      "description": "An interactive cheatsheet tool for the command-line",
+      "github_description": "An interactive cheatsheet tool for the command-line",
       "category": "Developer Tools",
       "topics": [
         "bash",
@@ -3053,7 +4360,11 @@
         "cheatsheets",
         "cli",
         "command-line",
-        "rust"
+        "rust",
+        "shell",
+        "snippet",
+        "snippets",
+        "terminal"
       ],
       "aip_tags": [
         "bash",
@@ -3062,16 +4373,38 @@
         "command-line",
         "rust"
       ],
-      "languages": [],
+      "languages": [
+        "Elvish",
+        "Makefile",
+        "Nushell",
+        "PowerShell",
+        "Rust",
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
       },
       "status": "active",
       "added_at": "2026-12-06T16:24:55Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 17934,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Elvish": 704,
+        "Makefile": 181,
+        "Nushell": 1008,
+        "PowerShell": 1895,
+        "Rust": 115136,
+        "Shell": 42148
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2019-09-20T13:38:20Z",
+      "pushed_at": "2026-10-16T11:52:42Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -3087,8 +4420,8 @@
       "repository_id": 13143215,
       "name": "ngs",
       "url": "https://github.com/ngs-lang/ngs",
-      "description": "Public GitHub software project in Developer Tools.",
-      "github_description": "",
+      "description": "Next Generation Shell (NGS)",
+      "github_description": "Next Generation Shell (NGS)",
       "category": "Developer Tools",
       "topics": [
         "programming-language",
@@ -3102,16 +4435,48 @@
         "programming-language",
         "shell"
       ],
-      "languages": [],
+      "languages": [
+        "Awk",
+        "C",
+        "CMake",
+        "CSS",
+        "Dockerfile",
+        "HTML",
+        "JavaScript",
+        "Makefile",
+        "sed",
+        "Shell",
+        "Vim Script"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "GPL-3.0",
+        "name": "GNU General Public License v3.0"
       },
       "status": "active",
       "added_at": "2026-12-06T10:11:16Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 1523,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Awk": 511,
+        "C": 349104,
+        "CMake": 6262,
+        "CSS": 4395,
+        "Dockerfile": 568,
+        "HTML": 13102,
+        "JavaScript": 10495,
+        "Makefile": 1263,
+        "Shell": 6319,
+        "Vim Script": 10844,
+        "sed": 1735
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2013-09-27T06:33:02Z",
+      "pushed_at": "2026-12-12T04:07:16Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -3127,8 +4492,8 @@
       "repository_id": 66150122,
       "name": "nnn",
       "url": "https://github.com/jarun/nnn",
-      "description": "Public GitHub software project in Developer Tools.",
-      "github_description": "",
+      "description": "n³ The unorthodox terminal file manager",
+      "github_description": "n³ The unorthodox terminal file manager",
       "category": "Developer Tools",
       "topics": [
         "android",
@@ -3142,7 +4507,22 @@
         "batch-rename",
         "c",
         "cli",
-        "command-line"
+        "command-line",
+        "developer-tools",
+        "disk-usage",
+        "file-manager",
+        "file-preview",
+        "file-search",
+        "filesystem",
+        "launcher",
+        "multi-platform",
+        "ncurses",
+        "productivity",
+        "raspberry-pi",
+        "terminal",
+        "tui",
+        "vim",
+        "wsl"
       ],
       "aip_tags": [
         "android",
@@ -3151,16 +4531,44 @@
         "cli",
         "command-line"
       ],
-      "languages": [],
+      "languages": [
+        "AppleScript",
+        "C",
+        "C++",
+        "Elvish",
+        "Makefile",
+        "Nushell",
+        "Python",
+        "Roff",
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "BSD-2-Clause",
+        "name": "BSD 2-Clause \"Simplified\" License"
       },
       "status": "active",
       "added_at": "2026-12-06T16:55:47Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 22176,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "AppleScript": 336,
+        "C": 436011,
+        "C++": 9294,
+        "Elvish": 922,
+        "Makefile": 19862,
+        "Nushell": 1288,
+        "Python": 10629,
+        "Roff": 23522,
+        "Shell": 238333
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2016-08-20T14:10:14Z",
+      "pushed_at": "2026-12-10T14:27:43Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -3176,8 +4584,8 @@
       "repository_id": 186024298,
       "name": "nushell",
       "url": "https://github.com/nushell/nushell",
-      "description": "Public GitHub software project in Developer Tools.",
-      "github_description": "",
+      "description": "A new type of shell",
+      "github_description": "A new type of shell",
       "category": "Developer Tools",
       "topics": [
         "nushell",
@@ -3194,16 +4602,44 @@
         "rust",
         "shell"
       ],
-      "languages": [],
+      "languages": [
+        "Batchfile",
+        "Dockerfile",
+        "JavaScript",
+        "Nix",
+        "Nushell",
+        "PowerShell",
+        "Python",
+        "Rust",
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-06T10:11:16Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 41298,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Batchfile": 765,
+        "Dockerfile": 4148,
+        "JavaScript": 5557,
+        "Nix": 10055,
+        "Nushell": 487392,
+        "PowerShell": 989,
+        "Python": 8421,
+        "Rust": 18972779,
+        "Shell": 3955
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2019-05-10T16:59:42Z",
+      "pushed_at": "2026-12-10T20:55:43Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -3219,8 +4655,8 @@
       "repository_id": 926948796,
       "name": "nvim-plug",
       "url": "https://github.com/wsdjeg/nvim-plug",
-      "description": "Public GitHub software project in Developer Tools.",
-      "github_description": "",
+      "description": "simple neovim plugin manager written in Lua",
+      "github_description": "simple neovim plugin manager written in Lua",
       "category": "Developer Tools",
       "topics": [
         "neovim-plugin"
@@ -3231,16 +4667,30 @@
       "aip_tags": [
         "neovim-plugin"
       ],
-      "languages": [],
+      "languages": [
+        "Lua",
+        "Makefile"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "GPL-3.0",
+        "name": "GNU General Public License v3.0"
       },
       "status": "active",
       "added_at": "2026-12-06T17:23:47Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 36,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Lua": 134177,
+        "Makefile": 1576
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2025-02-04T06:14:02Z",
+      "pushed_at": "2026-11-15T18:17:05Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -3256,8 +4706,8 @@
       "repository_id": 28838598,
       "name": "oksh",
       "url": "https://github.com/ibara/oksh",
-      "description": "Public GitHub software project in Developer Tools.",
-      "github_description": "",
+      "description": "Portable OpenBSD ksh, based on the Public Domain Korn Shell (pdksh).",
+      "github_description": "Portable OpenBSD ksh, based on the Public Domain Korn Shell (pdksh).",
       "category": "Developer Tools",
       "topics": [
         "bsd",
@@ -3271,7 +4721,10 @@
         "c",
         "kornshell",
         "ksh",
-        "openbsd"
+        "openbsd",
+        "shell",
+        "unix",
+        "unix-shell"
       ],
       "aip_tags": [
         "bsd",
@@ -3280,7 +4733,10 @@
         "ksh",
         "openbsd"
       ],
-      "languages": [],
+      "languages": [
+        "C",
+        "Roff"
+      ],
       "license": {
         "spdx_id": "Unknown",
         "name": "Unknown"
@@ -3290,6 +4746,17 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 467,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "C": 638514,
+        "Roff": 324745
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2015-01-06T00:17:06Z",
+      "pushed_at": "2026-06-10T21:50:31Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -3305,8 +4772,8 @@
       "repository_id": 296782416,
       "name": "paq-nvim",
       "url": "https://github.com/savq/paq-nvim",
-      "description": "Public GitHub software project in Developer Tools.",
-      "github_description": "",
+      "description": "🌚  Neovim package manager",
+      "github_description": "🌚  Neovim package manager",
       "category": "Developer Tools",
       "topics": [
         "lua",
@@ -3326,16 +4793,30 @@
         "nvim",
         "package-manager"
       ],
-      "languages": [],
+      "languages": [
+        "Lua",
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-06T17:23:47Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 703,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Lua": 22338,
+        "Shell": 839
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2020-09-19T03:58:13Z",
+      "pushed_at": "2025-03-30T18:56:24Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -3351,8 +4832,8 @@
       "repository_id": 34887588,
       "name": "PathPicker",
       "url": "https://github.com/meta/PathPicker",
-      "description": "Public GitHub software project in Developer Tools.",
-      "github_description": "",
+      "description": "PathPicker accepts a wide range of input -- output from git commands, grep results, searches -- pretty much anything. After parsing the input, PathPicker presents you with a nice UI to select which files you're interested in. After that you can open them in your favorite editor or execute arbitrary commands.",
+      "github_description": "PathPicker accepts a wide range of input -- output from git commands, grep results, searches -- pretty much anything. After parsing the input, PathPicker presents you with a nice UI to select which files you're interested in. After that you can open them in your favorite editor or execute arbitrary commands.",
       "category": "Developer Tools",
       "topics": [
         "developer-tools"
@@ -3363,16 +4844,36 @@
       "aip_tags": [
         "developer-tools"
       ],
-      "languages": [],
+      "languages": [
+        "CSS",
+        "HTML",
+        "Python",
+        "Ruby",
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-06T17:58:51Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 5239,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "CSS": 5628,
+        "HTML": 9289,
+        "Python": 132510,
+        "Ruby": 859,
+        "Shell": 5368
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2015-05-01T03:05:54Z",
+      "pushed_at": "2024-09-05T13:30:40Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -3388,8 +4889,8 @@
       "repository_id": 624056503,
       "name": "pckr.nvim",
       "url": "https://github.com/lewis6991/pckr.nvim",
-      "description": "Public GitHub software project in Developer Tools.",
-      "github_description": "",
+      "description": "Spiritual successor of https://github.com/wbthomason/packer.nvim",
+      "github_description": "Spiritual successor of https://github.com/wbthomason/packer.nvim",
       "category": "Developer Tools",
       "topics": [
         "lua",
@@ -3406,16 +4907,30 @@
         "neovim",
         "neovim-plugin"
       ],
-      "languages": [],
+      "languages": [
+        "Lua",
+        "Makefile"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-06T17:23:47Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 346,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Lua": 112998,
+        "Makefile": 2708
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2023-04-05T16:47:05Z",
+      "pushed_at": "2025-09-25T15:38:30Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -3431,8 +4946,8 @@
       "repository_id": 97327283,
       "name": "pdd",
       "url": "https://github.com/jarun/pdd",
-      "description": "Public GitHub software project in Developer Tools.",
-      "github_description": "",
+      "description": ":date: Tiny date, time diff calculator with piggybacked timers",
+      "github_description": ":date: Tiny date, time diff calculator with piggybacked timers",
       "category": "Developer Tools",
       "topics": [
         "calculator",
@@ -3446,7 +4961,12 @@
         "cli",
         "command-line",
         "console",
-        "countdown-timer"
+        "countdown-timer",
+        "date-time",
+        "datetime",
+        "stopwatch",
+        "terminal",
+        "timer"
       ],
       "aip_tags": [
         "calculator",
@@ -3455,16 +4975,34 @@
         "console",
         "countdown-timer"
       ],
-      "languages": [],
+      "languages": [
+        "Makefile",
+        "Python",
+        "Roff",
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "GPL-3.0",
+        "name": "GNU General Public License v3.0"
       },
       "status": "active",
       "added_at": "2026-12-06T17:58:51Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 405,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Makefile": 1236,
+        "Python": 24742,
+        "Roff": 4467,
+        "Shell": 1872
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2017-07-15T16:12:46Z",
+      "pushed_at": "2026-10-31T14:47:59Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -3480,8 +5018,8 @@
       "repository_id": 752176193,
       "name": "pear",
       "url": "https://github.com/holepunchto/pear",
-      "description": "Public GitHub software project in Developer Tools.",
-      "github_description": "",
+      "description": "Peer-to-Peer (P2P) Install & Deploy CLI",
+      "github_description": "Peer-to-Peer (P2P) Install & Deploy CLI",
       "category": "Developer Tools",
       "topics": [
         "developer-tools"
@@ -3492,16 +5030,34 @@
       "aip_tags": [
         "developer-tools"
       ],
-      "languages": [],
+      "languages": [
+        "Batchfile",
+        "JavaScript",
+        "PowerShell",
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
       },
       "status": "active",
       "added_at": "2026-12-06T17:18:47Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 440,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Batchfile": 485,
+        "JavaScript": 405164,
+        "PowerShell": 506,
+        "Shell": 387
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2024-02-03T08:52:07Z",
+      "pushed_at": "2026-12-11T17:28:51Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -3517,8 +5073,8 @@
       "repository_id": 1418453,
       "name": "percol",
       "url": "https://github.com/mooz/percol",
-      "description": "Public GitHub software project in Developer Tools.",
-      "github_description": "",
+      "description": "adds flavor of interactive filtering to the traditional pipe concept of UNIX shell",
+      "github_description": "adds flavor of interactive filtering to the traditional pipe concept of UNIX shell",
       "category": "Developer Tools",
       "topics": [
         "developer-tools"
@@ -3529,7 +5085,11 @@
       "aip_tags": [
         "developer-tools"
       ],
-      "languages": [],
+      "languages": [
+        "Emacs Lisp",
+        "Python",
+        "Shell"
+      ],
       "license": {
         "spdx_id": "Unknown",
         "name": "Unknown"
@@ -3539,6 +5099,18 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 3317,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Emacs Lisp": 560,
+        "Python": 86030,
+        "Shell": 6719
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2011-02-27T17:08:29Z",
+      "pushed_at": "2023-12-30T17:17:12Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -3554,8 +5126,8 @@
       "repository_id": 1147458609,
       "name": "pgplan",
       "url": "https://github.com/JacobArthurs/pgplan",
-      "description": "Public GitHub software project in Developer Tools.",
-      "github_description": "",
+      "description": "Compare and analyze PostgreSQL EXPLAIN plans from the CLI",
+      "github_description": "Compare and analyze PostgreSQL EXPLAIN plans from the CLI",
       "category": "Developer Tools",
       "topics": [
         "cli",
@@ -3569,7 +5141,9 @@
         "cobra",
         "database",
         "developer-tools",
-        "golang"
+        "golang",
+        "postgresql",
+        "query-optimization"
       ],
       "aip_tags": [
         "cli",
@@ -3578,16 +5152,28 @@
         "developer-tools",
         "golang"
       ],
-      "languages": [],
+      "languages": [
+        "Go"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-12T08:17:19Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 13,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Go": 157303
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2026-02-01T19:21:05Z",
+      "pushed_at": "2026-10-04T23:27:33Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -3603,8 +5189,8 @@
       "repository_id": 170973361,
       "name": "pgsh",
       "url": "https://github.com/sastraxi/pgsh",
-      "description": "Public GitHub software project in Developer Tools.",
-      "github_description": "",
+      "description": "Branch your PostgreSQL Database like Git",
+      "github_description": "Branch your PostgreSQL Database like Git",
       "category": "Developer Tools",
       "topics": [
         "dotenv",
@@ -3627,16 +5213,30 @@
         "postgresql",
         "psql"
       ],
-      "languages": [],
+      "languages": [
+        "JavaScript",
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-12T08:17:19Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 653,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "JavaScript": 134446,
+        "Shell": 283
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2019-02-16T06:59:55Z",
+      "pushed_at": "2023-01-11T02:40:07Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -3684,10 +5284,11 @@
         "subcommands"
       ],
       "aip_tags": [
-        "cli",
-        "developer-tools",
-        "library",
-        "open-source"
+        "annotations",
+        "ansi",
+        "ansi-colors",
+        "argument-parsing",
+        "autocomplete"
       ],
       "languages": [
         "Groovy",
@@ -3706,6 +5307,21 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 5467,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Groovy": 76787,
+        "HTML": 2925,
+        "Java": 4654985,
+        "Kotlin": 25214,
+        "Scala": 6012,
+        "Shell": 91267
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2017-02-01T16:38:41Z",
+      "pushed_at": "2026-08-16T07:51:55Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "akullpp/awesome-java",
@@ -3721,8 +5337,8 @@
       "repository_id": 1038558874,
       "name": "plugin-addict.nvim",
       "url": "https://github.com/piersolenski/plugin-addict.nvim",
-      "description": "Public GitHub software project in Developer Tools.",
-      "github_description": "",
+      "description": "For those who just can't help themselves",
+      "github_description": "For those who just can't help themselves",
       "category": "Developer Tools",
       "topics": [
         "lua",
@@ -3736,7 +5352,9 @@
         "neovim",
         "neovim-plugin",
         "nvim",
-        "nvim-lua"
+        "nvim-lua",
+        "nvim-plugin",
+        "plugin-manager"
       ],
       "aip_tags": [
         "lua",
@@ -3745,16 +5363,30 @@
         "nvim",
         "nvim-lua"
       ],
-      "languages": [],
+      "languages": [
+        "Lua",
+        "Makefile"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "WTFPL",
+        "name": "Do What The F*ck You Want To Public License"
       },
       "status": "active",
       "added_at": "2026-12-06T17:23:47Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 15,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Lua": 1156,
+        "Makefile": 105
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2025-08-15T12:31:09Z",
+      "pushed_at": "2025-11-03T10:44:22Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -3770,8 +5402,8 @@
       "repository_id": 78566876,
       "name": "prettier-vscode",
       "url": "https://github.com/prettier/prettier-vscode",
-      "description": "Public GitHub software project in Developer Tools.",
-      "github_description": "",
+      "description": "Visual Studio Code extension for Prettier",
+      "github_description": "Visual Studio Code extension for Prettier",
       "category": "Developer Tools",
       "topics": [
         "formatter",
@@ -3791,16 +5423,44 @@
         "visual-studio-code",
         "visual-studio-code-extension"
       ],
-      "languages": [],
+      "languages": [
+        "CSS",
+        "Dockerfile",
+        "Handlebars",
+        "HTML",
+        "JavaScript",
+        "PHP",
+        "SCSS",
+        "TypeScript",
+        "Vue"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-06T18:36:20Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 5521,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "CSS": 59,
+        "Dockerfile": 486,
+        "HTML": 432,
+        "Handlebars": 221,
+        "JavaScript": 32814,
+        "PHP": 904,
+        "SCSS": 237,
+        "TypeScript": 126971,
+        "Vue": 70
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2017-01-10T19:34:28Z",
+      "pushed_at": "2026-06-03T17:47:39Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -3816,8 +5476,8 @@
       "repository_id": 1173522,
       "name": "prezto",
       "url": "https://github.com/sorin-ionescu/prezto",
-      "description": "Public GitHub software project in Developer Tools.",
-      "github_description": "",
+      "description": "The configuration framework for Zsh",
+      "github_description": "The configuration framework for Zsh",
       "category": "Developer Tools",
       "topics": [
         "cli",
@@ -3831,7 +5491,13 @@
         "framework",
         "plugin-framewoek",
         "plugin-manager",
-        "prezto"
+        "prezto",
+        "shell",
+        "terminal",
+        "theme",
+        "zsh",
+        "zsh-configuration",
+        "zsh-plugin-manager"
       ],
       "aip_tags": [
         "cli",
@@ -3840,16 +5506,28 @@
         "plugin-manager",
         "prezto"
       ],
-      "languages": [],
+      "languages": [
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-06T18:33:16Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 14589,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Shell": 141341
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2010-12-16T08:07:04Z",
+      "pushed_at": "2026-11-19T10:28:05Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -3865,8 +5543,8 @@
       "repository_id": 124936754,
       "name": "q",
       "url": "https://github.com/cal2195/q",
-      "description": "Public GitHub software project in Developer Tools.",
-      "github_description": "",
+      "description": "q - vim like macro registers for your bash and zsh shell!",
+      "github_description": "q - vim like macro registers for your bash and zsh shell!",
       "category": "Developer Tools",
       "topics": [
         "bash",
@@ -3880,7 +5558,11 @@
         "bashrc",
         "bookmarks",
         "directories",
-        "registers"
+        "registers",
+        "shell",
+        "vim",
+        "zsh",
+        "zshrc"
       ],
       "aip_tags": [
         "bash",
@@ -3889,16 +5571,28 @@
         "directories",
         "registers"
       ],
-      "languages": [],
+      "languages": [
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-06T17:58:51Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 71,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Shell": 8085
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2018-03-12T18:57:10Z",
+      "pushed_at": "2020-04-29T10:08:39Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -3914,8 +5608,8 @@
       "repository_id": 16213024,
       "name": "rc",
       "url": "https://github.com/rakitzis/rc",
-      "description": "Public GitHub software project in Developer Tools.",
-      "github_description": "",
+      "description": "rc shell -- independent re-implementation for Unix of the Plan 9 shell (from circa 1992)",
+      "github_description": "rc shell -- independent re-implementation for Unix of the Plan 9 shell (from circa 1992)",
       "category": "Developer Tools",
       "topics": [
         "developer-tools"
@@ -3926,16 +5620,34 @@
       "aip_tags": [
         "developer-tools"
       ],
-      "languages": [],
+      "languages": [
+        "C",
+        "Makefile",
+        "Roff",
+        "Yacc"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "NOASSERTION",
+        "name": "Other"
       },
       "status": "active",
       "added_at": "2026-12-06T10:11:16Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 334,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "C": 299401,
+        "Makefile": 4107,
+        "Roff": 55268,
+        "Yacc": 5661
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2014-01-24T18:31:00Z",
+      "pushed_at": "2026-04-24T20:05:08Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -3974,7 +5686,11 @@
         "static-analysis"
       ],
       "aip_tags": [
-        "developer-tools"
+        "agent",
+        "asm",
+        "bytecode",
+        "bytecode-engineering",
+        "bytecode-manipulation"
       ],
       "languages": [
         "CSS",
@@ -3989,6 +5705,17 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 7511,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "CSS": 194511,
+        "Java": 9626549
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2017-07-27T06:01:10Z",
+      "pushed_at": "2026-12-12T03:28:17Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "akullpp/awesome-java",
@@ -4004,8 +5731,8 @@
       "repository_id": 53631945,
       "name": "ripgrep",
       "url": "https://github.com/BurntSushi/ripgrep",
-      "description": "Public GitHub software project in Developer Tools.",
-      "github_description": "",
+      "description": "ripgrep recursively searches directories for a regex pattern while respecting your gitignore",
+      "github_description": "ripgrep recursively searches directories for a regex pattern while respecting your gitignore",
       "category": "Developer Tools",
       "topics": [
         "cli",
@@ -4019,7 +5746,12 @@
         "command-line",
         "command-line-tool",
         "gitignore",
-        "grep"
+        "grep",
+        "recursively-search",
+        "regex",
+        "ripgrep",
+        "rust",
+        "search"
       ],
       "aip_tags": [
         "cli",
@@ -4028,16 +5760,38 @@
         "gitignore",
         "grep"
       ],
-      "languages": [],
+      "languages": [
+        "Lua",
+        "Python",
+        "Roff",
+        "Ruby",
+        "Rust",
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "Unlicense",
+        "name": "The Unlicense"
       },
       "status": "active",
       "added_at": "2026-12-06T17:58:51Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 71006,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Lua": 192,
+        "Python": 47804,
+        "Roff": 14448,
+        "Ruby": 804,
+        "Rust": 1989897,
+        "Shell": 37649
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2016-03-11T02:02:33Z",
+      "pushed_at": "2026-11-24T14:57:01Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -4053,8 +5807,8 @@
       "repository_id": 662550061,
       "name": "rocks.nvim",
       "url": "https://github.com/lumen-oss/rocks.nvim",
-      "description": "Public GitHub software project in Developer Tools.",
-      "github_description": "",
+      "description": "🌒 Neovim plugin management inspired by Cargo, powered by luarocks",
+      "github_description": "🌒 Neovim plugin management inspired by Cargo, powered by luarocks",
       "category": "Developer Tools",
       "topics": [
         "lua",
@@ -4068,7 +5822,10 @@
         "luarocks",
         "neovim",
         "neovim-plugin",
-        "nvim"
+        "nvim",
+        "package-manager",
+        "plugin",
+        "plugin-manager"
       ],
       "aip_tags": [
         "lua",
@@ -4077,16 +5834,34 @@
         "neovim-plugin",
         "nvim"
       ],
-      "languages": [],
+      "languages": [
+        "Lua",
+        "Makefile",
+        "Nix",
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "GPL-3.0",
+        "name": "GNU General Public License v3.0"
       },
       "status": "active",
       "added_at": "2026-12-06T17:23:47Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 1074,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Lua": 225764,
+        "Makefile": 270,
+        "Nix": 8924,
+        "Shell": 38
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2023-07-05T11:24:40Z",
+      "pushed_at": "2026-12-07T23:27:06Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -4102,8 +5877,8 @@
       "repository_id": 67890747,
       "name": "shell-plus-plus",
       "url": "https://github.com/alexst07/shell-plus-plus",
-      "description": "Public GitHub software project in Developer Tools.",
-      "github_description": "",
+      "description": "A friendly and modern functional object oriented language for shell script.",
+      "github_description": "A friendly and modern functional object oriented language for shell script.",
       "category": "Developer Tools",
       "topics": [
         "command-line",
@@ -4117,7 +5892,12 @@
         "glob",
         "glob-pattern",
         "language",
-        "programming-language"
+        "programming-language",
+        "scripting-language",
+        "shell",
+        "shell-script",
+        "shellscript",
+        "terminal"
       ],
       "aip_tags": [
         "command-line",
@@ -4126,16 +5906,36 @@
         "language",
         "programming-language"
       ],
-      "languages": [],
+      "languages": [
+        "C",
+        "C++",
+        "CMake",
+        "Dockerfile",
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
       },
       "status": "active",
       "added_at": "2026-12-06T10:11:16Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 176,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "C": 1759,
+        "C++": 848798,
+        "CMake": 22305,
+        "Dockerfile": 613,
+        "Shell": 83898
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2016-09-10T19:40:08Z",
+      "pushed_at": "2026-11-01T20:59:27Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -4151,8 +5951,8 @@
       "repository_id": 114133530,
       "name": "shenv",
       "url": "https://github.com/shenv/shenv",
-      "description": "Public GitHub software project in Developer Tools.",
-      "github_description": "",
+      "description": "Simple shell version management ",
+      "github_description": "Simple shell version management ",
       "category": "Developer Tools",
       "topics": [
         "environment",
@@ -4172,16 +5972,34 @@
         "shell",
         "version"
       ],
-      "languages": [],
+      "languages": [
+        "JavaScript",
+        "Makefile",
+        "Shell",
+        "Vim Script"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-06T10:11:16Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 50,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "JavaScript": 59,
+        "Makefile": 332,
+        "Shell": 173078,
+        "Vim Script": 35
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2017-12-13T14:53:18Z",
+      "pushed_at": "2026-10-23T12:32:59Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -4197,8 +6015,8 @@
       "repository_id": 13913404,
       "name": "shml",
       "url": "https://github.com/odb/shml",
-      "description": "Public GitHub software project in Developer Tools.",
-      "github_description": "",
+      "description": "SHell Markup Language | Style Framework for The Terminal",
+      "github_description": "SHell Markup Language | Style Framework for The Terminal",
       "category": "Developer Tools",
       "topics": [
         "ansi-colors",
@@ -4212,7 +6030,9 @@
         "bash",
         "bash-script",
         "emojis",
-        "icons"
+        "icons",
+        "shell",
+        "shml"
       ],
       "aip_tags": [
         "ansi-colors",
@@ -4221,16 +6041,30 @@
         "emojis",
         "icons"
       ],
-      "languages": [],
+      "languages": [
+        "Makefile",
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-06T17:58:51Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 448,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Makefile": 1725,
+        "Shell": 32601
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2013-10-28T00:48:12Z",
+      "pushed_at": "2019-01-25T08:10:20Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -4274,8 +6108,11 @@
         "token-optimization"
       ],
       "aip_tags": [
-        "cli",
-        "developer-tools"
+        "agent-skills",
+        "ai-agents",
+        "anthropic",
+        "claude-code",
+        "claude-code-plugin"
       ],
       "languages": [
         "Go",
@@ -4293,6 +6130,20 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 69,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Go": 2461647,
+        "JavaScript": 15772,
+        "Makefile": 7614,
+        "Python": 484926,
+        "Shell": 2595
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2026-06-10T09:51:02Z",
+      "pushed_at": "2026-11-18T13:26:48Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "avelino/awesome-go",
@@ -4338,8 +6189,11 @@
         "yaml"
       ],
       "aip_tags": [
-        "cli",
-        "developer-tools"
+        "ai-coding",
+        "ai-tools",
+        "aider",
+        "claude-code",
+        "cli"
       ],
       "languages": [
         "Go",
@@ -4355,6 +6209,18 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 491,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Go": 937259,
+        "Makefile": 2726,
+        "Shell": 11753
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2026-02-20T04:01:26Z",
+      "pushed_at": "2026-12-02T06:27:47Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "avelino/awesome-go",
@@ -4370,8 +6236,8 @@
       "repository_id": 37274170,
       "name": "snips",
       "url": "https://github.com/srijanshetty/snips",
-      "description": "Public GitHub software project in Developer Tools.",
-      "github_description": "",
+      "description": "Easily stash snippets of text and invoke them when needed",
+      "github_description": "Easily stash snippets of text and invoke them when needed",
       "category": "Developer Tools",
       "topics": [
         "bash",
@@ -4385,7 +6251,16 @@
         "dotfiles",
         "dotfiles-linux",
         "dotfiles-macos",
-        "fuzzy-search"
+        "fuzzy-search",
+        "js",
+        "linux",
+        "npm",
+        "plugin",
+        "shell",
+        "snippets",
+        "snips",
+        "typescript",
+        "zsh"
       ],
       "aip_tags": [
         "bash",
@@ -4394,16 +6269,32 @@
         "dotfiles-macos",
         "fuzzy-search"
       ],
-      "languages": [],
+      "languages": [
+        "JavaScript",
+        "Shell",
+        "TypeScript"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "NOASSERTION",
+        "name": "Other"
       },
       "status": "active",
       "added_at": "2026-12-06T18:44:13Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 84,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "JavaScript": 811,
+        "Shell": 147,
+        "TypeScript": 3112
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2015-06-11T16:59:32Z",
+      "pushed_at": "2024-02-27T15:56:17Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -4419,8 +6310,8 @@
       "repository_id": 38217539,
       "name": "sourcerer",
       "url": "https://github.com/xero/sourcerer",
-      "description": "Public GitHub software project in Developer Tools.",
-      "github_description": "",
+      "description": "read code like a wizard. a 16bit color scheme for hackers",
+      "github_description": "read code like a wizard. a 16bit color scheme for hackers",
       "category": "Developer Tools",
       "topics": [
         "colors",
@@ -4434,7 +6325,12 @@
         "iterm",
         "shell",
         "terminal-colors",
-        "vim"
+        "vim",
+        "vim-colors",
+        "vim-colorscheme",
+        "xdefaults",
+        "xresources",
+        "xterm"
       ],
       "aip_tags": [
         "colors",
@@ -4443,7 +6339,11 @@
         "terminal-colors",
         "vim"
       ],
-      "languages": [],
+      "languages": [
+        "Python",
+        "Shell",
+        "Vim Script"
+      ],
       "license": {
         "spdx_id": "Unknown",
         "name": "Unknown"
@@ -4453,6 +6353,18 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 166,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Python": 6232,
+        "Shell": 2024,
+        "Vim Script": 12521
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2015-06-28T23:04:32Z",
+      "pushed_at": "2018-10-23T03:24:26Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -4468,8 +6380,8 @@
       "repository_id": 2777268,
       "name": "spark",
       "url": "https://github.com/holman/spark",
-      "description": "Public GitHub software project in Developer Tools.",
-      "github_description": "",
+      "description": " ▁▂▃▅▂▇ in your shell.",
+      "github_description": " ▁▂▃▅▂▇ in your shell.",
       "category": "Developer Tools",
       "topics": [
         "developer-tools"
@@ -4480,16 +6392,28 @@
       "aip_tags": [
         "developer-tools"
       ],
-      "languages": [],
+      "languages": [
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-06T18:44:13Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 6062,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Shell": 3601
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2011-11-15T02:51:39Z",
+      "pushed_at": "2022-05-07T10:27:15Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -4505,8 +6429,8 @@
       "repository_id": 1007349242,
       "name": "store.nvim",
       "url": "https://github.com/alex-popov-tech/store.nvim",
-      "description": "Public GitHub software project in Developer Tools.",
-      "github_description": "",
+      "description": "🤖 6200+ neovim plugins database with automatic installation! 🚀",
+      "github_description": "🤖 6200+ neovim plugins database with automatic installation! 🚀",
       "category": "Developer Tools",
       "topics": [
         "lua",
@@ -4529,16 +6453,28 @@
         "nvim",
         "nvim-plugin"
       ],
-      "languages": [],
+      "languages": [
+        "Lua"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-06T17:23:47Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 376,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Lua": 399399
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2025-06-23T21:21:35Z",
+      "pushed_at": "2026-10-27T22:30:50Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -4554,8 +6490,8 @@
       "repository_id": 136728438,
       "name": "td-cli",
       "url": "https://github.com/darrikonn/td-cli",
-      "description": "Public GitHub software project in Developer Tools.",
-      "github_description": "",
+      "description": "A todo command line todo manager ✔️",
+      "github_description": "A todo command line todo manager ✔️",
       "category": "Developer Tools",
       "topics": [
         "td",
@@ -4575,16 +6511,30 @@
         "todo",
         "todolist"
       ],
-      "languages": [],
+      "languages": [
+        "Makefile",
+        "Python"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-07T15:06:59Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 215,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Makefile": 1605,
+        "Python": 93515
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2018-06-09T14:04:21Z",
+      "pushed_at": "2026-04-14T01:50:00Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -4600,8 +6550,8 @@
       "repository_id": 33614304,
       "name": "thefuck",
       "url": "https://github.com/nvbn/thefuck",
-      "description": "Public GitHub software project in Developer Tools.",
-      "github_description": "",
+      "description": "Magnificent app which corrects your previous console command.",
+      "github_description": "Magnificent app which corrects your previous console command.",
       "category": "Developer Tools",
       "topics": [
         "python",
@@ -4615,16 +6565,36 @@
         "python",
         "shell"
       ],
-      "languages": [],
+      "languages": [
+        "Batchfile",
+        "Dockerfile",
+        "PowerShell",
+        "Python",
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-07T15:06:59Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 98207,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Batchfile": 130,
+        "Dockerfile": 754,
+        "PowerShell": 622,
+        "Python": 543910,
+        "Shell": 134
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2015-04-08T15:08:04Z",
+      "pushed_at": "2024-07-19T14:56:13Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -4670,8 +6640,11 @@
         "zed"
       ],
       "aip_tags": [
+        "agy",
+        "ai-agents",
+        "claude-code",
         "cli",
-        "developer-tools"
+        "codex"
       ],
       "languages": [
         "Go",
@@ -4686,6 +6659,17 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 4,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Go": 1495239,
+        "Shell": 179579
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2026-06-12T19:17:08Z",
+      "pushed_at": "2026-11-07T04:41:56Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "avelino/awesome-go",
@@ -4701,8 +6685,8 @@
       "repository_id": 48976785,
       "name": "tldr-sh-client",
       "url": "https://github.com/raylee/tldr-sh-client",
-      "description": "Public GitHub software project in Developer Tools.",
-      "github_description": "",
+      "description": "Simplified and community-driven man pages",
+      "github_description": "Simplified and community-driven man pages",
       "category": "Developer Tools",
       "topics": [
         "shell",
@@ -4716,16 +6700,28 @@
         "shell",
         "tldr"
       ],
-      "languages": [],
+      "languages": [
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-07T15:06:59Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 737,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Shell": 15498
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2016-01-04T05:35:53Z",
+      "pushed_at": "2026-01-27T12:41:19Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -4741,8 +6737,8 @@
       "repository_id": 2475222,
       "name": "up",
       "url": "https://github.com/shannonmoeller/up",
-      "description": "Public GitHub software project in Developer Tools.",
-      "github_description": "",
+      "description": "Quickly navigate to a parent directory via tab-completion.",
+      "github_description": "Quickly navigate to a parent directory via tab-completion.",
       "category": "Developer Tools",
       "topics": [
         "alias",
@@ -4756,7 +6752,9 @@
         "bash",
         "fish",
         "navigation",
-        "shell"
+        "shell",
+        "tab-completion",
+        "zsh"
       ],
       "aip_tags": [
         "alias",
@@ -4765,16 +6763,28 @@
         "navigation",
         "shell"
       ],
-      "languages": [],
+      "languages": [
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-12T08:08:19Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 185,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Shell": 2901
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2011-09-28T13:53:20Z",
+      "pushed_at": "2020-07-26T12:54:45Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -4790,8 +6800,8 @@
       "repository_id": 1381275,
       "name": "vim-colors-solarized",
       "url": "https://github.com/altercation/vim-colors-solarized",
-      "description": "Public GitHub software project in Developer Tools.",
-      "github_description": "",
+      "description": "precision colorscheme for the vim text editor",
+      "github_description": "precision colorscheme for the vim text editor",
       "category": "Developer Tools",
       "topics": [
         "developer-tools"
@@ -4802,7 +6812,9 @@
       "aip_tags": [
         "developer-tools"
       ],
-      "languages": [],
+      "languages": [
+        "Vim Script"
+      ],
       "license": {
         "spdx_id": "Unknown",
         "name": "Unknown"
@@ -4812,6 +6824,16 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 6585,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Vim Script": 53940
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2011-02-18T05:16:38Z",
+      "pushed_at": "2024-04-10T14:44:21Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -4827,8 +6849,8 @@
       "repository_id": 41881900,
       "name": "vscode",
       "url": "https://github.com/microsoft/vscode",
-      "description": "Public GitHub software project in Developer Tools.",
-      "github_description": "",
+      "description": "Visual Studio Code",
+      "github_description": "Visual Studio Code",
       "category": "Developer Tools",
       "topics": [
         "editor",
@@ -4851,16 +6873,118 @@
         "typescript",
         "visual-studio-code"
       ],
-      "languages": [],
+      "languages": [
+        "Batchfile",
+        "C",
+        "C#",
+        "C++",
+        "Clojure",
+        "CoffeeScript",
+        "CSS",
+        "Cuda",
+        "Dart",
+        "Dockerfile",
+        "F#",
+        "Go",
+        "Groovy",
+        "Hack",
+        "Handlebars",
+        "HLSL",
+        "HTML",
+        "Inno Setup",
+        "Java",
+        "JavaScript",
+        "Julia",
+        "Jupyter Notebook",
+        "Less",
+        "Lua",
+        "Makefile",
+        "Mermaid",
+        "Objective-C",
+        "Objective-C++",
+        "Perl",
+        "PHP",
+        "PowerShell",
+        "Pug",
+        "Python",
+        "R",
+        "Raku",
+        "Roff",
+        "Ruby",
+        "Rust",
+        "Scilab",
+        "SCSS",
+        "ShaderLab",
+        "Shell",
+        "Swift",
+        "TeX",
+        "TypeScript",
+        "Visual Basic .NET"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-06T18:29:13Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 195521,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Batchfile": 38819,
+        "C": 818,
+        "C#": 2616,
+        "C++": 150537,
+        "CSS": 3890235,
+        "Clojure": 1206,
+        "CoffeeScript": 590,
+        "Cuda": 3634,
+        "Dart": 324,
+        "Dockerfile": 1117,
+        "F#": 634,
+        "Go": 2102,
+        "Groovy": 3928,
+        "HLSL": 184,
+        "HTML": 709759,
+        "Hack": 16,
+        "Handlebars": 1064,
+        "Inno Setup": 384690,
+        "Java": 1919,
+        "JavaScript": 1160755,
+        "Julia": 940,
+        "Jupyter Notebook": 144501,
+        "Less": 1029,
+        "Lua": 252,
+        "Makefile": 2307,
+        "Mermaid": 1053,
+        "Objective-C": 1387,
+        "Objective-C++": 1387,
+        "PHP": 998,
+        "Perl": 1922,
+        "PowerShell": 164527,
+        "Pug": 654,
+        "Python": 8828,
+        "R": 362,
+        "Raku": 761,
+        "Roff": 351,
+        "Ruby": 3198,
+        "Rust": 1682459,
+        "SCSS": 6732,
+        "Scilab": 202892,
+        "ShaderLab": 330,
+        "Shell": 224070,
+        "Swift": 284,
+        "TeX": 1602,
+        "TypeScript": 259199628,
+        "Visual Basic .NET": 893
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2015-09-03T20:23:38Z",
+      "pushed_at": "2026-12-12T11:49:52Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -4876,8 +7000,8 @@
       "repository_id": 94149709,
       "name": "vscode-language-babel",
       "url": "https://github.com/michaelgmcd/vscode-language-babel",
-      "description": "Public GitHub software project in Developer Tools.",
-      "github_description": "",
+      "description": "VSCode syntax highlighting for today's JavaScript",
+      "github_description": "VSCode syntax highlighting for today's JavaScript",
       "category": "Developer Tools",
       "topics": [
         "developer-tools"
@@ -4888,16 +7012,32 @@
       "aip_tags": [
         "developer-tools"
       ],
-      "languages": [],
+      "languages": [
+        "HTML",
+        "JavaScript",
+        "TypeScript"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-06T18:36:20Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 133,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "HTML": 386,
+        "JavaScript": 21189,
+        "TypeScript": 844
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2017-06-12T23:33:41Z",
+      "pushed_at": "2023-09-25T15:00:54Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -4925,16 +7065,28 @@
       "aip_tags": [
         "developer-tools"
       ],
-      "languages": [],
+      "languages": [
+        "JavaScript"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-06T18:36:20Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 5946,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "JavaScript": 1566
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2017-05-04T21:49:33Z",
+      "pushed_at": "2026-03-30T18:43:15Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -4950,8 +7102,8 @@
       "repository_id": 228652936,
       "name": "wenyan-lang-vscode",
       "url": "https://github.com/antfu/wenyan-lang-vscode",
-      "description": "Public GitHub software project in Developer Tools.",
-      "github_description": "",
+      "description": "文言 Wenyan Lang for VS Code",
+      "github_description": "文言 Wenyan Lang for VS Code",
       "category": "Developer Tools",
       "topics": [
         "language",
@@ -4974,16 +7126,30 @@
         "wenyan",
         "wenyan-lang"
       ],
-      "languages": [],
+      "languages": [
+        "JavaScript",
+        "TypeScript"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-06T18:36:20Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 298,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "JavaScript": 1190,
+        "TypeScript": 21618
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2019-12-17T16:05:34Z",
+      "pushed_at": "2022-12-10T12:25:33Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -4999,8 +7165,8 @@
       "repository_id": 77032655,
       "name": "xcprofiler",
       "url": "https://github.com/giginet/xcprofiler",
-      "description": "Public GitHub software project in Developer Tools.",
-      "github_description": "",
+      "description": ":chart_with_upwards_trend: CLI to profile compilation time of Swift project",
+      "github_description": ":chart_with_upwards_trend: CLI to profile compilation time of Swift project",
       "category": "Developer Tools",
       "topics": [
         "developer-tools"
@@ -5011,16 +7177,28 @@
       "aip_tags": [
         "developer-tools"
       ],
-      "languages": [],
+      "languages": [
+        "Ruby"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-06T19:04:14Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 343,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Ruby": 36990
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2016-12-21T08:25:30Z",
+      "pushed_at": "2019-10-11T07:34:17Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -5036,8 +7214,8 @@
       "repository_id": 22361,
       "name": "xiki",
       "url": "https://github.com/trogdoro/xiki",
-      "description": "Public GitHub software project in Developer Tools.",
-      "github_description": "",
+      "description": "A shell console with GUI features",
+      "github_description": "A shell console with GUI features",
       "category": "Developer Tools",
       "topics": [
         "developer-tools"
@@ -5048,16 +7226,42 @@
       "aip_tags": [
         "developer-tools"
       ],
-      "languages": [],
+      "languages": [
+        "Dockerfile",
+        "Emacs Lisp",
+        "HTML",
+        "JavaScript",
+        "Python",
+        "Ruby",
+        "Shell",
+        "Vim Script"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "NOASSERTION",
+        "name": "Other"
       },
       "status": "active",
       "added_at": "2026-12-07T15:06:59Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 3747,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Dockerfile": 295,
+        "Emacs Lisp": 47861,
+        "HTML": 2922,
+        "JavaScript": 8194,
+        "Python": 12196,
+        "Ruby": 1608159,
+        "Shell": 21455,
+        "Vim Script": 639
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2008-06-05T01:03:11Z",
+      "pushed_at": "2020-01-03T07:11:19Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -5073,8 +7277,8 @@
       "repository_id": 342030057,
       "name": "xplr",
       "url": "https://github.com/sayanarijit/xplr",
-      "description": "Public GitHub software project in Developer Tools.",
-      "github_description": "",
+      "description": "A hackable, minimal, fast TUI file explorer",
+      "github_description": "A hackable, minimal, fast TUI file explorer",
       "category": "Developer Tools",
       "topics": [
         "cli",
@@ -5088,7 +7292,18 @@
         "command-line",
         "console",
         "developer-tools",
-        "file-explorer"
+        "file-explorer",
+        "file-launcher",
+        "file-manager",
+        "filesystem",
+        "launcher",
+        "productivity",
+        "raspberry-pi",
+        "rust",
+        "terminal",
+        "terminal-based",
+        "tui",
+        "vim"
       ],
       "aip_tags": [
         "cli",
@@ -5097,16 +7312,32 @@
         "developer-tools",
         "file-explorer"
       ],
-      "languages": [],
+      "languages": [
+        "Lua",
+        "Rust",
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-07T15:06:59Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 4860,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Lua": 92540,
+        "Rust": 380436,
+        "Shell": 10
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2021-02-24T20:42:17Z",
+      "pushed_at": "2026-11-17T16:52:03Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -5122,8 +7353,8 @@
       "repository_id": 23560214,
       "name": "xsv",
       "url": "https://github.com/BurntSushi/xsv",
-      "description": "Public GitHub software project in Developer Tools.",
-      "github_description": "",
+      "description": "A fast CSV command line toolkit written in Rust.",
+      "github_description": "A fast CSV command line toolkit written in Rust.",
       "category": "Developer Tools",
       "topics": [
         "cli",
@@ -5143,16 +7374,34 @@
         "csv",
         "rust"
       ],
-      "languages": [],
+      "languages": [
+        "Makefile",
+        "Rust",
+        "Shell",
+        "Vim Script"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "Unlicense",
+        "name": "The Unlicense"
       },
       "status": "active",
       "added_at": "2026-12-12T07:55:45Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 10875,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Makefile": 571,
+        "Rust": 210985,
+        "Shell": 8059,
+        "Vim Script": 56
+      },
+      "languages_bytes": null,
+      "archived": true,
+      "created_at": "2014-09-02T01:01:46Z",
+      "pushed_at": "2025-04-24T13:09:22Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -5168,8 +7417,8 @@
       "repository_id": 219294494,
       "name": "xxh",
       "url": "https://github.com/xxh/xxh",
-      "description": "Public GitHub software project in Developer Tools.",
-      "github_description": "",
+      "description": "🚀 Bring your favorite shell wherever you go through the ssh. Xonsh shell, fish, zsh, osquery and so on.",
+      "github_description": "🚀 Bring your favorite shell wherever you go through the ssh. Xonsh shell, fish, zsh, osquery and so on.",
       "category": "Developer Tools",
       "topics": [
         "awesome",
@@ -5183,7 +7432,22 @@
         "awesome-ssh",
         "bash",
         "devops",
-        "fish"
+        "fish",
+        "fisher",
+        "hacking-tools",
+        "linux",
+        "ohmybash",
+        "ohmyfish",
+        "ohmyzsh",
+        "openssh",
+        "osquery",
+        "powerlevel10k",
+        "powerlevel9k",
+        "shell",
+        "ssh",
+        "xonsh",
+        "xxh",
+        "zsh"
       ],
       "aip_tags": [
         "awesome",
@@ -5192,16 +7456,32 @@
         "devops",
         "fish"
       ],
-      "languages": [],
+      "languages": [
+        "Dockerfile",
+        "Python",
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "BSD-2-Clause",
+        "name": "BSD 2-Clause \"Simplified\" License"
       },
       "status": "active",
       "added_at": "2026-12-12T07:55:45Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 6145,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Dockerfile": 3919,
+        "Python": 83796,
+        "Shell": 5731
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2019-11-03T12:04:13Z",
+      "pushed_at": "2026-12-11T09:49:49Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -5217,8 +7497,8 @@
       "repository_id": 6836837,
       "name": "yash",
       "url": "https://github.com/magicant/yash",
-      "description": "Public GitHub software project in Developer Tools.",
-      "github_description": "",
+      "description": "Yet another shell",
+      "github_description": "Yet another shell",
       "category": "Developer Tools",
       "topics": [
         "c",
@@ -5235,16 +7515,34 @@
         "posix-sh",
         "shell"
       ],
-      "languages": [],
+      "languages": [
+        "C",
+        "Makefile",
+        "sed",
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "GPL-2.0",
+        "name": "GNU General Public License v2.0"
       },
       "status": "active",
       "added_at": "2026-12-06T11:38:08Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 586,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "C": 1513178,
+        "Makefile": 29849,
+        "Shell": 1648576,
+        "sed": 370
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2012-11-24T05:54:20Z",
+      "pushed_at": "2026-12-01T07:12:27Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -5260,8 +7558,8 @@
       "repository_id": 126172574,
       "name": "z.lua",
       "url": "https://github.com/skywind3000/z.lua",
-      "description": "Public GitHub software project in Developer Tools.",
-      "github_description": "",
+      "description": ":zap: A new cd command that helps you navigate faster by learning your habits.",
+      "github_description": ":zap: A new cd command that helps you navigate faster by learning your habits.",
       "category": "Developer Tools",
       "topics": [
         "autojump",
@@ -5275,7 +7573,18 @@
         "bash",
         "cd",
         "fasd",
-        "fish"
+        "fish",
+        "fishshell",
+        "fuzzy",
+        "fzf",
+        "j",
+        "jump",
+        "plugin",
+        "powershell",
+        "shell",
+        "z",
+        "zsh",
+        "zsh-plugin"
       ],
       "aip_tags": [
         "autojump",
@@ -5284,16 +7593,34 @@
         "fasd",
         "fish"
       ],
-      "languages": [],
+      "languages": [
+        "Batchfile",
+        "Lua",
+        "Python",
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-12T08:08:19Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 3148,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Batchfile": 2005,
+        "Lua": 80426,
+        "Python": 3698,
+        "Shell": 2464
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2018-03-21T12:04:38Z",
+      "pushed_at": "2026-10-28T16:03:54Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -5309,8 +7636,8 @@
       "repository_id": 245166720,
       "name": "zoxide",
       "url": "https://github.com/ajeetdsouza/zoxide",
-      "description": "Public GitHub software project in Developer Tools.",
-      "github_description": "",
+      "description": "A smarter cd command. Supports all major shells.",
+      "github_description": "A smarter cd command. Supports all major shells.",
       "category": "Developer Tools",
       "topics": [
         "autojump",
@@ -5324,7 +7651,22 @@
         "bash",
         "cli",
         "command-line",
-        "command-line-tool"
+        "command-line-tool",
+        "elvish",
+        "fasd",
+        "fish",
+        "fish-shell",
+        "fzf",
+        "hacktoberfest",
+        "jump",
+        "nushell",
+        "powershell",
+        "rust",
+        "shell",
+        "xonsh",
+        "xontrib",
+        "z",
+        "zsh"
       ],
       "aip_tags": [
         "autojump",
@@ -5333,16 +7675,34 @@
         "command-line",
         "command-line-tool"
       ],
-      "languages": [],
+      "languages": [
+        "Just",
+        "Nix",
+        "Rust",
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-12T08:08:19Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 41063,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Just": 1478,
+        "Nix": 1390,
+        "Rust": 88113,
+        "Shell": 14310
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2020-03-05T13:11:40Z",
+      "pushed_at": "2026-12-03T10:33:45Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -5358,8 +7718,8 @@
       "repository_id": 52175803,
       "name": "zpyi",
       "url": "https://github.com/sakshamsharma/zpyi",
-      "description": "Public GitHub software project in Developer Tools.",
-      "github_description": "",
+      "description": "The power of python in your Zsh - Unobtrusive and easy python scripting in shell",
+      "github_description": "The power of python in your Zsh - Unobtrusive and easy python scripting in shell",
       "category": "Developer Tools",
       "topics": [
         "python",
@@ -5379,16 +7739,30 @@
         "tool",
         "zsh"
       ],
-      "languages": [],
+      "languages": [
+        "Python",
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-12T08:08:19Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 113,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Python": 1372,
+        "Shell": 2005
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2016-02-20T21:11:53Z",
+      "pushed_at": "2017-08-13T07:46:31Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",

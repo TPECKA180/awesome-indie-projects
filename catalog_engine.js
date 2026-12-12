@@ -11,16 +11,95 @@
   let page = 0;
   let matches = [];
   let totalMatches = 0;
+  let scores = new Map();
+  let dictionary = [];
   const selectedTags = new Set();
   let debounce;
 
   const byId = (id) => document.getElementById(id);
-  const initialQuery = new URLSearchParams(window.location.search).get("q") || "";
+  const uiText = (english, russian) => document.documentElement?.lang === "ru" ? russian : english;
   const normalize = (value) => String(value || "").normalize("NFKC").toLocaleLowerCase().trim();
-  const terms = (value) => normalize(value).match(/[\p{L}\p{N}_+#.]{2,}/gu) || [];
+  const terms = (value) => {
+    const text = normalize(value);
+    const words = text.match(/[\p{L}\p{N}_+#.]{2,}/gu) || [];
+    for (const run of text.match(/[\u3400-\u9fff\u3040-\u30ff\uac00-\ud7af]+/gu) || []) {
+      if (Array.from(run).length <= 16) {
+        const chars = Array.from(run);
+        for (let i = 0; i + 1 < chars.length; i++) words.push(chars.slice(i, i + 2).join(""));
+        for (let i = 0; i + 2 < chars.length; i++) words.push(chars.slice(i, i + 3).join(""));
+      }
+    }
+    return [...new Set(words)];
+  };
+  const FIELD_NAMES = ["name", "description", "category", "topics", "languages", "license"];
+  const FIELD_WEIGHTS = [3, 1, 2, 2, 2, 0.5];
+  const NEGATION = new Set(["without", "except", "excluding", "exclude", "not", "без", "кроме", "исключая", "исключить", "не", "sin", "excepto", "ohne", "außer", "sans", "sauf", "sem", "exceto", "不含", "不要", "なし", "以外", "없이", "제외", "senza", "escluso"]);
+  const CONDITION_TERMS = new Set(["free", "paid", "subscription", "internet", "offline", "ads", "account", "бесплатно", "платно", "подписки", "подписка", "интернета", "интернет", "офлайн", "рекламы", "реклама", "регистрации", "gratis", "gratuito", "suscripción", "internet", "desconectado", "anuncios", "cuenta", "kostenlos", "kostenfrei", "bezahlt", "abo", "offline", "werbung", "anmeldung", "gratuit", "payant", "abonnement", "hors", "ligne", "publicité", "compte", "grátis", "pago", "assinatura", "anúncios", "conta", "免费", "收费", "订阅", "互联网", "离线", "广告", "账号", "無料", "有料", "サブスクリプション", "インターネット", "オフライン", "広告", "登録", "무료", "유료", "구독", "인터넷", "오프라인", "광고", "계정", "pagato", "abbonamento", "annunci", "account"]);
+  const STOP = new Set(["the", "a", "an", "for", "with", "that", "which", "i", "need", "want", "looking", "find", "me", "please", "program", "software", "tool", "app", "мне", "нужна", "нужен", "нужно", "программа", "программу", "для", "которая", "который", "чтобы", "хочу", "найти", "сделать", "пожалуйста", "una", "un", "para", "con", "que", "necesito", "ein", "eine", "für", "mit", "und", "ich", "brauche", "logiciel", "pour", "avec", "je", "cherche", "une", "um", "uma", "quero", "preciso", "一个", "需要", "软件", "程序", "想要", "の", "ため", "ソフト", "프로그램", "위한", "필요", "per", "cerco", "voglio"]);
+  const levenshteinAtMostOne = (a, b) => {
+    if (Math.abs(a.length - b.length) > 1 || a.length < 5 || b.length < 5) return false;
+    let i = 0, j = 0, edits = 0;
+    while (i < a.length && j < b.length) {
+      if (a[i] === b[j]) { i++; j++; continue; }
+      if (++edits > 1) return false;
+      if (a.length > b.length) i++; else if (b.length > a.length) j++; else { i++; j++; }
+    }
+    return edits + (i < a.length || j < b.length ? 1 : 0) <= 1;
+  };
+  const lightStem = (token) => token.length > 4 && token.endsWith("s") ? token.slice(0, -1) : token;
+  function parseQuery(value) {
+    const raw = terms(String(value || "").slice(0, 512));
+    const positive = [], negative = [], unknown = [];
+    let excluding = false;
+    for (const token of raw) {
+      if (NEGATION.has(token)) { excluding = true; continue; }
+      if (CONDITION_TERMS.has(token)) { unknown.push(token); continue; }
+      if (STOP.has(token)) continue;
+      (excluding ? negative : positive).push(token);
+    }
+    return { positive: [...new Set(positive)], negative: [...new Set(negative)], unknown: [...new Set(unknown)] };
+  }
+  function expandedTerms(query) {
+    const expanded = query.positive.map((term) => ({term, weight:1}));
+    const normalizedQuery = normalize(byId("search").value);
+    const inputTokens = new Set(terms(normalizedQuery).flatMap((token) => [token, lightStem(token)]));
+    const concepts = [];
+    for (const concept of dictionary) {
+      const languageTerms = concept.terms || {};
+      const matchedLanguages = Object.entries(languageTerms).filter(([, phrases]) =>
+        phrases.some((phrase) => normalizedQuery.includes(normalize(phrase)) ||
+          terms(phrase).filter((token) => !STOP.has(token)).every((token) => inputTokens.has(lightStem(token))))
+      ).map(([language]) => language);
+      if (!matchedLanguages.length) continue;
+      const phrases = [...new Set([...matchedLanguages, "en"].flatMap((language) => languageTerms[language] || []))];
+      const alternatives = [];
+      phrases.forEach((phrase, index) => {
+        const phraseTerms = terms(phrase).filter((token) => !STOP.has(token) && !query.negative.includes(token));
+        if (!phraseTerms.length) return;
+        const phraseId = concept.id + ":" + index;
+        const uniqueTerms = [...new Set(phraseTerms)];
+        alternatives.push({id:phraseId, size:uniqueTerms.length});
+        for (const token of uniqueTerms) {
+          for (const variant of new Set([token, lightStem(token)])) expanded.push({
+            term:variant,
+            phraseToken:token,
+            weight:0.55 * Number(concept.confidence || 0.7),
+            conceptId:concept.id,
+            phraseId,
+            phraseSize:uniqueTerms.length,
+          });
+        }
+      });
+      if (alternatives.length) {
+        concepts.push({id:concept.id, alternatives});
+      }
+    }
+    return {terms:expanded.slice(0, 100), concepts};
+  }
   const segment = (value) => {
-    const prefix = normalize(value).slice(0, 2) || "_";
-    return /^[a-z0-9]{1,2}$/.test(prefix) ? prefix : "_";
+    const prefix = Array.from(normalize(value)).slice(0, 2).join("") || "_";
+    if (/^[a-z0-9]{1,2}$/.test(prefix)) return prefix;
+    return "u" + Array.from(prefix).map((character) => character.codePointAt(0).toString(16)).join("-");
   };
   function boundedSet(cache, key, value, limit, maxBytes, bytes) {
     const previous = cache.get(key);
@@ -65,20 +144,105 @@
     for (const [block, offset] of rows || []) target.add(block * manifest.block_size + offset);
     return target;
   }
-  async function searchPostings(queryTerms, mode, signal) {
-    const termSets = [];
-    for (const query of queryTerms) {
-      const shard = await indexSegment("search", query, signal);
-      const found = new Set();
-      for (const [word, rows] of Object.entries(shard)) {
-        if (word.startsWith(query)) addLocations(found, rows);
-      }
-      termSets.push(found);
+  function filterConceptMatches(concepts) {
+    if (!concepts?.length) return;
+    for (const [location, item] of scores) {
+      const satisfiesEveryConcept = concepts.every((concept) =>
+        concept.alternatives.some((phrase) => (item.phraseMatches?.get(phrase.id)?.size || 0) >= phrase.size)
+      );
+      if (!satisfiesEveryConcept) scores.delete(location);
     }
-    if (!termSets.length) return null;
-    if (mode === "or") return new Set(termSets.flatMap((set) => [...set]));
-    termSets.sort((a, b) => a.size - b.size);
-    return termSets.slice(1).reduce((left, right) => new Set([...left].filter((value) => right.has(value))), termSets[0]);
+  }
+  async function searchPostings(queryTerms, mode, signal, concepts = []) {
+    scores = new Map();
+    const positiveQueries = queryTerms.filter((item) => !item.negative);
+    const negativeQueries = queryTerms.filter((item) => item.negative);
+    if (!positiveQueries.length && !negativeQueries.length) return null;
+    if (!positiveQueries.length) {
+      for (let location = 0; location < manifest.count; location++) scores.set(location, {score:0, matched:new Set(), reasonFields:new Set()});
+    }
+    if (!manifest.ranking_segments) {
+      const sets = [];
+      for (const query of positiveQueries) {
+        const shard = await indexSegment("search", query.term, signal);
+        const found = new Set();
+        for (const [word, rows] of Object.entries(shard)) if (word.startsWith(query.term)) addLocations(found, rows);
+        sets.push(found);
+      }
+      const legacy = positiveQueries.length
+        ? new Set(sets.flatMap((set) => [...set]))
+        : new Set(Array.from({length: manifest.count}, (_, index) => index));
+      for (const location of legacy) scores.set(location, {score:1, matched:new Set(), reasonFields:new Set(), phraseMatches:new Map()});
+      for (let index = 0; index < positiveQueries.length; index++) {
+        const query = positiveQueries[index];
+        if (!query.phraseId) continue;
+        for (const location of sets[index]) {
+          const item = scores.get(location);
+          if (item) {
+            const phraseTerms = item.phraseMatches.get(query.phraseId) || new Set();
+            phraseTerms.add(query.phraseToken || query.term);
+            item.phraseMatches.set(query.phraseId, phraseTerms);
+          }
+        }
+      }
+      for (const query of negativeQueries) {
+        const shard = await indexSegment("search", query.term, signal);
+        const excluded = new Set();
+        for (const [word, rows] of Object.entries(shard)) if (word === query.term || word.startsWith(query.term)) addLocations(excluded, rows);
+        for (const location of excluded) legacy.delete(location);
+      }
+      filterConceptMatches(concepts);
+      return new Set(scores.keys());
+    }
+    const total = Math.max(1, Number(manifest.count) || 1);
+    const ranking = manifest.ranking || {};
+    for (const query of positiveQueries) {
+      const descriptor = manifest.ranking_segments?.[segment(query.term)];
+      if (!descriptor) continue;
+      const key = rawBase + "/" + descriptor.path;
+      const shard = await getJson(key, signal, indexCache, key, 8, MAX_INDEX_CACHE_BYTES);
+      for (const [word, rows] of Object.entries(shard)) {
+        const exact = word === query.term;
+        const prefix = word.startsWith(query.term);
+        const fuzzy = !exact && !prefix && levenshteinAtMostOne(word, query.term);
+        if (!exact && !prefix && !fuzzy) continue;
+        const matchWeight = (exact ? 1 : prefix ? 0.72 : 0.48) * Number(query.weight || 1);
+        const idf = Math.log(1 + (total - rows.length + 0.5) / (rows.length + 0.5));
+        for (const row of rows) {
+          const [block, offset, ...values] = row;
+          const location = block * manifest.block_size + offset;
+          const frequencies = values.slice(0, FIELD_NAMES.length);
+          const lengths = values.slice(FIELD_NAMES.length, FIELD_NAMES.length * 2);
+          let weightedFrequency = 0;
+          FIELD_NAMES.forEach((field, index) => {
+            const avg = Number(ranking.average_lengths?.[field]) || 1;
+            const b = Number(ranking.b ?? 0.75);
+            const normalizedTf = Number(frequencies[index] || 0) / (1 - b + b * Number(lengths[index] || 0) / avg);
+            weightedFrequency += Number(ranking.fields?.[field] ?? FIELD_WEIGHTS[index]) * normalizedTf;
+          });
+          const k1 = Number(ranking.k1 || 1.2);
+          const score = idf * weightedFrequency * (k1 + 1) / (weightedFrequency + k1) * matchWeight;
+          const item = scores.get(location) || {score: 0, matched: new Set(), reasonFields: new Set(), phraseMatches:new Map()};
+          item.score += score;
+          item.matched.add(query.term);
+          if (query.phraseId) {
+            const phraseTerms = item.phraseMatches.get(query.phraseId) || new Set();
+            phraseTerms.add(query.phraseToken || query.term);
+            item.phraseMatches.set(query.phraseId, phraseTerms);
+          }
+          frequencies.forEach((frequency, index) => { if (frequency) item.reasonFields.add(FIELD_NAMES[index]); });
+          scores.set(location, item);
+        }
+      }
+    }
+    for (const term of queryTerms.filter((item) => item.negative).map((item) => item.term)) {
+      const shard = await indexSegment("search", term, signal);
+      const excluded = new Set();
+      for (const [word, rows] of Object.entries(shard)) if (word === term || word.startsWith(term)) addLocations(excluded, rows);
+      for (const location of excluded) scores.delete(location);
+    }
+    filterConceptMatches(concepts);
+    return new Set(scores.keys());
   }
   async function facetPostings(kind, value, signal) {
     if (!value) return null;
@@ -97,13 +261,16 @@
     controller = new AbortController();
     const signal = controller.signal;
     page = 0;
-    const queryTerms = terms(byId("search").value);
+    const parsedQuery = parseQuery(byId("search").value);
+    const analysis = expandedTerms(parsedQuery);
+    const queryTerms = analysis.terms.map((item) => ({...item, negative:false}));
+    for (const term of parsedQuery.negative) queryTerms.push({term, weight:1, negative:true});
     const tags = [...new Set([...selectedTags, ...byId("topic").value.split(/[,\s]+/).map(normalize).filter(Boolean)])];
     const mode = byId("match-mode").checked ? "or" : "and";
     const status = byId("search-status");
-    status.textContent = "Searching the catalog…";
+    status.textContent = uiText("Searching the catalog…", "Ищу в каталоге…");
     try {
-      let found = await searchPostings(queryTerms, "and", signal);
+      let found = await searchPostings(queryTerms, "or", signal, analysis.concepts);
       if (tags.length) {
         const tagSets = [];
         for (const tag of tags) tagSets.push(await facetPostings("tags", tag, signal));
@@ -115,11 +282,11 @@
       for (const [kind, id] of [["categories", "category"], ["languages", "language"], ["licenses", "license"]]) {
         found = intersect(found, await facetPostings(kind, byId(id).value, signal));
       }
-      matches = found === null ? null : [...found].sort((a, b) => a - b);
+      matches = found === null ? null : [...found].sort((a, b) => (scores.get(b)?.score || 0) - (scores.get(a)?.score || 0) || a - b);
       totalMatches = found === null ? manifest.count : matches.length;
       await renderPage(signal);
     } catch (error) {
-      if (error.name !== "AbortError") status.textContent = `Search unavailable: ${error.message}`;
+      if (error.name !== "AbortError") status.textContent = uiText(`Search unavailable: ${error.message}`, `Поиск недоступен: ${error.message}`);
     }
   }
   async function renderPage(signal) {
@@ -150,18 +317,34 @@
       description.textContent = project.description;
       const info = document.createElement("p");
       info.className = "small";
-      info.textContent = [...project.github_topics, ...project.aip_tags, ...project.languages, project.license?.spdx_id || "Unknown"].join(" · ");
-      row.append(link, category, description, info);
+      info.textContent = [...project.github_topics, ...project.aip_tags, ...project.languages, project.license?.spdx_id || "Unknown",
+        uiText("Verification: ", "Проверка: ") + (project.verification_status || "Unknown")].join(" · ");
+      const explanation = document.createElement("p");
+      explanation.className = "small";
+      const why = scores.get(blockNumber * manifest.block_size + offset);
+      if (why?.reasonFields?.size) {
+        const fields = [...why.reasonFields].map((field) => ({name:"названию", description:"описанию", category:"категории", topics:"темам", languages:"языкам", license:"лицензии"}[field] || field));
+        explanation.textContent = uiText("Matched in " + [...why.reasonFields].join(", ") + "; ranked by fielded text relevance.", "Совпадение по " + fields.join(", ") + "; сортировка по текстовой релевантности.");
+      } else {
+        explanation.textContent = uiText("Matched by the selected catalog filters.", "Совпадение по выбранным фильтрам каталога.");
+      }
+      row.append(link, category, description, info, explanation);
       list.append(row);
     }
     if (!locations.length) {
-      const row = document.createElement("li"); row.className = "empty"; row.textContent = "No projects matched these filters."; list.append(row);
+      const row = document.createElement("li"); row.className = "empty"; row.textContent = uiText("No projects matched these filters.", "По этим фильтрам проекты не найдены."); list.append(row);
     }
     const totalPages = Math.max(1, Math.ceil(totalMatches / PAGE_SIZE));
-    byId("page-status").textContent = `${totalMatches} results · ${page + 1} / ${totalPages}`;
+    byId("page-status").textContent = uiText(`${totalMatches} results · ${page + 1} / ${totalPages}`, `${totalMatches} результатов · ${page + 1} / ${totalPages}`);
     byId("previous-page").disabled = page <= 0;
     byId("next-page").disabled = page + 1 >= totalPages;
-    byId("search-status").textContent = `${manifest.count} projects indexed; loaded ${locations.length} result(s) across ${blocksNeeded.length} data block(s).`;
+    const unknownConstraint = parseQuery(byId("search").value).unknown.length > 0;
+    byId("search-status").textContent = uiText(
+      manifest.count + " projects indexed; " + totalMatches + " ranked result(s)." +
+        (unknownConstraint ? " Some requested conditions are not verified by catalog data." : ""),
+      "В индексе " + manifest.count + " проектов; найдено: " + totalMatches + "." +
+        (unknownConstraint ? " Некоторые условия не подтверждены данными каталога." : "")
+    );
   }
   async function suggest(inputId, kind, listId) {
     if (!manifest) return;
@@ -210,30 +393,20 @@
   }
   async function start() {
     try {
-      byId("search").value = initialQuery;
-      const pointerResponse = await fetch("catalog-pointer.json", { cache: "no-store" });
-      let revision = "";
-      if (pointerResponse.ok) {
-        const pointer = await pointerResponse.json();
-        revision = pointer.revision || "";
-      }
-      if (!/^[0-9a-f]{40,64}$/.test(revision)) {
-        // Branch is used only to discover the current immutable revision. All
-        // subsequent data requests use the commit SHA, preventing mixed snapshots.
-        const head = await fetch("https://api.github.com/repos/TPECKA180/awesome-indie-projects/commits/main", {
-          cache: "no-store", headers: { Accept: "application/vnd.github+json" },
-        });
-        if (!head.ok) throw new Error(`revision lookup failed (${head.status})`);
-        revision = (await head.json()).sha || "";
-      }
-      if (!/^[0-9a-f]{40,64}$/.test(revision)) throw new Error("invalid catalog revision");
-      rawBase = `https://raw.githubusercontent.com/TPECKA180/awesome-indie-projects/${revision}/data/catalog/direct`;
-      const response = await fetch(`${rawBase}/manifest.json`, { cache: "force-cache" });
+      rawBase = new URL("data/catalog/direct", document.baseURI).toString().replace(/\/$/, "");
+      const response = await fetch(rawBase + "/manifest.json", { cache: "force-cache" });
       if (!response.ok) throw new Error(`manifest request failed (${response.status})`);
       const manifestBytes = Number(response.headers.get("Content-Length")) || 0;
       if (manifestBytes > MAX_INDEX_CACHE_BYTES) throw new Error("Catalog manifest exceeds the 4 MB safety limit");
       manifest = await response.json();
       if (manifest.schema_version !== 1 || !Number.isInteger(manifest.block_count) || !manifest.segments) throw new Error("unsupported catalog index");
+      if (manifest.dictionary?.path) {
+        const key = rawBase + "/" + manifest.dictionary.path;
+        try { dictionary = (await getJson(key, new AbortController().signal, indexCache, key, 8, MAX_INDEX_CACHE_BYTES)).concepts || []; }
+        catch (_) { dictionary = []; }
+      }
+      const initialQuery = new URLSearchParams(globalThis.location?.search || "").get("q");
+      if (initialQuery) byId("search").value = initialQuery;
       await runSearch();
     } catch (error) {
       byId("search-status").textContent = `Catalog could not load: ${error.message}. Try again later.`;
@@ -241,11 +414,16 @@
   }
   byId("catalogFilters").addEventListener("submit", (event) => {
     event.preventDefault();
-    const url = new URL(window.location.href);
-    const query = byId("search").value.trim();
-    if (query) url.searchParams.set("q", query);
-    else url.searchParams.delete("q");
-    window.history.replaceState(null, "", url);
+    if (globalThis.history && globalThis.location) {
+      const url = new URL(globalThis.location.href);
+      const query = byId("search").value.trim();
+      if (query) url.searchParams.set("q", query); else url.searchParams.delete("q");
+      globalThis.history.pushState(null, "", url.toString());
+    }
+    runSearch();
+  });
+  globalThis.addEventListener?.("popstate", () => {
+    byId("search").value = new URLSearchParams(globalThis.location?.search || "").get("q") || "";
     runSearch();
   });
   byId("previous-page").addEventListener("click", () => { if (page > 0) { page--; renderPage(controller.signal).catch(() => {}); } });
@@ -256,5 +434,6 @@
   byId("add-tag").addEventListener("click", addTag);
   byId("language").addEventListener("input", () => { clearTimeout(debounce); debounce = setTimeout(() => suggest("language", "languages", "language-options"), 180); });
   byId("license").addEventListener("input", () => { clearTimeout(debounce); debounce = setTimeout(() => suggest("license", "licenses", "license-options"), 180); });
+  document.addEventListener?.("aip:languagechange", () => { if (manifest) runSearch(); });
   start();
 })();

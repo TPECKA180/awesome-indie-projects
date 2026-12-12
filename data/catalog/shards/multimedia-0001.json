@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T08:37:36Z",
+  "generated_at": "2026-12-12T12:50:18Z",
   "category": "Multimedia",
   "offset": 0,
   "count": 13,
@@ -33,6 +33,16 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 136,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Go": 183876
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2016-07-11T14:19:16Z",
+      "pushed_at": "2023-01-27T22:41:30Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "avelino/awesome-go",
@@ -67,7 +77,11 @@
         "pure-go"
       ],
       "aip_tags": [
-        "open-source"
+        "aac",
+        "aac-decoder",
+        "aac-encoder",
+        "audio",
+        "audio-codec"
       ],
       "languages": [
         "Assembly",
@@ -85,6 +99,20 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 9,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Assembly": 18043,
+        "C": 144855,
+        "Go": 1386988,
+        "Python": 2334,
+        "Shell": 16548
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2026-07-16T07:01:34Z",
+      "pushed_at": "2026-11-26T22:24:05Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "avelino/awesome-go",
@@ -119,8 +147,11 @@
         "soxr"
       ],
       "aip_tags": [
-        "library",
-        "open-source"
+        "audio",
+        "audio-processing",
+        "dsp",
+        "fir-filter",
+        "golang"
       ],
       "languages": [
         "Assembly",
@@ -139,6 +170,21 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 12,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Assembly": 29238,
+        "C": 52145,
+        "Go": 994573,
+        "Makefile": 2132,
+        "Python": 3877,
+        "Shell": 2876
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2025-11-24T15:41:26Z",
+      "pushed_at": "2026-11-30T07:44:51Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "avelino/awesome-go",
@@ -177,7 +223,11 @@
         "simd"
       ],
       "aip_tags": [
-        "open-source"
+        "audio",
+        "audio-codec",
+        "avx2",
+        "cgo-free",
+        "codec"
       ],
       "languages": [
         "Assembly",
@@ -193,6 +243,18 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 6,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Assembly": 103274,
+        "Go": 1063862,
+        "Shell": 5700
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2026-07-16T08:51:10Z",
+      "pushed_at": "2026-11-26T14:26:42Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "avelino/awesome-go",
@@ -237,7 +299,11 @@
         "silk"
       ],
       "aip_tags": [
-        "open-source"
+        "audio",
+        "audio-codec",
+        "audio-processing",
+        "bit-exact",
+        "celt"
       ],
       "languages": [
         "Assembly",
@@ -256,6 +322,21 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 5,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Assembly": 6541,
+        "C": 290064,
+        "C++": 17923,
+        "Go": 3048335,
+        "Python": 5999,
+        "Shell": 35267
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2026-07-16T07:49:50Z",
+      "pushed_at": "2026-12-12T09:57:45Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "avelino/awesome-go",
@@ -295,6 +376,16 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 1,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Go": 89596
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2026-07-06T12:17:36Z",
+      "pushed_at": "2026-12-02T09:25:52Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "avelino/awesome-go",
@@ -333,7 +424,11 @@
         "wave"
       ],
       "aip_tags": [
-        "open-source"
+        "audio",
+        "audio-container",
+        "audio-processing",
+        "broadcast-wave",
+        "bw64"
       ],
       "languages": [
         "Go",
@@ -348,6 +443,17 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 7,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Go": 839129,
+        "Shell": 5427
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2026-07-20T08:41:28Z",
+      "pushed_at": "2026-11-30T12:55:14Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "avelino/awesome-go",
@@ -375,7 +481,9 @@
         "golang"
       ],
       "aip_tags": [
-        "open-source"
+        "audio",
+        "go",
+        "golang"
       ],
       "languages": [
         "Go"
@@ -389,6 +497,16 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 444,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Go": 62130
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2020-07-05T01:35:41Z",
+      "pushed_at": "2024-04-23T13:32:58Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "avelino/awesome-go",
@@ -418,7 +536,11 @@
         "libsamplerate"
       ],
       "aip_tags": [
-        "open-source"
+        "audio",
+        "audio-library",
+        "audio-processing",
+        "golang",
+        "libsamplerate"
       ],
       "languages": [
         "Go"
@@ -432,6 +554,16 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 39,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Go": 13760
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2016-11-20T21:19:31Z",
+      "pushed_at": "2024-01-28T01:50:34Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "avelino/awesome-go",
@@ -462,8 +594,11 @@
         "music"
       ],
       "aip_tags": [
-        "library",
-        "open-source"
+        "go",
+        "golang",
+        "id3",
+        "id3v2",
+        "music"
       ],
       "languages": [
         "Go"
@@ -477,6 +612,16 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 369,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Go": 235047
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2016-05-15T18:36:53Z",
+      "pushed_at": "2023-10-28T15:04:52Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "avelino/awesome-go",
@@ -510,8 +655,11 @@
         "wasapi"
       ],
       "aip_tags": [
-        "library",
-        "open-source"
+        "alsa",
+        "audio",
+        "directsound",
+        "golang",
+        "opensl-es"
       ],
       "languages": [
         "C",
@@ -526,6 +674,17 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 442,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "C": 4163552,
+        "Go": 61666
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2017-11-09T18:27:52Z",
+      "pushed_at": "2026-11-14T00:45:04Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "avelino/awesome-go",
@@ -567,6 +726,18 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 465,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Go": 100778,
+        "Makefile": 651,
+        "Shell": 107
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2016-03-17T03:50:17Z",
+      "pushed_at": "2026-01-21T19:19:01Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "avelino/awesome-go",
@@ -596,8 +767,10 @@
         "sound"
       ],
       "aip_tags": [
-        "library",
-        "open-source"
+        "audio",
+        "go",
+        "golang",
+        "sound"
       ],
       "languages": [
         "C++",
@@ -612,6 +785,17 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 1995,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "C++": 1963,
+        "Go": 224176
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2017-05-04T12:16:30Z",
+      "pushed_at": "2026-11-14T15:43:20Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "avelino/awesome-go",

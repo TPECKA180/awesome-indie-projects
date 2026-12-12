@@ -2,43 +2,43 @@
 
 Generated from `data/catalog/projects.json`.
 
-- [fzf](https://github.com/junegunn/fzf) — Developer Tools — Public GitHub software project in Developer Tools.
-- [fzf-marks](https://github.com/urbainvaes/fzf-marks) — Other Software — Public GitHub software project in Other Software.
-- [fzf-widgets](https://github.com/ytet5uy4/fzf-widgets) — Other Software — Public GitHub software project in Other Software.
+- [fzf](https://github.com/junegunn/fzf) — Developer Tools — :cherry\_blossom: A command-line fuzzy finder
+- [fzf-marks](https://github.com/urbainvaes/fzf-marks) — Other Software — Plugin to manage bookmarks in bash and zsh
+- [fzf-widgets](https://github.com/ytet5uy4/fzf-widgets) — Other Software — ZLE widgets of fzf
 - [gaad](https://github.com/Comcast/gaad) — Multimedia — GAAD (Go Advanced Audio Decoder)
-- [gambatte](https://github.com/gb-archive/gambatte) — Other Software — Public GitHub software project in Other Software.
+- [gambatte](https://github.com/gb-archive/gambatte) — Other Software — Gambatte source public mirror after official upstream has been made private
 - [game](https://github.com/xelenonz/game) — Games — ROP Wargame repository
-- [gameboy-doctor](https://github.com/robert/gameboy-doctor) — Other Software — Public GitHub software project in Other Software.
-- [Gameboy-MBC5-MBC1-Hybrid](https://github.com/insidegadgets/Gameboy-MBC5-MBC1-Hybrid) — Other Software — Public GitHub software project in Other Software.
-- [garph](https://github.com/stepci/garph) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
-- [gb-hardware](https://github.com/Gekkio/gb-hardware) — Hardware and Embedded — Public GitHub software project in Hardware and Embedded.
-- [gbasm](https://github.com/BonsaiDen/gbasm) — Other Software — Public GitHub software project in Other Software.
-- [gbcam-rev-engineer](https://github.com/AntonioND/gbcam-rev-engineer) — Hardware and Embedded — Public GitHub software project in Hardware and Embedded.
-- [gbdk-2020](https://github.com/gbdk-2020/gbdk-2020) — Games — Public GitHub software project in Games.
-- [gbdk-go](https://github.com/akatsuki105/gbdk-go) — Other Software — Public GitHub software project in Other Software.
-- [gbdk\_playground](https://github.com/mrombout/gbdk_playground) — Other Software — Public GitHub software project in Other Software.
-- [gbe-plus](https://github.com/shonumi/gbe-plus) — Other Software — Public GitHub software project in Other Software.
-- [gbforth](https://github.com/ams-hackers/gbforth) — Games — Public GitHub software project in Games.
+- [gameboy-doctor](https://github.com/robert/gameboy-doctor) — Other Software — Debug and fix your gameboy emulator
+- [Gameboy-MBC5-MBC1-Hybrid](https://github.com/insidegadgets/Gameboy-MBC5-MBC1-Hybrid) — Other Software — Gameboy CPLD implementation of MBC5/MBC1 Hybrid
+- [garph](https://github.com/stepci/garph) — Libraries and Frameworks — Fullstack GraphQL Framework for TypeScript
+- [gb-hardware](https://github.com/Gekkio/gb-hardware) — Hardware and Embedded — Game Boy -related custom hardware by gekkio
+- [gbasm](https://github.com/BonsaiDen/gbasm) — Other Software — A JavaScript based Gameboy Assembler
+- [gbcam-rev-engineer](https://github.com/AntonioND/gbcam-rev-engineer) — Hardware and Embedded — Tools used to reverse engineer the GB Camera using Arduino UNO.
+- [gbdk-2020](https://github.com/gbdk-2020/gbdk-2020) — Games — An updated version of GBDK, C compiler, assembler, linker and set of libraries for the Nintendo Gameboy, Nintendo Entertainment System, Sega Master System, Sega Game Gear.
+- [gbdk-go](https://github.com/akatsuki105/gbdk-go) — Other Software — Experimental Go binding for GBDK(GameBoy Development Kit). You can develop GameBoy software using Go!
+- [gbdk\_playground](https://github.com/mrombout/gbdk_playground) — Other Software — Simplified GBDK examples
+- [gbe-plus](https://github.com/shonumi/gbe-plus) — Other Software — DMG/GBC/GBA emulator and experimental NDS emulator.
+- [gbforth](https://github.com/ams-hackers/gbforth) — Games — 👾 A Forth-based Game Boy development kit
 - [gef](https://github.com/hugsy/gef) — Security and Privacy — GEF (GDB Enhanced Features) - a modern experience for GDB with advanced debugging capabilities for exploit devs & reverse engineers on Linux
-- [generator-jhipster](https://github.com/jhipster/generator-jhipster) — Web Applications — Public GitHub software project in Web Applications.
+- [generator-jhipster](https://github.com/jhipster/generator-jhipster) — Web Applications — JHipster is a development platform to quickly generate, develop, & deploy modern web applications & microservice architectures.
 - [genieacs-mcp](https://github.com/GeiserX/genieacs-mcp) — Other Software — MCP Server for GenieACS written in Go
 - [genkit](https://github.com/genkit-ai/genkit) — Artificial Intelligence — Open-source framework for building agentic apps in JavaScript, Go, Dart, and Python, built and used in production by Google
-- [genql](https://github.com/remorses/genql) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
-- [gestalt](https://github.com/gestalt-config/gestalt) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
-- [giibiiadvance](https://github.com/AntonioND/giibiiadvance) — Other Software — Public GitHub software project in Other Software.
-- [gin](https://github.com/gin-gonic/gin) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
+- [genql](https://github.com/remorses/genql) — Libraries and Frameworks — Type safe TypeScript client for any GraphQL API
+- [gestalt](https://github.com/gestalt-config/gestalt) — Libraries and Frameworks — A Java configuration library
+- [giibiiadvance](https://github.com/AntonioND/giibiiadvance) — Other Software — A GB, GBC and GBA emulator with GB Camera support.
+- [gin](https://github.com/gin-gonic/gin) — Libraries and Frameworks — Gin is a high-performance HTTP web framework written in Go. It provides a Martini-like API but with significantly better performance—up to 40 times faster—thanks to httprouter. Gin is designed for building REST APIs, web applications, and m
 - [git-commit-id-maven-plugin](https://github.com/git-commit-id/git-commit-id-maven-plugin) — Developer Tools — Maven plugin which includes build-time git repository information into an POJO / \*.properties). Make your apps tell you which version exactly they were built from! Priceless in large distributed deployments... :-)
-- [git-it-electron](https://github.com/jlord/git-it-electron) — Desktop Applications — Public GitHub software project in Desktop Applications.
-- [github-script](https://github.com/actions/github-script) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
-- [github-vscode-theme](https://github.com/primer/github-vscode-theme) — Developer Tools — Public GitHub software project in Developer Tools.
-- [gitify](https://github.com/gitify-app/gitify) — Desktop Applications — Public GitHub software project in Desktop Applications.
-- [gitmux](https://github.com/arl/gitmux) — Developer Tools — Public GitHub software project in Developer Tools.
-- [glassfish-hk2](https://github.com/eclipse-ee4j/glassfish-hk2) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
+- [git-it-electron](https://github.com/jlord/git-it-electron) — Desktop Applications — :computer: :mortar\_board: Git-it is a (Mac, Win, Linux) Desktop App for Learning Git and GitHub
+- [github-script](https://github.com/actions/github-script) — Libraries and Frameworks — Write workflows scripting the GitHub API in JavaScript
+- [github-vscode-theme](https://github.com/primer/github-vscode-theme) — Developer Tools — GitHub's VS Code themes
+- [gitify](https://github.com/gitify-app/gitify) — Desktop Applications — Git notifications on your menu bar. Available on macOS, Windows & Linux.
+- [gitmux](https://github.com/arl/gitmux) — Developer Tools — :computer: Git in your tmux status bar
+- [glassfish-hk2](https://github.com/eclipse-ee4j/glassfish-hk2) — Libraries and Frameworks — Dynamic dependency injection framework
 - [gleann](https://github.com/tevfik/gleann) — Artificial Intelligence — A lightweight, high-performance AI/RAG workspace and autonomous agent framework implemented in Go. Inspired by the Leann RAG backend architecture
-- [glide](https://github.com/bumptech/glide) — Mobile Applications — Public GitHub software project in Mobile Applications.
+- [glide](https://github.com/bumptech/glide) — Mobile Applications — An image loading and caching library for Android focused on smooth scrolling
 - [go-aac](https://github.com/tphakala/go-aac) — Multimedia — Pure-Go AAC-LC encoder and decoder, ported from FFmpeg. No cgo.
 - [go-audio-resampler](https://github.com/tphakala/go-audio-resampler) — Multimedia — High-quality audio resampling library for Go, based on libsoxr. Polyphase FIR filtering with Kaiser window design, SIMD acceleration, and professional-grade quality.
-- [go-chassis](https://github.com/go-chassis/go-chassis) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
+- [go-chassis](https://github.com/go-chassis/go-chassis) — Libraries and Frameworks — a cloud native application framework for Go with rich eco-system
 - [go-flac](https://github.com/tphakala/go-flac) — Multimedia — Native, pure-Go SIMD-accelerated FLAC encoder and decoder
 - [go-githubauth](https://github.com/jferrl/go-githubauth) — Other Software — GitHub App authentication for Go: installation tokens, JWTs and PATs as oauth2.TokenSource, plus webhook signature verification and KMS/HSM signing
 - [go-guardian](https://github.com/shaj13/go-guardian) — Libraries and Frameworks — Go-Guardian is a golang library that provides a simple, clean, and idiomatic way to create powerful modern API and web authentication.
@@ -46,59 +46,59 @@ Generated from `data/catalog/projects.json`.
 - [go-jose](https://github.com/go-jose/go-jose) — Other Software — An implementation of JOSE standards (JWE, JWS, JWT) in Go
 - [go-jwt](https://github.com/pardnchiu/go-jwt) — Libraries and Frameworks — (module) A Go JWT authentication library with refresh token rotation, Redis-backed revocation, and Gin middleware
 - [go-jwt](https://github.com/deatil/go-jwt) — Web Applications — A JWT (JSON Web Token) library for Go.
-- [go-micro](https://github.com/micro/go-micro) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
+- [go-micro](https://github.com/micro/go-micro) — Libraries and Frameworks — A framework for agents, tools and services
 - [go-mpris](https://github.com/leberKleber/go-mpris) — Other Software — go mpris implementation
 - [go-opus](https://github.com/tphakala/go-opus) — Multimedia — Pure-Go Opus codec (RFC 6716), zero cgo. A bit-exact port of libopus, differential-tested against the C reference: the decoder passes all 12 RFC conformance vectors, and the CELT encoder produces byte-identical packets.
 - [go-resample](https://github.com/gojargo/go-resample) — Multimedia — Pure-Go high-quality audio sample-rate converter
 - [go-wav](https://github.com/tphakala/go-wav) — Multimedia — Pure-Go WAV/RIFF reader and writer with RF64 and BW64 support for files past 4 GiB
-- [go-zero](https://github.com/zeromicro/go-zero) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
-- [goa](https://github.com/goadesign/goa) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
+- [go-zero](https://github.com/zeromicro/go-zero) — Libraries and Frameworks — A cloud-native Go microservices framework with cli tool for productivity.
+- [goa](https://github.com/goadesign/goa) — Libraries and Frameworks — Design-first Go framework that generates API code, documentation, and clients. Define once in an elegant DSL, deploy as HTTP and gRPC services with zero drift between code and docs.
 - [goai](https://github.com/zendev-sh/goai) — Artificial Intelligence — Go AI SDK, the Go way. One unified API across 21+ providers. Streaming, structured output, MCP support, stdlib only. Go AI SDK for AI applications inspired by Vercel AI SDK.
 - [goakt](https://github.com/Tochemey/goakt) — Libraries and Frameworks — \[Go\]Distributed Actor/Grain framework for Golang with goodies
 - [GoAudio](https://github.com/DylanMeeus/GoAudio) — Multimedia — Go tools for audio processing & creation 🎶
 - [gocue](https://github.com/iSerganov/gocue) — Developer Tools — CLI utility for fast calculation of track cue points, crossfade overlay, ReplayGain, loudness and more.
-- [godot](https://github.com/godotengine/godot) — Games — Public GitHub software project in Games.
-- [gofr](https://github.com/gofr-dev/gofr) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
+- [godot](https://github.com/godotengine/godot) — Games — Godot Engine – Multi-platform 2D and 3D game engine
+- [gofr](https://github.com/gofr-dev/gofr) — Libraries and Frameworks — An opinionated GoLang framework for accelerated microservice development. Built in support for databases and observability.
 - [goiabada](https://github.com/leodip/goiabada) — Security and Privacy — Goiabada is an OAuth2 / OpenID Connect server written in Go.
-- [golem](https://github.com/abubakarsiddik31/golem) — Artificial Intelligence — Go-first framework for dependable AI agents: typed dependencies and outputs, explicit tools, composable models, observable runs
+- [golem](https://github.com/abubakarsiddik31/golem) — Artificial Intelligence — Golem: a type-safe AI agent framework for Go. Pydantic AI-style typed agents with zero dependencies, per-run cost caps, and an offline test model.
 - [gologin](https://github.com/dghubble/gologin) — Other Software — Go login handlers for authentication providers (OAuth1, OAuth2)
 - [GoModel](https://github.com/ENTERPILOT/GoModel) — Artificial Intelligence — AI gateway / AI control plane / AI proxy written in Go. Unified OpenAI-compatible and Anthropic-compatible API for OpenAI, Anthropic, Gemini, Groq, xAI, Ollama, vLLM and more. A LiteLLM alternative with observability, guardrails, streaming,
-- [GoodReactor](https://github.com/GoodRequest/GoodReactor) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
+- [GoodReactor](https://github.com/GoodRequest/GoodReactor) — Libraries and Frameworks — ⚛️ GoodReactor is a Redux-inspired Reactor framework for iOS developed using Swift. It enables seamless communication between the View Model, View Controller, and Coordinator through state and navigation functions. It ensures no side-effect
 - [google-cloud-java](https://github.com/googleapis/google-cloud-java) — Libraries and Frameworks — Google Cloud Client Library for Java
 - [google-java-format](https://github.com/google/google-java-format) — Other Software — Reformats Java source code to comply with Google Java Style.
-- [googler](https://github.com/jarun/googler) — Developer Tools — Public GitHub software project in Developer Tools.
-- [googlr](https://github.com/Astranno/googlr) — Desktop Applications — Public GitHub software project in Desktop Applications.
+- [googler](https://github.com/jarun/googler) — Developer Tools — :mag: Google from the terminal
+- [googlr](https://github.com/Astranno/googlr) — Desktop Applications — Googlr is a command line tool that lets you search Google from your terminal.
 - [gorbac](https://github.com/mikespook/gorbac) — Other Software — goRBAC provides a lightweight role-based access control (RBAC) implementation in Golang.
 - [gosamplerate](https://github.com/dh1tw/gosamplerate) — Multimedia — Go Bindings for libsamplerate
 - [gosession](https://github.com/Kwynto/gosession) — Libraries and Frameworks — This is quick session for net/http in golang. This package is perhaps the best implementation of the session mechanism, at least it tries to become one.
 - [goth](https://github.com/markbates/goth) — Web Applications — Package goth provides a simple, clean, and idiomatic way to write authentication packages for Go web applications.
-- [goto](https://github.com/iridakos/goto) — Productivity — Public GitHub software project in Productivity.
-- [governator](https://github.com/Netflix/governator) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
-- [gpt-code-ui](https://github.com/ricklamers/gpt-code-ui) — Design — Public GitHub software project in Design.
-- [GPU Shield](https://github.com/TPECKA180/gpu-shield) — Desktop Applications — A free Windows utility that monitors NVIDIA GPU temperatures and automatically shuts down the computer when a user-defined temperature threshold is reached.
-- [gql](https://github.com/deno-libs/gql) — Other Software — Public GitHub software project in Other Software.
-- [gqloom](https://github.com/modevol-com/gqloom) — Other Software — Public GitHub software project in Other Software.
-- [gqty](https://github.com/gqty-dev/gqty) — Other Software — Public GitHub software project in Other Software.
+- [goto](https://github.com/iridakos/goto) — Productivity — Alias and navigate to directories with tab completion in Linux
+- [governator](https://github.com/Netflix/governator) — Libraries and Frameworks — Governator is a library of extensions and utilities that enhance Google Guice to provide: classpath scanning and automatic binding, lifecycle management, configuration to field mapping, field validation and parallelized object warmup.
+- [gpt-code-ui](https://github.com/ricklamers/gpt-code-ui) — Design — An open source implementation of OpenAI's ChatGPT Code interpreter
+- [gpu-shield](https://github.com/TPECKA180/gpu-shield) — Other Software — Windows GPU temperature guard: configurable shutdown threshold, system tray and recommendations for 20 popular GPUs.
+- [gql](https://github.com/deno-libs/gql) — Other Software — ☁ Universal GraphQL HTTP middleware for Deno and Bun
+- [gqloom](https://github.com/modevol-com/gqloom) — Other Software — Weave GraphQL schema and resolvers using runtime types in TypeScript/JavaScript
+- [gqty](https://github.com/gqty-dev/gqty) — Other Software — The No-GraphQL Client for TypeScript
 - [gracker](https://github.com/Samuirai/gracker) — Other Software — WebEngineering Project
 - [gradle](https://github.com/gradle/gradle) — Other Software — Adaptable, fast automation for all
-- [graffle](https://github.com/graffle-js/graffle) — Other Software — Public GitHub software project in Other Software.
+- [graffle](https://github.com/graffle-js/graffle) — Other Software — Simple GraphQL Client for JavaScript. Minimal. Extensible. Type Safe. Runs everywhere.
 - [graphql-ably-pubsub](https://github.com/ably-labs/graphql-ably-pubsub) — Other Software — Public GitHub software project in Other Software.
-- [graphql-api-koa](https://github.com/jaydenseric/graphql-api-koa) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
-- [graphql-apis](https://github.com/APIs-guru/graphql-apis) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
-- [graphql-bookshelf](https://github.com/brysgo/graphql-bookshelf) — Other Software — Public GitHub software project in Other Software.
-- [graphql-code-generator](https://github.com/dotansimha/graphql-code-generator) — Mobile Applications — Public GitHub software project in Mobile Applications.
-- [graphql-helix](https://github.com/contra/graphql-helix) — Other Software — Public GitHub software project in Other Software.
-- [graphql-hooks](https://github.com/nearform/graphql-hooks) — Other Software — Public GitHub software project in Other Software.
-- [graphql-java-kickstart-federation-example](https://github.com/setchy/graphql-java-kickstart-federation-example) — Other Software — Public GitHub software project in Other Software.
-- [graphql-jit](https://github.com/zalando-incubator/graphql-jit) — Other Software — Public GitHub software project in Other Software.
-- [graphql-js](https://github.com/graphql/graphql-js) — Other Software — Public GitHub software project in Other Software.
-- [graphql-koa-scripts](https://github.com/ryanhs/graphql-koa-scripts) — Other Software — Public GitHub software project in Other Software.
-- [graphql-mesh](https://github.com/ardatan/graphql-mesh) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
-- [graphql-orchestrator-java](https://github.com/graph-quilt/graphql-orchestrator-java) — Other Software — Public GitHub software project in Other Software.
-- [graphql-over-http](https://github.com/graphql/graphql-over-http) — Other Software — Public GitHub software project in Other Software.
-- [graphql-scalars](https://github.com/graphql-hive/graphql-scalars) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
-- [graphql-sequelize](https://github.com/mickhansen/graphql-sequelize) — Data and Databases — Public GitHub software project in Data and Databases.
-- [graphql-spec](https://github.com/graphql/graphql-spec) — Web Applications — Public GitHub software project in Web Applications.
-- [graphql-to-type](https://github.com/lkster/graphql-to-type) — Other Software — Public GitHub software project in Other Software.
-- [graphql-yoga](https://github.com/graphql-hive/graphql-yoga) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
-- [graphql-zeus](https://github.com/graphql-editor/graphql-zeus) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
+- [graphql-api-koa](https://github.com/jaydenseric/graphql-api-koa) — Libraries and Frameworks — GraphQL execution and error handling middleware written from scratch for Koa.
+- [graphql-apis](https://github.com/APIs-guru/graphql-apis) — Libraries and Frameworks — 📜 A collective list of public GraphQL APIs
+- [graphql-bookshelf](https://github.com/brysgo/graphql-bookshelf) — Other Software — Some help defining GraphQL schema around BookshelfJS models
+- [graphql-code-generator](https://github.com/dotansimha/graphql-code-generator) — Mobile Applications — A tool for generating code based on a GraphQL schema and GraphQL operations (query/mutation/subscription), with flexible support for custom plugins.
+- [graphql-helix](https://github.com/contra/graphql-helix) — Other Software — A highly evolved GraphQL HTTP Server 🧬
+- [graphql-hooks](https://github.com/nearform/graphql-hooks) — Other Software — 🎣 Minimal hooks-first GraphQL client
+- [graphql-java-kickstart-federation-example](https://github.com/setchy/graphql-java-kickstart-federation-example) — Other Software — A GraphQL Java Kickstart federation example, ported from netflix/dgs-federation-example.
+- [graphql-jit](https://github.com/zalando-incubator/graphql-jit) — Other Software — GraphQL execution using a JIT compiler
+- [graphql-js](https://github.com/graphql/graphql-js) — Other Software — A reference implementation of GraphQL for JavaScript
+- [graphql-koa-scripts](https://github.com/ryanhs/graphql-koa-scripts) — Other Software — Apollo Graphql + Koa, just a simplified setup
+- [graphql-mesh](https://github.com/ardatan/graphql-mesh) — Libraries and Frameworks — 🕸️ GraphQL Federation Framework for any API services such as REST, OpenAPI, Swagger, SOAP, gRPC and more...
+- [graphql-orchestrator-java](https://github.com/graph-quilt/graphql-orchestrator-java) — Other Software — GraphQL Orchestrator stitches the schemas from multiple micro-services and orchestrates the graphql queries to these services accurately at runtime
+- [graphql-over-http](https://github.com/graphql/graphql-over-http) — Other Software — Working draft of "GraphQL over HTTP" specification
+- [graphql-scalars](https://github.com/graphql-hive/graphql-scalars) — Libraries and Frameworks — A library of custom GraphQL Scalars for creating precise type-safe GraphQL schemas.
+- [graphql-sequelize](https://github.com/mickhansen/graphql-sequelize) — Data and Databases — GraphQL & Relay for MySQL & Postgres via Sequelize
+- [graphql-spec](https://github.com/graphql/graphql-spec) — Web Applications — GraphQL is a query language and execution engine tied to any backend service.
+- [graphql-to-type](https://github.com/lkster/graphql-to-type) — Other Software — (almost) Fully functional GraphQL request parser written completely using TypeScript's typing system
+- [graphql-yoga](https://github.com/graphql-hive/graphql-yoga) — Libraries and Frameworks — 🧘 Rewrite of a fully-featured GraphQL Server with focus on easy setup, performance & great developer experience. The core of Yoga implements WHATWG Fetch API and can run/deploy on any JS environment.
+- [graphql-zeus](https://github.com/graphql-editor/graphql-zeus) — Libraries and Frameworks — GraphQL client and GraphQL code generator with GraphQL autocomplete library generation ⚡⚡⚡ for browser,nodejs and react native ( apollo compatible )

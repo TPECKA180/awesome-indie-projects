@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T08:37:36Z",
+  "generated_at": "2026-12-12T12:50:18Z",
   "category": "Mobile Applications",
   "offset": 0,
   "count": 50,
@@ -9,8 +9,8 @@
       "repository_id": 173737635,
       "name": "Accio",
       "url": "https://github.com/JamitLabs/Accio",
-      "description": "Public GitHub software project in Mobile Applications.",
-      "github_description": "",
+      "description": "A dependency manager driven by SwiftPM that works for iOS/tvOS/watchOS/macOS projects.",
+      "github_description": "A dependency manager driven by SwiftPM that works for iOS/tvOS/watchOS/macOS projects.",
       "category": "Mobile Applications",
       "topics": [
         "mobile"
@@ -21,16 +21,32 @@
       "aip_tags": [
         "mobile"
       ],
-      "languages": [],
+      "languages": [
+        "Makefile",
+        "Ruby",
+        "Swift"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-06T19:04:14Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 670,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Makefile": 630,
+        "Ruby": 478,
+        "Swift": 295234
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2019-03-04T12:06:24Z",
+      "pushed_at": "2020-10-22T21:01:45Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -63,7 +79,10 @@
       ],
       "aip_tags": [
         "android",
-        "mobile"
+        "dalvik",
+        "dex",
+        "odex",
+        "pentesting"
       ],
       "languages": [
         "Java",
@@ -78,6 +97,17 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 6488,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Java": 37469,
+        "Python": 280565
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2014-09-12T08:48:56Z",
+      "pushed_at": "2026-10-25T09:40:31Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "apsdehal/awesome-ctf",
@@ -109,9 +139,6 @@
         "mobile"
       ],
       "aip_tags": [
-        "android",
-        "cli",
-        "developer-tools",
         "mobile"
       ],
       "languages": [
@@ -128,6 +155,18 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 705,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Batchfile": 11839,
+        "Python": 1630,
+        "Shell": 18761
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2013-01-21T21:48:27Z",
+      "pushed_at": "2024-03-05T05:38:51Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "apsdehal/awesome-ctf",
@@ -143,8 +182,8 @@
       "repository_id": 36814724,
       "name": "AppIntro",
       "url": "https://github.com/AppIntro/AppIntro",
-      "description": "Public GitHub software project in Mobile Applications.",
-      "github_description": "",
+      "description": "Make a cool intro for your Android app.",
+      "github_description": "Make a cool intro for your Android app.",
       "category": "Mobile Applications",
       "topics": [
         "appintro",
@@ -158,7 +197,8 @@
         "custom-slides",
         "hacktoberfest",
         "material-design",
-        "slide"
+        "slide",
+        "slide-policy"
       ],
       "aip_tags": [
         "appintro",
@@ -167,16 +207,30 @@
         "material-design",
         "slide"
       ],
-      "languages": [],
+      "languages": [
+        "Java",
+        "Kotlin"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
       },
       "status": "active",
       "added_at": "2026-12-06T18:14:13Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 10564,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Java": 2745,
+        "Kotlin": 131283
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2015-06-03T16:02:10Z",
+      "pushed_at": "2026-12-10T22:04:36Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -192,8 +246,8 @@
       "repository_id": 94635017,
       "name": "awesome-ios-interview",
       "url": "https://github.com/dashvlas/awesome-ios-interview",
-      "description": "Public GitHub software project in Mobile Applications.",
-      "github_description": "",
+      "description": "📲 The curated list of iOS Developer interview questions and answers, Swift & Objective-C",
+      "github_description": "📲 The curated list of iOS Developer interview questions and answers, Swift & Objective-C",
       "category": "Mobile Applications",
       "topics": [
         "awesome-ios",
@@ -207,7 +261,20 @@
         "awesome-list",
         "developer-tools",
         "interview",
-        "interview-answers"
+        "interview-answers",
+        "interview-practice",
+        "interview-preparation",
+        "interview-questions",
+        "interview-test-task",
+        "ios",
+        "ios-interview",
+        "ios-sdk",
+        "ios-swift",
+        "ios11",
+        "macos",
+        "objective-c",
+        "swift",
+        "xcode"
       ],
       "aip_tags": [
         "awesome-ios",
@@ -218,14 +285,22 @@
       ],
       "languages": [],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-06T19:04:14Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 1199,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": null,
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2017-06-17T16:16:14Z",
+      "pushed_at": "2023-06-01T02:03:08Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -241,8 +316,8 @@
       "repository_id": 21696302,
       "name": "awesome-swift",
       "url": "https://github.com/matteocrippa/awesome-swift",
-      "description": "Public GitHub software project in Mobile Applications.",
-      "github_description": "",
+      "description": "A collaborative list of awesome Swift libraries and resources. Feel free to contribute!",
+      "github_description": "A collaborative list of awesome Swift libraries and resources. Feel free to contribute!",
       "category": "Mobile Applications",
       "topics": [
         "awesome",
@@ -256,7 +331,15 @@
         "awesome-list",
         "awesome-lists",
         "awesome-swift",
-        "ios"
+        "ios",
+        "linux",
+        "list",
+        "lists",
+        "swift",
+        "swift-extensions",
+        "swift-framework",
+        "swift-language",
+        "swift-library"
       ],
       "aip_tags": [
         "awesome",
@@ -265,16 +348,28 @@
         "awesome-swift",
         "ios"
       ],
-      "languages": [],
+      "languages": [
+        "Ruby"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "CC0-1.0",
+        "name": "Creative Commons Zero v1.0 Universal"
       },
       "status": "active",
       "added_at": "2026-12-06T17:16:47Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 26425,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Ruby": 181
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2014-07-10T14:04:09Z",
+      "pushed_at": "2026-11-11T14:39:24Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -290,8 +385,8 @@
       "repository_id": 1635932,
       "name": "BoofCV",
       "url": "https://github.com/lessthanoptimal/BoofCV",
-      "description": "Public GitHub software project in Mobile Applications.",
-      "github_description": "",
+      "description": "Fast computer vision library for SFM, calibration, fiducials, tracking,  image processing, and more.",
+      "github_description": "Fast computer vision library for SFM, calibration, fiducials, tracking,  image processing, and more.",
       "category": "Mobile Applications",
       "topics": [
         "android",
@@ -300,18 +395,36 @@
         "open-source"
       ],
       "github_topics": [
+        "3d-reconstruction",
+        "3d-vision",
         "android",
-        "library",
-        "mobile",
-        "open-source"
+        "aztec-code",
+        "camera-calibration",
+        "computer-vision",
+        "image-processing",
+        "java",
+        "micro-qr-code",
+        "micro-qrcode",
+        "photogrammetry",
+        "qr-code",
+        "qrcode",
+        "qrcode-generator",
+        "qrcode-scanner",
+        "stereo-vision",
+        "structure-from-motion"
       ],
       "aip_tags": [
+        "3d-reconstruction",
+        "3d-vision",
         "android",
-        "library",
-        "mobile",
-        "open-source"
+        "aztec-code",
+        "camera-calibration"
       ],
-      "languages": [],
+      "languages": [
+        "Java",
+        "Kotlin",
+        "Python"
+      ],
       "license": {
         "spdx_id": "Unknown",
         "name": "Unknown"
@@ -321,6 +434,18 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 1207,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Java": 24435575,
+        "Kotlin": 62321,
+        "Python": 14641
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2011-04-19T14:51:10Z",
+      "pushed_at": "2026-12-02T17:44:42Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.0",
@@ -367,7 +492,10 @@
       ],
       "aip_tags": [
         "android",
-        "mobile"
+        "apk",
+        "baksmali",
+        "bytecode",
+        "bytecode-viewer"
       ],
       "languages": [
         "Batchfile",
@@ -387,6 +515,22 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 15730,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Batchfile": 472,
+        "HTML": 21375,
+        "Java": 1741261,
+        "JavaScript": 4749,
+        "Lex": 14378,
+        "Python": 574,
+        "Ruby": 530
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2014-10-14T10:26:46Z",
+      "pushed_at": "2026-10-30T02:52:52Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "akullpp/awesome-java",
@@ -418,7 +562,10 @@
       ],
       "aip_tags": [
         "android",
-        "mobile"
+        "android-library",
+        "cache",
+        "java",
+        "java-library"
       ],
       "languages": [
         "Java",
@@ -434,6 +581,18 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 746,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Java": 2400443,
+        "Kotlin": 7418,
+        "Shell": 2637
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2013-12-18T17:25:04Z",
+      "pushed_at": "2026-12-11T00:24:28Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "akullpp/awesome-java",
@@ -449,8 +608,8 @@
       "repository_id": 523011227,
       "name": "circuit",
       "url": "https://github.com/slackhq/circuit",
-      "description": "Public GitHub software project in Mobile Applications.",
-      "github_description": "",
+      "description": "⚡️ A Compose-driven architecture for Kotlin and Android applications.",
+      "github_description": "⚡️ A Compose-driven architecture for Kotlin and Android applications.",
       "category": "Mobile Applications",
       "topics": [
         "android",
@@ -464,7 +623,8 @@
         "architecture",
         "compose",
         "kotlin",
-        "mvi"
+        "mvi",
+        "udf"
       ],
       "aip_tags": [
         "android",
@@ -473,16 +633,34 @@
         "kotlin",
         "mvi"
       ],
-      "languages": [],
+      "languages": [
+        "JavaScript",
+        "Kotlin",
+        "Ruby",
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
       },
       "status": "active",
       "added_at": "2026-12-06T17:12:47Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 1867,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "JavaScript": 4556,
+        "Kotlin": 1571743,
+        "Ruby": 1442,
+        "Shell": 6365
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2022-08-09T15:41:01Z",
+      "pushed_at": "2026-12-12T08:13:02Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -498,8 +676,8 @@
       "repository_id": 2203645,
       "name": "CocoaPods",
       "url": "https://github.com/CocoaPods/CocoaPods",
-      "description": "Public GitHub software project in Mobile Applications.",
-      "github_description": "",
+      "description": "The Cocoa Dependency Manager.",
+      "github_description": "The Cocoa Dependency Manager.",
       "category": "Mobile Applications",
       "topics": [
         "cocoapods",
@@ -513,7 +691,9 @@
         "dependency-manager",
         "ios",
         "mac",
-        "objective-c"
+        "objective-c",
+        "package-manager",
+        "swift"
       ],
       "aip_tags": [
         "cocoapods",
@@ -522,16 +702,36 @@
         "mac",
         "objective-c"
       ],
-      "languages": [],
+      "languages": [
+        "C",
+        "M",
+        "Objective-C",
+        "Ruby",
+        "Swift"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "NOASSERTION",
+        "name": "Other"
       },
       "status": "active",
       "added_at": "2026-12-07T15:24:59Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 14832,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "C": 136,
+        "M": 35,
+        "Objective-C": 46602,
+        "Ruby": 2435861,
+        "Swift": 22680
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2011-08-14T00:10:53Z",
+      "pushed_at": "2026-11-15T23:35:29Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -547,8 +747,8 @@
       "repository_id": 209208771,
       "name": "CodableWrappers",
       "url": "https://github.com/GottaGetSwifty/CodableWrappers",
-      "description": "Public GitHub software project in Mobile Applications.",
-      "github_description": "",
+      "description": "Make Custom Serialization of Swift Codable Types easy with Annotations",
+      "github_description": "Make Custom Serialization of Swift Codable Types easy with Annotations",
       "category": "Mobile Applications",
       "topics": [
         "codable",
@@ -562,7 +762,11 @@
         "ios",
         "property-wrappers",
         "swift",
-        "swift-library"
+        "swift-library",
+        "swift-package",
+        "swift6",
+        "swiftmacro",
+        "swiftmacros"
       ],
       "aip_tags": [
         "codable",
@@ -571,16 +775,30 @@
         "swift",
         "swift-library"
       ],
-      "languages": [],
+      "languages": [
+        "Ruby",
+        "Swift"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
       },
       "status": "active",
       "added_at": "2026-12-12T08:24:20Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 706,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Ruby": 1464,
+        "Swift": 325334
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2019-09-18T03:26:06Z",
+      "pushed_at": "2025-07-14T18:57:59Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -596,8 +814,8 @@
       "repository_id": 201684760,
       "name": "coil",
       "url": "https://github.com/coil-kt/coil",
-      "description": "Public GitHub software project in Mobile Applications.",
-      "github_description": "",
+      "description": "Image loading for Android and Compose Multiplatform.",
+      "github_description": "Image loading for Android and Compose Multiplatform.",
       "category": "Mobile Applications",
       "topics": [
         "android",
@@ -611,7 +829,12 @@
         "androidx",
         "compose",
         "compose-multiplatform",
-        "coroutines"
+        "coroutines",
+        "image-loader",
+        "images",
+        "kotlin",
+        "kotlin-coroutines",
+        "okio"
       ],
       "aip_tags": [
         "android",
@@ -620,16 +843,32 @@
         "compose-multiplatform",
         "coroutines"
       ],
-      "languages": [],
+      "languages": [
+        "JavaScript",
+        "Kotlin",
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
       },
       "status": "active",
       "added_at": "2026-12-06T18:59:13Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 11980,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "JavaScript": 5354,
+        "Kotlin": 1339426,
+        "Shell": 2950
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2019-08-10T21:28:21Z",
+      "pushed_at": "2026-12-10T21:32:57Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -645,8 +884,8 @@
       "repository_id": 61435800,
       "name": "Compressor",
       "url": "https://github.com/zetbaitsu/Compressor",
-      "description": "Public GitHub software project in Mobile Applications.",
-      "github_description": "",
+      "description": "An android image compression library.",
+      "github_description": "An android image compression library.",
       "category": "Mobile Applications",
       "topics": [
         "android",
@@ -660,7 +899,13 @@
         "android-library",
         "compress-images",
         "compression",
-        "compressor"
+        "compressor",
+        "image-compression",
+        "kotlin",
+        "kotlin-android",
+        "kotlin-coroutines",
+        "kotlin-library",
+        "photos"
       ],
       "aip_tags": [
         "android",
@@ -669,7 +914,10 @@
         "compression",
         "compressor"
       ],
-      "languages": [],
+      "languages": [
+        "Java",
+        "Kotlin"
+      ],
       "license": {
         "spdx_id": "Unknown",
         "name": "Unknown"
@@ -679,6 +927,17 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 7233,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Java": 3520,
+        "Kotlin": 44920
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2016-06-18T13:54:59Z",
+      "pushed_at": "2026-03-05T07:33:10Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -694,8 +953,8 @@
       "repository_id": 7968417,
       "name": "dagger",
       "url": "https://github.com/google/dagger",
-      "description": "Public GitHub software project in Mobile Applications.",
-      "github_description": "",
+      "description": "A fast dependency injector for Android and Java.",
+      "github_description": "A fast dependency injector for Android and Java.",
       "category": "Mobile Applications",
       "topics": [
         "mobile"
@@ -706,16 +965,40 @@
       "aip_tags": [
         "mobile"
       ],
-      "languages": [],
+      "languages": [
+        "Dockerfile",
+        "Java",
+        "Kotlin",
+        "Python",
+        "Ruby",
+        "Shell",
+        "Starlark"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
       },
       "status": "active",
       "added_at": "2026-12-06T18:14:13Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 17693,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Dockerfile": 2671,
+        "Java": 6860652,
+        "Kotlin": 1054312,
+        "Python": 9345,
+        "Ruby": 13180,
+        "Shell": 36225,
+        "Starlark": 591533
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2013-02-01T23:14:14Z",
+      "pushed_at": "2026-12-11T21:17:14Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -731,8 +1014,8 @@
       "repository_id": 437015897,
       "name": "Decompose",
       "url": "https://github.com/arkivanov/Decompose",
-      "description": "Public GitHub software project in Mobile Applications.",
-      "github_description": "",
+      "description": "Kotlin Multiplatform lifecycle-aware business logic components (aka BLoCs) with routing (navigation) and pluggable UI (Jetpack Compose, SwiftUI, JS React, etc.)",
+      "github_description": "Kotlin Multiplatform lifecycle-aware business logic components (aka BLoCs) with routing (navigation) and pluggable UI (Jetpack Compose, SwiftUI, JS React, etc.)",
       "category": "Mobile Applications",
       "topics": [
         "android",
@@ -755,16 +1038,28 @@
         "multiplatform",
         "navigation"
       ],
-      "languages": [],
+      "languages": [
+        "Kotlin"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
       },
       "status": "active",
       "added_at": "2026-12-06T17:12:47Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 2889,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Kotlin": 1042347
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2021-12-10T14:56:48Z",
+      "pushed_at": "2026-12-11T13:18:56Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -798,7 +1093,10 @@
       ],
       "aip_tags": [
         "android",
-        "mobile"
+        "gradle-plugin",
+        "groovy",
+        "java",
+        "jvm"
       ],
       "languages": [
         "ANTLR",
@@ -815,6 +1113,19 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 2199,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "ANTLR": 44687,
+        "Groovy": 1078297,
+        "Java": 23261,
+        "Kotlin": 1704704
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2019-10-23T19:12:37Z",
+      "pushed_at": "2026-12-10T13:18:43Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "akullpp/awesome-java",
@@ -830,8 +1141,8 @@
       "repository_id": 96710053,
       "name": "dotsindicator",
       "url": "https://github.com/tommybuonomo/dotsindicator",
-      "description": "Public GitHub software project in Mobile Applications.",
-      "github_description": "",
+      "description": "Dots indicators for Android ViewPager and Compose",
+      "github_description": "Dots indicators for Android ViewPager and Compose",
       "category": "Mobile Applications",
       "topics": [
         "android",
@@ -845,7 +1156,13 @@
         "android-library",
         "compose",
         "dots",
-        "dots-indicator"
+        "dots-indicator",
+        "indicator",
+        "kotlin",
+        "kotlin-android",
+        "material-design",
+        "viewpager",
+        "viewpager-indicator"
       ],
       "aip_tags": [
         "android",
@@ -854,16 +1171,30 @@
         "dots",
         "dots-indicator"
       ],
-      "languages": [],
+      "languages": [
+        "Kotlin",
+        "Python"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
       },
       "status": "active",
       "added_at": "2026-12-06T18:59:13Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 3606,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Kotlin": 152601,
+        "Python": 3676
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2017-07-09T20:38:35Z",
+      "pushed_at": "2026-10-11T18:31:42Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -879,8 +1210,8 @@
       "repository_id": 99233177,
       "name": "example-ios-apps",
       "url": "https://github.com/jogendra/example-ios-apps",
-      "description": "Public GitHub software project in Mobile Applications.",
-      "github_description": "",
+      "description": " A curated list of Open Source example iOS apps developed in Swift. An amazing list for people who are beginners and learning ios development and for ios developers who need any example app or feature.",
+      "github_description": " A curated list of Open Source example iOS apps developed in Swift. An amazing list for people who are beginners and learning ios development and for ios developers who need any example app or feature.",
       "category": "Mobile Applications",
       "topics": [
         "apple",
@@ -894,7 +1225,22 @@
         "applications",
         "example-app",
         "example-project",
-        "example-repo"
+        "example-repo",
+        "examples",
+        "hacktoberfest",
+        "ios",
+        "ios-app",
+        "ios-demo",
+        "ios-swift",
+        "ios-ui",
+        "swift",
+        "swift-3",
+        "swift-language",
+        "swift3",
+        "swift4",
+        "xcode",
+        "xcode-templates",
+        "xcodeproj"
       ],
       "aip_tags": [
         "apple",
@@ -903,16 +1249,28 @@
         "example-project",
         "example-repo"
       ],
-      "languages": [],
+      "languages": [
+        "Swift"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-06T19:04:14Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 1382,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Swift": 67
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2017-08-03T13:03:32Z",
+      "pushed_at": "2024-07-02T16:14:55Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -928,8 +1286,8 @@
       "repository_id": 31533997,
       "name": "fresco",
       "url": "https://github.com/meta/fresco",
-      "description": "Public GitHub software project in Mobile Applications.",
-      "github_description": "",
+      "description": "An Android library for managing images and the memory they use.",
+      "github_description": "An Android library for managing images and the memory they use.",
       "category": "Mobile Applications",
       "topics": [
         "mobile"
@@ -940,16 +1298,40 @@
       "aip_tags": [
         "mobile"
       ],
-      "languages": [],
+      "languages": [
+        "C",
+        "C++",
+        "Java",
+        "Kotlin",
+        "Makefile",
+        "Python",
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-06T18:59:13Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 17171,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "C": 13231,
+        "C++": 224580,
+        "Java": 2137655,
+        "Kotlin": 2661828,
+        "Makefile": 10582,
+        "Python": 10095,
+        "Shell": 2486
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2015-03-02T09:58:04Z",
+      "pushed_at": "2026-12-12T10:21:13Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -965,8 +1347,8 @@
       "repository_id": 11267509,
       "name": "glide",
       "url": "https://github.com/bumptech/glide",
-      "description": "Public GitHub software project in Mobile Applications.",
-      "github_description": "",
+      "description": "An image loading and caching library for Android focused on smooth scrolling",
+      "github_description": "An image loading and caching library for Android focused on smooth scrolling",
       "category": "Mobile Applications",
       "topics": [
         "mobile"
@@ -977,16 +1359,34 @@
       "aip_tags": [
         "mobile"
       ],
-      "languages": [],
+      "languages": [
+        "CSS",
+        "Java",
+        "Kotlin",
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "NOASSERTION",
+        "name": "Other"
       },
       "status": "active",
       "added_at": "2026-12-06T18:59:13Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 34988,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "CSS": 455,
+        "Java": 3679188,
+        "Kotlin": 245376,
+        "Shell": 2550
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2013-07-08T22:52:33Z",
+      "pushed_at": "2026-12-12T04:34:46Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -1002,8 +1402,8 @@
       "repository_id": 75657790,
       "name": "graphql-code-generator",
       "url": "https://github.com/dotansimha/graphql-code-generator",
-      "description": "Public GitHub software project in Mobile Applications.",
-      "github_description": "",
+      "description": "A tool for generating code based on a GraphQL schema and GraphQL operations (query/mutation/subscription), with flexible support for custom plugins. ",
+      "github_description": "A tool for generating code based on a GraphQL schema and GraphQL operations (query/mutation/subscription), with flexible support for custom plugins. ",
       "category": "Mobile Applications",
       "topics": [
         "android",
@@ -1017,7 +1417,15 @@
         "angular",
         "code-generator",
         "codegen",
-        "csharp"
+        "csharp",
+        "graphql",
+        "graphql-schema",
+        "java",
+        "react",
+        "resolvers",
+        "schema",
+        "the-guild",
+        "typescript"
       ],
       "aip_tags": [
         "android",
@@ -1026,16 +1434,32 @@
         "codegen",
         "csharp"
       ],
-      "languages": [],
+      "languages": [
+        "JavaScript",
+        "MDX",
+        "TypeScript"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-07T15:13:09Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 11273,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "JavaScript": 23206,
+        "MDX": 407595,
+        "TypeScript": 2560663
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2016-12-05T19:15:11Z",
+      "pushed_at": "2026-12-07T08:36:35Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -1051,8 +1475,8 @@
       "repository_id": 387157206,
       "name": "ios-mvp-template",
       "url": "https://github.com/onl1ner/ios-mvp-template",
-      "description": "Public GitHub software project in Mobile Applications.",
-      "github_description": "",
+      "description": "🛠 A flexible and easy template created to speed up the development of your iOS application based on the MVP pattern.",
+      "github_description": "🛠 A flexible and easy template created to speed up the development of your iOS application based on the MVP pattern.",
       "category": "Mobile Applications",
       "topics": [
         "architecture",
@@ -1066,7 +1490,22 @@
         "builder",
         "code-generation",
         "code-generator",
-        "generation"
+        "generation",
+        "ios",
+        "ios-mvp",
+        "ios-mvp-architecture",
+        "model",
+        "mvp",
+        "pattern",
+        "presenter",
+        "router",
+        "swift",
+        "template",
+        "templates",
+        "view",
+        "xcode",
+        "xcode-template",
+        "xcode-templates"
       ],
       "aip_tags": [
         "architecture",
@@ -1075,16 +1514,30 @@
         "code-generator",
         "generation"
       ],
-      "languages": [],
+      "languages": [
+        "Shell",
+        "Swift"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-06T18:18:13Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 27,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Shell": 135,
+        "Swift": 34839
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2021-07-18T11:16:47Z",
+      "pushed_at": "2022-02-18T17:13:42Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -1100,8 +1553,8 @@
       "repository_id": 155116964,
       "name": "ios-project-template",
       "url": "https://github.com/messeb/ios-project-template",
-      "description": "Public GitHub software project in Mobile Applications.",
-      "github_description": "",
+      "description": "iOS project template with fastlane lanes, Travis CI jobs and GitHub integrations of Codecov, HoundCI for SwiftLint and Danger",
+      "github_description": "iOS project template with fastlane lanes, Travis CI jobs and GitHub integrations of Codecov, HoundCI for SwiftLint and Danger",
       "category": "Mobile Applications",
       "topics": [
         "codecov",
@@ -1115,7 +1568,10 @@
         "danger",
         "fastlane",
         "hockeyapp",
-        "houndci"
+        "houndci",
+        "ios",
+        "swiftlint",
+        "travis-ci"
       ],
       "aip_tags": [
         "codecov",
@@ -1124,16 +1580,34 @@
         "hockeyapp",
         "houndci"
       ],
-      "languages": [],
+      "languages": [
+        "Makefile",
+        "Objective-C",
+        "Ruby",
+        "Swift"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-06T18:18:13Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 408,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Makefile": 1557,
+        "Objective-C": 334,
+        "Ruby": 13072,
+        "Swift": 3606
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2018-10-28T21:22:49Z",
+      "pushed_at": "2023-01-09T22:29:39Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -1149,8 +1623,8 @@
       "repository_id": 16389681,
       "name": "j2objc",
       "url": "https://github.com/google/j2objc",
-      "description": "Public GitHub software project in Mobile Applications.",
-      "github_description": "",
+      "description": "A Java to iOS Objective-C translation tool and runtime.",
+      "github_description": "A Java to iOS Objective-C translation tool and runtime.",
       "category": "Mobile Applications",
       "topics": [
         "ios",
@@ -1161,19 +1635,58 @@
         "mobile"
       ],
       "aip_tags": [
-        "ios",
         "mobile"
       ],
-      "languages": [],
+      "languages": [
+        "Awk",
+        "C",
+        "C++",
+        "HTML",
+        "Java",
+        "Makefile",
+        "MATLAB",
+        "METAFONT",
+        "Objective-C",
+        "Objective-C++",
+        "Python",
+        "Shell",
+        "Starlark",
+        "Swift",
+        "Wolfram Language"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "NOASSERTION",
+        "name": "Other"
       },
       "status": "active",
       "added_at": "2026-12-06T08:17:25Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 6034,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Awk": 1043,
+        "C": 742782,
+        "C++": 380534,
+        "HTML": 111495,
+        "Java": 50056656,
+        "MATLAB": 21787,
+        "METAFONT": 1409,
+        "Makefile": 555320,
+        "Objective-C": 1627800,
+        "Objective-C++": 253318,
+        "Python": 794344,
+        "Shell": 25909,
+        "Starlark": 2909,
+        "Swift": 1885,
+        "Wolfram Language": 2459
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2014-01-30T20:19:56Z",
+      "pushed_at": "2026-12-08T20:01:41Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.0",
@@ -1204,7 +1717,9 @@
       ],
       "aip_tags": [
         "android",
-        "mobile"
+        "decompiler",
+        "dex",
+        "java"
       ],
       "languages": [
         "Go Template",
@@ -1222,6 +1737,20 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 52291,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Go Template": 2404,
+        "Java": 5526947,
+        "Kotlin": 60551,
+        "Lex": 15154,
+        "Smali": 367530
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2013-03-18T17:08:21Z",
+      "pushed_at": "2026-12-09T22:50:38Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "apsdehal/awesome-ctf",
@@ -1258,7 +1787,10 @@
       ],
       "aip_tags": [
         "android",
-        "mobile"
+        "annotations",
+        "bugfinding",
+        "java",
+        "jvm-languages"
       ],
       "languages": [
         "Java"
@@ -1272,6 +1804,16 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 1165,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Java": 94126
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2018-09-17T16:08:13Z",
+      "pushed_at": "2026-12-07T00:30:17Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "akullpp/awesome-java",
@@ -1287,8 +1829,8 @@
       "repository_id": 298332340,
       "name": "landscapist",
       "url": "https://github.com/skydoves/landscapist",
-      "description": "Public GitHub software project in Mobile Applications.",
-      "github_description": "",
+      "description": "🌻 A pluggable, lightweight, highly optimized Jetpack Compose and Kotlin Multiplatform image loading library that fetches and displays network images.",
+      "github_description": "🌻 A pluggable, lightweight, highly optimized Jetpack Compose and Kotlin Multiplatform image loading library that fetches and displays network images.",
       "category": "Mobile Applications",
       "topics": [
         "android",
@@ -1302,7 +1844,15 @@
         "compose",
         "compose-coil",
         "compose-fresco",
-        "compose-glide"
+        "compose-glide",
+        "image",
+        "image-loading",
+        "jetpack-compose",
+        "kotlin",
+        "landscapist",
+        "library",
+        "network",
+        "skydoves"
       ],
       "aip_tags": [
         "android",
@@ -1311,16 +1861,38 @@
         "compose-fresco",
         "compose-glide"
       ],
-      "languages": [],
+      "languages": [
+        "Assembly",
+        "C++",
+        "CMake",
+        "HTML",
+        "Kotlin",
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
       },
       "status": "active",
       "added_at": "2026-12-06T18:59:13Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 2588,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Assembly": 207053,
+        "C++": 141834,
+        "CMake": 3615,
+        "HTML": 1431,
+        "Kotlin": 1916336,
+        "Shell": 1263
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2020-09-24T16:18:03Z",
+      "pushed_at": "2026-11-27T16:23:06Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -1336,8 +1908,8 @@
       "repository_id": 80179724,
       "name": "litho",
       "url": "https://github.com/meta/litho",
-      "description": "Public GitHub software project in Mobile Applications.",
-      "github_description": "",
+      "description": "A declarative framework for building efficient UIs on Android.",
+      "github_description": "A declarative framework for building efficient UIs on Android.",
       "category": "Mobile Applications",
       "topics": [
         "mobile"
@@ -1348,16 +1920,46 @@
       "aip_tags": [
         "mobile"
       ],
-      "languages": [],
+      "languages": [
+        "C",
+        "C++",
+        "CMake",
+        "CSS",
+        "Java",
+        "JavaScript",
+        "Kotlin",
+        "Objective-C",
+        "Python",
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
       },
       "status": "active",
       "added_at": "2026-12-06T18:14:13Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 7810,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "C": 32178,
+        "C++": 472711,
+        "CMake": 3458,
+        "CSS": 5916,
+        "Java": 3560324,
+        "JavaScript": 58538,
+        "Kotlin": 17396498,
+        "Objective-C": 4107,
+        "Python": 1801,
+        "Shell": 8327
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2017-01-27T03:59:11Z",
+      "pushed_at": "2026-12-12T00:20:55Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -1373,8 +1975,8 @@
       "repository_id": 70198875,
       "name": "lottie-android",
       "url": "https://github.com/airbnb/lottie-android",
-      "description": "Public GitHub software project in Mobile Applications.",
-      "github_description": "",
+      "description": "Render After Effects animations natively on Android and iOS, Web, and React Native",
+      "github_description": "Render After Effects animations natively on Android and iOS, Web, and React Native",
       "category": "Mobile Applications",
       "topics": [
         "after-effects",
@@ -1397,16 +1999,34 @@
         "animation",
         "lottie"
       ],
-      "languages": [],
+      "languages": [
+        "Java",
+        "JavaScript",
+        "Kotlin",
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
       },
       "status": "active",
       "added_at": "2026-12-06T18:59:13Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 35797,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Java": 927053,
+        "JavaScript": 1036,
+        "Kotlin": 381676,
+        "Shell": 2892
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2016-10-06T22:42:42Z",
+      "pushed_at": "2026-02-15T22:03:57Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -1422,8 +2042,8 @@
       "repository_id": 53995946,
       "name": "macaca",
       "url": "https://github.com/alibaba/macaca",
-      "description": "Public GitHub software project in Mobile Applications.",
-      "github_description": "",
+      "description": " Automation solution for multi-platform. 多端自动化解决方案",
+      "github_description": " Automation solution for multi-platform. 多端自动化解决方案",
       "category": "Mobile Applications",
       "topics": [
         "android",
@@ -1437,7 +2057,9 @@
         "automation",
         "hybrid-apps",
         "ios",
-        "macaca"
+        "macaca",
+        "testing",
+        "uitest"
       ],
       "aip_tags": [
         "android",
@@ -1448,14 +2070,22 @@
       ],
       "languages": [],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-06T13:05:40Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 3177,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": null,
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2016-03-16T02:52:39Z",
+      "pushed_at": "2022-09-18T13:23:18Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -1471,8 +2101,8 @@
       "repository_id": 75643096,
       "name": "material-components-android",
       "url": "https://github.com/material-components/material-components-android",
-      "description": "Public GitHub software project in Mobile Applications.",
-      "github_description": "",
+      "description": "[MAINTENANCE MODE] Modular and customizable Material Design UI components for Android",
+      "github_description": "[MAINTENANCE MODE] Modular and customizable Material Design UI components for Android",
       "category": "Mobile Applications",
       "topics": [
         "android",
@@ -1489,16 +2119,30 @@
         "material-components",
         "material-design"
       ],
-      "languages": [],
+      "languages": [
+        "Java",
+        "Kotlin"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
       },
       "status": "active",
       "added_at": "2026-12-06T18:14:13Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 17506,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Java": 7986284,
+        "Kotlin": 10731
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2016-12-05T16:11:29Z",
+      "pushed_at": "2026-12-07T21:08:40Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -1514,8 +2158,8 @@
       "repository_id": 30120110,
       "name": "MaterialDrawer",
       "url": "https://github.com/mikepenz/MaterialDrawer",
-      "description": "Public GitHub software project in Mobile Applications.",
-      "github_description": "",
+      "description": "The flexible, easy to use, all in one drawer library for your Android project. Now brand new with material 2 design.",
+      "github_description": "The flexible, easy to use, all in one drawer library for your Android project. Now brand new with material 2 design.",
       "category": "Mobile Applications",
       "topics": [
         "android",
@@ -1529,7 +2173,18 @@
         "android-development",
         "android-library",
         "android-ui",
-        "drawer"
+        "drawer",
+        "drawer-support",
+        "drawerlayout",
+        "hacktoberfest",
+        "java",
+        "material-components",
+        "material-design",
+        "material-theme",
+        "material-ui",
+        "materialdrawer",
+        "mikepenz",
+        "navigation-drawer"
       ],
       "aip_tags": [
         "android",
@@ -1538,16 +2193,28 @@
         "android-ui",
         "drawer"
       ],
-      "languages": [],
+      "languages": [
+        "Kotlin"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
       },
       "status": "active",
       "added_at": "2026-12-06T18:14:13Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 11646,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Kotlin": 422894
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2015-01-31T17:37:10Z",
+      "pushed_at": "2026-12-07T21:07:14Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -1563,8 +2230,8 @@
       "repository_id": 402527443,
       "name": "media",
       "url": "https://github.com/androidx/media",
-      "description": "Public GitHub software project in Mobile Applications.",
-      "github_description": "",
+      "description": "Jetpack Media3 support libraries for media use cases, including ExoPlayer, an extensible media player for Android",
+      "github_description": "Jetpack Media3 support libraries for media use cases, including ExoPlayer, an extensible media player for Android",
       "category": "Mobile Applications",
       "topics": [
         "android",
@@ -1578,7 +2245,9 @@
         "exoplayer",
         "java",
         "media3",
-        "media3-exoplayer"
+        "media3-exoplayer",
+        "media3-transformer",
+        "mediaplayer"
       ],
       "aip_tags": [
         "android",
@@ -1587,16 +2256,42 @@
         "media3",
         "media3-exoplayer"
       ],
-      "languages": [],
+      "languages": [
+        "AIDL",
+        "C++",
+        "CMake",
+        "GLSL",
+        "Java",
+        "Kotlin",
+        "Makefile",
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
       },
       "status": "active",
       "added_at": "2026-12-06T18:59:13Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 3120,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "AIDL": 32084,
+        "C++": 185877,
+        "CMake": 11871,
+        "GLSL": 82462,
+        "Java": 35857717,
+        "Kotlin": 1116926,
+        "Makefile": 5057,
+        "Shell": 13823
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2021-09-02T18:42:10Z",
+      "pushed_at": "2026-12-12T09:50:30Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -1612,8 +2307,8 @@
       "repository_id": 20704929,
       "name": "mksh-cvs2git",
       "url": "https://github.com/mirabilos/mksh-cvs2git",
-      "description": "Public GitHub software project in Mobile Applications.",
-      "github_description": "",
+      "description": "MirBSD Korn Shell Source Code Mirror – This is a publish-only repository and all pull requests are ignored. This repository is a mirror and may receive forced (non-fast-forward) updates. Please contribute to the CVS repository of The MirOS Project instead.",
+      "github_description": "MirBSD Korn Shell Source Code Mirror – This is a publish-only repository and all pull requests are ignored. This repository is a mirror and may receive forced (non-fast-forward) updates. Please contribute to the CVS repository of The MirOS Project instead.",
       "category": "Mobile Applications",
       "topics": [
         "aix",
@@ -1627,7 +2322,18 @@
         "android",
         "bsd",
         "c",
-        "haiku"
+        "haiku",
+        "hp-ux",
+        "kornshell",
+        "ksh",
+        "linux",
+        "mirbsd",
+        "mksh",
+        "os2",
+        "pdksh",
+        "posix",
+        "shell",
+        "ultrix"
       ],
       "aip_tags": [
         "aix",
@@ -1636,7 +2342,14 @@
         "c",
         "haiku"
       ],
-      "languages": [],
+      "languages": [
+        "C",
+        "C++",
+        "Makefile",
+        "Perl",
+        "Roff",
+        "Shell"
+      ],
       "license": {
         "spdx_id": "Unknown",
         "name": "Unknown"
@@ -1646,6 +2359,21 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 247,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "C": 941290,
+        "C++": 8925,
+        "Makefile": 8650,
+        "Perl": 37250,
+        "Roff": 193429,
+        "Shell": 424717
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2014-06-10T23:11:33Z",
+      "pushed_at": "2026-02-19T00:40:12Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -1661,8 +2389,8 @@
       "repository_id": 82974632,
       "name": "ModernCleanArchitectureSwiftUI",
       "url": "https://github.com/sergdort/ModernCleanArchitectureSwiftUI",
-      "description": "Public GitHub software project in Mobile Applications.",
-      "github_description": "",
+      "description": "Example of Modern Domain Driven modularisation of iOS apps",
+      "github_description": "Example of Modern Domain Driven modularisation of iOS apps",
       "category": "Mobile Applications",
       "topics": [
         "clean-architecture",
@@ -1676,7 +2404,9 @@
         "composable-architecture",
         "ios",
         "layered-architecture",
-        "mvvm-architecture"
+        "mvvm-architecture",
+        "redux",
+        "swiftui"
       ],
       "aip_tags": [
         "clean-architecture",
@@ -1685,7 +2415,9 @@
         "layered-architecture",
         "mvvm-architecture"
       ],
-      "languages": [],
+      "languages": [
+        "Swift"
+      ],
       "license": {
         "spdx_id": "Unknown",
         "name": "Unknown"
@@ -1695,6 +2427,16 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 4095,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Swift": 232632
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2017-02-23T21:47:07Z",
+      "pushed_at": "2025-02-12T17:51:06Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -1710,8 +2452,8 @@
       "repository_id": 19148949,
       "name": "MPAndroidChart",
       "url": "https://github.com/PhilJay/MPAndroidChart",
-      "description": "Public GitHub software project in Mobile Applications.",
-      "github_description": "",
+      "description": "A powerful 🚀 Android chart view / graph view library, supporting line- bar- pie- radar- bubble- and candlestick charts as well as scaling, panning and animations.",
+      "github_description": "A powerful 🚀 Android chart view / graph view library, supporting line- bar- pie- radar- bubble- and candlestick charts as well as scaling, panning and animations.",
       "category": "Mobile Applications",
       "topics": [
         "android",
@@ -1734,16 +2476,30 @@
         "java",
         "mpandroidchart"
       ],
-      "languages": [],
+      "languages": [
+        "Java",
+        "Kotlin"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
       },
       "status": "active",
       "added_at": "2026-12-06T17:12:47Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 38184,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Java": 3438,
+        "Kotlin": 1478094
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2014-04-25T14:29:47Z",
+      "pushed_at": "2026-10-09T22:20:14Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -1776,7 +2532,10 @@
       ],
       "aip_tags": [
         "android",
-        "mobile"
+        "java",
+        "nullability",
+        "nullability-analysis",
+        "static-analysis"
       ],
       "languages": [
         "Java",
@@ -1792,6 +2551,18 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 4143,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Java": 4433685,
+        "Python": 118397,
+        "Shell": 6842
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2017-09-01T17:35:57Z",
+      "pushed_at": "2026-12-11T12:18:40Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "akullpp/awesome-java",
@@ -1831,12 +2602,10 @@
       ],
       "aip_tags": [
         "android",
-        "ios",
-        "library",
-        "mobile",
-        "open-source",
-        "privacy",
-        "security"
+        "framework",
+        "frida",
+        "instrumentation",
+        "ios"
       ],
       "languages": [
         "JavaScript",
@@ -1854,6 +2623,20 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 9562,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "JavaScript": 12250,
+        "Makefile": 224,
+        "Objective-C": 517,
+        "Python": 409794,
+        "TypeScript": 219257
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2017-06-29T11:21:38Z",
+      "pushed_at": "2026-10-27T11:34:43Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "apsdehal/awesome-ctf",
@@ -1869,8 +2652,8 @@
       "repository_id": 29887499,
       "name": "open-source-ios-apps",
       "url": "https://github.com/dkhamsing/open-source-ios-apps",
-      "description": "Public GitHub software project in Mobile Applications.",
-      "github_description": "",
+      "description": ":iphone: Collaborative List of Open-Source iOS Apps",
+      "github_description": ":iphone: Collaborative List of Open-Source iOS Apps",
       "category": "Mobile Applications",
       "topics": [
         "app",
@@ -1884,7 +2667,22 @@
         "apple",
         "apple-tv",
         "apple-vision-pro",
-        "awesome"
+        "awesome",
+        "cocoapods",
+        "duo",
+        "example",
+        "flutter",
+        "game",
+        "ios",
+        "ipad",
+        "iphone",
+        "list",
+        "objective-c",
+        "react-native",
+        "swift",
+        "swiftui",
+        "tvos",
+        "watchos"
       ],
       "aip_tags": [
         "app",
@@ -1895,14 +2693,22 @@
       ],
       "languages": [],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "CC0-1.0",
+        "name": "Creative Commons Zero v1.0 Universal"
       },
       "status": "active",
       "added_at": "2026-12-06T19:04:14Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 53773,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": null,
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2015-01-26T23:32:34Z",
+      "pushed_at": "2026-12-12T04:05:48Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -1918,8 +2724,8 @@
       "repository_id": 67827195,
       "name": "Reactant",
       "url": "https://github.com/Brightify/Reactant",
-      "description": "Public GitHub software project in Mobile Applications.",
-      "github_description": "",
+      "description": "Reactant is a reactive architecture for iOS",
+      "github_description": "Reactant is a reactive architecture for iOS",
       "category": "Mobile Applications",
       "topics": [
         "ios",
@@ -1936,16 +2742,30 @@
         "rxswift",
         "swift"
       ],
-      "languages": [],
+      "languages": [
+        "Ruby",
+        "Swift"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-07T15:24:59Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 367,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Ruby": 6206,
+        "Swift": 371225
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2016-09-09T19:40:35Z",
+      "pushed_at": "2021-11-09T08:29:03Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -1961,8 +2781,8 @@
       "repository_id": 4084908,
       "name": "realm-java",
       "url": "https://github.com/realm/realm-java",
-      "description": "Public GitHub software project in Mobile Applications.",
-      "github_description": "",
+      "description": "Realm is a mobile database: a replacement for SQLite & ORMs",
+      "github_description": "Realm is a mobile database: a replacement for SQLite & ORMs",
       "category": "Mobile Applications",
       "topics": [
         "android",
@@ -1973,25 +2793,59 @@
       "github_topics": [
         "android",
         "database",
-        "ios",
-        "mobile"
+        "java",
+        "mobile",
+        "mobile-database",
+        "nosql-database",
+        "realtime-database"
       ],
       "aip_tags": [
         "android",
         "database",
-        "ios",
-        "mobile"
+        "java",
+        "mobile",
+        "mobile-database"
       ],
-      "languages": [],
+      "languages": [
+        "C++",
+        "CMake",
+        "Dockerfile",
+        "Groovy",
+        "HTML",
+        "Java",
+        "JavaScript",
+        "Kotlin",
+        "Python",
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
       },
       "status": "active",
       "added_at": "2026-12-06T08:17:25Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 11449,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "C++": 712592,
+        "CMake": 10173,
+        "Dockerfile": 5146,
+        "Groovy": 5431,
+        "HTML": 2519,
+        "Java": 6325742,
+        "JavaScript": 11116,
+        "Kotlin": 1979843,
+        "Python": 4275,
+        "Shell": 39714
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2012-04-20T09:18:42Z",
+      "pushed_at": "2025-09-15T18:19:00Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.0",
@@ -2007,8 +2861,8 @@
       "repository_id": 422362984,
       "name": "ReduxUI",
       "url": "https://github.com/gre4ixin/ReduxUI",
-      "description": "Public GitHub software project in Mobile Applications.",
-      "github_description": "",
+      "description": "💎 Redux like architecture for SwiftUI",
+      "github_description": "💎 Redux like architecture for SwiftUI",
       "category": "Mobile Applications",
       "topics": [
         "architecture",
@@ -2022,7 +2876,16 @@
         "asyncawait",
         "combine",
         "concurrency",
-        "flux"
+        "flux",
+        "flux-architecture",
+        "framework",
+        "ios",
+        "redux",
+        "redux-thunk",
+        "state-machine",
+        "swift",
+        "swiftpackagemanager",
+        "swiftui"
       ],
       "aip_tags": [
         "architecture",
@@ -2031,16 +2894,28 @@
         "concurrency",
         "flux"
       ],
-      "languages": [],
+      "languages": [
+        "Swift"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-07T15:24:59Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 46,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Swift": 25839
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2021-10-28T21:40:09Z",
+      "pushed_at": "2026-05-21T20:16:06Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -2056,8 +2931,8 @@
       "repository_id": 257758318,
       "name": "Showkase",
       "url": "https://github.com/airbnb/Showkase",
-      "description": "Public GitHub software project in Mobile Applications.",
-      "github_description": "",
+      "description": "🔦 Showkase is an annotation-processor based Android library that helps you organize, discover, search and visualize Jetpack Compose UI elements",
+      "github_description": "🔦 Showkase is an annotation-processor based Android library that helps you organize, discover, search and visualize Jetpack Compose UI elements",
       "category": "Mobile Applications",
       "topics": [
         "android",
@@ -2071,7 +2946,10 @@
         "android-library",
         "annotation-processor",
         "design-systems",
-        "jetpack-android"
+        "jetpack-android",
+        "jetpack-compose",
+        "reusable-components",
+        "ui-components"
       ],
       "aip_tags": [
         "android",
@@ -2080,16 +2958,28 @@
         "design-systems",
         "jetpack-android"
       ],
-      "languages": [],
+      "languages": [
+        "Kotlin"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
       },
       "status": "active",
       "added_at": "2026-12-06T17:12:47Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 2323,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Kotlin": 762435
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2020-04-22T01:25:24Z",
+      "pushed_at": "2026-10-26T16:02:07Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -2105,8 +2995,8 @@
       "repository_id": 144625735,
       "name": "StateViewController",
       "url": "https://github.com/davidask/StateViewController",
-      "description": "Public GitHub software project in Mobile Applications.",
-      "github_description": "",
+      "description": "Stateful view controller containment for iOS and tvOS",
+      "github_description": "Stateful view controller containment for iOS and tvOS",
       "category": "Mobile Applications",
       "topics": [
         "container-viewcontroller",
@@ -2126,16 +3016,28 @@
         "stateful",
         "swift"
       ],
-      "languages": [],
+      "languages": [
+        "Swift"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-12T08:24:20Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 309,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Swift": 41587
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2018-08-13T19:39:55Z",
+      "pushed_at": "2026-08-03T08:28:04Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -2151,8 +3053,8 @@
       "repository_id": 63729462,
       "name": "swift",
       "url": "https://github.com/airbnb/swift",
-      "description": "Public GitHub software project in Mobile Applications.",
-      "github_description": "",
+      "description": "Airbnb's Swift Style Guide",
+      "github_description": "Airbnb's Swift Style Guide",
       "category": "Mobile Applications",
       "topics": [
         "ios",
@@ -2166,7 +3068,9 @@
         "naming-conventions",
         "style-guide",
         "styleguide",
-        "swift"
+        "swift",
+        "swiftformat",
+        "swiftlint"
       ],
       "aip_tags": [
         "ios",
@@ -2175,16 +3079,38 @@
         "styleguide",
         "swift"
       ],
-      "languages": [],
+      "languages": [
+        "CSS",
+        "HTML",
+        "Markdown",
+        "Ruby",
+        "Shell",
+        "Swift"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-06T17:16:47Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 2771,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "CSS": 3418,
+        "HTML": 2313,
+        "Markdown": 194711,
+        "Ruby": 44824,
+        "Shell": 458,
+        "Swift": 25552
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2016-07-19T21:33:28Z",
+      "pushed_at": "2026-12-07T22:38:13Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -2200,8 +3126,8 @@
       "repository_id": 68070155,
       "name": "swift-module-template",
       "url": "https://github.com/fulldecent/swift-module-template",
-      "description": "Public GitHub software project in Mobile Applications.",
-      "github_description": "",
+      "description": "An opinionated starting point for awesome, reusable Swift 6 modules",
+      "github_description": "An opinionated starting point for awesome, reusable Swift 6 modules",
       "category": "Mobile Applications",
       "topics": [
         "cocoapods",
@@ -2215,7 +3141,9 @@
         "github-template",
         "ios",
         "swift",
-        "swift-package-manager"
+        "swift-package-manager",
+        "template",
+        "xcode"
       ],
       "aip_tags": [
         "cocoapods",
@@ -2224,16 +3152,28 @@
         "swift",
         "swift-package-manager"
       ],
-      "languages": [],
+      "languages": [
+        "Swift"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-06T18:18:13Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 490,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Swift": 7589
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2016-09-13T03:17:48Z",
+      "pushed_at": "2026-11-19T22:28:25Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -2249,8 +3189,8 @@
       "repository_id": 338848755,
       "name": "vico",
       "url": "https://github.com/patrykandpatrick/vico",
-      "description": "Public GitHub software project in Mobile Applications.",
-      "github_description": "",
+      "description": "A powerful and extensible chart library for Compose Multiplatform.",
+      "github_description": "A powerful and extensible chart library for Compose Multiplatform.",
       "category": "Mobile Applications",
       "topics": [
         "android",
@@ -2264,7 +3204,13 @@
         "android-library",
         "chart",
         "charts",
-        "compose-multiplatform"
+        "compose-multiplatform",
+        "graph",
+        "graphs",
+        "ios",
+        "jetpack-compose",
+        "jetpack-compose-charts",
+        "kotlin"
       ],
       "aip_tags": [
         "android",
@@ -2273,16 +3219,30 @@
         "charts",
         "compose-multiplatform"
       ],
-      "languages": [],
+      "languages": [
+        "CSS",
+        "Kotlin"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
       },
       "status": "active",
       "added_at": "2026-12-06T18:14:13Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 3217,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "CSS": 235,
+        "Kotlin": 868148
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2021-02-14T16:30:48Z",
+      "pushed_at": "2026-11-28T16:17:00Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -2298,8 +3258,8 @@
       "repository_id": 73416937,
       "name": "Viperit",
       "url": "https://github.com/ferranabello/Viperit",
-      "description": "Public GitHub software project in Mobile Applications.",
-      "github_description": "",
+      "description": "Viper Framework for iOS using Swift",
+      "github_description": "Viper Framework for iOS using Swift",
       "category": "Mobile Applications",
       "topics": [
         "carthage",
@@ -2313,7 +3273,8 @@
         "cocoapods",
         "swift",
         "swift-5",
-        "swift5"
+        "swift5",
+        "viper"
       ],
       "aip_tags": [
         "carthage",
@@ -2322,16 +3283,30 @@
         "swift-5",
         "swift5"
       ],
-      "languages": [],
+      "languages": [
+        "Ruby",
+        "Swift"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-12T08:24:20Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 511,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Ruby": 797,
+        "Swift": 83677
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2016-11-10T20:06:02Z",
+      "pushed_at": "2021-09-15T10:38:29Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -2347,8 +3322,8 @@
       "repository_id": 67328052,
       "name": "web3j",
       "url": "https://github.com/LFDT-web3j/web3j",
-      "description": "Public GitHub software project in Mobile Applications.",
-      "github_description": "",
+      "description": "Lightweight Java and Android library for integration with Ethereum clients",
+      "github_description": "Lightweight Java and Android library for integration with Ethereum clients",
       "category": "Mobile Applications",
       "topics": [
         "android",
@@ -2362,7 +3337,12 @@
         "blockchain",
         "ether",
         "ethereum",
-        "java"
+        "java",
+        "reactivex",
+        "rxjava",
+        "smart-contract-tools",
+        "smart-contracts",
+        "solidity"
       ],
       "aip_tags": [
         "android",
@@ -2371,16 +3351,36 @@
         "ethereum",
         "java"
       ],
-      "languages": [],
+      "languages": [
+        "Dockerfile",
+        "Java",
+        "JavaScript",
+        "Shell",
+        "Solidity"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "NOASSERTION",
+        "name": "Other"
       },
       "status": "active",
       "added_at": "2026-12-12T07:53:28Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 5398,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Dockerfile": 1001,
+        "Java": 3996169,
+        "JavaScript": 356,
+        "Shell": 8415,
+        "Solidity": 35089
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2016-09-04T05:48:49Z",
+      "pushed_at": "2026-12-08T12:09:54Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",

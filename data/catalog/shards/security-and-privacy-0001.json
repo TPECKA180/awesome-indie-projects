@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T08:37:36Z",
+  "generated_at": "2026-12-12T12:50:18Z",
   "category": "Security and Privacy",
   "offset": 0,
   "count": 60,
@@ -9,8 +9,8 @@
       "repository_id": 73724173,
       "name": "acra",
       "url": "https://github.com/cossacklabs/acra",
-      "description": "Public GitHub software project in Security and Privacy.",
-      "github_description": "",
+      "description": "Database security suite. Database proxy with field-level encryption, search through encrypted data, SQL injections prevention, intrusion detection, honeypots. Supports client-side and proxy-side (\"transparent\") encryption. SQL, NoSQL.",
+      "github_description": "Database security suite. Database proxy with field-level encryption, search through encrypted data, SQL injections prevention, intrusion detection, honeypots. Supports client-side and proxy-side (\"transparent\") encryption. SQL, NoSQL.",
       "category": "Security and Privacy",
       "topics": [
         "crypto",
@@ -24,7 +24,15 @@
         "cryptography",
         "database-proxy",
         "databases",
-        "django"
+        "django",
+        "encryption",
+        "encryption-server",
+        "golang",
+        "honeypot",
+        "intrusion-detection",
+        "php",
+        "python3",
+        "security"
       ],
       "aip_tags": [
         "crypto",
@@ -33,16 +41,50 @@
         "databases",
         "django"
       ],
-      "languages": [],
+      "languages": [
+        "C++",
+        "Dockerfile",
+        "Go",
+        "Java",
+        "JavaScript",
+        "Makefile",
+        "Objective-C",
+        "PHP",
+        "Python",
+        "Ruby",
+        "Shell",
+        "Yacc"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
       },
       "status": "active",
       "added_at": "2026-12-12T08:17:19Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 1505,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "C++": 4997,
+        "Dockerfile": 16656,
+        "Go": 3169359,
+        "Java": 5682,
+        "JavaScript": 2405,
+        "Makefile": 14052,
+        "Objective-C": 10072,
+        "PHP": 1951,
+        "Python": 636772,
+        "Ruby": 6451,
+        "Shell": 23718,
+        "Yacc": 70599
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2016-11-14T16:23:25Z",
+      "pushed_at": "2026-04-23T00:16:58Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -72,7 +114,9 @@
         "security"
       ],
       "aip_tags": [
-        "privacy",
+        "awesome",
+        "ctf",
+        "penetration",
         "security"
       ],
       "languages": [
@@ -87,6 +131,16 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 12058,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "JavaScript": 1450
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2015-02-28T05:43:09Z",
+      "pushed_at": "2024-07-22T19:59:35Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "apsdehal/awesome-ctf",
@@ -102,8 +156,8 @@
       "repository_id": 239819765,
       "name": "awesome-ctf-cheatsheet",
       "url": "https://github.com/uppusaikiran/awesome-ctf-cheatsheet",
-      "description": "Public GitHub software project in Security and Privacy.",
-      "github_description": "",
+      "description": "A single-page, copy-paste CTF cheatsheet — recon, web, crypto, forensics, stego, reversing, pwn, cracking and privesc.",
+      "github_description": "A single-page, copy-paste CTF cheatsheet — recon, web, crypto, forensics, stego, reversing, pwn, cracking and privesc.",
       "category": "Security and Privacy",
       "topics": [
         "awesome-list",
@@ -117,7 +171,20 @@
         "binary-exploitation",
         "capture-the-flag",
         "cheatsheet",
-        "cryptography"
+        "cryptography",
+        "ctf",
+        "ctf-cheatsheet",
+        "forensics",
+        "hacking",
+        "hackthebox",
+        "infosec",
+        "osint",
+        "penetration-testing",
+        "privilege-escalation",
+        "pwn",
+        "reverse-engineering",
+        "security",
+        "steganography"
       ],
       "aip_tags": [
         "awesome-list",
@@ -128,14 +195,22 @@
       ],
       "languages": [],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-12T07:57:47Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 148,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": null,
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2020-02-11T17:14:31Z",
+      "pushed_at": "2026-12-10T06:29:41Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -181,8 +256,11 @@
         "wpa2"
       ],
       "aip_tags": [
-        "privacy",
-        "security"
+        "ble",
+        "deauthentication-attack",
+        "dot11",
+        "hacking",
+        "hid"
       ],
       "languages": [
         "Go",
@@ -200,6 +278,20 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 20458,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Go": 5555787,
+        "HTML": 643,
+        "Makefile": 1679,
+        "Objective-C": 2621,
+        "Python": 117547
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2018-01-07T15:30:41Z",
+      "pushed_at": "2026-12-04T14:55:07Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "apsdehal/awesome-ctf",
@@ -227,7 +319,6 @@
         "security"
       ],
       "aip_tags": [
-        "privacy",
         "security"
       ],
       "languages": [
@@ -244,6 +335,18 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 9606,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Nix": 314547,
+        "Ruby": 1374,
+        "Shell": 19968
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2015-05-07T11:02:26Z",
+      "pushed_at": "2026-12-04T08:04:34Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "apsdehal/awesome-ctf",
@@ -272,7 +375,10 @@
         "hacking-competitions"
       ],
       "aip_tags": [
-        "security"
+        "challenges",
+        "ctf",
+        "ctf-writeups",
+        "hacking-competitions"
       ],
       "languages": [
         "C",
@@ -296,6 +402,26 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 263,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "C": 4950,
+        "Go": 11300,
+        "HTML": 6226,
+        "Java": 1715,
+        "PHP": 3029,
+        "Perl": 10483,
+        "Python": 157276,
+        "Ruby": 6941,
+        "Rust": 1136,
+        "Shell": 282,
+        "TypeScript": 7290
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2016-03-25T10:00:28Z",
+      "pushed_at": "2021-05-21T02:38:05Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "apsdehal/awesome-ctf",
@@ -323,7 +449,9 @@
         "ctf-writeups"
       ],
       "aip_tags": [
-        "security"
+        "ctf",
+        "ctf-solutions",
+        "ctf-writeups"
       ],
       "languages": [
         "Assembly",
@@ -347,6 +475,26 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 105,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Assembly": 43507,
+        "C": 207250,
+        "C++": 966,
+        "DIGITAL Command Language": 225,
+        "HTML": 7370,
+        "Java": 17435,
+        "JavaScript": 3967,
+        "PHP": 10839,
+        "Python": 136116,
+        "Shell": 503,
+        "Smali": 7043
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2018-06-25T09:32:57Z",
+      "pushed_at": "2020-02-25T22:46:42Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "apsdehal/awesome-ctf",
@@ -377,7 +525,11 @@
         "writeups"
       ],
       "aip_tags": [
-        "security"
+        "ctf",
+        "glug",
+        "opentoall",
+        "ota",
+        "picoctf"
       ],
       "languages": [
         "Assembly",
@@ -395,6 +547,20 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 127,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Assembly": 176,
+        "C": 5678,
+        "PHP": 939,
+        "Python": 23665,
+        "Shell": 2828
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2018-10-13T15:14:50Z",
+      "pushed_at": "2022-07-13T03:18:47Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "apsdehal/awesome-ctf",
@@ -431,7 +597,11 @@
         "writeups"
       ],
       "aip_tags": [
-        "security"
+        "ctf",
+        "ctf-solutions",
+        "ctf-writeups",
+        "cyber-security",
+        "cybersecurity"
       ],
       "languages": [
         "C",
@@ -447,6 +617,18 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 24,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "C": 5501,
+        "JavaScript": 2458,
+        "Python": 26529
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2019-09-27T19:29:26Z",
+      "pushed_at": "2026-04-17T11:16:32Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "apsdehal/awesome-ctf",
@@ -486,6 +668,16 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 114,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "C": 1331
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2016-12-12T21:24:48Z",
+      "pushed_at": "2016-12-13T14:15:13Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "apsdehal/awesome-ctf",
@@ -533,6 +725,24 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 192,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "C": 6067,
+        "HTML": 6847,
+        "Java": 2686,
+        "JavaScript": 1974,
+        "PHP": 7560,
+        "Python": 158458,
+        "Ruby": 728,
+        "Shell": 613,
+        "Standard ML": 194
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2015-03-17T00:21:39Z",
+      "pushed_at": "2017-10-08T17:00:07Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "apsdehal/awesome-ctf",
@@ -563,7 +773,10 @@
         "security"
       ],
       "aip_tags": [
-        "privacy",
+        "ctf",
+        "ctfd",
+        "education",
+        "flask",
         "security"
       ],
       "languages": [
@@ -588,6 +801,26 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 6946,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "CSS": 1564,
+        "Dockerfile": 1883,
+        "HTML": 454316,
+        "JavaScript": 557138,
+        "Makefile": 1425,
+        "Mako": 494,
+        "Nunjucks": 709,
+        "Python": 1758197,
+        "SCSS": 55085,
+        "Shell": 2444,
+        "Vue": 117911
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2015-01-01T05:36:55Z",
+      "pushed_at": "2026-12-07T17:20:32Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "apsdehal/awesome-ctf",
@@ -623,8 +856,11 @@
         "vulnerability-scanner"
       ],
       "aip_tags": [
-        "privacy",
-        "security"
+        "binary-analysis",
+        "cwe",
+        "cwe-checker",
+        "ghidra",
+        "program-analysis"
       ],
       "languages": [
         "C",
@@ -645,6 +881,23 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 1367,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "C": 24512,
+        "Dockerfile": 4003,
+        "Java": 30224,
+        "Makefile": 1954,
+        "Nix": 2861,
+        "Python": 12766,
+        "Rust": 2025848,
+        "Shell": 2201
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2018-10-08T12:03:57Z",
+      "pushed_at": "2026-09-28T13:43:29Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "apsdehal/awesome-ctf",
@@ -673,7 +926,10 @@
         "hacking"
       ],
       "aip_tags": [
-        "security"
+        "ctf",
+        "cybersecurity",
+        "echoctf",
+        "hacking"
       ],
       "languages": [
         "C",
@@ -698,6 +954,27 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 150,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "C": 3463,
+        "CSS": 367754,
+        "Dockerfile": 6320,
+        "HTML": 30838,
+        "Hack": 64417,
+        "JavaScript": 970665,
+        "Jinja": 21422,
+        "PHP": 4729084,
+        "PLpgSQL": 47727,
+        "Perl": 14304,
+        "Python": 11220,
+        "Shell": 77827
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2019-11-01T07:46:46Z",
+      "pushed_at": "2026-12-12T09:31:36Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "apsdehal/awesome-ctf",
@@ -713,8 +990,8 @@
       "repository_id": 394764603,
       "name": "fastapi-azure-auth",
       "url": "https://github.com/vibber-ai/fastapi-azure-auth",
-      "description": "Public GitHub software project in Security and Privacy.",
-      "github_description": "",
+      "description": "Easy and secure implementation of Azure Entra ID (previously AD) for your FastAPI APIs 🔒 B2C, single- and multi-tenant support.",
+      "github_description": "Easy and secure implementation of Azure Entra ID (previously AD) for your FastAPI APIs 🔒 B2C, single- and multi-tenant support.",
       "category": "Security and Privacy",
       "topics": [
         "anyio",
@@ -728,7 +1005,19 @@
         "asgi",
         "asyncio",
         "authentication",
-        "azure"
+        "azure",
+        "azure-active-directory",
+        "azure-ad",
+        "azuread",
+        "fastapi",
+        "oauth2",
+        "oidc",
+        "openapi",
+        "openid",
+        "openidconnect",
+        "python",
+        "security",
+        "trio"
       ],
       "aip_tags": [
         "anyio",
@@ -737,16 +1026,28 @@
         "authentication",
         "azure"
       ],
-      "languages": [],
+      "languages": [
+        "Python"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-06T17:20:47Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 680,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Python": 167756
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2021-08-10T19:46:24Z",
+      "pushed_at": "2026-07-02T10:54:21Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -762,8 +1063,8 @@
       "repository_id": 197850677,
       "name": "fastapi-permissions",
       "url": "https://github.com/holgi/fastapi-permissions",
-      "description": "Public GitHub software project in Security and Privacy.",
-      "github_description": "",
+      "description": "row level security for FastAPI framework",
+      "github_description": "row level security for FastAPI framework",
       "category": "Security and Privacy",
       "topics": [
         "security"
@@ -774,16 +1075,30 @@
       "aip_tags": [
         "security"
       ],
-      "languages": [],
+      "languages": [
+        "Makefile",
+        "Python"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "NOASSERTION",
+        "name": "Other"
       },
       "status": "active",
       "added_at": "2026-12-06T18:22:12Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 650,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Makefile": 2190,
+        "Python": 33039
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2019-07-19T22:36:43Z",
+      "pushed_at": "2023-10-16T14:40:54Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -799,8 +1114,8 @@
       "repository_id": 238951091,
       "name": "fastapi-security",
       "url": "https://github.com/jacobsvante/fastapi-security",
-      "description": "Public GitHub software project in Security and Privacy.",
-      "github_description": "",
+      "description": "Implements authentication and authorization as FastAPI dependencies",
+      "github_description": "Implements authentication and authorization as FastAPI dependencies",
       "category": "Security and Privacy",
       "topics": [
         "security"
@@ -811,16 +1126,28 @@
       "aip_tags": [
         "security"
       ],
-      "languages": [],
+      "languages": [
+        "Python"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-06T18:22:12Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 234,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Python": 69912
+      },
+      "languages_bytes": null,
+      "archived": true,
+      "created_at": "2020-02-07T14:58:15Z",
+      "pushed_at": "2023-08-02T13:24:12Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -836,8 +1163,8 @@
       "repository_id": 290704924,
       "name": "fastapi_simple_security",
       "url": "https://github.com/mrtolkien/fastapi_simple_security",
-      "description": "Public GitHub software project in Security and Privacy.",
-      "github_description": "",
+      "description": "Drop-in API-key based security for FastAPI",
+      "github_description": "Drop-in API-key based security for FastAPI",
       "category": "Security and Privacy",
       "topics": [
         "security"
@@ -848,16 +1175,30 @@
       "aip_tags": [
         "security"
       ],
-      "languages": [],
+      "languages": [
+        "Dockerfile",
+        "Python"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-06T18:22:12Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 462,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Dockerfile": 117,
+        "Python": 22342
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2020-08-27T07:16:16Z",
+      "pushed_at": "2023-12-19T20:22:23Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -884,7 +1225,8 @@
         "ctf-framework"
       ],
       "aip_tags": [
-        "security"
+        "ctf",
+        "ctf-framework"
       ],
       "languages": [
         "C",
@@ -907,6 +1249,25 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 6532,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "C": 309,
+        "CSS": 92241,
+        "Dockerfile": 1514,
+        "Hack": 1042636,
+        "JavaScript": 178524,
+        "Makefile": 217,
+        "PHP": 132,
+        "Python": 4615,
+        "Ruby": 2522,
+        "Shell": 37097
+      },
+      "languages_bytes": null,
+      "archived": true,
+      "created_at": "2016-03-14T17:42:04Z",
+      "pushed_at": "2023-12-05T12:29:38Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "apsdehal/awesome-ctf",
@@ -943,9 +1304,11 @@
         "security"
       ],
       "aip_tags": [
-        "privacy",
-        "python",
-        "security"
+        "cryptanalysis",
+        "crypto",
+        "cryptography",
+        "encryption",
+        "exploit"
       ],
       "languages": [
         "Dockerfile",
@@ -961,6 +1324,18 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 1144,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Dockerfile": 506,
+        "Python": 1306533,
+        "Shell": 3389
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2016-05-03T18:23:27Z",
+      "pushed_at": "2021-12-02T16:59:31Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "apsdehal/awesome-ctf",
@@ -1005,8 +1380,11 @@
         "yara"
       ],
       "aip_tags": [
-        "privacy",
-        "security"
+        "blue-team",
+        "detection-engineering",
+        "endpoint-detection-response",
+        "endpoint-security",
+        "etw"
       ],
       "languages": [
         "Batchfile",
@@ -1027,6 +1405,23 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 2586,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Batchfile": 377,
+        "C": 255998,
+        "Go": 3457878,
+        "Makefile": 4484,
+        "PowerShell": 17719,
+        "Python": 49660,
+        "Shell": 1025,
+        "YARA": 405
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2016-03-25T11:28:46Z",
+      "pushed_at": "2026-12-12T12:10:37Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "apsdehal/awesome-ctf",
@@ -1070,7 +1465,11 @@
         "sparc"
       ],
       "aip_tags": [
-        "python"
+        "binary-ninja",
+        "ctf",
+        "debugging",
+        "discord",
+        "exploit"
       ],
       "languages": [
         "C",
@@ -1088,6 +1487,20 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 8467,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "C": 11797,
+        "C++": 391,
+        "Makefile": 1516,
+        "Python": 613839,
+        "Shell": 8698
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2015-03-26T22:25:45Z",
+      "pushed_at": "2026-12-07T16:07:47Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "apsdehal/awesome-ctf",
@@ -1126,8 +1539,11 @@
         "user-management"
       ],
       "aip_tags": [
-        "privacy",
-        "security"
+        "authentication",
+        "authorization",
+        "identity-management",
+        "oauth2",
+        "oauth2-server"
       ],
       "languages": [
         "Astro",
@@ -1138,6 +1554,7 @@
         "JavaScript",
         "Makefile",
         "MDX",
+        "PLpgSQL",
         "Shell",
         "TSQL",
         "TypeScript"
@@ -1151,6 +1568,27 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 206,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Astro": 12395,
+        "CSS": 295601,
+        "Dockerfile": 10327,
+        "Go": 37056905,
+        "HTML": 1022361,
+        "JavaScript": 784675,
+        "MDX": 1198292,
+        "Makefile": 2399,
+        "PLpgSQL": 7831,
+        "Shell": 376649,
+        "TSQL": 50797,
+        "TypeScript": 1547825
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2023-08-08T16:44:43Z",
+      "pushed_at": "2026-12-12T10:47:59Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "avelino/awesome-go",
@@ -1192,7 +1630,11 @@
         "rtb"
       ],
       "aip_tags": [
-        "security"
+        "24pullrequests",
+        "application-security",
+        "capture-the-flag",
+        "ctf",
+        "ctf-frameworks"
       ],
       "languages": [
         "Dockerfile",
@@ -1209,6 +1651,19 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 485,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Dockerfile": 1587,
+        "JavaScript": 660,
+        "Shell": 275,
+        "TypeScript": 75764
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2016-11-27T18:22:36Z",
+      "pushed_at": "2026-04-16T13:50:05Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "apsdehal/awesome-ctf",
@@ -1242,10 +1697,11 @@
         "security"
       ],
       "aip_tags": [
-        "frontend",
-        "privacy",
-        "security",
-        "web"
+        "auth",
+        "ed25519",
+        "go",
+        "golang",
+        "jwt"
       ],
       "languages": [
         "Go"
@@ -1259,6 +1715,16 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 9289,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Go": 209399
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2021-05-18T22:42:37Z",
+      "pushed_at": "2026-12-04T06:55:34Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "avelino/awesome-go",
@@ -1290,7 +1756,11 @@
         "oidc"
       ],
       "aip_tags": [
-        "javascript"
+        "go",
+        "golang",
+        "jwe",
+        "jwk",
+        "jws"
       ],
       "languages": [
         "Go",
@@ -1309,6 +1779,21 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 2451,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Go": 2123638,
+        "Makefile": 3399,
+        "Perl": 3201,
+        "Python": 10029,
+        "Shell": 8128,
+        "Starlark": 29056
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2015-11-04T05:12:52Z",
+      "pushed_at": "2026-12-10T23:23:01Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "avelino/awesome-go",
@@ -1324,8 +1809,8 @@
       "repository_id": 44455683,
       "name": "keeweb",
       "url": "https://github.com/keeweb/keeweb",
-      "description": "Public GitHub software project in Security and Privacy.",
-      "github_description": "",
+      "description": "Free cross-platform password manager compatible with KeePass",
+      "github_description": "Free cross-platform password manager compatible with KeePass",
       "category": "Security and Privacy",
       "topics": [
         "electron",
@@ -1339,7 +1824,9 @@
         "javascript",
         "keepass",
         "keeweb",
-        "password"
+        "password",
+        "password-manager",
+        "security"
       ],
       "aip_tags": [
         "electron",
@@ -1348,16 +1835,42 @@
         "keeweb",
         "password"
       ],
-      "languages": [],
+      "languages": [
+        "CSS",
+        "Dockerfile",
+        "Handlebars",
+        "HTML",
+        "JavaScript",
+        "NSIS",
+        "SCSS",
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "NOASSERTION",
+        "name": "Other"
       },
       "status": "active",
       "added_at": "2026-12-12T08:35:19Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 13050,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "CSS": 5309,
+        "Dockerfile": 7065,
+        "HTML": 2857290,
+        "Handlebars": 139796,
+        "JavaScript": 1198665,
+        "NSIS": 12856,
+        "SCSS": 130774,
+        "Shell": 4236
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2015-10-17T21:41:47Z",
+      "pushed_at": "2026-05-08T03:29:03Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -1404,6 +1917,23 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 85,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "CSS": 3141,
+        "Dockerfile": 1022,
+        "HTML": 144726,
+        "JavaScript": 38087,
+        "Mako": 494,
+        "Nix": 494,
+        "Python": 158505,
+        "Shell": 13344
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2015-11-20T04:47:40Z",
+      "pushed_at": "2023-02-16T07:11:08Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "apsdehal/awesome-ctf",
@@ -1419,8 +1949,8 @@
       "repository_id": 929868765,
       "name": "local-deep-research",
       "url": "https://github.com/LearningCircuit/local-deep-research",
-      "description": "Public GitHub software project in Security and Privacy.",
-      "github_description": "",
+      "description": " ~95% on SimpleQA (e.g. Qwen3.6-27B on a 3090). Supports all local and cloud LLMs (llama.cpp, Ollama, Google, ...). 10+ search engines - arXiv, PubMed, your private documents. Everything Local & Encrypted.",
+      "github_description": " ~95% on SimpleQA (e.g. Qwen3.6-27B on a 3090). Supports all local and cloud LLMs (llama.cpp, Ollama, Google, ...). 10+ search engines - arXiv, PubMed, your private documents. Everything Local & Encrypted.",
       "category": "Security and Privacy",
       "topics": [
         "academia",
@@ -1434,7 +1964,22 @@
         "anthropic",
         "arxiv",
         "brave",
-        "deep-research"
+        "deep-research",
+        "encryption",
+        "home-automation",
+        "homeserver",
+        "local",
+        "local-deep-research",
+        "local-llm",
+        "mistral",
+        "ollama",
+        "openai",
+        "pubmed",
+        "research",
+        "research-tool",
+        "retrieval-augmented-generation",
+        "searxng",
+        "self-hosted"
       ],
       "aip_tags": [
         "academia",
@@ -1443,16 +1988,40 @@
         "brave",
         "deep-research"
       ],
-      "languages": [],
+      "languages": [
+        "CSS",
+        "Dockerfile",
+        "HTML",
+        "JavaScript",
+        "Jinja",
+        "Python",
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-12T08:37:21Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 9780,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "CSS": 589242,
+        "Dockerfile": 29005,
+        "HTML": 1040117,
+        "JavaScript": 10221215,
+        "Jinja": 1138,
+        "Python": 63039505,
+        "Shell": 46983
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2025-02-09T15:41:32Z",
+      "pushed_at": "2026-12-12T12:36:08Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -1496,6 +2065,20 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 451,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "CSS": 6544,
+        "Dockerfile": 674,
+        "JavaScript": 2939,
+        "PHP": 290070,
+        "Shell": 2838
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2013-07-15T10:20:07Z",
+      "pushed_at": "2023-12-21T23:27:05Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "apsdehal/awesome-ctf",
@@ -1511,8 +2094,8 @@
       "repository_id": 45319761,
       "name": "min",
       "url": "https://github.com/minbrowser/min",
-      "description": "Public GitHub software project in Security and Privacy.",
-      "github_description": "",
+      "description": "A fast, minimal browser that protects your privacy",
+      "github_description": "A fast, minimal browser that protects your privacy",
       "category": "Security and Privacy",
       "topics": [
         "security"
@@ -1523,16 +2106,34 @@
       "aip_tags": [
         "security"
       ],
-      "languages": [],
+      "languages": [
+        "CSS",
+        "HTML",
+        "JavaScript",
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
       },
       "status": "active",
       "added_at": "2026-12-06T17:28:47Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 9285,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "CSS": 63640,
+        "HTML": 31616,
+        "JavaScript": 1101314,
+        "Shell": 889
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2015-10-31T21:59:49Z",
+      "pushed_at": "2026-11-29T21:39:36Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -1559,7 +2160,8 @@
         "wargames"
       ],
       "aip_tags": [
-        "security"
+        "ctf",
+        "wargames"
       ],
       "languages": [
         "C",
@@ -1576,6 +2178,19 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 286,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "C": 2341,
+        "C++": 3247,
+        "HTML": 1497,
+        "Python": 30827
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2014-10-19T15:10:21Z",
+      "pushed_at": "2021-12-26T23:58:04Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "apsdehal/awesome-ctf",
@@ -1603,8 +2218,8 @@
         "ctf-tools"
       ],
       "aip_tags": [
-        "library",
-        "open-source"
+        "ctf-framework",
+        "ctf-tools"
       ],
       "languages": [
         "Dockerfile",
@@ -1621,6 +2236,19 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 118,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Dockerfile": 611,
+        "Jinja": 396,
+        "Python": 87776,
+        "Shell": 9106
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2017-01-13T17:27:52Z",
+      "pushed_at": "2025-08-19T06:12:45Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "apsdehal/awesome-ctf",
@@ -1646,7 +2274,7 @@
         "javascript"
       ],
       "aip_tags": [
-        "javascript"
+        "security"
       ],
       "languages": [
         "HTML",
@@ -1661,6 +2289,17 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 52,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "HTML": 3895,
+        "Python": 8754
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2019-05-27T19:32:14Z",
+      "pushed_at": "2019-05-29T14:08:57Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "apsdehal/awesome-ctf",
@@ -1694,7 +2333,11 @@
         "tor"
       ],
       "aip_tags": [
-        "security"
+        "anonymity",
+        "anonymize",
+        "engine",
+        "iptables",
+        "network"
       ],
       "languages": [
         "Dockerfile",
@@ -1709,6 +2352,17 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 2424,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Dockerfile": 529,
+        "Perl": 9464
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2015-09-07T18:47:10Z",
+      "pushed_at": "2026-12-08T15:18:44Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "apsdehal/awesome-ctf",
@@ -1742,7 +2396,11 @@
         "shell"
       ],
       "aip_tags": [
-        "security"
+        "ctf",
+        "exploit",
+        "gadget",
+        "glibc",
+        "libc"
       ],
       "languages": [
         "C",
@@ -1759,6 +2417,19 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 2374,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "C": 14973,
+        "Python": 13162,
+        "Ruby": 14464535,
+        "Shell": 9970
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2017-02-07T08:03:34Z",
+      "pushed_at": "2026-11-30T21:02:39Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "apsdehal/awesome-ctf",
@@ -1803,8 +2474,11 @@
         "vulnerability-scanners"
       ],
       "aip_tags": [
-        "privacy",
-        "security"
+        "agents",
+        "ai-security",
+        "code-quality",
+        "cybersecurity",
+        "hacking"
       ],
       "languages": [
         "ANTLR",
@@ -1829,6 +2503,27 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 181,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "ANTLR": 92651,
+        "Batchfile": 1083,
+        "Dockerfile": 4235,
+        "Go": 1023400,
+        "Java": 905105,
+        "JavaScript": 13824,
+        "Jinja": 48860,
+        "Kotlin": 6831428,
+        "Makefile": 2632,
+        "PowerShell": 12562,
+        "Python": 270933,
+        "Shell": 23864
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2025-09-30T20:29:35Z",
+      "pushed_at": "2026-12-11T12:19:48Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "akullpp/awesome-java",
@@ -1866,10 +2561,11 @@
         "padding-oracle-attacks"
       ],
       "aip_tags": [
-        "cli",
-        "developer-tools",
-        "library",
-        "open-source"
+        "aes",
+        "cbc",
+        "cipher-block-chaining",
+        "crypto",
+        "cryptography"
       ],
       "languages": [
         "JavaScript",
@@ -1884,6 +2580,17 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 222,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "JavaScript": 4210,
+        "TypeScript": 43974
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2019-05-04T19:00:24Z",
+      "pushed_at": "2023-02-03T04:52:47Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "apsdehal/awesome-ctf",
@@ -1912,7 +2619,10 @@
         "reverse-engineering"
       ],
       "aip_tags": [
-        "security"
+        "ctf",
+        "instruction-counting",
+        "pin",
+        "reverse-engineering"
       ],
       "languages": [
         "Python",
@@ -1927,6 +2637,17 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 507,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Python": 18106,
+        "Shell": 848
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2018-01-13T16:56:03Z",
+      "pushed_at": "2020-04-12T20:20:00Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "apsdehal/awesome-ctf",
@@ -1969,7 +2690,11 @@
         "reverse-engineering"
       ],
       "aip_tags": [
-        "python"
+        "binary-ninja",
+        "capture-the-flag",
+        "ctf",
+        "debugging",
+        "disassembler"
       ],
       "languages": [
         "Assembly",
@@ -1992,6 +2717,25 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 11290,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Assembly": 8174,
+        "C": 47921,
+        "C++": 3913,
+        "Dockerfile": 1476,
+        "GDB": 2124,
+        "Go": 406,
+        "Makefile": 20256,
+        "Nix": 38750,
+        "Python": 4900612,
+        "Shell": 56527
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2015-02-22T21:35:19Z",
+      "pushed_at": "2026-12-08T02:17:55Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "apsdehal/awesome-ctf",
@@ -2037,14 +2781,17 @@
         "wargame"
       ],
       "aip_tags": [
-        "library",
-        "open-source",
-        "python"
+        "assembly",
+        "bsd",
+        "capture-the-flag",
+        "ctf",
+        "ctf-framework"
       ],
       "languages": [
         "Assembly",
         "C",
         "Dockerfile",
+        "HLASM",
         "Makefile",
         "Mako",
         "Python",
@@ -2059,6 +2806,23 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 13929,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Assembly": 2131245,
+        "C": 1531205,
+        "Dockerfile": 8830,
+        "HLASM": 15892,
+        "Makefile": 2267,
+        "Mako": 4966,
+        "Python": 3223428,
+        "Shell": 18722
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2013-04-29T14:43:03Z",
+      "pushed_at": "2026-12-11T20:35:29Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "apsdehal/awesome-ctf",
@@ -2101,6 +2865,19 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 528,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Assembly": 707,
+        "C": 2274,
+        "Python": 115495,
+        "Shell": 21588
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2014-08-05T05:55:02Z",
+      "pushed_at": "2016-10-05T22:52:17Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "apsdehal/awesome-ctf",
@@ -2141,8 +2918,11 @@
         "vulnerability-scanner"
       ],
       "aip_tags": [
-        "privacy",
-        "security"
+        "enumeration",
+        "fuzzing",
+        "hacking",
+        "hacking-tool",
+        "information-gathering"
       ],
       "languages": [
         "Dockerfile",
@@ -2158,6 +2938,18 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 4085,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Dockerfile": 456,
+        "Lua": 6932,
+        "Python": 93634
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2018-05-13T17:05:21Z",
+      "pushed_at": "2026-04-21T21:23:15Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "apsdehal/awesome-ctf",
@@ -2195,10 +2987,11 @@
         "security"
       ],
       "aip_tags": [
-        "library",
-        "open-source",
-        "privacy",
-        "security"
+        "binary-analysis",
+        "c",
+        "commandline",
+        "disassembler",
+        "forensics"
       ],
       "languages": [
         "Assembly",
@@ -2226,6 +3019,7 @@
         "Roff",
         "sed",
         "Shell",
+        "Smalltalk",
         "Vala",
         "Wren"
       ],
@@ -2238,6 +3032,43 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 25623,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Assembly": 2584,
+        "Batchfile": 10383,
+        "C": 46642877,
+        "C#": 164,
+        "C++": 498706,
+        "CSS": 6022,
+        "Dart": 125,
+        "Dockerfile": 238,
+        "Gnuplot": 429,
+        "HLASM": 61,
+        "HTML": 58545,
+        "JavaScript": 68953,
+        "Linker Script": 36,
+        "Makefile": 322466,
+        "Meson": 151424,
+        "Nix": 388,
+        "Perl": 7137,
+        "Python": 484825,
+        "R": 2526,
+        "Rascal": 45,
+        "Rebol": 54445,
+        "Rez": 5757,
+        "Roff": 41204,
+        "Shell": 185896,
+        "Smalltalk": 964,
+        "Vala": 839,
+        "Wren": 460,
+        "sed": 4448
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2012-07-03T07:42:26Z",
+      "pushed_at": "2026-12-12T06:47:25Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "apsdehal/awesome-ctf",
@@ -2276,9 +3107,10 @@
       ],
       "aip_tags": [
         "cli",
-        "developer-tools",
-        "privacy",
-        "security"
+        "dependency-management",
+        "devops",
+        "devsecops",
+        "docker"
       ],
       "languages": [
         "JavaScript",
@@ -2295,6 +3127,19 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 1,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "JavaScript": 4089,
+        "PowerShell": 761,
+        "Ruby": 616,
+        "TypeScript": 89880
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2026-02-23T16:46:38Z",
+      "pushed_at": "2026-03-15T17:30:37Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "akullpp/awesome-java",
@@ -2325,9 +3170,8 @@
         "security"
       ],
       "aip_tags": [
-        "game-development",
-        "games",
-        "privacy",
+        "ctf",
+        "scoring-engine",
         "security"
       ],
       "languages": [
@@ -2348,6 +3192,22 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 1146,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "CSS": 209669,
+        "Dockerfile": 1632,
+        "HTML": 672536,
+        "JavaScript": 361727,
+        "Mako": 494,
+        "Python": 710486,
+        "Shell": 3832
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2012-03-11T06:30:48Z",
+      "pushed_at": "2026-09-03T15:48:36Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "apsdehal/awesome-ctf",
@@ -2375,7 +3235,9 @@
         "rsa-attack"
       ],
       "aip_tags": [
-        "security"
+        "cryptography",
+        "rsa",
+        "rsa-attack"
       ],
       "languages": [
         "Dockerfile",
@@ -2391,6 +3253,18 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 7259,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Dockerfile": 308,
+        "Python": 580514,
+        "Sage": 21211
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2015-03-07T17:29:33Z",
+      "pushed_at": "2026-12-08T22:54:42Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "apsdehal/awesome-ctf",
@@ -2406,8 +3280,8 @@
       "repository_id": 1230448692,
       "name": "sealed-env",
       "url": "https://github.com/davidalmeidac/sealed-env",
-      "description": "Public GitHub software project in Security and Privacy.",
-      "github_description": "",
+      "description": "Encrypted .env files with TOTP unsealing for production deploys. Cross-stack (Node + Java). Zero deps. Defends against npm supply-chain attacks.",
+      "github_description": "Encrypted .env files with TOTP unsealing for production deploys. Cross-stack (Node + Java). Zero deps. Defends against npm supply-chain attacks.",
       "category": "Security and Privacy",
       "topics": [
         "privacy",
@@ -2415,25 +3289,60 @@
         "typescript"
       ],
       "github_topics": [
-        "privacy",
+        "2fa",
+        "aes-gcm",
+        "dotenv",
+        "encryption",
+        "env",
+        "secrets-management",
         "security",
-        "typescript"
+        "spring-boot",
+        "supply-chain-security",
+        "totp",
+        "typescript",
+        "zero-dependencies"
       ],
       "aip_tags": [
-        "privacy",
-        "security",
-        "typescript"
+        "2fa",
+        "aes-gcm",
+        "dotenv",
+        "encryption",
+        "env"
       ],
-      "languages": [],
+      "languages": [
+        "CSS",
+        "Go",
+        "HTML",
+        "Java",
+        "JavaScript",
+        "Shell",
+        "TypeScript"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-06T08:17:25Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 10,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "CSS": 17703,
+        "Go": 10151,
+        "HTML": 123683,
+        "Java": 132263,
+        "JavaScript": 40434,
+        "Shell": 25912,
+        "TypeScript": 347096
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2026-05-06T02:22:44Z",
+      "pushed_at": "2026-10-18T08:22:51Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.0",
@@ -2467,8 +3376,11 @@
         "virtualization"
       ],
       "aip_tags": [
-        "privacy",
-        "security"
+        "ctf-challenges",
+        "cybok",
+        "labs",
+        "provisioning",
+        "randomization"
       ],
       "languages": [
         "Assembly",
@@ -2516,6 +3428,50 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 2809,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Assembly": 77819,
+        "Batchfile": 33424,
+        "C": 1833487,
+        "C++": 7920275,
+        "CSS": 635654,
+        "Classic ASP": 1090,
+        "Dockerfile": 4625,
+        "Erlang": 893,
+        "GDB": 3289,
+        "Go": 46465,
+        "HTML": 5683595,
+        "Hack": 31483,
+        "Java": 4086911,
+        "JavaScript": 408595,
+        "Jupyter Notebook": 30058,
+        "Less": 78481,
+        "Lex": 22745,
+        "Lua": 180,
+        "METAFONT": 152,
+        "Makefile": 45301,
+        "PHP": 771139,
+        "Pascal": 63,
+        "PowerShell": 39516,
+        "Puppet": 2549738,
+        "Python": 12493335,
+        "Rich Text Format": 6754,
+        "Ruby": 5128647,
+        "SCSS": 316509,
+        "SWIG": 916,
+        "Shell": 839121,
+        "Smalltalk": 5290,
+        "Tcl": 1696,
+        "TeX": 1029200,
+        "Vim Script": 20,
+        "Yacc": 127300
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2015-01-29T16:33:04Z",
+      "pushed_at": "2026-12-09T19:11:06Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "apsdehal/awesome-ctf",
@@ -2531,8 +3487,8 @@
       "repository_id": 159254159,
       "name": "secure",
       "url": "https://github.com/TypeError/secure",
-      "description": "Public GitHub software project in Security and Privacy.",
-      "github_description": "",
+      "description": "Modern Python library for HTTP security headers with safe defaults, configurable presets, and first-class ASGI/WSGI middleware (FastAPI, Django, Flask, Shiny, and more).",
+      "github_description": "Modern Python library for HTTP security headers with safe defaults, configurable presets, and first-class ASGI/WSGI middleware (FastAPI, Django, Flask, Shiny, and more).",
       "category": "Security and Privacy",
       "topics": [
         "asgi",
@@ -2546,7 +3502,15 @@
         "content-security-policy",
         "django",
         "fastapi",
-        "flask"
+        "flask",
+        "http-headers",
+        "python",
+        "security",
+        "security-headers",
+        "shiny",
+        "strict-transport-security",
+        "web-security",
+        "wsgi"
       ],
       "aip_tags": [
         "asgi",
@@ -2555,16 +3519,28 @@
         "fastapi",
         "flask"
       ],
-      "languages": [],
+      "languages": [
+        "Python"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-12T08:28:20Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 1074,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Python": 232516
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2018-11-27T00:59:09Z",
+      "pushed_at": "2026-11-23T18:17:55Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -2580,8 +3556,8 @@
       "repository_id": 1134447175,
       "name": "skills",
       "url": "https://github.com/trailofbits/skills",
-      "description": "Public GitHub software project in Security and Privacy.",
-      "github_description": "",
+      "description": "Trail of Bits skills for security research, vulnerability detection, and audit workflows",
+      "github_description": "Trail of Bits skills for security research, vulnerability detection, and audit workflows",
       "category": "Security and Privacy",
       "topics": [
         "agent-skills"
@@ -2592,16 +3568,72 @@
       "aip_tags": [
         "agent-skills"
       ],
-      "languages": [],
+      "languages": [
+        "Assembly",
+        "C",
+        "C#",
+        "C++",
+        "CodeQL",
+        "Dockerfile",
+        "Go",
+        "HTML",
+        "Java",
+        "JavaScript",
+        "Kotlin",
+        "Lean",
+        "LLVM",
+        "Makefile",
+        "PHP",
+        "Python",
+        "Ruby",
+        "Rust",
+        "Shell",
+        "Solidity",
+        "Swift",
+        "TypeScript",
+        "YARA"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "CC-BY-SA-4.0",
+        "name": "Creative Commons Attribution Share Alike 4.0 International"
       },
       "status": "active",
       "added_at": "2026-12-06T18:38:16Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 8782,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Assembly": 811,
+        "C": 20144,
+        "C#": 7465,
+        "C++": 1106,
+        "CodeQL": 12066,
+        "Dockerfile": 3885,
+        "Go": 3579,
+        "HTML": 61068,
+        "Java": 7256,
+        "JavaScript": 775054,
+        "Kotlin": 6786,
+        "LLVM": 1215,
+        "Lean": 9327,
+        "Makefile": 10321,
+        "PHP": 5617,
+        "Python": 3144262,
+        "Ruby": 6794,
+        "Rust": 7564,
+        "Shell": 501220,
+        "Solidity": 11202,
+        "Swift": 6575,
+        "TypeScript": 6472,
+        "YARA": 22154
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2026-01-14T18:23:21Z",
+      "pushed_at": "2026-12-10T13:01:06Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -2638,8 +3670,11 @@
         "static-code-analysis"
       ],
       "aip_tags": [
-        "privacy",
-        "security"
+        "analysis",
+        "analyzer",
+        "java",
+        "language-team",
+        "quality"
       ],
       "languages": [
         "GAP",
@@ -2657,6 +3692,20 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 1221,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "GAP": 7261,
+        "HTML": 2011469,
+        "Java": 18361471,
+        "Kotlin": 4903,
+        "Shell": 1596
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2012-09-04T15:53:13Z",
+      "pushed_at": "2026-12-12T09:02:08Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "akullpp/awesome-java",
@@ -2689,7 +3738,11 @@
         "steghide"
       ],
       "aip_tags": [
-        "security"
+        "brute-force",
+        "ctf",
+        "ctf-tools",
+        "penetration-testing",
+        "pentesting"
       ],
       "languages": [
         "Dockerfile",
@@ -2705,6 +3758,18 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 610,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Dockerfile": 1794,
+        "PHP": 35,
+        "Python": 29433
+      },
+      "languages_bytes": null,
+      "archived": true,
+      "created_at": "2017-10-16T21:50:49Z",
+      "pushed_at": "2020-12-25T23:00:55Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "apsdehal/awesome-ctf",
@@ -2740,7 +3805,11 @@
         "stego"
       ],
       "aip_tags": [
-        "security"
+        "bash",
+        "capture-the-flag",
+        "ctf",
+        "extract-images",
+        "extraction"
       ],
       "languages": [
         "Shell"
@@ -2754,6 +3823,16 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 137,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Shell": 4848
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2018-04-04T17:26:45Z",
+      "pushed_at": "2023-05-21T08:33:26Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "apsdehal/awesome-ctf",
@@ -2769,8 +3848,8 @@
       "repository_id": 1343957927,
       "name": "supercov",
       "url": "https://github.com/supercorp-ai/supercov",
-      "description": "Coverage for coding agents",
-      "github_description": "Coverage for coding agents",
+      "description": "Free, open-source coverage for coding agents: finds the lines your tests miss, per test, with branch and MC/DC",
+      "github_description": "Free, open-source coverage for coding agents: finds the lines your tests miss, per test, with branch and MC/DC",
       "category": "Security and Privacy",
       "topics": [
         "javascript",
@@ -2803,12 +3882,11 @@
         "typescript"
       ],
       "aip_tags": [
-        "javascript",
-        "privacy",
-        "python",
-        "rust",
-        "security",
-        "typescript"
+        "agent-skills",
+        "claude-code",
+        "code-coverage",
+        "code-quality",
+        "codex"
       ],
       "languages": [
         "Go",
@@ -2831,6 +3909,25 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 183,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Go": 153891,
+        "HTML": 259487,
+        "Java": 311090,
+        "JavaScript": 4178422,
+        "Kotlin": 2352,
+        "Python": 563656,
+        "Ruby": 330689,
+        "Rust": 14526487,
+        "Shell": 126211,
+        "TypeScript": 10811
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2026-08-23T16:12:35Z",
+      "pushed_at": "2026-12-12T10:06:55Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "akullpp/awesome-java",
@@ -2846,8 +3943,8 @@
       "repository_id": 494471755,
       "name": "tink-java",
       "url": "https://github.com/tink-crypto/tink-java",
-      "description": "Public GitHub software project in Security and Privacy.",
-      "github_description": "",
+      "description": "Java implementation of Tink",
+      "github_description": "Java implementation of Tink",
       "category": "Security and Privacy",
       "topics": [
         "crypto",
@@ -2867,16 +3964,34 @@
         "java",
         "security"
       ],
-      "languages": [],
+      "languages": [
+        "Java",
+        "Shell",
+        "Starlark",
+        "templ"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
       },
       "status": "active",
       "added_at": "2026-12-06T18:14:13Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 319,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Java": 12866249,
+        "Shell": 82937,
+        "Starlark": 1728067,
+        "templ": 917
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2022-05-20T13:19:38Z",
+      "pushed_at": "2026-12-11T17:29:12Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -2907,8 +4022,11 @@
         "usb-history"
       ],
       "aip_tags": [
-        "privacy",
-        "security"
+        "forensics",
+        "security",
+        "usb-devices",
+        "usb-events",
+        "usb-history"
       ],
       "languages": [
         "Dockerfile",
@@ -2924,6 +4042,18 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 1181,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Dockerfile": 263,
+        "Python": 96470,
+        "Shell": 9655
+      },
+      "languages_bytes": null,
+      "archived": true,
+      "created_at": "2018-03-21T18:29:54Z",
+      "pushed_at": "2022-10-03T15:56:42Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "apsdehal/awesome-ctf",
@@ -2953,8 +4083,10 @@
         "shellcode"
       ],
       "aip_tags": [
-        "privacy",
-        "security"
+        "python3",
+        "security",
+        "security-ctf",
+        "shellcode"
       ],
       "languages": [
         "Python"
@@ -2968,6 +4100,16 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 369,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Python": 31668
+      },
+      "languages_bytes": null,
+      "archived": true,
+      "created_at": "2015-07-28T16:52:08Z",
+      "pushed_at": "2018-01-22T00:18:00Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "apsdehal/awesome-ctf",
@@ -3002,12 +4144,11 @@
         "sql-injection"
       ],
       "aip_tags": [
-        "frontend",
-        "library",
-        "open-source",
-        "privacy",
+        "appsec",
+        "cross-site-scripting",
+        "scanner",
         "security",
-        "web"
+        "sql-injection"
       ],
       "languages": [
         "ASP",
@@ -3038,6 +4179,33 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 4914,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "ASP": 2416,
+        "Assembly": 4300,
+        "C": 13307,
+        "C++": 2157,
+        "Dockerfile": 3951,
+        "HTML": 3164562,
+        "Hack": 4,
+        "Java": 803,
+        "JavaScript": 59124,
+        "PHP": 1589,
+        "PLpgSQL": 536,
+        "Perl": 2636,
+        "Python": 9582350,
+        "Rebol": 6598,
+        "Roff": 128291,
+        "Shell": 16270,
+        "Smarty": 5640,
+        "TSQL": 466
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2011-08-31T23:20:34Z",
+      "pushed_at": "2023-02-22T06:05:59Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "apsdehal/awesome-ctf",
@@ -3066,7 +4234,10 @@
         "xortool"
       ],
       "aip_tags": [
-        "security"
+        "cryptanalysis",
+        "cryptography",
+        "xor-cipher",
+        "xortool"
       ],
       "languages": [
         "Python",
@@ -3081,6 +4252,17 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 1490,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Python": 22141,
+        "Shell": 4244
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2011-01-18T17:26:05Z",
+      "pushed_at": "2025-05-21T12:05:24Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "apsdehal/awesome-ctf",

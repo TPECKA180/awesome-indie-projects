@@ -2,103 +2,103 @@
 
 Generated from `data/catalog/projects.json`.
 
-- [TensorFlow-Tutorials](https://github.com/Hvass-Labs/TensorFlow-Tutorials) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
-- [TensorFlow-World](https://github.com/astorfi/TensorFlow-World) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
-- [TensorFlow\_Exercises](https://github.com/terryum/TensorFlow_Exercises) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
-- [tensorflow\_hmm](https://github.com/dwiel/tensorflow_hmm) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
-- [tensorflow\_tutorials](https://github.com/pkmital/tensorflow_tutorials) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
-- [TensorLayer](https://github.com/tensorlayer/TensorLayer) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
-- [tere](https://github.com/mgunyho/tere) — Other Software — Public GitHub software project in Other Software.
-- [terminal-AdvancedNewFile](https://github.com/tanrax/terminal-AdvancedNewFile) — Other Software — Public GitHub software project in Other Software.
-- [tesla-microservice](https://github.com/otto-de/tesla-microservice) — Other Software — Public GitHub software project in Other Software.
-- [text-to-image](https://github.com/zsdonghao/text-to-image) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
-- [the\_silver\_searcher](https://github.com/ggreer/the_silver_searcher) — Other Software — Public GitHub software project in Other Software.
-- [thefuck](https://github.com/nvbn/thefuck) — Developer Tools — Public GitHub software project in Developer Tools.
+- [TensorFlow-Tutorials](https://github.com/Hvass-Labs/TensorFlow-Tutorials) — Artificial Intelligence — TensorFlow Tutorials with YouTube Videos
+- [TensorFlow-World](https://github.com/astorfi/TensorFlow-World) — Artificial Intelligence — :earth\_americas: Simple and ready-to-use tutorials for TensorFlow
+- [TensorFlow\_Exercises](https://github.com/terryum/TensorFlow_Exercises) — Artificial Intelligence — The codes I made while I practiced various TensorFlow examples
+- [tensorflow\_hmm](https://github.com/dwiel/tensorflow_hmm) — Artificial Intelligence — A tensorflow implementation of an HMM layer
+- [tensorflow\_tutorials](https://github.com/pkmital/tensorflow_tutorials) — Artificial Intelligence — From the basics to slightly more interesting applications of Tensorflow
+- [TensorLayer](https://github.com/tensorlayer/TensorLayer) — Artificial Intelligence — Deep Learning and Reinforcement Learning Library for Scientists and Engineers
+- [tere](https://github.com/mgunyho/tere) — Other Software — Terminal file explorer
+- [terminal-AdvancedNewFile](https://github.com/tanrax/terminal-AdvancedNewFile) — Other Software — Fast creation of files and directories. Mimics the operation of AdvancedNewFile (Vim plugin)
+- [tesla-microservice](https://github.com/otto-de/tesla-microservice) — Other Software — Common basis for some of otto.de's clojure microservices
+- [text-to-image](https://github.com/zsdonghao/text-to-image) — Artificial Intelligence — Generative Adversarial Text to Image Synthesis / Please Star --\>
+- [the\_silver\_searcher](https://github.com/ggreer/the_silver_searcher) — Other Software — A code-searching tool similar to ack, but faster.
+- [thefuck](https://github.com/nvbn/thefuck) — Developer Tools — Magnificent app which corrects your previous console command.
 - [thermal](https://github.com/jadmadi/thermal) — Developer Tools — Multi-agent terminal heatmap, token FinOps, workload replay, and verifiable receipts for 15+ agents
-- [thingscoop](https://github.com/agermanidis/thingscoop) — Other Software — Public GitHub software project in Other Software.
-- [ThreatMapper](https://github.com/deepfence/ThreatMapper) — Other Software — Public GitHub software project in Other Software.
-- [threeten-extra](https://github.com/ThreeTen/threeten-extra) — Other Software — Public GitHub software project in Other Software.
-- [Time4J](https://github.com/MenoData/Time4J) — Productivity — Public GitHub software project in Productivity.
-- [timefold-solver](https://github.com/TimefoldAI/timefold-solver) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
-- [tink-java](https://github.com/tink-crypto/tink-java) — Security and Privacy — Public GitHub software project in Security and Privacy.
-- [tldr-sh-client](https://github.com/raylee/tldr-sh-client) — Developer Tools — Public GitHub software project in Developer Tools.
-- [todo-vue](https://github.com/TODOvue/todo-vue) — Other Software — Public GitHub software project in Other Software.
-- [toolkit](https://github.com/actions/toolkit) — Other Software — Public GitHub software project in Other Software.
+- [thingscoop](https://github.com/agermanidis/thingscoop) — Other Software — Search and filter videos based on objects that appear in them using convolutional neural networks
+- [ThreatMapper](https://github.com/deepfence/ThreatMapper) — Other Software — Open Source Cloud Native Application Protection Platform (CNAPP)
+- [threeten-extra](https://github.com/ThreeTen/threeten-extra) — Other Software — Provides additional date-time classes that complement those in JDK 8
+- [Time4J](https://github.com/MenoData/Time4J) — Productivity — Advanced date, time and interval library for Java with sun/moon-astronomy and calendars like Chinese, Coptic, Ethiopian, French Republican, Hebrew, Hijri, Historic Christian, Indian National, Japanese, Julian, Korean, Minguo, Persian, Thai,
+- [timefold-solver](https://github.com/TimefoldAI/timefold-solver) — Artificial Intelligence — The open source Solver AI for Java and Kotlin to optimize scheduling and routing. Solve the vehicle routing problem, employee rostering, task assignment, maintenance scheduling and other planning problems.
+- [tink-java](https://github.com/tink-crypto/tink-java) — Security and Privacy — Java implementation of Tink
+- [tldr-sh-client](https://github.com/raylee/tldr-sh-client) — Developer Tools — Simplified and community-driven man pages
+- [todo-vue](https://github.com/TODOvue/todo-vue) — Other Software — TODOvue Blog
+- [toolkit](https://github.com/actions/toolkit) — Other Software — The GitHub ToolKit for developing GitHub Actions.
 - [toolshref-tools](https://github.com/toolshref-tools/toolshref-tools) — Other Software — Whether you’re debugging, formatting, or converting something, our tools help you get it done quickly and without hassle.
-- [transformer-api](https://github.com/nbauma109/transformer-api) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
-- [trino](https://github.com/trinodb/trino) — Data and Databases — Public GitHub software project in Data and Databases.
-- [triton](https://github.com/TritonDataCenter/triton) — Other Software — Public GitHub software project in Other Software.
+- [transformer-api](https://github.com/nbauma109/transformer-api) — Libraries and Frameworks — Unified Java API for multiple decompilers (Fernflower, Vineflower, Procyon, CFR, JD-Core, JADX)
+- [trino](https://github.com/trinodb/trino) — Data and Databases — Official repository of Trino, the distributed SQL query engine for big data, formerly known as PrestoSQL (https://trino.io)
+- [triton](https://github.com/TritonDataCenter/triton) — Other Software — Triton DataCenter: a cloud management platform with first class support for containers.
 - [Triton](https://github.com/JonathanSalwan/Triton) — Libraries and Frameworks — Triton is a dynamic binary analysis library. Build your own program analysis tools, automate your reverse engineering, perform software verification or just emulate code.
 - [trpc-agent-go](https://github.com/trpc-group/trpc-agent-go) — Artificial Intelligence — A Go framework for building production agent systems with graph workflows, tools, memory, A2A, AG-UI, MCP, evaluation, and observability.
-- [TrueDraft CAD](https://github.com/truedraftcad/truedraft-cad) — Design — Open-source browser 2D/3D architectural floor plan CAD studio with AutoCAD DXF, Blueprint PDF, and watertight 3D-print STL export.
-- [turbopilot](https://github.com/ravenscroftj/turbopilot) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
-- [type-graphql](https://github.com/MichalLytek/type-graphql) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
-- [typescript-action](https://github.com/actions/typescript-action) — Productivity — Public GitHub software project in Productivity.
+- [truedraft-cad](https://github.com/truedraftcad/truedraft-cad) — Other Software — Open-source browser 2D/3D multi-story floor plan CAD, AutoCAD DXF importer, sketch-to-CAD tracer, and scaled Blueprint PDF + DXF + OBJ + 3D-print STL studio (AGPL-3.0).
+- [turbopilot](https://github.com/ravenscroftj/turbopilot) — Artificial Intelligence — Turbopilot is an open source large-language-model based code completion engine that runs locally on CPU
+- [type-graphql](https://github.com/MichalLytek/type-graphql) — Libraries and Frameworks — Create GraphQL schema and resolvers with TypeScript, using classes and decorators!
+- [typescript-action](https://github.com/actions/typescript-action) — Productivity — Create a TypeScript Action with tests, linting, workflow, publishing, and versioning
 - [UglifyJS](https://github.com/mishoo/UglifyJS) — Other Software — JavaScript parser / mangler / compressor / beautifier toolkit
 - [uncompyle](https://github.com/gstarnberger/uncompyle) — Other Software — Python decompiler
-- [undollar](https://github.com/xtyrrell/undollar) — Other Software — Public GitHub software project in Other Software.
-- [unplugin-icons](https://github.com/unplugin/unplugin-icons) — Other Software — Public GitHub software project in Other Software.
-- [Unsup-Im2Im](https://github.com/zsdonghao/Unsup-Im2Im) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
-- [up](https://github.com/shannonmoeller/up) — Developer Tools — Public GitHub software project in Developer Tools.
+- [undollar](https://github.com/xtyrrell/undollar) — Other Software — undollar eats the dollar sign in the command you just pasted into your terminal
+- [unplugin-icons](https://github.com/unplugin/unplugin-icons) — Other Software — 🤹 Access thousands of icons as components on-demand universally.
+- [Unsup-Im2Im](https://github.com/zsdonghao/Unsup-Im2Im) — Artificial Intelligence — Unsupervised Image to Image Translation with Generative Adversarial Networks
+- [up](https://github.com/shannonmoeller/up) — Developer Tools — Quickly navigate to a parent directory via tab-completion.
 - [upload-artifact](https://github.com/actions/upload-artifact) — Other Software — Public GitHub software project in Other Software.
-- [upload-release-asset](https://github.com/actions/upload-release-asset) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
-- [urql](https://github.com/urql-graphql/urql) — Other Software — Public GitHub software project in Other Software.
+- [upload-release-asset](https://github.com/actions/upload-release-asset) — Libraries and Frameworks — An Action to upload a release asset via the GitHub Release API
+- [urql](https://github.com/urql-graphql/urql) — Other Software — The highly customizable and versatile GraphQL client with which you add on features like normalized caching as you grow.
 - [usbrip](https://github.com/snovvcrash/usbrip) — Security and Privacy — Tracking history of USB events on GNU/Linux
-- [use-omz](https://github.com/getantidote/use-omz) — Other Software — Public GitHub software project in Other Software.
-- [uSockets](https://github.com/uNetworking/uSockets) — Other Software — Public GitHub software project in Other Software.
-- [usql](https://github.com/xo/usql) — Data and Databases — Public GitHub software project in Data and Databases.
-- [uWebSockets](https://github.com/uNetworking/uWebSockets) — Web Applications — Public GitHub software project in Web Applications.
-- [v](https://github.com/rupa/v) — Other Software — Public GitHub software project in Other Software.
+- [use-omz](https://github.com/getantidote/use-omz) — Other Software — A plugin to make using Oh-My-Zsh with antidote seamless
+- [uSockets](https://github.com/uNetworking/uSockets) — Other Software — Miniscule cross-platform eventing, networking & crypto for async applications
+- [usql](https://github.com/xo/usql) — Data and Databases — Universal command-line interface for SQL databases
+- [uWebSockets](https://github.com/uNetworking/uWebSockets) — Web Applications — Simple, secure & standards compliant web server for the most demanding of applications
+- [v](https://github.com/rupa/v) — Other Software — z for vim
 - [v0lt](https://github.com/P1kachu/v0lt) — Security and Privacy — Security CTF Toolkit (Not maintained anymore)
-- [veewee](https://github.com/jedi4ever/veewee) — Other Software — Public GitHub software project in Other Software.
-- [vertx-service-discovery](https://github.com/vert-x3/vertx-service-discovery) — Other Software — Public GitHub software project in Other Software.
-- [vibur-dbcp](https://github.com/vibur/vibur-dbcp) — Other Software — Public GitHub software project in Other Software.
-- [vico](https://github.com/patrykandpatrick/vico) — Mobile Applications — Public GitHub software project in Mobile Applications.
-- [vim-colors-solarized](https://github.com/altercation/vim-colors-solarized) — Developer Tools — Public GitHub software project in Developer Tools.
-- [vim-hybrid](https://github.com/w0ng/vim-hybrid) — Other Software — Public GitHub software project in Other Software.
-- [vim-monochrome](https://github.com/fxn/vim-monochrome) — Other Software — Public GitHub software project in Other Software.
-- [vim-polyglot](https://github.com/vim-polyglot/vim-polyglot) — Other Software — Public GitHub software project in Other Software.
-- [vim-tomorrow-theme](https://github.com/chriskempson/vim-tomorrow-theme) — Other Software — Public GitHub software project in Other Software.
-- [vineflower](https://github.com/Vineflower/vineflower) — Other Software — Public GitHub software project in Other Software.
-- [Viperit](https://github.com/ferranabello/Viperit) — Mobile Applications — Public GitHub software project in Mobile Applications.
+- [veewee](https://github.com/jedi4ever/veewee) — Other Software — Easing the building of vagrant boxes
+- [vertx-service-discovery](https://github.com/vert-x3/vertx-service-discovery) — Other Software — Some tools one can use for doing microservices with Vert.x
+- [vibur-dbcp](https://github.com/vibur/vibur-dbcp) — Other Software — Vibur DBCP - concurrent and dynamic JDBC connection pool
+- [vico](https://github.com/patrykandpatrick/vico) — Mobile Applications — A powerful and extensible chart library for Compose Multiplatform.
+- [vim-colors-solarized](https://github.com/altercation/vim-colors-solarized) — Developer Tools — precision colorscheme for the vim text editor
+- [vim-hybrid](https://github.com/w0ng/vim-hybrid) — Other Software — A dark color scheme for Vim
+- [vim-monochrome](https://github.com/fxn/vim-monochrome) — Other Software — Monochrome color scheme for Vim
+- [vim-polyglot](https://github.com/vim-polyglot/vim-polyglot) — Other Software — A solid language pack for Vim.
+- [vim-tomorrow-theme](https://github.com/chriskempson/vim-tomorrow-theme) — Other Software — Tomorrow Theme for Vim
+- [vineflower](https://github.com/Vineflower/vineflower) — Other Software — Modern Java decompiler aiming to be as accurate as possible, with an emphasis on output quality. Fork of the Fernflower decompiler.
+- [Viperit](https://github.com/ferranabello/Viperit) — Mobile Applications — Viper Framework for iOS using Swift
 - [volatility](https://github.com/volatilityfoundation/volatility) — Libraries and Frameworks — An advanced memory forensics framework
 - [Voxray](https://github.com/Voxray-AI/Voxray) — Artificial Intelligence — Open-source real-time Voice AI infrastructure in Go. Stream audio via WebRTC or WebSocket, connect STT → LLM → TTS pipelines, and build scalable voice agents and conversational AI applications.
-- [vscode](https://github.com/microsoft/vscode) — Developer Tools — Public GitHub software project in Developer Tools.
-- [vscode-language-babel](https://github.com/michaelgmcd/vscode-language-babel) — Developer Tools — Public GitHub software project in Developer Tools.
+- [vscode](https://github.com/microsoft/vscode) — Developer Tools — Visual Studio Code
+- [vscode-language-babel](https://github.com/michaelgmcd/vscode-language-babel) — Developer Tools — VSCode syntax highlighting for today's JavaScript
 - [vscode-recipes](https://github.com/microsoft/vscode-recipes) — Developer Tools — Public GitHub software project in Developer Tools.
-- [vue](https://github.com/vuejs/vue) — Web Applications — Public GitHub software project in Web Applications.
-- [vue-i18n](https://github.com/intlify/vue-i18n) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
+- [vue](https://github.com/vuejs/vue) — Web Applications — This is the repo for Vue 2. For Vue 3, go to https://github.com/vuejs/core
+- [vue-i18n](https://github.com/intlify/vue-i18n) — Libraries and Frameworks — Vue I18n for Vue 3
 - [w3af](https://github.com/andresriancho/w3af) — Security and Privacy — w3af: web application attack and audit framework, the open source web vulnerability scanner.
-- [wal](https://github.com/dylanaraps/wal) — Other Software — Public GitHub software project in Other Software.
-- [wal-e](https://github.com/wal-e/wal-e) — Data and Databases — Public GitHub software project in Data and Databases.
-- [wal-g](https://github.com/wal-g/wal-g) — Data and Databases — Public GitHub software project in Data and Databases.
-- [wangle](https://github.com/meta/wangle) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
-- [Weakly\_detector](https://github.com/jazzsaxmafia/Weakly_detector) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
+- [wal](https://github.com/dylanaraps/wal) — Other Software — 🎨 Generate and change colorschemes on the fly. Deprecated, use pywal instead. --\>
+- [wal-e](https://github.com/wal-e/wal-e) — Data and Databases — Continuous Archiving for Postgres
+- [wal-g](https://github.com/wal-g/wal-g) — Data and Databases — Archival and Restoration for databases in the Cloud
+- [wangle](https://github.com/meta/wangle) — Libraries and Frameworks — Wangle is a framework providing a set of common client/server abstractions for building services in a consistent, modular, and composable way.
+- [Weakly\_detector](https://github.com/jazzsaxmafia/Weakly_detector) — Artificial Intelligence — Tensorflow implementation of "Learning Deep Features for Discriminative Localization"
 - [web-researcher-mcp](https://github.com/zoharbabin/web-researcher-mcp) — Artificial Intelligence — Search the web and primary sources, read full pages, and check every citation. MCP server for Claude, Cursor, Codex and more. Runs on your machine.
-- [web3j](https://github.com/LFDT-web3j/web3j) — Mobile Applications — Public GitHub software project in Mobile Applications.
-- [webtorrent-desktop](https://github.com/webtorrent/webtorrent-desktop) — Desktop Applications — Public GitHub software project in Desktop Applications.
-- [wemux](https://github.com/zolrath/wemux) — Other Software — Public GitHub software project in Other Software.
-- [wenyan-lang-vscode](https://github.com/antfu/wenyan-lang-vscode) — Developer Tools — Public GitHub software project in Developer Tools.
+- [web3j](https://github.com/LFDT-web3j/web3j) — Mobile Applications — Lightweight Java and Android library for integration with Ethereum clients
+- [webtorrent-desktop](https://github.com/webtorrent/webtorrent-desktop) — Desktop Applications — ❤️ Streaming torrent app for Mac, Windows, and Linux
+- [wemux](https://github.com/zolrath/wemux) — Other Software — Multi-User Tmux Made Easy
+- [wenyan-lang-vscode](https://github.com/antfu/wenyan-lang-vscode) — Developer Tools — 文言 Wenyan Lang for VS Code
 - [wiredoctor](https://github.com/ddsha441981/wiredoctor) — Other Software — 🩺 Zero-intrusion runtime diagnostic and architectural analyzer for Spring Boot. Automatically detects cyclic dependencies, proxy overheads, and startup bottlenecks with an interactive physics-based HTML dashboard.
-- [wiz](https://github.com/wiz-lang/wiz) — Other Software — Public GitHub software project in Other Software.
-- [wla-dx](https://github.com/vhelin/wla-dx) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
-- [workflow](https://github.com/sogou/workflow) — Data and Databases — Public GitHub software project in Data and Databases.
-- [wormhole4j](https://github.com/komamitsu/wormhole4j) — Other Software — Public GitHub software project in Other Software.
-- [write-rnn-tensorflow](https://github.com/hardmaru/write-rnn-tensorflow) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
-- [xcprofiler](https://github.com/giginet/xcprofiler) — Developer Tools — Public GitHub software project in Developer Tools.
-- [xiki](https://github.com/trogdoro/xiki) — Developer Tools — Public GitHub software project in Developer Tools.
-- [xo](https://github.com/xojs/xo) — Other Software — Public GitHub software project in Other Software.
-- [xodus](https://github.com/JetBrains/xodus) — Data and Databases — Public GitHub software project in Data and Databases.
+- [wiz](https://github.com/wiz-lang/wiz) — Other Software — A high-level assembly language for writing homebrew software and games on retro console platforms.
+- [wla-dx](https://github.com/vhelin/wla-dx) — Libraries and Frameworks — WLA DX - Yet Another ANSI C GB-Z80/Z80/Z80N/eZ80/6502/65C02/65CE02/65816/68000/6800/6801/6809/8008/8080/HUC6280/SPC-700/SuperFX/Cx4/SH-2/CP1610 Multi Platform Cross Assembler Package
+- [workflow](https://github.com/sogou/workflow) — Data and Databases — C++ Parallel Computing and Asynchronous Networking Framework
+- [wormhole4j](https://github.com/komamitsu/wormhole4j) — Other Software — High-performance ordered in-memory map for Java, supporting thread-safe concurrent access
+- [write-rnn-tensorflow](https://github.com/hardmaru/write-rnn-tensorflow) — Artificial Intelligence — Generative Handwriting using LSTM Mixture Density Network with TensorFlow
+- [xcprofiler](https://github.com/giginet/xcprofiler) — Developer Tools — :chart\_with\_upwards\_trend: CLI to profile compilation time of Swift project
+- [xiki](https://github.com/trogdoro/xiki) — Developer Tools — A shell console with GUI features
+- [xo](https://github.com/xojs/xo) — Other Software — ❤️ JavaScript/TypeScript linter (ESLint wrapper) with great defaults
+- [xodus](https://github.com/JetBrains/xodus) — Data and Databases — Transactional schema-less embedded database used by JetBrains YouTrack and JetBrains Hub.
 - [xortool](https://github.com/hellman/xortool) — Security and Privacy — A tool to analyze multi-byte xor cipher
-- [xplr](https://github.com/sayanarijit/xplr) — Developer Tools — Public GitHub software project in Developer Tools.
-- [xsv](https://github.com/BurntSushi/xsv) — Developer Tools — Public GitHub software project in Developer Tools.
-- [xxh](https://github.com/xxh/xxh) — Developer Tools — Public GitHub software project in Developer Tools.
-- [yash](https://github.com/magicant/yash) — Developer Tools — Public GitHub software project in Developer Tools.
+- [xplr](https://github.com/sayanarijit/xplr) — Developer Tools — A hackable, minimal, fast TUI file explorer
+- [xsv](https://github.com/BurntSushi/xsv) — Developer Tools — A fast CSV command line toolkit written in Rust.
+- [xxh](https://github.com/xxh/xxh) — Developer Tools — 🚀 Bring your favorite shell wherever you go through the ssh. Xonsh shell, fish, zsh, osquery and so on.
+- [yash](https://github.com/magicant/yash) — Developer Tools — Yet another shell
 - [yersinia](https://github.com/tomac/yersinia) — Libraries and Frameworks — A framework for layer 2 attacks
-- [yesod](https://github.com/yesodweb/yesod) — Web Applications — Public GitHub software project in Web Applications.
-- [z](https://github.com/rupa/z) — Other Software — Public GitHub software project in Other Software.
-- [z.lua](https://github.com/skywind3000/z.lua) — Developer Tools — Public GitHub software project in Developer Tools.
+- [yesod](https://github.com/yesodweb/yesod) — Web Applications — A RESTful Haskell web framework built on WAI.
+- [z](https://github.com/rupa/z) — Other Software — z - jump around
+- [z.lua](https://github.com/skywind3000/z.lua) — Developer Tools — :zap: A new cd command that helps you navigate faster by learning your habits.
 - [z3](https://github.com/Z3Prover/z3) — Other Software — The Z3 Theorem Prover
 - [zenflow](https://github.com/zendev-sh/zenflow) — Artificial Intelligence — Multi-agent orchestration & workflow engine. Declarative YAML workflows, LLM coordinator with hub-and-spoke mailboxes, race-safe delivery. One YAML file, one Go binary. Runs on any goai-supported provider.
-- [zitadel](https://github.com/zitadel/zitadel) — Other Software — Public GitHub software project in Other Software.
-- [zodql](https://github.com/mattiasahlsen/zodql) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
+- [zitadel](https://github.com/zitadel/zitadel) — Other Software — ZITADEL - Identity infrastructure, simplified for you.
+- [zodql](https://github.com/mattiasahlsen/zodql) — Libraries and Frameworks — Generate GraphQL queries directly from decorated Zod schemas — no code generation, no duplicate types. Annotate your Zod schemas with GraphQL metadata (variables, arguments, aliases, fragments, and more) and let the library derive fully-for

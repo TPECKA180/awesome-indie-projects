@@ -2,91 +2,91 @@
 
 Generated from `data/catalog/projects.json`.
 
-- [bdr](https://github.com/2ndQuadrant/bdr) — Web Applications — Public GitHub software project in Web Applications.
-- [Beak](https://github.com/yonaskolb/Beak) — Developer Tools — Public GitHub software project in Developer Tools.
-- [beaker](https://github.com/beakerbrowser/beaker) — Desktop Applications — Public GitHub software project in Desktop Applications.
+- [bdr](https://github.com/2ndQuadrant/bdr) — Web Applications — Bi-Directional Multi-Master Replication (BDR) for PostgreSQL, deprecated, please visit 2ndQuadrant website for latest BDR3
+- [Beak](https://github.com/yonaskolb/Beak) — Developer Tools — A command line interface for your Swift scripts
+- [beaker](https://github.com/beakerbrowser/beaker) — Desktop Applications — An experimental peer-to-peer Web browser
 - [beep](https://github.com/gopxl/beep) — Libraries and Frameworks — A little package that brings sound to any Go application. Suitable for playback and audio-processing.
-- [berrydb-desktop](https://github.com/berry-apps/berrydb-desktop) — Data and Databases — Public GitHub software project in Data and Databases.
+- [berrydb-desktop](https://github.com/berry-apps/berrydb-desktop) — Data and Databases — Open-source (Apache 2.0) macOS database client in Swift & AppKit for PostgreSQL, MySQL, SQL Server, SQLite, Redis/Valkey, MongoDB, DynamoDB, Elasticsearch and Qdrant, with an optional AI assistant.
 - [bettercap](https://github.com/bettercap/bettercap) — Security and Privacy — The Swiss Army knife for 802.11, BLE, HID, CAN-bus, IPv4 and IPv6 networks reconnaissance and MITM attacks.
-- [BetterCodable](https://github.com/marksands/BetterCodable) — Other Software — Public GitHub software project in Other Software.
-- [binjgb](https://github.com/binji/binjgb) — Other Software — Public GitHub software project in Other Software.
+- [BetterCodable](https://github.com/marksands/BetterCodable) — Other Software — Better Codable through Property Wrappers
+- [binjgb](https://github.com/binji/binjgb) — Other Software — Gameboy emulator implemented in C, that also runs in the browser
 - [binwalk](https://github.com/ReFirmLabs/binwalk) — Hardware and Embedded — Firmware Analysis Tool
-- [bitcoinj](https://github.com/bitcoinj/bitcoinj) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
-- [boilr](https://github.com/tmrts/boilr) — Developer Tools — Public GitHub software project in Developer Tools.
-- [BoofCV](https://github.com/lessthanoptimal/BoofCV) — Mobile Applications — Public GitHub software project in Mobile Applications.
-- [boom](https://github.com/holman/boom) — Other Software — Public GitHub software project in Other Software.
+- [bitcoinj](https://github.com/bitcoinj/bitcoinj) — Libraries and Frameworks — A library for working with Bitcoin
+- [boilr](https://github.com/tmrts/boilr) — Developer Tools — :zap: boilerplate template manager that generates files or directories from template repositories
+- [BoofCV](https://github.com/lessthanoptimal/BoofCV) — Mobile Applications — Fast computer vision library for SFM, calibration, fiducials, tracking, image processing, and more.
+- [boom](https://github.com/holman/boom) — Other Software — Motherfucking TEXT SNIPPETS! On the COMMAND LINE!
 - [boomerang](https://github.com/BoomerangDecompiler/boomerang) — Other Software — Boomerang Decompiler - Fighting the code-rot :)
-- [borg](https://github.com/ok-borg/borg) — Developer Tools — Public GitHub software project in Developer Tools.
+- [borg](https://github.com/ok-borg/borg) — Developer Tools — Search and save shell snippets without leaving your terminal
 - [branca](https://github.com/essentialkaos/branca) — Libraries and Frameworks — Authenticated encrypted API tokens (IETF XChaCha20-Poly1305 AEAD) for Golang
 - [branca-spec](https://github.com/tuupola/branca-spec) — Libraries and Frameworks — Authenticated and encrypted API tokens using modern crypto
-- [broot](https://github.com/Canop/broot) — Other Software — Public GitHub software project in Other Software.
-- [browsh](https://github.com/browsh-org/browsh) — Other Software — Public GitHub software project in Other Software.
+- [broot](https://github.com/Canop/broot) — Other Software — A new way to see and navigate directory trees
+- [browsh](https://github.com/browsh-org/browsh) — Other Software — A fully-modern text-based browser, rendering to TTY and browsers
 - [buck2](https://github.com/meta/buck2) — Other Software — Build system, successor to Buck
-- [buku](https://github.com/jarun/buku) — Developer Tools — Public GitHub software project in Developer Tools.
+- [buku](https://github.com/jarun/buku) — Developer Tools — :bookmark: Personal mini-web in text
 - [byte-buddy](https://github.com/raphw/byte-buddy) — Other Software — Runtime code generation for the Java virtual machine.
 - [bytecode-viewer](https://github.com/Konloch/bytecode-viewer) — Mobile Applications — A Java 8+ Jar & Android APK Reverse Engineering Suite (Decompiler, Editor, Debugger & More)
 - [byteman](https://github.com/bytemanproject/byteman) — Other Software — Byteman Project main repo
-- [cache](https://github.com/actions/cache) — Other Software — Public GitHub software project in Other Software.
+- [cache](https://github.com/actions/cache) — Other Software — Cache dependencies and build outputs in GitHub Actions
 - [cache2k](https://github.com/cache2k/cache2k) — Mobile Applications — Lightweight, high performance Java caching
 - [caffeine](https://github.com/ben-manes/caffeine) — Libraries and Frameworks — A high performance caching library for Java
-- [calcite](https://github.com/apache/calcite) — Data and Databases — Public GitHub software project in Data and Databases.
-- [caprine](https://github.com/sindresorhus/caprine) — Desktop Applications — Public GitHub software project in Desktop Applications.
-- [Carthage](https://github.com/Carthage/Carthage) — Other Software — Public GitHub software project in Other Software.
+- [calcite](https://github.com/apache/calcite) — Data and Databases — Apache Calcite
+- [caprine](https://github.com/sindresorhus/caprine) — Desktop Applications — Elegant Facebook Messenger desktop app
+- [Carthage](https://github.com/Carthage/Carthage) — Other Software — A simple, decentralized dependency manager for Cocoa
 - [casbin](https://github.com/apache/casbin) — Libraries and Frameworks — Apache Casbin: an authorization library that supports access control models like ACL, RBAC, ABAC.
-- [casbin-python-fastapi-casbin-auth](https://github.com/apache/casbin-python-fastapi-casbin-auth) — Web Applications — Public GitHub software project in Web Applications.
-- [cassandra](https://github.com/apache/cassandra) — Data and Databases — Public GitHub software project in Data and Databases.
-- [centraldogma](https://github.com/line/centraldogma) — Developer Tools — Public GitHub software project in Developer Tools.
-- [cfr](https://github.com/leibnitz27/cfr) — Other Software — Public GitHub software project in Other Software.
-- [cgb-acid2](https://github.com/mattcurrie/cgb-acid2) — Games — Public GitHub software project in Games.
-- [chat-gpt-jupyter-extension](https://github.com/TiesdeKok/chat-gpt-jupyter-extension) — Communication — Public GitHub software project in Communication.
-- [chatbot-ui](https://github.com/mckaywrigley/chatbot-ui) — Design — Public GitHub software project in Design.
-- [checkout](https://github.com/actions/checkout) — Other Software — Public GitHub software project in Other Software.
+- [casbin-python-fastapi-casbin-auth](https://github.com/apache/casbin-python-fastapi-casbin-auth) — Web Applications — FastAPI authorization middleware based on PyCasbin
+- [cassandra](https://github.com/apache/cassandra) — Data and Databases — Open source transactional distributed database. Linear scalability and proven fault-tolerance on commodity hardware or cloud infrastructure without compromising performance.
+- [centraldogma](https://github.com/line/centraldogma) — Developer Tools — Highly-available version-controlled service configuration repository based on Git, ZooKeeper and HTTP/2
+- [cfr](https://github.com/leibnitz27/cfr) — Other Software — This is the public repository for the CFR Java decompiler
+- [cgb-acid2](https://github.com/mattcurrie/cgb-acid2) — Games — 😀 The Acid2 test, now for Game Boy Color! 😀
+- [chat-gpt-jupyter-extension](https://github.com/TiesdeKok/chat-gpt-jupyter-extension) — Communication — A browser extension to provide various AI helper functions in Jupyter Notebooks, powered by ChatGPT.
+- [chatbot-ui](https://github.com/mckaywrigley/chatbot-ui) — Design — AI chat for any model.
+- [checkout](https://github.com/actions/checkout) — Other Software — Action for checking out a repo
 - [checkstyle](https://github.com/checkstyle/checkstyle) — Other Software — Checkstyle is a development tool to help programmers write Java code that adheres to a coding standard. By default it supports the Google Java Style Guide and Sun Code Conventions, but is highly configurable. It can be invoked with an ANT t
-- [chi](https://github.com/go-chi/chi) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
-- [choco-solver](https://github.com/chocoteam/choco-solver) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
+- [chi](https://github.com/go-chi/chi) — Libraries and Frameworks — lightweight, idiomatic and composable router for building Go HTTP services
+- [choco-solver](https://github.com/chocoteam/choco-solver) — Libraries and Frameworks — An open-source Java library for Constraint Programming
 - [chocotea](https://github.com/cleopatra27/chocotea) — Libraries and Frameworks — A library that generates postman collection and integration tests from java code
 - [chromem-go](https://github.com/philippgille/chromem-go) — Artificial Intelligence — Embeddable vector database for Go with Chroma-like interface and zero third-party dependencies. In-memory with optional persistence.
-- [Chronicle-Map](https://github.com/OpenHFT/Chronicle-Map) — Other Software — Public GitHub software project in Other Software.
-- [circuit](https://github.com/slackhq/circuit) — Mobile Applications — Public GitHub software project in Mobile Applications.
+- [Chronicle-Map](https://github.com/OpenHFT/Chronicle-Map) — Other Software — Replicate your Key Value Store across your network, with consistency, persistance and performance.
+- [circuit](https://github.com/slackhq/circuit) — Mobile Applications — ⚡️ A Compose-driven architecture for Kotlin and Android applications.
 - [clai](https://github.com/baalimago/clai) — Artificial Intelligence — Command line artificial intelligence - Context engineering for terminal powerusers
 - [claude-agent-sdk-python](https://github.com/anthropics/claude-agent-sdk-python) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [claude-code-go](https://github.com/lancekrogers/claude-code-go) — Artificial Intelligence — Go SDK for Anthropic Claude Code CLI – unofficial Claude Code Go agent SDK
-- [clear-config-java](https://github.com/japgolly/clear-config-java) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
-- [clickhouse-java](https://github.com/ClickHouse/clickhouse-java) — Other Software — Public GitHub software project in Other Software.
-- [client-query-cache](https://github.com/alessio-locatelli/client-query-cache) — Libraries and Frameworks — A Python library that speeds up repeated PyMongo queries with client-side caching, using MongoDB change streams for automatic cache invalidation; especially useful for read-heavy applications.
-- [cloudberry](https://github.com/apache/cloudberry) — Data and Databases — Public GitHub software project in Data and Databases.
-- [CloudClip](https://github.com/skywind3000/CloudClip) — Other Software — Public GitHub software project in Other Software.
+- [clear-config-java](https://github.com/japgolly/clear-config-java) — Libraries and Frameworks — A modern, type-safe, and highly-composable configuration library with a focus on runtime clarity
+- [clickhouse-java](https://github.com/ClickHouse/clickhouse-java) — Other Software — ClickHouse Java Clients & JDBC Driver
+- [client-query-cache](https://github.com/alessio-locatelli/client-query-cache) — Data and Databases — Client-side query caching for PyMongo. Reduce read latency and MongoDB traffic in high-throughput, read-heavy Python applications, with automatic change-stream invalidation and optional caching shared across workers.
+- [cloudberry](https://github.com/apache/cloudberry) — Data and Databases — One advanced and mature open-source MPP (Massively Parallel Processing) database. Open source alternative to Greenplum Database.
+- [CloudClip](https://github.com/skywind3000/CloudClip) — Other Software — Your own clipboard in the cloud, copy and paste text with gist between systems !!
 - [clover](https://github.com/openclover/clover) — Other Software — This repository contains source code of OpenClover Core as well as its integrations: Clover-for-Ant, Clover-for-Eclipse and Clover-for-IDEA plugins. Sources are licensed under Apache 2.0 license.
-- [cnn-text-classification-tf](https://github.com/dennybritz/cnn-text-classification-tf) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
-- [CocoaPods](https://github.com/CocoaPods/CocoaPods) — Mobile Applications — Public GitHub software project in Mobile Applications.
-- [cod](https://github.com/dim-an/cod) — Developer Tools — Public GitHub software project in Developer Tools.
-- [CodableWrappers](https://github.com/GottaGetSwifty/CodableWrappers) — Mobile Applications — Public GitHub software project in Mobile Applications.
+- [cnn-text-classification-tf](https://github.com/dennybritz/cnn-text-classification-tf) — Artificial Intelligence — Convolutional Neural Network for Text Classification in Tensorflow
+- [CocoaPods](https://github.com/CocoaPods/CocoaPods) — Mobile Applications — The Cocoa Dependency Manager.
+- [cod](https://github.com/dim-an/cod) — Developer Tools — cod is a completion daemon for bash/fish/zsh
+- [CodableWrappers](https://github.com/GottaGetSwifty/CodableWrappers) — Mobile Applications — Make Custom Serialization of Swift Codable Types easy with Annotations
 - [codex-sdk-go](https://github.com/pmenglund/codex-sdk-go) — Libraries and Frameworks — Go SDK for Codex app-server: spawn codex app-server, run threads/turns with streaming, approvals, structured output, and typed JSON-RPC access.
-- [coil](https://github.com/coil-kt/coil) — Mobile Applications — Public GitHub software project in Mobile Applications.
-- [colornet](https://github.com/pavelgonchar/colornet) — Other Software — Public GitHub software project in Other Software.
-- [colors](https://github.com/IBM-Design/colors) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
-- [commacd](https://github.com/shyiko/commacd) — Other Software — Public GitHub software project in Other Software.
+- [coil](https://github.com/coil-kt/coil) — Mobile Applications — Image loading for Android and Compose Multiplatform.
+- [colornet](https://github.com/pavelgonchar/colornet) — Other Software — Neural Network to colorize grayscale images
+- [colors](https://github.com/IBM-Design/colors) — Libraries and Frameworks — IBM Design Language Color Library
+- [commacd](https://github.com/shyiko/commacd) — Other Software — A faster way to move around (Bash 3+/Zsh)
 - [commix](https://github.com/commixproject/commix) — Operating Systems — Automated Αll-in-One OS command injection exploitation tool.
-- [compojure](https://github.com/weavejester/compojure) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
-- [Compressor](https://github.com/zetbaitsu/Compressor) — Mobile Applications — Public GitHub software project in Mobile Applications.
-- [Conferences.digital](https://github.com/zagahr/Conferences.digital) — Desktop Applications — Public GitHub software project in Desktop Applications.
-- [config](https://github.com/lightbend/config) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
-- [Configurate](https://github.com/SpongePowered/Configurate) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
+- [compojure](https://github.com/weavejester/compojure) — Libraries and Frameworks — A concise routing library for Ring/Clojure
+- [Compressor](https://github.com/zetbaitsu/Compressor) — Mobile Applications — An android image compression library.
+- [Conferences.digital](https://github.com/zagahr/Conferences.digital) — Desktop Applications — 👨‍💻Watch the latest and greatest conference videos on your Mac
+- [config](https://github.com/lightbend/config) — Libraries and Frameworks — configuration library for JVM languages using HOCON files
+- [Configurate](https://github.com/SpongePowered/Configurate) — Libraries and Frameworks — A simple configuration library for Java applications providing a node structure, a variety of formats, and tools for transformation
 - [cookiestxt](https://github.com/mengzhuo/cookiestxt) — Other Software — cookiestxt implement parser of cookies txt format
-- [cool-retro-term](https://github.com/Swordfish90/cool-retro-term) — Desktop Applications — Public GitHub software project in Desktop Applications.
-- [core](https://github.com/vuejs/core) — Web Applications — Public GitHub software project in Web Applications.
-- [core](https://github.com/NexQL-OSS/core) — Developer Tools — Public GitHub software project in Developer Tools.
+- [cool-retro-term](https://github.com/Swordfish90/cool-retro-term) — Desktop Applications — A good looking terminal emulator which mimics the old cathode display...
+- [core](https://github.com/vuejs/core) — Web Applications — 🖖 Vue.js is a progressive, incrementally-adoptable JavaScript framework for building UI on the web.
+- [core](https://github.com/NexQL-OSS/core) — Developer Tools — Intelligent PostgreSQL tooling for VS Code \| Build, explore, and query Postgres faster
 - [core](https://github.com/Smeldr/core) — Artificial Intelligence — Keeps decisions coherent when people and AI agents move fast. A searchable graph of your decisions: who decided, what is in force, what builds on what. Rights set per domain and area, MCP-native, optional merge gates. Self-hosted and open s
-- [CosId](https://github.com/Ahoo-Wang/CosId) — Other Software — Public GitHub software project in Other Software.
-- [cosmo](https://github.com/wundergraph/cosmo) — Other Software — Public GitHub software project in Other Software.
-- [cowboy](https://github.com/ninenines/cowboy) — Web Applications — Public GitHub software project in Web Applications.
-- [CppMicroServices](https://github.com/CppMicroServices/CppMicroServices) — Other Software — Public GitHub software project in Other Software.
-- [cqengine-next](https://github.com/MSaifAsif/cqengine-next) — Other Software — Public GitHub software project in Other Software.
-- [create-release](https://github.com/actions/create-release) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
+- [CosId](https://github.com/Ahoo-Wang/CosId) — Other Software — Universal, flexible, high-performance distributed ID generator. \| 通用、灵活、高性能的分布式 ID 生成器
+- [cosmo](https://github.com/wundergraph/cosmo) — Other Software — The open-source solution to building, maintaining, and collaborating on GraphQL Federation at Scale. The alternative to Apollo Studio and GraphOS.
+- [cowboy](https://github.com/ninenines/cowboy) — Web Applications — Small, fast, modern HTTP server for Erlang/OTP.
+- [CppMicroServices](https://github.com/CppMicroServices/CppMicroServices) — Other Software — An OSGi-like C++ dynamic module system and service registry
+- [cqengine-next](https://github.com/MSaifAsif/cqengine-next) — Other Software — CQEngine Next - Maintained Fork
+- [create-release](https://github.com/actions/create-release) — Libraries and Frameworks — An Action to create releases via the GitHub Release API
 - [creddump](https://github.com/moyix/creddump) — Other Software — Automatically exported from code.google.com/p/creddump
-- [crewAI](https://github.com/crewAIInc/crewAI) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
+- [crewAI](https://github.com/crewAIInc/crewAI) — Artificial Intelligence — Framework for orchestrating role-playing, autonomous AI agents. By fostering collaborative intelligence, CrewAI empowers agents to work together seamlessly, tackling complex tasks.
 - [crewai-go](https://github.com/rhgs/crewai-go) — Artificial Intelligence — Orchestration of autonomous, collaborative AI agents in Go — an idiomatic Go port of CrewAI.
-- [CRUDGen](https://github.com/bariskokulu/CRUDGen) — Other Software — Public GitHub software project in Other Software.
+- [CRUDGen](https://github.com/bariskokulu/CRUDGen) — Other Software — Compile-time annotation processor for Spring Boot. Generates predictable REST APIs, DTOs, JSON Patch endpoints, and N+1 safe JPA repositories without runtime reflection.
 - [ctf-tools](https://github.com/zardus/ctf-tools) — Security and Privacy — Some setup scripts for security research tools.
 - [CTF-Writeups](https://github.com/HackThisSite/CTF-Writeups) — Security and Privacy — Things we learned from Capture The Flag hacking competitions we participated in.
 - [CTF-Writeups](https://github.com/0e85dc6eaf/CTF-Writeups) — Security and Privacy — Writeups/solutions
@@ -97,8 +97,8 @@ Generated from `data/catalog/projects.json`.
 - [CTFd](https://github.com/CTFd/CTFd) — Security and Privacy — CTFs as you need them
 - [CTFWriteupScrapper](https://github.com/abdilahrf/CTFWriteupScrapper) — Web Applications — Website to Scrapping all writeup from http://ctftime.org/ and you can organize which to read first!
 - [cwe\_checker](https://github.com/fkie-cad/cwe_checker) — Security and Privacy — cwe\_checker finds vulnerable patterns in binary executables
-- [CycleGAN\_Tensorlayer](https://github.com/luoxier/CycleGAN_Tensorlayer) — Other Software — Public GitHub software project in Other Software.
+- [CycleGAN\_Tensorlayer](https://github.com/luoxier/CycleGAN_Tensorlayer) — Other Software — Re-implement CycleGAN in Tensorlayer
 - [cynative](https://github.com/cynative/cynative) — Artificial Intelligence — Open-source AI agent framework for security engineering across AWS, GCP, Azure, Kubernetes, GitHub & GitLab: AI-powered security review, findings triage, detection and response.
-- [DAGAN](https://github.com/tensorlayer/DAGAN) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
-- [dagger](https://github.com/google/dagger) — Mobile Applications — Public GitHub software project in Mobile Applications.
+- [DAGAN](https://github.com/tensorlayer/DAGAN) — Artificial Intelligence — The implementation code for "DAGAN: Deep De-Aliasing Generative Adversarial Networks for Fast Compressed Sensing MRI Reconstruction"
+- [dagger](https://github.com/google/dagger) — Mobile Applications — A fast dependency injector for Android and Java.
 - [dakera-go](https://github.com/Dakera-AI/dakera-go) — Artificial Intelligence — Go SDK for Dakera AI agent memory — self-hosted, 88.2% LoCoMo. Vectors, hybrid search, knowledge graphs, sessions.

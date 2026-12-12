@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T08:37:36Z",
+  "generated_at": "2026-12-12T12:50:18Z",
   "category": "Productivity",
   "offset": 0,
   "count": 16,
@@ -29,7 +29,11 @@
         "workflow"
       ],
       "aip_tags": [
-        "productivity"
+        "agent",
+        "agents",
+        "checkpointing",
+        "dag",
+        "engine"
       ],
       "languages": [
         "Dockerfile",
@@ -50,6 +54,23 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 23,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Dockerfile": 1982,
+        "Go": 3586543,
+        "HTML": 99916,
+        "JavaScript": 6140,
+        "Makefile": 7970,
+        "Python": 36787,
+        "Shell": 62063,
+        "TypeScript": 32634
+      },
+      "languages_bytes": null,
+      "archived": true,
+      "created_at": "2026-02-06T09:35:14Z",
+      "pushed_at": "2026-09-10T05:48:59Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "avelino/awesome-go",
@@ -65,8 +86,8 @@
       "repository_id": 2938132,
       "name": "fasd",
       "url": "https://github.com/clvv/fasd",
-      "description": "Public GitHub software project in Productivity.",
-      "github_description": "",
+      "description": "Command-line productivity booster, offers quick access to files and directories, inspired by autojump, z and v.",
+      "github_description": "Command-line productivity booster, offers quick access to files and directories, inspired by autojump, z and v.",
       "category": "Productivity",
       "topics": [
         "productivity"
@@ -77,16 +98,32 @@
       "aip_tags": [
         "productivity"
       ],
-      "languages": [],
+      "languages": [
+        "Groff",
+        "Makefile",
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-06T15:34:16Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 5889,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Groff": 10464,
+        "Makefile": 550,
+        "Shell": 20195
+      },
+      "languages_bytes": null,
+      "archived": true,
+      "created_at": "2011-12-08T05:48:07Z",
+      "pushed_at": "2020-06-04T18:44:10Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -102,8 +139,8 @@
       "repository_id": 123816488,
       "name": "goto",
       "url": "https://github.com/iridakos/goto",
-      "description": "Public GitHub software project in Productivity.",
-      "github_description": "",
+      "description": "Alias and navigate to directories with tab completion in Linux",
+      "github_description": "Alias and navigate to directories with tab completion in Linux",
       "category": "Productivity",
       "topics": [
         "aliases",
@@ -117,7 +154,10 @@
         "bash",
         "directories",
         "linux",
-        "productivity"
+        "productivity",
+        "registered-aliases",
+        "utility",
+        "zsh"
       ],
       "aip_tags": [
         "aliases",
@@ -126,16 +166,28 @@
         "linux",
         "productivity"
       ],
-      "languages": [],
+      "languages": [
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-12T07:55:45Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 900,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Shell": 14592
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2018-03-04T18:27:09Z",
+      "pushed_at": "2024-07-26T16:57:39Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -151,8 +203,8 @@
       "repository_id": 207549729,
       "name": "javascript-action",
       "url": "https://github.com/actions/javascript-action",
-      "description": "Public GitHub software project in Productivity.",
-      "github_description": "",
+      "description": "Create a JavaScript Action with tests, linting, workflow, publishing, and versioning",
+      "github_description": "Create a JavaScript Action with tests, linting, workflow, publishing, and versioning",
       "category": "Productivity",
       "topics": [
         "productivity"
@@ -163,16 +215,28 @@
       "aip_tags": [
         "productivity"
       ],
-      "languages": [],
+      "languages": [
+        "JavaScript"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-12T08:32:20Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 1196,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "JavaScript": 7118
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2019-09-10T12:11:44Z",
+      "pushed_at": "2026-07-28T03:48:00Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -188,8 +252,8 @@
       "repository_id": 475804152,
       "name": "jollyday",
       "url": "https://github.com/focus-shift/jollyday",
-      "description": "Public GitHub software project in Productivity.",
-      "github_description": "",
+      "description": "Jollyday - A worldwide public holidays library",
+      "github_description": "Jollyday - A worldwide public holidays library",
       "category": "Productivity",
       "topics": [
         "bank-holidays",
@@ -203,7 +267,14 @@
         "calculate-holidays",
         "calendar",
         "hacktoberfest",
-        "holiday"
+        "holiday",
+        "holiday-api",
+        "holidayapi",
+        "holidays",
+        "java",
+        "public-holiday-calender",
+        "public-holidays",
+        "publicholidays"
       ],
       "aip_tags": [
         "bank-holidays",
@@ -212,16 +283,30 @@
         "hacktoberfest",
         "holiday"
       ],
-      "languages": [],
+      "languages": [
+        "Java",
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
       },
       "status": "active",
       "added_at": "2026-12-12T07:53:28Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 147,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Java": 1466328,
+        "Shell": 755
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2022-03-30T09:15:20Z",
+      "pushed_at": "2026-12-10T16:38:04Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -237,8 +322,8 @@
       "repository_id": 5888353,
       "name": "luigi",
       "url": "https://github.com/spotify/luigi",
-      "description": "Public GitHub software project in Productivity.",
-      "github_description": "",
+      "description": "Luigi is a Python module that helps you build complex pipelines of batch jobs. It handles dependency resolution, workflow management, visualization etc. It also comes with Hadoop support built in.",
+      "github_description": "Luigi is a Python module that helps you build complex pipelines of batch jobs. It handles dependency resolution, workflow management, visualization etc. It also comes with Hadoop support built in.",
       "category": "Productivity",
       "topics": [
         "hadoop",
@@ -261,16 +346,36 @@
         "python",
         "scheduling"
       ],
-      "languages": [],
+      "languages": [
+        "CSS",
+        "HTML",
+        "JavaScript",
+        "Python",
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
       },
       "status": "active",
       "added_at": "2026-12-06T13:05:40Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 18807,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "CSS": 5575,
+        "HTML": 43634,
+        "JavaScript": 178982,
+        "Python": 2228948,
+        "Shell": 3119
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2012-09-20T15:06:38Z",
+      "pushed_at": "2026-12-02T20:29:45Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -286,8 +391,8 @@
       "repository_id": 204949786,
       "name": "setup-elixir",
       "url": "https://github.com/actions/setup-elixir",
-      "description": "Public GitHub software project in Productivity.",
-      "github_description": "",
+      "description": "Set up your GitHub Actions workflow with OTP and Elixir",
+      "github_description": "Set up your GitHub Actions workflow with OTP and Elixir",
       "category": "Productivity",
       "topics": [
         "productivity"
@@ -298,16 +403,32 @@
       "aip_tags": [
         "productivity"
       ],
-      "languages": [],
+      "languages": [
+        "Elixir",
+        "JavaScript",
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-12T08:32:20Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 157,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Elixir": 1184,
+        "JavaScript": 5832,
+        "Shell": 553
+      },
+      "languages_bytes": null,
+      "archived": true,
+      "created_at": "2019-08-28T14:20:52Z",
+      "pushed_at": "2021-01-19T21:04:47Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -323,8 +444,8 @@
       "repository_id": 192624594,
       "name": "setup-go",
       "url": "https://github.com/actions/setup-go",
-      "description": "Public GitHub software project in Productivity.",
-      "github_description": "",
+      "description": "Set up your GitHub Actions workflow with a specific version of Go",
+      "github_description": "Set up your GitHub Actions workflow with a specific version of Go",
       "category": "Productivity",
       "topics": [
         "productivity"
@@ -335,16 +456,32 @@
       "aip_tags": [
         "productivity"
       ],
-      "languages": [],
+      "languages": [
+        "JavaScript",
+        "Shell",
+        "TypeScript"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-06T18:26:13Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 1788,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "JavaScript": 2047,
+        "Shell": 241,
+        "TypeScript": 131103
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2019-06-18T23:19:02Z",
+      "pushed_at": "2026-12-10T17:18:16Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -360,8 +497,8 @@
       "repository_id": 210629718,
       "name": "setup-haskell",
       "url": "https://github.com/actions/setup-haskell",
-      "description": "Public GitHub software project in Productivity.",
-      "github_description": "",
+      "description": " Set up your GitHub Actions workflow with a specific version of Haskell (GHC and Cabal)",
+      "github_description": " Set up your GitHub Actions workflow with a specific version of Haskell (GHC and Cabal)",
       "category": "Productivity",
       "topics": [
         "productivity"
@@ -372,16 +509,32 @@
       "aip_tags": [
         "productivity"
       ],
-      "languages": [],
+      "languages": [
+        "Haskell",
+        "JavaScript",
+        "TypeScript"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-12T08:32:20Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 75,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Haskell": 165,
+        "JavaScript": 440,
+        "TypeScript": 14829
+      },
+      "languages_bytes": null,
+      "archived": true,
+      "created_at": "2019-09-24T14:57:40Z",
+      "pushed_at": "2020-12-11T21:52:56Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -397,8 +550,8 @@
       "repository_id": 196057608,
       "name": "setup-java",
       "url": "https://github.com/actions/setup-java",
-      "description": "Public GitHub software project in Productivity.",
-      "github_description": "",
+      "description": "Set up your GitHub Actions workflow with a specific version of Java",
+      "github_description": "Set up your GitHub Actions workflow with a specific version of Java",
       "category": "Productivity",
       "topics": [
         "productivity"
@@ -409,16 +562,32 @@
       "aip_tags": [
         "productivity"
       ],
-      "languages": [],
+      "languages": [
+        "JavaScript",
+        "Shell",
+        "TypeScript"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-12T08:32:20Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 2043,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "JavaScript": 5921,
+        "Shell": 7262,
+        "TypeScript": 1006201
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2019-07-09T17:56:36Z",
+      "pushed_at": "2026-12-10T17:28:17Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -434,8 +603,8 @@
       "repository_id": 189476904,
       "name": "setup-node",
       "url": "https://github.com/actions/setup-node",
-      "description": "Public GitHub software project in Productivity.",
-      "github_description": "",
+      "description": "Set up your GitHub Actions workflow with a specific version of node.js",
+      "github_description": "Set up your GitHub Actions workflow with a specific version of node.js",
       "category": "Productivity",
       "topics": [
         "productivity"
@@ -446,16 +615,32 @@
       "aip_tags": [
         "productivity"
       ],
-      "languages": [],
+      "languages": [
+        "JavaScript",
+        "Shell",
+        "TypeScript"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-06T18:26:13Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 5041,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "JavaScript": 2047,
+        "Shell": 2023,
+        "TypeScript": 245096
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2019-05-30T20:19:16Z",
+      "pushed_at": "2026-12-10T17:38:04Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -471,8 +656,8 @@
       "repository_id": 192625525,
       "name": "setup-python",
       "url": "https://github.com/actions/setup-python",
-      "description": "Public GitHub software project in Productivity.",
-      "github_description": "",
+      "description": "Set up your GitHub Actions workflow with a specific version of Python",
+      "github_description": "Set up your GitHub Actions workflow with a specific version of Python",
       "category": "Productivity",
       "topics": [
         "productivity"
@@ -483,16 +668,34 @@
       "aip_tags": [
         "productivity"
       ],
-      "languages": [],
+      "languages": [
+        "JavaScript",
+        "Python",
+        "Shell",
+        "TypeScript"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-06T18:26:13Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 2266,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "JavaScript": 2047,
+        "Python": 1192,
+        "Shell": 461,
+        "TypeScript": 215338
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2019-06-18T23:30:52Z",
+      "pushed_at": "2026-12-10T17:00:43Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -508,8 +711,8 @@
       "repository_id": 193955944,
       "name": "setup-ruby",
       "url": "https://github.com/actions/setup-ruby",
-      "description": "Public GitHub software project in Productivity.",
-      "github_description": "",
+      "description": "Set up your GitHub Actions workflow with a specific version of Ruby",
+      "github_description": "Set up your GitHub Actions workflow with a specific version of Ruby",
       "category": "Productivity",
       "topics": [
         "productivity"
@@ -520,16 +723,30 @@
       "aip_tags": [
         "productivity"
       ],
-      "languages": [],
+      "languages": [
+        "JavaScript",
+        "TypeScript"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-12T08:32:20Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 189,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "JavaScript": 235,
+        "TypeScript": 3697
+      },
+      "languages_bytes": null,
+      "archived": true,
+      "created_at": "2019-06-26T18:14:21Z",
+      "pushed_at": "2021-02-09T12:03:25Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -564,8 +781,11 @@
         "workflow"
       ],
       "aip_tags": [
-        "library",
-        "open-source"
+        "agentic",
+        "artificial-intelligence",
+        "context-engineering",
+        "graph",
+        "java"
       ],
       "languages": [
         "CSS",
@@ -589,6 +809,26 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 11243,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "CSS": 27833,
+        "Dockerfile": 3061,
+        "HTML": 33506,
+        "Java": 9224513,
+        "JavaScript": 426878,
+        "Less": 168678,
+        "Makefile": 18440,
+        "Mustache": 2356,
+        "Python": 17443,
+        "Shell": 18843,
+        "TypeScript": 2676833
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2024-09-09T01:35:50Z",
+      "pushed_at": "2026-12-12T12:16:51Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "akullpp/awesome-java",
@@ -604,8 +844,8 @@
       "repository_id": 11652141,
       "name": "Time4J",
       "url": "https://github.com/MenoData/Time4J",
-      "description": "Public GitHub software project in Productivity.",
-      "github_description": "",
+      "description": "Advanced date, time and interval library for Java with sun/moon-astronomy and calendars like Chinese, Coptic, Ethiopian, French Republican, Hebrew, Hijri, Historic Christian, Indian National, Japanese, Julian, Korean, Minguo, Persian, Thai, Vietnamese",
+      "github_description": "Advanced date, time and interval library for Java with sun/moon-astronomy and calendars like Chinese, Coptic, Ethiopian, French Republican, Hebrew, Hijri, Historic Christian, Indian National, Japanese, Julian, Korean, Minguo, Persian, Thai, Vietnamese",
       "category": "Productivity",
       "topics": [
         "calendar",
@@ -619,7 +859,10 @@
         "duration",
         "interval",
         "java",
-        "moon"
+        "moon",
+        "sun",
+        "time4j",
+        "timezone"
       ],
       "aip_tags": [
         "calendar",
@@ -628,16 +871,28 @@
         "java",
         "moon"
       ],
-      "languages": [],
+      "languages": [
+        "Java"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "LGPL-2.1",
+        "name": "GNU Lesser General Public License v2.1"
       },
       "status": "active",
       "added_at": "2026-12-12T07:53:28Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 474,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Java": 10368621
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2013-07-25T04:50:05Z",
+      "pushed_at": "2024-02-11T11:15:08Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -653,8 +908,8 @@
       "repository_id": 193558319,
       "name": "typescript-action",
       "url": "https://github.com/actions/typescript-action",
-      "description": "Public GitHub software project in Productivity.",
-      "github_description": "",
+      "description": "Create a TypeScript Action with tests, linting, workflow, publishing, and versioning",
+      "github_description": "Create a TypeScript Action with tests, linting, workflow, publishing, and versioning",
       "category": "Productivity",
       "topics": [
         "github-actions",
@@ -671,16 +926,32 @@
         "template",
         "typescript"
       ],
-      "languages": [],
+      "languages": [
+        "JavaScript",
+        "Shell",
+        "TypeScript"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-12T08:32:20Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 2419,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "JavaScript": 3093,
+        "Shell": 4824,
+        "TypeScript": 4926
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2019-06-24T18:28:35Z",
+      "pushed_at": "2026-07-20T03:32:43Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",

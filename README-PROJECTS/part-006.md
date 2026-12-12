@@ -5,100 +5,100 @@ Generated from `data/catalog/projects.json`.
 - [jwt](https://github.com/golang-jwt/jwt) — Security and Privacy — Go implementation of JSON Web Tokens (JWT).
 - [jwt-auth](https://github.com/adam-hanna/jwt-auth) — Web Applications — This package provides json web token (jwt) middleware for goLang http servers
 - [jwx](https://github.com/lestrrat-go/jwx) — Security and Privacy — Complete implementation of JWx (Javascript Object Signing and Encryption/JOSE) technologies for Go. #golang #jwt #jws #jwk #jwe
-- [k](https://github.com/supercrabtree/k) — Other Software — Public GitHub software project in Other Software.
-- [k](https://github.com/lingtalfi/k) — Other Software — Public GitHub software project in Other Software.
-- [kaconf](https://github.com/mariomac/kaconf) — Other Software — Public GitHub software project in Other Software.
+- [k](https://github.com/supercrabtree/k) — Other Software — k is the new l, yo
+- [k](https://github.com/lingtalfi/k) — Other Software — K get kool aliases (and more) working with a simple one-liner.
+- [kaconf](https://github.com/mariomac/kaconf) — Other Software — KickAss Configuration. An annotation-based configuration system for Java and Kotlin
 - [KafClaw](https://github.com/KafClaw/KafClaw) — Artificial Intelligence — 🦾 Ultra-compact agent framework for Kafka in Go. Operate a distributed swarm.
-- [Kap](https://github.com/wulkano/Kap) — Desktop Applications — Public GitHub software project in Desktop Applications.
+- [Kap](https://github.com/wulkano/Kap) — Desktop Applications — An open-source screen recorder built with web technology
 - [keen-code](https://github.com/mochow13/keen-code) — Other Software — A context-aware terminal-based coding agent written in Go. Supports multiple-providers, MCPs, Subagents, Agent Skills, controllable tool output retention, hashline edits, and more.
-- [keeweb](https://github.com/keeweb/keeweb) — Security and Privacy — Public GitHub software project in Security and Privacy.
+- [keeweb](https://github.com/keeweb/keeweb) — Security and Privacy — Free cross-platform password manager compatible with KeePass
 - [keto](https://github.com/ory/keto) — Libraries and Frameworks — The most scalable and customizable permission server on the market. Fix your slow or broken permission system with Google's proven "Zanzibar" approach. Supports ACL, RBAC, and more. Written in Go, cloud native, headless, API-first. Availabl
-- [kitql](https://github.com/jycouet/kitql) — Other Software — Public GitHub software project in Other Software.
-- [Klakk](https://github.com/levindong2026/klakk-downloads) — Desktop Applications — Official downloads, checksums, and setup guides for Klakk, a keyboard sound app for Windows and macOS with a three-day trial and a one-time purchase per platform.
-- [koa-graphql](https://github.com/graphql-community/koa-graphql) — Other Software — Public GitHub software project in Other Software.
-- [kotlinx.serialization](https://github.com/Kotlin/kotlinx.serialization) — Other Software — Public GitHub software project in Other Software.
+- [kitql](https://github.com/jycouet/kitql) — Other Software — A set of standalone tools to SpeedRun WebApps!
+- [klakk-downloads](https://github.com/levindong2026/klakk-downloads) — Desktop Applications — Official Klakk keyboard sound app downloads for Windows and macOS, setup guides and checksums.
+- [koa-graphql](https://github.com/graphql-community/koa-graphql) — Other Software — Create a GraphQL HTTP server with Koa.
+- [kotlinx.serialization](https://github.com/Kotlin/kotlinx.serialization) — Other Software — Kotlin multiplatform / multi-format serialization
 - [Krakatau](https://github.com/Storyyeller/Krakatau) — Other Software — Java decompiler, assembler, and disassembler
 - [kubernetes-client](https://github.com/fabric8io/kubernetes-client) — Other Software — Java client for Kubernetes & OpenShift
-- [kubernetes-failure-stories](https://github.com/hjacobs/kubernetes-failure-stories) — Other Software — Public GitHub software project in Other Software.
-- [labeler](https://github.com/actions/labeler) — Other Software — Public GitHub software project in Other Software.
-- [landscapist](https://github.com/skydoves/landscapist) — Mobile Applications — Public GitHub software project in Mobile Applications.
-- [langchain](https://github.com/langchain-ai/langchain) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
+- [kubernetes-failure-stories](https://github.com/hjacobs/kubernetes-failure-stories) — Other Software — Compilation of public failure/horror stories related to Kubernetes
+- [labeler](https://github.com/actions/labeler) — Other Software — An action for automatically labelling pull requests
+- [landscapist](https://github.com/skydoves/landscapist) — Mobile Applications — 🌻 A pluggable, lightweight, highly optimized Jetpack Compose and Kotlin Multiplatform image loading library that fetches and displays network images.
+- [langchain](https://github.com/langchain-ai/langchain) — Artificial Intelligence — The agent engineering platform.
 - [langchain4j](https://github.com/langchain4j/langchain4j) — Artificial Intelligence — LangChain4j is an idiomatic, open-source Java library for building LLM-powered applications on the JVM. It offers a unified API over popular LLM providers and vector stores, and makes implementing tool calling (including MCP support), agent
 - [langchaingo](https://github.com/tmc/langchaingo) — Artificial Intelligence — LangChain for Go, the easiest way to write LLM-based programs in Go
-- [langgraph](https://github.com/langchain-ai/langgraph) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
+- [langgraph](https://github.com/langchain-ai/langgraph) — Artificial Intelligence — Build resilient agents.
 - [langgraphgo](https://github.com/smallnest/langgraphgo) — Artificial Intelligence — 功能那么强大，代码如此简单
-- [language-tools](https://github.com/vuejs/language-tools) — Other Software — Public GitHub software project in Other Software.
+- [language-tools](https://github.com/vuejs/language-tools) — Other Software — ⚡ High-performance Vue language tooling based-on Volar.js
 - [lanterna](https://github.com/mabe02/lanterna) — Libraries and Frameworks — Java library for creating text-based GUIs
-- [lazy-cd](https://github.com/pedramamini/lazy-cd) — Other Software — Public GitHub software project in Other Software.
-- [lazy.nvim](https://github.com/folke/lazy.nvim) — Developer Tools — Public GitHub software project in Developer Tools.
+- [lazy-cd](https://github.com/pedramamini/lazy-cd) — Other Software — Path bookmarking for bash. I use this extensively throughout my day.
+- [lazy.nvim](https://github.com/folke/lazy.nvim) — Developer Tools — 💤 A modern plugin manager for Neovim
 - [lazykali](https://github.com/jlevitsk/lazykali) — Other Software — A refresh of LazyKali which simplifies install of tools and configuration. Original author appears missing.
-- [lettuce](https://github.com/redis/lettuce) — Other Software — Public GitHub software project in Other Software.
-- [lf](https://github.com/gokcehan/lf) — Other Software — Public GitHub software project in Other Software.
-- [lf.sh](https://github.com/suewonjp/lf.sh) — Other Software — Public GitHub software project in Other Software.
+- [lettuce](https://github.com/redis/lettuce) — Other Software — Redis Java client
+- [lf](https://github.com/gokcehan/lf) — Other Software — Terminal file manager
+- [lf.sh](https://github.com/suewonjp/lf.sh) — Other Software — lf.sh is a Bash utility to help you quickly search arbitrary files or search text from files.
 - [libformatstr](https://github.com/hellman/libformatstr) — Other Software — Simplify format string exploitation.
-- [libgdx](https://github.com/libgdx/libgdx) — Games — Public GitHub software project in Games.
-- [LibreChat](https://github.com/LibreChat-AI/LibreChat) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
+- [libgdx](https://github.com/libgdx/libgdx) — Games — Desktop/Android/HTML5/iOS Java game development framework
+- [LibreChat](https://github.com/LibreChat-AI/LibreChat) — Artificial Intelligence — The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Features Agents, Subagents, MCP, Skills, Artifacts, Code Interpreter, Web Search, Memory, Projects, Scheduled Chats, Agent Ch
 - [librectf](https://github.com/easyctf/librectf) — Security and Privacy — CTF in a box. Minimal setup required. (not production-ready yet)
-- [light-4j](https://github.com/networknt/light-4j) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
-- [liquibase](https://github.com/liquibase/liquibase) — Data and Databases — Public GitHub software project in Data and Databases.
+- [light-4j](https://github.com/networknt/light-4j) — Libraries and Frameworks — A fast, lightweight and more productive microservices framework
+- [liquibase](https://github.com/liquibase/liquibase) — Data and Databases — Main Liquibase Source
 - [liter-llm](https://github.com/xberg-io/liter-llm) — Artificial Intelligence — One API for every LLM: 170+ providers through one client, with a Rust core and native bindings for every major language.
-- [litho](https://github.com/meta/litho) — Mobile Applications — Public GitHub software project in Mobile Applications.
-- [Living Planet](https://github.com/TPECKA180/living-planet) — Artificial Intelligence — Живая планета — локальная AI-стратегия: государства, экономика, дипломатия и войны через подключение модели в папке models. Сайт с трансляцией : https://living-planet-global-observatory.branchingdragonfly2.chatgpt.site/
-- [llvm-z80](https://github.com/llvm-z80/llvm-z80) — Web Applications — Public GitHub software project in Web Applications.
-- [local-deep-research](https://github.com/LearningCircuit/local-deep-research) — Security and Privacy — Public GitHub software project in Security and Privacy.
+- [litho](https://github.com/meta/litho) — Mobile Applications — A declarative framework for building efficient UIs on Android.
+- [living-planet](https://github.com/TPECKA180/living-planet) — Artificial Intelligence — Живая планета — локальная AI-стратегия: государства, экономика, дипломатия и войны через подключение модели в папке models. Сайт с трансляцией : https://living-planet-global-observatory.branchingdragonfly2.chatgpt.site/
+- [llvm-z80](https://github.com/llvm-z80/llvm-z80) — Web Applications — An LLVM backend implementation targeting the Zilog Z80 processor
+- [local-deep-research](https://github.com/LearningCircuit/local-deep-research) — Security and Privacy — ~95% on SimpleQA (e.g. Qwen3.6-27B on a 3090). Supports all local and cloud LLMs (llama.cpp, Ollama, Google, ...). 10+ search engines - arXiv, PubMed, your private documents. Everything Local & Encrypted.
 - [LocalAI](https://github.com/mudler/LocalAI) — Artificial Intelligence — LocalAI is the open-source AI engine. Run any model - LLMs, vision, voice, image, video - on any hardware. No GPU required.
 - [localaik](https://github.com/harshaneel/localaik) — Artificial Intelligence — localaik is a local compatibility server for a subset of the Gemini and OpenAI APIs. Run one container locally, point your SDK to it, and the proxy serves both protocol shapes on the same port for tests and development.
 - [loginsrv](https://github.com/qvest-digital/loginsrv) — Other Software — JWT login microservice with plugable backends such as OAuth2, Google, Github, htpasswd, osiam, ..
-- [lombok](https://github.com/projectlombok/lombok) — Other Software — Public GitHub software project in Other Software.
-- [Loop](https://github.com/Miserlou/Loop) — Other Software — Public GitHub software project in Other Software.
-- [loop-drop-app](https://github.com/mmckegg/loop-drop-app) — Web Applications — Public GitHub software project in Web Applications.
-- [lottie-android](https://github.com/airbnb/lottie-android) — Mobile Applications — Public GitHub software project in Mobile Applications.
-- [lowcharts](https://github.com/juan-leon/lowcharts) — Developer Tools — Public GitHub software project in Developer Tools.
-- [lstm-char-cnn-tensorflow](https://github.com/carpedm20/lstm-char-cnn-tensorflow) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
-- [LSTM-Human-Activity-Recognition](https://github.com/guillaume-chevalier/LSTM-Human-Activity-Recognition) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
-- [luigi](https://github.com/spotify/luigi) — Productivity — Public GitHub software project in Productivity.
-- [lura](https://github.com/luraproject/lura) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
-- [macaca](https://github.com/alibaba/macaca) — Mobile Applications — Public GitHub software project in Mobile Applications.
-- [mackup](https://github.com/lra/mackup) — Other Software — Public GitHub software project in Other Software.
+- [lombok](https://github.com/projectlombok/lombok) — Other Software — Very spicy additions to the Java programming language.
+- [Loop](https://github.com/Miserlou/Loop) — Other Software — UNIX's missing \`loop\` command
+- [loop-drop-app](https://github.com/mmckegg/loop-drop-app) — Web Applications — \[unmaintained\] MIDI looper, modular synth and sampler app built using Web Audio and Web MIDI APIs
+- [lottie-android](https://github.com/airbnb/lottie-android) — Mobile Applications — Render After Effects animations natively on Android and iOS, Web, and React Native
+- [lowcharts](https://github.com/juan-leon/lowcharts) — Developer Tools — Tool to draw low-resolution graphs in terminal
+- [lstm-char-cnn-tensorflow](https://github.com/carpedm20/lstm-char-cnn-tensorflow) — Artificial Intelligence — in progress
+- [LSTM-Human-Activity-Recognition](https://github.com/guillaume-chevalier/LSTM-Human-Activity-Recognition) — Artificial Intelligence — Human Activity Recognition example using TensorFlow on smartphone sensors dataset and an LSTM RNN. Classifying the type of movement amongst six activity categories - Guillaume Chevalier
+- [luigi](https://github.com/spotify/luigi) — Productivity — Luigi is a Python module that helps you build complex pipelines of batch jobs. It handles dependency resolution, workflow management, visualization etc. It also comes with Hadoop support built in.
+- [lura](https://github.com/luraproject/lura) — Libraries and Frameworks — Ultra performant API Gateway with middlewares. A project hosted at The Linux Foundation
+- [macaca](https://github.com/alibaba/macaca) — Mobile Applications — Automation solution for multi-platform. 多端自动化解决方案
+- [mackup](https://github.com/lra/mackup) — Other Software — Backup and keep your application settings in sync.
 - [Maker](https://github.com/cojen/Maker) — Other Software — Cojen/Maker is a lightweight, full-featured, low-level dynamic Java class generator designed for ease of use.
 - [malgo](https://github.com/gen2brain/malgo) — Multimedia — Mini audio library
-- [Mallette](https://github.com/Colligatio-org/Mallette) — Developer Tools — An offline Windows toolbox that formats JSON, tests regular expressions, computes hashes and Base64, and converts timestamps, with no installation and no network calls.
-- [mapdb](https://github.com/jankotek/mapdb) — Data and Databases — Public GitHub software project in Data and Databases.
+- [Mallette](https://github.com/Colligatio-org/Mallette) — Developer Tools — Offline developer toolbox for Windows. Free, open-source, GPL-3.0.
+- [mapdb](https://github.com/jankotek/mapdb) — Data and Databases — MapDB provides concurrent Maps, Sets and Queues backed by disk storage or off-heap-memory. It is a fast and easy to use embedded Java database engine.
 - [mapstruct](https://github.com/mapstruct/mapstruct) — Other Software — An annotation processor for generating type-safe bean mappers
-- [MariaDB4j](https://github.com/vorburger/MariaDB4j) — Hardware and Embedded — Public GitHub software project in Hardware and Embedded.
-- [markdownlint](https://github.com/DavidAnson/markdownlint) — Other Software — Public GitHub software project in Other Software.
-- [marker](https://github.com/pindexis/marker) — Other Software — Public GitHub software project in Other Software.
-- [markright](https://github.com/dvcrn/markright) — Developer Tools — Public GitHub software project in Developer Tools.
+- [MariaDB4j](https://github.com/vorburger/MariaDB4j) — Hardware and Embedded — MariaDB Embedded in Java JAR
+- [markdownlint](https://github.com/DavidAnson/markdownlint) — Other Software — A Node.js style checker and lint tool for Markdown/CommonMark files.
+- [marker](https://github.com/pindexis/marker) — Other Software — The terminal command palette
+- [markright](https://github.com/dvcrn/markright) — Developer Tools — ➡ Tauri powered markdown editor with live preview
 - [masscan](https://github.com/robertdavidgraham/masscan) — Other Software — TCP port scanner, spews SYN packets asynchronously, scanning entire Internet in under 5 minutes.
-- [material-components-android](https://github.com/material-components/material-components-android) — Mobile Applications — Public GitHub software project in Mobile Applications.
-- [MaterialDrawer](https://github.com/mikepenz/MaterialDrawer) — Mobile Applications — Public GitHub software project in Mobile Applications.
-- [materialshell](https://github.com/carloscuesta/materialshell) — Developer Tools — Public GitHub software project in Developer Tools.
+- [material-components-android](https://github.com/material-components/material-components-android) — Mobile Applications — \[MAINTENANCE MODE\] Modular and customizable Material Design UI components for Android
+- [MaterialDrawer](https://github.com/mikepenz/MaterialDrawer) — Mobile Applications — The flexible, easy to use, all in one drawer library for your Android project. Now brand new with material 2 design.
+- [materialshell](https://github.com/carloscuesta/materialshell) — Developer Tools — A material design theme for your terminal. ✨
 - [maven](https://github.com/apache/maven) — Other Software — Apache Maven core
 - [maven-wrapper](https://github.com/apache/maven-wrapper) — Other Software — Apache Maven Wrapper
-- [mcfly](https://github.com/cantino/mcfly) — Developer Tools — Public GitHub software project in Developer Tools.
+- [mcfly](https://github.com/cantino/mcfly) — Developer Tools — Fly through your shell history. Great Scott!
 - [mcp-go](https://github.com/mark3labs/mcp-go) — Artificial Intelligence — A Go implementation of the Model Context Protocol (MCP), enabling seamless integration between LLM applications and external data sources and tools.
-- [mealybug-tearoom-tests](https://github.com/mattcurrie/mealybug-tearoom-tests) — Games — Public GitHub software project in Games.
-- [media](https://github.com/androidx/media) — Mobile Applications — Public GitHub software project in Mobile Applications.
-- [medis](https://github.com/luin/medis) — Desktop Applications — Public GitHub software project in Desktop Applications.
+- [mealybug-tearoom-tests](https://github.com/mattcurrie/mealybug-tearoom-tests) — Games — 🪲☕️ Game Boy emulator test ROMs
+- [media](https://github.com/androidx/media) — Mobile Applications — Jetpack Media3 support libraries for media use cases, including ExoPlayer, an extensible media player for Android
+- [medis](https://github.com/luin/medis) — Desktop Applications — 💻 Medis is a beautiful, easy-to-use Mac database management application for Redis.
 - [melange](https://github.com/pthm/melange) — Data and Databases — OpenFGA-to-PostgreSQL authorization compiler. Generates specialized SQL functions from .fga schemas that query your existing tables. Zero sync, always consistent.
 - [mellivora](https://github.com/Nakiami/mellivora) — Security and Privacy — Mellivora is a CTF engine written in PHP
-- [memn2n](https://github.com/domluna/memn2n) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
-- [mercurius](https://github.com/mercurius-js/mercurius) — Other Software — Public GitHub software project in Other Software.
+- [memn2n](https://github.com/domluna/memn2n) — Artificial Intelligence — End-To-End Memory Network using Tensorflow
+- [mercurius](https://github.com/mercurius-js/mercurius) — Other Software — Implement GraphQL servers and gateways with Fastify
 - [metasploit-framework](https://github.com/rapid7/metasploit-framework) — Libraries and Frameworks — Metasploit Framework
-- [mgba](https://github.com/mgba-emu/mgba) — Games — Public GitHub software project in Games.
-- [micro-graphql-react](https://github.com/arackaf/micro-graphql-react) — Other Software — Public GitHub software project in Other Software.
-- [microconfig](https://github.com/microconfig/microconfig) — Other Software — Public GitHub software project in Other Software.
-- [migrationpilot](https://github.com/mickelsamuel/migrationpilot) — Data and Databases — Public GitHub software project in Data and Databases.
-- [min](https://github.com/minbrowser/min) — Security and Privacy — Public GitHub software project in Security and Privacy.
-- [mini.nvim](https://github.com/nvim-mini/mini.nvim) — Developer Tools — Public GitHub software project in Developer Tools.
+- [mgba](https://github.com/mgba-emu/mgba) — Games — mGBA Game Boy Advance Emulator
+- [micro-graphql-react](https://github.com/arackaf/micro-graphql-react) — Other Software — Light and simple GraphQL React client with extensible, composable cache invalidation. Works with Suspense.
+- [microconfig](https://github.com/microconfig/microconfig) — Other Software — Modern tool for microservice configuration management
+- [migrationpilot](https://github.com/mickelsamuel/migrationpilot) — Data and Databases — PostgreSQL migration linter. Blocks unsafe migrations before merge: 112 rules, the real Postgres parser, lock analysis, auto-fix. CLI, GitHub Action, MCP.
+- [min](https://github.com/minbrowser/min) — Security and Privacy — A fast, minimal browser that protects your privacy
+- [mini.nvim](https://github.com/nvim-mini/mini.nvim) — Developer Tools — Library of 45+ independent Lua modules improving Neovim experience with minimal effort
 - [minimp3](https://github.com/tosone/minimp3) — Other Software — Decode mp3 base on https://github.com/lieff/minimp3
 - [minio-java](https://github.com/minio/minio-java) — Libraries and Frameworks — MinIO Client SDK for Java
-- [Mint](https://github.com/yonaskolb/Mint) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
+- [Mint](https://github.com/yonaskolb/Mint) — Libraries and Frameworks — A package manager that installs and runs executable Swift packages
 - [mipt-ctf](https://github.com/xairy/mipt-ctf) — Security and Privacy — A small course on CTF (wargames) for beginners \[in Russian\]
 - [miro-mcp-server](https://github.com/olgasafonova/miro-mcp-server) — Artificial Intelligence — MCP server for controlling Miro whiteboards with AI assistants
 - [mkctf](https://github.com/koromodako/mkctf) — Security and Privacy — A CTF framework to create, build, deploy and monitor challenges
-- [mksh-cvs2git](https://github.com/mirabilos/mksh-cvs2git) — Mobile Applications — Public GitHub software project in Mobile Applications.
-- [mochiweb](https://github.com/mochi/mochiweb) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
-- [modality](https://github.com/arkanovicz/modality) — Web Applications — Public GitHub software project in Web Applications.
+- [mksh-cvs2git](https://github.com/mirabilos/mksh-cvs2git) — Mobile Applications — MirBSD Korn Shell Source Code Mirror – This is a publish-only repository and all pull requests are ignored. This repository is a mirror and may receive forced (non-fast-forward) updates. Please contribute to the CVS repository of The MirOS 
+- [mochiweb](https://github.com/mochi/mochiweb) — Libraries and Frameworks — MochiWeb is an Erlang library for building lightweight HTTP servers.
+- [modality](https://github.com/arkanovicz/modality) — Web Applications — Model Layer Implementation for a J2EE Pull MVC WebApp
 - [modelmapper](https://github.com/modelmapper/modelmapper) — Other Software — Intelligent object mapping
-- [ModernCleanArchitectureSwiftUI](https://github.com/sergdort/ModernCleanArchitectureSwiftUI) — Mobile Applications — Public GitHub software project in Mobile Applications.
+- [ModernCleanArchitectureSwiftUI](https://github.com/sergdort/ModernCleanArchitectureSwiftUI) — Mobile Applications — Example of Modern Domain Driven modularisation of iOS apps

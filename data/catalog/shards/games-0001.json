@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T08:37:36Z",
+  "generated_at": "2026-12-12T12:50:18Z",
   "category": "Games",
   "offset": 0,
   "count": 20,
@@ -9,8 +9,8 @@
       "repository_id": 161929146,
       "name": "awesome-gbadev",
       "url": "https://github.com/gbadev-org/awesome-gbadev",
-      "description": "Public GitHub software project in Games.",
-      "github_description": "",
+      "description": "A curated list of Game Boy Advance development resources",
+      "github_description": "A curated list of Game Boy Advance development resources",
       "category": "Games",
       "topics": [
         "awesome-list",
@@ -24,7 +24,10 @@
         "emulator-development",
         "game-boy-advance",
         "gameboy-advance",
-        "gba"
+        "gba",
+        "gba-emulator",
+        "resource-list",
+        "resources"
       ],
       "aip_tags": [
         "awesome-list",
@@ -35,14 +38,22 @@
       ],
       "languages": [],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "NOASSERTION",
+        "name": "Other"
       },
       "status": "active",
       "added_at": "2026-12-06T17:09:47Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 1370,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": null,
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2018-12-15T17:38:27Z",
+      "pushed_at": "2026-01-30T13:27:32Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -58,8 +69,8 @@
       "repository_id": 254786651,
       "name": "cgb-acid2",
       "url": "https://github.com/mattcurrie/cgb-acid2",
-      "description": "Public GitHub software project in Games.",
-      "github_description": "",
+      "description": "😀 The Acid2 test, now for Game Boy Color! 😀",
+      "github_description": "😀 The Acid2 test, now for Game Boy Color! 😀",
       "category": "Games",
       "topics": [
         "games"
@@ -70,16 +81,30 @@
       "aip_tags": [
         "games"
       ],
-      "languages": [],
+      "languages": [
+        "Assembly",
+        "Makefile"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-06T18:56:14Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 89,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Assembly": 16336,
+        "Makefile": 652
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2020-04-11T03:39:09Z",
+      "pushed_at": "2021-02-26T06:25:35Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -95,8 +120,8 @@
       "repository_id": 256661986,
       "name": "dmg-acid2",
       "url": "https://github.com/mattcurrie/dmg-acid2",
-      "description": "Public GitHub software project in Games.",
-      "github_description": "",
+      "description": "  😀 The Acid2 test, now for the original Game Boy! 😀",
+      "github_description": "  😀 The Acid2 test, now for the original Game Boy! 😀",
       "category": "Games",
       "topics": [
         "games"
@@ -107,16 +132,30 @@
       "aip_tags": [
         "games"
       ],
-      "languages": [],
+      "languages": [
+        "Assembly",
+        "Makefile"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-06T18:56:14Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 246,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Assembly": 11457,
+        "Makefile": 647
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2020-04-18T03:33:18Z",
+      "pushed_at": "2024-05-23T20:52:52Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -132,8 +171,8 @@
       "repository_id": 453395661,
       "name": "dmg-schematics",
       "url": "https://github.com/msinger/dmg-schematics",
-      "description": "Public GitHub software project in Games.",
-      "github_description": "",
+      "description": "Reverse engineered schematics of the Game Boy's DMG-CPU B chip",
+      "github_description": "Reverse engineered schematics of the Game Boy's DMG-CPU B chip",
       "category": "Games",
       "topics": [
         "asic",
@@ -147,7 +186,14 @@
         "chip",
         "dmg-001",
         "dmg-cpu",
-        "electronics"
+        "electronics",
+        "game-boy",
+        "gameboy",
+        "kicad-schematics",
+        "nintendo",
+        "reverse-engineering",
+        "schematics",
+        "sm83"
       ],
       "aip_tags": [
         "asic",
@@ -156,16 +202,32 @@
         "dmg-cpu",
         "electronics"
       ],
-      "languages": [],
+      "languages": [
+        "KiCad Schematic",
+        "Makefile",
+        "SVG"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "CC-BY-SA-4.0",
+        "name": "Creative Commons Attribution Share Alike 4.0 International"
       },
       "status": "active",
       "added_at": "2026-12-06T17:09:47Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 57,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "KiCad Schematic": 34069458,
+        "Makefile": 4069,
+        "SVG": 7530727
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2022-01-29T12:48:34Z",
+      "pushed_at": "2026-09-07T22:44:10Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -193,7 +255,6 @@
         "games"
       ],
       "aip_tags": [
-        "game-development",
         "games"
       ],
       "languages": [
@@ -213,6 +274,21 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 28,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "C": 8568,
+        "CSS": 176542,
+        "HTML": 218,
+        "JavaScript": 464,
+        "PHP": 50226,
+        "Python": 1105
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2015-02-16T06:08:52Z",
+      "pushed_at": "2017-09-11T12:46:45Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "apsdehal/awesome-ctf",
@@ -228,8 +304,8 @@
       "repository_id": 253045857,
       "name": "gbdk-2020",
       "url": "https://github.com/gbdk-2020/gbdk-2020",
-      "description": "Public GitHub software project in Games.",
-      "github_description": "",
+      "description": "An updated version of GBDK, C compiler, assembler, linker and set of libraries for the Nintendo Gameboy, Nintendo Entertainment System, Sega Master System, Sega Game Gear.",
+      "github_description": "An updated version of GBDK, C compiler, assembler, linker and set of libraries for the Nintendo Gameboy, Nintendo Entertainment System, Sega Master System, Sega Game Gear.",
       "category": "Games",
       "topics": [
         "gameboy",
@@ -246,16 +322,38 @@
         "gbdk",
         "sdcc"
       ],
-      "languages": [],
+      "languages": [
+        "Assembly",
+        "Batchfile",
+        "C",
+        "C++",
+        "Makefile",
+        "Python"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "NOASSERTION",
+        "name": "Other"
       },
       "status": "active",
       "added_at": "2026-12-06T18:56:14Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 2343,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Assembly": 911310,
+        "Batchfile": 551,
+        "C": 3502898,
+        "C++": 822657,
+        "Makefile": 236366,
+        "Python": 13063
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2020-04-04T16:28:58Z",
+      "pushed_at": "2026-11-29T21:27:28Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -271,8 +369,8 @@
       "repository_id": 131185431,
       "name": "gbforth",
       "url": "https://github.com/ams-hackers/gbforth",
-      "description": "Public GitHub software project in Games.",
-      "github_description": "",
+      "description": "👾 A Forth-based Game Boy development kit",
+      "github_description": "👾 A Forth-based Game Boy development kit",
       "category": "Games",
       "topics": [
         "dmg",
@@ -286,7 +384,8 @@
         "forth",
         "game-development",
         "gameboy",
-        "retro"
+        "retro",
+        "z80"
       ],
       "aip_tags": [
         "dmg",
@@ -295,16 +394,36 @@
         "gameboy",
         "retro"
       ],
-      "languages": [],
+      "languages": [
+        "Dockerfile",
+        "Emacs Lisp",
+        "Forth",
+        "JavaScript",
+        "Makefile"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-07T15:18:59Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 152,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Dockerfile": 219,
+        "Emacs Lisp": 1396,
+        "Forth": 133740,
+        "JavaScript": 26126,
+        "Makefile": 1451
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2018-04-26T16:52:53Z",
+      "pushed_at": "2025-10-09T01:17:48Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -320,8 +439,8 @@
       "repository_id": 15634981,
       "name": "godot",
       "url": "https://github.com/godotengine/godot",
-      "description": "Public GitHub software project in Games.",
-      "github_description": "",
+      "description": "Godot Engine – Multi-platform 2D and 3D game engine",
+      "github_description": "Godot Engine – Multi-platform 2D and 3D game engine",
       "category": "Games",
       "topics": [
         "game-development",
@@ -335,7 +454,9 @@
         "game-engine",
         "gamedev",
         "godot",
-        "godotengine"
+        "godotengine",
+        "multi-platform",
+        "open-source"
       ],
       "aip_tags": [
         "game-development",
@@ -344,16 +465,54 @@
         "godot",
         "godotengine"
       ],
-      "languages": [],
+      "languages": [
+        "C",
+        "C#",
+        "C++",
+        "CMake",
+        "GAP",
+        "GDScript",
+        "GLSL",
+        "Java",
+        "JavaScript",
+        "Kotlin",
+        "Objective-C++",
+        "Python",
+        "Shell",
+        "Swift"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-06T18:14:13Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 121989,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "C": 1460832,
+        "C#": 2112211,
+        "C++": 64019437,
+        "CMake": 1116,
+        "GAP": 66,
+        "GDScript": 336922,
+        "GLSL": 1337303,
+        "Java": 1664542,
+        "JavaScript": 298363,
+        "Kotlin": 494091,
+        "Objective-C++": 911359,
+        "Python": 728497,
+        "Shell": 7934,
+        "Swift": 17385
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2014-01-04T16:05:36Z",
+      "pushed_at": "2026-12-11T16:42:32Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -402,11 +561,10 @@
       ],
       "aip_tags": [
         "cli",
-        "developer-tools",
-        "game-development",
-        "games",
-        "privacy",
-        "security"
+        "ctfd",
+        "cybersecurity",
+        "daemon",
+        "docker"
       ],
       "languages": [
         "CSS",
@@ -425,6 +583,21 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 197,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "CSS": 11586,
+        "Go": 473562,
+        "HTML": 27561,
+        "JavaScript": 2889,
+        "Shell": 2047,
+        "Vue": 31571
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2018-07-24T10:04:05Z",
+      "pushed_at": "2026-10-20T13:15:13Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "apsdehal/awesome-ctf",
@@ -440,8 +613,8 @@
       "repository_id": 5373551,
       "name": "libgdx",
       "url": "https://github.com/libgdx/libgdx",
-      "description": "Public GitHub software project in Games.",
-      "github_description": "",
+      "description": "Desktop/Android/HTML5/iOS Java game development framework",
+      "github_description": "Desktop/Android/HTML5/iOS Java game development framework",
       "category": "Games",
       "topics": [
         "2d",
@@ -455,7 +628,18 @@
         "3d",
         "android",
         "cross-platform",
-        "framework"
+        "framework",
+        "game",
+        "game-development",
+        "game-engine",
+        "gamedev",
+        "html5",
+        "ios",
+        "java",
+        "libgdx",
+        "linux",
+        "macosx",
+        "windows"
       ],
       "aip_tags": [
         "2d",
@@ -464,16 +648,50 @@
         "cross-platform",
         "framework"
       ],
-      "languages": [],
+      "languages": [
+        "C",
+        "C++",
+        "CMake",
+        "CSS",
+        "GLSL",
+        "Gnuplot",
+        "HTML",
+        "Java",
+        "Lua",
+        "Ragel",
+        "Shell",
+        "SWIG"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
       },
       "status": "active",
       "added_at": "2026-12-06T18:14:13Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 25612,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "C": 1692658,
+        "C++": 10753634,
+        "CMake": 31706,
+        "CSS": 57646,
+        "GLSL": 125304,
+        "Gnuplot": 17727,
+        "HTML": 1193,
+        "Java": 15703675,
+        "Lua": 1682,
+        "Ragel": 48692,
+        "SWIG": 215510,
+        "Shell": 1102
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2012-08-10T19:34:38Z",
+      "pushed_at": "2026-12-12T04:21:39Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -489,8 +707,8 @@
       "repository_id": 131109826,
       "name": "mealybug-tearoom-tests",
       "url": "https://github.com/mattcurrie/mealybug-tearoom-tests",
-      "description": "Public GitHub software project in Games.",
-      "github_description": "",
+      "description": "🪲☕️ Game Boy emulator test ROMs",
+      "github_description": "🪲☕️ Game Boy emulator test ROMs",
       "category": "Games",
       "topics": [
         "game-boy",
@@ -507,16 +725,30 @@
         "gameboy",
         "gameboy-emulator"
       ],
-      "languages": [],
+      "languages": [
+        "Assembly",
+        "Makefile"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-06T18:11:14Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 72,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Assembly": 169576,
+        "Makefile": 807
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2018-04-26T06:25:56Z",
+      "pushed_at": "2020-12-19T22:12:48Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -532,8 +764,8 @@
       "repository_id": 27788471,
       "name": "mgba",
       "url": "https://github.com/mgba-emu/mgba",
-      "description": "Public GitHub software project in Games.",
-      "github_description": "",
+      "description": "mGBA Game Boy Advance Emulator",
+      "github_description": "mGBA Game Boy Advance Emulator",
       "category": "Games",
       "topics": [
         "emulator",
@@ -547,7 +779,14 @@
         "game-boy",
         "game-boy-advance",
         "game-boy-color",
-        "game-boy-emulator"
+        "game-boy-emulator",
+        "gameboy",
+        "gameboy-advance",
+        "gameboy-advance-emulator",
+        "gameboy-color-emulator",
+        "gameboy-emulator",
+        "gba",
+        "mgba"
       ],
       "aip_tags": [
         "emulator",
@@ -556,16 +795,46 @@
         "game-boy-color",
         "game-boy-emulator"
       ],
-      "languages": [],
+      "languages": [
+        "Assembly",
+        "C",
+        "C++",
+        "CMake",
+        "GDB",
+        "GLSL",
+        "Lua",
+        "Makefile",
+        "Python",
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MPL-2.0",
+        "name": "Mozilla Public License 2.0"
       },
       "status": "active",
       "added_at": "2026-12-07T15:18:59Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 7683,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Assembly": 6878,
+        "C": 4943246,
+        "C++": 1081759,
+        "CMake": 134734,
+        "GDB": 27,
+        "GLSL": 91322,
+        "Lua": 33069,
+        "Makefile": 1413,
+        "Python": 90192,
+        "Shell": 4216
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2014-12-09T21:37:23Z",
+      "pushed_at": "2026-12-11T00:29:08Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -581,8 +850,8 @@
       "repository_id": 28192577,
       "name": "mooneye-gb",
       "url": "https://github.com/Gekkio/mooneye-gb",
-      "description": "Public GitHub software project in Games.",
-      "github_description": "",
+      "description": "A Game Boy research project and emulator written in Rust",
+      "github_description": "A Game Boy research project and emulator written in Rust",
       "category": "Games",
       "topics": [
         "emulator",
@@ -605,16 +874,32 @@
         "gameboy-emulator",
         "rust"
       ],
-      "languages": [],
+      "languages": [
+        "GLSL",
+        "Rust",
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "GPL-3.0",
+        "name": "GNU General Public License v3.0"
       },
       "status": "active",
       "added_at": "2026-12-07T15:18:59Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 969,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "GLSL": 4147,
+        "Rust": 292043,
+        "Shell": 499
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2014-12-18T16:56:06Z",
+      "pushed_at": "2023-03-16T03:58:55Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -630,8 +915,8 @@
       "repository_id": 7246636,
       "name": "pushpin",
       "url": "https://github.com/bwhitman/pushpin",
-      "description": "Public GitHub software project in Games.",
-      "github_description": "",
+      "description": "MIDI synthesizer for the Game Boy Color",
+      "github_description": "MIDI synthesizer for the Game Boy Color",
       "category": "Games",
       "topics": [
         "games"
@@ -642,16 +927,32 @@
       "aip_tags": [
         "games"
       ],
-      "languages": [],
+      "languages": [
+        "Assembly",
+        "C",
+        "Gosu"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "GPL-2.0",
+        "name": "GNU General Public License v2.0"
       },
       "status": "active",
       "added_at": "2026-12-06T18:11:14Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 57,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Assembly": 34538,
+        "C": 35367,
+        "Gosu": 30868
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2012-12-19T20:11:45Z",
+      "pushed_at": "2021-07-12T22:19:29Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -667,8 +968,8 @@
       "repository_id": 36501634,
       "name": "PyBoy",
       "url": "https://github.com/Baekalfen/PyBoy",
-      "description": "Public GitHub software project in Games.",
-      "github_description": "",
+      "description": "Game Boy emulator written in Python",
+      "github_description": "Game Boy emulator written in Python",
       "category": "Games",
       "topics": [
         "cython",
@@ -682,7 +983,9 @@
         "emulator",
         "gameboy",
         "gameboy-emulator",
-        "gameboy-emulator-library"
+        "gameboy-emulator-library",
+        "pypy",
+        "python"
       ],
       "aip_tags": [
         "cython",
@@ -691,16 +994,38 @@
         "gameboy-emulator",
         "gameboy-emulator-library"
       ],
-      "languages": [],
+      "languages": [
+        "Assembly",
+        "Cython",
+        "Makefile",
+        "Metal",
+        "Objective-C++",
+        "Python"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "NOASSERTION",
+        "name": "Other"
       },
       "status": "active",
       "added_at": "2026-12-06T18:11:14Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 5245,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Assembly": 7802,
+        "Cython": 169711,
+        "Makefile": 8075,
+        "Metal": 9340,
+        "Objective-C++": 7749,
+        "Python": 1629122
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2015-05-29T11:58:11Z",
+      "pushed_at": "2026-12-10T15:03:04Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -716,8 +1041,8 @@
       "repository_id": 304743,
       "name": "rgbds",
       "url": "https://github.com/gbdev/rgbds",
-      "description": "Public GitHub software project in Games.",
-      "github_description": "",
+      "description": "Rednex Game Boy Development System - An assembly toolchain for the Nintendo Game Boy and Game Boy Color",
+      "github_description": "Rednex Game Boy Development System - An assembly toolchain for the Nintendo Game Boy and Game Boy Color",
       "category": "Games",
       "topics": [
         "asm",
@@ -731,7 +1056,14 @@
         "assembly",
         "assembly-language",
         "assembly-sm83",
-        "cplusplus"
+        "cplusplus",
+        "game-boy",
+        "game-development",
+        "gameboy",
+        "gamedev",
+        "gbdev",
+        "gbz80",
+        "sm83"
       ],
       "aip_tags": [
         "asm",
@@ -740,16 +1072,50 @@
         "assembly-sm83",
         "cplusplus"
       ],
-      "languages": [],
+      "languages": [
+        "Assembly",
+        "BitBake",
+        "C",
+        "C++",
+        "CMake",
+        "Dockerfile",
+        "HLASM",
+        "Makefile",
+        "Pascal",
+        "Roff",
+        "Shell",
+        "Yacc"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-06T18:56:14Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 1678,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Assembly": 179312,
+        "BitBake": 207,
+        "C": 300,
+        "C++": 714365,
+        "CMake": 28238,
+        "Dockerfile": 863,
+        "HLASM": 12690,
+        "Makefile": 9710,
+        "Pascal": 29,
+        "Roff": 1152,
+        "Shell": 66325,
+        "Yacc": 49583
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2009-09-12T03:33:35Z",
+      "pushed_at": "2026-12-11T21:45:42Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -765,8 +1131,8 @@
       "repository_id": 292145784,
       "name": "rtc3test",
       "url": "https://github.com/aaaaaa123456789/rtc3test",
-      "description": "Public GitHub software project in Games.",
-      "github_description": "",
+      "description": "MBC3 RTC test for Game Boy flash carts and emulators",
+      "github_description": "MBC3 RTC test for Game Boy flash carts and emulators",
       "category": "Games",
       "topics": [
         "games"
@@ -777,16 +1143,30 @@
       "aip_tags": [
         "games"
       ],
-      "languages": [],
+      "languages": [
+        "Assembly",
+        "Makefile"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "Unlicense",
+        "name": "The Unlicense"
       },
       "status": "active",
       "added_at": "2026-12-06T18:11:14Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 41,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Assembly": 29996,
+        "Makefile": 358
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2020-09-02T01:17:55Z",
+      "pushed_at": "2022-12-03T02:44:51Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -802,8 +1182,8 @@
       "repository_id": 55260928,
       "name": "SameBoy",
       "url": "https://github.com/LIJI32/SameBoy",
-      "description": "Public GitHub software project in Games.",
-      "github_description": "",
+      "description": "Game Boy and Game Boy Color emulator written in C",
+      "github_description": "Game Boy and Game Boy Color emulator written in C",
       "category": "Games",
       "topics": [
         "emulator",
@@ -820,16 +1200,42 @@
         "gameboy",
         "gameboy-color"
       ],
-      "languages": [],
+      "languages": [
+        "Assembly",
+        "C",
+        "GLSL",
+        "Makefile",
+        "Metal",
+        "Objective-C",
+        "Perl",
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "NOASSERTION",
+        "name": "Other"
       },
       "status": "active",
       "added_at": "2026-12-07T15:18:59Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 2261,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Assembly": 35275,
+        "C": 1830329,
+        "GLSL": 52249,
+        "Makefile": 50790,
+        "Metal": 2949,
+        "Objective-C": 896249,
+        "Perl": 39,
+        "Shell": 192
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2016-04-01T20:39:14Z",
+      "pushed_at": "2026-11-02T21:55:19Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -845,8 +1251,8 @@
       "repository_id": 147931074,
       "name": "SameSuite",
       "url": "https://github.com/LIJI32/SameSuite",
-      "description": "Public GitHub software project in Games.",
-      "github_description": "",
+      "description": "A suite of Game Boy tests, used for hardware research and emulator testing",
+      "github_description": "A suite of Game Boy tests, used for hardware research and emulator testing",
       "category": "Games",
       "topics": [
         "games"
@@ -857,16 +1263,30 @@
       "aip_tags": [
         "games"
       ],
-      "languages": [],
+      "languages": [
+        "Assembly",
+        "Makefile"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "NOASSERTION",
+        "name": "Other"
       },
       "status": "active",
       "added_at": "2026-12-06T18:11:14Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 49,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Assembly": 230020,
+        "Makefile": 320
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2018-09-08T12:24:33Z",
+      "pushed_at": "2025-10-11T16:08:35Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -882,8 +1302,8 @@
       "repository_id": 201984962,
       "name": "SVGameBoy",
       "url": "https://github.com/kitsuneh/SVGameBoy",
-      "description": "Public GitHub software project in Games.",
-      "github_description": "",
+      "description": "A systemVerilog implementation of Game Boy on DE1-SoC",
+      "github_description": "A systemVerilog implementation of Game Boy on DE1-SoC",
       "category": "Games",
       "topics": [
         "games"
@@ -894,7 +1314,13 @@
       "aip_tags": [
         "games"
       ],
-      "languages": [],
+      "languages": [
+        "Makefile",
+        "Scheme",
+        "SystemVerilog",
+        "Tcl",
+        "Verilog"
+      ],
       "license": {
         "spdx_id": "Unknown",
         "name": "Unknown"
@@ -904,6 +1330,20 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 8,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Makefile": 5723,
+        "Scheme": 298,
+        "SystemVerilog": 192659,
+        "Tcl": 38808,
+        "Verilog": 2190
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2019-08-12T18:16:02Z",
+      "pushed_at": "2021-04-15T19:20:05Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",

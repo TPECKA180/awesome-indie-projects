@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T08:37:36Z",
+  "generated_at": "2026-12-12T12:50:18Z",
   "category": "Artificial Intelligence",
   "offset": 0,
   "count": 102,
@@ -9,8 +9,8 @@
       "repository_id": 110535597,
       "name": "1backend",
       "url": "https://github.com/1backend/1backend",
-      "description": "Public GitHub software project in Artificial Intelligence.",
-      "github_description": "",
+      "description": "Build AI (or any) apps with scalable microservices & microfrontends.",
+      "github_description": "Build AI (or any) apps with scalable microservices & microfrontends.",
       "category": "Artificial Intelligence",
       "topics": [
         "ai",
@@ -24,7 +24,11 @@
         "ai-platform",
         "backend-framework",
         "microservices",
-        "microservices-platform"
+        "microservices-platform",
+        "on-premise",
+        "on-premise-ai",
+        "paas",
+        "self-hosted"
       ],
       "aip_tags": [
         "ai",
@@ -33,16 +37,42 @@
         "microservices",
         "microservices-platform"
       ],
-      "languages": [],
+      "languages": [
+        "CSS",
+        "Dockerfile",
+        "Go",
+        "JavaScript",
+        "MDX",
+        "Python",
+        "Shell",
+        "TypeScript"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "AGPL-3.0",
+        "name": "GNU Affero General Public License v3.0"
       },
       "status": "active",
       "added_at": "2026-12-06T17:18:47Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 2356,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "CSS": 2597,
+        "Dockerfile": 8913,
+        "Go": 2355328,
+        "JavaScript": 5113,
+        "MDX": 603296,
+        "Python": 4546,
+        "Shell": 14155,
+        "TypeScript": 48371
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2017-11-13T10:44:25Z",
+      "pushed_at": "2026-05-27T20:41:54Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -75,7 +105,11 @@
         "java"
       ],
       "aip_tags": [
-        "open-source"
+        "a2a",
+        "a2a-client",
+        "a2a-server",
+        "agent2agent",
+        "ai"
       ],
       "languages": [
         "Dockerfile",
@@ -92,6 +126,19 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 522,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Dockerfile": 640,
+        "Groovy": 1426,
+        "Java": 6941537,
+        "Shell": 15333
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2025-05-02T14:10:18Z",
+      "pushed_at": "2026-12-11T12:32:33Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "akullpp/awesome-java",
@@ -137,8 +184,11 @@
         "sqlite"
       ],
       "aip_tags": [
-        "api",
-        "backend"
+        "agent",
+        "automation",
+        "connector",
+        "dag",
+        "data-protection"
       ],
       "languages": [
         "Dockerfile",
@@ -159,6 +209,23 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 16,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Dockerfile": 546,
+        "Go": 5672664,
+        "Makefile": 4486,
+        "PowerShell": 13078,
+        "Python": 23804,
+        "Shell": 33166,
+        "TLA": 5458,
+        "TypeScript": 25228
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2022-10-16T07:06:31Z",
+      "pushed_at": "2026-11-03T05:05:01Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "avelino/awesome-go",
@@ -192,7 +259,11 @@
         "llm"
       ],
       "aip_tags": [
-        "open-source"
+        "adk",
+        "agent",
+        "agent-framework",
+        "agentic",
+        "agentic-ai"
       ],
       "languages": [
         "CSS",
@@ -214,6 +285,24 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 6640,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "CSS": 6750,
+        "Dockerfile": 1896,
+        "HTML": 12859,
+        "Java": 34513909,
+        "JavaScript": 33071,
+        "Makefile": 1654,
+        "Python": 104105,
+        "Shell": 10043,
+        "TypeScript": 751637
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2025-09-23T04:37:43Z",
+      "pushed_at": "2026-12-10T08:02:01Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "akullpp/awesome-java",
@@ -253,8 +342,11 @@
         "tool-calling"
       ],
       "aip_tags": [
-        "library",
-        "open-source"
+        "agent-framework",
+        "ai",
+        "ai-agents",
+        "anthropic",
+        "aws-bedrock"
       ],
       "languages": [
         "Go",
@@ -271,6 +363,19 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 52,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Go": 2034545,
+        "HTML": 866,
+        "Makefile": 2448,
+        "Shell": 10763
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2025-07-20T09:51:24Z",
+      "pushed_at": "2026-11-25T13:12:56Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "avelino/awesome-go",
@@ -311,7 +416,11 @@
         "token-saver"
       ],
       "aip_tags": [
-        "open-source"
+        "ai-gateway",
+        "ai-infrastructure",
+        "guardrails",
+        "litellm",
+        "llm"
       ],
       "languages": [
         "CSS",
@@ -334,6 +443,25 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 322,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "CSS": 15042,
+        "Dockerfile": 6428,
+        "Go": 6308191,
+        "HTML": 994,
+        "JavaScript": 26298,
+        "Makefile": 12371,
+        "PowerShell": 15496,
+        "Python": 23230,
+        "Shell": 106167,
+        "TypeScript": 937806
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2026-02-25T07:46:16Z",
+      "pushed_at": "2026-12-11T00:52:57Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "avelino/awesome-go",
@@ -349,8 +477,8 @@
       "repository_id": 80007899,
       "name": "AlexNet3D",
       "url": "https://github.com/denti/AlexNet3D",
-      "description": "Public GitHub software project in Artificial Intelligence.",
-      "github_description": "",
+      "description": "This is implementation of AlexNet(2012) with 3D Convolution on TensorFlow (AlexNet 3D).",
+      "github_description": "This is implementation of AlexNet(2012) with 3D Convolution on TensorFlow (AlexNet 3D).",
       "category": "Artificial Intelligence",
       "topics": [
         "open-source"
@@ -361,16 +489,28 @@
       "aip_tags": [
         "open-source"
       ],
-      "languages": [],
+      "languages": [
+        "Python"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-06T19:01:20Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 42,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Python": 5629
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2017-01-25T11:21:14Z",
+      "pushed_at": "2018-02-09T14:33:45Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -414,8 +554,11 @@
         "virtual-threads"
       ],
       "aip_tags": [
-        "library",
-        "open-source"
+        "agent-framework",
+        "ai",
+        "ai-agent",
+        "autonomous-agents",
+        "human-in-the-loop"
       ],
       "languages": [
         "HTML",
@@ -430,6 +573,17 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 6,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "HTML": 28819,
+        "Java": 5962391
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2026-08-11T09:43:41Z",
+      "pushed_at": "2026-12-11T17:32:56Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "akullpp/awesome-java",
@@ -445,8 +599,8 @@
       "repository_id": 164874894,
       "name": "asreview",
       "url": "https://github.com/asreview/asreview",
-      "description": "Public GitHub software project in Artificial Intelligence.",
-      "github_description": "",
+      "description": "Active learning for systematic reviews",
+      "github_description": "Active learning for systematic reviews",
       "category": "Artificial Intelligence",
       "topics": [
         "active-learning",
@@ -460,7 +614,15 @@
         "asreview",
         "deep-learning",
         "language-model",
-        "learning-algorithms"
+        "learning-algorithms",
+        "literature",
+        "llm",
+        "natural-language-processing",
+        "neural-network",
+        "research",
+        "systematic-literature-reviews",
+        "systematic-reviews",
+        "utrecht-university"
       ],
       "aip_tags": [
         "active-learning",
@@ -469,16 +631,38 @@
         "language-model",
         "learning-algorithms"
       ],
-      "languages": [],
+      "languages": [
+        "CSS",
+        "Dockerfile",
+        "HTML",
+        "JavaScript",
+        "Python",
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
       },
       "status": "active",
       "added_at": "2026-12-12T08:37:21Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 1087,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "CSS": 199,
+        "Dockerfile": 778,
+        "HTML": 5629,
+        "JavaScript": 696446,
+        "Python": 977418,
+        "Shell": 3347
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2019-01-09T14:09:32Z",
+      "pushed_at": "2026-12-07T18:17:43Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -518,7 +702,11 @@
         "vector-search"
       ],
       "aip_tags": [
-        "database"
+        "chroma",
+        "chromadb",
+        "cosine-similarity",
+        "embedded",
+        "embeddings"
       ],
       "languages": [
         "Go"
@@ -532,6 +720,16 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 1079,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Go": 209205
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2023-12-24T10:50:18Z",
+      "pushed_at": "2026-12-05T16:08:30Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "avelino/awesome-go",
@@ -563,8 +761,11 @@
         "llm"
       ],
       "aip_tags": [
+        "ai",
         "cli",
-        "developer-tools"
+        "context-feeder",
+        "go",
+        "golang-tools"
       ],
       "languages": [
         "Go",
@@ -582,6 +783,20 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 154,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Go": 7796842,
+        "Makefile": 735,
+        "Nix": 2138,
+        "Shell": 5740,
+        "Tape": 4743
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2024-03-03T12:36:02Z",
+      "pushed_at": "2026-12-08T12:32:37Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "avelino/awesome-go",
@@ -619,8 +834,11 @@
         "sdk-go"
       ],
       "aip_tags": [
-        "cli",
-        "developer-tools"
+        "agents",
+        "ai",
+        "ai-agents",
+        "ai-tools",
+        "anthropic"
       ],
       "languages": [
         "Go",
@@ -637,6 +855,19 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 59,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Go": 426637,
+        "Just": 24952,
+        "Shell": 3655,
+        "Tape": 7518
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2025-05-20T19:04:05Z",
+      "pushed_at": "2026-11-12T07:46:40Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "avelino/awesome-go",
@@ -652,8 +883,8 @@
       "repository_id": 46801369,
       "name": "cnn-text-classification-tf",
       "url": "https://github.com/dennybritz/cnn-text-classification-tf",
-      "description": "Public GitHub software project in Artificial Intelligence.",
-      "github_description": "",
+      "description": "Convolutional Neural Network for Text Classification in Tensorflow",
+      "github_description": "Convolutional Neural Network for Text Classification in Tensorflow",
       "category": "Artificial Intelligence",
       "topics": [
         "open-source"
@@ -664,16 +895,28 @@
       "aip_tags": [
         "open-source"
       ],
-      "languages": [],
+      "languages": [
+        "Python"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
       },
       "status": "active",
       "added_at": "2026-12-12T08:22:20Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 5680,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Python": 19059
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2015-11-24T15:43:25Z",
+      "pushed_at": "2024-04-15T19:15:44Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -712,7 +955,11 @@
         "traceability"
       ],
       "aip_tags": [
-        "open-source"
+        "ai-agents",
+        "audit-trail",
+        "decision-records",
+        "decisions",
+        "go"
       ],
       "languages": [
         "Go",
@@ -729,6 +976,19 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 10,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Go": 6853456,
+        "HTML": 12606,
+        "PowerShell": 24794,
+        "Shell": 22085
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2026-02-28T10:05:50Z",
+      "pushed_at": "2026-11-24T17:36:30Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "avelino/awesome-go",
@@ -744,8 +1004,8 @@
       "repository_id": 710601088,
       "name": "crewAI",
       "url": "https://github.com/crewAIInc/crewAI",
-      "description": "Public GitHub software project in Artificial Intelligence.",
-      "github_description": "",
+      "description": "Framework for orchestrating role-playing, autonomous AI agents. By fostering collaborative intelligence, CrewAI empowers agents to work together seamlessly, tackling complex tasks.",
+      "github_description": "Framework for orchestrating role-playing, autonomous AI agents. By fostering collaborative intelligence, CrewAI empowers agents to work together seamlessly, tackling complex tasks.",
       "category": "Artificial Intelligence",
       "topics": [
         "agents",
@@ -768,16 +1028,36 @@
         "aiagentframework",
         "llms"
       ],
-      "languages": [],
+      "languages": [
+        "CSS",
+        "JavaScript",
+        "Jinja",
+        "Python",
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-06T18:38:16Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 61776,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "CSS": 24684,
+        "JavaScript": 84736,
+        "Jinja": 19831,
+        "Python": 23372671,
+        "Shell": 25
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2023-10-27T03:26:59Z",
+      "pushed_at": "2026-12-12T07:39:15Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -812,7 +1092,11 @@
         "orchestration"
       ],
       "aip_tags": [
-        "open-source"
+        "agents",
+        "ai",
+        "crewai",
+        "go",
+        "golang"
       ],
       "languages": [
         "Go",
@@ -827,6 +1111,17 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 18,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Go": 1190962,
+        "Shell": 2585
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2026-08-04T17:52:20Z",
+      "pushed_at": "2026-12-11T17:22:19Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "avelino/awesome-go",
@@ -863,10 +1158,11 @@
         "security-automation"
       ],
       "aip_tags": [
-        "library",
-        "open-source",
-        "privacy",
-        "security"
+        "agentic-security",
+        "aws-security",
+        "azure-security",
+        "cloud-security",
+        "container-security"
       ],
       "languages": [
         "Go",
@@ -886,6 +1182,22 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 236,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Go": 5518658,
+        "Go Template": 708,
+        "Makefile": 25967,
+        "PowerShell": 59024,
+        "Python": 384665,
+        "Rust": 13,
+        "Shell": 497529
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2026-06-24T18:06:26Z",
+      "pushed_at": "2026-12-11T14:57:04Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "avelino/awesome-go",
@@ -901,8 +1213,8 @@
       "repository_id": 114147603,
       "name": "DAGAN",
       "url": "https://github.com/tensorlayer/DAGAN",
-      "description": "Public GitHub software project in Artificial Intelligence.",
-      "github_description": "",
+      "description": " The implementation code for \"DAGAN: Deep De-Aliasing Generative Adversarial Networks for Fast Compressed Sensing MRI Reconstruction\"",
+      "github_description": " The implementation code for \"DAGAN: Deep De-Aliasing Generative Adversarial Networks for Fast Compressed Sensing MRI Reconstruction\"",
       "category": "Artificial Intelligence",
       "topics": [
         "computer-vision",
@@ -922,7 +1234,9 @@
         "generative-adversarial-network",
         "mri-reconstruction"
       ],
-      "languages": [],
+      "languages": [
+        "Python"
+      ],
       "license": {
         "spdx_id": "Unknown",
         "name": "Unknown"
@@ -932,6 +1246,16 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 181,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Python": 53497
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2017-12-13T17:06:46Z",
+      "pushed_at": "2019-07-11T11:46:47Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -975,7 +1299,11 @@
         "vector-search"
       ],
       "aip_tags": [
-        "open-source"
+        "agent-memory",
+        "agentic-ai",
+        "ai-agent",
+        "ai-agents",
+        "ai-memory"
       ],
       "languages": [
         "Go"
@@ -989,6 +1317,16 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 7,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Go": 894502
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2026-03-15T09:07:47Z",
+      "pushed_at": "2026-11-04T12:38:16Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "avelino/awesome-go",
@@ -1004,8 +1342,8 @@
       "repository_id": 58010782,
       "name": "dcn.tf",
       "url": "https://github.com/jazzsaxmafia/dcn.tf",
-      "description": "Public GitHub software project in Artificial Intelligence.",
-      "github_description": "",
+      "description": "Dynamic Capacity Networks using Tensorflow",
+      "github_description": "Dynamic Capacity Networks using Tensorflow",
       "category": "Artificial Intelligence",
       "topics": [
         "open-source"
@@ -1016,7 +1354,9 @@
       "aip_tags": [
         "open-source"
       ],
-      "languages": [],
+      "languages": [
+        "Python"
+      ],
       "license": {
         "spdx_id": "Unknown",
         "name": "Unknown"
@@ -1026,6 +1366,16 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 9,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Python": 58378
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2016-05-04T00:33:00Z",
+      "pushed_at": "2016-05-03T10:29:52Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -1041,8 +1391,8 @@
       "repository_id": 62824998,
       "name": "DeepQA",
       "url": "https://github.com/Conchylicultor/DeepQA",
-      "description": "Public GitHub software project in Artificial Intelligence.",
-      "github_description": "",
+      "description": "My tensorflow implementation of \"A neural conversational model\", a Deep learning based chatbot",
+      "github_description": "My tensorflow implementation of \"A neural conversational model\", a Deep learning based chatbot",
       "category": "Artificial Intelligence",
       "topics": [
         "chatbot",
@@ -1062,16 +1412,40 @@
         "seq2seq",
         "tensorflow"
       ],
-      "languages": [],
+      "languages": [
+        "CSS",
+        "Dockerfile",
+        "HTML",
+        "JavaScript",
+        "Python",
+        "SCSS",
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
       },
       "status": "active",
       "added_at": "2026-12-06T19:01:20Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 2901,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "CSS": 19241,
+        "Dockerfile": 827,
+        "HTML": 3134,
+        "JavaScript": 15747,
+        "Python": 101395,
+        "SCSS": 37621,
+        "Shell": 785
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2016-07-07T17:17:20Z",
+      "pushed_at": "2022-12-30T14:42:37Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -1087,8 +1461,8 @@
       "repository_id": 1125333206,
       "name": "django-ai-plugins",
       "url": "https://github.com/vintasoftware/django-ai-plugins",
-      "description": "Public GitHub software project in Artificial Intelligence.",
-      "github_description": "",
+      "description": "A collection of AI Skills specialized in Django Backend development",
+      "github_description": "A collection of AI Skills specialized in Django Backend development",
       "category": "Artificial Intelligence",
       "topics": [
         "ai-agents",
@@ -1102,7 +1476,8 @@
         "claude-code",
         "django-ai-boost",
         "opencode",
-        "opencode-ai"
+        "opencode-ai",
+        "skills"
       ],
       "aip_tags": [
         "ai-agents",
@@ -1111,7 +1486,10 @@
         "opencode",
         "opencode-ai"
       ],
-      "languages": [],
+      "languages": [
+        "JavaScript",
+        "Python"
+      ],
       "license": {
         "spdx_id": "Unknown",
         "name": "Unknown"
@@ -1121,6 +1499,17 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 183,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "JavaScript": 541,
+        "Python": 116977
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2025-12-30T14:41:23Z",
+      "pushed_at": "2026-07-23T16:51:57Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -1165,7 +1554,11 @@
         "spring-ai-evaluation"
       ],
       "aip_tags": [
-        "open-source"
+        "agent-evaluation",
+        "agentic-ai",
+        "embabel",
+        "evaluation",
+        "evaluation-framework"
       ],
       "languages": [
         "CSS",
@@ -1188,6 +1581,25 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 64,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "CSS": 8862,
+        "Dockerfile": 4305,
+        "HTML": 670,
+        "Java": 3122899,
+        "JavaScript": 1906,
+        "Kotlin": 292439,
+        "Makefile": 2293,
+        "PLpgSQL": 1183,
+        "Shell": 709,
+        "TypeScript": 397844
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2025-12-13T21:20:12Z",
+      "pushed_at": "2026-12-01T02:47:51Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "akullpp/awesome-java",
@@ -1203,8 +1615,8 @@
       "repository_id": 77671238,
       "name": "domain-transfer-network",
       "url": "https://github.com/yunjey/domain-transfer-network",
-      "description": "Public GitHub software project in Artificial Intelligence.",
-      "github_description": "",
+      "description": "TensorFlow Implementation of Unsupervised Cross-Domain Image Generation ",
+      "github_description": "TensorFlow Implementation of Unsupervised Cross-Domain Image Generation ",
       "category": "Artificial Intelligence",
       "topics": [
         "domain-transfer",
@@ -1224,16 +1636,30 @@
         "tensorflow",
         "unsupervised-learning"
       ],
-      "languages": [],
+      "languages": [
+        "Python",
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-06T18:16:13Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 863,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Python": 23149,
+        "Shell": 279
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2016-12-30T08:00:26Z",
+      "pushed_at": "2018-06-06T08:24:49Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -1249,8 +1675,8 @@
       "repository_id": 58858323,
       "name": "DQN-tensorflow",
       "url": "https://github.com/devsisters/DQN-tensorflow",
-      "description": "Public GitHub software project in Artificial Intelligence.",
-      "github_description": "",
+      "description": "Tensorflow implementation of Human-Level Control through Deep Reinforcement Learning",
+      "github_description": "Tensorflow implementation of Human-Level Control through Deep Reinforcement Learning",
       "category": "Artificial Intelligence",
       "topics": [
         "open-source"
@@ -1261,16 +1687,28 @@
       "aip_tags": [
         "open-source"
       ],
-      "languages": [],
+      "languages": [
+        "Python"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-12T08:22:20Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 2591,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Python": 31280
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2016-05-15T11:33:47Z",
+      "pushed_at": "2019-04-18T18:36:45Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -1306,10 +1744,11 @@
         "vector-database"
       ],
       "aip_tags": [
-        "javascript",
-        "library",
-        "open-source",
-        "python"
+        "agents",
+        "ai",
+        "embedders",
+        "genkit",
+        "llm"
       ],
       "languages": [
         "CSS",
@@ -1330,6 +1769,23 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 6720,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "CSS": 54974,
+        "Go": 7576516,
+        "HTML": 7430,
+        "JavaScript": 26209,
+        "Just": 4743,
+        "Python": 7413173,
+        "Shell": 102463,
+        "TypeScript": 7678367
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2024-04-29T22:04:42Z",
+      "pushed_at": "2026-12-12T04:40:06Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "avelino/awesome-go",
@@ -1368,8 +1824,11 @@
         "rag-pipeline"
       ],
       "aip_tags": [
-        "library",
-        "open-source"
+        "ai",
+        "ai-agents",
+        "golang",
+        "knowledge-base",
+        "leann"
       ],
       "languages": [
         "C",
@@ -1395,6 +1854,28 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 51,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "C": 5296,
+        "C++": 4159,
+        "CSS": 3938,
+        "Cypher": 25434,
+        "Dockerfile": 1222,
+        "Go": 12008031,
+        "HTML": 59250,
+        "Makefile": 28936,
+        "Python": 62728,
+        "Rust": 6878,
+        "Shell": 173293,
+        "Tape": 2521,
+        "TypeScript": 162693
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2026-02-28T14:33:03Z",
+      "pushed_at": "2026-12-10T18:54:43Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "avelino/awesome-go",
@@ -1439,8 +1920,11 @@
         "zenflow"
       ],
       "aip_tags": [
-        "api",
-        "backend"
+        "ai",
+        "ai-agents",
+        "ai-sdk",
+        "ai-tools",
+        "anthropic"
       ],
       "languages": [
         "Go",
@@ -1458,6 +1942,20 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 252,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Go": 4445066,
+        "HTML": 2027,
+        "Makefile": 1829,
+        "Shell": 19464,
+        "TypeScript": 9056
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2026-03-17T21:57:16Z",
+      "pushed_at": "2026-11-28T04:33:02Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "avelino/awesome-go",
@@ -1473,8 +1971,8 @@
       "repository_id": 1335622754,
       "name": "golem",
       "url": "https://github.com/abubakarsiddik31/golem",
-      "description": "Go-first framework for dependable AI agents: typed dependencies and outputs, explicit tools, composable models, observable runs",
-      "github_description": "Go-first framework for dependable AI agents: typed dependencies and outputs, explicit tools, composable models, observable runs",
+      "description": "Golem: a type-safe AI agent framework for Go. Pydantic AI-style typed agents with zero dependencies, per-run cost caps, and an offline test model.",
+      "github_description": "Golem: a type-safe AI agent framework for Go. Pydantic AI-style typed agents with zero dependencies, per-run cost caps, and an offline test model.",
       "category": "Artificial Intelligence",
       "topics": [
         "library",
@@ -1482,16 +1980,28 @@
       ],
       "github_topics": [
         "agent-framework",
+        "agentic-ai",
         "ai-agents",
+        "ai-framework",
         "anthropic",
         "gemini",
         "go",
+        "golang",
+        "golang-library",
         "llm",
-        "openai"
+        "llm-agents",
+        "mcp",
+        "mcp-client",
+        "openai",
+        "pydantic-ai",
+        "structured-output"
       ],
       "aip_tags": [
-        "library",
-        "open-source"
+        "agent-framework",
+        "agentic-ai",
+        "ai-agents",
+        "ai-framework",
+        "anthropic"
       ],
       "languages": [
         "Go",
@@ -1507,6 +2017,18 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 9,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Go": 2135316,
+        "HTML": 37346,
+        "Shell": 5045
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2026-08-16T04:38:42Z",
+      "pushed_at": "2026-12-10T06:39:30Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "avelino/awesome-go",
@@ -1548,8 +2070,11 @@
         "proxy"
       ],
       "aip_tags": [
-        "api",
-        "backend"
+        "ai-gateway",
+        "anthropic",
+        "go",
+        "golang",
+        "groq"
       ],
       "languages": [
         "CSS",
@@ -1571,6 +2096,24 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 1469,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "CSS": 65715,
+        "Dockerfile": 3980,
+        "Go": 18250929,
+        "Go Template": 6228,
+        "HTML": 1421,
+        "JavaScript": 1967093,
+        "Makefile": 12903,
+        "Shell": 197282,
+        "Svelte": 833637
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2025-12-05T21:26:31Z",
+      "pushed_at": "2026-12-12T00:26:11Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "avelino/awesome-go",
@@ -1586,8 +2129,8 @@
       "repository_id": 159765504,
       "name": "hierarchical-attention-networks",
       "url": "https://github.com/qtuantruong/hierarchical-attention-networks",
-      "description": "Public GitHub software project in Artificial Intelligence.",
-      "github_description": "",
+      "description": " TensorFlow implementation of the paper \"Hierarchical Attention Networks for Document Classification\"",
+      "github_description": " TensorFlow implementation of the paper \"Hierarchical Attention Networks for Document Classification\"",
       "category": "Artificial Intelligence",
       "topics": [
         "attention-mechanism",
@@ -1601,7 +2144,8 @@
         "document-classification",
         "hierarchical-attention-networks",
         "sentiment-analysis",
-        "tensorflow"
+        "tensorflow",
+        "text-classification"
       ],
       "aip_tags": [
         "attention-mechanism",
@@ -1610,16 +2154,28 @@
         "sentiment-analysis",
         "tensorflow"
       ],
-      "languages": [],
+      "languages": [
+        "Python"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-12T08:22:20Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 87,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Python": 22776
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2018-11-30T03:50:04Z",
+      "pushed_at": "2019-05-28T04:14:14Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -1635,8 +2191,8 @@
       "repository_id": 54411676,
       "name": "highway-cnn",
       "url": "https://github.com/fomorians/highway-cnn",
-      "description": "Public GitHub software project in Artificial Intelligence.",
-      "github_description": "",
+      "description": "Simple convolutional highway networks using TensorFlow.",
+      "github_description": "Simple convolutional highway networks using TensorFlow.",
       "category": "Artificial Intelligence",
       "topics": [
         "open-source"
@@ -1647,7 +2203,9 @@
       "aip_tags": [
         "open-source"
       ],
-      "languages": [],
+      "languages": [
+        "Python"
+      ],
       "license": {
         "spdx_id": "Unknown",
         "name": "Unknown"
@@ -1657,6 +2215,16 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 56,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Python": 13694
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2016-03-21T18:08:55Z",
+      "pushed_at": "2016-09-18T22:27:07Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -1691,7 +2259,11 @@
         "websocket"
       ],
       "aip_tags": [
-        "open-source"
+        "ai-agent",
+        "claude-code",
+        "codex",
+        "gateway",
+        "go"
       ],
       "languages": [
         "CSS",
@@ -1715,6 +2287,26 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 53,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "CSS": 46843,
+        "Dockerfile": 6670,
+        "Go": 9220350,
+        "HTML": 14508,
+        "JavaScript": 1861,
+        "Makefile": 24009,
+        "PLpgSQL": 13045,
+        "PowerShell": 11084,
+        "Python": 538859,
+        "Shell": 131892,
+        "TypeScript": 1616254
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2026-03-30T11:50:22Z",
+      "pushed_at": "2026-10-09T04:12:14Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "avelino/awesome-go",
@@ -1730,8 +2322,8 @@
       "repository_id": 51649722,
       "name": "how2",
       "url": "https://github.com/santinic/how2",
-      "description": "Public GitHub software project in Artificial Intelligence.",
-      "github_description": "",
+      "description": "AI for the Command Line",
+      "github_description": "AI for the Command Line",
       "category": "Artificial Intelligence",
       "topics": [
         "open-source"
@@ -1742,16 +2334,32 @@
       "aip_tags": [
         "open-source"
       ],
-      "languages": [],
+      "languages": [
+        "Dockerfile",
+        "JavaScript",
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-06T16:24:55Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 5759,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Dockerfile": 172,
+        "JavaScript": 31445,
+        "Shell": 1192
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2016-02-13T14:42:16Z",
+      "pushed_at": "2023-03-15T06:25:21Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -1767,8 +2375,8 @@
       "repository_id": 1242316635,
       "name": "humanize-text",
       "url": "https://github.com/lynote-ai/humanize-text",
-      "description": "Public GitHub software project in Artificial Intelligence.",
-      "github_description": "",
+      "description": "Open-source AI humanizer: rewrite AI-generated text into natural, human-sounding prose. LLM rewriting + multi-engine translation, with step-by-step traces. Python CLI, n8n & Docker.",
+      "github_description": "Open-source AI humanizer: rewrite AI-generated text into natural, human-sounding prose. LLM rewriting + multi-engine translation, with step-by-step traces. Python CLI, n8n & Docker.",
       "category": "Artificial Intelligence",
       "topics": [
         "ai-humanizer",
@@ -1782,7 +2390,22 @@
         "ai-humanizer-api",
         "ai-rewriter",
         "ai-text-humanizer",
-        "ai-tools"
+        "ai-tools",
+        "ai-writing",
+        "ai-writing-assistant",
+        "deepseek",
+        "humanize-ai-text",
+        "humanize-text",
+        "humanizer-api",
+        "llm",
+        "n8n",
+        "nlp",
+        "paraphrasing",
+        "python",
+        "text-humanizer",
+        "text-processing",
+        "text-rewriting",
+        "undetectable-ai-alternative"
       ],
       "aip_tags": [
         "ai-humanizer",
@@ -1791,16 +2414,36 @@
         "ai-text-humanizer",
         "ai-tools"
       ],
-      "languages": [],
+      "languages": [
+        "Batchfile",
+        "Dockerfile",
+        "Makefile",
+        "Python",
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-06T18:31:12Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 3431,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Batchfile": 261,
+        "Dockerfile": 275,
+        "Makefile": 11466,
+        "Python": 291717,
+        "Shell": 266
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2026-05-18T10:12:15Z",
+      "pushed_at": "2026-11-30T03:43:21Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -1816,8 +2459,8 @@
       "repository_id": 99949145,
       "name": "Imitation-Learning-Dagger-Torcs",
       "url": "https://github.com/zsdonghao/Imitation-Learning-Dagger-Torcs",
-      "description": "Public GitHub software project in Artificial Intelligence.",
-      "github_description": "",
+      "description": "A Simple Example for Imitation Learning with Dataset Aggregation (DAGGER) on Torcs Env",
+      "github_description": "A Simple Example for Imitation Learning with Dataset Aggregation (DAGGER) on Torcs Env",
       "category": "Artificial Intelligence",
       "topics": [
         "dagger",
@@ -1831,7 +2474,10 @@
         "gym-torcs",
         "imitation-learning",
         "tensorflow",
-        "tensorflow-tutorials"
+        "tensorflow-tutorials",
+        "tensorlayer",
+        "torcs",
+        "torcs-env"
       ],
       "aip_tags": [
         "dagger",
@@ -1840,7 +2486,10 @@
         "tensorflow",
         "tensorflow-tutorials"
       ],
-      "languages": [],
+      "languages": [
+        "Python",
+        "Shell"
+      ],
       "license": {
         "spdx_id": "Unknown",
         "name": "Unknown"
@@ -1850,6 +2499,17 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 70,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Python": 41945,
+        "Shell": 206
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2017-08-10T17:33:43Z",
+      "pushed_at": "2017-08-10T19:42:20Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -1894,8 +2554,11 @@
         "workflow"
       ],
       "aip_tags": [
-        "python",
-        "rust"
+        "a2a",
+        "agent-memory",
+        "agent-safety",
+        "agentic-ai",
+        "ai-agents"
       ],
       "languages": [
         "CSS",
@@ -1919,6 +2582,26 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 26,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "CSS": 414,
+        "Dockerfile": 4678,
+        "HTML": 355,
+        "Java": 273204,
+        "JavaScript": 80,
+        "Just": 5541,
+        "Python": 3316622,
+        "Rust": 6914863,
+        "Shell": 5099,
+        "Tape": 2178,
+        "TypeScript": 466780
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2026-03-07T15:42:27Z",
+      "pushed_at": "2026-11-30T12:48:43Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "akullpp/awesome-java",
@@ -1963,7 +2646,11 @@
         "webrtc"
       ],
       "aip_tags": [
-        "open-source"
+        "ai-agents",
+        "audio",
+        "conversational-ai",
+        "go",
+        "golang"
       ],
       "languages": [
         "Dockerfile",
@@ -1980,6 +2667,19 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 142,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Dockerfile": 9197,
+        "Go": 18312792,
+        "Makefile": 20262,
+        "Python": 20917
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2026-06-18T15:22:39Z",
+      "pushed_at": "2026-12-11T10:43:22Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "avelino/awesome-go",
@@ -2019,6 +2719,16 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 402,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Java": 10569170
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2024-12-06T23:16:56Z",
+      "pushed_at": "2026-12-11T20:23:21Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "akullpp/awesome-java",
@@ -2056,8 +2766,11 @@
         "redpanda"
       ],
       "aip_tags": [
-        "library",
-        "open-source"
+        "ai",
+        "ai-agents",
+        "ai-assistant",
+        "amazon-msk",
+        "confluent-kafka"
       ],
       "languages": [
         "Dockerfile",
@@ -2080,6 +2793,25 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 21,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Dockerfile": 1189,
+        "Go": 2323350,
+        "Go Template": 1610,
+        "HTML": 406781,
+        "JavaScript": 12616,
+        "Makefile": 13681,
+        "Python": 3920,
+        "Shell": 49343,
+        "TypeScript": 40340,
+        "Vue": 78908
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2026-02-16T12:03:05Z",
+      "pushed_at": "2026-12-08T14:30:14Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "avelino/awesome-go",
@@ -2095,8 +2827,8 @@
       "repository_id": 552661142,
       "name": "langchain",
       "url": "https://github.com/langchain-ai/langchain",
-      "description": "Public GitHub software project in Artificial Intelligence.",
-      "github_description": "",
+      "description": "The agent engineering platform.",
+      "github_description": "The agent engineering platform.",
       "category": "Artificial Intelligence",
       "topics": [
         "agents",
@@ -2110,7 +2842,22 @@
         "ai",
         "ai-agents",
         "anthropic",
-        "chatgpt"
+        "chatgpt",
+        "deepagents",
+        "enterprise",
+        "framework",
+        "gemini",
+        "generative-ai",
+        "langchain",
+        "langgraph",
+        "llm",
+        "multiagent",
+        "open-source",
+        "openai",
+        "pydantic",
+        "python",
+        "rag",
+        "typescript"
       ],
       "aip_tags": [
         "agents",
@@ -2119,16 +2866,40 @@
         "anthropic",
         "chatgpt"
       ],
-      "languages": [],
+      "languages": [
+        "Dockerfile",
+        "HTML",
+        "JavaScript",
+        "Makefile",
+        "Python",
+        "Shell",
+        "XSLT"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-06T18:38:16Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 150696,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Dockerfile": 1060,
+        "HTML": 1900,
+        "JavaScript": 157,
+        "Makefile": 65735,
+        "Python": 15406214,
+        "Shell": 20648,
+        "XSLT": 7380
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2022-10-17T02:58:36Z",
+      "pushed_at": "2026-12-12T09:23:13Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -2176,10 +2947,11 @@
         "vector-database"
       ],
       "aip_tags": [
-        "api",
-        "backend",
-        "library",
-        "open-source"
+        "agentic-ai",
+        "agents",
+        "ai-agents",
+        "anthropic",
+        "embeddings"
       ],
       "languages": [
         "Java",
@@ -2197,6 +2969,20 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 13504,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Java": 29954874,
+        "Kotlin": 83836,
+        "Makefile": 420,
+        "Python": 54,
+        "Shell": 17474
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2023-06-20T15:30:29Z",
+      "pushed_at": "2026-12-11T19:12:34Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "akullpp/awesome-java",
@@ -2225,7 +3011,10 @@
         "langchain"
       ],
       "aip_tags": [
-        "open-source"
+        "ai",
+        "go",
+        "golang",
+        "langchain"
       ],
       "languages": [
         "Go",
@@ -2241,6 +3030,18 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 9819,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Go": 2870926,
+        "Makefile": 4756,
+        "Shell": 1623
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2023-02-18T20:04:54Z",
+      "pushed_at": "2026-12-07T05:15:10Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "avelino/awesome-go",
@@ -2256,8 +3057,8 @@
       "repository_id": 676672661,
       "name": "langgraph",
       "url": "https://github.com/langchain-ai/langgraph",
-      "description": "Public GitHub software project in Artificial Intelligence.",
-      "github_description": "",
+      "description": "Build resilient agents.",
+      "github_description": "Build resilient agents.",
       "category": "Artificial Intelligence",
       "topics": [
         "agents",
@@ -2271,7 +3072,20 @@
         "ai",
         "ai-agents",
         "chatgpt",
-        "deepagents"
+        "deepagents",
+        "enterprise",
+        "framework",
+        "gemini",
+        "generative-ai",
+        "langchain",
+        "langgraph",
+        "llm",
+        "multiagent",
+        "open-source",
+        "openai",
+        "pydantic",
+        "python",
+        "rag"
       ],
       "aip_tags": [
         "agents",
@@ -2280,16 +3094,36 @@
         "chatgpt",
         "deepagents"
       ],
-      "languages": [],
+      "languages": [
+        "Dockerfile",
+        "JavaScript",
+        "Makefile",
+        "Python",
+        "TypeScript"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-06T18:38:16Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 46221,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Dockerfile": 2396,
+        "JavaScript": 3882,
+        "Makefile": 15430,
+        "Python": 7547442,
+        "TypeScript": 8335
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2023-08-09T18:33:12Z",
+      "pushed_at": "2026-12-12T02:02:04Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -2319,7 +3153,11 @@
         "langgraph"
       ],
       "aip_tags": [
-        "open-source"
+        "agent",
+        "agentic",
+        "ai",
+        "langchain",
+        "langgraph"
       ],
       "languages": [
         "Go",
@@ -2335,6 +3173,18 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 312,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Go": 1637987,
+        "Makefile": 7089,
+        "Python": 5124
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2025-11-23T14:32:30Z",
+      "pushed_at": "2026-07-16T08:40:18Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "avelino/awesome-go",
@@ -2350,8 +3200,8 @@
       "repository_id": 600596928,
       "name": "LibreChat",
       "url": "https://github.com/LibreChat-AI/LibreChat",
-      "description": "Public GitHub software project in Artificial Intelligence.",
-      "github_description": "",
+      "description": "The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Features Agents, Subagents, MCP, Skills, Artifacts, Code Interpreter, Web Search, Memory, Projects, Scheduled Chats, Agent Channels, multimodal chat, Voice & Image Generation, and secure multi-user access. Every AI for Everyone.",
+      "github_description": "The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Features Agents, Subagents, MCP, Skills, Artifacts, Code Interpreter, Web Search, Memory, Projects, Scheduled Chats, Agent Channels, multimodal chat, Voice & Image Generation, and secure multi-user access. Every AI for Everyone.",
       "category": "Artificial Intelligence",
       "topics": [
         "agentic-ai",
@@ -2365,7 +3215,22 @@
         "ai",
         "ai-agents",
         "anthropic",
-        "artificial-intelligence"
+        "artificial-intelligence",
+        "claude",
+        "deepseek",
+        "gemini",
+        "generative-ai",
+        "librechat",
+        "llm",
+        "llm-ui",
+        "mcp",
+        "mcp-client",
+        "multi-agent",
+        "ollama",
+        "openai",
+        "rag",
+        "self-hosted",
+        "skills"
       ],
       "aip_tags": [
         "agentic-ai",
@@ -2374,16 +3239,48 @@
         "anthropic",
         "artificial-intelligence"
       ],
-      "languages": [],
+      "languages": [
+        "CSS",
+        "Dockerfile",
+        "Go",
+        "Go Template",
+        "Handlebars",
+        "HTML",
+        "JavaScript",
+        "Lean",
+        "Python",
+        "Shell",
+        "TypeScript"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-06T18:31:12Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 48125,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "CSS": 196889,
+        "Dockerfile": 6803,
+        "Go": 150299,
+        "Go Template": 15607,
+        "HTML": 44226,
+        "Handlebars": 61776,
+        "JavaScript": 11237156,
+        "Lean": 37897,
+        "Python": 3487,
+        "Shell": 72438,
+        "TypeScript": 90565848
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2023-02-12T01:06:52Z",
+      "pushed_at": "2026-12-12T09:25:36Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -2423,11 +3320,11 @@
         "xberg"
       ],
       "aip_tags": [
-        "api",
-        "backend",
-        "python",
-        "rust",
-        "typescript"
+        "anthropic",
+        "api-client",
+        "llm",
+        "machine-learning",
+        "openai"
       ],
       "languages": [
         "Dockerfile",
@@ -2454,6 +3351,29 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 272,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Dockerfile": 1121,
+        "Go Template": 965,
+        "HTML": 3587,
+        "JavaScript": 39594,
+        "Jinja": 7435,
+        "M4": 1571,
+        "MDX": 234054,
+        "PHP": 1349,
+        "Python": 282100,
+        "Ruby": 1475,
+        "Rust": 5785140,
+        "Shell": 86204,
+        "Swift": 4238,
+        "TypeScript": 270
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2026-03-25T07:30:37Z",
+      "pushed_at": "2026-12-12T07:46:59Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "akullpp/awesome-java",
@@ -2467,9 +3387,9 @@
     },
     {
       "repository_id": 1440178814,
-      "name": "Living Planet",
+      "name": "living-planet",
       "url": "https://github.com/TPECKA180/living-planet",
-      "description": "An experimental multi-agent AI civilization simulator exploring autonomous decision-making, diplomacy, economics, cooperation and conflict using local LLMs.",
+      "description": "Живая планета  — локальная AI-стратегия: государства, экономика, дипломатия и войны через подключение модели в папке models. Сайт с трансляцией : https://living-planet-global-observatory.branchingdragonfly2.chatgpt.site/",
       "github_description": "Живая планета  — локальная AI-стратегия: государства, экономика, дипломатия и войны через подключение модели в папке models. Сайт с трансляцией : https://living-planet-global-observatory.branchingdragonfly2.chatgpt.site/",
       "category": "Artificial Intelligence",
       "topics": [
@@ -2491,7 +3411,11 @@
         "strategy-game"
       ],
       "aip_tags": [
-        "artificial-intelligence"
+        "ai-agents",
+        "ai-game",
+        "artificial-intelligence",
+        "diplomacy",
+        "game-development"
       ],
       "languages": [
         "Batchfile",
@@ -2510,6 +3434,21 @@
       "author_user_id": 350457386,
       "author_login": "TPECKA180",
       "author_profile_url": "https://github.com/TPECKA180",
+      "stargazers_count": 8,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Batchfile": 448,
+        "CSS": 8229,
+        "HTML": 1521446,
+        "Inno Setup": 3394,
+        "JavaScript": 1245,
+        "Python": 1233882
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2026-10-30T20:01:32Z",
+      "pushed_at": "2026-11-29T10:18:52Z",
       "verification_status": "Owner Verified"
     },
     {
@@ -2543,8 +3482,11 @@
         "tts"
       ],
       "aip_tags": [
+        "agents",
+        "ai",
         "api",
-        "backend"
+        "audio-generation",
+        "decentralized"
       ],
       "languages": [
         "BitBake",
@@ -2575,6 +3517,33 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 50829,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "BitBake": 2135,
+        "C": 42227,
+        "C++": 1898335,
+        "CMake": 77766,
+        "CSS": 1694124,
+        "Dockerfile": 42595,
+        "Go": 60784069,
+        "Go Template": 11350,
+        "HTML": 226808,
+        "JavaScript": 14293566,
+        "Kotlin": 367610,
+        "Makefile": 389919,
+        "Nix": 6309,
+        "PowerShell": 34907,
+        "Python": 1423342,
+        "Rust": 31218,
+        "Shell": 1013614,
+        "TypeScript": 2112266
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2023-03-18T22:58:02Z",
+      "pushed_at": "2026-12-12T12:19:53Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "avelino/awesome-go",
@@ -2607,7 +3576,11 @@
         "testing"
       ],
       "aip_tags": [
-        "open-source"
+        "docker",
+        "gemini",
+        "golang",
+        "llama-cpp",
+        "llm"
       ],
       "languages": [
         "Dockerfile",
@@ -2624,6 +3597,19 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 16,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Dockerfile": 2486,
+        "Go": 372927,
+        "Makefile": 2294,
+        "Shell": 3963
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2026-03-25T22:56:37Z",
+      "pushed_at": "2026-08-06T20:53:03Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "avelino/awesome-go",
@@ -2639,8 +3625,8 @@
       "repository_id": 47773990,
       "name": "lstm-char-cnn-tensorflow",
       "url": "https://github.com/carpedm20/lstm-char-cnn-tensorflow",
-      "description": "Public GitHub software project in Artificial Intelligence.",
-      "github_description": "",
+      "description": "in progress",
+      "github_description": "in progress",
       "category": "Artificial Intelligence",
       "topics": [
         "cnn",
@@ -2660,16 +3646,28 @@
         "nlp",
         "tensorflow"
       ],
-      "languages": [],
+      "languages": [
+        "Python"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-12T08:22:20Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 784,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Python": 25714
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2015-12-10T16:31:03Z",
+      "pushed_at": "2018-07-27T11:04:42Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -2685,8 +3683,8 @@
       "repository_id": 59073471,
       "name": "LSTM-Human-Activity-Recognition",
       "url": "https://github.com/guillaume-chevalier/LSTM-Human-Activity-Recognition",
-      "description": "Public GitHub software project in Artificial Intelligence.",
-      "github_description": "",
+      "description": "Human Activity Recognition example using TensorFlow on smartphone sensors dataset and an LSTM RNN. Classifying the type of movement amongst six activity categories - Guillaume Chevalier",
+      "github_description": "Human Activity Recognition example using TensorFlow on smartphone sensors dataset and an LSTM RNN. Classifying the type of movement amongst six activity categories - Guillaume Chevalier",
       "category": "Artificial Intelligence",
       "topics": [
         "activity-recognition",
@@ -2700,7 +3698,11 @@
         "deep-learning",
         "human-activity-recognition",
         "lstm",
-        "machine-learning"
+        "machine-learning",
+        "neural-network",
+        "recurrent-neural-networks",
+        "rnn",
+        "tensorflow"
       ],
       "aip_tags": [
         "activity-recognition",
@@ -2709,16 +3711,30 @@
         "lstm",
         "machine-learning"
       ],
-      "languages": [],
+      "languages": [
+        "Jupyter Notebook",
+        "Python"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-06T17:14:48Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 3491,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Jupyter Notebook": 213498,
+        "Python": 914
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2016-05-18T02:00:21Z",
+      "pushed_at": "2022-11-06T17:53:06Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -2763,6 +3779,21 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 9289,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "CSS": 97,
+        "Go": 3809010,
+        "Go Template": 20017,
+        "MDX": 441319,
+        "Python": 11739,
+        "TypeScript": 3058
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2024-11-27T12:38:33Z",
+      "pushed_at": "2026-12-11T13:30:44Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "avelino/awesome-go",
@@ -2778,8 +3809,8 @@
       "repository_id": 47137092,
       "name": "memn2n",
       "url": "https://github.com/domluna/memn2n",
-      "description": "Public GitHub software project in Artificial Intelligence.",
-      "github_description": "",
+      "description": "End-To-End Memory Network using Tensorflow",
+      "github_description": "End-To-End Memory Network using Tensorflow",
       "category": "Artificial Intelligence",
       "topics": [
         "memory-networks",
@@ -2796,16 +3827,28 @@
         "nlp",
         "tensorflow"
       ],
-      "languages": [],
+      "languages": [
+        "Python"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-12T08:22:20Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 340,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Python": 27791
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2015-11-30T18:16:37Z",
+      "pushed_at": "2017-02-17T16:46:57Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -2841,7 +3884,11 @@
         "whiteboard"
       ],
       "aip_tags": [
-        "open-source"
+        "anthropic",
+        "claude",
+        "collaboration",
+        "go",
+        "golang"
       ],
       "languages": [
         "Dockerfile",
@@ -2860,6 +3907,21 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 33,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Dockerfile": 753,
+        "Go": 1914290,
+        "Makefile": 3742,
+        "PowerShell": 2139,
+        "Python": 25126,
+        "Shell": 9513
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2025-12-20T00:15:22Z",
+      "pushed_at": "2026-12-07T06:15:21Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "avelino/awesome-go",
@@ -2875,8 +3937,8 @@
       "repository_id": 46638669,
       "name": "neural-style",
       "url": "https://github.com/anishathalye/neural-style",
-      "description": "Public GitHub software project in Artificial Intelligence.",
-      "github_description": "",
+      "description": "Neural style in TensorFlow! 🎨",
+      "github_description": "Neural style in TensorFlow! 🎨",
       "category": "Artificial Intelligence",
       "topics": [
         "open-source"
@@ -2887,16 +3949,28 @@
       "aip_tags": [
         "open-source"
       ],
-      "languages": [],
+      "languages": [
+        "Python"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "GPL-3.0",
+        "name": "GNU General Public License v3.0"
       },
       "status": "active",
       "added_at": "2026-12-06T18:16:13Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 5542,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Python": 26527
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2015-11-21T23:40:00Z",
+      "pushed_at": "2026-04-18T16:29:56Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -2912,8 +3986,8 @@
       "repository_id": 70356386,
       "name": "neural-style-tf",
       "url": "https://github.com/cysmith/neural-style-tf",
-      "description": "Public GitHub software project in Artificial Intelligence.",
-      "github_description": "",
+      "description": "TensorFlow (Python API) implementation of Neural Style",
+      "github_description": "TensorFlow (Python API) implementation of Neural Style",
       "category": "Artificial Intelligence",
       "topics": [
         "convolutional-neural-network",
@@ -2933,16 +4007,32 @@
         "style-transfer",
         "tensorflow"
       ],
-      "languages": [],
+      "languages": [
+        "C++",
+        "Python",
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "GPL-3.0",
+        "name": "GNU General Public License v3.0"
       },
       "status": "active",
       "added_at": "2026-12-06T18:16:13Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 3100,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "C++": 3998,
+        "Python": 30651,
+        "Shell": 5793
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2016-10-08T20:42:56Z",
+      "pushed_at": "2020-12-24T19:45:09Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -2958,8 +4048,8 @@
       "repository_id": 47232918,
       "name": "neuralart_tensorflow",
       "url": "https://github.com/ckmarkoh/neuralart_tensorflow",
-      "description": "Public GitHub software project in Artificial Intelligence.",
-      "github_description": "",
+      "description": "Implementation of  \"A Neural Algorithm of Artistic Style\" by Tensorflow",
+      "github_description": "Implementation of  \"A Neural Algorithm of Artistic Style\" by Tensorflow",
       "category": "Artificial Intelligence",
       "topics": [
         "open-source"
@@ -2970,16 +4060,28 @@
       "aip_tags": [
         "open-source"
       ],
-      "languages": [],
+      "languages": [
+        "Python"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-06T19:01:20Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 493,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Python": 5067
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2015-12-02T02:52:19Z",
+      "pushed_at": "2022-11-27T11:53:35Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -2995,8 +4097,8 @@
       "repository_id": 47695867,
       "name": "NTM-tensorflow",
       "url": "https://github.com/carpedm20/NTM-tensorflow",
-      "description": "Public GitHub software project in Artificial Intelligence.",
-      "github_description": "",
+      "description": "\"Neural Turing Machine\" in Tensorflow",
+      "github_description": "\"Neural Turing Machine\" in Tensorflow",
       "category": "Artificial Intelligence",
       "topics": [
         "neural-turing-machines",
@@ -3010,16 +4112,30 @@
         "neural-turing-machines",
         "tensorflow"
       ],
-      "languages": [],
+      "languages": [
+        "Jupyter Notebook",
+        "Python"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-06T19:01:20Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 1044,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Jupyter Notebook": 244162,
+        "Python": 45479
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2015-12-09T14:22:21Z",
+      "pushed_at": "2017-05-18T06:31:02Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -3058,7 +4174,11 @@
         "qwen"
       ],
       "aip_tags": [
-        "open-source"
+        "deepseek",
+        "gemma",
+        "glm",
+        "go",
+        "golang"
       ],
       "languages": [
         "AppleScript",
@@ -3086,6 +4206,30 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 189936,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "AppleScript": 1828,
+        "C": 2974092,
+        "C++": 140352,
+        "CMake": 111441,
+        "CSS": 2067,
+        "Dockerfile": 13764,
+        "Go": 14776783,
+        "Go Template": 8744,
+        "HTML": 6310,
+        "Inno Setup": 12924,
+        "JavaScript": 1304,
+        "Objective-C": 87904,
+        "PowerShell": 63203,
+        "Shell": 54720,
+        "TypeScript": 769258
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2023-06-26T19:39:32Z",
+      "pushed_at": "2026-12-12T10:26:14Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "avelino/awesome-go",
@@ -3123,7 +4267,11 @@
         "opentelemetry"
       ],
       "aip_tags": [
-        "open-source"
+        "anthropic",
+        "cost-tracking",
+        "gemini",
+        "go",
+        "golang"
       ],
       "languages": [
         "Go",
@@ -3139,6 +4287,18 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 57,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Go": 521476,
+        "Shell": 2107,
+        "Tape": 591
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2026-03-29T20:48:24Z",
+      "pushed_at": "2026-12-05T07:12:52Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "avelino/awesome-go",
@@ -3154,8 +4314,8 @@
       "repository_id": 1053373003,
       "name": "Paper2Agent",
       "url": "https://github.com/jmiao24/Paper2Agent",
-      "description": "Public GitHub software project in Artificial Intelligence.",
-      "github_description": "",
+      "description": "Paper2Agent is a multi-agent AI system that automatically transforms research papers into interactive AI agents.",
+      "github_description": "Paper2Agent is a multi-agent AI system that automatically transforms research papers into interactive AI agents.",
       "category": "Artificial Intelligence",
       "topics": [
         "open-source"
@@ -3166,16 +4326,30 @@
       "aip_tags": [
         "open-source"
       ],
-      "languages": [],
+      "languages": [
+        "Python",
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-12T08:37:21Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 4193,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Python": 178653,
+        "Shell": 2348
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2025-09-09T11:06:50Z",
+      "pushed_at": "2026-09-17T16:56:07Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -3191,8 +4365,8 @@
       "repository_id": 662766482,
       "name": "pr-agent",
       "url": "https://github.com/The-PR-Agent/pr-agent",
-      "description": "Public GitHub software project in Artificial Intelligence.",
-      "github_description": "",
+      "description": "🚀 PR Agent: The Original Open-Source PR Reviewer. This project is not the Qodo free tier.",
+      "github_description": "🚀 PR Agent: The Original Open-Source PR Reviewer. This project is not the Qodo free tier.",
       "category": "Artificial Intelligence",
       "topics": [
         "ai",
@@ -3206,7 +4380,11 @@
         "anthropic",
         "code-review",
         "coding-assistant",
-        "devtools"
+        "devtools",
+        "ollama",
+        "openai",
+        "pull-request",
+        "pull-requests"
       ],
       "aip_tags": [
         "ai",
@@ -3215,16 +4393,32 @@
         "coding-assistant",
         "devtools"
       ],
-      "languages": [],
+      "languages": [
+        "Dockerfile",
+        "Python",
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-12T08:37:21Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 17030,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Dockerfile": 4631,
+        "Python": 10574282,
+        "Shell": 7526
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2023-07-05T21:02:15Z",
+      "pushed_at": "2026-12-07T23:16:01Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -3240,8 +4434,8 @@
       "repository_id": 45413084,
       "name": "prettytensor",
       "url": "https://github.com/google/prettytensor",
-      "description": "Public GitHub software project in Artificial Intelligence.",
-      "github_description": "",
+      "description": "Pretty Tensor: Fluent Networks in TensorFlow",
+      "github_description": "Pretty Tensor: Fluent Networks in TensorFlow",
       "category": "Artificial Intelligence",
       "topics": [
         "open-source"
@@ -3252,7 +4446,10 @@
       "aip_tags": [
         "open-source"
       ],
-      "languages": [],
+      "languages": [
+        "Python",
+        "Shell"
+      ],
       "license": {
         "spdx_id": "Unknown",
         "name": "Unknown"
@@ -3262,6 +4459,17 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 1224,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Python": 407222,
+        "Shell": 751
+      },
+      "languages_bytes": null,
+      "archived": true,
+      "created_at": "2015-11-02T18:19:46Z",
+      "pushed_at": "2020-05-17T17:37:00Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -3277,8 +4485,8 @@
       "repository_id": 635240594,
       "name": "private-gpt",
       "url": "https://github.com/zylon-ai/private-gpt",
-      "description": "Public GitHub software project in Artificial Intelligence.",
-      "github_description": "",
+      "description": "Complete API layer for private AI applications on local models: RAG, skills, tools, MCP, text-to-sql, and more. Works with any OpenAI-compatible inference server.",
+      "github_description": "Complete API layer for private AI applications on local models: RAG, skills, tools, MCP, text-to-sql, and more. Works with any OpenAI-compatible inference server.",
       "category": "Artificial Intelligence",
       "topics": [
         "ai",
@@ -3295,16 +4503,40 @@
         "ai-tools",
         "on-premise"
       ],
-      "languages": [],
+      "languages": [
+        "Dockerfile",
+        "HTML",
+        "Jinja",
+        "Makefile",
+        "MDX",
+        "Python",
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
       },
       "status": "active",
       "added_at": "2026-12-06T18:31:12Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 57679,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Dockerfile": 9628,
+        "HTML": 645922,
+        "Jinja": 80698,
+        "MDX": 184487,
+        "Makefile": 4940,
+        "Python": 6282490,
+        "Shell": 426
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2023-05-02T09:15:31Z",
+      "pushed_at": "2026-12-08T10:20:54Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -3320,8 +4552,8 @@
       "repository_id": 818331198,
       "name": "pydantic-ai",
       "url": "https://github.com/pydantic/pydantic-ai",
-      "description": "Public GitHub software project in Artificial Intelligence.",
-      "github_description": "",
+      "description": "How Python does AI. Agents, realtime voice, image generation, embeddings. Every model, every interface, typed end to end.",
+      "github_description": "How Python does AI. Agents, realtime voice, image generation, embeddings. Every model, every interface, typed end to end.",
       "category": "Artificial Intelligence",
       "topics": [
         "agent-framework",
@@ -3335,7 +4567,9 @@
         "genai",
         "harness",
         "harness-engineering",
-        "llm"
+        "llm",
+        "pydantic",
+        "python"
       ],
       "aip_tags": [
         "agent-framework",
@@ -3344,16 +4578,46 @@
         "harness-engineering",
         "llm"
       ],
-      "languages": [],
+      "languages": [
+        "CSS",
+        "Dockerfile",
+        "HTML",
+        "JavaScript",
+        "Makefile",
+        "PLpgSQL",
+        "Python",
+        "Shell",
+        "Tape",
+        "TypeScript"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-06T18:38:16Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 21659,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "CSS": 77278,
+        "Dockerfile": 1534,
+        "HTML": 1316,
+        "JavaScript": 51759,
+        "Makefile": 9832,
+        "PLpgSQL": 90807,
+        "Python": 73294359,
+        "Shell": 74939,
+        "Tape": 9225,
+        "TypeScript": 412068
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2024-06-21T15:55:04Z",
+      "pushed_at": "2026-12-12T12:30:15Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -3369,8 +4633,8 @@
       "repository_id": 640079149,
       "name": "quivr",
       "url": "https://github.com/The-Vibe-Company/quivr",
-      "description": "Public GitHub software project in Artificial Intelligence.",
-      "github_description": "",
+      "description": "An open-source engine that turns continuous content streams into search and monitoring. Durable ingestion, hybrid search, alerts, and plugins for formats, models and business rules.",
+      "github_description": "An open-source engine that turns continuous content streams into search and monitoring. Durable ingestion, hybrid search, alerts, and plugins for formats, models and business rules.",
       "category": "Artificial Intelligence",
       "topics": [
         "ai",
@@ -3384,7 +4648,22 @@
         "api",
         "chatbot",
         "chatgpt",
-        "database"
+        "database",
+        "docker",
+        "framework",
+        "frontend",
+        "groq",
+        "html",
+        "javascript",
+        "llm",
+        "openai",
+        "postgresql",
+        "privacy",
+        "rag",
+        "react",
+        "security",
+        "typescript",
+        "vector"
       ],
       "aip_tags": [
         "ai",
@@ -3393,16 +4672,50 @@
         "chatgpt",
         "database"
       ],
-      "languages": [],
+      "languages": [
+        "CSS",
+        "Dockerfile",
+        "Go",
+        "Go Template",
+        "HTML",
+        "JavaScript",
+        "Makefile",
+        "MDX",
+        "PLpgSQL",
+        "Python",
+        "Shell",
+        "TypeScript"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-06T18:31:12Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 39691,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "CSS": 298546,
+        "Dockerfile": 39312,
+        "Go": 15428439,
+        "Go Template": 26256,
+        "HTML": 623,
+        "JavaScript": 1810943,
+        "MDX": 639592,
+        "Makefile": 7664,
+        "PLpgSQL": 64054,
+        "Python": 6074451,
+        "Shell": 101038,
+        "TypeScript": 1877462
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2023-05-12T23:53:30Z",
+      "pushed_at": "2026-12-11T15:00:37Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -3418,8 +4731,8 @@
       "repository_id": 674075444,
       "name": "Qwen",
       "url": "https://github.com/QwenLM/Qwen",
-      "description": "Public GitHub software project in Artificial Intelligence.",
-      "github_description": "",
+      "description": "The official repo of Qwen (通义千问) chat & pretrained large language model proposed by Alibaba Cloud.",
+      "github_description": "The official repo of Qwen (通义千问) chat & pretrained large language model proposed by Alibaba Cloud.",
       "category": "Artificial Intelligence",
       "topics": [
         "chinese",
@@ -3433,7 +4746,8 @@
         "flash-attention",
         "large-language-models",
         "llm",
-        "natural-language-processing"
+        "natural-language-processing",
+        "pretrained-models"
       ],
       "aip_tags": [
         "chinese",
@@ -3442,16 +4756,36 @@
         "llm",
         "natural-language-processing"
       ],
-      "languages": [],
+      "languages": [
+        "Dockerfile",
+        "Jinja",
+        "Jupyter Notebook",
+        "Python",
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
       },
       "status": "active",
       "added_at": "2026-12-06T18:31:12Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 22156,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Dockerfile": 3022,
+        "Jinja": 345,
+        "Jupyter Notebook": 102495,
+        "Python": 209090,
+        "Shell": 17882
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2023-08-03T04:56:38Z",
+      "pushed_at": "2026-03-05T13:55:17Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -3481,7 +4815,11 @@
         "multi-agent"
       ],
       "aip_tags": [
-        "open-source"
+        "ai-agents",
+        "golang",
+        "llm",
+        "mcp",
+        "multi-agent"
       ],
       "languages": [
         "Go"
@@ -3495,6 +4833,16 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 25,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Go": 579480
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2026-03-26T10:54:58Z",
+      "pushed_at": "2026-11-25T15:52:26Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "avelino/awesome-go",
@@ -3510,8 +4858,8 @@
       "repository_id": 817326197,
       "name": "screenpipe",
       "url": "https://github.com/screenpipe/screenpipe",
-      "description": "Public GitHub software project in Artificial Intelligence.",
-      "github_description": "",
+      "description": "YC (S26) | Screenpipe finds the work worth automating | Continuously record computer work locally, discover recurring workflows, and hand the result to any agent you already use.",
+      "github_description": "YC (S26) | Screenpipe finds the work worth automating | Continuously record computer work locally, discover recurring workflows, and hand the result to any agent you already use.",
       "category": "Artificial Intelligence",
       "topics": [
         "agents",
@@ -3525,7 +4873,22 @@
         "agi",
         "ai",
         "ai-memory",
-        "audio-recording"
+        "audio-recording",
+        "computer-vision",
+        "hermes",
+        "hermes-agent",
+        "llm",
+        "local-ai",
+        "local-first",
+        "machine-learning",
+        "mcp",
+        "multimodal",
+        "openclaw",
+        "privacy",
+        "rewind",
+        "screen-recording",
+        "speech-to-text",
+        "ycombinator"
       ],
       "aip_tags": [
         "agents",
@@ -3534,16 +4897,60 @@
         "ai-memory",
         "audio-recording"
       ],
-      "languages": [],
+      "languages": [
+        "Bicep",
+        "C",
+        "C#",
+        "C++",
+        "CSS",
+        "Dockerfile",
+        "HTML",
+        "JavaScript",
+        "NSIS",
+        "Objective-C",
+        "Objective-C++",
+        "PowerShell",
+        "Python",
+        "Rust",
+        "Shell",
+        "Swift",
+        "TypeScript"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "NOASSERTION",
+        "name": "Other"
       },
       "status": "active",
       "added_at": "2026-12-12T08:37:21Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 22747,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Bicep": 16740,
+        "C": 5561,
+        "C#": 1047,
+        "C++": 1813,
+        "CSS": 203848,
+        "Dockerfile": 9181,
+        "HTML": 27743,
+        "JavaScript": 1313975,
+        "NSIS": 107736,
+        "Objective-C": 2214,
+        "Objective-C++": 10196,
+        "PowerShell": 153613,
+        "Python": 209400,
+        "Rust": 27148774,
+        "Shell": 223223,
+        "Swift": 1039404,
+        "TypeScript": 19656688
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2024-06-19T13:23:56Z",
+      "pushed_at": "2026-12-12T07:37:42Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -3559,8 +4966,8 @@
       "repository_id": 102538419,
       "name": "seq2seq-chatbot",
       "url": "https://github.com/tensorlayer/seq2seq-chatbot",
-      "description": "Public GitHub software project in Artificial Intelligence.",
-      "github_description": "",
+      "description": "Chatbot in 200 lines of code using TensorLayer",
+      "github_description": "Chatbot in 200 lines of code using TensorLayer",
       "category": "Artificial Intelligence",
       "topics": [
         "bot",
@@ -3574,7 +4981,12 @@
         "chat",
         "chatbot",
         "corpus",
-        "lstm"
+        "lstm",
+        "nlp",
+        "python",
+        "rnn",
+        "tensorflow",
+        "tensorlayer"
       ],
       "aip_tags": [
         "bot",
@@ -3583,7 +4995,10 @@
         "corpus",
         "lstm"
       ],
-      "languages": [],
+      "languages": [
+        "Python",
+        "Shell"
+      ],
       "license": {
         "spdx_id": "Unknown",
         "name": "Unknown"
@@ -3593,6 +5008,17 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 838,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Python": 24064,
+        "Shell": 220
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2017-09-05T23:11:14Z",
+      "pushed_at": "2021-10-05T13:25:46Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -3608,8 +5034,8 @@
       "repository_id": 86853350,
       "name": "seq2seq-signal-prediction",
       "url": "https://github.com/guillaume-chevalier/seq2seq-signal-prediction",
-      "description": "Public GitHub software project in Artificial Intelligence.",
-      "github_description": "",
+      "description": "Signal forecasting with a Sequence-to-Sequence (seq2seq) Recurrent Neural Network (RNN) model in TensorFlow - Guillaume Chevalier",
+      "github_description": "Signal forecasting with a Sequence-to-Sequence (seq2seq) Recurrent Neural Network (RNN) model in TensorFlow - Guillaume Chevalier",
       "category": "Artificial Intelligence",
       "topics": [
         "python",
@@ -3629,16 +5055,30 @@
         "tensorflow",
         "tensorflow-tutorials"
       ],
-      "languages": [],
+      "languages": [
+        "Jupyter Notebook",
+        "Python"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
       },
       "status": "active",
       "added_at": "2026-12-06T17:14:48Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 1081,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Jupyter Notebook": 562835,
+        "Python": 23404
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2017-03-31T19:26:21Z",
+      "pushed_at": "2023-03-25T00:33:48Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -3654,8 +5094,8 @@
       "repository_id": 67860365,
       "name": "show-attend-and-tell",
       "url": "https://github.com/yunjey/show-attend-and-tell",
-      "description": "Public GitHub software project in Artificial Intelligence.",
-      "github_description": "",
+      "description": "TensorFlow Implementation of \"Show, Attend and Tell\" ",
+      "github_description": "TensorFlow Implementation of \"Show, Attend and Tell\" ",
       "category": "Artificial Intelligence",
       "topics": [
         "attention-mechanism",
@@ -3678,16 +5118,32 @@
         "show-attend-and-tell",
         "tensorflow"
       ],
-      "languages": [],
+      "languages": [
+        "Jupyter Notebook",
+        "Python",
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-06T18:16:13Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 908,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Jupyter Notebook": 5285788,
+        "Python": 40427,
+        "Shell": 492
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2016-09-10T08:37:53Z",
+      "pushed_at": "2018-07-28T19:46:50Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -3715,16 +5171,30 @@
       "aip_tags": [
         "open-source"
       ],
-      "languages": [],
+      "languages": [
+        "Jupyter Notebook",
+        "Python"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "BSD-2-Clause",
+        "name": "BSD 2-Clause \"Simplified\" License"
       },
       "status": "active",
       "added_at": "2026-12-07T15:22:59Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 501,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Jupyter Notebook": 121592,
+        "Python": 18055
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2015-11-16T14:47:39Z",
+      "pushed_at": "2019-10-23T10:03:31Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -3772,10 +5242,11 @@
         "websocket"
       ],
       "aip_tags": [
+        "ai",
         "api",
-        "backend",
-        "library",
-        "open-source"
+        "awesome",
+        "azure-openai",
+        "chatgpt"
       ],
       "languages": [
         "Java",
@@ -3790,6 +5261,17 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 381,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Java": 888292,
+        "Shell": 226
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2023-07-28T03:55:25Z",
+      "pushed_at": "2025-09-17T21:45:15Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "akullpp/awesome-java",
@@ -3818,8 +5300,9 @@
         "spring-ai"
       ],
       "aip_tags": [
-        "library",
-        "open-source"
+        "artificial-intelligence",
+        "java",
+        "spring-ai"
       ],
       "languages": [
         "ANTLR",
@@ -3838,6 +5321,21 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 9746,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "ANTLR": 3171,
+        "CQL": 2337,
+        "HTML": 796,
+        "Java": 18953405,
+        "Kotlin": 31026,
+        "Smalltalk": 4129
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2023-06-27T18:57:29Z",
+      "pushed_at": "2026-12-11T21:03:28Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "akullpp/awesome-java",
@@ -3853,8 +5351,8 @@
       "repository_id": 88890801,
       "name": "SRGAN",
       "url": "https://github.com/tensorlayer/SRGAN",
-      "description": "Public GitHub software project in Artificial Intelligence.",
-      "github_description": "",
+      "description": "Photo-Realistic Single Image Super-Resolution Using a Generative Adversarial Network",
+      "github_description": "Photo-Realistic Single Image Super-Resolution Using a Generative Adversarial Network",
       "category": "Artificial Intelligence",
       "topics": [
         "cnn",
@@ -3868,7 +5366,11 @@
         "gan",
         "srgan",
         "super-resolution",
-        "tensorflow"
+        "tensorflow",
+        "tensorlayer",
+        "vgg",
+        "vgg16",
+        "vgg19"
       ],
       "aip_tags": [
         "cnn",
@@ -3877,7 +5379,9 @@
         "super-resolution",
         "tensorflow"
       ],
-      "languages": [],
+      "languages": [
+        "Python"
+      ],
       "license": {
         "spdx_id": "Unknown",
         "name": "Unknown"
@@ -3887,6 +5391,16 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 3465,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Python": 36394
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2017-04-20T17:08:27Z",
+      "pushed_at": "2024-02-22T02:05:20Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -3902,8 +5416,8 @@
       "repository_id": 776854298,
       "name": "storm",
       "url": "https://github.com/stanford-oval/storm",
-      "description": "Public GitHub software project in Artificial Intelligence.",
-      "github_description": "",
+      "description": "An LLM-powered knowledge curation system that researches a topic and generates a full-length report with citations.",
+      "github_description": "An LLM-powered knowledge curation system that researches a topic and generates a full-length report with citations.",
       "category": "Artificial Intelligence",
       "topics": [
         "agentic-rag",
@@ -3917,7 +5431,11 @@
         "deep-research",
         "emnlp2024",
         "knowledge-curation",
-        "large-language-models"
+        "large-language-models",
+        "naacl",
+        "nlp",
+        "report-generation",
+        "retrieval-augmented-generation"
       ],
       "aip_tags": [
         "agentic-rag",
@@ -3926,16 +5444,28 @@
         "knowledge-curation",
         "large-language-models"
       ],
-      "languages": [],
+      "languages": [
+        "Python"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-12T08:37:21Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 32047,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Python": 455495
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2024-03-24T16:23:39Z",
+      "pushed_at": "2025-09-30T18:07:21Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -3951,31 +5481,63 @@
       "repository_id": 48880766,
       "name": "tablesaw",
       "url": "https://github.com/jtablesaw/tablesaw",
-      "description": "Public GitHub software project in Artificial Intelligence.",
-      "github_description": "",
+      "description": "Java dataframe and visualization library",
+      "github_description": "Java dataframe and visualization library",
       "category": "Artificial Intelligence",
       "topics": [
         "library",
         "open-source"
       ],
       "github_topics": [
-        "library",
-        "open-source"
+        "chart",
+        "data-analysis",
+        "data-frame",
+        "data-science",
+        "data-visualization",
+        "dataframe",
+        "high-performance",
+        "java",
+        "java-dataframe",
+        "machine-learning",
+        "plotly",
+        "plotting",
+        "statistical-analysis",
+        "statistics",
+        "visualization"
       ],
       "aip_tags": [
-        "library",
-        "open-source"
+        "chart",
+        "data-analysis",
+        "data-frame",
+        "data-science",
+        "data-visualization"
       ],
-      "languages": [],
+      "languages": [
+        "HTML",
+        "Java",
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
       },
       "status": "active",
       "added_at": "2026-12-06T08:17:25Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 3768,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "HTML": 14611,
+        "Java": 2546148,
+        "Shell": 90
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2016-01-01T14:58:28Z",
+      "pushed_at": "2026-11-18T06:10:50Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.0",
@@ -3991,8 +5553,8 @@
       "repository_id": 58386168,
       "name": "Tensorflow-101",
       "url": "https://github.com/sjchoi86/Tensorflow-101",
-      "description": "Public GitHub software project in Artificial Intelligence.",
-      "github_description": "",
+      "description": "TensorFlow Tutorials",
+      "github_description": "TensorFlow Tutorials",
       "category": "Artificial Intelligence",
       "topics": [
         "convolutional-neural-networks",
@@ -4009,16 +5571,30 @@
         "recurrent-neural-networks",
         "tensorflow-tutorials"
       ],
-      "languages": [],
+      "languages": [
+        "Jupyter Notebook",
+        "Python"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-06T17:14:48Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 2586,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Jupyter Notebook": 86293491,
+        "Python": 30820
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2016-05-09T15:12:05Z",
+      "pushed_at": "2020-03-23T06:50:22Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -4034,8 +5610,8 @@
       "repository_id": 45986162,
       "name": "TensorFlow-Examples",
       "url": "https://github.com/aymericdamien/TensorFlow-Examples",
-      "description": "Public GitHub software project in Artificial Intelligence.",
-      "github_description": "",
+      "description": "TensorFlow Tutorial and Examples for Beginners (support TF v1 & v2)",
+      "github_description": "TensorFlow Tutorial and Examples for Beginners (support TF v1 & v2)",
       "category": "Artificial Intelligence",
       "topics": [
         "deep-learning",
@@ -4049,7 +5625,8 @@
         "examples",
         "machine-learning",
         "python",
-        "tensorflow"
+        "tensorflow",
+        "tutorial"
       ],
       "aip_tags": [
         "deep-learning",
@@ -4058,16 +5635,30 @@
         "python",
         "tensorflow"
       ],
-      "languages": [],
+      "languages": [
+        "Jupyter Notebook",
+        "Python"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "NOASSERTION",
+        "name": "Other"
       },
       "status": "active",
       "added_at": "2026-12-06T17:14:48Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 43728,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Jupyter Notebook": 9651010,
+        "Python": 136437
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2015-11-11T14:21:19Z",
+      "pushed_at": "2026-11-13T19:28:48Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -4083,8 +5674,8 @@
       "repository_id": 53717060,
       "name": "tensorflow-on-raspberry-pi",
       "url": "https://github.com/samjabrahams/tensorflow-on-raspberry-pi",
-      "description": "Public GitHub software project in Artificial Intelligence.",
-      "github_description": "",
+      "description": "TensorFlow for Raspberry Pi",
+      "github_description": "TensorFlow for Raspberry Pi",
       "category": "Artificial Intelligence",
       "topics": [
         "machine-learning",
@@ -4101,16 +5692,28 @@
         "raspberry-pi",
         "tensorflow"
       ],
-      "languages": [],
+      "languages": [
+        "Python"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "NOASSERTION",
+        "name": "Other"
       },
       "status": "active",
       "added_at": "2026-12-06T17:14:48Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 2257,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Python": 8609
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2016-03-12T06:26:47Z",
+      "pushed_at": "2018-11-08T18:48:00Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -4126,8 +5729,8 @@
       "repository_id": 118365403,
       "name": "Tensorflow-Project-Template",
       "url": "https://github.com/mgsalem/Tensorflow-Project-Template",
-      "description": "Public GitHub software project in Artificial Intelligence.",
-      "github_description": "",
+      "description": "A best practice for tensorflow project template architecture. ",
+      "github_description": "A best practice for tensorflow project template architecture. ",
       "category": "Artificial Intelligence",
       "topics": [
         "best-practices",
@@ -4141,7 +5744,13 @@
         "convolutional-neural-networks",
         "deep-learning",
         "deep-learning-tutorial",
-        "neural-network"
+        "neural-network",
+        "oop",
+        "software-engineering",
+        "template",
+        "tensorflow",
+        "tensorflow-tutorials",
+        "tesnorflow"
       ],
       "aip_tags": [
         "best-practices",
@@ -4150,16 +5759,28 @@
         "deep-learning-tutorial",
         "neural-network"
       ],
-      "languages": [],
+      "languages": [
+        "Python"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
       },
       "status": "active",
       "added_at": "2026-12-06T18:16:13Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 3611,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Python": 11980
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2018-01-21T19:14:33Z",
+      "pushed_at": "2022-04-21T06:56:15Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -4175,8 +5796,8 @@
       "repository_id": 46326434,
       "name": "tensorflow-shakespeare",
       "url": "https://github.com/tokestermw/tensorflow-shakespeare",
-      "description": "Public GitHub software project in Artificial Intelligence.",
-      "github_description": "",
+      "description": "Neural machine translation between the writings of Shakespeare and modern English using TensorFlow",
+      "github_description": "Neural machine translation between the writings of Shakespeare and modern English using TensorFlow",
       "category": "Artificial Intelligence",
       "topics": [
         "neural-machine-translation",
@@ -4196,16 +5817,30 @@
         "shakespeare",
         "tensorflow"
       ],
-      "languages": [],
+      "languages": [
+        "Python",
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
       },
       "status": "active",
       "added_at": "2026-12-06T19:01:20Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 248,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Python": 50435,
+        "Shell": 266
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2015-11-17T05:58:21Z",
+      "pushed_at": "2022-12-11T00:42:28Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -4221,8 +5856,8 @@
       "repository_id": 84766419,
       "name": "TensorFlow-SIRDS",
       "url": "https://github.com/Mazecreator/TensorFlow-SIRDS",
-      "description": "Public GitHub software project in Artificial Intelligence.",
-      "github_description": "",
+      "description": "Single Image Random Dot Stereogram for Tensorflow",
+      "github_description": "Single Image Random Dot Stereogram for Tensorflow",
       "category": "Artificial Intelligence",
       "topics": [
         "3d-reconstruction",
@@ -4236,7 +5871,8 @@
         "jupyter-notebook",
         "python",
         "stereogram-creator",
-        "stereogram-generator"
+        "stereogram-generator",
+        "tensorflow"
       ],
       "aip_tags": [
         "3d-reconstruction",
@@ -4245,16 +5881,32 @@
         "stereogram-creator",
         "stereogram-generator"
       ],
-      "languages": [],
+      "languages": [
+        "C++",
+        "Jupyter Notebook",
+        "Python"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
       },
       "status": "active",
       "added_at": "2026-12-06T18:16:13Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 7,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "C++": 20017,
+        "Jupyter Notebook": 62755,
+        "Python": 8784
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2017-03-12T23:58:36Z",
+      "pushed_at": "2020-10-25T02:23:00Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -4270,8 +5922,8 @@
       "repository_id": 45946078,
       "name": "TensorFlow-Tutorials",
       "url": "https://github.com/nlintz/TensorFlow-Tutorials",
-      "description": "Public GitHub software project in Artificial Intelligence.",
-      "github_description": "",
+      "description": "Simple tutorials using Google's TensorFlow Framework",
+      "github_description": "Simple tutorials using Google's TensorFlow Framework",
       "category": "Artificial Intelligence",
       "topics": [
         "open-source"
@@ -4282,7 +5934,11 @@
       "aip_tags": [
         "open-source"
       ],
-      "languages": [],
+      "languages": [
+        "Jupyter Notebook",
+        "Python",
+        "Shell"
+      ],
       "license": {
         "spdx_id": "Unknown",
         "name": "Unknown"
@@ -4292,6 +5948,18 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 6036,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Jupyter Notebook": 483773,
+        "Python": 30562,
+        "Shell": 322
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2015-11-10T23:02:28Z",
+      "pushed_at": "2023-08-20T07:32:57Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -4307,8 +5975,8 @@
       "repository_id": 61993351,
       "name": "TensorFlow-Tutorials",
       "url": "https://github.com/Hvass-Labs/TensorFlow-Tutorials",
-      "description": "Public GitHub software project in Artificial Intelligence.",
-      "github_description": "",
+      "description": "TensorFlow Tutorials with YouTube Videos",
+      "github_description": "TensorFlow Tutorials with YouTube Videos",
       "category": "Artificial Intelligence",
       "topics": [
         "deep-learning",
@@ -4322,7 +5990,10 @@
         "machine-learning",
         "neural-network",
         "python-notebook",
-        "reinforcement-learning"
+        "reinforcement-learning",
+        "tensorflow",
+        "tutorial",
+        "youtube"
       ],
       "aip_tags": [
         "deep-learning",
@@ -4331,16 +6002,30 @@
         "python-notebook",
         "reinforcement-learning"
       ],
-      "languages": [],
+      "languages": [
+        "Jupyter Notebook",
+        "Python"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-06T17:14:48Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 9271,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Jupyter Notebook": 48359547,
+        "Python": 182664
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2016-06-26T14:43:21Z",
+      "pushed_at": "2021-01-15T20:20:02Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -4356,8 +6041,8 @@
       "repository_id": 86115145,
       "name": "TensorFlow-World",
       "url": "https://github.com/astorfi/TensorFlow-World",
-      "description": "Public GitHub software project in Artificial Intelligence.",
-      "github_description": "",
+      "description": ":earth_americas: Simple and ready-to-use tutorials for TensorFlow",
+      "github_description": ":earth_americas: Simple and ready-to-use tutorials for TensorFlow",
       "category": "Artificial Intelligence",
       "topics": [
         "computer-vision",
@@ -4371,7 +6056,8 @@
         "deep-learning",
         "machine-learning",
         "neural-network",
-        "python"
+        "python",
+        "tensorflow"
       ],
       "aip_tags": [
         "computer-vision",
@@ -4380,16 +6066,32 @@
         "neural-network",
         "python"
       ],
-      "languages": [],
+      "languages": [
+        "Jupyter Notebook",
+        "Python",
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-06T18:16:13Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 4483,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Jupyter Notebook": 101370,
+        "Python": 104326,
+        "Shell": 1839
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2017-03-24T22:19:05Z",
+      "pushed_at": "2020-12-23T00:18:21Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -4405,8 +6107,8 @@
       "repository_id": 59926168,
       "name": "TensorFlow_Exercises",
       "url": "https://github.com/terryum/TensorFlow_Exercises",
-      "description": "Public GitHub software project in Artificial Intelligence.",
-      "github_description": "",
+      "description": "The codes I made while I practiced various TensorFlow examples",
+      "github_description": "The codes I made while I practiced various TensorFlow examples",
       "category": "Artificial Intelligence",
       "topics": [
         "open-source"
@@ -4417,7 +6119,9 @@
       "aip_tags": [
         "open-source"
       ],
-      "languages": [],
+      "languages": [
+        "Jupyter Notebook"
+      ],
       "license": {
         "spdx_id": "Unknown",
         "name": "Unknown"
@@ -4427,6 +6131,16 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 607,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Jupyter Notebook": 65736
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2016-05-29T04:24:20Z",
+      "pushed_at": "2019-05-14T16:45:45Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -4442,8 +6156,8 @@
       "repository_id": 53764752,
       "name": "tensorflow_hmm",
       "url": "https://github.com/dwiel/tensorflow_hmm",
-      "description": "Public GitHub software project in Artificial Intelligence.",
-      "github_description": "",
+      "description": "A tensorflow implementation of an HMM layer",
+      "github_description": "A tensorflow implementation of an HMM layer",
       "category": "Artificial Intelligence",
       "topics": [
         "hmm",
@@ -4463,16 +6177,30 @@
         "tensorflow-hmm",
         "viterbi"
       ],
-      "languages": [],
+      "languages": [
+        "Jupyter Notebook",
+        "Python"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
       },
       "status": "active",
       "added_at": "2026-12-07T15:22:59Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 284,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Jupyter Notebook": 1004093,
+        "Python": 24892
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2016-03-13T03:00:15Z",
+      "pushed_at": "2018-01-23T18:11:27Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -4488,8 +6216,8 @@
       "repository_id": 50972789,
       "name": "tensorflow_tutorials",
       "url": "https://github.com/pkmital/tensorflow_tutorials",
-      "description": "Public GitHub software project in Artificial Intelligence.",
-      "github_description": "",
+      "description": "From the basics to slightly more interesting applications of Tensorflow",
+      "github_description": "From the basics to slightly more interesting applications of Tensorflow",
       "category": "Artificial Intelligence",
       "topics": [
         "open-source"
@@ -4500,16 +6228,30 @@
       "aip_tags": [
         "open-source"
       ],
-      "languages": [],
+      "languages": [
+        "Jupyter Notebook",
+        "Python"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "NOASSERTION",
+        "name": "Other"
       },
       "status": "active",
       "added_at": "2026-12-06T17:14:48Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 5665,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Jupyter Notebook": 733576,
+        "Python": 63211
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2016-02-03T04:01:40Z",
+      "pushed_at": "2021-12-11T20:54:51Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -4525,8 +6267,8 @@
       "repository_id": 60626727,
       "name": "TensorLayer",
       "url": "https://github.com/tensorlayer/TensorLayer",
-      "description": "Public GitHub software project in Artificial Intelligence.",
-      "github_description": "",
+      "description": "Deep Learning and Reinforcement Learning Library for Scientists and Engineers ",
+      "github_description": "Deep Learning and Reinforcement Learning Library for Scientists and Engineers ",
       "category": "Artificial Intelligence",
       "topics": [
         "a3c",
@@ -4540,7 +6282,18 @@
         "artificial-intelligence",
         "chatbot",
         "deep-learning",
-        "dqn"
+        "dqn",
+        "gan",
+        "google",
+        "imagenet",
+        "neural-network",
+        "object-detection",
+        "python",
+        "reinforcement-learning",
+        "tensorflow",
+        "tensorflow-tutorial",
+        "tensorflow-tutorials",
+        "tensorlayer"
       ],
       "aip_tags": [
         "a3c",
@@ -4549,16 +6302,36 @@
         "deep-learning",
         "dqn"
       ],
-      "languages": [],
+      "languages": [
+        "Batchfile",
+        "Dockerfile",
+        "Makefile",
+        "Python",
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "NOASSERTION",
+        "name": "Other"
       },
       "status": "active",
       "added_at": "2026-12-12T08:22:20Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 7382,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Batchfile": 121,
+        "Dockerfile": 2044,
+        "Makefile": 715,
+        "Python": 1470548,
+        "Shell": 2423
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2016-06-07T15:55:16Z",
+      "pushed_at": "2023-02-18T07:58:21Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -4574,8 +6347,8 @@
       "repository_id": 72644375,
       "name": "text-to-image",
       "url": "https://github.com/zsdonghao/text-to-image",
-      "description": "Public GitHub software project in Artificial Intelligence.",
-      "github_description": "",
+      "description": "Generative Adversarial Text to Image Synthesis / Please Star -->",
+      "github_description": "Generative Adversarial Text to Image Synthesis / Please Star -->",
       "category": "Artificial Intelligence",
       "topics": [
         "gan",
@@ -4595,7 +6368,9 @@
         "tensorlayer",
         "text-to-image"
       ],
-      "languages": [],
+      "languages": [
+        "Python"
+      ],
       "license": {
         "spdx_id": "Unknown",
         "name": "Unknown"
@@ -4605,6 +6380,16 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 597,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Python": 579804
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2016-11-02T13:50:16Z",
+      "pushed_at": "2021-01-22T07:11:25Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -4620,28 +6405,72 @@
       "repository_id": 620363420,
       "name": "timefold-solver",
       "url": "https://github.com/TimefoldAI/timefold-solver",
-      "description": "Public GitHub software project in Artificial Intelligence.",
-      "github_description": "",
+      "description": "The open source Solver AI for Java and Kotlin to optimize scheduling and routing. Solve the vehicle routing problem, employee rostering, task assignment, maintenance scheduling and other planning problems.",
+      "github_description": "The open source Solver AI for Java and Kotlin to optimize scheduling and routing. Solve the vehicle routing problem, employee rostering, task assignment, maintenance scheduling and other planning problems.",
       "category": "Artificial Intelligence",
       "topics": [
         "open-source"
       ],
       "github_topics": [
-        "open-source"
+        "ai",
+        "artificial-intelligence",
+        "constraint-programming",
+        "constraint-solver",
+        "cvrp",
+        "employee-scheduling",
+        "java",
+        "kotlin",
+        "maintenance-scheduling",
+        "operations-research",
+        "optimization-algorithms",
+        "planning-algorithms",
+        "resource-allocation",
+        "solver",
+        "solver-library",
+        "vehicle-routing",
+        "vehicle-routing-problem",
+        "vrp",
+        "vrptw"
       ],
       "aip_tags": [
-        "open-source"
+        "ai",
+        "artificial-intelligence",
+        "constraint-programming",
+        "constraint-solver",
+        "cvrp"
       ],
-      "languages": [],
+      "languages": [
+        "CSS",
+        "Fluent",
+        "FreeMarker",
+        "Java",
+        "JavaScript",
+        "XSLT"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
       },
       "status": "active",
       "added_at": "2026-12-06T08:17:25Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 1901,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "CSS": 3095,
+        "Fluent": 240,
+        "FreeMarker": 82000,
+        "Java": 18907198,
+        "JavaScript": 24575,
+        "XSLT": 775
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2023-03-28T14:33:35Z",
+      "pushed_at": "2026-12-10T18:00:57Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.0",
@@ -4685,8 +6514,11 @@
         "rag"
       ],
       "aip_tags": [
-        "library",
-        "open-source"
+        "a2a",
+        "a2a-protocol",
+        "ag-ui",
+        "agent",
+        "agent-framework"
       ],
       "languages": [
         "Dockerfile",
@@ -4705,6 +6537,21 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 1963,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Dockerfile": 427,
+        "Go": 39286079,
+        "HTML": 789,
+        "JavaScript": 172222,
+        "Python": 71566,
+        "Shell": 30514
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2025-05-14T13:51:35Z",
+      "pushed_at": "2026-12-11T16:25:18Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "avelino/awesome-go",
@@ -4720,8 +6567,8 @@
       "repository_id": 625612711,
       "name": "turbopilot",
       "url": "https://github.com/ravenscroftj/turbopilot",
-      "description": "Public GitHub software project in Artificial Intelligence.",
-      "github_description": "",
+      "description": "Turbopilot is an open source large-language-model based code completion engine that runs locally on CPU",
+      "github_description": "Turbopilot is an open source large-language-model based code completion engine that runs locally on CPU",
       "category": "Artificial Intelligence",
       "topics": [
         "code-completion",
@@ -4741,16 +6588,34 @@
         "language-model",
         "machine-learning"
       ],
-      "languages": [],
+      "languages": [
+        "C++",
+        "CMake",
+        "Python",
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "BSD-3-Clause",
+        "name": "BSD 3-Clause \"New\" or \"Revised\" License"
       },
       "status": "active",
       "added_at": "2026-12-12T08:37:21Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 3756,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "C++": 549468,
+        "CMake": 2793,
+        "Python": 9604,
+        "Shell": 181
+      },
+      "languages_bytes": null,
+      "archived": true,
+      "created_at": "2023-04-09T16:46:33Z",
+      "pushed_at": "2023-09-30T08:16:59Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -4766,8 +6631,8 @@
       "repository_id": 76729432,
       "name": "Unsup-Im2Im",
       "url": "https://github.com/zsdonghao/Unsup-Im2Im",
-      "description": "Public GitHub software project in Artificial Intelligence.",
-      "github_description": "",
+      "description": "Unsupervised Image to Image Translation with Generative Adversarial Networks",
+      "github_description": "Unsupervised Image to Image Translation with Generative Adversarial Networks",
       "category": "Artificial Intelligence",
       "topics": [
         "deep-learning",
@@ -4781,7 +6646,8 @@
         "gan",
         "generative-adversarial-network",
         "image-to-image",
-        "tensorflow"
+        "tensorflow",
+        "tensorlayer"
       ],
       "aip_tags": [
         "deep-learning",
@@ -4790,7 +6656,9 @@
         "image-to-image",
         "tensorflow"
       ],
-      "languages": [],
+      "languages": [
+        "Python"
+      ],
       "license": {
         "spdx_id": "Unknown",
         "name": "Unknown"
@@ -4800,6 +6668,16 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 72,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Python": 490506
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2016-12-17T14:46:12Z",
+      "pushed_at": "2020-07-19T03:13:26Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -4844,7 +6722,11 @@
         "websocket"
       ],
       "aip_tags": [
-        "open-source"
+        "ai-ivr",
+        "audio-streaming",
+        "conversational-ai",
+        "generative-ai",
+        "ivr-application"
       ],
       "languages": [
         "Dockerfile",
@@ -4865,6 +6747,23 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 4,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Dockerfile": 588,
+        "Go": 927247,
+        "HTML": 14485,
+        "JavaScript": 57403,
+        "MDX": 124515,
+        "Makefile": 1362,
+        "PowerShell": 3547,
+        "Shell": 3163
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2026-02-10T15:41:37Z",
+      "pushed_at": "2026-06-15T14:31:33Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "avelino/awesome-go",
@@ -4880,8 +6779,8 @@
       "repository_id": 55826596,
       "name": "Weakly_detector",
       "url": "https://github.com/jazzsaxmafia/Weakly_detector",
-      "description": "Public GitHub software project in Artificial Intelligence.",
-      "github_description": "",
+      "description": "Tensorflow implementation of \"Learning Deep Features for Discriminative Localization\"",
+      "github_description": "Tensorflow implementation of \"Learning Deep Features for Discriminative Localization\"",
       "category": "Artificial Intelligence",
       "topics": [
         "open-source"
@@ -4892,7 +6791,10 @@
       "aip_tags": [
         "open-source"
       ],
-      "languages": [],
+      "languages": [
+        "Jupyter Notebook",
+        "Python"
+      ],
       "license": {
         "spdx_id": "Unknown",
         "name": "Unknown"
@@ -4902,6 +6804,17 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 361,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Jupyter Notebook": 1909191,
+        "Python": 22931
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2016-04-09T04:51:08Z",
+      "pushed_at": "2017-07-29T16:58:03Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -4947,8 +6860,11 @@
         "web-search"
       ],
       "aip_tags": [
-        "frontend",
-        "web"
+        "ai",
+        "ai-agent",
+        "anti-hallucination",
+        "bibliography",
+        "citation-verification"
       ],
       "languages": [
         "CSS",
@@ -4970,6 +6886,24 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 106,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "CSS": 13891,
+        "Dockerfile": 1610,
+        "Go": 5507082,
+        "HTML": 373539,
+        "Makefile": 14210,
+        "Nix": 6717,
+        "PowerShell": 4910,
+        "Python": 345396,
+        "Shell": 133781
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2026-05-18T14:27:02Z",
+      "pushed_at": "2026-12-07T21:24:31Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "avelino/awesome-go",
@@ -4985,8 +6919,8 @@
       "repository_id": 47870132,
       "name": "write-rnn-tensorflow",
       "url": "https://github.com/hardmaru/write-rnn-tensorflow",
-      "description": "Public GitHub software project in Artificial Intelligence.",
-      "github_description": "",
+      "description": "Generative Handwriting using LSTM Mixture Density Network with TensorFlow",
+      "github_description": "Generative Handwriting using LSTM Mixture Density Network with TensorFlow",
       "category": "Artificial Intelligence",
       "topics": [
         "open-source"
@@ -4997,7 +6931,10 @@
       "aip_tags": [
         "open-source"
       ],
-      "languages": [],
+      "languages": [
+        "Python",
+        "Shell"
+      ],
       "license": {
         "spdx_id": "Unknown",
         "name": "Unknown"
@@ -5007,6 +6944,17 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 701,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Python": 34968,
+        "Shell": 181
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2015-12-12T08:12:18Z",
+      "pushed_at": "2018-02-10T08:17:23Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -5050,7 +6998,11 @@
         "zenflow"
       ],
       "aip_tags": [
-        "open-source"
+        "agent-orchestration",
+        "ai-agent",
+        "ai-agents",
+        "ci-cd",
+        "dag"
       ],
       "languages": [
         "Dockerfile",
@@ -5067,6 +7019,19 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 59,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Dockerfile": 2920,
+        "Go": 2413698,
+        "JavaScript": 4224,
+        "Shell": 16322
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2026-05-07T23:22:11Z",
+      "pushed_at": "2026-11-02T12:26:39Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "avelino/awesome-go",

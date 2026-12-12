@@ -10,7 +10,7 @@ AIP is a free, international directory for independent software projects hosted 
 
 **The Windows Control Center is a local application. It is not published as a download.**
 
-**Application candidate: 1.1.7 (local only; no Windows binary uploaded).** The working catalog snapshot includes Living Planet AI Simulation. The Control Center source and executable remain local. Intelligent Search 1.5.0 is under development; it has not been released.
+**Application candidate: 1.1.7 (local only; no Windows binary uploaded).** The working catalog snapshot includes Living Planet AI Simulation. The Control Center source and executable remain local. The public website includes the current browser-side search and Project Universe pages; full AIP 1.5.0 acceptance is still in progress, and no Windows binary is published.
 
 | Resource | Link |
 |---|---|
@@ -20,6 +20,8 @@ AIP is a free, international directory for independent software projects hosted 
 | Machine-readable catalog files | [`data/catalog/`](data/catalog/) |
 | Direct catalog format and migration | [docs/DIRECT_CATALOG.md](docs/DIRECT_CATALOG.md) |
 | Catalog status | [docs/IMPLEMENTATION_STATUS.md](docs/IMPLEMENTATION_STATUS.md) |
+| Project Universe | [Open the 3D catalog](https://tpecka180.github.io/awesome-indie-projects/universe.html) · [implementation and measurements](docs/PROJECT_UNIVERSE.md) |
+| Search engine | [implementation and remaining release gates](docs/AIP_SEARCH_ENGINE_1.5.0.md) |
 | Developer | [TPECKA180 official website](https://tpecka180.github.io/TPECKA180/) |
 
 ## What belongs in the catalog?
@@ -45,7 +47,7 @@ Developers may choose to display an AIP badge after a listing is live. It is nev
 <!-- AIP:STATS:START -->
 - Projects in the canonical catalog: **1004**.
 - Categories represented: **18**.
-- Catalog snapshot timestamp: `2026-12-12T08:37:36Z`.
+- Catalog snapshot timestamp: `2026-12-12T12:50:18Z`.
 - Machine-readable data: [`data/catalog/projects.json`](data/catalog/projects.json), [direct manifest](data/catalog/direct/manifest.json), [search and facet indexes](data/catalog/direct/indexes/).
 <!-- AIP:STATS:END -->
 

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T08:37:36Z",
+  "generated_at": "2026-12-12T12:50:18Z",
   "category": "Hardware and Embedded",
   "offset": 0,
   "count": 6,
@@ -35,6 +35,18 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 14788,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Dockerfile": 4217,
+        "Rust": 844604,
+        "Shell": 1146
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2013-11-15T20:45:40Z",
+      "pushed_at": "2026-08-11T15:27:34Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "apsdehal/awesome-ctf",
@@ -50,8 +62,8 @@
       "repository_id": 40675321,
       "name": "gb-hardware",
       "url": "https://github.com/Gekkio/gb-hardware",
-      "description": "Public GitHub software project in Hardware and Embedded.",
-      "github_description": "",
+      "description": "Game Boy -related custom hardware by gekkio",
+      "github_description": "Game Boy -related custom hardware by gekkio",
       "category": "Hardware and Embedded",
       "topics": [
         "game-boy-hardware",
@@ -74,16 +86,28 @@
         "kicad",
         "kicad-schematics"
       ],
-      "languages": [],
+      "languages": [
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "CC-BY-4.0",
+        "name": "Creative Commons Attribution 4.0 International"
       },
       "status": "active",
       "added_at": "2026-12-06T17:09:47Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 379,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Shell": 667
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2015-08-13T18:32:45Z",
+      "pushed_at": "2023-07-20T14:50:12Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -99,8 +123,8 @@
       "repository_id": 31287112,
       "name": "gbcam-rev-engineer",
       "url": "https://github.com/AntonioND/gbcam-rev-engineer",
-      "description": "Public GitHub software project in Hardware and Embedded.",
-      "github_description": "",
+      "description": "Tools used to reverse engineer the GB Camera using Arduino UNO.",
+      "github_description": "Tools used to reverse engineer the GB Camera using Arduino UNO.",
       "category": "Hardware and Embedded",
       "topics": [
         "arduino",
@@ -120,16 +144,30 @@
         "gameboy-camera",
         "reverse-engineering"
       ],
-      "languages": [],
+      "languages": [
+        "C",
+        "C++"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "GPL-3.0",
+        "name": "GNU General Public License v3.0"
       },
       "status": "active",
       "added_at": "2026-12-06T17:09:47Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 94,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "C": 31304,
+        "C++": 15844
+      },
+      "languages_bytes": null,
+      "archived": true,
+      "created_at": "2015-02-24T23:16:57Z",
+      "pushed_at": "2026-01-25T02:06:27Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -145,8 +183,8 @@
       "repository_id": 695859627,
       "name": "MariaDB4j",
       "url": "https://github.com/vorburger/MariaDB4j",
-      "description": "Public GitHub software project in Hardware and Embedded.",
-      "github_description": "",
+      "description": "MariaDB Embedded in Java JAR",
+      "github_description": "MariaDB Embedded in Java JAR",
       "category": "Hardware and Embedded",
       "topics": [
         "embedded"
@@ -157,16 +195,32 @@
       "aip_tags": [
         "embedded"
       ],
-      "languages": [],
+      "languages": [
+        "Groovy",
+        "Java",
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
       },
       "status": "active",
       "added_at": "2026-12-06T08:17:25Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 17,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Groovy": 450,
+        "Java": 181319,
+        "Shell": 934
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2023-09-24T13:02:50Z",
+      "pushed_at": "2026-10-18T22:09:04Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.0",
@@ -182,8 +236,8 @@
       "repository_id": 855346786,
       "name": "rust-gb",
       "url": "https://github.com/zlfn/rust-gb",
-      "description": "Public GitHub software project in Hardware and Embedded.",
-      "github_description": "",
+      "description": "Write Game Boy programs in Rust",
+      "github_description": "Write Game Boy programs in Rust",
       "category": "Hardware and Embedded",
       "topics": [
         "8-bit",
@@ -197,7 +251,11 @@
         "embedded",
         "game-boy",
         "game-development",
-        "gameboy"
+        "gameboy",
+        "gbdk",
+        "hardware-support",
+        "retro",
+        "rust"
       ],
       "aip_tags": [
         "8-bit",
@@ -206,16 +264,34 @@
         "game-development",
         "gameboy"
       ],
-      "languages": [],
+      "languages": [
+        "Assembly",
+        "Linker Script",
+        "Rust",
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
       },
       "status": "active",
       "added_at": "2026-12-07T15:18:59Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 361,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Assembly": 11155,
+        "Linker Script": 4282,
+        "Rust": 507955,
+        "Shell": 1941
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2024-09-10T18:06:41Z",
+      "pushed_at": "2026-12-05T14:19:44Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -231,8 +307,8 @@
       "repository_id": 42341942,
       "name": "smart-mirror",
       "url": "https://github.com/evancohen/smart-mirror",
-      "description": "Public GitHub software project in Hardware and Embedded.",
-      "github_description": "",
+      "description": "The fairest of them all. A DIY voice controlled smart mirror with IoT integration.",
+      "github_description": "The fairest of them all. A DIY voice controlled smart mirror with IoT integration.",
       "category": "Hardware and Embedded",
       "topics": [
         "diy",
@@ -255,7 +331,12 @@
         "smart-home",
         "voice-control"
       ],
-      "languages": [],
+      "languages": [
+        "CSS",
+        "HTML",
+        "JavaScript",
+        "Shell"
+      ],
       "license": {
         "spdx_id": "Unknown",
         "name": "Unknown"
@@ -265,6 +346,19 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 2821,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "CSS": 66446,
+        "HTML": 34112,
+        "JavaScript": 198024,
+        "Shell": 35548
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2015-09-12T02:41:53Z",
+      "pushed_at": "2026-12-06T17:34:32Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",

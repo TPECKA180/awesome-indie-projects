@@ -2,61 +2,61 @@
 
 Generated from `data/catalog/projects.json`.
 
-- [graphqurl](https://github.com/hasura/graphqurl) — Developer Tools — Public GitHub software project in Developer Tools.
+- [graphqurl](https://github.com/hasura/graphqurl) — Developer Tools — curl for GraphQL with autocomplete, subscriptions and GraphiQL. Also a dead-simple universal javascript GraphQL client.
 - [graymatter](https://github.com/angelnicolasc/graymatter) — Developer Tools — 30 sec to give your AI agents persistent memory. Reduce 90% token consumption while also maintaining quality.
-- [grok-1](https://github.com/xai-org/grok-1) — Other Software — Public GitHub software project in Other Software.
-- [gruvbox](https://github.com/morhetz/gruvbox) — Other Software — Public GitHub software project in Other Software.
-- [gson](https://github.com/google/gson) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
-- [guice](https://github.com/google/guice) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
+- [grok-1](https://github.com/xai-org/grok-1) — Other Software — Grok open release
+- [gruvbox](https://github.com/morhetz/gruvbox) — Other Software — Retro groove color scheme for Vim
+- [gson](https://github.com/google/gson) — Libraries and Frameworks — A Java serialization/deserialization library to convert Java Objects into JSON and back
+- [guice](https://github.com/google/guice) — Libraries and Frameworks — Guice (pronounced 'juice') is a lightweight dependency injection framework for Java 11 and above, brought to you by Google.
 - [gym\_torcs](https://github.com/ugo-nama-kun/gym_torcs) — Other Software — Public GitHub software project in Other Software.
-- [h2database](https://github.com/h2database/h2database) — Data and Databases — Public GitHub software project in Data and Databases.
+- [h2database](https://github.com/h2database/h2database) — Data and Databases — H2 is an embeddable RDBMS written in Java.
 - [haaukins](https://github.com/aau-network-security/haaukins) — Games — A Highly Accessible and Automated Virtualization Platform for Security Education
 - [hack-the-arch](https://github.com/mcpa-stlouis/hack-the-arch) — Other Software — Welcome to HackTheArch! A free open source scoring server for cyber Capture the Flag competitions!
-- [hapi-graphql](https://github.com/SimonDegraeve/hapi-graphql) — Other Software — Public GitHub software project in Other Software.
-- [hapi-plugin-graphiql](https://github.com/rse/hapi-plugin-graphiql) — Other Software — Public GitHub software project in Other Software.
-- [has](https://github.com/kdabir/has) — Developer Tools — Public GitHub software project in Developer Tools.
-- [hash-smith](https://github.com/bluuewhale/hash-smith) — Other Software — Public GitHub software project in Other Software.
+- [hapi-graphql](https://github.com/SimonDegraeve/hapi-graphql) — Other Software — Create a GraphQL HTTP server with Hapi.
+- [hapi-plugin-graphiql](https://github.com/rse/hapi-plugin-graphiql) — Other Software — HAPI plugin for GraphiQL integration
+- [has](https://github.com/kdabir/has) — Developer Tools — ✅ checks presence of various command line tools and their versions on the path
+- [hash-smith](https://github.com/bluuewhale/hash-smith) — Other Software — Fast & memory efficient hash tables for Java
 - [hash\_extender](https://github.com/iagox86/hash_extender) — Other Software — Public GitHub software project in Other Software.
-- [haze](https://github.com/chrisbanes/haze) — Other Software — Public GitHub software project in Other Software.
-- [hello-world-javascript-action](https://github.com/actions/hello-world-javascript-action) — Other Software — Public GitHub software project in Other Software.
-- [Herd](https://github.com/russss/Herd) — Operating Systems — Public GitHub software project in Operating Systems.
-- [hhighlighter](https://github.com/paoloantinori/hhighlighter) — Other Software — Public GitHub software project in Other Software.
-- [hierarchical-attention-networks](https://github.com/qtuantruong/hierarchical-attention-networks) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
-- [highway-cnn](https://github.com/fomorians/highway-cnn) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
-- [HikariCP](https://github.com/brettwooldridge/HikariCP) — Other Software — Public GitHub software project in Other Software.
+- [haze](https://github.com/chrisbanes/haze) — Other Software — Background blurring for Compose Multiplatform / Jetpack Compose
+- [hello-world-javascript-action](https://github.com/actions/hello-world-javascript-action) — Other Software — A template to demonstrate how to build a JavaScript action.
+- [Herd](https://github.com/russss/Herd) — Operating Systems — A single-command bittorrent distribution system, based on Twitter's Murder
+- [hhighlighter](https://github.com/paoloantinori/hhighlighter) — Other Software — A command line tool to highlight terms
+- [hierarchical-attention-networks](https://github.com/qtuantruong/hierarchical-attention-networks) — Artificial Intelligence — TensorFlow implementation of the paper "Hierarchical Attention Networks for Document Classification"
+- [highway-cnn](https://github.com/fomorians/highway-cnn) — Artificial Intelligence — Simple convolutional highway networks using TensorFlow.
+- [HikariCP](https://github.com/brettwooldridge/HikariCP) — Other Software — 光 HikariCP・A solid, high-performance, JDBC connection pool at last.
 - [hollywood](https://github.com/anthdm/hollywood) — Other Software — Blazingly fast and light-weight Actor engine written in Golang
-- [Homebrew-Gameboy-Cartridge](https://github.com/dwaq/Homebrew-Gameboy-Cartridge) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
-- [horizon-theme-vscode](https://github.com/jolaleye/horizon-theme-vscode) — Developer Tools — Public GitHub software project in Developer Tools.
+- [Homebrew-Gameboy-Cartridge](https://github.com/dwaq/Homebrew-Gameboy-Cartridge) — Libraries and Frameworks — Eagle library, schematic, and board files for a Homebrew Gameboy Cartridge PCB.
+- [horizon-theme-vscode](https://github.com/jolaleye/horizon-theme-vscode) — Developer Tools — :art: A beautifully warm dual theme for Visual Studio Code
 - [hotplex](https://github.com/hrygo/hotplex) — Artificial Intelligence — HotPlex — Unified access layer for AI Coding Agent.
-- [how2](https://github.com/santinic/how2) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
-- [hr](https://github.com/LuRsT/hr) — Developer Tools — Public GitHub software project in Developer Tools.
-- [hss](https://github.com/six-ddc/hss) — Other Software — Public GitHub software project in Other Software.
-- [hstr](https://github.com/dvorka/hstr) — Developer Tools — Public GitHub software project in Developer Tools.
-- [humanize-text](https://github.com/lynote-ai/humanize-text) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
-- [hyper](https://github.com/vercel/hyper) — Desktop Applications — Public GitHub software project in Desktop Applications.
-- [hyper-fetch](https://github.com/BetterTyped/hyper-fetch) — Data and Databases — Public GitHub software project in Data and Databases.
-- [ical4j](https://github.com/ical4j/ical4j) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
-- [ice](https://github.com/zeroc-ice/ice) — Other Software — Public GitHub software project in Other Software.
+- [how2](https://github.com/santinic/how2) — Artificial Intelligence — AI for the Command Line
+- [hr](https://github.com/LuRsT/hr) — Developer Tools — A horizontal :straight\_ruler: for your terminal
+- [hss](https://github.com/six-ddc/hss) — Other Software — An interactive parallel ssh client featuring autocomplete and asynchronous execution.
+- [hstr](https://github.com/dvorka/hstr) — Developer Tools — Bash and Zsh shell history TUI suggest box - easily view, navigate, search and manage your command history.
+- [humanize-text](https://github.com/lynote-ai/humanize-text) — Artificial Intelligence — Open-source AI humanizer: rewrite AI-generated text into natural, human-sounding prose. LLM rewriting + multi-engine translation, with step-by-step traces. Python CLI, n8n & Docker.
+- [hyper](https://github.com/vercel/hyper) — Desktop Applications — A terminal built on web technologies
+- [hyper-fetch](https://github.com/BetterTyped/hyper-fetch) — Data and Databases — ⚡ Fetching and realtime data exchange framework.
+- [ical4j](https://github.com/ical4j/ical4j) — Libraries and Frameworks — A Java library for parsing and building iCalendar data models
+- [ice](https://github.com/zeroc-ice/ice) — Other Software — All-in-one solution for creating networked applications with RPC, pub/sub, server deployment, and more.
 - [id3v2](https://github.com/n10v/id3v2) — Multimedia — 🎵 ID3 decoding and encoding library for Go
-- [ImageJ](https://github.com/imagej/ImageJ) — Science — Public GitHub software project in Science.
-- [Imitation-Learning-Dagger-Torcs](https://github.com/zsdonghao/Imitation-Learning-Dagger-Torcs) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
-- [immutables](https://github.com/immutables/immutables) — Other Software — Public GitHub software project in Other Software.
+- [ImageJ](https://github.com/imagej/ImageJ) — Science — Public domain software for processing and analyzing scientific images
+- [Imitation-Learning-Dagger-Torcs](https://github.com/zsdonghao/Imitation-Learning-Dagger-Torcs) — Artificial Intelligence — A Simple Example for Imitation Learning with Dataset Aggregation (DAGGER) on Torcs Env
+- [immutables](https://github.com/immutables/immutables) — Other Software — Java annotation processor to create immutable objects and builders, for records too. Sweep boilerplate code under the rug!
 - [immuto](https://github.com/karunarathnad/immuto) — Other Software — Immuto - Java Records-first object mapper.An annotation processor generates type-safe mapper implementations at compile time; the generated code calls each target record's canonical constructor directly - zero runtime reflection, sealed cla
 - [infer](https://github.com/meta/infer) — Other Software — A static analyzer for Java, C, C++, and Objective-C
 - [infinispan](https://github.com/infinispan/infinispan) — Data and Databases — Infinispan is an open source data grid platform and highly scalable NoSQL cloud data store.
-- [ion](https://github.com/redox-os/ion) — Operating Systems — Public GitHub software project in Operating Systems.
-- [ios-mvp-template](https://github.com/onl1ner/ios-mvp-template) — Mobile Applications — Public GitHub software project in Mobile Applications.
-- [ios-project-template](https://github.com/messeb/ios-project-template) — Mobile Applications — Public GitHub software project in Mobile Applications.
-- [iris](https://github.com/kataras/iris) — Web Applications — Public GitHub software project in Web Applications.
-- [iTerm2-Color-Schemes](https://github.com/mbadolato/iTerm2-Color-Schemes) — Other Software — Public GitHub software project in Other Software.
-- [j2objc](https://github.com/google/j2objc) — Mobile Applications — Public GitHub software project in Mobile Applications.
-- [jackson-dataformats-text](https://github.com/FasterXML/jackson-dataformats-text) — Other Software — Public GitHub software project in Other Software.
+- [ion](https://github.com/redox-os/ion) — Operating Systems — Mirror of https://gitlab.redox-os.org/redox-os/ion
+- [ios-mvp-template](https://github.com/onl1ner/ios-mvp-template) — Mobile Applications — 🛠 A flexible and easy template created to speed up the development of your iOS application based on the MVP pattern.
+- [ios-project-template](https://github.com/messeb/ios-project-template) — Mobile Applications — iOS project template with fastlane lanes, Travis CI jobs and GitHub integrations of Codecov, HoundCI for SwiftLint and Danger
+- [iris](https://github.com/kataras/iris) — Web Applications — The fastest HTTP/2 Go Web Framework. New, modern and easy to learn. Fast development with Code you control. Unbeatable cost-performance ratio :rocket:
+- [iTerm2-Color-Schemes](https://github.com/mbadolato/iTerm2-Color-Schemes) — Other Software — Our next-generation, interactive app is currently in beta! Come try it out at terminalthemes.com! Over 1250 terminal color schemes/themes for iTerm, with ports to Terminal, Konsole, PuTTY, Xresources, XRDB, Remmina, Termite, XFCE, Tilda, Fr
+- [j2objc](https://github.com/google/j2objc) — Mobile Applications — A Java to iOS Objective-C translation tool and runtime.
+- [jackson-dataformats-text](https://github.com/FasterXML/jackson-dataformats-text) — Other Software — Uber-project for (some) standard Jackson textual format backends: csv, properties, yaml (xml to be added in future)
 - [jacoco](https://github.com/jacoco/jacoco) — Libraries and Frameworks — :microscope: Java Code Coverage Library
-- [jacop](https://github.com/radsz/jacop) — Other Software — Public GitHub software project in Other Software.
+- [jacop](https://github.com/radsz/jacop) — Other Software — Java Constraint Programming solver
 - [jadx](https://github.com/skylot/jadx) — Mobile Applications — Dex to Java decompiler
 - [jamjet](https://github.com/jamjet-labs/jamjet) — Artificial Intelligence — The open-source safety layer for AI agents — block unsafe tool calls, require approval, enforce budgets, audit, replay.
 - [jansi](https://github.com/fusesource/jansi) — Libraries and Frameworks — Jansi is a small java library that allows you to use ANSI escape sequences to format your console output which works even on windows.
-- [janusgraph](https://github.com/JanusGraph/janusgraph) — Data and Databases — Public GitHub software project in Data and Databases.
+- [janusgraph](https://github.com/JanusGraph/janusgraph) — Data and Databases — JanusGraph: an open-source, distributed graph database
 - [japicmp](https://github.com/siom79/japicmp) — Other Software — Comparison of two versions of a jar archive
 - [jar-cart](https://github.com/Sudhanshu-Ambastha/jar-cart) — Developer Tools — jar-cart, a lightning-fast, no-build Java dependency manager and CLI tool written in Go. Fetch, cache, and run .jar files instantly without Maven or Gradle.
 - [jargo](https://github.com/gojargo/jargo) — Artificial Intelligence — Real-time voice AI agents in Go: WebRTC, phone and LiveKit, STT → LLM → TTS or speech-to-speech, with turn-taking and barge-in. A Go port of Pipecat.
@@ -64,41 +64,41 @@ Generated from `data/catalog/projects.json`.
 - [java-genai](https://github.com/googleapis/java-genai) — Artificial Intelligence — Google Gen AI Java SDK provides an interface for developers to integrate Google's generative models into their Java applications.
 - [java-operator-sdk](https://github.com/operator-framework/java-operator-sdk) — Libraries and Frameworks — Java SDK for building Kubernetes Operators
 - [java-sdk](https://github.com/modelcontextprotocol/java-sdk) — Libraries and Frameworks — The official Java SDK for Model Context Protocol servers and clients. Maintained in collaboration with Spring AI
-- [java-tron](https://github.com/tronprotocol/java-tron) — Other Software — Public GitHub software project in Other Software.
-- [javacc](https://github.com/javacc/javacc) — Other Software — Public GitHub software project in Other Software.
-- [javacv](https://github.com/bytedeco/javacv) — Other Software — Public GitHub software project in Other Software.
+- [java-tron](https://github.com/tronprotocol/java-tron) — Other Software — Java implementation of the Tron whitepaper
+- [javacc](https://github.com/javacc/javacc) — Other Software — JavaCC - a parser generator for building parsers from grammars. It can generate code in Java, C++ and C#.
+- [javacv](https://github.com/bytedeco/javacv) — Other Software — Java interface to OpenCV, FFmpeg, and more
 - [Javadoc-publisher.yml](https://github.com/MathieuSoysal/Javadoc-publisher.yml) — Other Software — Generate Javadoc from your maven/gradle project and deploy it with GitHub Page.
-- [javageci](https://github.com/verhas/javageci) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
-- [javascript-action](https://github.com/actions/javascript-action) — Productivity — Public GitHub software project in Productivity.
+- [javageci](https://github.com/verhas/javageci) — Libraries and Frameworks — Java Code Generation Framework
+- [javascript-action](https://github.com/actions/javascript-action) — Productivity — Create a JavaScript Action with tests, linting, workflow, publishing, and versioning
 - [javassist](https://github.com/jboss-javassist/javassist) — Other Software — Java bytecode engineering toolkit
 - [jbock](https://github.com/jbock-java/jbock) — Other Software — Reflectionless command line parser
 - [jbot](https://github.com/rampatra/jbot) — Other Software — Make Slack and Facebook Bots in Java.
 - [jcommander](https://github.com/cbeust/jcommander) — Libraries and Frameworks — Command line parsing framework for Java
 - [JDA](https://github.com/discord-jda/JDA) — Libraries and Frameworks — Java wrapper for the popular chat & VOIP service: Discord https://discord.com
-- [jdbi](https://github.com/jdbi/jdbi) — Data and Databases — Public GitHub software project in Data and Databases.
-- [jedis](https://github.com/redis/jedis) — Other Software — Public GitHub software project in Other Software.
+- [jdbi](https://github.com/jdbi/jdbi) — Data and Databases — The Jdbi library provides convenient, idiomatic access to relational databases in Java and other JVM technologies such as Kotlin, Clojure or Scala.
+- [jedis](https://github.com/redis/jedis) — Other Software — Redis Java client
 - [jeff](https://github.com/abraithwaite/jeff) — Web Applications — 🍍Jeff provides the simplest way to manage web sessions in Go.
-- [jellybeans.vim](https://github.com/nanotech/jellybeans.vim) — Other Software — Public GitHub software project in Other Software.
+- [jellybeans.vim](https://github.com/nanotech/jellybeans.vim) — Other Software — A colorful, dark color scheme for Vim.
 - [jetcache](https://github.com/alibaba/jetcache) — Libraries and Frameworks — JetCache is a Java cache framework.
-- [jetcd](https://github.com/etcd-io/jetcd) — Other Software — Public GitHub software project in Other Software.
-- [jflex](https://github.com/jflex-de/jflex) — Other Software — Public GitHub software project in Other Software.
+- [jetcd](https://github.com/etcd-io/jetcd) — Other Software — etcd java client
+- [jflex](https://github.com/jflex-de/jflex) — Other Software — The fast scanner generator for Java™ with full Unicode support
 - [JHarmonizer](https://github.com/lemon-ant/JHarmonizer) — Developer Tools — Make Java source layout deterministic: reorder class members safely, keep accessors together, format java-source, and enforce style in CI.
 - [jib](https://github.com/GoogleContainerTools/jib) — Other Software — 🏗 Build container images for your Java applications.
-- [Jinq](https://github.com/my2iu/Jinq) — Other Software — Public GitHub software project in Other Software.
+- [Jinq](https://github.com/my2iu/Jinq) — Other Software — LINQ-style queries for Java 8
 - [jkube](https://github.com/eclipse-jkube/jkube) — Other Software — Build and Deploy java applications on Kubernetes
 - [jline3](https://github.com/jline/jline3) — Developer Tools — JLine is a Java library for handling console input.
 - [jmolecules](https://github.com/xmolecules/jmolecules) — Libraries and Frameworks — Libraries to help developers express architectural abstractions in Java code
-- [joda-beans](https://github.com/JodaOrg/joda-beans) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
+- [joda-beans](https://github.com/JodaOrg/joda-beans) — Libraries and Frameworks — Java library to provide an API for beans and properties.
 - [john](https://github.com/openwall/john) — Other Software — John the Ripper jumbo - advanced offline password cracker, which supports hundreds of hash and cipher types, and runs on many operating systems, CPUs, GPUs, and even some FPGAs
-- [join-monster](https://github.com/join-monster/join-monster) — Data and Databases — Public GitHub software project in Data and Databases.
-- [jollyday](https://github.com/focus-shift/jollyday) — Productivity — Public GitHub software project in Productivity.
-- [jOOQ](https://github.com/jOOQ/jOOQ) — Data and Databases — Public GitHub software project in Data and Databases.
+- [join-monster](https://github.com/join-monster/join-monster) — Data and Databases — A GraphQL to SQL query execution layer for query planning and batch data fetching.
+- [jollyday](https://github.com/focus-shift/jollyday) — Productivity — Jollyday - A worldwide public holidays library
+- [jOOQ](https://github.com/jOOQ/jOOQ) — Data and Databases — jOOQ is the best way to write SQL in Java
 - [jqassistant](https://github.com/jQAssistant/jqassistant) — Other Software — Your Software. Your Structures. Your Rules.
-- [jquick-sql](https://github.com/paohaijiao/jquick-sql) — Data and Databases — Public GitHub software project in Data and Databases.
-- [jsonschema2pojo](https://github.com/joelittlejohn/jsonschema2pojo) — Data and Databases — Public GitHub software project in Data and Databases.
+- [jquick-sql](https://github.com/paohaijiao/jquick-sql) — Data and Databases — JQuick-SQL is a lightweight, open-source SQL parsing tool developed for Java projects, licensed under Apache 2.0. Built based on Grpc, it focuses on efficient and standard SQL syntax parsing, providing reliable basic SQL processing capabili
+- [jsonschema2pojo](https://github.com/joelittlejohn/jsonschema2pojo) — Data and Databases — Generate Java types from JSON or JSON Schema and annotate those types for data-binding with Jackson, Gson, etc
 - [jspecify](https://github.com/jspecify/jspecify) — Mobile Applications — An artifact of fully-specified annotations to power static-analysis checks, beginning with nullness analysis.
-- [jspecify-packageinfo-generator](https://github.com/bcaillard/jspecify-packageinfo-generator) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
+- [jspecify-packageinfo-generator](https://github.com/bcaillard/jspecify-packageinfo-generator) — Libraries and Frameworks — This Maven plugin automatically generates package-info.java files with JSpecify annotations (@NullMarked or @NullUnmarked), helping you manage nullness boundaries in your Java projects without manual boilerplate.
 - [juice-shop-ctf](https://github.com/juice-shop/juice-shop-ctf) — Security and Privacy — Tool to export Juice Shop challenges and hints in data format compatible with CTFd, RootTheBox or FBCTF
-- [jump](https://github.com/gsamokovarov/jump) — Education — Public GitHub software project in Education.
+- [jump](https://github.com/gsamokovarov/jump) — Education — Jump helps you navigate faster by learning your habits. ✌️
 - [jwt](https://github.com/pascaldekloe/jwt) — Web Applications — JSON Web Token library
 - [jwt](https://github.com/cristalhq/jwt) — Web Applications — Safe, simple and fast JSON Web Tokens for Go

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T08:37:36Z",
+  "generated_at": "2026-12-12T12:50:18Z",
   "category": "Web Applications",
   "offset": 0,
   "count": 35,
@@ -9,8 +9,8 @@
       "repository_id": 267619299,
       "name": "activej",
       "url": "https://github.com/activej/activej",
-      "description": "Public GitHub software project in Web Applications.",
-      "github_description": "",
+      "description": "ActiveJ is an alternative Java platform built from the ground up. ActiveJ redefines core, web and high-load programming in Java, providing simplicity, maximum performance and scalability",
+      "github_description": "ActiveJ is an alternative Java platform built from the ground up. ActiveJ redefines core, web and high-load programming in Java, providing simplicity, maximum performance and scalability",
       "category": "Web Applications",
       "topics": [
         "async",
@@ -24,7 +24,14 @@
         "code-generation",
         "dependency-injection",
         "framework",
-        "high-performance"
+        "high-performance",
+        "java",
+        "microservice",
+        "microservices",
+        "rpc",
+        "rpc-framework",
+        "serializer",
+        "web"
       ],
       "aip_tags": [
         "async",
@@ -33,16 +40,40 @@
         "framework",
         "high-performance"
       ],
-      "languages": [],
+      "languages": [
+        "CSS",
+        "Dockerfile",
+        "HTML",
+        "Java",
+        "JavaScript",
+        "Shell",
+        "Svelte"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
       },
       "status": "active",
       "added_at": "2026-12-12T08:26:20Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 999,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "CSS": 361,
+        "Dockerfile": 705,
+        "HTML": 6615,
+        "Java": 7604458,
+        "JavaScript": 1797,
+        "Shell": 55,
+        "Svelte": 21500
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2020-05-28T14:58:00Z",
+      "pushed_at": "2026-01-09T15:56:16Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -58,8 +89,8 @@
       "repository_id": 399171157,
       "name": "authx",
       "url": "https://github.com/yezz123/authx",
-      "description": "Public GitHub software project in Web Applications.",
-      "github_description": "",
+      "description": "Ready-to-use and customizable Authentications and Oauth2 management for FastAPI ✨",
+      "github_description": "Ready-to-use and customizable Authentications and Oauth2 management for FastAPI ✨",
       "category": "Web Applications",
       "topics": [
         "authentification",
@@ -73,7 +104,10 @@
         "authorization",
         "backend",
         "fastapi",
-        "jwt"
+        "jwt",
+        "pydantic",
+        "python",
+        "starlette"
       ],
       "aip_tags": [
         "authentification",
@@ -82,16 +116,30 @@
         "fastapi",
         "jwt"
       ],
-      "languages": [],
+      "languages": [
+        "Python",
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-06T17:20:47Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 1201,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Python": 388673,
+        "Shell": 1526
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2021-08-23T16:18:04Z",
+      "pushed_at": "2026-11-23T23:27:35Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -107,8 +155,8 @@
       "repository_id": 31722200,
       "name": "bdr",
       "url": "https://github.com/2ndQuadrant/bdr",
-      "description": "Public GitHub software project in Web Applications.",
-      "github_description": "",
+      "description": "Bi-Directional Multi-Master Replication (BDR) for PostgreSQL, deprecated, please visit 2ndQuadrant website for latest BDR3",
+      "github_description": "Bi-Directional Multi-Master Replication (BDR) for PostgreSQL, deprecated, please visit 2ndQuadrant website for latest BDR3",
       "category": "Web Applications",
       "topics": [
         "web"
@@ -119,7 +167,16 @@
       "aip_tags": [
         "web"
       ],
-      "languages": [],
+      "languages": [
+        "C",
+        "C++",
+        "Makefile",
+        "PLpgSQL",
+        "Ruby",
+        "Shell",
+        "SQLPL",
+        "TSQL"
+      ],
       "license": {
         "spdx_id": "Unknown",
         "name": "Unknown"
@@ -129,6 +186,23 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 359,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "C": 1540974,
+        "C++": 271,
+        "Makefile": 13816,
+        "PLpgSQL": 184479,
+        "Ruby": 18165,
+        "SQLPL": 12499,
+        "Shell": 14395,
+        "TSQL": 31901
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2015-03-05T16:00:54Z",
+      "pushed_at": "2020-02-20T04:05:19Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -144,8 +218,8 @@
       "repository_id": 887007417,
       "name": "casbin-python-fastapi-casbin-auth",
       "url": "https://github.com/apache/casbin-python-fastapi-casbin-auth",
-      "description": "Public GitHub software project in Web Applications.",
-      "github_description": "",
+      "description": "FastAPI authorization middleware based on PyCasbin",
+      "github_description": "FastAPI authorization middleware based on PyCasbin",
       "category": "Web Applications",
       "topics": [
         "abac",
@@ -159,7 +233,15 @@
         "acl",
         "auth",
         "authorization",
-        "casbin"
+        "casbin",
+        "fastapi",
+        "middleware",
+        "py",
+        "pycasbin",
+        "python",
+        "pythonweb",
+        "rbac",
+        "web"
       ],
       "aip_tags": [
         "abac",
@@ -168,16 +250,28 @@
         "authorization",
         "casbin"
       ],
-      "languages": [],
+      "languages": [
+        "Python"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
       },
       "status": "active",
       "added_at": "2026-12-06T18:22:12Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 26,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Python": 11633
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2024-11-12T02:16:22Z",
+      "pushed_at": "2026-05-19T21:45:18Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -193,8 +287,8 @@
       "repository_id": 137078487,
       "name": "core",
       "url": "https://github.com/vuejs/core",
-      "description": "Public GitHub software project in Web Applications.",
-      "github_description": "",
+      "description": "🖖 Vue.js is a progressive, incrementally-adoptable JavaScript framework for building UI on the web.",
+      "github_description": "🖖 Vue.js is a progressive, incrementally-adoptable JavaScript framework for building UI on the web.",
       "category": "Web Applications",
       "topics": [
         "web"
@@ -205,16 +299,36 @@
       "aip_tags": [
         "web"
       ],
-      "languages": [],
+      "languages": [
+        "CSS",
+        "HTML",
+        "JavaScript",
+        "TypeScript",
+        "Vue"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-06T18:40:13Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 55154,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "CSS": 1369,
+        "HTML": 51019,
+        "JavaScript": 75140,
+        "TypeScript": 4879099,
+        "Vue": 20432
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2018-06-12T13:49:36Z",
+      "pushed_at": "2026-12-12T05:50:25Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -230,8 +344,8 @@
       "repository_id": 1460612,
       "name": "cowboy",
       "url": "https://github.com/ninenines/cowboy",
-      "description": "Public GitHub software project in Web Applications.",
-      "github_description": "",
+      "description": "Small, fast, modern HTTP server for Erlang/OTP.",
+      "github_description": "Small, fast, modern HTTP server for Erlang/OTP.",
       "category": "Web Applications",
       "topics": [
         "cowboy",
@@ -245,7 +359,21 @@
         "erlang",
         "functional",
         "high-performance",
-        "http"
+        "http",
+        "http-server",
+        "http2",
+        "http2-server",
+        "http3",
+        "http3-server",
+        "https",
+        "production-ready",
+        "rest",
+        "web",
+        "web-framework",
+        "websocket",
+        "websocket-server",
+        "websockets",
+        "webtransport"
       ],
       "aip_tags": [
         "cowboy",
@@ -254,16 +382,32 @@
         "high-performance",
         "http"
       ],
-      "languages": [],
+      "languages": [
+        "Erlang",
+        "Makefile",
+        "Python"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "ISC",
+        "name": "ISC License"
       },
       "status": "active",
       "added_at": "2026-12-06T19:06:16Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 7526,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Erlang": 1988066,
+        "Makefile": 5648,
+        "Python": 29
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2011-03-09T19:55:52Z",
+      "pushed_at": "2026-12-10T15:44:41Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -305,6 +449,18 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 39,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "HTML": 2565,
+        "Mako": 494,
+        "Python": 8942
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2016-10-18T06:17:11Z",
+      "pushed_at": "2017-04-15T14:50:00Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "apsdehal/awesome-ctf",
@@ -332,7 +488,6 @@
         "web"
       ],
       "aip_tags": [
-        "frontend",
         "web"
       ],
       "languages": [
@@ -347,6 +502,16 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 1789,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Perl": 42346
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2012-10-23T04:55:18Z",
+      "pushed_at": "2024-07-19T12:49:07Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "apsdehal/awesome-ctf",
@@ -362,8 +527,8 @@
       "repository_id": 234231371,
       "name": "fiber",
       "url": "https://github.com/gofiber/fiber",
-      "description": "Public GitHub software project in Web Applications.",
-      "github_description": "",
+      "description": "⚡️ Express inspired web framework written in Go",
+      "github_description": "⚡️ Express inspired web framework written in Go",
       "category": "Web Applications",
       "topics": [
         "express",
@@ -377,7 +542,17 @@
         "expressjs",
         "fast",
         "fiber",
-        "flexible"
+        "flexible",
+        "framework",
+        "friendly",
+        "go",
+        "golang",
+        "hacktoberfest",
+        "hacktoberfest2020",
+        "nodejs",
+        "performance",
+        "rest-api",
+        "web"
       ],
       "aip_tags": [
         "express",
@@ -386,16 +561,30 @@
         "fiber",
         "flexible"
       ],
-      "languages": [],
+      "languages": [
+        "Go",
+        "Makefile"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-06T19:06:16Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 40469,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Go": 7093049,
+        "Makefile": 2480
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2020-01-16T03:59:20Z",
+      "pushed_at": "2026-12-12T04:01:48Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -440,6 +629,21 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 4380,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Batchfile": 99,
+        "Groovy": 4908,
+        "HTML": 318,
+        "Java": 231704,
+        "JavaScript": 262,
+        "Shell": 82
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2013-08-30T14:44:38Z",
+      "pushed_at": "2026-10-21T22:36:52Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "akullpp/awesome-java",
@@ -455,31 +659,74 @@
       "repository_id": 13753636,
       "name": "generator-jhipster",
       "url": "https://github.com/jhipster/generator-jhipster",
-      "description": "Public GitHub software project in Web Applications.",
-      "github_description": "",
+      "description": "JHipster is a development platform to quickly generate, develop, & deploy modern web applications & microservice architectures.",
+      "github_description": "JHipster is a development platform to quickly generate, develop, & deploy modern web applications & microservice architectures.",
       "category": "Web Applications",
       "topics": [
         "frontend",
         "web"
       ],
       "github_topics": [
-        "frontend",
-        "web"
+        "angular",
+        "cloud",
+        "docker",
+        "generator",
+        "hacktoberfest",
+        "java",
+        "jhipster",
+        "kubernetes",
+        "react",
+        "spring-boot",
+        "webpack",
+        "yeoman-generator"
       ],
       "aip_tags": [
-        "frontend",
-        "web"
+        "angular",
+        "cloud",
+        "docker",
+        "generator",
+        "hacktoberfest"
       ],
-      "languages": [],
+      "languages": [
+        "CSS",
+        "Dockerfile",
+        "EJS",
+        "Java",
+        "JavaScript",
+        "Mustache",
+        "SCSS",
+        "Shell",
+        "TypeScript",
+        "Vue"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
       },
       "status": "active",
       "added_at": "2026-12-06T08:17:25Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 22470,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "CSS": 2645,
+        "Dockerfile": 4815,
+        "EJS": 531443,
+        "Java": 1442117,
+        "JavaScript": 5026,
+        "Mustache": 2338,
+        "SCSS": 37887,
+        "Shell": 20343,
+        "TypeScript": 7844998,
+        "Vue": 157952
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2013-10-21T20:07:22Z",
+      "pushed_at": "2026-12-12T11:08:55Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.0",
@@ -512,10 +759,11 @@
         "jwt-auth"
       ],
       "aip_tags": [
-        "frontend",
-        "library",
-        "open-source",
-        "web"
+        "go-jwt",
+        "golang-jwt",
+        "jws",
+        "jwt",
+        "jwt-auth"
       ],
       "languages": [
         "Go"
@@ -529,6 +777,16 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 3,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Go": 343151
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2025-06-26T17:39:29Z",
+      "pushed_at": "2026-10-02T14:44:41Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "avelino/awesome-go",
@@ -556,7 +814,6 @@
         "web"
       ],
       "aip_tags": [
-        "frontend",
         "web"
       ],
       "languages": [
@@ -571,6 +828,16 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 6632,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Go": 796370
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2014-10-14T20:38:12Z",
+      "pushed_at": "2026-02-11T05:06:29Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "avelino/awesome-go",
@@ -586,8 +853,8 @@
       "repository_id": 38342221,
       "name": "graphql-spec",
       "url": "https://github.com/graphql/graphql-spec",
-      "description": "Public GitHub software project in Web Applications.",
-      "github_description": "",
+      "description": "GraphQL is a query language and execution engine tied to any backend service.",
+      "github_description": "GraphQL is a query language and execution engine tied to any backend service.",
       "category": "Web Applications",
       "topics": [
         "web"
@@ -598,16 +865,32 @@
       "aip_tags": [
         "web"
       ],
-      "languages": [],
+      "languages": [
+        "CSS",
+        "HTML",
+        "JavaScript"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "NOASSERTION",
+        "name": "Other"
       },
       "status": "active",
       "added_at": "2026-12-06T12:57:39Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 14597,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "CSS": 46139,
+        "HTML": 5130351,
+        "JavaScript": 14153
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2015-07-01T01:26:56Z",
+      "pushed_at": "2026-12-08T15:47:03Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -623,8 +906,8 @@
       "repository_id": 50709152,
       "name": "iris",
       "url": "https://github.com/kataras/iris",
-      "description": "Public GitHub software project in Web Applications.",
-      "github_description": "",
+      "description": "The fastest HTTP/2 Go Web Framework. New, modern and easy to learn. Fast development with Code you control. Unbeatable cost-performance ratio :rocket:",
+      "github_description": "The fastest HTTP/2 Go Web Framework. New, modern and easy to learn. Fast development with Code you control. Unbeatable cost-performance ratio :rocket:",
       "category": "Web Applications",
       "topics": [
         "dependency-injection",
@@ -638,7 +921,11 @@
         "go",
         "golang",
         "http2",
-        "iris"
+        "iris",
+        "mvc",
+        "sessions",
+        "web-framework",
+        "websocket"
       ],
       "aip_tags": [
         "dependency-injection",
@@ -647,16 +934,30 @@
         "http2",
         "iris"
       ],
-      "languages": [],
+      "languages": [
+        "Go",
+        "HTML"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "BSD-3-Clause",
+        "name": "BSD 3-Clause \"New\" or \"Revised\" License"
       },
       "status": "active",
       "added_at": "2026-12-12T08:26:20Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 25546,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Go": 4745859,
+        "HTML": 4598
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2016-01-30T04:36:48Z",
+      "pushed_at": "2026-12-01T04:20:08Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -692,8 +993,11 @@
         "web-sessions"
       ],
       "aip_tags": [
-        "frontend",
-        "web"
+        "cookie",
+        "csrf-protection",
+        "go",
+        "golang",
+        "http"
       ],
       "languages": [
         "Dockerfile",
@@ -709,6 +1013,18 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 270,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Dockerfile": 154,
+        "Go": 32877,
+        "Makefile": 932
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2018-08-02T19:31:23Z",
+      "pushed_at": "2025-01-23T02:09:23Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "avelino/awesome-go",
@@ -750,10 +1066,11 @@
         "rsa-signature"
       ],
       "aip_tags": [
-        "frontend",
-        "library",
-        "open-source",
-        "web"
+        "bearer-authentication",
+        "bearer-authorization",
+        "bearer-tokens",
+        "ecdsa",
+        "ed25519"
       ],
       "languages": [
         "Go"
@@ -767,6 +1084,16 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 360,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Go": 154111
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2018-03-21T11:59:53Z",
+      "pushed_at": "2023-04-29T11:29:18Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "avelino/awesome-go",
@@ -803,8 +1130,11 @@
         "jwt-token"
       ],
       "aip_tags": [
-        "frontend",
-        "web"
+        "dependency-free",
+        "go",
+        "golang",
+        "golang-library",
+        "jose"
       ],
       "languages": [
         "Go"
@@ -818,6 +1148,16 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 687,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Go": 87352
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2019-07-20T18:14:58Z",
+      "pushed_at": "2025-06-22T11:29:01Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "avelino/awesome-go",
@@ -845,7 +1185,6 @@
         "web"
       ],
       "aip_tags": [
-        "frontend",
         "web"
       ],
       "languages": [
@@ -860,6 +1199,16 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 237,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Go": 117000
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2016-07-05T23:31:43Z",
+      "pushed_at": "2021-08-01T23:03:58Z",
       "verification_status": "Discovered",
       "provenance": {
         "source_repository": "avelino/awesome-go",
@@ -875,8 +1224,8 @@
       "repository_id": 1169083512,
       "name": "llvm-z80",
       "url": "https://github.com/llvm-z80/llvm-z80",
-      "description": "Public GitHub software project in Web Applications.",
-      "github_description": "",
+      "description": "An LLVM backend implementation targeting the Zilog Z80 processor",
+      "github_description": "An LLVM backend implementation targeting the Zilog Z80 processor",
       "category": "Web Applications",
       "topics": [
         "web"
@@ -887,16 +1236,138 @@
       "aip_tags": [
         "web"
       ],
-      "languages": [],
+      "languages": [
+        "AMPL",
+        "AppleScript",
+        "Assembly",
+        "Awk",
+        "Batchfile",
+        "C",
+        "C++",
+        "CMake",
+        "Cool",
+        "CSS",
+        "Cuda",
+        "Dockerfile",
+        "DTrace",
+        "Emacs Lisp",
+        "FIRRTL",
+        "Fortran",
+        "GDB",
+        "Go Template",
+        "Groovy",
+        "HIP",
+        "HLSL",
+        "HTML",
+        "JavaScript",
+        "Jupyter Notebook",
+        "Limbo",
+        "Linker Script",
+        "LLVM",
+        "LLVM TableGen",
+        "Lua",
+        "M",
+        "Makefile",
+        "MATLAB",
+        "Mercury",
+        "MLIR",
+        "Mustache",
+        "NASL",
+        "Nix",
+        "Objective-C",
+        "Objective-C++",
+        "OCaml",
+        "Pawn",
+        "Perl",
+        "PHP",
+        "POV-Ray SDL",
+        "Python",
+        "Roff",
+        "RPC",
+        "Rust",
+        "Shell",
+        "Starlark",
+        "Swift",
+        "SWIG",
+        "TeX",
+        "TypeScript",
+        "Vim Script",
+        "Wolfram Language"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "NOASSERTION",
+        "name": "Other"
       },
       "status": "active",
       "added_at": "2026-12-06T18:56:14Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 88,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "AMPL": 2065,
+        "AppleScript": 1429,
+        "Assembly": 219676966,
+        "Awk": 127345,
+        "Batchfile": 55924,
+        "C": 227772256,
+        "C++": 575625010,
+        "CMake": 5518123,
+        "CSS": 66117,
+        "Cool": 5401,
+        "Cuda": 1755139,
+        "DTrace": 334,
+        "Dockerfile": 21896,
+        "Emacs Lisp": 68498,
+        "FIRRTL": 6480547,
+        "Fortran": 15721105,
+        "GDB": 8450,
+        "Go Template": 1848,
+        "Groovy": 34460,
+        "HIP": 1775839,
+        "HLSL": 4390040,
+        "HTML": 2339355,
+        "JavaScript": 294866,
+        "Jupyter Notebook": 72939,
+        "LLVM": 835237526,
+        "LLVM TableGen": 45978636,
+        "Limbo": 306,
+        "Linker Script": 5122,
+        "Lua": 13065,
+        "M": 9218,
+        "MATLAB": 6378,
+        "MLIR": 34530306,
+        "Makefile": 120016,
+        "Mercury": 14,
+        "Mustache": 38258,
+        "NASL": 35217,
+        "Nix": 7135,
+        "OCaml": 340429,
+        "Objective-C": 4552392,
+        "Objective-C++": 1257379,
+        "PHP": 64,
+        "POV-Ray SDL": 861,
+        "Pawn": 85606,
+        "Perl": 183797,
+        "Python": 16494270,
+        "RPC": 28,
+        "Roff": 60797,
+        "Rust": 73269,
+        "SWIG": 418018,
+        "Shell": 263584,
+        "Starlark": 2196255,
+        "Swift": 4002,
+        "TeX": 2141,
+        "TypeScript": 124052,
+        "Vim Script": 29291,
+        "Wolfram Language": 1985
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2026-02-28T06:36:05Z",
+      "pushed_at": "2026-12-10T08:51:44Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -912,8 +1383,8 @@
       "repository_id": 12895517,
       "name": "loop-drop-app",
       "url": "https://github.com/mmckegg/loop-drop-app",
-      "description": "Public GitHub software project in Web Applications.",
-      "github_description": "",
+      "description": "[unmaintained] MIDI looper, modular synth and sampler app built using Web Audio and Web MIDI APIs",
+      "github_description": "[unmaintained] MIDI looper, modular synth and sampler app built using Web Audio and Web MIDI APIs",
       "category": "Web Applications",
       "topics": [
         "web"
@@ -924,7 +1395,12 @@
       "aip_tags": [
         "web"
       ],
-      "languages": [],
+      "languages": [
+        "CSS",
+        "EJS",
+        "HTML",
+        "JavaScript"
+      ],
       "license": {
         "spdx_id": "Unknown",
         "name": "Unknown"
@@ -934,6 +1410,19 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 834,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "CSS": 106,
+        "EJS": 96160,
+        "HTML": 105,
+        "JavaScript": 687197
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2013-09-17T13:12:34Z",
+      "pushed_at": "2022-12-07T18:48:50Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -949,28 +1438,50 @@
       "repository_id": 183214896,
       "name": "modality",
       "url": "https://github.com/arkanovicz/modality",
-      "description": "Public GitHub software project in Web Applications.",
-      "github_description": "",
+      "description": "Model Layer Implementation for a J2EE Pull MVC WebApp",
+      "github_description": "Model Layer Implementation for a J2EE Pull MVC WebApp",
       "category": "Web Applications",
       "topics": [
         "web"
       ],
       "github_topics": [
-        "web"
+        "j2ee",
+        "mvc",
+        "orm",
+        "velocity"
       ],
       "aip_tags": [
-        "web"
+        "j2ee",
+        "mvc",
+        "orm",
+        "velocity"
       ],
-      "languages": [],
+      "languages": [
+        "Java",
+        "Python",
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
       },
       "status": "active",
       "added_at": "2026-12-06T08:17:25Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 19,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Java": 878766,
+        "Python": 1145,
+        "Shell": 46
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2019-04-24T11:27:54Z",
+      "pushed_at": "2026-06-26T15:05:01Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.0",
@@ -986,8 +1497,8 @@
       "repository_id": 39651569,
       "name": "new-moon",
       "url": "https://github.com/taniarascia/new-moon",
-      "description": "Public GitHub software project in Web Applications.",
-      "github_description": "",
+      "description": "🌙 ‎ The optimized dark theme for web development.",
+      "github_description": "🌙 ‎ The optimized dark theme for web development.",
       "category": "Web Applications",
       "topics": [
         "brackets-extension",
@@ -1001,7 +1512,9 @@
         "chrome-devtools-extension",
         "dark-theme",
         "iterm2-theme",
-        "syntax-highlighting"
+        "syntax-highlighting",
+        "syntax-theme",
+        "visual-studio-code"
       ],
       "aip_tags": [
         "brackets-extension",
@@ -1010,16 +1523,32 @@
         "iterm2-theme",
         "syntax-highlighting"
       ],
-      "languages": [],
+      "languages": [
+        "HTML",
+        "JavaScript",
+        "Less"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-06T14:44:49Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 1227,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "HTML": 75,
+        "JavaScript": 4100,
+        "Less": 140367
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2015-07-24T18:56:55Z",
+      "pushed_at": "2024-07-09T22:15:42Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -1035,8 +1564,8 @@
       "repository_id": 63266213,
       "name": "og-aws",
       "url": "https://github.com/open-guides/og-aws",
-      "description": "Public GitHub software project in Web Applications.",
-      "github_description": "",
+      "description": "📙 Amazon Web Services — a practical guide",
+      "github_description": "📙 Amazon Web Services — a practical guide",
       "category": "Web Applications",
       "topics": [
         "web"
@@ -1047,16 +1576,28 @@
       "aip_tags": [
         "web"
       ],
-      "languages": [],
+      "languages": [
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "CC-BY-4.0",
+        "name": "Creative Commons Attribution 4.0 International"
       },
       "status": "active",
       "added_at": "2026-12-06T17:05:48Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 36452,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Shell": 928
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2016-07-13T17:30:16Z",
+      "pushed_at": "2024-08-16T02:51:54Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -1072,8 +1613,8 @@
       "repository_id": 1359920,
       "name": "phppgadmin",
       "url": "https://github.com/phppgadmin/phppgadmin",
-      "description": "Public GitHub software project in Web Applications.",
-      "github_description": "",
+      "description": "the premier web-based administration tool for postgresql",
+      "github_description": "the premier web-based administration tool for postgresql",
       "category": "Web Applications",
       "topics": [
         "hacktoberfest"
@@ -1084,16 +1625,38 @@
       "aip_tags": [
         "hacktoberfest"
       ],
-      "languages": [],
+      "languages": [
+        "CSS",
+        "HTML",
+        "JavaScript",
+        "PHP",
+        "PLpgSQL",
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "NOASSERTION",
+        "name": "Other"
       },
       "status": "active",
       "added_at": "2026-12-07T15:16:59Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 850,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "CSS": 29334,
+        "HTML": 211032,
+        "JavaScript": 788636,
+        "PHP": 3070529,
+        "PLpgSQL": 1607,
+        "Shell": 1715
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2011-02-12T21:22:31Z",
+      "pushed_at": "2024-07-30T12:40:06Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -1109,8 +1672,8 @@
       "repository_id": 14421569,
       "name": "plug",
       "url": "https://github.com/elixir-plug/plug",
-      "description": "Public GitHub software project in Web Applications.",
-      "github_description": "",
+      "description": "Compose web applications with functions",
+      "github_description": "Compose web applications with functions",
       "category": "Web Applications",
       "topics": [
         "web"
@@ -1121,16 +1684,32 @@
       "aip_tags": [
         "web"
       ],
-      "languages": [],
+      "languages": [
+        "Elixir",
+        "Erlang",
+        "HTML"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "NOASSERTION",
+        "name": "Other"
       },
       "status": "active",
       "added_at": "2026-12-06T18:20:14Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 3017,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Elixir": 717722,
+        "Erlang": 17719,
+        "HTML": 33459
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2013-11-15T10:30:47Z",
+      "pushed_at": "2026-12-12T11:17:17Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -1146,8 +1725,8 @@
       "repository_id": 3077100,
       "name": "scotty",
       "url": "https://github.com/scotty-web/scotty",
-      "description": "Public GitHub software project in Web Applications.",
-      "github_description": "",
+      "description": "Haskell web framework inspired by Ruby's Sinatra, using WAI and Warp (Official Repository)",
+      "github_description": "Haskell web framework inspired by Ruby's Sinatra, using WAI and Warp (Official Repository)",
       "category": "Web Applications",
       "topics": [
         "rest",
@@ -1164,16 +1743,30 @@
         "rest-api",
         "web-framework"
       ],
-      "languages": [],
+      "languages": [
+        "Haskell",
+        "Makefile"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "BSD-3-Clause",
+        "name": "BSD 3-Clause \"New\" or \"Revised\" License"
       },
       "status": "active",
       "added_at": "2026-12-12T08:26:20Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 1775,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Haskell": 151202,
+        "Makefile": 59
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2011-12-30T22:43:27Z",
+      "pushed_at": "2026-06-26T10:50:49Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -1189,8 +1782,8 @@
       "repository_id": 27440142,
       "name": "servant",
       "url": "https://github.com/haskell-servant/servant",
-      "description": "Public GitHub software project in Web Applications.",
-      "github_description": "",
+      "description": "Servant is a Haskell DSL for describing, serving, querying, mocking, documenting web applications and more!",
+      "github_description": "Servant is a Haskell DSL for describing, serving, querying, mocking, documenting web applications and more!",
       "category": "Web Applications",
       "topics": [
         "hacktoberfest",
@@ -1204,7 +1797,13 @@
         "hacktoberfest",
         "haskell"
       ],
-      "languages": [],
+      "languages": [
+        "Haskell",
+        "Makefile",
+        "Nix",
+        "Python",
+        "Shell"
+      ],
       "license": {
         "spdx_id": "Unknown",
         "name": "Unknown"
@@ -1214,6 +1813,20 @@
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 1972,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Haskell": 1036010,
+        "Makefile": 600,
+        "Nix": 4173,
+        "Python": 352,
+        "Shell": 9197
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2014-12-02T15:58:17Z",
+      "pushed_at": "2026-12-06T20:40:31Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -1229,8 +1842,8 @@
       "repository_id": 110152097,
       "name": "shellhistory",
       "url": "https://github.com/pawamoy/shellhistory",
-      "description": "Public GitHub software project in Web Applications.",
-      "github_description": "",
+      "description": "Visualize your shell usage with Highcharts!",
+      "github_description": "Visualize your shell usage with Highcharts!",
       "category": "Web Applications",
       "topics": [
         "analysis",
@@ -1244,7 +1857,10 @@
         "bash",
         "flask",
         "highcharts",
-        "history"
+        "history",
+        "visualization",
+        "web",
+        "zsh"
       ],
       "aip_tags": [
         "analysis",
@@ -1253,16 +1869,38 @@
         "highcharts",
         "history"
       ],
-      "languages": [],
+      "languages": [
+        "CSS",
+        "HTML",
+        "JavaScript",
+        "Makefile",
+        "Python",
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "ISC",
+        "name": "ISC License"
       },
       "status": "active",
       "added_at": "2026-12-06T17:58:51Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 116,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "CSS": 3489,
+        "HTML": 5037,
+        "JavaScript": 31496,
+        "Makefile": 718,
+        "Python": 277410,
+        "Shell": 15572
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2017-11-09T18:34:30Z",
+      "pushed_at": "2026-10-22T23:35:01Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -1278,8 +1916,8 @@
       "repository_id": 283595147,
       "name": "simfinity.js",
       "url": "https://github.com/simtlix/simfinity.js",
-      "description": "Public GitHub software project in Web Applications.",
-      "github_description": "",
+      "description": "Generate GraphQL APIs, relationships and database storage from GraphQL object types. Node.js, MongoDB/Mongoose or PostgreSQL, with validation, authorization hooks and optional MCP tools.",
+      "github_description": "Generate GraphQL APIs, relationships and database storage from GraphQL object types. Node.js, MongoDB/Mongoose or PostgreSQL, with validation, authorization hooks and optional MCP tools.",
       "category": "Web Applications",
       "topics": [
         "ai-agents",
@@ -1293,7 +1931,21 @@
         "api-generator",
         "backend",
         "crud",
-        "developer-tools"
+        "developer-tools",
+        "graphql",
+        "graphql-api",
+        "graphql-server",
+        "javascript",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "mongodb",
+        "mongoose",
+        "nodejs",
+        "postgresql",
+        "schema-generation",
+        "state-machine",
+        "typescript"
       ],
       "aip_tags": [
         "ai-agents",
@@ -1302,16 +1954,28 @@
         "crud",
         "developer-tools"
       ],
-      "languages": [],
+      "languages": [
+        "JavaScript"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
       },
       "status": "active",
       "added_at": "2026-12-06T18:50:13Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 12,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "JavaScript": 7258670
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2020-07-29T20:23:01Z",
+      "pushed_at": "2026-12-11T02:26:52Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -1327,8 +1991,8 @@
       "repository_id": 4279854,
       "name": "slugify",
       "url": "https://github.com/JabberShare/slugify",
-      "description": "Public GitHub software project in Web Applications.",
-      "github_description": "",
+      "description": "Bash command that converts filenames and directories to a web friendly format.",
+      "github_description": "Bash command that converts filenames and directories to a web friendly format.",
       "category": "Web Applications",
       "topics": [
         "web"
@@ -1339,16 +2003,30 @@
       "aip_tags": [
         "web"
       ],
-      "languages": [],
+      "languages": [
+        "Groff",
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-06T17:58:51Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 315,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Groff": 5614,
+        "Shell": 3772
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2012-05-10T03:25:09Z",
+      "pushed_at": "2022-03-02T09:41:36Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -1364,8 +2042,8 @@
       "repository_id": 440814573,
       "name": "sqladmin",
       "url": "https://github.com/smithyhq/sqladmin",
-      "description": "Public GitHub software project in Web Applications.",
-      "github_description": "",
+      "description": "SQLAlchemy Admin for FastAPI and Starlette",
+      "github_description": "SQLAlchemy Admin for FastAPI and Starlette",
       "category": "Web Applications",
       "topics": [
         "admin",
@@ -1379,7 +2057,12 @@
         "admin-dashboard",
         "asgi",
         "asyncio",
-        "fastapi"
+        "fastapi",
+        "python",
+        "sqlalchemy",
+        "starlette",
+        "web",
+        "wsgi"
       ],
       "aip_tags": [
         "admin",
@@ -1388,16 +2071,36 @@
         "asyncio",
         "fastapi"
       ],
-      "languages": [],
+      "languages": [
+        "CSS",
+        "HTML",
+        "JavaScript",
+        "Makefile",
+        "Python"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "BSD-3-Clause",
+        "name": "BSD 3-Clause \"New\" or \"Revised\" License"
       },
       "status": "active",
       "added_at": "2026-12-06T17:20:47Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 2866,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "CSS": 733,
+        "HTML": 54997,
+        "JavaScript": 20539,
+        "Makefile": 1841,
+        "Python": 929845
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2021-12-22T10:09:54Z",
+      "pushed_at": "2026-12-09T22:27:51Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -1413,8 +2116,8 @@
       "repository_id": 54360307,
       "name": "uWebSockets",
       "url": "https://github.com/uNetworking/uWebSockets",
-      "description": "Public GitHub software project in Web Applications.",
-      "github_description": "",
+      "description": "Simple, secure & standards compliant web server for the most demanding of applications",
+      "github_description": "Simple, secure & standards compliant web server for the most demanding of applications",
       "category": "Web Applications",
       "topics": [
         "commercial",
@@ -1428,7 +2131,9 @@
         "cross-platform",
         "http",
         "proxy-protocol",
-        "pubsub"
+        "pubsub",
+        "router",
+        "websockets"
       ],
       "aip_tags": [
         "commercial",
@@ -1437,16 +2142,36 @@
         "proxy-protocol",
         "pubsub"
       ],
-      "languages": [],
+      "languages": [
+        "C",
+        "C++",
+        "JavaScript",
+        "Makefile",
+        "TypeScript"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
       },
       "status": "active",
       "added_at": "2026-12-06T18:20:14Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 19035,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "C": 33656,
+        "C++": 462796,
+        "JavaScript": 4019,
+        "Makefile": 6797,
+        "TypeScript": 6948
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2016-03-21T04:39:40Z",
+      "pushed_at": "2026-11-21T17:49:14Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -1462,8 +2187,8 @@
       "repository_id": 11730342,
       "name": "vue",
       "url": "https://github.com/vuejs/vue",
-      "description": "Public GitHub software project in Web Applications.",
-      "github_description": "",
+      "description": "This is the repo for Vue 2. For Vue 3, go to https://github.com/vuejs/core",
+      "github_description": "This is the repo for Vue 2. For Vue 3, go to https://github.com/vuejs/core",
       "category": "Web Applications",
       "topics": [
         "framework",
@@ -1483,16 +2208,36 @@
         "javascript",
         "vue"
       ],
-      "languages": [],
+      "languages": [
+        "CSS",
+        "HTML",
+        "JavaScript",
+        "Shell",
+        "TypeScript"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-06T18:40:13Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 211887,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "CSS": 11301,
+        "HTML": 17826,
+        "JavaScript": 34702,
+        "Shell": 673,
+        "TypeScript": 1852998
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2013-07-29T03:24:51Z",
+      "pushed_at": "2024-10-10T07:24:15Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",
@@ -1508,8 +2253,8 @@
       "repository_id": 237904,
       "name": "yesod",
       "url": "https://github.com/yesodweb/yesod",
-      "description": "Public GitHub software project in Web Applications.",
-      "github_description": "",
+      "description": "A RESTful Haskell web framework built on WAI.",
+      "github_description": "A RESTful Haskell web framework built on WAI.",
       "category": "Web Applications",
       "topics": [
         "web"
@@ -1520,16 +2265,38 @@
       "aip_tags": [
         "web"
       ],
-      "languages": [],
+      "languages": [
+        "CSS",
+        "Dockerfile",
+        "Haskell",
+        "HTML",
+        "JavaScript",
+        "Shell"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-12T08:26:20Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 2730,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "CSS": 222,
+        "Dockerfile": 1281,
+        "HTML": 2225,
+        "Haskell": 1448654,
+        "JavaScript": 46,
+        "Shell": 603
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2009-06-27T22:54:51Z",
+      "pushed_at": "2026-12-09T21:25:31Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",

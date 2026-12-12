@@ -3,102 +3,102 @@
 Generated from `data/catalog/projects.json`.
 
 - [modernizer-maven-plugin](https://github.com/gaul/modernizer-maven-plugin) — Other Software — Detect uses of legacy Java APIs
-- [molecule](https://github.com/cashapp/molecule) — Other Software — Public GitHub software project in Other Software.
-- [mongo-java-driver](https://github.com/mongodb/mongo-java-driver) — Data and Databases — Public GitHub software project in Data and Databases.
-- [mooneye-gb](https://github.com/Gekkio/mooneye-gb) — Games — Public GitHub software project in Games.
+- [molecule](https://github.com/cashapp/molecule) — Other Software — Build a StateFlow stream using Jetpack Compose
+- [mongo-java-driver](https://github.com/mongodb/mongo-java-driver) — Data and Databases — The official MongoDB drivers for Java, Kotlin, and Scala
+- [mooneye-gb](https://github.com/Gekkio/mooneye-gb) — Games — A Game Boy research project and emulator written in Rust
 - [motherfucking-ctf](https://github.com/andreafioraldi/motherfucking-ctf) — Security and Privacy — What do we say to JavaScript? Not today! motherfuckingwebsite.com inspired CTF platform.
-- [MotionBook](https://github.com/younatics/MotionBook) — Design — Public GitHub software project in Design.
-- [MPAndroidChart](https://github.com/PhilJay/MPAndroidChart) — Mobile Applications — Public GitHub software project in Mobile Applications.
-- [mst-gql](https://github.com/mobxjs/mst-gql) — Other Software — Public GitHub software project in Other Software.
-- [murder](https://github.com/lg/murder) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
-- [murex](https://github.com/lmorg/murex) — Developer Tools — Public GitHub software project in Developer Tools.
+- [MotionBook](https://github.com/younatics/MotionBook) — Design — 📖 103 open-source iOS motion, transition and UI libraries, catalogued for people and agents (catalog.json + llms.txt); 59 run live in the MotionBook app
+- [MPAndroidChart](https://github.com/PhilJay/MPAndroidChart) — Mobile Applications — A powerful 🚀 Android chart view / graph view library, supporting line- bar- pie- radar- bubble- and candlestick charts as well as scaling, panning and animations.
+- [mst-gql](https://github.com/mobxjs/mst-gql) — Other Software — Bindings for mobx-state-tree and GraphQL
+- [murder](https://github.com/lg/murder) — Libraries and Frameworks — Large scale server deploys using BitTorrent and the BitTornado library (NOTE: project no longer maintained)
+- [murex](https://github.com/lmorg/murex) — Developer Tools — A smarter shell and scripting environment with advanced features designed for usability, safety and productivity (eg smarter DevOps tooling)
 - [music-theory](https://github.com/go-music-theory/music-theory) — Multimedia — Go models of Note, Scale, Chord and Key
 - [MutabilityDetector](https://github.com/MutabilityDetector/MutabilityDetector) — Other Software — Lightweight analysis tool for detecting mutability in Java classes
-- [navi](https://github.com/denisidoro/navi) — Developer Tools — Public GitHub software project in Developer Tools.
-- [NekoCart-GB](https://github.com/zephray/NekoCart-GB) — Other Software — Public GitHub software project in Other Software.
-- [neural-style](https://github.com/anishathalye/neural-style) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
-- [neural-style-tf](https://github.com/cysmith/neural-style-tf) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
-- [neuralart\_tensorflow](https://github.com/ckmarkoh/neuralart_tensorflow) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
-- [new-moon](https://github.com/taniarascia/new-moon) — Web Applications — Public GitHub software project in Web Applications.
-- [nexus](https://github.com/graphql-nexus/nexus) — Other Software — Public GitHub software project in Other Software.
-- [ngs](https://github.com/ngs-lang/ngs) — Developer Tools — Public GitHub software project in Developer Tools.
-- [night-config](https://github.com/TheElectronWill/night-config) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
+- [navi](https://github.com/denisidoro/navi) — Developer Tools — An interactive cheatsheet tool for the command-line
+- [NekoCart-GB](https://github.com/zephray/NekoCart-GB) — Other Software — Open-source Gameboy Flash Cartridge using an Xilinx CPLD as MBC
+- [neural-style](https://github.com/anishathalye/neural-style) — Artificial Intelligence — Neural style in TensorFlow! 🎨
+- [neural-style-tf](https://github.com/cysmith/neural-style-tf) — Artificial Intelligence — TensorFlow (Python API) implementation of Neural Style
+- [neuralart\_tensorflow](https://github.com/ckmarkoh/neuralart_tensorflow) — Artificial Intelligence — Implementation of "A Neural Algorithm of Artistic Style" by Tensorflow
+- [new-moon](https://github.com/taniarascia/new-moon) — Web Applications — 🌙 ‎ The optimized dark theme for web development.
+- [nexus](https://github.com/graphql-nexus/nexus) — Other Software — Code-First, Type-Safe, GraphQL Schema Construction
+- [ngs](https://github.com/ngs-lang/ngs) — Developer Tools — Next Generation Shell (NGS)
+- [night-config](https://github.com/TheElectronWill/night-config) — Libraries and Frameworks — Powerful java configuration library for toml, yaml, hocon, json and in-memory configurations. Serialization/deserialization framework.
 - [NightShade](https://github.com/akama/NightShade) — Libraries and Frameworks — A simple capture the flag framework.
 - [nipe](https://github.com/htrgouvea/nipe) — Security and Privacy — An engine to make Tor network your default gateway
-- [nnn](https://github.com/jarun/nnn) — Developer Tools — Public GitHub software project in Developer Tools.
+- [nnn](https://github.com/jarun/nnn) — Developer Tools — n³ The unorthodox terminal file manager
 - [nozzlr](https://github.com/intrd/nozzlr) — Libraries and Frameworks — DEPRECATED, Nozzlr is a bruteforce framework, trully modular and script-friendly
-- [NTM-tensorflow](https://github.com/carpedm20/NTM-tensorflow) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
+- [NTM-tensorflow](https://github.com/carpedm20/NTM-tensorflow) — Artificial Intelligence — "Neural Turing Machine" in Tensorflow
 - [nullaway](https://github.com/apache/nullaway) — Mobile Applications — A tool to help eliminate NullPointerExceptions (NPEs) in your Java code with low build-time overhead
-- [nushell](https://github.com/nushell/nushell) — Developer Tools — Public GitHub software project in Developer Tools.
-- [nvim-plug](https://github.com/wsdjeg/nvim-plug) — Developer Tools — Public GitHub software project in Developer Tools.
+- [nushell](https://github.com/nushell/nushell) — Developer Tools — A new type of shell
+- [nvim-plug](https://github.com/wsdjeg/nvim-plug) — Developer Tools — simple neovim plugin manager written in Lua
 - [nyagram](https://github.com/Kaleert/nyagram) — Libraries and Frameworks — Modern & Powerful Telegram-bot-api framework/library with custom features!
 - [oauth2](https://github.com/golang/oauth2) — Other Software — Go OAuth2
-- [objectbox-java](https://github.com/objectbox/objectbox-java) — Data and Databases — Public GitHub software project in Data and Databases.
+- [objectbox-java](https://github.com/objectbox/objectbox-java) — Data and Databases — Database for Android and JVM - first and fast, lightweight on-device vector database
 - [objection](https://github.com/sensepost/objection) — Mobile Applications — 📱 objection - runtime mobile exploration
-- [oceanic-next-color-scheme](https://github.com/voronianski/oceanic-next-color-scheme) — Other Software — Public GitHub software project in Other Software.
-- [og-aws](https://github.com/open-guides/og-aws) — Web Applications — Public GitHub software project in Web Applications.
+- [oceanic-next-color-scheme](https://github.com/voronianski/oceanic-next-color-scheme) — Other Software — :triangular\_ruler: Sublime Text color scheme ready for next generation JavaScript syntax
+- [og-aws](https://github.com/open-guides/og-aws) — Web Applications — 📙 Amazon Web Services — a practical guide
 - [oidc](https://github.com/zitadel/oidc) — Libraries and Frameworks — Easy to use OpenID Connect client and server library written for Go and certified by the OpenID Foundation
 - [ojp](https://github.com/Open-J-Proxy/ojp) — Other Software — Public GitHub software project in Other Software.
-- [ok-bash](https://github.com/secretGeek/ok-bash) — Other Software — Public GitHub software project in Other Software.
-- [oksh](https://github.com/ibara/oksh) — Developer Tools — Public GitHub software project in Developer Tools.
+- [ok-bash](https://github.com/secretGeek/ok-bash) — Other Software — .ok folder profiles for bash
+- [oksh](https://github.com/ibara/oksh) — Developer Tools — Portable OpenBSD ksh, based on the Public Domain Korn Shell (pdksh).
 - [ollama](https://github.com/ollama/ollama) — Artificial Intelligence — Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.
 - [ollamafarm](https://github.com/presbrey/ollamafarm) — Other Software — Manage and use multiple Ollama instances with automatic offline detection/failover and model availability tracking
-- [omnipitr](https://github.com/omniti-labs/omnipitr) — Other Software — Public GitHub software project in Other Software.
-- [one-dark-syntax](https://github.com/atom/one-dark-syntax) — Other Software — Public GitHub software project in Other Software.
-- [one-light-syntax](https://github.com/atom/one-light-syntax) — Other Software — Public GitHub software project in Other Software.
+- [omnipitr](https://github.com/omniti-labs/omnipitr) — Other Software — Advanced WAL File Management Tools for PostgreSQL
+- [one-dark-syntax](https://github.com/atom/one-dark-syntax) — Other Software — Atom One dark syntax theme
+- [one-light-syntax](https://github.com/atom/one-light-syntax) — Other Software — Atom One light syntax theme
 - [one\_gadget](https://github.com/david942j/one_gadget) — Security and Privacy — The best tool for finding one gadget RCE in libc.so.6
-- [open-notebook](https://github.com/lfnovo/open-notebook) — Education — Public GitHub software project in Education.
-- [open-source-ios-apps](https://github.com/dkhamsing/open-source-ios-apps) — Mobile Applications — Public GitHub software project in Mobile Applications.
-- [open-source-mac-os-apps](https://github.com/serhii-londar/open-source-mac-os-apps) — Desktop Applications — Public GitHub software project in Desktop Applications.
-- [opencrud](https://github.com/opencrud/opencrud) — Data and Databases — Public GitHub software project in Data and Databases.
-- [OpenDJ](https://github.com/OpenIdentityPlatform/OpenDJ) — Other Software — Public GitHub software project in Other Software.
-- [OpenRefine](https://github.com/OpenRefine/OpenRefine) — Data and Databases — Public GitHub software project in Data and Databases.
+- [open-notebook](https://github.com/lfnovo/open-notebook) — Education — An Open Source implementation of Notebook LM with more flexibility and features
+- [open-source-ios-apps](https://github.com/dkhamsing/open-source-ios-apps) — Mobile Applications — :iphone: Collaborative List of Open-Source iOS Apps
+- [open-source-mac-os-apps](https://github.com/serhii-londar/open-source-mac-os-apps) — Desktop Applications — 🚀 Awesome list of open source applications for macOS. https://serhii-londar.github.io/open-source-mac-os-apps https://t.me/s/opensourcemacosapps
+- [opencrud](https://github.com/opencrud/opencrud) — Data and Databases — OpenCRUD is a GraphQL CRUD API specification for databases
+- [OpenDJ](https://github.com/OpenIdentityPlatform/OpenDJ) — Other Software — OpenDJ is an open-source LDAP directory server written in Java. It provides robust, scalable, and secure directory services for identity management, access control, and authentication in enterprise environments. OpenDJ supports LDAPv3 stand
+- [OpenRefine](https://github.com/OpenRefine/OpenRefine) — Data and Databases — OpenRefine is a free, open source power tool for working with messy data and improving it
 - [opentaint](https://github.com/seqra/opentaint) — Security and Privacy — The open source taint analysis engine. A formal dataflow analysis tool you can customize and self-host, built so AI agents drive your application security analysis without burning tokens on every scan. AI-ready open source alternative to Se
-- [openwhisk](https://github.com/apache/openwhisk) — Other Software — Public GitHub software project in Other Software.
-- [orca-q](https://github.com/cin12211/orca-q) — Data and Databases — Public GitHub software project in Data and Databases.
+- [openwhisk](https://github.com/apache/openwhisk) — Other Software — Apache OpenWhisk is an open source serverless cloud platform
+- [orca-q](https://github.com/cin12211/orca-q) — Data and Databases — The open source \| Next Generation database editor
 - [otellix](https://github.com/oluwajubelo1/otellix) — Artificial Intelligence — OpenTelemetry-native LLM cost tracking, per-user budgets and prompt analytics for Go, with a Laravel Go package and Gin, Echo and Fiber middleware.
 - [oto](https://github.com/ebitengine/oto) — Multimedia — ♪ A low-level library to play sound on multiple platforms ♪
-- [otp](https://github.com/erlang/otp) — Other Software — Public GitHub software project in Other Software.
-- [owner](https://github.com/matteobaccan/owner) — Other Software — Public GitHub software project in Other Software.
+- [otp](https://github.com/erlang/otp) — Other Software — Erlang/OTP
+- [owner](https://github.com/matteobaccan/owner) — Other Software — Get rid of the boilerplate code in properties based configuration.
 - [padding-oracle-attacker](https://github.com/KishanBagaria/padding-oracle-attacker) — Security and Privacy — 🔓 CLI tool and library to execute padding oracle attacks easily, with support for concurrent network requests and an elegant UI.
-- [PAF](https://github.com/ClusterLabs/PAF) — Data and Databases — Public GitHub software project in Data and Databases.
+- [PAF](https://github.com/ClusterLabs/PAF) — Data and Databases — PostgreSQL Automatic Failover: High-Availibility for Postgres, based on Pacemaker and Corosync.
 - [palantir-java-format](https://github.com/palantir/palantir-java-format) — Other Software — A modern, lambda-friendly, 120 character Java formatter.
-- [Paper2Agent](https://github.com/jmiao24/Paper2Agent) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
-- [papercolor-theme](https://github.com/NLKNguyen/papercolor-theme) — Design — Public GitHub software project in Design.
-- [paq-nvim](https://github.com/savq/paq-nvim) — Developer Tools — Public GitHub software project in Developer Tools.
+- [Paper2Agent](https://github.com/jmiao24/Paper2Agent) — Artificial Intelligence — Paper2Agent is a multi-agent AI system that automatically transforms research papers into interactive AI agents.
+- [papercolor-theme](https://github.com/NLKNguyen/papercolor-theme) — Design — :art: Light & Dark Vim color schemes inspired by Google's Material Design
+- [paq-nvim](https://github.com/savq/paq-nvim) — Developer Tools — 🌚 Neovim package manager
 - [patator](https://github.com/lanjelot/patator) — Design — Patator is a multi-purpose brute-forcer, with a modular design and a flexible usage.
-- [PathPicker](https://github.com/meta/PathPicker) — Developer Tools — Public GitHub software project in Developer Tools.
-- [patroni](https://github.com/patroni/patroni) — Other Software — Public GitHub software project in Other Software.
-- [pckr.nvim](https://github.com/lewis6991/pckr.nvim) — Developer Tools — Public GitHub software project in Developer Tools.
-- [pcollections](https://github.com/hrldcpr/pcollections) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
-- [pdd](https://github.com/jarun/pdd) — Developer Tools — Public GitHub software project in Developer Tools.
-- [pear](https://github.com/holepunchto/pear) — Developer Tools — Public GitHub software project in Developer Tools.
+- [PathPicker](https://github.com/meta/PathPicker) — Developer Tools — PathPicker accepts a wide range of input -- output from git commands, grep results, searches -- pretty much anything. After parsing the input, PathPicker presents you with a nice UI to select which files you're interested in. After that you
+- [patroni](https://github.com/patroni/patroni) — Other Software — A template for PostgreSQL High Availability with Etcd, Consul, ZooKeeper, or Kubernetes
+- [pckr.nvim](https://github.com/lewis6991/pckr.nvim) — Developer Tools — Spiritual successor of https://github.com/wbthomason/packer.nvim
+- [pcollections](https://github.com/hrldcpr/pcollections) — Libraries and Frameworks — A Persistent Java Collections Library
+- [pdd](https://github.com/jarun/pdd) — Developer Tools — :date: Tiny date, time diff calculator with piggybacked timers
+- [pear](https://github.com/holepunchto/pear) — Developer Tools — Peer-to-Peer (P2P) Install & Deploy CLI
 - [peda](https://github.com/longld/peda) — Other Software — PEDA - Python Exploit Development Assistance for GDB
-- [peewee](https://github.com/coleifer/peewee) — Data and Databases — Public GitHub software project in Data and Databases.
-- [percol](https://github.com/mooz/percol) — Developer Tools — Public GitHub software project in Developer Tools.
-- [pg-backups-to-s3](https://github.com/Saicheg/pg-backups-to-s3) — Other Software — Public GitHub software project in Other Software.
-- [pg-schema-diff](https://github.com/stripe/pg-schema-diff) — Data and Databases — Public GitHub software project in Data and Databases.
-- [pg-status](https://github.com/krylosov-aa/pg-status) — Data and Databases — Public GitHub software project in Data and Databases.
-- [pg\_auto\_failover](https://github.com/hapostgres/pg_auto_failover) — Data and Databases — Public GitHub software project in Data and Databases.
-- [pg\_back](https://github.com/orgrim/pg_back) — Other Software — Public GitHub software project in Other Software.
-- [pg\_probackup](https://github.com/postgrespro/pg_probackup) — Other Software — Public GitHub software project in Other Software.
+- [peewee](https://github.com/coleifer/peewee) — Data and Databases — a small, expressive orm -- supports postgresql, mysql, sqlite, now with asyncio
+- [percol](https://github.com/mooz/percol) — Developer Tools — adds flavor of interactive filtering to the traditional pipe concept of UNIX shell
+- [pg-backups-to-s3](https://github.com/Saicheg/pg-backups-to-s3) — Other Software — Small tool to create your postgresql backups on regular bases and upload them to S3
+- [pg-schema-diff](https://github.com/stripe/pg-schema-diff) — Data and Databases — Go library for diffing Postgres schemas and generating SQL migrations
+- [pg-status](https://github.com/krylosov-aa/pg-status) — Data and Databases — A microservice (sidecar) that helps instantly determine the status of your PostgreSQL hosts including whether they are alive, which one is the master, which ones are replicas, and how far each replica is lagging behind the master.
+- [pg\_auto\_failover](https://github.com/hapostgres/pg_auto_failover) — Data and Databases — Postgres extension and service for automated failover and high-availability
+- [pg\_back](https://github.com/orgrim/pg_back) — Other Software — Simple backup tool for PostgreSQL
+- [pg\_probackup](https://github.com/postgrespro/pg_probackup) — Other Software — Backup and recovery manager for PostgreSQL
 - [pgbackup-sidecar](https://github.com/Musab520/pgbackup-sidecar) — Other Software — Public GitHub software project in Other Software.
-- [pgbackweb](https://github.com/eduardolat/pgbackweb) — Data and Databases — Public GitHub software project in Data and Databases.
-- [pgcli](https://github.com/dbcli/pgcli) — Data and Databases — Public GitHub software project in Data and Databases.
-- [pghoard](https://github.com/Aiven-Open/pghoard) — Other Software — Public GitHub software project in Other Software.
-- [pglookout](https://github.com/Aiven-Open/pglookout) — Other Software — Public GitHub software project in Other Software.
-- [pgplan](https://github.com/JacobArthurs/pgplan) — Developer Tools — Public GitHub software project in Developer Tools.
-- [pgrwl](https://github.com/pgrwl/pgrwl) — Data and Databases — Public GitHub software project in Data and Databases.
-- [pgsh](https://github.com/sastraxi/pgsh) — Developer Tools — Public GitHub software project in Developer Tools.
-- [pgweb](https://github.com/sosedoff/pgweb) — Other Software — Public GitHub software project in Other Software.
-- [pgxcli](https://github.com/balajz/pgxcli) — Data and Databases — Public GitHub software project in Data and Databases.
-- [phoenix](https://github.com/apache/phoenix) — Data and Databases — Public GitHub software project in Data and Databases.
-- [php-censor](https://github.com/php-censor/php-censor) — Other Software — Public GitHub software project in Other Software.
-- [phppgadmin](https://github.com/phppgadmin/phppgadmin) — Web Applications — Public GitHub software project in Web Applications.
-- [piccolo\_admin](https://github.com/piccolo-orm/piccolo_admin) — Data and Databases — Public GitHub software project in Data and Databases.
+- [pgbackweb](https://github.com/eduardolat/pgbackweb) — Data and Databases — 🐘 Effortless PostgreSQL backups with a user-friendly web interface! 🌐💾
+- [pgcli](https://github.com/dbcli/pgcli) — Data and Databases — Postgres CLI with autocompletion and syntax highlighting
+- [pghoard](https://github.com/Aiven-Open/pghoard) — Other Software — PostgreSQL® backup and restore service
+- [pglookout](https://github.com/Aiven-Open/pglookout) — Other Software — PostgreSQL replication monitoring and failover daemon
+- [pgplan](https://github.com/JacobArthurs/pgplan) — Developer Tools — Compare and analyze PostgreSQL EXPLAIN plans from the CLI
+- [pgrwl](https://github.com/pgrwl/pgrwl) — Data and Databases — Cloud-native continuous backup for PostgreSQL - WAL/base-backup streaming, compression, encryption, retention, and monitoring in a single binary.
+- [pgsh](https://github.com/sastraxi/pgsh) — Developer Tools — Branch your PostgreSQL Database like Git
+- [pgweb](https://github.com/sosedoff/pgweb) — Other Software — Cross-platform client for PostgreSQL databases
+- [pgxcli](https://github.com/balajz/pgxcli) — Data and Databases — Postgres CLI with autocompletion and syntax highlighting
+- [phoenix](https://github.com/apache/phoenix) — Data and Databases — Apache Phoenix
+- [php-censor](https://github.com/php-censor/php-censor) — Other Software — PHP Censor is an open source self-hosted continuous integration server for PHP projects.
+- [phppgadmin](https://github.com/phppgadmin/phppgadmin) — Web Applications — the premier web-based administration tool for postgresql
+- [piccolo\_admin](https://github.com/piccolo-orm/piccolo_admin) — Data and Databases — A powerful web admin for your database.
 - [picocli](https://github.com/remkop/picocli) — Developer Tools — Picocli is a modern framework for building powerful, user-friendly, GraalVM-enabled command line apps with ease. It supports colors, autocompletion, subcommands, and more. In 1 source file so apps can include as source & avoid adding a depe
 - [picoCTF](https://github.com/CyLabAcademy/picoCTF) — Other Software — The platform used to run picoCTF 2019. (deprecated)
-- [pigsty](https://github.com/pgsty/pigsty) — Data and Databases — Public GitHub software project in Data and Databases.
+- [pigsty](https://github.com/pgsty/pigsty) — Data and Databases — Enterprise-Grade OSS PostgreSQL Distribution with HA, PITR, IaC, Monitor, 13 kernel forks and 632 PG extensions. Best-of-breed products integrated as a platform. Self-host Postgres like a Pro!
 - [PINCE](https://github.com/korcankaraokcu/PINCE) — Other Software — Reverse engineering tool for Linux
 - [PinCTF](https://github.com/ChrisTheCoolHut/PinCTF) — Security and Privacy — Using Intel's PIN tool to solve CTF problems
-- [pistache](https://github.com/pistacheio/pistache) — Other Software — Public GitHub software project in Other Software.
+- [pistache](https://github.com/pistacheio/pistache) — Other Software — A high-performance REST toolkit written in C++

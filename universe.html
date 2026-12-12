@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="Explore independent software as a living three-dimensional universe of projects and topics.">
+<meta name="aip-generated-at" content="2026-12-12T12:50:18Z">
+<title>Project Universe — Awesome Indie Projects</title>
+<link rel="canonical" href="https://tpecka180.github.io/awesome-indie-projects/universe.html">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="universe/universe.css">
+<script defer src="universe/universe.js"></script>
+<script>try{const t=localStorage.getItem("aip-theme");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t;}catch(_){}</script><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"https://tpecka180.github.io/TPECKA180/#person","name":"TPECKA180","alternateName":["ТРЕСКА180","TPECKA180 (ТРЕСКА180)"],"url":"https://tpecka180.github.io/TPECKA180/","mainEntityOfPage":"https://tpecka180.github.io/TPECKA180/","image":"https://tpecka180.github.io/TPECKA180/assets/avatar.png","sameAs":["https://tpecka180.github.io/TPECKA180/","https://github.com/TPECKA180"]},{"@type":["WebSite","DataCatalog","WebApplication"],"@id":"https://tpecka180.github.io/awesome-indie-projects/#catalog","name":"Awesome Indie Projects","alternateName":"AIP","url":"https://tpecka180.github.io/awesome-indie-projects/","applicationCategory":"DeveloperApplication","operatingSystem":"Web, Cross-platform","softwareVersion":"1.1.7","description":"A global, algorithmically moderated catalog of independent GitHub projects with no minimum star requirement, free submissions, and transparent deterministic rules. Powered by AIP Algorithmic Brain.","abstract":"Help independent open-source software creators on GitHub get discovered regardless of star count or popularity through a catalog moderated by the deterministic AIP Algorithmic Brain.","inLanguage":"en","license":"https://opensource.org/licenses/MIT","author":{"@id":"https://tpecka180.github.io/TPECKA180/#person"},"creator":{"@id":"https://tpecka180.github.io/TPECKA180/#person"},"publisher":{"@id":"https://tpecka180.github.io/TPECKA180/#person"},"sameAs":["https://github.com/TPECKA180/awesome-indie-projects"],"potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://tpecka180.github.io/awesome-indie-projects/catalog.html?q={search_term_string}"},"query-input":"required name=search_term_string"}},{"@type":"WebPage","@id":"https://tpecka180.github.io/awesome-indie-projects/universe.html#webpage","url":"https://tpecka180.github.io/awesome-indie-projects/universe.html","isPartOf":{"@id":"https://tpecka180.github.io/awesome-indie-projects/#catalog"},"name":"https://tpecka180.github.io/awesome-indie-projects/universe.html"}]}</script></head>
+<body class="universe-page">
+<header class="universe-header">
+  <nav aria-label="Main navigation">
+    <a class="brand" href="./">AIP</a>
+    <a href="catalog.html" data-i18n="nav.catalog">Catalog</a>
+    <a class="active" href="universe.html" data-i18n="nav.universe">Project Universe</a>
+    <a href="rules.html" data-i18n="nav.rules">Rules</a>
+  <button class="language-toggle" id="language-toggle" type="button" aria-label="Switch language to Russian">EN</button><button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to dark theme">◐</button></nav>
+  <div class="universe-title"><span class="eyebrow" data-i18n="universe.eyebrow">AIP · PROJECT UNIVERSE</span><strong data-i18n="universe.title">Explore the universe of independent software</strong></div>
+  <div class="universe-header-actions">
+    <a class="button" href="catalog.html" data-i18n="universe.back">Back to catalog</a>
+    <button id="fullscreen-button" type="button" data-i18n="universe.fullscreen">Full screen</button>
+    <button id="interface-toggle" type="button" aria-pressed="false" data-i18n="universe.hideInterface">Hide interface</button>
+  </div>
+</header>
+
+<main class="universe-shell">
+  <section class="universe-stage" aria-label="Three dimensional project map">
+    <canvas id="universe-canvas" aria-label="Interactive three dimensional map of catalog projects"></canvas>
+    <div id="constellation-labels" aria-hidden="true"></div>
+    <div class="space-grain" aria-hidden="true"></div>
+    <div class="stage-topline">
+      <div class="stage-search-wrap">
+        <label class="visually-hidden" for="universe-search" data-i18n="universe.searchLabel">Search projects in the universe</label>
+        <input id="universe-search" type="search" autocomplete="off" placeholder="Search projects, topics, developers, languages" data-i18n-placeholder="universe.searchPlaceholder">
+        <span id="search-count" role="status" aria-live="polite"></span>
+        <div id="search-results" class="search-results" hidden></div>
+      </div>
+      <label class="mode-label"><span data-i18n="universe.mode">Mode</span>
+        <select id="mode-select">
+          <option value="galaxy" data-i18n="universe.galaxy">Galaxy</option>
+          <option value="neural" data-i18n="universe.neural">Neural</option>
+          <option value="orbit" data-i18n="universe.orbit">Orbit</option>
+          <option value="cinematic" data-i18n="universe.cinematic">Cinematic</option>
+          <option value="autopilot" data-i18n="universe.autoPilot">Auto Pilot</option>
+        </select>
+      </label>
+    </div>
+
+    <div id="load-state" class="load-state" role="status" aria-live="polite">
+      <span class="loader-orbit" aria-hidden="true"></span>
+      <span id="load-message" data-i18n="universe.loading">Preparing the map…</span>
+      <progress id="load-progress" max="100" value="0"></progress>
+    </div>
+    <div id="universe-error" class="universe-error" role="alert" hidden>
+      <strong data-i18n="universe.unavailable">The 3D universe could not start.</strong>
+      <p id="error-message" data-i18n="universe.errorHint">Your catalog is still available in the regular search.</p>
+      <a class="button primary" href="catalog.html" data-i18n="universe.back">Back to catalog</a>
+    </div>
+
+    <div class="map-hud" aria-live="polite">
+      <span id="project-total">—</span><span data-i18n="universe.stars">projects</span>
+      <i></i><span id="constellation-total">—</span><span data-i18n="universe.constellations">constellations</span>
+      <i></i><span id="connection-total">—</span><span data-i18n="universe.connections">connections</span>
+      <span id="fps-readout" hidden></span>
+    </div>
+
+    <div class="flight-help"><span>W A S D</span><small data-i18n="universe.move">move</small><span>Q / E</span><small data-i18n="universe.vertical">up / down</small><span>SHIFT</span><small data-i18n="universe.boost">boost</small><span>DRAG</span><small data-i18n="universe.look">look around</small></div>
+    <div class="stage-controls" aria-label="Map controls">
+      <button id="flight-lock" type="button" title="Enable mouse flight" data-i18n="universe.mouseFlight">Mouse flight</button>
+      <button id="home-view" type="button" title="Show the whole universe" data-i18n="universe.overview">Overview</button>
+      <button id="random-flight" type="button" data-i18n="universe.random">Random flight</button>
+      <button id="screenshot-button" type="button" data-i18n="universe.screenshot">Save view</button>
+    </div>
+
+    <div class="touch-controls" aria-label="Touch flight controls">
+      <div class="touch-pad">
+        <button data-move="forward" aria-label="Move forward">▲</button>
+        <button data-move="left" aria-label="Move left">◀</button>
+        <button data-move="back" aria-label="Move back">▼</button>
+        <button data-move="right" aria-label="Move right">▶</button>
+      </div>
+      <div class="touch-lift"><button data-move="up" aria-label="Move up">＋</button><button data-move="down" aria-label="Move down">−</button><button data-move="boost" aria-label="Boost">✦</button></div>
+    </div>
+  </section>
+
+  <aside class="universe-panel constellation-panel" aria-label="Filters and constellations">
+    <div class="panel-heading"><div><p class="eyebrow" data-i18n="universe.map">THE MAP</p><h2 data-i18n="universe.constellationList">Constellations</h2></div><button id="collapse-constellations" type="button" aria-label="Collapse constellations">−</button></div>
+    <div class="panel-content" id="constellation-panel-content">
+      <div id="constellation-list" class="constellation-list" aria-label="Filter by category"></div>
+      <label class="filter-field"><span data-i18n="universe.language">Programming language</span><select id="language-filter"><option value="" data-i18n="universe.allLanguages">All languages</option></select></label>
+      <label class="filter-field"><span data-i18n="universe.developer">Developer Galaxy</span><select id="developer-filter"><option value="" data-i18n="universe.allDevelopers">All developers</option></select></label>
+      <label class="filter-field"><span data-i18n="universe.starRange">GitHub stars</span><select id="star-filter"><option value="all" data-i18n="universe.anyStars">Any count</option><option value="0-100">0–100</option><option value="101-1000">101–1,000</option><option value="1001-10000">1,001–10,000</option><option value="10001+">10,001+</option></select></label>
+      <div class="discovery-filters">
+        <label><input id="hidden-gems" type="checkbox"><span data-i18n="universe.hiddenGems">Hidden gems · under 100 stars</span></label>
+        <label><input id="newborn-stars" type="checkbox"><span data-i18n="universe.newborn">Newborn stars · listed in 30 days</span></label>
+        <label><input id="archived-stars" type="checkbox"><span data-i18n="universe.archived">Black hole · archived or inactive for a year</span></label>
+        <button id="supernova" type="button" disabled title="Growth history is not available in the catalog" data-i18n="universe.supernova">Supernova · growth history unavailable</button>
+      <button id="time-travel" type="button" disabled title="Historical catalog summaries start accumulating with the first published build" data-i18n="universe.timeTravel">Time travel · history is accumulating</button>
+      </div>
+      <p id="metadata-coverage" class="coverage-note"></p>
+      <button id="clear-filters" class="text-button" type="button" data-i18n="universe.clearFilters">Clear filters</button>
+    </div>
+  </aside>
+
+  <aside class="universe-panel project-panel" id="project-panel" aria-label="Selected project details" hidden>
+    <div class="panel-heading"><div><p class="eyebrow" data-i18n="universe.selected">SELECTED STAR</p><h2 id="project-name" tabindex="-1" data-i18n="universe.selectStar">Select a star</h2></div><button id="close-project" type="button" aria-label="Close project details">×</button></div>
+    <div class="panel-content">
+      <p id="project-developer" class="developer-line"></p>
+      <p id="project-description" class="project-description"></p>
+      <div class="project-facts"><span id="project-category"></span><span id="project-stars"></span><span id="project-added"></span></div>
+      <div><h3 data-i18n="universe.topics">Topics</h3><div id="project-topics" class="chip-list"></div></div>
+      <div><h3 data-i18n="universe.languagesTitle">Languages</h3><div id="project-languages" class="language-bars"></div></div>
+      <div><h3 data-i18n="universe.connectionsTitle">Related projects</h3><ul id="project-connections" class="related-list"></ul></div>
+      <div class="project-actions">
+        <a id="open-repository" class="button primary" target="_blank" rel="noopener noreferrer" data-i18n="universe.openRepository">Open repository</a>
+        <a id="view-project" class="button" data-i18n="universe.viewProject">Project page</a>
+        <button id="focus-project" type="button" data-i18n="universe.focus">Focus</button>
+        <button id="orbit-project" type="button" data-i18n="universe.orbitAction">Orbit</button>
+        <button id="follow-connection" type="button" data-i18n="universe.follow">Follow a connection</button>
+        <button id="compare-project" type="button" data-i18n="universe.compare">Add to compare</button>
+        <button id="share-location" type="button" data-i18n="universe.share">Share location</button>
+      </div>
+      <p id="share-status" class="small" role="status" aria-live="polite"></p>
+      <section id="comparison-card" class="comparison-card" hidden></section>
+    </div>
+  </aside>
+
+  <div class="universe-bottom">
+    <label class="quality-select"><span data-i18n="universe.quality">Quality</span>
+      <select id="quality-select"><option value="low" data-i18n="universe.low">Low</option><option value="medium" selected data-i18n="universe.medium">Medium</option><option value="high" data-i18n="universe.high">High</option><option value="ultra" data-i18n="universe.ultra">Ultra</option><option value="auto" data-i18n="universe.auto">Auto</option></select>
+    </label>
+    <label class="flight-speed"><span data-i18n="universe.speed">Flight speed</span><input id="speed-control" type="range" min="40" max="600" value="180"><output id="speed-value">180</output></label>
+    <button id="cinematic-toggle" type="button" data-i18n="universe.cinematicTour">Cinematic journey</button>
+    <button id="journey-toggle" type="button" data-i18n="universe.discoveryJourney">Discovery journey</button>
+    <span id="map-status" role="status" aria-live="polite"></span>
+    <span class="universe-built" data-i18n="universe.builtFor">Built from 1004 catalog projects</span>
+  </div>
+</main>
+<dialog id="history-dialog" class="history-dialog">
+  <form method="dialog" class="history-dialog-head"><strong data-i18n="universe.historyTitle">Catalog history</strong><button aria-label="Close">×</button></form>
+  <label class="filter-field"><span data-i18n="universe.historyDate">Snapshot date</span><select id="history-date"></select></label>
+  <div id="history-summary" class="history-summary" aria-live="polite"></div>
+  <p class="coverage-note" data-i18n="universe.historyNote">History contains compact catalog summaries; old full map copies are not stored.</p>
+</dialog>
+<noscript><p class="universe-noscript">Project Universe needs JavaScript. <a href="catalog.html">Use the regular catalog</a>.</p></noscript>
+<script defer src="../../site-ui.js"></script></body>
+</html>

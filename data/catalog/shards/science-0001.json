@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T08:37:36Z",
+  "generated_at": "2026-12-12T12:50:18Z",
   "category": "Science",
   "offset": 0,
   "count": 2,
@@ -9,28 +9,48 @@
       "repository_id": 2136580,
       "name": "ImageJ",
       "url": "https://github.com/imagej/ImageJ",
-      "description": "Public GitHub software project in Science.",
-      "github_description": "",
+      "description": "Public domain software for processing and analyzing scientific images",
+      "github_description": "Public domain software for processing and analyzing scientific images",
       "category": "Science",
       "topics": [
         "open-source"
       ],
       "github_topics": [
-        "open-source"
+        "computer-vision",
+        "image-processing"
       ],
       "aip_tags": [
-        "open-source"
+        "computer-vision",
+        "image-processing"
       ],
-      "languages": [],
+      "languages": [
+        "Batchfile",
+        "HTML",
+        "ImageJ Macro",
+        "Java"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "NOASSERTION",
+        "name": "Other"
       },
       "status": "active",
       "added_at": "2026-12-06T08:17:25Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 833,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Batchfile": 188,
+        "HTML": 366112,
+        "ImageJ Macro": 335,
+        "Java": 6350190
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2011-08-01T12:29:11Z",
+      "pushed_at": "2026-12-07T19:26:49Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.0",
@@ -46,8 +66,8 @@
       "repository_id": 1079456184,
       "name": "scientific-agent-skills",
       "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
-      "description": "Public GitHub software project in Science.",
-      "github_description": "",
+      "description": "Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use validated skills plus 100+ scientific databases covering biology, chemistry, medicine, and drug discovery. Compatible with Cursor, Claude Code, Codex, Pi, Antigravity, and the open Agent Skills standard.",
+      "github_description": "Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use validated skills plus 100+ scientific databases covering biology, chemistry, medicine, and drug discovery. Compatible with Cursor, Claude Code, Codex, Pi, Antigravity, and the open Agent Skills standard.",
       "category": "Science",
       "topics": [
         "agent-skills",
@@ -61,7 +81,19 @@
         "ai-scientist",
         "bioinformatics",
         "chemoinformatics",
-        "claude"
+        "claude",
+        "claude-skills",
+        "claudecode",
+        "clinical-research",
+        "computational-biology",
+        "data-analysis",
+        "drug-discovery",
+        "genomics",
+        "materials-science",
+        "metabolomics",
+        "proteomics",
+        "scientific-computing",
+        "scientific-visualization"
       ],
       "aip_tags": [
         "agent-skills",
@@ -70,16 +102,36 @@
         "chemoinformatics",
         "claude"
       ],
-      "languages": [],
+      "languages": [
+        "BibTeX Style",
+        "JavaScript",
+        "Python",
+        "Shell",
+        "TeX"
+      ],
       "license": {
-        "spdx_id": "Unknown",
-        "name": "Unknown"
+        "spdx_id": "MIT",
+        "name": "MIT License"
       },
       "status": "active",
       "added_at": "2026-12-06T18:38:16Z",
       "author_user_id": null,
       "author_login": null,
       "author_profile_url": null,
+      "stargazers_count": 60332,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "BibTeX Style": 88360,
+        "JavaScript": 10914,
+        "Python": 9795855,
+        "Shell": 10464,
+        "TeX": 186813
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": "2025-10-19T20:54:15Z",
+      "pushed_at": "2026-12-07T09:22:48Z",
       "verification_status": "Discovered",
       "provenance": {
         "classification_version": "1.1.7",

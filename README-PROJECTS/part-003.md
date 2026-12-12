@@ -2,103 +2,103 @@
 
 Generated from `data/catalog/projects.json`.
 
-- [DCGAN](https://github.com/tensorlayer/DCGAN) — Other Software — Public GitHub software project in Other Software.
-- [dcn.tf](https://github.com/jazzsaxmafia/dcn.tf) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
-- [ddgr](https://github.com/jarun/ddgr) — Developer Tools — Public GitHub software project in Developer Tools.
-- [debezium](https://github.com/debezium/debezium) — Data and Databases — Public GitHub software project in Data and Databases.
-- [Decompose](https://github.com/arkivanov/Decompose) — Mobile Applications — Public GitHub software project in Mobile Applications.
-- [DeepOSM](https://github.com/trailbehind/DeepOSM) — Education — Public GitHub software project in Education.
-- [DeepQA](https://github.com/Conchylicultor/DeepQA) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
-- [dekart](https://github.com/dekart-xyz/dekart) — Data and Databases — Public GitHub software project in Data and Databases.
+- [DCGAN](https://github.com/tensorlayer/DCGAN) — Other Software — The Simplest DCGAN Implementation
+- [dcn.tf](https://github.com/jazzsaxmafia/dcn.tf) — Artificial Intelligence — Dynamic Capacity Networks using Tensorflow
+- [ddgr](https://github.com/jarun/ddgr) — Developer Tools — :duck: DuckDuckGo from the terminal
+- [debezium](https://github.com/debezium/debezium) — Data and Databases — Change data capture for a variety of databases. Please log issues at https://github.com/debezium/dbz/issues.
+- [Decompose](https://github.com/arkivanov/Decompose) — Mobile Applications — Kotlin Multiplatform lifecycle-aware business logic components (aka BLoCs) with routing (navigation) and pluggable UI (Jetpack Compose, SwiftUI, JS React, etc.)
+- [DeepOSM](https://github.com/trailbehind/DeepOSM) — Education — Train a deep learning net with OpenStreetMap features and satellite imagery.
+- [DeepQA](https://github.com/Conchylicultor/DeepQA) — Artificial Intelligence — My tensorflow implementation of "A neural conversational model", a Deep learning based chatbot
+- [dekart](https://github.com/dekart-xyz/dekart) — Data and Databases — Open-source backend for Kepler.gl. Self-hosted alternative to CARTO and Foursquare Studio.
 - [delete-package-versions](https://github.com/actions/delete-package-versions) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [delta-coverage-plugin](https://github.com/gw-kit/delta-coverage-plugin) — Developer Tools — Gradle plugin and CLI for computing code coverage of new/modified code based on a diff
-- [deltaspike](https://github.com/apache/deltaspike) — Other Software — Public GitHub software project in Other Software.
+- [deltaspike](https://github.com/apache/deltaspike) — Other Software — Mirror of Apache Deltaspike
 - [demovfuscator](https://github.com/leetonidas/demovfuscator) — Other Software — A work-in-progress deobfuscator for movfuscated binaries
 - [dependency-analysis-gradle-plugin](https://github.com/autonomousapps/dependency-analysis-gradle-plugin) — Mobile Applications — Gradle plugin for JVM projects written in Java, Kotlin, Groovy, or Scala; and Android projects written in Java or Kotlin. Provides advice for managing dependencies and other applied plugins
-- [Design-Patterns-In-Swift](https://github.com/ochococo/Design-Patterns-In-Swift) — Design — Public GitHub software project in Design.
-- [desk](https://github.com/jamesob/desk) — Developer Tools — Public GitHub software project in Developer Tools.
-- [desktop-app](https://github.com/leanote/desktop-app) — Desktop Applications — Public GitHub software project in Desktop Applications.
-- [developer-roadmap](https://github.com/nilbuild/developer-roadmap) — Other Software — Public GitHub software project in Other Software.
-- [devops-config-generator](https://github.com/Gohar01/devops-config-generator) — Other Software — Public GitHub software project in Other Software.
-- [devtools](https://github.com/vuejs/devtools) — Developer Tools — Public GitHub software project in Developer Tools.
+- [Design-Patterns-In-Swift](https://github.com/ochococo/Design-Patterns-In-Swift) — Design — 📖 Design Patterns implemented in Swift 5.0
+- [desk](https://github.com/jamesob/desk) — Developer Tools — A lightweight workspace manager for the shell
+- [desktop-app](https://github.com/leanote/desktop-app) — Desktop Applications — Leanote Desktop App, based on Electron(atom-shell) http://leanote.org
+- [developer-roadmap](https://github.com/nilbuild/developer-roadmap) — Other Software — Interactive roadmaps, guides and other educational content to help developers grow in their careers.
+- [devops-config-generator](https://github.com/Gohar01/devops-config-generator) — Other Software — Visual Docker Compose & Nginx configuration builder
+- [devtools](https://github.com/vuejs/devtools) — Developer Tools — ⚙️ Devtools for debugging Vue.js applications.
 - [dgs-federation-example](https://github.com/Netflix/dgs-federation-example) — Other Software — Public GitHub software project in Other Software.
-- [dimension-di](https://github.com/akardapolov/dimension-di) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
-- [direnv](https://github.com/direnv/direnv) — Developer Tools — Public GitHub software project in Developer Tools.
-- [django-ai-plugins](https://github.com/vintasoftware/django-ai-plugins) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
+- [dimension-di](https://github.com/akardapolov/dimension-di) — Libraries and Frameworks — Ultra-lightweight Java DI framework with JSR-330 support, fast classpath scanning, and zero boilerplate. Minimal alternative to Spring/Guice.
+- [direnv](https://github.com/direnv/direnv) — Developer Tools — unclutter your .profile
+- [django-ai-plugins](https://github.com/vintasoftware/django-ai-plugins) — Artificial Intelligence — A collection of AI Skills specialized in Django Backend development
 - [dllinjector](https://github.com/OpenSecurityResearch/dllinjector) — Other Software — dll injection tool that implements various methods
-- [dmg-acid2](https://github.com/mattcurrie/dmg-acid2) — Games — Public GitHub software project in Games.
-- [dmg-schematics](https://github.com/msinger/dmg-schematics) — Games — Public GitHub software project in Games.
-- [dnote](https://github.com/dnote/dnote) — Developer Tools — Public GitHub software project in Developer Tools.
+- [dmg-acid2](https://github.com/mattcurrie/dmg-acid2) — Games — 😀 The Acid2 test, now for the original Game Boy! 😀
+- [dmg-schematics](https://github.com/msinger/dmg-schematics) — Games — Reverse engineered schematics of the Game Boy's DMG-CPU B chip
+- [dnote](https://github.com/dnote/dnote) — Developer Tools — A shared memory for you and your agents
 - [dnscat2](https://github.com/iagox86/dnscat2) — Other Software — Public GitHub software project in Other Software.
-- [do.sh](https://github.com/8gears/do.sh) — Developer Tools — Public GitHub software project in Developer Tools.
+- [do.sh](https://github.com/8gears/do.sh) — Developer Tools — The simplest build tool on earth. An all-purpose build tool and a build file all in one. It's trying to be better than the usual home-grown Shell hell.
 - [docker-maven-plugin](https://github.com/fabric8io/docker-maven-plugin) — Other Software — Maven plugin for running and creating Docker images
 - [dokimos](https://github.com/dokimos-dev/dokimos) — Artificial Intelligence — LLM and agent evaluation for Java & Kotlin. Runs in JUnit and CI. Spring AI, LangChain4j, Koog, Embabel, and any LLM client.
-- [domain-transfer-network](https://github.com/yunjey/domain-transfer-network) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
-- [doris](https://github.com/apache/doris) — Data and Databases — Public GitHub software project in Data and Databases.
-- [dotenv](https://github.com/shyiko/dotenv) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
-- [dotsindicator](https://github.com/tommybuonomo/dotsindicator) — Mobile Applications — Public GitHub software project in Mobile Applications.
+- [domain-transfer-network](https://github.com/yunjey/domain-transfer-network) — Artificial Intelligence — TensorFlow Implementation of Unsupervised Cross-Domain Image Generation
+- [doris](https://github.com/apache/doris) — Data and Databases — Apache Doris is a real-time analytics and hybrid search database for AI agents.
+- [dotenv](https://github.com/shyiko/dotenv) — Libraries and Frameworks — A twelve-factor configuration (12factor.net/config) library for Java 8+
+- [dotsindicator](https://github.com/tommybuonomo/dotsindicator) — Mobile Applications — Dots indicators for Android ViewPager and Compose
 - [download-artifact](https://github.com/actions/download-artifact) — Other Software — Public GitHub software project in Other Software.
-- [DQN-tensorflow](https://github.com/devsisters/DQN-tensorflow) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
-- [drill](https://github.com/apache/drill) — Data and Databases — Public GitHub software project in Data and Databases.
-- [druid](https://github.com/apache/druid) — Data and Databases — Public GitHub software project in Data and Databases.
+- [DQN-tensorflow](https://github.com/devsisters/DQN-tensorflow) — Artificial Intelligence — Tensorflow implementation of Human-Level Control through Deep Reinforcement Learning
+- [drill](https://github.com/apache/drill) — Data and Databases — Apache Drill is a distributed MPP query layer for self describing data
+- [druid](https://github.com/apache/druid) — Data and Databases — Apache Druid: a high performance real-time analytics database.
 - [dvcs-ripper](https://github.com/kost/dvcs-ripper) — Web Applications — Rip web accessible (distributed) version control systems: SVN/GIT/HG...
-- [easy-batch](https://github.com/j-easy/easy-batch) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
-- [EasyEntityToDTO](https://github.com/Marcel091004/EasyEntityToDTO) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
+- [easy-batch](https://github.com/j-easy/easy-batch) — Libraries and Frameworks — The simple, stupid batch framework for Java
+- [EasyEntityToDTO](https://github.com/Marcel091004/EasyEntityToDTO) — Libraries and Frameworks — A small library to easily map Entitys to DTOs and back for your API
 - [echoCTF.RED](https://github.com/echoCTF/echoCTF.RED) — Security and Privacy — A platform to develop, run and administer CTF competitions. This is the online echoCTF.RED platform source code
-- [edgy](https://github.com/dymmond/edgy) — Data and Databases — Public GitHub software project in Data and Databases.
+- [edgy](https://github.com/dymmond/edgy) — Data and Databases — The perfect ORM to work with complex databases
 - [ehcache3](https://github.com/ehcache/ehcache3) — Other Software — Ehcache 3.x line
-- [ember-apollo-client](https://github.com/ember-graphql/ember-apollo-client) — Developer Tools — Public GitHub software project in Developer Tools.
-- [embulk](https://github.com/embulk/embulk) — Data and Databases — Public GitHub software project in Data and Databases.
-- [endurox](https://github.com/endurox-dev/endurox) — Other Software — Public GitHub software project in Other Software.
-- [enhancd](https://github.com/babarot/enhancd) — Developer Tools — Public GitHub software project in Developer Tools.
+- [ember-apollo-client](https://github.com/ember-graphql/ember-apollo-client) — Developer Tools — 🚀 An ember-cli addon for Apollo Client and GraphQL
+- [embulk](https://github.com/embulk/embulk) — Data and Databases — Embulk: Pluggable Bulk Data Loader.
+- [endurox](https://github.com/endurox-dev/endurox) — Other Software — Enduro/X Middleware Platform for Distributed Transaction Processing
+- [enhancd](https://github.com/babarot/enhancd) — Developer Tools — :rocket: A next-generation cd command with your interactive filter
 - [ergo](https://github.com/ergo-services/ergo) — Libraries and Frameworks — An actor-based Framework with network transparency for creating event-driven architecture in Golang. Inspired by Erlang. Zero dependencies.
 - [error-prone](https://github.com/google/error-prone) — Other Software — Catch common Java mistakes as compile-time errors
 - [error-prone-support](https://github.com/PicnicSupermarket/error-prone-support) — Other Software — Error Prone extensions: extra bug checkers and a large battery of Refaster rules.
-- [eureka](https://github.com/simeg/eureka) — Developer Tools — Public GitHub software project in Developer Tools.
-- [example-ios-apps](https://github.com/jogendra/example-ios-apps) — Mobile Applications — Public GitHub software project in Mobile Applications.
-- [example-services](https://github.com/actions/example-services) — Other Software — Public GitHub software project in Other Software.
-- [exist](https://github.com/eXist-db/exist) — Data and Databases — Public GitHub software project in Data and Databases.
-- [externalized-properties](https://github.com/joel-jeremy/externalized-properties) — Developer Tools — Public GitHub software project in Developer Tools.
-- [fasd](https://github.com/clvv/fasd) — Productivity — Public GitHub software project in Productivity.
-- [fast-graphql](https://github.com/salahlalami/fast-graphql) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
-- [fastadmin](https://github.com/vsdudakov/fastadmin) — Other Software — Public GitHub software project in Other Software.
-- [fastapi-admin](https://github.com/fastapi-admin/fastapi-admin) — Design — Public GitHub software project in Design.
-- [fastapi-amis-admin](https://github.com/amisadmin/fastapi-amis-admin) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
-- [fastapi-auth](https://github.com/dmontagu/fastapi-auth) — Other Software — Public GitHub software project in Other Software.
-- [fastapi-azure-auth](https://github.com/vibber-ai/fastapi-azure-auth) — Security and Privacy — Public GitHub software project in Security and Privacy.
-- [fastapi-cloudauth](https://github.com/tokusumi/fastapi-cloudauth) — Other Software — Public GitHub software project in Other Software.
-- [fastapi-guard](https://github.com/Guard-Core/fastapi-guard) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
-- [fastapi-jwt-auth](https://github.com/IndominusByte/fastapi-jwt-auth) — Other Software — Public GitHub software project in Other Software.
-- [fastapi-permissions](https://github.com/holgi/fastapi-permissions) — Security and Privacy — Public GitHub software project in Security and Privacy.
-- [fastapi-security](https://github.com/jacobsvante/fastapi-security) — Security and Privacy — Public GitHub software project in Security and Privacy.
-- [fastapi-sqla](https://github.com/dialoguemd/fastapi-sqla) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
-- [fastapi-sqlalchemy](https://github.com/mfreeborn/fastapi-sqlalchemy) — Other Software — Public GitHub software project in Other Software.
-- [fastapi-users](https://github.com/fastapi-users/fastapi-users) — Other Software — Public GitHub software project in Other Software.
-- [fastapi-zitadel-auth](https://github.com/cleanenergyexchange/fastapi-zitadel-auth) — Other Software — Public GitHub software project in Other Software.
-- [fastapi\_login](https://github.com/maxrdu/fastapi_login) — Other Software — Public GitHub software project in Other Software.
-- [fastapi\_simple\_security](https://github.com/mrtolkien/fastapi_simple_security) — Security and Privacy — Public GitHub software project in Security and Privacy.
-- [FastAPIwee](https://github.com/Ignisor/FastAPIwee) — Other Software — Public GitHub software project in Other Software.
-- [FastCSV](https://github.com/osiegmar/FastCSV) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
-- [FastSQLA](https://github.com/hadrien/FastSQLA) — Other Software — Public GitHub software project in Other Software.
+- [eureka](https://github.com/simeg/eureka) — Developer Tools — 💡 CLI tool to input and store your ideas without leaving the terminal
+- [example-ios-apps](https://github.com/jogendra/example-ios-apps) — Mobile Applications —  A curated list of Open Source example iOS apps developed in Swift. An amazing list for people who are beginners and learning ios development and for ios developers who need any example app or feature.
+- [example-services](https://github.com/actions/example-services) — Other Software — Example workflows using service containers
+- [exist](https://github.com/eXist-db/exist) — Data and Databases — eXist Native XML Database and Application Platform
+- [externalized-properties](https://github.com/joel-jeremy/externalized-properties) — Developer Tools — Externalized Properties is powerful configuration library which supports resolution of properties from external sources such as files, databases, git repositories, and any custom sources
+- [fasd](https://github.com/clvv/fasd) — Productivity — Command-line productivity booster, offers quick access to files and directories, inspired by autojump, z and v.
+- [fast-graphql](https://github.com/salahlalami/fast-graphql) — Libraries and Frameworks — Node.js Package to Combine Resolvers & Merge Graphql Schema
+- [fastadmin](https://github.com/vsdudakov/fastadmin) — Other Software — Easy-to-use admin dashboard (admin panel) for FastAPI, Flask and Django, inspired by Django Admin. Works with Tortoise ORM, Django ORM, SQLAlchemy, Pony ORM and Yara ORM.
+- [fastapi-admin](https://github.com/fastapi-admin/fastapi-admin) — Design — A fast admin dashboard based on FastAPI and TortoiseORM with tabler ui, inspired by Django admin
+- [fastapi-amis-admin](https://github.com/amisadmin/fastapi-amis-admin) — Libraries and Frameworks — FastAPI-Amis-Admin is a high-performance, efficient and easily extensible FastAPI admin framework. Inspired by django-admin, and has as many powerful functions as django-admin.
+- [fastapi-auth](https://github.com/dmontagu/fastapi-auth) — Other Software — Auth for use with FastAPI
+- [fastapi-azure-auth](https://github.com/vibber-ai/fastapi-azure-auth) — Security and Privacy — Easy and secure implementation of Azure Entra ID (previously AD) for your FastAPI APIs 🔒 B2C, single- and multi-tenant support.
+- [fastapi-cloudauth](https://github.com/tokusumi/fastapi-cloudauth) — Other Software — Simple integration between FastAPI and cloud authentication services (AWS Cognito, Auth0, Firebase Authentication).
+- [fastapi-guard](https://github.com/Guard-Core/fastapi-guard) — Libraries and Frameworks — A security library for FastAPI that provides middleware to control IPs, log requests, detect penetration attempts, honeypot setup, behavioural analysis, emergency mode lockdown, block Cloud Provider IPs, country blocking, and much more... I
+- [fastapi-jwt-auth](https://github.com/IndominusByte/fastapi-jwt-auth) — Other Software — FastAPI extension that provides JWT Auth support (secure, easy to use, and lightweight)
+- [fastapi-permissions](https://github.com/holgi/fastapi-permissions) — Security and Privacy — row level security for FastAPI framework
+- [fastapi-security](https://github.com/jacobsvante/fastapi-security) — Security and Privacy — Implements authentication and authorization as FastAPI dependencies
+- [fastapi-sqla](https://github.com/dialoguemd/fastapi-sqla) — Libraries and Frameworks — SQLAlchemy extension for FastAPI with support for pagination, asyncio, SQLModel and pytest, ready for production.
+- [fastapi-sqlalchemy](https://github.com/mfreeborn/fastapi-sqlalchemy) — Other Software — Adds simple SQLAlchemy support to FastAPI
+- [fastapi-users](https://github.com/fastapi-users/fastapi-users) — Other Software — Ready-to-use and customizable users management for FastAPI
+- [fastapi-zitadel-auth](https://github.com/cleanenergyexchange/fastapi-zitadel-auth) — Other Software — OAuth2 in FastAPI apps using Zitadel
+- [fastapi\_login](https://github.com/maxrdu/fastapi_login) — Other Software — FastAPI-Login tries to provide similar functionality as Flask-Login does.
+- [fastapi\_simple\_security](https://github.com/mrtolkien/fastapi_simple_security) — Security and Privacy — Drop-in API-key based security for FastAPI
+- [FastAPIwee](https://github.com/Ignisor/FastAPIwee) — Other Software — FastAPI + PeeWee = \<3
+- [FastCSV](https://github.com/osiegmar/FastCSV) — Libraries and Frameworks — Fast, lightweight, and RFC 4180 compliant CSV library for Java. Zero dependencies, ~90 KiB. Trusted by Apache NiFi, JUnit, and Neo4j.
+- [FastSQLA](https://github.com/hadrien/FastSQLA) — Other Software — Async SQLAlchemy 2.0+ extension for FastAPI with SQLModel support, built-in pagination & more
 - [fbctf](https://github.com/facebookarchive/fbctf) — Security and Privacy — Platform to host Capture the Flag competitions
-- [fd](https://github.com/sharkdp/fd) — Developer Tools — Public GitHub software project in Developer Tools.
+- [fd](https://github.com/sharkdp/fd) — Developer Tools — A simple, fast and user-friendly alternative to 'find'
 - [featherduster](https://github.com/nccgroup/featherduster) — Security and Privacy — An automated, modular cryptanalysis tool; i.e., a Weapon of Math Destruction
-- [federation-jvm](https://github.com/apollographql/federation-jvm) — Other Software — Public GitHub software project in Other Software.
-- [fernflower](https://github.com/JetBrains/fernflower) — Other Software — Public GitHub software project in Other Software.
-- [fiber](https://github.com/gofiber/fiber) — Web Applications — Public GitHub software project in Web Applications.
+- [federation-jvm](https://github.com/apollographql/federation-jvm) — Other Software — JVM support for Apollo Federation
+- [fernflower](https://github.com/JetBrains/fernflower) — Other Software — Decompiler from Java bytecode to Java, used in IntelliJ IDEA.
+- [fiber](https://github.com/gofiber/fiber) — Web Applications — ⚡️ Express inspired web framework written in Go
 - [fibratus](https://github.com/rabbitstack/fibratus) — Security and Privacy — Security sensor for realtime threat detection and protection
-- [first-interaction](https://github.com/actions/first-interaction) — Other Software — Public GitHub software project in Other Software.
+- [first-interaction](https://github.com/actions/first-interaction) — Other Software — An action for filtering pull requests and issues from first-time contributors
 - [flac](https://github.com/mewkiz/flac) — Libraries and Frameworks — Package flac provides access to FLAC (Free Lossless Audio Codec) streams.
 - [flare-vm](https://github.com/mandiant/flare-vm) — Other Software — A collection of software installations scripts for Windows systems that allows you to easily setup and maintain a reverse engineering environment on a VM.
-- [flask-jwt-extended](https://github.com/vimalloc/flask-jwt-extended) — Other Software — Public GitHub software project in Other Software.
-- [flask-login](https://github.com/maxcountryman/flask-login) — Other Software — Public GitHub software project in Other Software.
-- [flexy-pool](https://github.com/vladmihalcea/flexy-pool) — Data and Databases — Public GitHub software project in Data and Databases.
-- [flink](https://github.com/apache/flink) — Data and Databases — Public GitHub software project in Data and Databases.
-- [flyway](https://github.com/flyway/flyway) — Data and Databases — Public GitHub software project in Data and Databases.
-- [foxy](https://github.com/s-p-k/foxy) — Developer Tools — Public GitHub software project in Developer Tools.
-- [fpm](https://github.com/jordansissel/fpm) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
-- [fresco](https://github.com/meta/fresco) — Mobile Applications — Public GitHub software project in Mobile Applications.
+- [flask-jwt-extended](https://github.com/vimalloc/flask-jwt-extended) — Other Software — An open source Flask extension that provides JWT support (with batteries included)!
+- [flask-login](https://github.com/maxcountryman/flask-login) — Other Software — Flask user session management.
+- [flexy-pool](https://github.com/vladmihalcea/flexy-pool) — Data and Databases — FlexyPool adds metrics and failover strategies to a given Connection Pool, allowing it to resize on demand.
+- [flink](https://github.com/apache/flink) — Data and Databases — Apache Flink
+- [flyway](https://github.com/flyway/flyway) — Data and Databases — Flyway by Redgate • Database Migrations Made Easy.
+- [foxy](https://github.com/s-p-k/foxy) — Developer Tools — A simple script that handles bookmarks stored in a txt file.
+- [fpm](https://github.com/jordansissel/fpm) — Libraries and Frameworks — Effing package management! Build packages for multiple platforms (deb, rpm, etc) with great ease and sanity.
+- [fresco](https://github.com/meta/fresco) — Mobile Applications — An Android library for managing images and the memory they use.
 - [frontend-maven-plugin](https://github.com/eirslett/frontend-maven-plugin) — Web Applications — "Maven-node-grunt-gulp-npm-node-plugin to end all maven-node-grunt-gulp-npm-plugins." A Maven plugin that downloads/installs Node and NPM locally, runs NPM install, Grunt, Gulp and/or Karma.
-- [fselect](https://github.com/jhspetersson/fselect) — Data and Databases — Public GitHub software project in Data and Databases.
-- [funky](https://github.com/bbugyi200/funky) — Developer Tools — Public GitHub software project in Developer Tools.
-- [fz.sh](https://github.com/johannjahng/fz.sh) — Developer Tools — Public GitHub software project in Developer Tools.
+- [fselect](https://github.com/jhspetersson/fselect) — Data and Databases — Find files with SQL-like queries
+- [funky](https://github.com/bbugyi200/funky) — Developer Tools — Funky takes shell functions to the next level by making them easier to define, more flexible, and more interactive.
+- [fz.sh](https://github.com/johannjahng/fz.sh) — Developer Tools — Cli shell plugin, the missing fuzzy tab completion feature for the z jump around command.
