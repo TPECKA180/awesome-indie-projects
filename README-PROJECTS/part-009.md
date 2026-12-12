@@ -2,6 +2,14 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [simfinity.js](https://github.com/simtlix/simfinity.js) — Web Applications — Public GitHub software project in Web Applications.
+- [simple-openai](https://github.com/sashirestela/simple-openai) — Artificial Intelligence — A Java library to use the OpenAI Api in the simplest possible way.
+- [simpleci](https://github.com/lewbor/simpleci) — Other Software — Public GitHub software project in Other Software.
+- [simplenote-electron](https://github.com/Automattic/simplenote-electron) — Desktop Applications — Public GitHub software project in Desktop Applications.
+- [skillreaper](https://github.com/thousandflowers/skillreaper) — Developer Tools — Cut context bloat in your AI-agent stack: find and safely prune unused skills, MCP servers and subagents from real transcript evidence
+- [skills](https://github.com/getsentry/skills) — Other Software — Public GitHub software project in Other Software.
+- [skills](https://github.com/trailofbits/skills) — Security and Privacy — Public GitHub software project in Security and Privacy.
+- [skytools-legacy](https://github.com/pgq/skytools-legacy) — Other Software — Public GitHub software project in Other Software.
 - [slugify](https://github.com/JabberShare/slugify) — Web Applications — Public GitHub software project in Web Applications.
 - [sman](https://github.com/tokozedg/sman) — Other Software — Public GitHub software project in Other Software.
 - [SmartDeblur](https://github.com/Y-Vladimir/SmartDeblur) — Other Software — Restoration of defocused and blurred photos/images
@@ -94,11 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [Time4J](https://github.com/MenoData/Time4J) — Productivity — Public GitHub software project in Productivity.
 - [timefold-solver](https://github.com/TimefoldAI/timefold-solver) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
 - [tink-java](https://github.com/tink-crypto/tink-java) — Security and Privacy — Public GitHub software project in Security and Privacy.
-- [tldr-sh-client](https://github.com/raylee/tldr-sh-client) — Developer Tools — Public GitHub software project in Developer Tools.
-- [todo-vue](https://github.com/TODOvue/todo-vue) — Other Software — Public GitHub software project in Other Software.
-- [toolshref-tools](https://github.com/toolshref-tools/toolshref-tools) — Other Software — Whether you’re debugging, formatting, or converting something, our tools help you get it done quickly and without hassle.
-- [transformer-api](https://github.com/nbauma109/transformer-api) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
-- [trino](https://github.com/trinodb/trino) — Data and Databases — Public GitHub software project in Data and Databases.
-- [triton](https://github.com/TritonDataCenter/triton) — Other Software — Public GitHub software project in Other Software.
-- [Triton](https://github.com/JonathanSalwan/Triton) — Libraries and Frameworks — Triton is a dynamic binary analysis library. Build your own program analysis tools, automate your reverse engineering, perform software verification or just emulate code.
-- [trpc-agent-go](https://github.com/trpc-group/trpc-agent-go) — Artificial Intelligence — A Go framework for building production agent systems with graph workflows, tools, memory, A2A, AG-UI, MCP, evaluation, and observability.

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T08:28:36Z",
+  "generated_at": "2026-12-12T08:32:38Z",
   "projects": [
     {
       "repository_id": 976661020,
@@ -36547,6 +36547,292 @@
         "fastapi-sqlalchemy"
       ],
       "url": "https://github.com/hadrien/FastSQLA",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-12T08:32:20Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Libraries and Frameworks",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "name": "setup-dotnet",
+      "owner_id": 44036562,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:32:20Z",
+        "source_commit_sha": "0edccf33480b95bf7547b90187c31e9ab2cb070d",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "sdras/awesome-actions",
+        "source_url": "https://github.com/sdras/awesome-actions"
+      },
+      "repository_id": 192625306,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "library"
+      ],
+      "url": "https://github.com/actions/setup-dotnet",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-12T08:32:20Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Productivity",
+      "description": "Public GitHub software project in Productivity.",
+      "name": "setup-haskell",
+      "owner_id": 44036562,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:32:20Z",
+        "source_commit_sha": "0edccf33480b95bf7547b90187c31e9ab2cb070d",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "sdras/awesome-actions",
+        "source_url": "https://github.com/sdras/awesome-actions"
+      },
+      "repository_id": 210629718,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "productivity"
+      ],
+      "url": "https://github.com/actions/setup-haskell",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-12T08:32:20Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Productivity",
+      "description": "Public GitHub software project in Productivity.",
+      "name": "setup-java",
+      "owner_id": 44036562,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:32:20Z",
+        "source_commit_sha": "0edccf33480b95bf7547b90187c31e9ab2cb070d",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "sdras/awesome-actions",
+        "source_url": "https://github.com/sdras/awesome-actions"
+      },
+      "repository_id": 196057608,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "productivity"
+      ],
+      "url": "https://github.com/actions/setup-java",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-12T08:32:20Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Productivity",
+      "description": "Public GitHub software project in Productivity.",
+      "name": "setup-ruby",
+      "owner_id": 44036562,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:32:20Z",
+        "source_commit_sha": "0edccf33480b95bf7547b90187c31e9ab2cb070d",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "sdras/awesome-actions",
+        "source_url": "https://github.com/sdras/awesome-actions"
+      },
+      "repository_id": 193955944,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "productivity"
+      ],
+      "url": "https://github.com/actions/setup-ruby",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-12T08:32:20Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Productivity",
+      "description": "Public GitHub software project in Productivity.",
+      "name": "setup-elixir",
+      "owner_id": 44036562,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:32:20Z",
+        "source_commit_sha": "0edccf33480b95bf7547b90187c31e9ab2cb070d",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "sdras/awesome-actions",
+        "source_url": "https://github.com/sdras/awesome-actions"
+      },
+      "repository_id": 204949786,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "productivity"
+      ],
+      "url": "https://github.com/actions/setup-elixir",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-12T08:32:20Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "setup-julia",
+      "owner_id": 53965732,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:32:20Z",
+        "source_commit_sha": "0edccf33480b95bf7547b90187c31e9ab2cb070d",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "sdras/awesome-actions",
+        "source_url": "https://github.com/sdras/awesome-actions"
+      },
+      "repository_id": 202020219,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "actions",
+        "continuous-integration",
+        "github-action",
+        "github-actions",
+        "hacktoberfest"
+      ],
+      "url": "https://github.com/julia-actions/setup-julia",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-12T08:32:20Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "toolkit",
+      "owner_id": 44036562,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:32:20Z",
+        "source_commit_sha": "0edccf33480b95bf7547b90187c31e9ab2cb070d",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "sdras/awesome-actions",
+        "source_url": "https://github.com/sdras/awesome-actions"
+      },
+      "repository_id": 182299236,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "open-source"
+      ],
+      "url": "https://github.com/actions/toolkit",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-12T08:32:20Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "hello-world-javascript-action",
+      "owner_id": 44036562,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:32:20Z",
+        "source_commit_sha": "0edccf33480b95bf7547b90187c31e9ab2cb070d",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "sdras/awesome-actions",
+        "source_url": "https://github.com/sdras/awesome-actions"
+      },
+      "repository_id": 200423311,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "open-source"
+      ],
+      "url": "https://github.com/actions/hello-world-javascript-action",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-12T08:32:20Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Productivity",
+      "description": "Public GitHub software project in Productivity.",
+      "name": "javascript-action",
+      "owner_id": 44036562,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:32:20Z",
+        "source_commit_sha": "0edccf33480b95bf7547b90187c31e9ab2cb070d",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "sdras/awesome-actions",
+        "source_url": "https://github.com/sdras/awesome-actions"
+      },
+      "repository_id": 207549729,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "productivity"
+      ],
+      "url": "https://github.com/actions/javascript-action",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-12T08:32:20Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Productivity",
+      "description": "Public GitHub software project in Productivity.",
+      "name": "typescript-action",
+      "owner_id": 44036562,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:32:20Z",
+        "source_commit_sha": "0edccf33480b95bf7547b90187c31e9ab2cb070d",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "sdras/awesome-actions",
+        "source_url": "https://github.com/sdras/awesome-actions"
+      },
+      "repository_id": 193558319,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "github-actions",
+        "template",
+        "typescript"
+      ],
+      "url": "https://github.com/actions/typescript-action",
       "verification_status": "Discovered"
     }
   ]

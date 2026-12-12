@@ -12,6 +12,7 @@ Generated from `data/catalog/projects.json`.
 - [hash-smith](https://github.com/bluuewhale/hash-smith) — Other Software — Public GitHub software project in Other Software.
 - [hash\_extender](https://github.com/iagox86/hash_extender) — Other Software — Public GitHub software project in Other Software.
 - [haze](https://github.com/chrisbanes/haze) — Other Software — Public GitHub software project in Other Software.
+- [hello-world-javascript-action](https://github.com/actions/hello-world-javascript-action) — Other Software — Public GitHub software project in Other Software.
 - [Herd](https://github.com/russss/Herd) — Operating Systems — Public GitHub software project in Operating Systems.
 - [hhighlighter](https://github.com/paoloantinori/hhighlighter) — Other Software — Public GitHub software project in Other Software.
 - [hierarchical-attention-networks](https://github.com/qtuantruong/hierarchical-attention-networks) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
@@ -62,6 +63,7 @@ Generated from `data/catalog/projects.json`.
 - [javacv](https://github.com/bytedeco/javacv) — Other Software — Public GitHub software project in Other Software.
 - [Javadoc-publisher.yml](https://github.com/MathieuSoysal/Javadoc-publisher.yml) — Other Software — Generate Javadoc from your maven/gradle project and deploy it with GitHub Page.
 - [javageci](https://github.com/verhas/javageci) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
+- [javascript-action](https://github.com/actions/javascript-action) — Productivity — Public GitHub software project in Productivity.
 - [javassist](https://github.com/jboss-javassist/javassist) — Other Software — Java bytecode engineering toolkit
 - [jbock](https://github.com/jbock-java/jbock) — Other Software — Reflectionless command line parser
 - [jbot](https://github.com/rampatra/jbot) — Other Software — Make Slack and Facebook Bots in Java.
@@ -100,5 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [k](https://github.com/supercrabtree/k) — Other Software — Public GitHub software project in Other Software.
 - [k](https://github.com/lingtalfi/k) — Other Software — Public GitHub software project in Other Software.
 - [kaconf](https://github.com/mariomac/kaconf) — Other Software — Public GitHub software project in Other Software.
-- [KafClaw](https://github.com/KafClaw/KafClaw) — Artificial Intelligence — 🦾 Ultra-compact agent framework for Kafka in Go. Operate a distributed swarm.
-- [Kap](https://github.com/wulkano/Kap) — Desktop Applications — Public GitHub software project in Desktop Applications.

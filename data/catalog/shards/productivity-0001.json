@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T08:28:36Z",
+  "generated_at": "2026-12-12T08:32:38Z",
   "category": "Productivity",
   "offset": 0,
-  "count": 10,
+  "count": 16,
   "projects": [
     {
       "repository_id": 1151293632,
@@ -148,6 +148,43 @@
       }
     },
     {
+      "repository_id": 207549729,
+      "name": "javascript-action",
+      "url": "https://github.com/actions/javascript-action",
+      "description": "Public GitHub software project in Productivity.",
+      "github_description": "",
+      "category": "Productivity",
+      "topics": [
+        "productivity"
+      ],
+      "github_topics": [
+        "productivity"
+      ],
+      "aip_tags": [
+        "productivity"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-12T08:32:20Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:32:20Z",
+        "source_commit_sha": "0edccf33480b95bf7547b90187c31e9ab2cb070d",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "sdras/awesome-actions",
+        "source_url": "https://github.com/sdras/awesome-actions"
+      }
+    },
+    {
       "repository_id": 475804152,
       "name": "jollyday",
       "url": "https://github.com/focus-shift/jollyday",
@@ -246,6 +283,43 @@
       }
     },
     {
+      "repository_id": 204949786,
+      "name": "setup-elixir",
+      "url": "https://github.com/actions/setup-elixir",
+      "description": "Public GitHub software project in Productivity.",
+      "github_description": "",
+      "category": "Productivity",
+      "topics": [
+        "productivity"
+      ],
+      "github_topics": [
+        "productivity"
+      ],
+      "aip_tags": [
+        "productivity"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-12T08:32:20Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:32:20Z",
+        "source_commit_sha": "0edccf33480b95bf7547b90187c31e9ab2cb070d",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "sdras/awesome-actions",
+        "source_url": "https://github.com/sdras/awesome-actions"
+      }
+    },
+    {
       "repository_id": 192624594,
       "name": "setup-go",
       "url": "https://github.com/actions/setup-go",
@@ -275,6 +349,80 @@
       "provenance": {
         "classification_version": "1.1.7",
         "discovered_at": "2026-12-06T18:26:13Z",
+        "source_commit_sha": "0edccf33480b95bf7547b90187c31e9ab2cb070d",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "sdras/awesome-actions",
+        "source_url": "https://github.com/sdras/awesome-actions"
+      }
+    },
+    {
+      "repository_id": 210629718,
+      "name": "setup-haskell",
+      "url": "https://github.com/actions/setup-haskell",
+      "description": "Public GitHub software project in Productivity.",
+      "github_description": "",
+      "category": "Productivity",
+      "topics": [
+        "productivity"
+      ],
+      "github_topics": [
+        "productivity"
+      ],
+      "aip_tags": [
+        "productivity"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-12T08:32:20Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:32:20Z",
+        "source_commit_sha": "0edccf33480b95bf7547b90187c31e9ab2cb070d",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "sdras/awesome-actions",
+        "source_url": "https://github.com/sdras/awesome-actions"
+      }
+    },
+    {
+      "repository_id": 196057608,
+      "name": "setup-java",
+      "url": "https://github.com/actions/setup-java",
+      "description": "Public GitHub software project in Productivity.",
+      "github_description": "",
+      "category": "Productivity",
+      "topics": [
+        "productivity"
+      ],
+      "github_topics": [
+        "productivity"
+      ],
+      "aip_tags": [
+        "productivity"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-12T08:32:20Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:32:20Z",
         "source_commit_sha": "0edccf33480b95bf7547b90187c31e9ab2cb070d",
         "source_file": "README.md",
         "source_license": "CC0-1.0",
@@ -349,6 +497,43 @@
       "provenance": {
         "classification_version": "1.1.7",
         "discovered_at": "2026-12-06T18:26:13Z",
+        "source_commit_sha": "0edccf33480b95bf7547b90187c31e9ab2cb070d",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "sdras/awesome-actions",
+        "source_url": "https://github.com/sdras/awesome-actions"
+      }
+    },
+    {
+      "repository_id": 193955944,
+      "name": "setup-ruby",
+      "url": "https://github.com/actions/setup-ruby",
+      "description": "Public GitHub software project in Productivity.",
+      "github_description": "",
+      "category": "Productivity",
+      "topics": [
+        "productivity"
+      ],
+      "github_topics": [
+        "productivity"
+      ],
+      "aip_tags": [
+        "productivity"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-12T08:32:20Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:32:20Z",
         "source_commit_sha": "0edccf33480b95bf7547b90187c31e9ab2cb070d",
         "source_file": "README.md",
         "source_license": "CC0-1.0",
@@ -462,6 +647,49 @@
         "source_license": "CC-BY-SA-4.0",
         "source_repository": "akullpp/awesome-java",
         "source_url": "https://github.com/akullpp/awesome-java"
+      }
+    },
+    {
+      "repository_id": 193558319,
+      "name": "typescript-action",
+      "url": "https://github.com/actions/typescript-action",
+      "description": "Public GitHub software project in Productivity.",
+      "github_description": "",
+      "category": "Productivity",
+      "topics": [
+        "github-actions",
+        "template",
+        "typescript"
+      ],
+      "github_topics": [
+        "github-actions",
+        "template",
+        "typescript"
+      ],
+      "aip_tags": [
+        "github-actions",
+        "template",
+        "typescript"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-12T08:32:20Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:32:20Z",
+        "source_commit_sha": "0edccf33480b95bf7547b90187c31e9ab2cb070d",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "sdras/awesome-actions",
+        "source_url": "https://github.com/sdras/awesome-actions"
       }
     }
   ]

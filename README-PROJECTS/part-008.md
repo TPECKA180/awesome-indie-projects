@@ -2,6 +2,8 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [prettytensor](https://github.com/google/prettytensor) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
+- [prezto](https://github.com/sorin-ionescu/prezto) — Developer Tools — Public GitHub software project in Developer Tools.
 - [private-gpt](https://github.com/zylon-ai/private-gpt) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
 - [protege](https://github.com/protegeproject/protege) — Desktop Applications — Protege Desktop
 - [protoactor-go](https://github.com/asynkron/protoactor-go) — Other Software — Proto Actor - Ultra fast distributed actors for Go, C# and Java/Kotlin
@@ -79,9 +81,15 @@ Generated from `data/catalog/projects.json`.
 - [seq2seq-signal-prediction](https://github.com/guillaume-chevalier/seq2seq-signal-prediction) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
 - [servant](https://github.com/haskell-servant/servant) — Web Applications — Public GitHub software project in Web Applications.
 - [server](https://github.com/graphitejs/server) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
+- [setup-dotnet](https://github.com/actions/setup-dotnet) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
+- [setup-elixir](https://github.com/actions/setup-elixir) — Productivity — Public GitHub software project in Productivity.
 - [setup-go](https://github.com/actions/setup-go) — Productivity — Public GitHub software project in Productivity.
+- [setup-haskell](https://github.com/actions/setup-haskell) — Productivity — Public GitHub software project in Productivity.
+- [setup-java](https://github.com/actions/setup-java) — Productivity — Public GitHub software project in Productivity.
+- [setup-julia](https://github.com/julia-actions/setup-julia) — Other Software — Public GitHub software project in Other Software.
 - [setup-node](https://github.com/actions/setup-node) — Productivity — Public GitHub software project in Productivity.
 - [setup-python](https://github.com/actions/setup-python) — Productivity — Public GitHub software project in Productivity.
+- [setup-ruby](https://github.com/actions/setup-ruby) — Productivity — Public GitHub software project in Productivity.
 - [shadow](https://github.com/GradleUp/shadow) — Other Software — Gradle plugin for creating fat/uber JARs, transforming files, relocating packages, and optimizing with R8/ProGuard. The Gradle counterpart to Maven Shade Plugin.
 - [shardingsphere](https://github.com/apache/shardingsphere) — Data and Databases — Public GitHub software project in Data and Databases.
 - [sheet](https://github.com/oscardelben/sheet) — Other Software — Public GitHub software project in Other Software.
@@ -94,11 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [show\_attend\_and\_tell.tensorflow](https://github.com/jazzsaxmafia/show_attend_and_tell.tensorflow) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
 - [Showkase](https://github.com/airbnb/Showkase) — Mobile Applications — Public GitHub software project in Mobile Applications.
 - [siddhi](https://github.com/siddhi-io/siddhi) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
-- [simfinity.js](https://github.com/simtlix/simfinity.js) — Web Applications — Public GitHub software project in Web Applications.
-- [simple-openai](https://github.com/sashirestela/simple-openai) — Artificial Intelligence — A Java library to use the OpenAI Api in the simplest possible way.
-- [simpleci](https://github.com/lewbor/simpleci) — Other Software — Public GitHub software project in Other Software.
-- [simplenote-electron](https://github.com/Automattic/simplenote-electron) — Desktop Applications — Public GitHub software project in Desktop Applications.
-- [skillreaper](https://github.com/thousandflowers/skillreaper) — Developer Tools — Cut context bloat in your AI-agent stack: find and safely prune unused skills, MCP servers and subagents from real transcript evidence
-- [skills](https://github.com/getsentry/skills) — Other Software — Public GitHub software project in Other Software.
-- [skills](https://github.com/trailofbits/skills) — Security and Privacy — Public GitHub software project in Security and Privacy.
-- [skytools-legacy](https://github.com/pgq/skytools-legacy) — Other Software — Public GitHub software project in Other Software.

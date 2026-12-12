@@ -2,8 +2,18 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [tldr-sh-client](https://github.com/raylee/tldr-sh-client) — Developer Tools — Public GitHub software project in Developer Tools.
+- [todo-vue](https://github.com/TODOvue/todo-vue) — Other Software — Public GitHub software project in Other Software.
+- [toolkit](https://github.com/actions/toolkit) — Other Software — Public GitHub software project in Other Software.
+- [toolshref-tools](https://github.com/toolshref-tools/toolshref-tools) — Other Software — Whether you’re debugging, formatting, or converting something, our tools help you get it done quickly and without hassle.
+- [transformer-api](https://github.com/nbauma109/transformer-api) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
+- [trino](https://github.com/trinodb/trino) — Data and Databases — Public GitHub software project in Data and Databases.
+- [triton](https://github.com/TritonDataCenter/triton) — Other Software — Public GitHub software project in Other Software.
+- [Triton](https://github.com/JonathanSalwan/Triton) — Libraries and Frameworks — Triton is a dynamic binary analysis library. Build your own program analysis tools, automate your reverse engineering, perform software verification or just emulate code.
+- [trpc-agent-go](https://github.com/trpc-group/trpc-agent-go) — Artificial Intelligence — A Go framework for building production agent systems with graph workflows, tools, memory, A2A, AG-UI, MCP, evaluation, and observability.
 - [TrueDraft CAD](https://github.com/truedraftcad/truedraft-cad) — Design — Open-source browser 2D/3D architectural floor plan CAD studio with AutoCAD DXF, Blueprint PDF, and watertight 3D-print STL export.
 - [type-graphql](https://github.com/MichalLytek/type-graphql) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
+- [typescript-action](https://github.com/actions/typescript-action) — Productivity — Public GitHub software project in Productivity.
 - [UglifyJS](https://github.com/mishoo/UglifyJS) — Other Software — JavaScript parser / mangler / compressor / beautifier toolkit
 - [uncompyle](https://github.com/gstarnberger/uncompyle) — Other Software — Python decompiler
 - [undollar](https://github.com/xtyrrell/undollar) — Other Software — Public GitHub software project in Other Software.

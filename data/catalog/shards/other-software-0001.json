@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T08:28:36Z",
+  "generated_at": "2026-12-12T08:32:38Z",
   "category": "Other Software",
   "offset": 0,
-  "count": 323,
+  "count": 326,
   "projects": [
     {
       "repository_id": 132848090,
@@ -6195,6 +6195,43 @@
       }
     },
     {
+      "repository_id": 200423311,
+      "name": "hello-world-javascript-action",
+      "url": "https://github.com/actions/hello-world-javascript-action",
+      "description": "Public GitHub software project in Other Software.",
+      "github_description": "",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "github_topics": [
+        "open-source"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-12T08:32:20Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:32:20Z",
+        "source_commit_sha": "0edccf33480b95bf7547b90187c31e9ab2cb070d",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "sdras/awesome-actions",
+        "source_url": "https://github.com/sdras/awesome-actions"
+      }
+    },
+    {
       "repository_id": 13011587,
       "name": "hhighlighter",
       "url": "https://github.com/paoloantinori/hhighlighter",
@@ -11162,6 +11199,55 @@
       }
     },
     {
+      "repository_id": 202020219,
+      "name": "setup-julia",
+      "url": "https://github.com/julia-actions/setup-julia",
+      "description": "Public GitHub software project in Other Software.",
+      "github_description": "",
+      "category": "Other Software",
+      "topics": [
+        "actions",
+        "continuous-integration",
+        "github-action",
+        "github-actions",
+        "hacktoberfest"
+      ],
+      "github_topics": [
+        "actions",
+        "continuous-integration",
+        "github-action",
+        "github-actions",
+        "hacktoberfest"
+      ],
+      "aip_tags": [
+        "actions",
+        "continuous-integration",
+        "github-action",
+        "github-actions",
+        "hacktoberfest"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-12T08:32:20Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:32:20Z",
+        "source_commit_sha": "0edccf33480b95bf7547b90187c31e9ab2cb070d",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "sdras/awesome-actions",
+        "source_url": "https://github.com/sdras/awesome-actions"
+      }
+    },
+    {
       "repository_id": 7243421,
       "name": "shadow",
       "url": "https://github.com/GradleUp/shadow",
@@ -12793,6 +12879,43 @@
         "source_license": "MIT",
         "source_repository": "vuejs/awesome-vue",
         "source_url": "https://github.com/vuejs/awesome-vue"
+      }
+    },
+    {
+      "repository_id": 182299236,
+      "name": "toolkit",
+      "url": "https://github.com/actions/toolkit",
+      "description": "Public GitHub software project in Other Software.",
+      "github_description": "",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "github_topics": [
+        "open-source"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-12T08:32:20Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:32:20Z",
+        "source_commit_sha": "0edccf33480b95bf7547b90187c31e9ab2cb070d",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "sdras/awesome-actions",
+        "source_url": "https://github.com/sdras/awesome-actions"
       }
     },
     {
