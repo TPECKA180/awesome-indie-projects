@@ -339,7 +339,13 @@
     }
     visible.sort((a, b) => Number(b.selected) - Number(a.selected) || Number(b.entry.item.count) - Number(a.entry.item.count) || String(a.entry.item.name).localeCompare(String(b.entry.item.name)));
     const placed = [];
-    const projectPanel = $("project-panel");
+    const hostRect = labels.getBoundingClientRect();
+    const shell = document.querySelector(".universe-shell");
+    const controlsHidden = shell.classList.contains("interface-hidden");
+    const blocked = controlsHidden ? [] : Array.from(document.querySelectorAll(
+      ".universe-panel:not([hidden]), .stage-topline, .map-hud, .flight-help, .stage-controls, .universe-bottom, .touch-controls"
+    )).filter((element) => getComputedStyle(element).display !== "none" && getComputedStyle(element).visibility !== "hidden")
+      .map((element) => element.getBoundingClientRect());
     for (const candidate of visible) {
       const { entry, point } = candidate, node = entry.node;
       node.hidden = false;
@@ -347,11 +353,12 @@
       const box = { left: point.x - entry.width / 2, right: point.x + entry.width / 2,
         top: point.y - entry.height / 2, bottom: point.y + entry.height / 2 };
       const padded = { left: box.left - 7, right: box.right + 7, top: box.top - 5, bottom: box.bottom + 5 };
-      const hitsSidebar = padded.left < 314 && padded.bottom > 12 && padded.top < height - 64;
-      const hitsProjectPanel = projectPanel && !projectPanel.hidden && padded.right > width - 314 && padded.bottom > 12 && padded.top < height - 64;
-      const hitsControls = padded.top < 92 || padded.bottom > height - 64;
+      const screenBox = { left: hostRect.left + padded.left, right: hostRect.left + padded.right,
+        top: hostRect.top + padded.top, bottom: hostRect.top + padded.bottom };
+      const hitsControls = blocked.some((rect) => screenBox.left < rect.right + 8 && screenBox.right > rect.left - 8 &&
+        screenBox.top < rect.bottom + 6 && screenBox.bottom > rect.top - 6);
       const overlaps = placed.some((other) => padded.left < other.right && padded.right > other.left && padded.top < other.bottom && padded.bottom > other.top);
-      if (hitsSidebar || hitsProjectPanel || hitsControls || overlaps) { node.hidden = true; continue; }
+      if (hitsControls || overlaps) { node.hidden = true; continue; }
       placed.push(padded);
     }
   }
@@ -452,7 +459,17 @@
     $("time-travel").addEventListener("click",openHistory);
     $("focus-project").addEventListener("click",()=>focusProject(state.selected)); $("orbit-project").addEventListener("click",()=>{ state.orbit=!state.orbit; if(state.orbit)state.orbitAngle=0; });
     $("follow-connection").addEventListener("click",followConnection); $("compare-project").addEventListener("click",compareProject); $("share-location").addEventListener("click",shareLocation);
-    $("collapse-constellations").addEventListener("click",()=>{ const panel=$("constellation-panel-content"),hidden=!panel.hidden;panel.hidden=hidden;$("collapse-constellations").textContent=hidden?"+":"−"; });
+    const constellationPanel=document.querySelector(".constellation-panel"),collapseButton=$("collapse-constellations");
+    const setConstellationPanelCollapsed=(collapsed,save)=>{
+      constellationPanel.classList.toggle("collapsed",collapsed);
+      collapseButton.textContent=collapsed?"+":"−";
+      collapseButton.setAttribute("aria-expanded",String(!collapsed));
+      collapseButton.setAttribute("aria-label",collapsed?text("Expand constellations","Развернуть созвездия"):text("Collapse constellations","Свернуть созвездия"));
+      if(save!==false){try{localStorage.setItem("aip-universe-constellations-collapsed",String(collapsed));}catch(_){}}
+    };
+    let panelCollapsed=false;try{panelCollapsed=localStorage.getItem("aip-universe-constellations-collapsed")==="true";}catch(_){}
+    setConstellationPanelCollapsed(panelCollapsed,false);
+    collapseButton.addEventListener("click",()=>setConstellationPanelCollapsed(!constellationPanel.classList.contains("collapsed"),true));
     document.querySelectorAll("[data-move]").forEach((button)=>{
       const start=(event)=>{event.preventDefault();state.touch.add(button.dataset.move);}; const stop=()=>state.touch.delete(button.dataset.move);
       button.addEventListener("pointerdown",start); button.addEventListener("pointerup",stop); button.addEventListener("pointerleave",stop); button.addEventListener("pointercancel",stop);
@@ -638,6 +655,7 @@
   function refreshDynamicText() {
     if(state.selected)showProject(state.selected,false);
     const interfaceButton=$("interface-toggle");if(interfaceButton){const hidden=document.querySelector(".universe-shell").classList.contains("interface-hidden");interfaceButton.textContent=hidden?text("Show interface","Показать интерфейс"):text("Hide interface","Скрыть интерфейс");}
+    const collapseButton=$("collapse-constellations");if(collapseButton){const collapsed=document.querySelector(".constellation-panel").classList.contains("collapsed");collapseButton.setAttribute("aria-label",collapsed?text("Expand constellations","Развернуть созвездия"):text("Collapse constellations","Свернуть созвездия"));}
     const built=document.querySelector(".universe-built");if(built)built.textContent=text("Built from ","Построено по ")+state.stars.length.toLocaleString()+text(" catalog projects"," проектам каталога");
   }
   function enableKeyboardShortcut() {

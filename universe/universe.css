@@ -55,6 +55,10 @@ body.universe-page {
 .universe-header-actions { display: flex; justify-content: flex-end; gap: 8px; }
 .universe-header-actions button, .universe-header-actions .button { font-size: 12px; white-space: nowrap; }
 .universe-shell { height: calc(100dvh - 72px); position: relative; overflow: hidden; isolation: isolate; }
+/* A visualization needs the viewport, unlike the text pages that share style.css. */
+html body.universe-page > main.universe-shell { width: 100%; max-width: none; margin: 0; padding: 0; }
+.universe-header nav { width: auto; margin: 0; }
+.universe-shell:fullscreen { width: 100vw; max-width: none; height: 100vh; height: 100dvh; margin: 0; padding: 0; }
 .universe-stage {
   position: absolute;
   inset: 0;
@@ -103,6 +107,9 @@ body.universe-page {
 .stage-controls { position: absolute; right: 18px; bottom: 20px; display: flex; gap: 6px; z-index: 4; }
 .stage-controls button { font-size: 10px; min-height: 32px; padding: 6px 9px; background: rgba(11,15,26,.76); }
 .universe-panel { position: absolute; top: 16px; bottom: 68px; z-index: 5; box-sizing: border-box; width: 290px; color: var(--space-text); background: var(--space-2); border: 1px solid var(--space-edge); border-radius: 15px; box-shadow: 0 14px 44px rgba(0,0,0,.28); backdrop-filter: blur(18px); overflow: hidden; }
+.constellation-panel.collapsed { width: 48px; bottom: auto; }
+.constellation-panel.collapsed .panel-heading { justify-content: center; padding: 9px; }
+.constellation-panel.collapsed .panel-heading > div, .constellation-panel.collapsed .panel-content { display: none; }
 .constellation-panel { left: 16px; }
 .project-panel { right: 16px; }
 .project-panel[hidden] { display: none; }
