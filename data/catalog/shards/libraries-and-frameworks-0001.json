@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T08:22:39Z",
+  "generated_at": "2026-12-12T08:24:35Z",
   "category": "Libraries and Frameworks",
   "offset": 0,
-  "count": 118,
+  "count": 120,
   "projects": [
     {
       "repository_id": 1180653673,
@@ -4883,6 +4883,55 @@
       }
     },
     {
+      "repository_id": 261039251,
+      "name": "swift-composable-architecture",
+      "url": "https://github.com/pointfreeco/swift-composable-architecture",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "github_description": "",
+      "category": "Libraries and Frameworks",
+      "topics": [
+        "architecture",
+        "composition",
+        "modularity",
+        "swiftui",
+        "testability"
+      ],
+      "github_topics": [
+        "architecture",
+        "composition",
+        "modularity",
+        "swiftui",
+        "testability"
+      ],
+      "aip_tags": [
+        "architecture",
+        "composition",
+        "modularity",
+        "swiftui",
+        "testability"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-12T08:24:20Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:24:20Z",
+        "source_commit_sha": "c18cbf89da283178c038b39f7eb402e0b144b9ec",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "matteocrippa/awesome-swift",
+        "source_url": "https://github.com/matteocrippa/awesome-swift"
+      }
+    },
+    {
       "repository_id": 44840041,
       "name": "swift-package-manager",
       "url": "https://github.com/swiftlang/swift-package-manager",
@@ -4912,6 +4961,43 @@
       "provenance": {
         "classification_version": "1.1.7",
         "discovered_at": "2026-12-07T15:24:59Z",
+        "source_commit_sha": "c18cbf89da283178c038b39f7eb402e0b144b9ec",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "matteocrippa/awesome-swift",
+        "source_url": "https://github.com/matteocrippa/awesome-swift"
+      }
+    },
+    {
+      "repository_id": 665096885,
+      "name": "swiftui-simplex-architecture",
+      "url": "https://github.com/Ryu0118/swiftui-simplex-architecture",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "github_description": "",
+      "category": "Libraries and Frameworks",
+      "topics": [
+        "library"
+      ],
+      "github_topics": [
+        "library"
+      ],
+      "aip_tags": [
+        "library"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-12T08:24:20Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:24:20Z",
         "source_commit_sha": "c18cbf89da283178c038b39f7eb402e0b144b9ec",
         "source_file": "README.md",
         "source_license": "CC0-1.0",

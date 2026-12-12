@@ -2,6 +2,10 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [nnn](https://github.com/jarun/nnn) — Developer Tools — Public GitHub software project in Developer Tools.
+- [nozzlr](https://github.com/intrd/nozzlr) — Libraries and Frameworks — DEPRECATED, Nozzlr is a bruteforce framework, trully modular and script-friendly
+- [NTM-tensorflow](https://github.com/carpedm20/NTM-tensorflow) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
+- [nullaway](https://github.com/apache/nullaway) — Mobile Applications — A tool to help eliminate NullPointerExceptions (NPEs) in your Java code with low build-time overhead
 - [nushell](https://github.com/nushell/nushell) — Developer Tools — Public GitHub software project in Developer Tools.
 - [nvim-plug](https://github.com/wsdjeg/nvim-plug) — Developer Tools — Public GitHub software project in Developer Tools.
 - [nyagram](https://github.com/Kaleert/nyagram) — Libraries and Frameworks — Modern & Powerful Telegram-bot-api framework/library with custom features!
@@ -98,7 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [pydantic-ai](https://github.com/pydantic/pydantic-ai) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
 - [pylon](https://github.com/getcronit/pylon) — Other Software — Public GitHub software project in Other Software.
 - [q](https://github.com/cal2195/q) — Developer Tools — Public GitHub software project in Developer Tools.
-- [qfc](https://github.com/pindexis/qfc) — Other Software — Public GitHub software project in Other Software.
-- [qira](https://github.com/geohot/qira) — Other Software — QEMU Interactive Runtime Analyser
-- [querydsl](https://github.com/querydsl/querydsl) — Other Software — Public GitHub software project in Other Software.
-- [querystream](https://github.com/querystream/querystream) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.

@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T08:22:39Z",
+  "generated_at": "2026-12-12T08:24:35Z",
   "category": "Data and Databases",
   "offset": 0,
-  "count": 88,
+  "count": 89,
   "projects": [
     {
       "repository_id": 1275391149,
@@ -368,6 +368,55 @@
         "source_license": "CC0-1.0",
         "source_repository": "dhamaniasad/awesome-postgres",
         "source_url": "https://github.com/dhamaniasad/awesome-postgres"
+      }
+    },
+    {
+      "repository_id": 1370827784,
+      "name": "berrydb-desktop",
+      "url": "https://github.com/berry-apps/berrydb-desktop",
+      "description": "Public GitHub software project in Data and Databases.",
+      "github_description": "",
+      "category": "Data and Databases",
+      "topics": [
+        "appkit",
+        "apple-intelligence",
+        "apple-silicon",
+        "database",
+        "database-client"
+      ],
+      "github_topics": [
+        "appkit",
+        "apple-intelligence",
+        "apple-silicon",
+        "database",
+        "database-client"
+      ],
+      "aip_tags": [
+        "appkit",
+        "apple-intelligence",
+        "apple-silicon",
+        "database",
+        "database-client"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-12T08:24:20Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:24:20Z",
+        "source_commit_sha": "c18cbf89da283178c038b39f7eb402e0b144b9ec",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "matteocrippa/awesome-swift",
+        "source_url": "https://github.com/matteocrippa/awesome-swift"
       }
     },
     {

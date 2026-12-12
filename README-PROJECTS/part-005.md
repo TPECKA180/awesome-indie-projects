@@ -2,6 +2,10 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [haze](https://github.com/chrisbanes/haze) — Other Software — Public GitHub software project in Other Software.
+- [Herd](https://github.com/russss/Herd) — Operating Systems — Public GitHub software project in Operating Systems.
+- [hhighlighter](https://github.com/paoloantinori/hhighlighter) — Other Software — Public GitHub software project in Other Software.
+- [hierarchical-attention-networks](https://github.com/qtuantruong/hierarchical-attention-networks) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
 - [highway-cnn](https://github.com/fomorians/highway-cnn) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
 - [HikariCP](https://github.com/brettwooldridge/HikariCP) — Other Software — Public GitHub software project in Other Software.
 - [hollywood](https://github.com/anthdm/hollywood) — Other Software — Blazingly fast and light-weight Actor engine written in Golang
@@ -98,7 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [kubernetes-client](https://github.com/fabric8io/kubernetes-client) — Other Software — Java client for Kubernetes & OpenShift
 - [kubernetes-failure-stories](https://github.com/hjacobs/kubernetes-failure-stories) — Other Software — Public GitHub software project in Other Software.
 - [labeler](https://github.com/actions/labeler) — Other Software — Public GitHub software project in Other Software.
-- [landscapist](https://github.com/skydoves/landscapist) — Mobile Applications — Public GitHub software project in Mobile Applications.
-- [langchain](https://github.com/langchain-ai/langchain) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
-- [langchain4j](https://github.com/langchain4j/langchain4j) — Artificial Intelligence — LangChain4j is an idiomatic, open-source Java library for building LLM-powered applications on the JVM. It offers a unified API over popular LLM providers and vector stores, and makes implementing tool calling (including MCP support), agent
-- [langchaingo](https://github.com/tmc/langchaingo) — Artificial Intelligence — LangChain for Go, the easiest way to write LLM-based programs in Go

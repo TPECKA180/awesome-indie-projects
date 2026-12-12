@@ -2,6 +2,11 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [spotless](https://github.com/diffplug/spotless) — Data and Databases — Keep your code spotless
+- [spring-ai](https://github.com/spring-projects/spring-ai) — Artificial Intelligence — An Application Framework for AI Engineering
+- [spring-ai-alibaba](https://github.com/alibaba/spring-ai-alibaba) — Productivity — Agentic AI Framework for Java Developers
+- [spring-crud-generator](https://github.com/mzivkovicdev/spring-crud-generator) — Data and Databases — Public GitHub software project in Data and Databases.
+- [spring-data-dynamic-query](https://github.com/tdilber/spring-data-dynamic-query) — Data and Databases — Public GitHub software project in Data and Databases.
 - [spring-data-jpa-mongodb-expressions](https://github.com/mhewedy/spring-data-jpa-mongodb-expressions) — Data and Databases — Public GitHub software project in Data and Databases.
 - [sqladmin](https://github.com/smithyhq/sqladmin) — Web Applications — Public GitHub software project in Web Applications.
 - [sqlline](https://github.com/julianhyde/sqlline) — Data and Databases — Public GitHub software project in Data and Databases.
@@ -13,6 +18,7 @@ Generated from `data/catalog/projects.json`.
 - [starlette-admin](https://github.com/jowilf/starlette-admin) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [starrocks](https://github.com/StarRocks/starrocks) — Data and Databases — Public GitHub software project in Data and Databases.
 - [starter-workflows](https://github.com/actions/starter-workflows) — Other Software — Public GitHub software project in Other Software.
+- [StateViewController](https://github.com/davidask/StateViewController) — Mobile Applications — Public GitHub software project in Mobile Applications.
 - [StegCracker](https://github.com/Paradoxis/StegCracker) — Security and Privacy — Steganography brute-force utility to uncover hidden data inside files
 - [stegextract](https://github.com/evyatarmeged/stegextract) — Security and Privacy — Detect hidden files and text in images
 - [stolon](https://github.com/sorintlab/stolon) — Other Software — Public GitHub software project in Other Software.
@@ -26,6 +32,7 @@ Generated from `data/catalog/projects.json`.
 - [SVGameBoy](https://github.com/kitsuneh/SVGameBoy) — Games — Public GitHub software project in Games.
 - [swift](https://github.com/airbnb/swift) — Mobile Applications — Public GitHub software project in Mobile Applications.
 - [swift-colab](https://github.com/philipturner/swift-colab) — Operating Systems — Public GitHub software project in Operating Systems.
+- [swift-composable-architecture](https://github.com/pointfreeco/swift-composable-architecture) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [swift-mode](https://github.com/swift-emacs/swift-mode) — Other Software — Public GitHub software project in Other Software.
 - [swift-module-template](https://github.com/fulldecent/swift-module-template) — Mobile Applications — Public GitHub software project in Mobile Applications.
 - [swift-package-manager](https://github.com/swiftlang/swift-package-manager) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
@@ -33,6 +40,8 @@ Generated from `data/catalog/projects.json`.
 - [swift.vim](https://github.com/keith/swift.vim) — Other Software — Public GitHub software project in Other Software.
 - [SwiftGuide](https://github.com/ipader/SwiftGuide) — Other Software — Public GitHub software project in Other Software.
 - [swiftly](https://github.com/swiftlang/swiftly) — Other Software — Public GitHub software project in Other Software.
+- [swiftui-atom-properties](https://github.com/ra1028/swiftui-atom-properties) — Other Software — Public GitHub software project in Other Software.
+- [swiftui-simplex-architecture](https://github.com/Ryu0118/swiftui-simplex-architecture) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [tablesaw](https://github.com/jtablesaw/tablesaw) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
 - [tads-boilerplate](https://github.com/thomvaill/tads-boilerplate) — Other Software — Public GitHub software project in Other Software.
 - [taikai](https://github.com/enofex/taikai) — Libraries and Frameworks — Taikai is an extension of the popular ArchUnit library, offering a comprehensive suite of predefined rules and checks tailored for various technologies.🌟 Star if you like it!
@@ -93,12 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [uWebSockets](https://github.com/uNetworking/uWebSockets) — Web Applications — Public GitHub software project in Web Applications.
 - [v](https://github.com/rupa/v) — Other Software — Public GitHub software project in Other Software.
 - [v0lt](https://github.com/P1kachu/v0lt) — Security and Privacy — Security CTF Toolkit (Not maintained anymore)
-- [veewee](https://github.com/jedi4ever/veewee) — Other Software — Public GitHub software project in Other Software.
-- [vertx-service-discovery](https://github.com/vert-x3/vertx-service-discovery) — Other Software — Public GitHub software project in Other Software.
-- [vibur-dbcp](https://github.com/vibur/vibur-dbcp) — Other Software — Public GitHub software project in Other Software.
-- [vico](https://github.com/patrykandpatrick/vico) — Mobile Applications — Public GitHub software project in Mobile Applications.
-- [vim-colors-solarized](https://github.com/altercation/vim-colors-solarized) — Developer Tools — Public GitHub software project in Developer Tools.
-- [vim-hybrid](https://github.com/w0ng/vim-hybrid) — Other Software — Public GitHub software project in Other Software.
-- [vim-monochrome](https://github.com/fxn/vim-monochrome) — Other Software — Public GitHub software project in Other Software.
-- [vim-polyglot](https://github.com/vim-polyglot/vim-polyglot) — Other Software — Public GitHub software project in Other Software.
-- [vim-tomorrow-theme](https://github.com/chriskempson/vim-tomorrow-theme) — Other Software — Public GitHub software project in Other Software.

@@ -2,6 +2,10 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [qfc](https://github.com/pindexis/qfc) — Other Software — Public GitHub software project in Other Software.
+- [qira](https://github.com/geohot/qira) — Other Software — QEMU Interactive Runtime Analyser
+- [querydsl](https://github.com/querydsl/querydsl) — Other Software — Public GitHub software project in Other Software.
+- [querystream](https://github.com/querystream/querystream) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [questdb](https://github.com/questdb/questdb) — Data and Databases — Public GitHub software project in Data and Databases.
 - [quivr](https://github.com/The-Vibe-Company/quivr) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
 - [Qwen](https://github.com/QwenLM/Qwen) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
@@ -93,12 +97,8 @@ Generated from `data/catalog/projects.json`.
 - [spark](https://github.com/holman/spark) — Developer Tools — Public GitHub software project in Developer Tools.
 - [spark.fish](https://github.com/jorgebucaran/spark.fish) — Other Software — Public GitHub software project in Other Software.
 - [spin](https://github.com/spinframework/spin) — Other Software — Public GitHub software project in Other Software.
+- [Spin.Swift](https://github.com/Spinners/Spin.Swift) — Other Software — Public GitHub software project in Other Software.
 - [spock](https://github.com/pgEdge/spock) — Other Software — Public GitHub software project in Other Software.
 - [spoon](https://github.com/INRIA/spoon) — Libraries and Frameworks — Spoon is a metaprogramming library to analyze and transform Java source code. :spoon: is made with :heart:, :beers: and :sparkles:. It parses source files to build a well-designed AST with powerful analysis and transformation API.
 - [spot](https://github.com/rauchg/spot) — Other Software — Public GitHub software project in Other Software.
 - [spotbugs](https://github.com/spotbugs/spotbugs) — Other Software — SpotBugs is FindBugs' successor. A tool for static analysis to look for bugs in Java code.
-- [spotless](https://github.com/diffplug/spotless) — Data and Databases — Keep your code spotless
-- [spring-ai](https://github.com/spring-projects/spring-ai) — Artificial Intelligence — An Application Framework for AI Engineering
-- [spring-ai-alibaba](https://github.com/alibaba/spring-ai-alibaba) — Productivity — Agentic AI Framework for Java Developers
-- [spring-crud-generator](https://github.com/mzivkovicdev/spring-crud-generator) — Data and Databases — Public GitHub software project in Data and Databases.
-- [spring-data-dynamic-query](https://github.com/tdilber/spring-data-dynamic-query) — Data and Databases — Public GitHub software project in Data and Databases.

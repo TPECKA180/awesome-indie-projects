@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T08:22:39Z",
+  "generated_at": "2026-12-12T08:24:35Z",
   "category": "Other Software",
   "offset": 0,
-  "count": 313,
+  "count": 316,
   "projects": [
     {
       "repository_id": 132848090,
@@ -1702,6 +1702,52 @@
         "source_license": "CC0-1.0",
         "source_repository": "alebcay/awesome-shell",
         "source_url": "https://github.com/alebcay/awesome-shell"
+      }
+    },
+    {
+      "repository_id": 216141915,
+      "name": "BetterCodable",
+      "url": "https://github.com/marksands/BetterCodable",
+      "description": "Public GitHub software project in Other Software.",
+      "github_description": "",
+      "category": "Other Software",
+      "topics": [
+        "codable",
+        "property-wrappers",
+        "swift-package-manager",
+        "swift5-1"
+      ],
+      "github_topics": [
+        "codable",
+        "property-wrappers",
+        "swift-package-manager",
+        "swift5-1"
+      ],
+      "aip_tags": [
+        "codable",
+        "property-wrappers",
+        "swift-package-manager",
+        "swift5-1"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-12T08:24:20Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:24:20Z",
+        "source_commit_sha": "c18cbf89da283178c038b39f7eb402e0b144b9ec",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "matteocrippa/awesome-swift",
+        "source_url": "https://github.com/matteocrippa/awesome-swift"
       }
     },
     {
@@ -11358,6 +11404,52 @@
       }
     },
     {
+      "repository_id": 230803599,
+      "name": "Spin.Swift",
+      "url": "https://github.com/Spinners/Spin.Swift",
+      "description": "Public GitHub software project in Other Software.",
+      "github_description": "",
+      "category": "Other Software",
+      "topics": [
+        "feedback-loop",
+        "reactive-frameworks",
+        "spin",
+        "swift"
+      ],
+      "github_topics": [
+        "feedback-loop",
+        "reactive-frameworks",
+        "spin",
+        "swift"
+      ],
+      "aip_tags": [
+        "feedback-loop",
+        "reactive-frameworks",
+        "spin",
+        "swift"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-12T08:24:20Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:24:20Z",
+        "source_commit_sha": "c18cbf89da283178c038b39f7eb402e0b144b9ec",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "matteocrippa/awesome-swift",
+        "source_url": "https://github.com/matteocrippa/awesome-swift"
+      }
+    },
+    {
       "repository_id": 583373845,
       "name": "spock",
       "url": "https://github.com/pgEdge/spock",
@@ -11999,6 +12091,55 @@
       "provenance": {
         "classification_version": "1.1.7",
         "discovered_at": "2026-12-07T15:24:59Z",
+        "source_commit_sha": "c18cbf89da283178c038b39f7eb402e0b144b9ec",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "matteocrippa/awesome-swift",
+        "source_url": "https://github.com/matteocrippa/awesome-swift"
+      }
+    },
+    {
+      "repository_id": 479854137,
+      "name": "swiftui-atom-properties",
+      "url": "https://github.com/ra1028/swiftui-atom-properties",
+      "description": "Public GitHub software project in Other Software.",
+      "github_description": "",
+      "category": "Other Software",
+      "topics": [
+        "architecture",
+        "async",
+        "atomic",
+        "combine",
+        "concurrency"
+      ],
+      "github_topics": [
+        "architecture",
+        "async",
+        "atomic",
+        "combine",
+        "concurrency"
+      ],
+      "aip_tags": [
+        "architecture",
+        "async",
+        "atomic",
+        "combine",
+        "concurrency"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-12T08:24:20Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:24:20Z",
         "source_commit_sha": "c18cbf89da283178c038b39f7eb402e0b144b9ec",
         "source_file": "README.md",
         "source_license": "CC0-1.0",

@@ -101,4 +101,4 @@ Generated from `data/catalog/projects.json`.
 - [bazel](https://github.com/bazelbuild/bazel) — Other Software — a fast, scalable, multi-language and extensible build system
 - [bd](https://github.com/vigneshwaranr/bd) — Other Software — Public GitHub software project in Other Software.
 - [bdr](https://github.com/2ndQuadrant/bdr) — Web Applications — Public GitHub software project in Web Applications.
-- [beep](https://github.com/gopxl/beep) — Libraries and Frameworks — A little package that brings sound to any Go application. Suitable for playback and audio-processing.
+- [Beak](https://github.com/yonaskolb/Beak) — Developer Tools — Public GitHub software project in Developer Tools.

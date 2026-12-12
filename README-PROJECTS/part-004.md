@@ -2,6 +2,10 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [gbdk-go](https://github.com/akatsuki105/gbdk-go) — Other Software — Public GitHub software project in Other Software.
+- [gbdk\_playground](https://github.com/mrombout/gbdk_playground) — Other Software — Public GitHub software project in Other Software.
+- [gbe-plus](https://github.com/shonumi/gbe-plus) — Other Software — Public GitHub software project in Other Software.
+- [gbforth](https://github.com/ams-hackers/gbforth) — Games — Public GitHub software project in Games.
 - [gef](https://github.com/hugsy/gef) — Security and Privacy — GEF (GDB Enhanced Features) - a modern experience for GDB with advanced debugging capabilities for exploit devs & reverse engineers on Linux
 - [generator-jhipster](https://github.com/jhipster/generator-jhipster) — Web Applications — Public GitHub software project in Web Applications.
 - [genieacs-mcp](https://github.com/GeiserX/genieacs-mcp) — Other Software — MCP Server for GenieACS written in Go
@@ -98,7 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [has](https://github.com/kdabir/has) — Developer Tools — Public GitHub software project in Developer Tools.
 - [hash-smith](https://github.com/bluuewhale/hash-smith) — Other Software — Public GitHub software project in Other Software.
 - [hash\_extender](https://github.com/iagox86/hash_extender) — Other Software — Public GitHub software project in Other Software.
-- [haze](https://github.com/chrisbanes/haze) — Other Software — Public GitHub software project in Other Software.
-- [Herd](https://github.com/russss/Herd) — Operating Systems — Public GitHub software project in Operating Systems.
-- [hhighlighter](https://github.com/paoloantinori/hhighlighter) — Other Software — Public GitHub software project in Other Software.
-- [hierarchical-attention-networks](https://github.com/qtuantruong/hierarchical-attention-networks) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.

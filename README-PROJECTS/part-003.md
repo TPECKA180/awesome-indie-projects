@@ -2,6 +2,10 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [DeepOSM](https://github.com/trailbehind/DeepOSM) — Education — Public GitHub software project in Education.
+- [DeepQA](https://github.com/Conchylicultor/DeepQA) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
+- [dekart](https://github.com/dekart-xyz/dekart) — Data and Databases — Public GitHub software project in Data and Databases.
+- [delete-package-versions](https://github.com/actions/delete-package-versions) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [delta-coverage-plugin](https://github.com/gw-kit/delta-coverage-plugin) — Developer Tools — Gradle plugin and CLI for computing code coverage of new/modified code based on a diff
 - [deltaspike](https://github.com/apache/deltaspike) — Other Software — Public GitHub software project in Other Software.
 - [demovfuscator](https://github.com/leetonidas/demovfuscator) — Other Software — A work-in-progress deobfuscator for movfuscated binaries
@@ -98,7 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [gbasm](https://github.com/BonsaiDen/gbasm) — Other Software — Public GitHub software project in Other Software.
 - [gbcam-rev-engineer](https://github.com/AntonioND/gbcam-rev-engineer) — Hardware and Embedded — Public GitHub software project in Hardware and Embedded.
 - [gbdk-2020](https://github.com/gbdk-2020/gbdk-2020) — Games — Public GitHub software project in Games.
-- [gbdk-go](https://github.com/akatsuki105/gbdk-go) — Other Software — Public GitHub software project in Other Software.
-- [gbdk\_playground](https://github.com/mrombout/gbdk_playground) — Other Software — Public GitHub software project in Other Software.
-- [gbe-plus](https://github.com/shonumi/gbe-plus) — Other Software — Public GitHub software project in Other Software.
-- [gbforth](https://github.com/ams-hackers/gbforth) — Games — Public GitHub software project in Games.

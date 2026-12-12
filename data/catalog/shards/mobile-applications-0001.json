@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T08:22:39Z",
+  "generated_at": "2026-12-12T08:24:35Z",
   "category": "Mobile Applications",
   "offset": 0,
-  "count": 47,
+  "count": 50,
   "projects": [
     {
       "repository_id": 173737635,
@@ -536,6 +536,55 @@
       "provenance": {
         "classification_version": "1.1.7",
         "discovered_at": "2026-12-07T15:24:59Z",
+        "source_commit_sha": "c18cbf89da283178c038b39f7eb402e0b144b9ec",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "matteocrippa/awesome-swift",
+        "source_url": "https://github.com/matteocrippa/awesome-swift"
+      }
+    },
+    {
+      "repository_id": 209208771,
+      "name": "CodableWrappers",
+      "url": "https://github.com/GottaGetSwifty/CodableWrappers",
+      "description": "Public GitHub software project in Mobile Applications.",
+      "github_description": "",
+      "category": "Mobile Applications",
+      "topics": [
+        "codable",
+        "ios",
+        "property-wrappers",
+        "swift",
+        "swift-library"
+      ],
+      "github_topics": [
+        "codable",
+        "ios",
+        "property-wrappers",
+        "swift",
+        "swift-library"
+      ],
+      "aip_tags": [
+        "codable",
+        "ios",
+        "property-wrappers",
+        "swift",
+        "swift-library"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-12T08:24:20Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:24:20Z",
         "source_commit_sha": "c18cbf89da283178c038b39f7eb402e0b144b9ec",
         "source_file": "README.md",
         "source_license": "CC0-1.0",
@@ -2053,6 +2102,52 @@
       }
     },
     {
+      "repository_id": 144625735,
+      "name": "StateViewController",
+      "url": "https://github.com/davidask/StateViewController",
+      "description": "Public GitHub software project in Mobile Applications.",
+      "github_description": "",
+      "category": "Mobile Applications",
+      "topics": [
+        "container-viewcontroller",
+        "ios",
+        "stateful",
+        "swift"
+      ],
+      "github_topics": [
+        "container-viewcontroller",
+        "ios",
+        "stateful",
+        "swift"
+      ],
+      "aip_tags": [
+        "container-viewcontroller",
+        "ios",
+        "stateful",
+        "swift"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-12T08:24:20Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:24:20Z",
+        "source_commit_sha": "c18cbf89da283178c038b39f7eb402e0b144b9ec",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "matteocrippa/awesome-swift",
+        "source_url": "https://github.com/matteocrippa/awesome-swift"
+      }
+    },
+    {
       "repository_id": 63729462,
       "name": "swift",
       "url": "https://github.com/airbnb/swift",
@@ -2197,6 +2292,55 @@
         "source_license": "CC0-1.0",
         "source_repository": "JStumpp/awesome-android",
         "source_url": "https://github.com/JStumpp/awesome-android"
+      }
+    },
+    {
+      "repository_id": 73416937,
+      "name": "Viperit",
+      "url": "https://github.com/ferranabello/Viperit",
+      "description": "Public GitHub software project in Mobile Applications.",
+      "github_description": "",
+      "category": "Mobile Applications",
+      "topics": [
+        "carthage",
+        "cocoapods",
+        "swift",
+        "swift-5",
+        "swift5"
+      ],
+      "github_topics": [
+        "carthage",
+        "cocoapods",
+        "swift",
+        "swift-5",
+        "swift5"
+      ],
+      "aip_tags": [
+        "carthage",
+        "cocoapods",
+        "swift",
+        "swift-5",
+        "swift5"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-12T08:24:20Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:24:20Z",
+        "source_commit_sha": "c18cbf89da283178c038b39f7eb402e0b144b9ec",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "matteocrippa/awesome-swift",
+        "source_url": "https://github.com/matteocrippa/awesome-swift"
       }
     },
     {

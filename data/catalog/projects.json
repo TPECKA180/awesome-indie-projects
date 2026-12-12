@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T08:22:39Z",
+  "generated_at": "2026-12-12T08:24:35Z",
   "projects": [
     {
       "repository_id": 976661020,
@@ -35617,6 +35617,319 @@
         "tensorflow"
       ],
       "url": "https://github.com/carpedm20/lstm-char-cnn-tensorflow",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-12T08:24:20Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Libraries and Frameworks",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "name": "swiftui-simplex-architecture",
+      "owner_id": 87907656,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:24:20Z",
+        "source_commit_sha": "c18cbf89da283178c038b39f7eb402e0b144b9ec",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "matteocrippa/awesome-swift",
+        "source_url": "https://github.com/matteocrippa/awesome-swift"
+      },
+      "repository_id": 665096885,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "library"
+      ],
+      "url": "https://github.com/Ryu0118/swiftui-simplex-architecture",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-12T08:24:20Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "Spin.Swift",
+      "owner_id": 40746662,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:24:20Z",
+        "source_commit_sha": "c18cbf89da283178c038b39f7eb402e0b144b9ec",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "matteocrippa/awesome-swift",
+        "source_url": "https://github.com/matteocrippa/awesome-swift"
+      },
+      "repository_id": 230803599,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "feedback-loop",
+        "reactive-frameworks",
+        "spin",
+        "swift"
+      ],
+      "url": "https://github.com/Spinners/Spin.Swift",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-12T08:24:20Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Mobile Applications",
+      "description": "Public GitHub software project in Mobile Applications.",
+      "name": "StateViewController",
+      "owner_id": 878564,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:24:20Z",
+        "source_commit_sha": "c18cbf89da283178c038b39f7eb402e0b144b9ec",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "matteocrippa/awesome-swift",
+        "source_url": "https://github.com/matteocrippa/awesome-swift"
+      },
+      "repository_id": 144625735,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "container-viewcontroller",
+        "ios",
+        "stateful",
+        "swift"
+      ],
+      "url": "https://github.com/davidask/StateViewController",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-12T08:24:20Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "swiftui-atom-properties",
+      "owner_id": 7347118,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:24:20Z",
+        "source_commit_sha": "c18cbf89da283178c038b39f7eb402e0b144b9ec",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "matteocrippa/awesome-swift",
+        "source_url": "https://github.com/matteocrippa/awesome-swift"
+      },
+      "repository_id": 479854137,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "architecture",
+        "async",
+        "atomic",
+        "combine",
+        "concurrency"
+      ],
+      "url": "https://github.com/ra1028/swiftui-atom-properties",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-12T08:24:20Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Libraries and Frameworks",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "name": "swift-composable-architecture",
+      "owner_id": 29466629,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:24:20Z",
+        "source_commit_sha": "c18cbf89da283178c038b39f7eb402e0b144b9ec",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "matteocrippa/awesome-swift",
+        "source_url": "https://github.com/matteocrippa/awesome-swift"
+      },
+      "repository_id": 261039251,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "architecture",
+        "composition",
+        "modularity",
+        "swiftui",
+        "testability"
+      ],
+      "url": "https://github.com/pointfreeco/swift-composable-architecture",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-12T08:24:20Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Mobile Applications",
+      "description": "Public GitHub software project in Mobile Applications.",
+      "name": "Viperit",
+      "owner_id": 1871762,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:24:20Z",
+        "source_commit_sha": "c18cbf89da283178c038b39f7eb402e0b144b9ec",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "matteocrippa/awesome-swift",
+        "source_url": "https://github.com/matteocrippa/awesome-swift"
+      },
+      "repository_id": 73416937,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "carthage",
+        "cocoapods",
+        "swift",
+        "swift-5",
+        "swift5"
+      ],
+      "url": "https://github.com/ferranabello/Viperit",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-12T08:24:20Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Developer Tools",
+      "description": "Public GitHub software project in Developer Tools.",
+      "name": "Beak",
+      "owner_id": 2393781,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:24:20Z",
+        "source_commit_sha": "c18cbf89da283178c038b39f7eb402e0b144b9ec",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "matteocrippa/awesome-swift",
+        "source_url": "https://github.com/matteocrippa/awesome-swift"
+      },
+      "repository_id": 115804874,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "cli",
+        "make",
+        "package-manager",
+        "script",
+        "swift"
+      ],
+      "url": "https://github.com/yonaskolb/Beak",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-12T08:24:20Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Data and Databases",
+      "description": "Public GitHub software project in Data and Databases.",
+      "name": "berrydb-desktop",
+      "owner_id": 294474574,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:24:20Z",
+        "source_commit_sha": "c18cbf89da283178c038b39f7eb402e0b144b9ec",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "matteocrippa/awesome-swift",
+        "source_url": "https://github.com/matteocrippa/awesome-swift"
+      },
+      "repository_id": 1370827784,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "appkit",
+        "apple-intelligence",
+        "apple-silicon",
+        "database",
+        "database-client"
+      ],
+      "url": "https://github.com/berry-apps/berrydb-desktop",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-12T08:24:20Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "BetterCodable",
+      "owner_id": 7896,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:24:20Z",
+        "source_commit_sha": "c18cbf89da283178c038b39f7eb402e0b144b9ec",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "matteocrippa/awesome-swift",
+        "source_url": "https://github.com/matteocrippa/awesome-swift"
+      },
+      "repository_id": 216141915,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "codable",
+        "property-wrappers",
+        "swift-package-manager",
+        "swift5-1"
+      ],
+      "url": "https://github.com/marksands/BetterCodable",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-12T08:24:20Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Mobile Applications",
+      "description": "Public GitHub software project in Mobile Applications.",
+      "name": "CodableWrappers",
+      "owner_id": 5498585,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:24:20Z",
+        "source_commit_sha": "c18cbf89da283178c038b39f7eb402e0b144b9ec",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "matteocrippa/awesome-swift",
+        "source_url": "https://github.com/matteocrippa/awesome-swift"
+      },
+      "repository_id": 209208771,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "codable",
+        "ios",
+        "property-wrappers",
+        "swift",
+        "swift-library"
+      ],
+      "url": "https://github.com/GottaGetSwifty/CodableWrappers",
       "verification_status": "Discovered"
     }
   ]

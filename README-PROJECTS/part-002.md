@@ -2,7 +2,10 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [beep](https://github.com/gopxl/beep) — Libraries and Frameworks — A little package that brings sound to any Go application. Suitable for playback and audio-processing.
+- [berrydb-desktop](https://github.com/berry-apps/berrydb-desktop) — Data and Databases — Public GitHub software project in Data and Databases.
 - [bettercap](https://github.com/bettercap/bettercap) — Security and Privacy — The Swiss Army knife for 802.11, BLE, HID, CAN-bus, IPv4 and IPv6 networks reconnaissance and MITM attacks.
+- [BetterCodable](https://github.com/marksands/BetterCodable) — Other Software — Public GitHub software project in Other Software.
 - [binjgb](https://github.com/binji/binjgb) — Other Software — Public GitHub software project in Other Software.
 - [binwalk](https://github.com/ReFirmLabs/binwalk) — Hardware and Embedded — Firmware Analysis Tool
 - [bitcoinj](https://github.com/bitcoinj/bitcoinj) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
@@ -53,6 +56,7 @@ Generated from `data/catalog/projects.json`.
 - [cnn-text-classification-tf](https://github.com/dennybritz/cnn-text-classification-tf) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
 - [CocoaPods](https://github.com/CocoaPods/CocoaPods) — Mobile Applications — Public GitHub software project in Mobile Applications.
 - [cod](https://github.com/dim-an/cod) — Developer Tools — Public GitHub software project in Developer Tools.
+- [CodableWrappers](https://github.com/GottaGetSwifty/CodableWrappers) — Mobile Applications — Public GitHub software project in Mobile Applications.
 - [codex-sdk-go](https://github.com/pmenglund/codex-sdk-go) — Libraries and Frameworks — Go SDK for Codex app-server: spawn codex app-server, run threads/turns with streaming, approvals, structured output, and typed JSON-RPC access.
 - [coil](https://github.com/coil-kt/coil) — Mobile Applications — Public GitHub software project in Mobile Applications.
 - [colornet](https://github.com/pavelgonchar/colornet) — Other Software — Public GitHub software project in Other Software.
@@ -98,7 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [ddgr](https://github.com/jarun/ddgr) — Developer Tools — Public GitHub software project in Developer Tools.
 - [debezium](https://github.com/debezium/debezium) — Data and Databases — Public GitHub software project in Data and Databases.
 - [Decompose](https://github.com/arkivanov/Decompose) — Mobile Applications — Public GitHub software project in Mobile Applications.
-- [DeepOSM](https://github.com/trailbehind/DeepOSM) — Education — Public GitHub software project in Education.
-- [DeepQA](https://github.com/Conchylicultor/DeepQA) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
-- [dekart](https://github.com/dekart-xyz/dekart) — Data and Databases — Public GitHub software project in Data and Databases.
-- [delete-package-versions](https://github.com/actions/delete-package-versions) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
