@@ -168,6 +168,11 @@ html body.universe-page > main.universe-shell { width: 100%; max-width: none; ma
 #constellation-labels { pointer-events: none; }
 .constellation-label { pointer-events: auto; border: 1px solid rgba(202,211,255,.18); background: rgba(13,17,31,.64); padding: 4px 8px; border-radius: 999px; cursor: pointer; }
 .constellation-label:hover, .constellation-label.selected { color: #fff; border-color: var(--constellation-color); box-shadow: 0 0 20px color-mix(in srgb, var(--constellation-color), transparent 55%); }
+.project-star-label { position: absolute; box-sizing: border-box; max-width: min(360px, calc(100vw - 32px)); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; padding: 5px 9px !important; min-height: 28px !important; color: #f5f7ff !important; background: rgba(11,16,29,.92) !important; border: 1px solid color-mix(in srgb, var(--star-color, #bba8ff), transparent 20%) !important; border-radius: 999px !important; font-size: 11px !important; font-weight: 650; letter-spacing: 0; text-transform: none; box-shadow: 0 0 14px color-mix(in srgb, var(--star-color, #bba8ff), transparent 76%); pointer-events: auto; }
+.project-star-label:hover { color: #fff !important; border-color: var(--star-color, #d6c6ff) !important; background: rgba(24,30,50,.98) !important; }
+.project-star-label.top-star { color: #fff4d3 !important; border-color: #ffd675 !important; box-shadow: 0 0 20px rgba(255,209,111,.42); }
+.project-star-label:focus-visible { outline: 2px solid #9de8ff; outline-offset: 3px; }
+.star-legend { color: #9da8c7; font-size: 9px; font-weight: 400; margin-left: 5px; }
 .constellation-item[aria-pressed="false"] { opacity: .42; }
 .constellation-item.selected { background: color-mix(in srgb, var(--constellation-color), transparent 86%) !important; border-color: color-mix(in srgb, var(--constellation-color), transparent 55%) !important; }
 .constellation-swatch { color: var(--constellation-color); }

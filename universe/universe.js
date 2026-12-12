@@ -12,7 +12,7 @@
     cinematic: false, journey: false, journeyVisited: new Set(), journeyNextAt: 0, cameraFlight: null,
     reducedMotion: matchMedia("(prefers-reduced-motion: reduce)").matches,
     manifest: null, gl: null, renderer: null, colors: [], starSizes: [], projectMap: new Map(),
-    labelNodes: [], filterTimer: 0, loadStarted: 0 };
+    labelNodes: [], projectLabelNodes: [], filterTimer: 0, loadStarted: 0 };
 
   const safeRepoUrl = (value) => {
     try { const url = new URL(String(value || "")); return url.protocol === "https:" && url.hostname === "github.com" ? url.href : ""; }
@@ -54,6 +54,9 @@
       const id = Number(star.id);
       if (!Number.isSafeInteger(id) || id <= previous || !Array.isArray(star.xyz) || star.xyz.length !== 3 || !star.xyz.every(Number.isFinite)) throw new Error("Invalid or unordered project coordinates.");
       if (!/^#[0-9a-f]{6}$/i.test(star.color) || !Number.isFinite(star.luminosity) || star.luminosity < 0 || star.luminosity > 1) throw new Error("Invalid star appearance data.");
+      if (typeof star.name !== "string" || !star.name.trim() || star.name.length > 160) throw new Error("A project star is missing its display name.");
+      if (star.starCount !== null && (!Number.isSafeInteger(star.starCount) || star.starCount < 0)) throw new Error("A project star has an invalid GitHub star count.");
+      if (typeof star.topStar !== "boolean") throw new Error("A project star is missing its popularity marker.");
       ids.add(id); previous = id;
     }
     if (!Array.isArray(edges) || edges.length !== manifest.connectionCount) throw new Error("Connection count does not match the map manifest.");
@@ -154,19 +157,28 @@
     if (!gl.getProgramParameter(item, gl.LINK_STATUS)) throw new Error("WebGL program: " + gl.getProgramInfoLog(item));
     return item;
   }
+  function starPointSize(star) {
+    const count = star.starCount;
+    if (!Number.isSafeInteger(count) || count < 0) return 4.2;
+    return 4.2 + Math.min(7.5, Math.log1p(count) / Math.LN10 * 1.25);
+  }
   const STAR_VERTEX = `#version 300 es
-    in vec3 a_position; in vec4 a_color; in float a_size; in float a_alpha;
-    uniform mat4 u_view; uniform mat4 u_projection; uniform float u_pixelRatio; uniform float u_time; uniform float u_pulse;
-    out vec4 v_color; out float v_alpha;
+    in vec3 a_position; in vec4 a_color; in float a_size; in float a_alpha; in float a_priority;
+    uniform mat4 u_view; uniform mat4 u_projection; uniform float u_pixelRatio; uniform float u_time; uniform float u_pulse; uniform float u_priorityPulse;
+    out vec4 v_color; out float v_alpha; out float v_priority; out float v_beat;
     void main(){ vec4 view=u_view*vec4(a_position,1.0); gl_Position=u_projection*view;
-      float depth=max(90.0,-view.z); float pulse=1.0+u_pulse*(0.5+0.5*sin(u_time*1.35+a_position.x*0.013));
-      gl_PointSize=clamp(a_size*pulse*u_pixelRatio*540.0/depth,1.0,38.0); v_color=a_color; v_alpha=a_alpha; }
+      float depth=max(90.0,-view.z); float beat=0.5+0.5*sin(u_time*2.35+a_position.x*0.017+a_position.y*0.009);
+      float pulse=u_pulse*(0.5+0.5*sin(u_time*1.35+a_position.x*0.013))+a_priority*u_priorityPulse*(0.18+0.62*beat);
+      gl_PointSize=clamp(a_size*(1.0+pulse)*u_pixelRatio*540.0/depth,1.0,38.0);
+      v_color=a_color; v_alpha=a_alpha; v_priority=a_priority; v_beat=beat; }
   `;
   const STAR_FRAGMENT = `#version 300 es
-    precision highp float; in vec4 v_color; in float v_alpha; out vec4 outColor;
+    precision highp float; in vec4 v_color; in float v_alpha; in float v_priority; in float v_beat; out vec4 outColor;
     void main(){ float d=length(gl_PointCoord-vec2(0.5))*2.0; if(d>1.0) discard;
-      float core=1.0-smoothstep(0.10,0.44,d); float halo=(1.0-smoothstep(0.32,1.0,d))*0.25;
-      float alpha=(core+halo)*v_alpha; outColor=vec4(v_color.rgb*(0.75+core*0.9),alpha); }
+      float core=1.0-smoothstep(0.10,0.44,d); float halo=(1.0-smoothstep(0.32,1.0,d))*(0.25+v_priority*0.55);
+      vec3 color=mix(v_color.rgb,vec3(1.0,0.83,0.48),v_priority*0.58);
+      float alpha=(core+halo*(1.0+v_priority*v_beat))*v_alpha;
+      outColor=vec4(color*(0.75+core*0.9+v_priority*(0.25+0.65*v_beat)),alpha); }
   `;
   const LINE_VERTEX = `#version 300 es
     in vec3 a_position; in vec4 a_color; in float a_alpha; in float a_flow; in float a_strength;
@@ -200,13 +212,14 @@
     if (!gl) throw new Error(text("This browser does not support WebGL 2.", "Этот браузер не поддерживает WebGL 2."));
     state.gl = gl;
     const starsProgram = program(gl, STAR_VERTEX, STAR_FRAGMENT), linesProgram = program(gl, LINE_VERTEX, LINE_FRAGMENT), dustProgram = program(gl, DUST_VERTEX, DUST_FRAGMENT);
-    const starPositions = new Float32Array(state.stars.length * 3), starColors = new Float32Array(state.stars.length * 4), starSizes = new Float32Array(state.stars.length), starAlphas = new Float32Array(state.stars.length);
+    const starPositions = new Float32Array(state.stars.length * 3), starColors = new Float32Array(state.stars.length * 4), starSizes = new Float32Array(state.stars.length), starAlphas = new Float32Array(state.stars.length), starPriorities = new Float32Array(state.stars.length);
     state.stars.forEach((star, index) => {
       starPositions.set(star.xyz, index * 3); starColors.set(colorFloats(star.color, 1), index * 4);
-      starSizes[index] = 4.0 + star.luminosity * 7.0; starAlphas[index] = 0.96;
+      starPriorities[index] = star.topStar ? 1 : 0;
+      starSizes[index] = starPointSize(star) + (star.topStar ? 3.2 : 0); starAlphas[index] = 0.96;
       state.colors[index] = star.color;
     });
-    const starPositionBuffer = createBuffer(gl, starPositions), starColorBuffer = createBuffer(gl, starColors), starSizeBuffer = createBuffer(gl, starSizes), starAlphaBuffer = createBuffer(gl, starAlphas, gl.DYNAMIC_DRAW);
+    const starPositionBuffer = createBuffer(gl, starPositions), starColorBuffer = createBuffer(gl, starColors), starSizeBuffer = createBuffer(gl, starSizes), starAlphaBuffer = createBuffer(gl, starAlphas, gl.DYNAMIC_DRAW), starPriorityBuffer = createBuffer(gl, starPriorities);
     const edgePositions = new Float32Array(state.edges.length * 6), edgeColors = new Float32Array(state.edges.length * 8), edgeAlphas = new Float32Array(state.edges.length * 2), edgeFlow = new Float32Array(state.edges.length * 2), edgeStrength = new Float32Array(state.edges.length * 2);
     state.edges.forEach((edge, index) => {
       const offset = index * 6, leftColor = colorFloats(state.stars[edge[0]].color, 0.42), rightColor = colorFloats(state.stars[edge[1]].color, 0.42);
@@ -223,7 +236,7 @@
     for (let i = 0; i < dustCount; i++) { dustPositions[i * 3] = (random() - .5) * 1800; dustPositions[i * 3 + 1] = (random() - .5) * 1200; dustPositions[i * 3 + 2] = (random() - .5) * 1800; dustSizes[i] = .7 + random() * 1.4; }
     const dustPositionBuffer = createBuffer(gl, dustPositions), dustSizeBuffer = createBuffer(gl, dustSizes);
     gl.enable(gl.BLEND); gl.blendFunc(gl.SRC_ALPHA, gl.ONE); gl.enable(gl.DEPTH_TEST); gl.depthFunc(gl.LEQUAL);
-    state.renderer = { canvas, starsProgram, linesProgram, dustProgram, starPositionBuffer, starColorBuffer, starSizeBuffer, starAlphaBuffer,
+    state.renderer = { canvas, starsProgram, linesProgram, dustProgram, starPositionBuffer, starColorBuffer, starSizeBuffer, starAlphaBuffer, starPriorityBuffer,
       linePositionBuffer, lineColorBuffer, lineAlphaBuffer, lineFlowBuffer, lineStrengthBuffer, dustPositionBuffer, dustSizeBuffer, starAlphas, edgeCount: state.edges.length, dustCount, starCount: state.stars.length };
   }
 
@@ -273,9 +286,9 @@
     gl.uniform1f(gl.getUniformLocation(r.linesProgram, "u_time"), now / 1000);
     gl.uniform1f(gl.getUniformLocation(r.linesProgram, "u_effect"), state.mode === "neural" ? 1.45 : state.quality === "low" ? .3 : state.quality === "medium" ? .65 : 1.0);
     gl.lineWidth(1); gl.drawArrays(gl.LINES, 0, r.edgeCount * 2);
-    gl.useProgram(r.starsProgram); bindAttribute(gl, r.starsProgram, "a_position", r.starPositionBuffer, 3); bindAttribute(gl, r.starsProgram, "a_color", r.starColorBuffer, 4); bindAttribute(gl, r.starsProgram, "a_size", r.starSizeBuffer, 1); bindAttribute(gl, r.starsProgram, "a_alpha", r.starAlphaBuffer, 1);
+    gl.useProgram(r.starsProgram); bindAttribute(gl, r.starsProgram, "a_position", r.starPositionBuffer, 3); bindAttribute(gl, r.starsProgram, "a_color", r.starColorBuffer, 4); bindAttribute(gl, r.starsProgram, "a_size", r.starSizeBuffer, 1); bindAttribute(gl, r.starsProgram, "a_alpha", r.starAlphaBuffer, 1); bindAttribute(gl, r.starsProgram, "a_priority", r.starPriorityBuffer, 1);
     gl.uniformMatrix4fv(gl.getUniformLocation(r.starsProgram, "u_view"), false, view); gl.uniformMatrix4fv(gl.getUniformLocation(r.starsProgram, "u_projection"), false, projection);
-    gl.uniform1f(gl.getUniformLocation(r.starsProgram, "u_pixelRatio"), ratio); gl.uniform1f(gl.getUniformLocation(r.starsProgram, "u_time"), now / 1000); gl.uniform1f(gl.getUniformLocation(r.starsProgram, "u_pulse"), pulse);
+    gl.uniform1f(gl.getUniformLocation(r.starsProgram, "u_pixelRatio"), ratio); gl.uniform1f(gl.getUniformLocation(r.starsProgram, "u_time"), now / 1000); gl.uniform1f(gl.getUniformLocation(r.starsProgram, "u_pulse"), pulse); gl.uniform1f(gl.getUniformLocation(r.starsProgram, "u_priorityPulse"), state.reducedMotion ? 0 : .9);
     gl.drawArrays(gl.POINTS, 0, r.starCount);
     state.frames++;
     if (now - state.lastFpsTime > 900) {
@@ -361,9 +374,40 @@
       if (hitsControls || overlaps) { node.hidden = true; continue; }
       placed.push(padded);
     }
+    state.projectLabelNodes.forEach((node) => { node.hidden = true; });
+    const camera = state.camera.position, nearby = [], proximity = Math.min(520, Math.max(280, width * .32));
+    for (let index = 0; index < state.stars.length; index++) {
+      if (!state.visible[index]) continue;
+      const star = state.stars[index];
+      if (!star.name) continue;
+      const dx=star.xyz[0]-camera[0],dy=star.xyz[1]-camera[1],dz=star.xyz[2]-camera[2],distance=Math.hypot(dx,dy,dz);
+      if (distance > proximity) continue;
+      const point=projectToScreen(star.xyz,view,projection,width,height);
+      if (point && point.x >= 8 && point.x <= width-8 && point.y >= 8 && point.y <= height-8) nearby.push({star,point,distance});
+    }
+    nearby.sort((a,b)=>a.distance-b.distance||Number(b.star.topStar)-Number(a.star.topStar)||Number(a.star.id)-Number(b.star.id));
+    let labelIndex=0;
+    for (const candidate of nearby) {
+      if (labelIndex >= state.projectLabelNodes.length) break;
+      const node=state.projectLabelNodes[labelIndex],star=candidate.star,id=String(star.id),count=star.starCount;
+      const labelText=star.name+(Number.isSafeInteger(count)&&count>=0?" · ★ "+count.toLocaleString():"");
+      if(node.dataset.projectId!==id){node.dataset.projectId=id;node.textContent=labelText;node.setAttribute("aria-label",text("Open project ","Открыть проект ")+labelText);}
+      node.classList.toggle("top-star",Boolean(star.topStar));
+      node.style.setProperty("--star-color",star.color);
+      node.hidden=false;
+      const rect=node.getBoundingClientRect(),point=candidate.point;
+      const box={left:point.x-rect.width/2,right:point.x+rect.width/2,top:point.y-rect.height-13,bottom:point.y-13};
+      const padded={left:box.left-6,right:box.right+6,top:box.top-5,bottom:box.bottom+5};
+      const screenBox={left:hostRect.left+padded.left,right:hostRect.left+padded.right,top:hostRect.top+padded.top,bottom:hostRect.top+padded.bottom};
+      const hitsControls=blocked.some((control)=>screenBox.left<control.right+8&&screenBox.right>control.left-8&&screenBox.top<control.bottom+6&&screenBox.bottom>control.top-6);
+      const overlaps=placed.some((other)=>padded.left<other.right&&padded.right>other.left&&padded.top<other.bottom&&padded.bottom>other.top);
+      if(hitsControls||overlaps){node.hidden=true;continue;}
+      node.style.transform="translate3d("+Math.round(point.x)+"px,"+Math.round(point.y-13)+"px,0) translate(-50%,-100%)";
+      placed.push(padded);labelIndex++;
+    }
   }
   function createLabels() {
-    const host = $("constellation-labels"); host.replaceChildren(); state.labelNodes = [];
+    const host = $("constellation-labels"); host.replaceChildren(); state.labelNodes = []; state.projectLabelNodes = [];
     for (const item of state.manifest.constellations || []) {
       if (Number(item.count) < 1) continue;
       const node = document.createElement("button"); node.type = "button"; node.className = "constellation-label"; node.textContent = item.name + " · " + item.count;
@@ -373,6 +417,11 @@
       const labelSize = { width: node.offsetWidth, height: node.offsetHeight };
       node.hidden = true;
       state.labelNodes.push({ item, node, ...labelSize });
+    }
+    for(let i=0;i<10;i++){
+      const node=document.createElement("button");node.type="button";node.className="project-star-label";node.hidden=true;
+      node.addEventListener("click",()=>{const id=Number(node.dataset.projectId);if(Number.isSafeInteger(id))focusProject(id);});
+      host.append(node);state.projectLabelNodes.push(node);
     }
   }
   function bindCanvas() {
@@ -656,6 +705,8 @@
     if(state.selected)showProject(state.selected,false);
     const interfaceButton=$("interface-toggle");if(interfaceButton){const hidden=document.querySelector(".universe-shell").classList.contains("interface-hidden");interfaceButton.textContent=hidden?text("Show interface","Показать интерфейс"):text("Hide interface","Скрыть интерфейс");}
     const collapseButton=$("collapse-constellations");if(collapseButton){const collapsed=document.querySelector(".constellation-panel").classList.contains("collapsed");collapseButton.setAttribute("aria-label",collapsed?text("Expand constellations","Развернуть созвездия"):text("Collapse constellations","Свернуть созвездия"));}
+    const labelHost=$("constellation-labels");if(labelHost)labelHost.setAttribute("aria-label",text("Project and constellation names on the map","Названия проектов и созвездий на карте"));
+    const legend=$("star-legend");if(legend)legend.textContent=text("Size = GitHub stars · Top 20 pulse","Размер = звёзды GitHub · топ‑20 пульсирует");
     const built=document.querySelector(".universe-built");if(built)built.textContent=text("Built from ","Построено по ")+state.stars.length.toLocaleString()+text(" catalog projects"," проектам каталога");
   }
   function enableKeyboardShortcut() {
@@ -674,7 +725,7 @@
       const savedQuality=(()=>{try{return localStorage.getItem("aip-universe-quality");}catch(_){return null;}})();
       if(savedQuality&&["low","medium","high","ultra","auto"].includes(savedQuality))state.quality=savedQuality;
       $("quality-select").value=state.quality;state.mode=$("mode-select").value;state.speed=Number($("speed-control").value);
-      initRenderer();bindCanvas();bindInputs();enableKeyboardShortcut();applyFilters();
+      initRenderer();bindCanvas();bindInputs();enableKeyboardShortcut();applyFilters();refreshDynamicText();
       const elapsed=Math.round(performance.now()-state.loadStarted);$("load-progress").value=100;$("load-message").textContent=text("Ready","Готово");
       setTimeout(()=>{$("load-state").hidden=true;},350);state.lastFpsTime=performance.now();state.raf=requestAnimationFrame(draw);
       const requested=Number(new URL(location.href).searchParams.get("project"));if(requested&&state.starById.has(requested)){showProject(requested);focusProject(requested);}
