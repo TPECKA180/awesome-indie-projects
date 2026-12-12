@@ -2,6 +2,10 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [hr](https://github.com/LuRsT/hr) — Developer Tools — Public GitHub software project in Developer Tools.
+- [hss](https://github.com/six-ddc/hss) — Other Software — Public GitHub software project in Other Software.
+- [hstr](https://github.com/dvorka/hstr) — Developer Tools — Public GitHub software project in Developer Tools.
+- [humanize-text](https://github.com/lynote-ai/humanize-text) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
 - [hyper](https://github.com/vercel/hyper) — Desktop Applications — Public GitHub software project in Desktop Applications.
 - [hyper-fetch](https://github.com/BetterTyped/hyper-fetch) — Data and Databases — Public GitHub software project in Data and Databases.
 - [ical4j](https://github.com/ical4j/ical4j) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
@@ -94,11 +98,7 @@ Generated from `data/catalog/projects.json`.
 - [langgraphgo](https://github.com/smallnest/langgraphgo) — Artificial Intelligence — 功能那么强大，代码如此简单
 - [language-tools](https://github.com/vuejs/language-tools) — Other Software — Public GitHub software project in Other Software.
 - [lanterna](https://github.com/mabe02/lanterna) — Libraries and Frameworks — Java library for creating text-based GUIs
+- [lazy-cd](https://github.com/pedramamini/lazy-cd) — Other Software — Public GitHub software project in Other Software.
 - [lazy.nvim](https://github.com/folke/lazy.nvim) — Developer Tools — Public GitHub software project in Developer Tools.
 - [lazykali](https://github.com/jlevitsk/lazykali) — Other Software — A refresh of LazyKali which simplifies install of tools and configuration. Original author appears missing.
 - [lettuce](https://github.com/redis/lettuce) — Other Software — Public GitHub software project in Other Software.
-- [lf](https://github.com/gokcehan/lf) — Other Software — Public GitHub software project in Other Software.
-- [lf.sh](https://github.com/suewonjp/lf.sh) — Other Software — Public GitHub software project in Other Software.
-- [libformatstr](https://github.com/hellman/libformatstr) — Other Software — Simplify format string exploitation.
-- [libgdx](https://github.com/libgdx/libgdx) — Games — Public GitHub software project in Games.
-- [LibreChat](https://github.com/LibreChat-AI/LibreChat) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.

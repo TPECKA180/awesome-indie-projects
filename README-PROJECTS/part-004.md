@@ -2,6 +2,10 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [genql](https://github.com/remorses/genql) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
+- [gestalt](https://github.com/gestalt-config/gestalt) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
+- [giibiiadvance](https://github.com/AntonioND/giibiiadvance) — Other Software — Public GitHub software project in Other Software.
+- [gin](https://github.com/gin-gonic/gin) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [git-commit-id-maven-plugin](https://github.com/git-commit-id/git-commit-id-maven-plugin) — Developer Tools — Maven plugin which includes build-time git repository information into an POJO / \*.properties). Make your apps tell you which version exactly they were built from! Priceless in large distributed deployments... :-)
 - [git-it-electron](https://github.com/jlord/git-it-electron) — Desktop Applications — Public GitHub software project in Desktop Applications.
 - [github-script](https://github.com/actions/github-script) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
@@ -98,7 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [horizon-theme-vscode](https://github.com/jolaleye/horizon-theme-vscode) — Developer Tools — Public GitHub software project in Developer Tools.
 - [hotplex](https://github.com/hrygo/hotplex) — Artificial Intelligence — HotPlex — Unified access layer for AI Coding Agent.
 - [how2](https://github.com/santinic/how2) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
-- [hr](https://github.com/LuRsT/hr) — Developer Tools — Public GitHub software project in Developer Tools.
-- [hss](https://github.com/six-ddc/hss) — Other Software — Public GitHub software project in Other Software.
-- [hstr](https://github.com/dvorka/hstr) — Developer Tools — Public GitHub software project in Developer Tools.
-- [humanize-text](https://github.com/lynote-ai/humanize-text) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.

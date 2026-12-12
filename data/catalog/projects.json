@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T08:06:17Z",
+  "generated_at": "2026-12-12T08:08:36Z",
   "projects": [
     {
       "repository_id": 976661020,
@@ -34698,6 +34698,309 @@
         "open-source"
       ],
       "url": "https://github.com/eclipse-aspectj/aspectj",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-12T08:08:19Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "lazy-cd",
+      "owner_id": 1253573,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:08:19Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      },
+      "repository_id": 3920419,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "open-source"
+      ],
+      "url": "https://github.com/pedramamini/lazy-cd",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-12T08:08:19Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Developer Tools",
+      "description": "Public GitHub software project in Developer Tools.",
+      "name": "up",
+      "owner_id": 155164,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:08:19Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      },
+      "repository_id": 2475222,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "alias",
+        "bash",
+        "fish",
+        "navigation",
+        "shell"
+      ],
+      "url": "https://github.com/shannonmoeller/up",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-12T08:08:19Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "z",
+      "owner_id": 46809,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:08:19Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      },
+      "repository_id": 236571,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "open-source"
+      ],
+      "url": "https://github.com/rupa/z",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-12T08:08:19Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Developer Tools",
+      "description": "Public GitHub software project in Developer Tools.",
+      "name": "z.lua",
+      "owner_id": 3035071,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:08:19Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      },
+      "repository_id": 126172574,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "autojump",
+        "bash",
+        "cd",
+        "fasd",
+        "fish"
+      ],
+      "url": "https://github.com/skywind3000/z.lua",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-12T08:08:19Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Developer Tools",
+      "description": "Public GitHub software project in Developer Tools.",
+      "name": "zoxide",
+      "owner_id": 1777663,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:08:19Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      },
+      "repository_id": 245166720,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "autojump",
+        "bash",
+        "cli",
+        "command-line",
+        "command-line-tool"
+      ],
+      "url": "https://github.com/ajeetdsouza/zoxide",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-12T08:08:19Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Developer Tools",
+      "description": "Public GitHub software project in Developer Tools.",
+      "name": "zpyi",
+      "owner_id": 10418596,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:08:19Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      },
+      "repository_id": 52175803,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "python",
+        "shell",
+        "tool",
+        "zsh"
+      ],
+      "url": "https://github.com/sakshamsharma/zpyi",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-12T08:08:19Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "aphrodite-terminal-theme",
+      "owner_id": 11278181,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:08:19Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      },
+      "repository_id": 102859770,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "bash",
+        "bash-prompt",
+        "bash-theme",
+        "fish",
+        "fish-prompt"
+      ],
+      "url": "https://github.com/win0err/aphrodite-terminal-theme",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-12T08:08:19Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "base16-builder",
+      "owner_id": 16937196,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:08:19Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      },
+      "repository_id": 50102986,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "open-source"
+      ],
+      "url": "https://github.com/base16-builder/base16-builder",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-12T08:08:19Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "bash-full-of-colors",
+      "owner_id": 3260526,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:08:19Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      },
+      "repository_id": 46312710,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "bash",
+        "bash-alias",
+        "bash-color",
+        "bash-configuration",
+        "bash-profile"
+      ],
+      "url": "https://github.com/slomkowski/bash-full-of-colors",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-12T08:08:19Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Developer Tools",
+      "description": "Public GitHub software project in Developer Tools.",
+      "name": "bash-git-prompt",
+      "owner_id": 315639,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:08:19Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      },
+      "repository_id": 7006572,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "developer-tools"
+      ],
+      "url": "https://github.com/magicmonty/bash-git-prompt",
       "verification_status": "Discovered"
     }
   ]

@@ -34,6 +34,7 @@ Generated from `data/catalog/projects.json`.
 - [antibody](https://github.com/getantibody/antibody) — Developer Tools — Public GitHub software project in Developer Tools.
 - [antigen](https://github.com/zsh-users/antigen) — Developer Tools — Public GitHub software project in Developer Tools.
 - [antlr4](https://github.com/antlr/antlr4) — Other Software — Public GitHub software project in Other Software.
+- [aphrodite-terminal-theme](https://github.com/win0err/aphrodite-terminal-theme) — Other Software — Public GitHub software project in Other Software.
 - [apk2gold](https://github.com/lxdvs/apk2gold) — Mobile Applications — CLI tool for decompiling Android apps to Java. It does resources! It does Java! Its real easy!
 - [apollo](https://github.com/vuejs/apollo) — Other Software — Public GitHub software project in Other Software.
 - [apollo-angular](https://github.com/the-guild-org/apollo-angular) — Other Software — Public GitHub software project in Other Software.
@@ -91,6 +92,9 @@ Generated from `data/catalog/projects.json`.
 - [aws-sdk-java-v2](https://github.com/aws/aws-sdk-java-v2) — Libraries and Frameworks — The official AWS SDK for Java - Version 2
 - [barf-project](https://github.com/programa-stic/barf-project) — Libraries and Frameworks — BARF : A multiplatform open source Binary Analysis and Reverse engineering Framework
 - [bartib](https://github.com/nikolassv/bartib) — Developer Tools — Public GitHub software project in Developer Tools.
+- [base16-builder](https://github.com/base16-builder/base16-builder) — Other Software — Public GitHub software project in Other Software.
+- [bash-full-of-colors](https://github.com/slomkowski/bash-full-of-colors) — Other Software — Public GitHub software project in Other Software.
+- [bash-git-prompt](https://github.com/magicmonty/bash-git-prompt) — Developer Tools — Public GitHub software project in Developer Tools.
 - [bashhub-client](https://github.com/rcaloras/bashhub-client) — Developer Tools — Public GitHub software project in Developer Tools.
 - [bashmarks](https://github.com/huyng/bashmarks) — Developer Tools — Public GitHub software project in Developer Tools.
 - [bazel](https://github.com/bazelbuild/bazel) — Other Software — a fast, scalable, multi-language and extensible build system
@@ -98,7 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [bdr](https://github.com/2ndQuadrant/bdr) — Web Applications — Public GitHub software project in Web Applications.
 - [beep](https://github.com/gopxl/beep) — Libraries and Frameworks — A little package that brings sound to any Go application. Suitable for playback and audio-processing.
 - [bettercap](https://github.com/bettercap/bettercap) — Security and Privacy — The Swiss Army knife for 802.11, BLE, HID, CAN-bus, IPv4 and IPv6 networks reconnaissance and MITM attacks.
-- [binjgb](https://github.com/binji/binjgb) — Other Software — Public GitHub software project in Other Software.
-- [binwalk](https://github.com/ReFirmLabs/binwalk) — Hardware and Embedded — Firmware Analysis Tool
-- [bitcoinj](https://github.com/bitcoinj/bitcoinj) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
-- [boilr](https://github.com/tmrts/boilr) — Developer Tools — Public GitHub software project in Developer Tools.

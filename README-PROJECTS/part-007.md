@@ -2,6 +2,11 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [oksh](https://github.com/ibara/oksh) — Developer Tools — Public GitHub software project in Developer Tools.
+- [ollama](https://github.com/ollama/ollama) — Artificial Intelligence — Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.
+- [ollamafarm](https://github.com/presbrey/ollamafarm) — Other Software — Manage and use multiple Ollama instances with automatic offline detection/failover and model availability tracking
+- [omnipitr](https://github.com/omniti-labs/omnipitr) — Other Software — Public GitHub software project in Other Software.
+- [one-dark-syntax](https://github.com/atom/one-dark-syntax) — Other Software — Public GitHub software project in Other Software.
 - [one-light-syntax](https://github.com/atom/one-light-syntax) — Other Software — Public GitHub software project in Other Software.
 - [one\_gadget](https://github.com/david942j/one_gadget) — Security and Privacy — The best tool for finding one gadget RCE in libc.so.6
 - [open-source-ios-apps](https://github.com/dkhamsing/open-source-ios-apps) — Mobile Applications — Public GitHub software project in Mobile Applications.
@@ -97,8 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [redash](https://github.com/getredash/redash) — Data and Databases — Public GitHub software project in Data and Databases.
 - [redisson](https://github.com/redisson/redisson) — Data and Databases — Public GitHub software project in Data and Databases.
 - [ReduxUI](https://github.com/gre4ixin/ReduxUI) — Mobile Applications — Public GitHub software project in Mobile Applications.
-- [RefactorFirst](https://github.com/refactorfirst/RefactorFirst) — Libraries and Frameworks — Identifies and prioritizes Class and Package Cycles and Anti-pattens in Java & Kotlin codebases you should refactor first.
-- [regulus](https://github.com/neul-labs/regulus) — Other Software — The EU & UK compliance plane for Google ADK.
-- [relay](https://github.com/meta/relay) — Data and Databases — Public GitHub software project in Data and Databases.
-- [releaserun-cli](https://github.com/Releaserun/releaserun-cli) — Security and Privacy — CLI tool that scans dependency files for EOL status, CVE risk, and health grade
-- [remap](https://github.com/remondis-it/remap) — Libraries and Frameworks — A declarative mapping library to simplify testable object mappings.

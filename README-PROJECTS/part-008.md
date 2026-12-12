@@ -2,6 +2,11 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [RefactorFirst](https://github.com/refactorfirst/RefactorFirst) — Libraries and Frameworks — Identifies and prioritizes Class and Package Cycles and Anti-pattens in Java & Kotlin codebases you should refactor first.
+- [regulus](https://github.com/neul-labs/regulus) — Other Software — The EU & UK compliance plane for Google ADK.
+- [relay](https://github.com/meta/relay) — Data and Databases — Public GitHub software project in Data and Databases.
+- [releaserun-cli](https://github.com/Releaserun/releaserun-cli) — Security and Privacy — CLI tool that scans dependency files for EOL status, CVE risk, and health grade
+- [remap](https://github.com/remondis-it/remap) — Libraries and Frameworks — A declarative mapping library to simplify testable object mappings.
 - [repmgr](https://github.com/EnterpriseDB/repmgr) — Data and Databases — Public GitHub software project in Data and Databases.
 - [requery](https://github.com/requery/requery) — Data and Databases — Public GitHub software project in Data and Databases.
 - [resh](https://github.com/curusarn/resh) — Desktop Applications — Public GitHub software project in Desktop Applications.
@@ -97,8 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [storm](https://github.com/apache/storm) — Other Software — Public GitHub software project in Other Software.
 - [Sudocabulary](https://github.com/badarsh2/Sudocabulary) — Other Software — Public GitHub software project in Other Software.
 - [super\_lazy.nvim](https://github.com/cosmicbuffalo/super_lazy.nvim) — Other Software — Public GitHub software project in Other Software.
-- [supercov](https://github.com/supercorp-ai/supercov) — Security and Privacy — Coverage for coding agents
-- [svelte-apollo](https://github.com/timhall/svelte-apollo) — Other Software — Public GitHub software project in Other Software.
-- [SVGameBoy](https://github.com/kitsuneh/SVGameBoy) — Games — Public GitHub software project in Games.
-- [swift](https://github.com/airbnb/swift) — Mobile Applications — Public GitHub software project in Mobile Applications.
-- [swift-colab](https://github.com/philipturner/swift-colab) — Operating Systems — Public GitHub software project in Operating Systems.

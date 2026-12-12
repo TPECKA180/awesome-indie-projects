@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T08:06:17Z",
+  "generated_at": "2026-12-12T08:08:36Z",
   "category": "Developer Tools",
   "offset": 0,
-  "count": 106,
+  "count": 111,
   "projects": [
     {
       "repository_id": 46560339,
@@ -763,6 +763,43 @@
       "provenance": {
         "classification_version": "1.1.7",
         "discovered_at": "2026-12-06T11:38:08Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      }
+    },
+    {
+      "repository_id": 7006572,
+      "name": "bash-git-prompt",
+      "url": "https://github.com/magicmonty/bash-git-prompt",
+      "description": "Public GitHub software project in Developer Tools.",
+      "github_description": "",
+      "category": "Developer Tools",
+      "topics": [
+        "developer-tools"
+      ],
+      "github_topics": [
+        "developer-tools"
+      ],
+      "aip_tags": [
+        "developer-tools"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-12T08:08:19Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:08:19Z",
         "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
         "source_file": "README.md",
         "source_license": "CC0-1.0",
@@ -4517,6 +4554,55 @@
       }
     },
     {
+      "repository_id": 2475222,
+      "name": "up",
+      "url": "https://github.com/shannonmoeller/up",
+      "description": "Public GitHub software project in Developer Tools.",
+      "github_description": "",
+      "category": "Developer Tools",
+      "topics": [
+        "alias",
+        "bash",
+        "fish",
+        "navigation",
+        "shell"
+      ],
+      "github_topics": [
+        "alias",
+        "bash",
+        "fish",
+        "navigation",
+        "shell"
+      ],
+      "aip_tags": [
+        "alias",
+        "bash",
+        "fish",
+        "navigation",
+        "shell"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-12T08:08:19Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:08:19Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      }
+    },
+    {
       "repository_id": 1381275,
       "name": "vim-colors-solarized",
       "url": "https://github.com/altercation/vim-colors-solarized",
@@ -4979,6 +5065,150 @@
       "provenance": {
         "classification_version": "1.1.7",
         "discovered_at": "2026-12-06T11:38:08Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      }
+    },
+    {
+      "repository_id": 126172574,
+      "name": "z.lua",
+      "url": "https://github.com/skywind3000/z.lua",
+      "description": "Public GitHub software project in Developer Tools.",
+      "github_description": "",
+      "category": "Developer Tools",
+      "topics": [
+        "autojump",
+        "bash",
+        "cd",
+        "fasd",
+        "fish"
+      ],
+      "github_topics": [
+        "autojump",
+        "bash",
+        "cd",
+        "fasd",
+        "fish"
+      ],
+      "aip_tags": [
+        "autojump",
+        "bash",
+        "cd",
+        "fasd",
+        "fish"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-12T08:08:19Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:08:19Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      }
+    },
+    {
+      "repository_id": 245166720,
+      "name": "zoxide",
+      "url": "https://github.com/ajeetdsouza/zoxide",
+      "description": "Public GitHub software project in Developer Tools.",
+      "github_description": "",
+      "category": "Developer Tools",
+      "topics": [
+        "autojump",
+        "bash",
+        "cli",
+        "command-line",
+        "command-line-tool"
+      ],
+      "github_topics": [
+        "autojump",
+        "bash",
+        "cli",
+        "command-line",
+        "command-line-tool"
+      ],
+      "aip_tags": [
+        "autojump",
+        "bash",
+        "cli",
+        "command-line",
+        "command-line-tool"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-12T08:08:19Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:08:19Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      }
+    },
+    {
+      "repository_id": 52175803,
+      "name": "zpyi",
+      "url": "https://github.com/sakshamsharma/zpyi",
+      "description": "Public GitHub software project in Developer Tools.",
+      "github_description": "",
+      "category": "Developer Tools",
+      "topics": [
+        "python",
+        "shell",
+        "tool",
+        "zsh"
+      ],
+      "github_topics": [
+        "python",
+        "shell",
+        "tool",
+        "zsh"
+      ],
+      "aip_tags": [
+        "python",
+        "shell",
+        "tool",
+        "zsh"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-12T08:08:19Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:08:19Z",
         "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
         "source_file": "README.md",
         "source_license": "CC0-1.0",

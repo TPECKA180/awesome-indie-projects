@@ -2,6 +2,11 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [supercov](https://github.com/supercorp-ai/supercov) — Security and Privacy — Coverage for coding agents
+- [svelte-apollo](https://github.com/timhall/svelte-apollo) — Other Software — Public GitHub software project in Other Software.
+- [SVGameBoy](https://github.com/kitsuneh/SVGameBoy) — Games — Public GitHub software project in Games.
+- [swift](https://github.com/airbnb/swift) — Mobile Applications — Public GitHub software project in Mobile Applications.
+- [swift-colab](https://github.com/philipturner/swift-colab) — Operating Systems — Public GitHub software project in Operating Systems.
 - [swift-mode](https://github.com/swift-emacs/swift-mode) — Other Software — Public GitHub software project in Other Software.
 - [swift-module-template](https://github.com/fulldecent/swift-module-template) — Mobile Applications — Public GitHub software project in Mobile Applications.
 - [swift-package-manager](https://github.com/swiftlang/swift-package-manager) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
@@ -57,6 +62,7 @@ Generated from `data/catalog/projects.json`.
 - [undollar](https://github.com/xtyrrell/undollar) — Other Software — Public GitHub software project in Other Software.
 - [unplugin-icons](https://github.com/unplugin/unplugin-icons) — Other Software — Public GitHub software project in Other Software.
 - [Unsup-Im2Im](https://github.com/zsdonghao/Unsup-Im2Im) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
+- [up](https://github.com/shannonmoeller/up) — Developer Tools — Public GitHub software project in Developer Tools.
 - [upload-artifact](https://github.com/actions/upload-artifact) — Other Software — Public GitHub software project in Other Software.
 - [upload-release-asset](https://github.com/actions/upload-release-asset) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [urql](https://github.com/urql-graphql/urql) — Other Software — Public GitHub software project in Other Software.
@@ -96,9 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [wemux](https://github.com/zolrath/wemux) — Other Software — Public GitHub software project in Other Software.
 - [wenyan-lang-vscode](https://github.com/antfu/wenyan-lang-vscode) — Developer Tools — Public GitHub software project in Developer Tools.
 - [wiredoctor](https://github.com/ddsha441981/wiredoctor) — Other Software — 🩺 Zero-intrusion runtime diagnostic and architectural analyzer for Spring Boot. Automatically detects cyclic dependencies, proxy overheads, and startup bottlenecks with an interactive physics-based HTML dashboard.
-- [wiz](https://github.com/wiz-lang/wiz) — Other Software — Public GitHub software project in Other Software.
-- [wla-dx](https://github.com/vhelin/wla-dx) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
-- [workflow](https://github.com/sogou/workflow) — Data and Databases — Public GitHub software project in Data and Databases.
-- [wormhole4j](https://github.com/komamitsu/wormhole4j) — Other Software — Public GitHub software project in Other Software.
-- [write-rnn-tensorflow](https://github.com/hardmaru/write-rnn-tensorflow) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
-- [xcprofiler](https://github.com/giginet/xcprofiler) — Developer Tools — Public GitHub software project in Developer Tools.

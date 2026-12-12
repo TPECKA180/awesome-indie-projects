@@ -2,6 +2,10 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [dependency-analysis-gradle-plugin](https://github.com/autonomousapps/dependency-analysis-gradle-plugin) — Mobile Applications — Gradle plugin for JVM projects written in Java, Kotlin, Groovy, or Scala; and Android projects written in Java or Kotlin. Provides advice for managing dependencies and other applied plugins
+- [Design-Patterns-In-Swift](https://github.com/ochococo/Design-Patterns-In-Swift) — Design — Public GitHub software project in Design.
+- [desk](https://github.com/jamesob/desk) — Developer Tools — Public GitHub software project in Developer Tools.
+- [developer-roadmap](https://github.com/nilbuild/developer-roadmap) — Other Software — Public GitHub software project in Other Software.
 - [devops-config-generator](https://github.com/Gohar01/devops-config-generator) — Other Software — Public GitHub software project in Other Software.
 - [devtools](https://github.com/vuejs/devtools) — Developer Tools — Public GitHub software project in Developer Tools.
 - [dgs-federation-example](https://github.com/Netflix/dgs-federation-example) — Other Software — Public GitHub software project in Other Software.
@@ -98,7 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [generator-jhipster](https://github.com/jhipster/generator-jhipster) — Web Applications — Public GitHub software project in Web Applications.
 - [genieacs-mcp](https://github.com/GeiserX/genieacs-mcp) — Other Software — MCP Server for GenieACS written in Go
 - [genkit](https://github.com/genkit-ai/genkit) — Artificial Intelligence — Open-source framework for building agentic apps in JavaScript, Go, Dart, and Python, built and used in production by Google
-- [genql](https://github.com/remorses/genql) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
-- [gestalt](https://github.com/gestalt-config/gestalt) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
-- [giibiiadvance](https://github.com/AntonioND/giibiiadvance) — Other Software — Public GitHub software project in Other Software.
-- [gin](https://github.com/gin-gonic/gin) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
