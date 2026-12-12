@@ -50,6 +50,7 @@ Generated from `data/catalog/projects.json`.
 - [cloudberry](https://github.com/apache/cloudberry) — Data and Databases — Public GitHub software project in Data and Databases.
 - [CloudClip](https://github.com/skywind3000/CloudClip) — Other Software — Public GitHub software project in Other Software.
 - [clover](https://github.com/openclover/clover) — Other Software — This repository contains source code of OpenClover Core as well as its integrations: Clover-for-Ant, Clover-for-Eclipse and Clover-for-IDEA plugins. Sources are licensed under Apache 2.0 license.
+- [cnn-text-classification-tf](https://github.com/dennybritz/cnn-text-classification-tf) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
 - [CocoaPods](https://github.com/CocoaPods/CocoaPods) — Mobile Applications — Public GitHub software project in Mobile Applications.
 - [cod](https://github.com/dim-an/cod) — Developer Tools — Public GitHub software project in Developer Tools.
 - [codex-sdk-go](https://github.com/pmenglund/codex-sdk-go) — Libraries and Frameworks — Go SDK for Codex app-server: spawn codex app-server, run threads/turns with streaming, approvals, structured output, and typed JSON-RPC access.
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [DeepQA](https://github.com/Conchylicultor/DeepQA) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
 - [dekart](https://github.com/dekart-xyz/dekart) — Data and Databases — Public GitHub software project in Data and Databases.
 - [delete-package-versions](https://github.com/actions/delete-package-versions) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
-- [delta-coverage-plugin](https://github.com/gw-kit/delta-coverage-plugin) — Developer Tools — Gradle plugin and CLI for computing code coverage of new/modified code based on a diff

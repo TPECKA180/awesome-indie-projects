@@ -2,6 +2,11 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [highway-cnn](https://github.com/fomorians/highway-cnn) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
+- [HikariCP](https://github.com/brettwooldridge/HikariCP) — Other Software — Public GitHub software project in Other Software.
+- [hollywood](https://github.com/anthdm/hollywood) — Other Software — Blazingly fast and light-weight Actor engine written in Golang
+- [Homebrew-Gameboy-Cartridge](https://github.com/dwaq/Homebrew-Gameboy-Cartridge) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
+- [horizon-theme-vscode](https://github.com/jolaleye/horizon-theme-vscode) — Developer Tools — Public GitHub software project in Developer Tools.
 - [hotplex](https://github.com/hrygo/hotplex) — Artificial Intelligence — HotPlex — Unified access layer for AI Coding Agent.
 - [how2](https://github.com/santinic/how2) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
 - [hr](https://github.com/LuRsT/hr) — Developer Tools — Public GitHub software project in Developer Tools.
@@ -14,6 +19,7 @@ Generated from `data/catalog/projects.json`.
 - [ice](https://github.com/zeroc-ice/ice) — Other Software — Public GitHub software project in Other Software.
 - [id3v2](https://github.com/n10v/id3v2) — Multimedia — 🎵 ID3 decoding and encoding library for Go
 - [ImageJ](https://github.com/imagej/ImageJ) — Science — Public GitHub software project in Science.
+- [Imitation-Learning-Dagger-Torcs](https://github.com/zsdonghao/Imitation-Learning-Dagger-Torcs) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
 - [immutables](https://github.com/immutables/immutables) — Other Software — Public GitHub software project in Other Software.
 - [immuto](https://github.com/karunarathnad/immuto) — Other Software — Immuto - Java Records-first object mapper.An annotation processor generates type-safe mapper implementations at compile time; the generated code calls each target record's canonical constructor directly - zero runtime reflection, sealed cla
 - [infer](https://github.com/meta/infer) — Other Software — A static analyzer for Java, C, C++, and Objective-C
@@ -96,9 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [langchain](https://github.com/langchain-ai/langchain) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
 - [langchain4j](https://github.com/langchain4j/langchain4j) — Artificial Intelligence — LangChain4j is an idiomatic, open-source Java library for building LLM-powered applications on the JVM. It offers a unified API over popular LLM providers and vector stores, and makes implementing tool calling (including MCP support), agent
 - [langchaingo](https://github.com/tmc/langchaingo) — Artificial Intelligence — LangChain for Go, the easiest way to write LLM-based programs in Go
-- [langgraph](https://github.com/langchain-ai/langgraph) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
-- [langgraphgo](https://github.com/smallnest/langgraphgo) — Artificial Intelligence — 功能那么强大，代码如此简单
-- [language-tools](https://github.com/vuejs/language-tools) — Other Software — Public GitHub software project in Other Software.
-- [lanterna](https://github.com/mabe02/lanterna) — Libraries and Frameworks — Java library for creating text-based GUIs
-- [lazy-cd](https://github.com/pedramamini/lazy-cd) — Other Software — Public GitHub software project in Other Software.
-- [lazy.nvim](https://github.com/folke/lazy.nvim) — Developer Tools — Public GitHub software project in Developer Tools.

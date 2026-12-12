@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T08:17:35Z",
-  "count": 934,
+  "generated_at": "2026-12-12T08:22:39Z",
+  "count": 944,
   "shard_size": 500,
   "categories": [
     {
       "category": "Artificial Intelligence",
       "slug": "artificial-intelligence",
-      "count": 88,
+      "count": 96,
       "shards": [
         {
           "path": "data/catalog/shards/artificial-intelligence-0001.json",
-          "count": 88
+          "count": 96
         }
       ]
     },
@@ -74,11 +74,11 @@
     {
       "category": "Education",
       "slug": "education",
-      "count": 2,
+      "count": 3,
       "shards": [
         {
           "path": "data/catalog/shards/education-0001.json",
-          "count": 2
+          "count": 3
         }
       ]
     },
@@ -157,11 +157,11 @@
     {
       "category": "Other Software",
       "slug": "other-software",
-      "count": 312,
+      "count": 313,
       "shards": [
         {
           "path": "data/catalog/shards/other-software-0001.json",
-          "count": 312
+          "count": 313
         }
       ]
     },

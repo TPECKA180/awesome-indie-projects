@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T08:17:35Z",
+  "generated_at": "2026-12-12T08:22:39Z",
   "category": "Other Software",
   "offset": 0,
-  "count": 312,
+  "count": 313,
   "projects": [
     {
       "repository_id": 132848090,
@@ -5675,6 +5675,43 @@
         "source_license": "CC0-1.0",
         "source_repository": "bnb/awesome-hyper",
         "source_url": "https://github.com/bnb/awesome-hyper"
+      }
+    },
+    {
+      "repository_id": 59798470,
+      "name": "gym_torcs",
+      "url": "https://github.com/ugo-nama-kun/gym_torcs",
+      "description": "Public GitHub software project in Other Software.",
+      "github_description": "",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "github_topics": [
+        "open-source"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-12T08:22:20Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:22:20Z",
+        "source_commit_sha": "2c1780ae4ce541d5abb9b8a3bd5976a9ab3bfb29",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "jtoy/awesome-tensorflow",
+        "source_url": "https://github.com/jtoy/awesome-tensorflow"
       }
     },
     {

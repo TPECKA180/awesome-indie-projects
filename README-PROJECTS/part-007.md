@@ -2,6 +2,14 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [nushell](https://github.com/nushell/nushell) — Developer Tools — Public GitHub software project in Developer Tools.
+- [nvim-plug](https://github.com/wsdjeg/nvim-plug) — Developer Tools — Public GitHub software project in Developer Tools.
+- [nyagram](https://github.com/Kaleert/nyagram) — Libraries and Frameworks — Modern & Powerful Telegram-bot-api framework/library with custom features!
+- [oauth2](https://github.com/golang/oauth2) — Other Software — Go OAuth2
+- [objectbox-java](https://github.com/objectbox/objectbox-java) — Data and Databases — Public GitHub software project in Data and Databases.
+- [objection](https://github.com/sensepost/objection) — Mobile Applications — 📱 objection - runtime mobile exploration
+- [oceanic-next-color-scheme](https://github.com/voronianski/oceanic-next-color-scheme) — Other Software — Public GitHub software project in Other Software.
+- [og-aws](https://github.com/open-guides/og-aws) — Web Applications — Public GitHub software project in Web Applications.
 - [oidc](https://github.com/zitadel/oidc) — Libraries and Frameworks — Easy to use OpenID Connect client and server library written for Go and certified by the OpenID Foundation
 - [ojp](https://github.com/Open-J-Proxy/ojp) — Other Software — Public GitHub software project in Other Software.
 - [ok-bash](https://github.com/secretGeek/ok-bash) — Other Software — Public GitHub software project in Other Software.
@@ -94,11 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [qira](https://github.com/geohot/qira) — Other Software — QEMU Interactive Runtime Analyser
 - [querydsl](https://github.com/querydsl/querydsl) — Other Software — Public GitHub software project in Other Software.
 - [querystream](https://github.com/querystream/querystream) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
-- [questdb](https://github.com/questdb/questdb) — Data and Databases — Public GitHub software project in Data and Databases.
-- [quivr](https://github.com/The-Vibe-Company/quivr) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
-- [Qwen](https://github.com/QwenLM/Qwen) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
-- [RABCDAsm](https://github.com/CyberShadow/RABCDAsm) — Other Software — Robust ABC (ActionScript Bytecode) \[Dis-\]Assembler
-- [Raccoon](https://github.com/evyatarmeged/Raccoon) — Security and Privacy — A high performance offensive security tool for reconnaissance and vulnerability scanning
-- [radare2](https://github.com/radareorg/radare2) — Security and Privacy — UNIX-like reverse engineering framework and command-line toolset
-- [rc](https://github.com/rakitzis/rc) — Developer Tools — Public GitHub software project in Developer Tools.
-- [Reactant](https://github.com/Brightify/Reactant) — Mobile Applications — Public GitHub software project in Mobile Applications.

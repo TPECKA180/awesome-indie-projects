@@ -2,6 +2,15 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [spring-data-jpa-mongodb-expressions](https://github.com/mhewedy/spring-data-jpa-mongodb-expressions) — Data and Databases — Public GitHub software project in Data and Databases.
+- [sqladmin](https://github.com/smithyhq/sqladmin) — Web Applications — Public GitHub software project in Web Applications.
+- [sqlline](https://github.com/julianhyde/sqlline) — Data and Databases — Public GitHub software project in Data and Databases.
+- [sqlmap](https://github.com/sqlmapproject/sqlmap) — Data and Databases — Automatic SQL injection and database takeover tool
+- [squix](https://github.com/eduardofuncao/squix) — Data and Databases — Public GitHub software project in Data and Databases.
+- [SRGAN](https://github.com/tensorlayer/SRGAN) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
+- [sshfs](https://github.com/osxfuse/sshfs) — Other Software — Public GitHub software project in Other Software.
+- [stale](https://github.com/actions/stale) — Other Software — Public GitHub software project in Other Software.
+- [starlette-admin](https://github.com/jowilf/starlette-admin) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [starrocks](https://github.com/StarRocks/starrocks) — Data and Databases — Public GitHub software project in Data and Databases.
 - [starter-workflows](https://github.com/actions/starter-workflows) — Other Software — Public GitHub software project in Other Software.
 - [StegCracker](https://github.com/Paradoxis/StegCracker) — Security and Privacy — Steganography brute-force utility to uncover hidden data inside files
@@ -45,6 +54,7 @@ Generated from `data/catalog/projects.json`.
 - [TensorFlow\_Exercises](https://github.com/terryum/TensorFlow_Exercises) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
 - [tensorflow\_hmm](https://github.com/dwiel/tensorflow_hmm) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
 - [tensorflow\_tutorials](https://github.com/pkmital/tensorflow_tutorials) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
+- [TensorLayer](https://github.com/tensorlayer/TensorLayer) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
 - [tere](https://github.com/mgunyho/tere) — Other Software — Public GitHub software project in Other Software.
 - [terminal-AdvancedNewFile](https://github.com/tanrax/terminal-AdvancedNewFile) — Other Software — Public GitHub software project in Other Software.
 - [text-to-image](https://github.com/zsdonghao/text-to-image) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
@@ -92,13 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [vim-monochrome](https://github.com/fxn/vim-monochrome) — Other Software — Public GitHub software project in Other Software.
 - [vim-polyglot](https://github.com/vim-polyglot/vim-polyglot) — Other Software — Public GitHub software project in Other Software.
 - [vim-tomorrow-theme](https://github.com/chriskempson/vim-tomorrow-theme) — Other Software — Public GitHub software project in Other Software.
-- [vineflower](https://github.com/Vineflower/vineflower) — Other Software — Public GitHub software project in Other Software.
-- [volatility](https://github.com/volatilityfoundation/volatility) — Libraries and Frameworks — An advanced memory forensics framework
-- [Voxray](https://github.com/Voxray-AI/Voxray) — Artificial Intelligence — Open-source real-time Voice AI infrastructure in Go. Stream audio via WebRTC or WebSocket, connect STT → LLM → TTS pipelines, and build scalable voice agents and conversational AI applications.
-- [vscode](https://github.com/microsoft/vscode) — Developer Tools — Public GitHub software project in Developer Tools.
-- [vscode-language-babel](https://github.com/michaelgmcd/vscode-language-babel) — Developer Tools — Public GitHub software project in Developer Tools.
-- [vscode-recipes](https://github.com/microsoft/vscode-recipes) — Developer Tools — Public GitHub software project in Developer Tools.
-- [vue](https://github.com/vuejs/vue) — Web Applications — Public GitHub software project in Web Applications.
-- [vue-i18n](https://github.com/intlify/vue-i18n) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
-- [w3af](https://github.com/andresriancho/w3af) — Security and Privacy — w3af: web application attack and audit framework, the open source web vulnerability scanner.
-- [wal](https://github.com/dylanaraps/wal) — Other Software — Public GitHub software project in Other Software.

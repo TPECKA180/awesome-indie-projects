@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [delta-coverage-plugin](https://github.com/gw-kit/delta-coverage-plugin) — Developer Tools — Gradle plugin and CLI for computing code coverage of new/modified code based on a diff
 - [deltaspike](https://github.com/apache/deltaspike) — Other Software — Public GitHub software project in Other Software.
 - [demovfuscator](https://github.com/leetonidas/demovfuscator) — Other Software — A work-in-progress deobfuscator for movfuscated binaries
 - [dependency-analysis-gradle-plugin](https://github.com/autonomousapps/dependency-analysis-gradle-plugin) — Mobile Applications — Gradle plugin for JVM projects written in Java, Kotlin, Groovy, or Scala; and Android projects written in Java or Kotlin. Provides advice for managing dependencies and other applied plugins
@@ -27,6 +28,7 @@ Generated from `data/catalog/projects.json`.
 - [dotenv](https://github.com/shyiko/dotenv) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [dotsindicator](https://github.com/tommybuonomo/dotsindicator) — Mobile Applications — Public GitHub software project in Mobile Applications.
 - [download-artifact](https://github.com/actions/download-artifact) — Other Software — Public GitHub software project in Other Software.
+- [DQN-tensorflow](https://github.com/devsisters/DQN-tensorflow) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
 - [drill](https://github.com/apache/drill) — Data and Databases — Public GitHub software project in Data and Databases.
 - [druid](https://github.com/apache/druid) — Data and Databases — Public GitHub software project in Data and Databases.
 - [dvcs-ripper](https://github.com/kost/dvcs-ripper) — Web Applications — Rip web accessible (distributed) version control systems: SVN/GIT/HG...
@@ -100,5 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [gbdk\_playground](https://github.com/mrombout/gbdk_playground) — Other Software — Public GitHub software project in Other Software.
 - [gbe-plus](https://github.com/shonumi/gbe-plus) — Other Software — Public GitHub software project in Other Software.
 - [gbforth](https://github.com/ams-hackers/gbforth) — Games — Public GitHub software project in Games.
-- [gef](https://github.com/hugsy/gef) — Security and Privacy — GEF (GDB Enhanced Features) - a modern experience for GDB with advanced debugging capabilities for exploit devs & reverse engineers on Linux
-- [generator-jhipster](https://github.com/jhipster/generator-jhipster) — Web Applications — Public GitHub software project in Web Applications.

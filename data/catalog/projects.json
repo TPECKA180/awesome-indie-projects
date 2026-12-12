@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T08:17:35Z",
+  "generated_at": "2026-12-12T08:22:39Z",
   "projects": [
     {
       "repository_id": 976661020,
@@ -35320,6 +35320,303 @@
         "django"
       ],
       "url": "https://github.com/cossacklabs/acra",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-12T08:22:20Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Artificial Intelligence",
+      "description": "Public GitHub software project in Artificial Intelligence.",
+      "name": "DQN-tensorflow",
+      "owner_id": 4694597,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:22:20Z",
+        "source_commit_sha": "2c1780ae4ce541d5abb9b8a3bd5976a9ab3bfb29",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "jtoy/awesome-tensorflow",
+        "source_url": "https://github.com/jtoy/awesome-tensorflow"
+      },
+      "repository_id": 58858323,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "open-source"
+      ],
+      "url": "https://github.com/devsisters/DQN-tensorflow",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-12T08:22:20Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Artificial Intelligence",
+      "description": "Public GitHub software project in Artificial Intelligence.",
+      "name": "TensorLayer",
+      "owner_id": 32261543,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:22:20Z",
+        "source_commit_sha": "2c1780ae4ce541d5abb9b8a3bd5976a9ab3bfb29",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "jtoy/awesome-tensorflow",
+        "source_url": "https://github.com/jtoy/awesome-tensorflow"
+      },
+      "repository_id": 60626727,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "a3c",
+        "artificial-intelligence",
+        "chatbot",
+        "deep-learning",
+        "dqn"
+      ],
+      "url": "https://github.com/tensorlayer/TensorLayer",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-12T08:22:20Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Artificial Intelligence",
+      "description": "Public GitHub software project in Artificial Intelligence.",
+      "name": "Imitation-Learning-Dagger-Torcs",
+      "owner_id": 10713581,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:22:20Z",
+        "source_commit_sha": "2c1780ae4ce541d5abb9b8a3bd5976a9ab3bfb29",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "jtoy/awesome-tensorflow",
+        "source_url": "https://github.com/jtoy/awesome-tensorflow"
+      },
+      "repository_id": 99949145,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "dagger",
+        "gym-torcs",
+        "imitation-learning",
+        "tensorflow",
+        "tensorflow-tutorials"
+      ],
+      "url": "https://github.com/zsdonghao/Imitation-Learning-Dagger-Torcs",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-12T08:22:20Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "gym_torcs",
+      "owner_id": 1684732,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:22:20Z",
+        "source_commit_sha": "2c1780ae4ce541d5abb9b8a3bd5976a9ab3bfb29",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "jtoy/awesome-tensorflow",
+        "source_url": "https://github.com/jtoy/awesome-tensorflow"
+      },
+      "repository_id": 59798470,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "open-source"
+      ],
+      "url": "https://github.com/ugo-nama-kun/gym_torcs",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-12T08:22:20Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Education",
+      "description": "Public GitHub software project in Education.",
+      "name": "RL_toolbox",
+      "owner_id": 5785746,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:22:20Z",
+        "source_commit_sha": "2c1780ae4ce541d5abb9b8a3bd5976a9ab3bfb29",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "jtoy/awesome-tensorflow",
+        "source_url": "https://github.com/jtoy/awesome-tensorflow"
+      },
+      "repository_id": 78336754,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "education"
+      ],
+      "url": "https://github.com/jjkke88/RL_toolbox",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-12T08:22:20Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Artificial Intelligence",
+      "description": "Public GitHub software project in Artificial Intelligence.",
+      "name": "highway-cnn",
+      "owner_id": 13500863,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:22:20Z",
+        "source_commit_sha": "2c1780ae4ce541d5abb9b8a3bd5976a9ab3bfb29",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "jtoy/awesome-tensorflow",
+        "source_url": "https://github.com/jtoy/awesome-tensorflow"
+      },
+      "repository_id": 54411676,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "open-source"
+      ],
+      "url": "https://github.com/fomorians/highway-cnn",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-12T08:22:20Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Artificial Intelligence",
+      "description": "Public GitHub software project in Artificial Intelligence.",
+      "name": "hierarchical-attention-networks",
+      "owner_id": 6743100,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:22:20Z",
+        "source_commit_sha": "2c1780ae4ce541d5abb9b8a3bd5976a9ab3bfb29",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "jtoy/awesome-tensorflow",
+        "source_url": "https://github.com/jtoy/awesome-tensorflow"
+      },
+      "repository_id": 159765504,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "attention-mechanism",
+        "document-classification",
+        "hierarchical-attention-networks",
+        "sentiment-analysis",
+        "tensorflow"
+      ],
+      "url": "https://github.com/qtuantruong/hierarchical-attention-networks",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-12T08:22:20Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Artificial Intelligence",
+      "description": "Public GitHub software project in Artificial Intelligence.",
+      "name": "cnn-text-classification-tf",
+      "owner_id": 403133,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:22:20Z",
+        "source_commit_sha": "2c1780ae4ce541d5abb9b8a3bd5976a9ab3bfb29",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "jtoy/awesome-tensorflow",
+        "source_url": "https://github.com/jtoy/awesome-tensorflow"
+      },
+      "repository_id": 46801369,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "open-source"
+      ],
+      "url": "https://github.com/dennybritz/cnn-text-classification-tf",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-12T08:22:20Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Artificial Intelligence",
+      "description": "Public GitHub software project in Artificial Intelligence.",
+      "name": "memn2n",
+      "owner_id": 1907223,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:22:20Z",
+        "source_commit_sha": "2c1780ae4ce541d5abb9b8a3bd5976a9ab3bfb29",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "jtoy/awesome-tensorflow",
+        "source_url": "https://github.com/jtoy/awesome-tensorflow"
+      },
+      "repository_id": 47137092,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "memory-networks",
+        "nlp",
+        "tensorflow"
+      ],
+      "url": "https://github.com/domluna/memn2n",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-12T08:22:20Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Artificial Intelligence",
+      "description": "Public GitHub software project in Artificial Intelligence.",
+      "name": "lstm-char-cnn-tensorflow",
+      "owner_id": 3346407,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:22:20Z",
+        "source_commit_sha": "2c1780ae4ce541d5abb9b8a3bd5976a9ab3bfb29",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "jtoy/awesome-tensorflow",
+        "source_url": "https://github.com/jtoy/awesome-tensorflow"
+      },
+      "repository_id": 47773990,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "cnn",
+        "lstm",
+        "nlp",
+        "tensorflow"
+      ],
+      "url": "https://github.com/carpedm20/lstm-char-cnn-tensorflow",
       "verification_status": "Discovered"
     }
   ]

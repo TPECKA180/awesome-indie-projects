@@ -2,6 +2,12 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [langgraph](https://github.com/langchain-ai/langgraph) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
+- [langgraphgo](https://github.com/smallnest/langgraphgo) — Artificial Intelligence — 功能那么强大，代码如此简单
+- [language-tools](https://github.com/vuejs/language-tools) — Other Software — Public GitHub software project in Other Software.
+- [lanterna](https://github.com/mabe02/lanterna) — Libraries and Frameworks — Java library for creating text-based GUIs
+- [lazy-cd](https://github.com/pedramamini/lazy-cd) — Other Software — Public GitHub software project in Other Software.
+- [lazy.nvim](https://github.com/folke/lazy.nvim) — Developer Tools — Public GitHub software project in Developer Tools.
 - [lazykali](https://github.com/jlevitsk/lazykali) — Other Software — A refresh of LazyKali which simplifies install of tools and configuration. Original author appears missing.
 - [lettuce](https://github.com/redis/lettuce) — Other Software — Public GitHub software project in Other Software.
 - [lf](https://github.com/gokcehan/lf) — Other Software — Public GitHub software project in Other Software.
@@ -23,6 +29,7 @@ Generated from `data/catalog/projects.json`.
 - [Loop](https://github.com/Miserlou/Loop) — Other Software — Public GitHub software project in Other Software.
 - [lottie-android](https://github.com/airbnb/lottie-android) — Mobile Applications — Public GitHub software project in Mobile Applications.
 - [lowcharts](https://github.com/juan-leon/lowcharts) — Developer Tools — Public GitHub software project in Developer Tools.
+- [lstm-char-cnn-tensorflow](https://github.com/carpedm20/lstm-char-cnn-tensorflow) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
 - [LSTM-Human-Activity-Recognition](https://github.com/guillaume-chevalier/LSTM-Human-Activity-Recognition) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
 - [luigi](https://github.com/spotify/luigi) — Productivity — Public GitHub software project in Productivity.
 - [macaca](https://github.com/alibaba/macaca) — Mobile Applications — Public GitHub software project in Mobile Applications.
@@ -48,6 +55,7 @@ Generated from `data/catalog/projects.json`.
 - [medis](https://github.com/luin/medis) — Desktop Applications — Public GitHub software project in Desktop Applications.
 - [melange](https://github.com/pthm/melange) — Data and Databases — OpenFGA-to-PostgreSQL authorization compiler. Generates specialized SQL functions from .fga schemas that query your existing tables. Zero sync, always consistent.
 - [mellivora](https://github.com/Nakiami/mellivora) — Security and Privacy — Mellivora is a CTF engine written in PHP
+- [memn2n](https://github.com/domluna/memn2n) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
 - [mercurius](https://github.com/mercurius-js/mercurius) — Other Software — Public GitHub software project in Other Software.
 - [metasploit-framework](https://github.com/rapid7/metasploit-framework) — Libraries and Frameworks — Metasploit Framework
 - [mgba](https://github.com/mgba-emu/mgba) — Games — Public GitHub software project in Games.
@@ -94,11 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [nozzlr](https://github.com/intrd/nozzlr) — Libraries and Frameworks — DEPRECATED, Nozzlr is a bruteforce framework, trully modular and script-friendly
 - [NTM-tensorflow](https://github.com/carpedm20/NTM-tensorflow) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
 - [nullaway](https://github.com/apache/nullaway) — Mobile Applications — A tool to help eliminate NullPointerExceptions (NPEs) in your Java code with low build-time overhead
-- [nushell](https://github.com/nushell/nushell) — Developer Tools — Public GitHub software project in Developer Tools.
-- [nvim-plug](https://github.com/wsdjeg/nvim-plug) — Developer Tools — Public GitHub software project in Developer Tools.
-- [nyagram](https://github.com/Kaleert/nyagram) — Libraries and Frameworks — Modern & Powerful Telegram-bot-api framework/library with custom features!
-- [oauth2](https://github.com/golang/oauth2) — Other Software — Go OAuth2
-- [objectbox-java](https://github.com/objectbox/objectbox-java) — Data and Databases — Public GitHub software project in Data and Databases.
-- [objection](https://github.com/sensepost/objection) — Mobile Applications — 📱 objection - runtime mobile exploration
-- [oceanic-next-color-scheme](https://github.com/voronianski/oceanic-next-color-scheme) — Other Software — Public GitHub software project in Other Software.
-- [og-aws](https://github.com/open-guides/og-aws) — Web Applications — Public GitHub software project in Web Applications.

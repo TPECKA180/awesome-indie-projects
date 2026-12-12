@@ -43,9 +43,9 @@ Developers may choose to display an AIP badge after a listing is live. It is nev
 ## Live catalog statistics
 
 <!-- AIP:STATS:START -->
-- Projects in the canonical catalog: **934**.
+- Projects in the canonical catalog: **944**.
 - Categories represented: **17**.
-- Catalog snapshot timestamp: `2026-12-12T08:17:35Z`.
+- Catalog snapshot timestamp: `2026-12-12T08:22:39Z`.
 - Machine-readable data: [`data/catalog/projects.json`](data/catalog/projects.json), [direct manifest](data/catalog/direct/manifest.json), [search and facet indexes](data/catalog/direct/indexes/).
 <!-- AIP:STATS:END -->
 
