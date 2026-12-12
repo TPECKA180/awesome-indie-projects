@@ -54,6 +54,7 @@ Generated from `data/catalog/projects.json`.
 - [arttime](https://github.com/poetaman/arttime) — Developer Tools — Public GitHub software project in Developer Tools.
 - [asmotor](https://github.com/asmotor/asmotor) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [aspectj](https://github.com/eclipse-aspectj/aspectj) — Other Software — Public GitHub software project in Other Software.
+- [asreview](https://github.com/asreview/asreview) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
 - [Assembler](https://github.com/ulrikdamm/Assembler) — Other Software — Public GitHub software project in Other Software.
 - [ast](https://github.com/att/ast) — Developer Tools — Public GitHub software project in Developer Tools.
 - [asyncmachine-go](https://github.com/pancsta/asyncmachine-go) — Other Software — state machine which runs code
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [bashmarks](https://github.com/huyng/bashmarks) — Developer Tools — Public GitHub software project in Developer Tools.
 - [bazel](https://github.com/bazelbuild/bazel) — Other Software — a fast, scalable, multi-language and extensible build system
 - [bd](https://github.com/vigneshwaranr/bd) — Other Software — Public GitHub software project in Other Software.
-- [bdr](https://github.com/2ndQuadrant/bdr) — Web Applications — Public GitHub software project in Web Applications.

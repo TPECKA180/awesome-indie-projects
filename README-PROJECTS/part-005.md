@@ -2,6 +2,9 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [graphqurl](https://github.com/hasura/graphqurl) — Developer Tools — Public GitHub software project in Developer Tools.
+- [graymatter](https://github.com/angelnicolasc/graymatter) — Developer Tools — 30 sec to give your AI agents persistent memory. Reduce 90% token consumption while also maintaining quality.
+- [grok-1](https://github.com/xai-org/grok-1) — Other Software — Public GitHub software project in Other Software.
 - [gruvbox](https://github.com/morhetz/gruvbox) — Other Software — Public GitHub software project in Other Software.
 - [gson](https://github.com/google/gson) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [guice](https://github.com/google/guice) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
@@ -99,6 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [jump](https://github.com/gsamokovarov/jump) — Education — Public GitHub software project in Education.
 - [jwt](https://github.com/pascaldekloe/jwt) — Web Applications — JSON Web Token library
 - [jwt](https://github.com/cristalhq/jwt) — Web Applications — Safe, simple and fast JSON Web Tokens for Go
-- [jwt](https://github.com/golang-jwt/jwt) — Security and Privacy — Go implementation of JSON Web Tokens (JWT).
-- [jwt-auth](https://github.com/adam-hanna/jwt-auth) — Web Applications — This package provides json web token (jwt) middleware for goLang http servers
-- [jwx](https://github.com/lestrrat-go/jwx) — Security and Privacy — Complete implementation of JWx (Javascript Object Signing and Encryption/JOSE) technologies for Go. #golang #jwt #jws #jwk #jwe

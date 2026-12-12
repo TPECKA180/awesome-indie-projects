@@ -2,11 +2,18 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [plasma](https://github.com/plasma-disassembler/plasma) — Other Software — Plasma is an interactive disassembler for x86/ARM/MIPS. It can generates indented pseudo-code with colored syntax.
+- [plug](https://github.com/elixir-plug/plug) — Web Applications — Public GitHub software project in Web Applications.
+- [plugin-addict.nvim](https://github.com/piersolenski/plugin-addict.nvim) — Developer Tools — Public GitHub software project in Developer Tools.
+- [pmd](https://github.com/pmd/pmd) — Other Software — An extensible multilanguage static code analyzer.
+- [polyglot-maven](https://github.com/takari/polyglot-maven) — Other Software — Support alternative markup for Apache Maven POM files
+- [pomodoro](https://github.com/G07cha/pomodoro) — Desktop Applications — Public GitHub software project in Desktop Applications.
 - [portabase](https://github.com/Portabase/portabase) — Data and Databases — Public GitHub software project in Data and Databases.
 - [portaudio](https://github.com/gordonklaus/portaudio) — Libraries and Frameworks — Go bindings for the PortAudio audio I/O library
 - [postbird](https://github.com/Paxa/postbird) — Desktop Applications — Public GitHub software project in Desktop Applications.
 - [postgres-backup-oss](https://github.com/isaced/postgres-backup-oss) — Data and Databases — Public GitHub software project in Data and Databases.
 - [pothos](https://github.com/hayes/pothos) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
+- [pr-agent](https://github.com/The-PR-Agent/pr-agent) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
 - [presto](https://github.com/prestodb/presto) — Data and Databases — Public GitHub software project in Data and Databases.
 - [prettier-vscode](https://github.com/prettier/prettier-vscode) — Developer Tools — Public GitHub software project in Developer Tools.
 - [prettytensor](https://github.com/google/prettytensor) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
@@ -79,6 +86,7 @@ Generated from `data/catalog/projects.json`.
 - [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) — Science — Public GitHub software project in Science.
 - [scorebot](https://github.com/legitbs/scorebot) — Other Software — Public GitHub software project in Other Software.
 - [scotty](https://github.com/scotty-web/scotty) — Web Applications — Public GitHub software project in Web Applications.
+- [screenpipe](https://github.com/screenpipe/screenpipe) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
 - [scriptella-etl](https://github.com/scriptella/scriptella-etl) — Data and Databases — Public GitHub software project in Data and Databases.
 - [sealed-env](https://github.com/davidalmeidac/sealed-env) — Security and Privacy — Public GitHub software project in Security and Privacy.
 - [SecGen](https://github.com/cliffe/SecGen) — Security and Privacy — Create randomly insecure VMs
@@ -94,11 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [setup-haskell](https://github.com/actions/setup-haskell) — Productivity — Public GitHub software project in Productivity.
 - [setup-java](https://github.com/actions/setup-java) — Productivity — Public GitHub software project in Productivity.
 - [setup-julia](https://github.com/julia-actions/setup-julia) — Other Software — Public GitHub software project in Other Software.
-- [setup-node](https://github.com/actions/setup-node) — Productivity — Public GitHub software project in Productivity.
-- [setup-python](https://github.com/actions/setup-python) — Productivity — Public GitHub software project in Productivity.
-- [setup-ruby](https://github.com/actions/setup-ruby) — Productivity — Public GitHub software project in Productivity.
-- [shadow](https://github.com/GradleUp/shadow) — Other Software — Gradle plugin for creating fat/uber JARs, transforming files, relocating packages, and optimizing with R8/ProGuard. The Gradle counterpart to Maven Shade Plugin.
-- [shardingsphere](https://github.com/apache/shardingsphere) — Data and Databases — Public GitHub software project in Data and Databases.
-- [sheet](https://github.com/oscardelben/sheet) — Other Software — Public GitHub software project in Other Software.
-- [shell-plus-plus](https://github.com/alexst07/shell-plus-plus) — Developer Tools — Public GitHub software project in Developer Tools.
-- [shellbags](https://github.com/williballenthin/shellbags) — Other Software — Cross-platform, open-source shellbag parser

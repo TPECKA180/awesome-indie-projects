@@ -1,1 +1,1 @@
-{"gpgpu":[[0,64]],"gpu":[[0,64]],"gpt-oss":[[8,40]],"gpt":[[8,45]],"gpu-monitoring":[[9,91]],"gpu-programming":[[9,91]],"gpu-temperature":[[9,91]],"gpu-temperature-monitor":[[9,91]],"gpu-temperature-monitor-windows":[[9,91]]}
+{"gpgpu":[[0,64]],"gpu":[[0,64]],"gpt":[[8,39],[8,50]],"gpt-oss":[[8,44]],"gpu-monitoring":[[10,1]],"gpu-programming":[[10,1]],"gpu-temperature":[[10,1]],"gpu-temperature-monitor":[[10,1]],"gpu-temperature-monitor-windows":[[10,1]]}

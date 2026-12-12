@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [bdr](https://github.com/2ndQuadrant/bdr) — Web Applications — Public GitHub software project in Web Applications.
 - [Beak](https://github.com/yonaskolb/Beak) — Developer Tools — Public GitHub software project in Developer Tools.
 - [beaker](https://github.com/beakerbrowser/beaker) — Desktop Applications — Public GitHub software project in Desktop Applications.
 - [beep](https://github.com/gopxl/beep) — Libraries and Frameworks — A little package that brings sound to any Go application. Suitable for playback and audio-processing.
@@ -37,6 +38,7 @@ Generated from `data/catalog/projects.json`.
 - [centraldogma](https://github.com/line/centraldogma) — Developer Tools — Public GitHub software project in Developer Tools.
 - [cfr](https://github.com/leibnitz27/cfr) — Other Software — Public GitHub software project in Other Software.
 - [cgb-acid2](https://github.com/mattcurrie/cgb-acid2) — Games — Public GitHub software project in Games.
+- [chat-gpt-jupyter-extension](https://github.com/TiesdeKok/chat-gpt-jupyter-extension) — Communication — Public GitHub software project in Communication.
 - [chatbot-ui](https://github.com/mckaywrigley/chatbot-ui) — Design — Public GitHub software project in Design.
 - [checkout](https://github.com/actions/checkout) — Other Software — Public GitHub software project in Other Software.
 - [checkstyle](https://github.com/checkstyle/checkstyle) — Other Software — Checkstyle is a development tool to help programmers write Java code that adheres to a coding standard. By default it supports the Google Java Style Guide and Sun Code Conventions, but is highly configurable. It can be invoked with an ANT t
@@ -100,5 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [DAGAN](https://github.com/tensorlayer/DAGAN) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
 - [dagger](https://github.com/google/dagger) — Mobile Applications — Public GitHub software project in Mobile Applications.
 - [dakera-go](https://github.com/Dakera-AI/dakera-go) — Artificial Intelligence — Go SDK for Dakera AI agent memory — self-hosted, 88.2% LoCoMo. Vectors, hybrid search, knowledge graphs, sessions.
-- [DCGAN](https://github.com/tensorlayer/DCGAN) — Other Software — Public GitHub software project in Other Software.
-- [dcn.tf](https://github.com/jazzsaxmafia/dcn.tf) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.

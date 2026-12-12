@@ -2,6 +2,15 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [TensorFlow-Tutorials](https://github.com/Hvass-Labs/TensorFlow-Tutorials) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
+- [TensorFlow-World](https://github.com/astorfi/TensorFlow-World) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
+- [TensorFlow\_Exercises](https://github.com/terryum/TensorFlow_Exercises) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
+- [tensorflow\_hmm](https://github.com/dwiel/tensorflow_hmm) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
+- [tensorflow\_tutorials](https://github.com/pkmital/tensorflow_tutorials) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
+- [TensorLayer](https://github.com/tensorlayer/TensorLayer) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
+- [tere](https://github.com/mgunyho/tere) — Other Software — Public GitHub software project in Other Software.
+- [terminal-AdvancedNewFile](https://github.com/tanrax/terminal-AdvancedNewFile) — Other Software — Public GitHub software project in Other Software.
+- [tesla-microservice](https://github.com/otto-de/tesla-microservice) — Other Software — Public GitHub software project in Other Software.
 - [text-to-image](https://github.com/zsdonghao/text-to-image) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
 - [the\_silver\_searcher](https://github.com/ggreer/the_silver_searcher) — Other Software — Public GitHub software project in Other Software.
 - [thefuck](https://github.com/nvbn/thefuck) — Developer Tools — Public GitHub software project in Developer Tools.
@@ -22,6 +31,7 @@ Generated from `data/catalog/projects.json`.
 - [Triton](https://github.com/JonathanSalwan/Triton) — Libraries and Frameworks — Triton is a dynamic binary analysis library. Build your own program analysis tools, automate your reverse engineering, perform software verification or just emulate code.
 - [trpc-agent-go](https://github.com/trpc-group/trpc-agent-go) — Artificial Intelligence — A Go framework for building production agent systems with graph workflows, tools, memory, A2A, AG-UI, MCP, evaluation, and observability.
 - [TrueDraft CAD](https://github.com/truedraftcad/truedraft-cad) — Design — Open-source browser 2D/3D architectural floor plan CAD studio with AutoCAD DXF, Blueprint PDF, and watertight 3D-print STL export.
+- [turbopilot](https://github.com/ravenscroftj/turbopilot) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
 - [type-graphql](https://github.com/MichalLytek/type-graphql) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [typescript-action](https://github.com/actions/typescript-action) — Productivity — Public GitHub software project in Productivity.
 - [UglifyJS](https://github.com/mishoo/UglifyJS) — Other Software — JavaScript parser / mangler / compressor / beautifier toolkit
@@ -92,7 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [zenflow](https://github.com/zendev-sh/zenflow) — Artificial Intelligence — Multi-agent orchestration & workflow engine. Declarative YAML workflows, LLM coordinator with hub-and-spoke mailboxes, race-safe delivery. One YAML file, one Go binary. Runs on any goai-supported provider.
 - [zitadel](https://github.com/zitadel/zitadel) — Other Software — Public GitHub software project in Other Software.
 - [zodql](https://github.com/mattiasahlsen/zodql) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
-- [Zolang](https://github.com/Zolang/Zolang) — Other Software — Public GitHub software project in Other Software.
-- [zoxide](https://github.com/ajeetdsouza/zoxide) — Developer Tools — Public GitHub software project in Developer Tools.
-- [zpyi](https://github.com/sakshamsharma/zpyi) — Developer Tools — Public GitHub software project in Developer Tools.
-- [zsteg](https://github.com/zed-0xff/zsteg) — Data and Databases — detect stegano-hidden data in PNG & BMP

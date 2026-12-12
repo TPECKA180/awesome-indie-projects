@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T08:35:36Z",
+  "generated_at": "2026-12-12T08:37:36Z",
   "category": "Artificial Intelligence",
   "offset": 0,
-  "count": 96,
+  "count": 102,
   "projects": [
     {
       "repository_id": 110535597,
@@ -439,6 +439,55 @@
         "source_license": "CC-BY-SA-4.0",
         "discovered_at": "2026-12-05T15:28:48Z",
         "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 164874894,
+      "name": "asreview",
+      "url": "https://github.com/asreview/asreview",
+      "description": "Public GitHub software project in Artificial Intelligence.",
+      "github_description": "",
+      "category": "Artificial Intelligence",
+      "topics": [
+        "active-learning",
+        "asreview",
+        "deep-learning",
+        "language-model",
+        "learning-algorithms"
+      ],
+      "github_topics": [
+        "active-learning",
+        "asreview",
+        "deep-learning",
+        "language-model",
+        "learning-algorithms"
+      ],
+      "aip_tags": [
+        "active-learning",
+        "asreview",
+        "deep-learning",
+        "language-model",
+        "learning-algorithms"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-12T08:37:21Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:37:21Z",
+        "source_commit_sha": "6ecae18e55cff91512071ab55a9e9e902d3789b6",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "steven2358/awesome-generative-ai",
+        "source_url": "https://github.com/steven2358/awesome-generative-ai"
       }
     },
     {
@@ -3102,6 +3151,92 @@
       }
     },
     {
+      "repository_id": 1053373003,
+      "name": "Paper2Agent",
+      "url": "https://github.com/jmiao24/Paper2Agent",
+      "description": "Public GitHub software project in Artificial Intelligence.",
+      "github_description": "",
+      "category": "Artificial Intelligence",
+      "topics": [
+        "open-source"
+      ],
+      "github_topics": [
+        "open-source"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-12T08:37:21Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:37:21Z",
+        "source_commit_sha": "6ecae18e55cff91512071ab55a9e9e902d3789b6",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "steven2358/awesome-generative-ai",
+        "source_url": "https://github.com/steven2358/awesome-generative-ai"
+      }
+    },
+    {
+      "repository_id": 662766482,
+      "name": "pr-agent",
+      "url": "https://github.com/The-PR-Agent/pr-agent",
+      "description": "Public GitHub software project in Artificial Intelligence.",
+      "github_description": "",
+      "category": "Artificial Intelligence",
+      "topics": [
+        "ai",
+        "anthropic",
+        "code-review",
+        "coding-assistant",
+        "devtools"
+      ],
+      "github_topics": [
+        "ai",
+        "anthropic",
+        "code-review",
+        "coding-assistant",
+        "devtools"
+      ],
+      "aip_tags": [
+        "ai",
+        "anthropic",
+        "code-review",
+        "coding-assistant",
+        "devtools"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-12T08:37:21Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:37:21Z",
+        "source_commit_sha": "6ecae18e55cff91512071ab55a9e9e902d3789b6",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "steven2358/awesome-generative-ai",
+        "source_url": "https://github.com/steven2358/awesome-generative-ai"
+      }
+    },
+    {
       "repository_id": 45413084,
       "name": "prettytensor",
       "url": "https://github.com/google/prettytensor",
@@ -3369,6 +3504,55 @@
         "source_license": "MIT",
         "discovered_at": "2026-12-05T15:42:49Z",
         "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 817326197,
+      "name": "screenpipe",
+      "url": "https://github.com/screenpipe/screenpipe",
+      "description": "Public GitHub software project in Artificial Intelligence.",
+      "github_description": "",
+      "category": "Artificial Intelligence",
+      "topics": [
+        "agents",
+        "agi",
+        "ai",
+        "ai-memory",
+        "audio-recording"
+      ],
+      "github_topics": [
+        "agents",
+        "agi",
+        "ai",
+        "ai-memory",
+        "audio-recording"
+      ],
+      "aip_tags": [
+        "agents",
+        "agi",
+        "ai",
+        "ai-memory",
+        "audio-recording"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-12T08:37:21Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:37:21Z",
+        "source_commit_sha": "6ecae18e55cff91512071ab55a9e9e902d3789b6",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "steven2358/awesome-generative-ai",
+        "source_url": "https://github.com/steven2358/awesome-generative-ai"
       }
     },
     {
@@ -3712,6 +3896,55 @@
         "source_license": "CC0-1.0",
         "source_repository": "jtoy/awesome-tensorflow",
         "source_url": "https://github.com/jtoy/awesome-tensorflow"
+      }
+    },
+    {
+      "repository_id": 776854298,
+      "name": "storm",
+      "url": "https://github.com/stanford-oval/storm",
+      "description": "Public GitHub software project in Artificial Intelligence.",
+      "github_description": "",
+      "category": "Artificial Intelligence",
+      "topics": [
+        "agentic-rag",
+        "deep-research",
+        "emnlp2024",
+        "knowledge-curation",
+        "large-language-models"
+      ],
+      "github_topics": [
+        "agentic-rag",
+        "deep-research",
+        "emnlp2024",
+        "knowledge-curation",
+        "large-language-models"
+      ],
+      "aip_tags": [
+        "agentic-rag",
+        "deep-research",
+        "emnlp2024",
+        "knowledge-curation",
+        "large-language-models"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-12T08:37:21Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:37:21Z",
+        "source_commit_sha": "6ecae18e55cff91512071ab55a9e9e902d3789b6",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "steven2358/awesome-generative-ai",
+        "source_url": "https://github.com/steven2358/awesome-generative-ai"
       }
     },
     {
@@ -4481,6 +4714,52 @@
         "source_license": "MIT",
         "discovered_at": "2026-12-05T15:42:49Z",
         "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 625612711,
+      "name": "turbopilot",
+      "url": "https://github.com/ravenscroftj/turbopilot",
+      "description": "Public GitHub software project in Artificial Intelligence.",
+      "github_description": "",
+      "category": "Artificial Intelligence",
+      "topics": [
+        "code-completion",
+        "cpp",
+        "language-model",
+        "machine-learning"
+      ],
+      "github_topics": [
+        "code-completion",
+        "cpp",
+        "language-model",
+        "machine-learning"
+      ],
+      "aip_tags": [
+        "code-completion",
+        "cpp",
+        "language-model",
+        "machine-learning"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-12T08:37:21Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:37:21Z",
+        "source_commit_sha": "6ecae18e55cff91512071ab55a9e9e902d3789b6",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "steven2358/awesome-generative-ai",
+        "source_url": "https://github.com/steven2358/awesome-generative-ai"
       }
     },
     {

@@ -2,6 +2,14 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [setup-node](https://github.com/actions/setup-node) — Productivity — Public GitHub software project in Productivity.
+- [setup-python](https://github.com/actions/setup-python) — Productivity — Public GitHub software project in Productivity.
+- [setup-ruby](https://github.com/actions/setup-ruby) — Productivity — Public GitHub software project in Productivity.
+- [shadow](https://github.com/GradleUp/shadow) — Other Software — Gradle plugin for creating fat/uber JARs, transforming files, relocating packages, and optimizing with R8/ProGuard. The Gradle counterpart to Maven Shade Plugin.
+- [shardingsphere](https://github.com/apache/shardingsphere) — Data and Databases — Public GitHub software project in Data and Databases.
+- [sheet](https://github.com/oscardelben/sheet) — Other Software — Public GitHub software project in Other Software.
+- [shell-plus-plus](https://github.com/alexst07/shell-plus-plus) — Developer Tools — Public GitHub software project in Developer Tools.
+- [shellbags](https://github.com/williballenthin/shellbags) — Other Software — Cross-platform, open-source shellbag parser
 - [shellhistory](https://github.com/pawamoy/shellhistory) — Web Applications — Public GitHub software project in Web Applications.
 - [shenv](https://github.com/shenv/shenv) — Developer Tools — Public GitHub software project in Developer Tools.
 - [shml](https://github.com/odb/shml) — Developer Tools — Public GitHub software project in Developer Tools.
@@ -59,6 +67,7 @@ Generated from `data/catalog/projects.json`.
 - [Store](https://github.com/MobileNativeFoundation/Store) — Data and Databases — Public GitHub software project in Data and Databases.
 - [store.nvim](https://github.com/alex-popov-tech/store.nvim) — Developer Tools — Public GitHub software project in Developer Tools.
 - [storm](https://github.com/apache/storm) — Other Software — Public GitHub software project in Other Software.
+- [storm](https://github.com/stanford-oval/storm) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
 - [Sudocabulary](https://github.com/badarsh2/Sudocabulary) — Other Software — Public GitHub software project in Other Software.
 - [super\_lazy.nvim](https://github.com/cosmicbuffalo/super_lazy.nvim) — Other Software — Public GitHub software project in Other Software.
 - [supercov](https://github.com/supercorp-ai/supercov) — Security and Privacy — Coverage for coding agents
@@ -93,12 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [tensorflow-shakespeare](https://github.com/tokestermw/tensorflow-shakespeare) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
 - [TensorFlow-SIRDS](https://github.com/Mazecreator/TensorFlow-SIRDS) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
 - [TensorFlow-Tutorials](https://github.com/nlintz/TensorFlow-Tutorials) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
-- [TensorFlow-Tutorials](https://github.com/Hvass-Labs/TensorFlow-Tutorials) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
-- [TensorFlow-World](https://github.com/astorfi/TensorFlow-World) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
-- [TensorFlow\_Exercises](https://github.com/terryum/TensorFlow_Exercises) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
-- [tensorflow\_hmm](https://github.com/dwiel/tensorflow_hmm) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
-- [tensorflow\_tutorials](https://github.com/pkmital/tensorflow_tutorials) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
-- [TensorLayer](https://github.com/tensorlayer/TensorLayer) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
-- [tere](https://github.com/mgunyho/tere) — Other Software — Public GitHub software project in Other Software.
-- [terminal-AdvancedNewFile](https://github.com/tanrax/terminal-AdvancedNewFile) — Other Software — Public GitHub software project in Other Software.
-- [tesla-microservice](https://github.com/otto-de/tesla-microservice) — Other Software — Public GitHub software project in Other Software.

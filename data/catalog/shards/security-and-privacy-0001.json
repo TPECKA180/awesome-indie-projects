@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T08:35:36Z",
+  "generated_at": "2026-12-12T08:37:36Z",
   "category": "Security and Privacy",
   "offset": 0,
-  "count": 59,
+  "count": 60,
   "projects": [
     {
       "repository_id": 73724173,
@@ -1413,6 +1413,55 @@
         "source_license": "CC0-1.0",
         "discovered_at": "2026-12-05T15:37:49Z",
         "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 929868765,
+      "name": "local-deep-research",
+      "url": "https://github.com/LearningCircuit/local-deep-research",
+      "description": "Public GitHub software project in Security and Privacy.",
+      "github_description": "",
+      "category": "Security and Privacy",
+      "topics": [
+        "academia",
+        "anthropic",
+        "arxiv",
+        "brave",
+        "deep-research"
+      ],
+      "github_topics": [
+        "academia",
+        "anthropic",
+        "arxiv",
+        "brave",
+        "deep-research"
+      ],
+      "aip_tags": [
+        "academia",
+        "anthropic",
+        "arxiv",
+        "brave",
+        "deep-research"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-12T08:37:21Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:37:21Z",
+        "source_commit_sha": "6ecae18e55cff91512071ab55a9e9e902d3789b6",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "steven2358/awesome-generative-ai",
+        "source_url": "https://github.com/steven2358/awesome-generative-ai"
       }
     },
     {

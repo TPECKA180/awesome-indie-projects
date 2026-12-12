@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T08:35:36Z",
-  "count": 994,
+  "generated_at": "2026-12-12T08:37:36Z",
+  "count": 1004,
   "shard_size": 500,
   "categories": [
     {
       "category": "Artificial Intelligence",
       "slug": "artificial-intelligence",
-      "count": 96,
+      "count": 102,
       "shards": [
         {
           "path": "data/catalog/shards/artificial-intelligence-0001.json",
-          "count": 96
+          "count": 102
         }
       ]
     },
@@ -24,8 +24,13 @@
     {
       "category": "Communication",
       "slug": "communication",
-      "count": 0,
-      "shards": []
+      "count": 1,
+      "shards": [
+        {
+          "path": "data/catalog/shards/communication-0001.json",
+          "count": 1
+        }
+      ]
     },
     {
       "category": "Data and Databases",
@@ -41,11 +46,11 @@
     {
       "category": "Design",
       "slug": "design",
-      "count": 8,
+      "count": 9,
       "shards": [
         {
           "path": "data/catalog/shards/design-0001.json",
-          "count": 8
+          "count": 9
         }
       ]
     },
@@ -74,11 +79,11 @@
     {
       "category": "Education",
       "slug": "education",
-      "count": 3,
+      "count": 4,
       "shards": [
         {
           "path": "data/catalog/shards/education-0001.json",
-          "count": 3
+          "count": 4
         }
       ]
     },
@@ -190,11 +195,11 @@
     {
       "category": "Security and Privacy",
       "slug": "security-and-privacy",
-      "count": 59,
+      "count": 60,
       "shards": [
         {
           "path": "data/catalog/shards/security-and-privacy-0001.json",
-          "count": 59
+          "count": 60
         }
       ]
     },

@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T08:35:36Z",
+  "generated_at": "2026-12-12T08:37:36Z",
   "category": "Education",
   "offset": 0,
-  "count": 3,
+  "count": 4,
   "projects": [
     {
       "repository_id": 51717338,
@@ -89,6 +89,55 @@
         "source_license": "CC0-1.0",
         "source_repository": "alebcay/awesome-shell",
         "source_url": "https://github.com/alebcay/awesome-shell"
+      }
+    },
+    {
+      "repository_id": 876286167,
+      "name": "open-notebook",
+      "url": "https://github.com/lfnovo/open-notebook",
+      "description": "Public GitHub software project in Education.",
+      "github_description": "",
+      "category": "Education",
+      "topics": [
+        "assistant",
+        "learning",
+        "note-taking",
+        "notebook",
+        "notes-app"
+      ],
+      "github_topics": [
+        "assistant",
+        "learning",
+        "note-taking",
+        "notebook",
+        "notes-app"
+      ],
+      "aip_tags": [
+        "assistant",
+        "learning",
+        "note-taking",
+        "notebook",
+        "notes-app"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-12T08:37:21Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:37:21Z",
+        "source_commit_sha": "6ecae18e55cff91512071ab55a9e9e902d3789b6",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "steven2358/awesome-generative-ai",
+        "source_url": "https://github.com/steven2358/awesome-generative-ai"
       }
     },
     {

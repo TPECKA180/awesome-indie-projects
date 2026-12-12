@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-12T08:37:36Z",
+  "category": "Communication",
+  "offset": 0,
+  "count": 1,
+  "projects": [
+    {
+      "repository_id": 581938177,
+      "name": "chat-gpt-jupyter-extension",
+      "url": "https://github.com/TiesdeKok/chat-gpt-jupyter-extension",
+      "description": "Public GitHub software project in Communication.",
+      "github_description": "",
+      "category": "Communication",
+      "topics": [
+        "chatgpt",
+        "chatgpt-chrome-extension",
+        "copilot"
+      ],
+      "github_topics": [
+        "chatgpt",
+        "chatgpt-chrome-extension",
+        "copilot"
+      ],
+      "aip_tags": [
+        "chatgpt",
+        "chatgpt-chrome-extension",
+        "copilot"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-12T08:37:21Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:37:21Z",
+        "source_commit_sha": "6ecae18e55cff91512071ab55a9e9e902d3789b6",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "steven2358/awesome-generative-ai",
+        "source_url": "https://github.com/steven2358/awesome-generative-ai"
+      }
+    }
+  ]
+}

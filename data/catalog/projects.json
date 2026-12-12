@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T08:35:36Z",
+  "generated_at": "2026-12-12T08:37:36Z",
   "projects": [
     {
       "repository_id": 976661020,
@@ -37144,6 +37144,318 @@
         "electron-app"
       ],
       "url": "https://github.com/sqlectron/sqlectron",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-12T08:37:21Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Communication",
+      "description": "Public GitHub software project in Communication.",
+      "name": "chat-gpt-jupyter-extension",
+      "owner_id": 13317782,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:37:21Z",
+        "source_commit_sha": "6ecae18e55cff91512071ab55a9e9e902d3789b6",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "steven2358/awesome-generative-ai",
+        "source_url": "https://github.com/steven2358/awesome-generative-ai"
+      },
+      "repository_id": 581938177,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "chatgpt",
+        "chatgpt-chrome-extension",
+        "copilot"
+      ],
+      "url": "https://github.com/TiesdeKok/chat-gpt-jupyter-extension",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-12T08:37:21Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Education",
+      "description": "Public GitHub software project in Education.",
+      "name": "open-notebook",
+      "owner_id": 579178,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:37:21Z",
+        "source_commit_sha": "6ecae18e55cff91512071ab55a9e9e902d3789b6",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "steven2358/awesome-generative-ai",
+        "source_url": "https://github.com/steven2358/awesome-generative-ai"
+      },
+      "repository_id": 876286167,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "assistant",
+        "learning",
+        "note-taking",
+        "notebook",
+        "notes-app"
+      ],
+      "url": "https://github.com/lfnovo/open-notebook",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-12T08:37:21Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Artificial Intelligence",
+      "description": "Public GitHub software project in Artificial Intelligence.",
+      "name": "screenpipe",
+      "owner_id": 259178917,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:37:21Z",
+        "source_commit_sha": "6ecae18e55cff91512071ab55a9e9e902d3789b6",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "steven2358/awesome-generative-ai",
+        "source_url": "https://github.com/steven2358/awesome-generative-ai"
+      },
+      "repository_id": 817326197,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "agents",
+        "agi",
+        "ai",
+        "ai-memory",
+        "audio-recording"
+      ],
+      "url": "https://github.com/screenpipe/screenpipe",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-12T08:37:21Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Artificial Intelligence",
+      "description": "Public GitHub software project in Artificial Intelligence.",
+      "name": "storm",
+      "owner_id": 13667124,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:37:21Z",
+        "source_commit_sha": "6ecae18e55cff91512071ab55a9e9e902d3789b6",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "steven2358/awesome-generative-ai",
+        "source_url": "https://github.com/steven2358/awesome-generative-ai"
+      },
+      "repository_id": 776854298,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "agentic-rag",
+        "deep-research",
+        "emnlp2024",
+        "knowledge-curation",
+        "large-language-models"
+      ],
+      "url": "https://github.com/stanford-oval/storm",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-12T08:37:21Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Artificial Intelligence",
+      "description": "Public GitHub software project in Artificial Intelligence.",
+      "name": "asreview",
+      "owner_id": 35927605,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:37:21Z",
+        "source_commit_sha": "6ecae18e55cff91512071ab55a9e9e902d3789b6",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "steven2358/awesome-generative-ai",
+        "source_url": "https://github.com/steven2358/awesome-generative-ai"
+      },
+      "repository_id": 164874894,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "active-learning",
+        "asreview",
+        "deep-learning",
+        "language-model",
+        "learning-algorithms"
+      ],
+      "url": "https://github.com/asreview/asreview",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-12T08:37:21Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Security and Privacy",
+      "description": "Public GitHub software project in Security and Privacy.",
+      "name": "local-deep-research",
+      "owner_id": 185559241,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:37:21Z",
+        "source_commit_sha": "6ecae18e55cff91512071ab55a9e9e902d3789b6",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "steven2358/awesome-generative-ai",
+        "source_url": "https://github.com/steven2358/awesome-generative-ai"
+      },
+      "repository_id": 929868765,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "academia",
+        "anthropic",
+        "arxiv",
+        "brave",
+        "deep-research"
+      ],
+      "url": "https://github.com/LearningCircuit/local-deep-research",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-12T08:37:21Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Artificial Intelligence",
+      "description": "Public GitHub software project in Artificial Intelligence.",
+      "name": "Paper2Agent",
+      "owner_id": 56059516,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:37:21Z",
+        "source_commit_sha": "6ecae18e55cff91512071ab55a9e9e902d3789b6",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "steven2358/awesome-generative-ai",
+        "source_url": "https://github.com/steven2358/awesome-generative-ai"
+      },
+      "repository_id": 1053373003,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "open-source"
+      ],
+      "url": "https://github.com/jmiao24/Paper2Agent",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-12T08:37:21Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Artificial Intelligence",
+      "description": "Public GitHub software project in Artificial Intelligence.",
+      "name": "pr-agent",
+      "owner_id": 264152072,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:37:21Z",
+        "source_commit_sha": "6ecae18e55cff91512071ab55a9e9e902d3789b6",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "steven2358/awesome-generative-ai",
+        "source_url": "https://github.com/steven2358/awesome-generative-ai"
+      },
+      "repository_id": 662766482,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "ai",
+        "anthropic",
+        "code-review",
+        "coding-assistant",
+        "devtools"
+      ],
+      "url": "https://github.com/The-PR-Agent/pr-agent",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-12T08:37:21Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Artificial Intelligence",
+      "description": "Public GitHub software project in Artificial Intelligence.",
+      "name": "turbopilot",
+      "owner_id": 47742,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:37:21Z",
+        "source_commit_sha": "6ecae18e55cff91512071ab55a9e9e902d3789b6",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "steven2358/awesome-generative-ai",
+        "source_url": "https://github.com/steven2358/awesome-generative-ai"
+      },
+      "repository_id": 625612711,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "code-completion",
+        "cpp",
+        "language-model",
+        "machine-learning"
+      ],
+      "url": "https://github.com/ravenscroftj/turbopilot",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-12T08:37:21Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Design",
+      "description": "Public GitHub software project in Design.",
+      "name": "gpt-code-ui",
+      "owner_id": 1309307,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:37:21Z",
+        "source_commit_sha": "6ecae18e55cff91512071ab55a9e9e902d3789b6",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "steven2358/awesome-generative-ai",
+        "source_url": "https://github.com/steven2358/awesome-generative-ai"
+      },
+      "repository_id": 639095114,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "chatgpt",
+        "gpt",
+        "llms",
+        "openai"
+      ],
+      "url": "https://github.com/ricklamers/gpt-code-ui",
       "verification_status": "Discovered"
     }
   ]

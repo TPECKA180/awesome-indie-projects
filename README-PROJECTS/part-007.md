@@ -2,6 +2,10 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [modernizer-maven-plugin](https://github.com/gaul/modernizer-maven-plugin) — Other Software — Detect uses of legacy Java APIs
+- [molecule](https://github.com/cashapp/molecule) — Other Software — Public GitHub software project in Other Software.
+- [mongo-java-driver](https://github.com/mongodb/mongo-java-driver) — Data and Databases — Public GitHub software project in Data and Databases.
+- [mooneye-gb](https://github.com/Gekkio/mooneye-gb) — Games — Public GitHub software project in Games.
 - [motherfucking-ctf](https://github.com/andreafioraldi/motherfucking-ctf) — Security and Privacy — What do we say to JavaScript? Not today! motherfuckingwebsite.com inspired CTF platform.
 - [MotionBook](https://github.com/younatics/MotionBook) — Design — Public GitHub software project in Design.
 - [MPAndroidChart](https://github.com/PhilJay/MPAndroidChart) — Mobile Applications — Public GitHub software project in Mobile Applications.
@@ -43,6 +47,7 @@ Generated from `data/catalog/projects.json`.
 - [one-dark-syntax](https://github.com/atom/one-dark-syntax) — Other Software — Public GitHub software project in Other Software.
 - [one-light-syntax](https://github.com/atom/one-light-syntax) — Other Software — Public GitHub software project in Other Software.
 - [one\_gadget](https://github.com/david942j/one_gadget) — Security and Privacy — The best tool for finding one gadget RCE in libc.so.6
+- [open-notebook](https://github.com/lfnovo/open-notebook) — Education — Public GitHub software project in Education.
 - [open-source-ios-apps](https://github.com/dkhamsing/open-source-ios-apps) — Mobile Applications — Public GitHub software project in Mobile Applications.
 - [open-source-mac-os-apps](https://github.com/serhii-londar/open-source-mac-os-apps) — Desktop Applications — Public GitHub software project in Desktop Applications.
 - [opencrud](https://github.com/opencrud/opencrud) — Data and Databases — Public GitHub software project in Data and Databases.
@@ -58,6 +63,7 @@ Generated from `data/catalog/projects.json`.
 - [padding-oracle-attacker](https://github.com/KishanBagaria/padding-oracle-attacker) — Security and Privacy — 🔓 CLI tool and library to execute padding oracle attacks easily, with support for concurrent network requests and an elegant UI.
 - [PAF](https://github.com/ClusterLabs/PAF) — Data and Databases — Public GitHub software project in Data and Databases.
 - [palantir-java-format](https://github.com/palantir/palantir-java-format) — Other Software — A modern, lambda-friendly, 120 character Java formatter.
+- [Paper2Agent](https://github.com/jmiao24/Paper2Agent) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
 - [papercolor-theme](https://github.com/NLKNguyen/papercolor-theme) — Design — Public GitHub software project in Design.
 - [paq-nvim](https://github.com/savq/paq-nvim) — Developer Tools — Public GitHub software project in Developer Tools.
 - [patator](https://github.com/lanjelot/patator) — Design — Patator is a multi-purpose brute-forcer, with a modular design and a flexible usage.
@@ -96,9 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [PINCE](https://github.com/korcankaraokcu/PINCE) — Other Software — Reverse engineering tool for Linux
 - [PinCTF](https://github.com/ChrisTheCoolHut/PinCTF) — Security and Privacy — Using Intel's PIN tool to solve CTF problems
 - [pistache](https://github.com/pistacheio/pistache) — Other Software — Public GitHub software project in Other Software.
-- [plasma](https://github.com/plasma-disassembler/plasma) — Other Software — Plasma is an interactive disassembler for x86/ARM/MIPS. It can generates indented pseudo-code with colored syntax.
-- [plug](https://github.com/elixir-plug/plug) — Web Applications — Public GitHub software project in Web Applications.
-- [plugin-addict.nvim](https://github.com/piersolenski/plugin-addict.nvim) — Developer Tools — Public GitHub software project in Developer Tools.
-- [pmd](https://github.com/pmd/pmd) — Other Software — An extensible multilanguage static code analyzer.
-- [polyglot-maven](https://github.com/takari/polyglot-maven) — Other Software — Support alternative markup for Apache Maven POM files
-- [pomodoro](https://github.com/G07cha/pomodoro) — Desktop Applications — Public GitHub software project in Desktop Applications.

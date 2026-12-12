@@ -2,6 +2,9 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [jwt](https://github.com/golang-jwt/jwt) — Security and Privacy — Go implementation of JSON Web Tokens (JWT).
+- [jwt-auth](https://github.com/adam-hanna/jwt-auth) — Web Applications — This package provides json web token (jwt) middleware for goLang http servers
+- [jwx](https://github.com/lestrrat-go/jwx) — Security and Privacy — Complete implementation of JWx (Javascript Object Signing and Encryption/JOSE) technologies for Go. #golang #jwt #jws #jwk #jwe
 - [k](https://github.com/supercrabtree/k) — Other Software — Public GitHub software project in Other Software.
 - [k](https://github.com/lingtalfi/k) — Other Software — Public GitHub software project in Other Software.
 - [kaconf](https://github.com/mariomac/kaconf) — Other Software — Public GitHub software project in Other Software.
@@ -42,6 +45,7 @@ Generated from `data/catalog/projects.json`.
 - [litho](https://github.com/meta/litho) — Mobile Applications — Public GitHub software project in Mobile Applications.
 - [Living Planet](https://github.com/TPECKA180/living-planet) — Artificial Intelligence — Живая планета — локальная AI-стратегия: государства, экономика, дипломатия и войны через подключение модели в папке models. Сайт с трансляцией : https://living-planet-global-observatory.branchingdragonfly2.chatgpt.site/
 - [llvm-z80](https://github.com/llvm-z80/llvm-z80) — Web Applications — Public GitHub software project in Web Applications.
+- [local-deep-research](https://github.com/LearningCircuit/local-deep-research) — Security and Privacy — Public GitHub software project in Security and Privacy.
 - [LocalAI](https://github.com/mudler/LocalAI) — Artificial Intelligence — LocalAI is the open-source AI engine. Run any model - LLMs, vision, voice, image, video - on any hardware. No GPU required.
 - [localaik](https://github.com/harshaneel/localaik) — Artificial Intelligence — localaik is a local compatibility server for a subset of the Gemini and OpenAI APIs. Run one container locally, point your SDK to it, and the proxy serves both protocol shapes on the same port for tests and development.
 - [loginsrv](https://github.com/qvest-digital/loginsrv) — Other Software — JWT login microservice with plugable backends such as OAuth2, Google, Github, htpasswd, osiam, ..
@@ -98,7 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [modality](https://github.com/arkanovicz/modality) — Web Applications — Public GitHub software project in Web Applications.
 - [modelmapper](https://github.com/modelmapper/modelmapper) — Other Software — Intelligent object mapping
 - [ModernCleanArchitectureSwiftUI](https://github.com/sergdort/ModernCleanArchitectureSwiftUI) — Mobile Applications — Public GitHub software project in Mobile Applications.
-- [modernizer-maven-plugin](https://github.com/gaul/modernizer-maven-plugin) — Other Software — Detect uses of legacy Java APIs
-- [molecule](https://github.com/cashapp/molecule) — Other Software — Public GitHub software project in Other Software.
-- [mongo-java-driver](https://github.com/mongodb/mongo-java-driver) — Data and Databases — Public GitHub software project in Data and Databases.
-- [mooneye-gb](https://github.com/Gekkio/mooneye-gb) — Games — Public GitHub software project in Games.

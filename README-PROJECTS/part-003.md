@@ -2,6 +2,8 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [DCGAN](https://github.com/tensorlayer/DCGAN) — Other Software — Public GitHub software project in Other Software.
+- [dcn.tf](https://github.com/jazzsaxmafia/dcn.tf) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
 - [ddgr](https://github.com/jarun/ddgr) — Developer Tools — Public GitHub software project in Developer Tools.
 - [debezium](https://github.com/debezium/debezium) — Data and Databases — Public GitHub software project in Data and Databases.
 - [Decompose](https://github.com/arkivanov/Decompose) — Mobile Applications — Public GitHub software project in Mobile Applications.
@@ -100,5 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [fselect](https://github.com/jhspetersson/fselect) — Data and Databases — Public GitHub software project in Data and Databases.
 - [funky](https://github.com/bbugyi200/funky) — Developer Tools — Public GitHub software project in Developer Tools.
 - [fz.sh](https://github.com/johannjahng/fz.sh) — Developer Tools — Public GitHub software project in Developer Tools.
-- [fzf](https://github.com/junegunn/fzf) — Developer Tools — Public GitHub software project in Developer Tools.
-- [fzf-marks](https://github.com/urbainvaes/fzf-marks) — Other Software — Public GitHub software project in Other Software.

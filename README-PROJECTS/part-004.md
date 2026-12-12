@@ -2,6 +2,8 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [fzf](https://github.com/junegunn/fzf) — Developer Tools — Public GitHub software project in Developer Tools.
+- [fzf-marks](https://github.com/urbainvaes/fzf-marks) — Other Software — Public GitHub software project in Other Software.
 - [fzf-widgets](https://github.com/ytet5uy4/fzf-widgets) — Other Software — Public GitHub software project in Other Software.
 - [gaad](https://github.com/Comcast/gaad) — Multimedia — GAAD (Go Advanced Audio Decoder)
 - [gambatte](https://github.com/gb-archive/gambatte) — Other Software — Public GitHub software project in Other Software.
@@ -72,6 +74,7 @@ Generated from `data/catalog/projects.json`.
 - [goth](https://github.com/markbates/goth) — Web Applications — Package goth provides a simple, clean, and idiomatic way to write authentication packages for Go web applications.
 - [goto](https://github.com/iridakos/goto) — Productivity — Public GitHub software project in Productivity.
 - [governator](https://github.com/Netflix/governator) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
+- [gpt-code-ui](https://github.com/ricklamers/gpt-code-ui) — Design — Public GitHub software project in Design.
 - [GPU Shield](https://github.com/TPECKA180/gpu-shield) — Desktop Applications — A free Windows utility that monitors NVIDIA GPU temperatures and automatically shuts down the computer when a user-defined temperature threshold is reached.
 - [gql](https://github.com/deno-libs/gql) — Other Software — Public GitHub software project in Other Software.
 - [gqloom](https://github.com/modevol-com/gqloom) — Other Software — Public GitHub software project in Other Software.
@@ -99,6 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [graphql-to-type](https://github.com/lkster/graphql-to-type) — Other Software — Public GitHub software project in Other Software.
 - [graphql-yoga](https://github.com/graphql-hive/graphql-yoga) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [graphql-zeus](https://github.com/graphql-editor/graphql-zeus) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
-- [graphqurl](https://github.com/hasura/graphqurl) — Developer Tools — Public GitHub software project in Developer Tools.
-- [graymatter](https://github.com/angelnicolasc/graymatter) — Developer Tools — 30 sec to give your AI agents persistent memory. Reduce 90% token consumption while also maintaining quality.
-- [grok-1](https://github.com/xai-org/grok-1) — Other Software — Public GitHub software project in Other Software.
