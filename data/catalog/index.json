@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T08:26:36Z",
-  "count": 964,
+  "generated_at": "2026-12-12T08:28:36Z",
+  "count": 974,
   "shard_size": 500,
   "categories": [
     {
@@ -30,11 +30,11 @@
     {
       "category": "Data and Databases",
       "slug": "data-and-databases",
-      "count": 89,
+      "count": 91,
       "shards": [
         {
           "path": "data/catalog/shards/data-and-databases-0001.json",
-          "count": 89
+          "count": 91
         }
       ]
     },
@@ -107,11 +107,11 @@
     {
       "category": "Libraries and Frameworks",
       "slug": "libraries-and-frameworks",
-      "count": 123,
+      "count": 125,
       "shards": [
         {
           "path": "data/catalog/shards/libraries-and-frameworks-0001.json",
-          "count": 123
+          "count": 125
         }
       ]
     },
@@ -157,11 +157,11 @@
     {
       "category": "Other Software",
       "slug": "other-software",
-      "count": 318,
+      "count": 323,
       "shards": [
         {
           "path": "data/catalog/shards/other-software-0001.json",
-          "count": 318
+          "count": 323
         }
       ]
     },
@@ -190,11 +190,11 @@
     {
       "category": "Security and Privacy",
       "slug": "security-and-privacy",
-      "count": 57,
+      "count": 58,
       "shards": [
         {
           "path": "data/catalog/shards/security-and-privacy-0001.json",
-          "count": 57
+          "count": 58
         }
       ]
     },

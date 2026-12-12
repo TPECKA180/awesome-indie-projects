@@ -41,6 +41,7 @@ Generated from `data/catalog/projects.json`.
 - [easy-batch](https://github.com/j-easy/easy-batch) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [EasyEntityToDTO](https://github.com/Marcel091004/EasyEntityToDTO) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [echoCTF.RED](https://github.com/echoCTF/echoCTF.RED) — Security and Privacy — A platform to develop, run and administer CTF competitions. This is the online echoCTF.RED platform source code
+- [edgy](https://github.com/dymmond/edgy) — Data and Databases — Public GitHub software project in Data and Databases.
 - [ehcache3](https://github.com/ehcache/ehcache3) — Other Software — Ehcache 3.x line
 - [ember-apollo-client](https://github.com/ember-graphql/ember-apollo-client) — Developer Tools — Public GitHub software project in Developer Tools.
 - [embulk](https://github.com/embulk/embulk) — Data and Databases — Public GitHub software project in Data and Databases.
@@ -62,13 +63,19 @@ Generated from `data/catalog/projects.json`.
 - [fastapi-auth](https://github.com/dmontagu/fastapi-auth) — Other Software — Public GitHub software project in Other Software.
 - [fastapi-azure-auth](https://github.com/vibber-ai/fastapi-azure-auth) — Security and Privacy — Public GitHub software project in Security and Privacy.
 - [fastapi-cloudauth](https://github.com/tokusumi/fastapi-cloudauth) — Other Software — Public GitHub software project in Other Software.
+- [fastapi-guard](https://github.com/Guard-Core/fastapi-guard) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [fastapi-jwt-auth](https://github.com/IndominusByte/fastapi-jwt-auth) — Other Software — Public GitHub software project in Other Software.
 - [fastapi-permissions](https://github.com/holgi/fastapi-permissions) — Security and Privacy — Public GitHub software project in Security and Privacy.
 - [fastapi-security](https://github.com/jacobsvante/fastapi-security) — Security and Privacy — Public GitHub software project in Security and Privacy.
+- [fastapi-sqla](https://github.com/dialoguemd/fastapi-sqla) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
+- [fastapi-sqlalchemy](https://github.com/mfreeborn/fastapi-sqlalchemy) — Other Software — Public GitHub software project in Other Software.
 - [fastapi-users](https://github.com/fastapi-users/fastapi-users) — Other Software — Public GitHub software project in Other Software.
+- [fastapi-zitadel-auth](https://github.com/cleanenergyexchange/fastapi-zitadel-auth) — Other Software — Public GitHub software project in Other Software.
 - [fastapi\_login](https://github.com/maxrdu/fastapi_login) — Other Software — Public GitHub software project in Other Software.
 - [fastapi\_simple\_security](https://github.com/mrtolkien/fastapi_simple_security) — Security and Privacy — Public GitHub software project in Security and Privacy.
+- [FastAPIwee](https://github.com/Ignisor/FastAPIwee) — Other Software — Public GitHub software project in Other Software.
 - [FastCSV](https://github.com/osiegmar/FastCSV) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
+- [FastSQLA](https://github.com/hadrien/FastSQLA) — Other Software — Public GitHub software project in Other Software.
 - [fbctf](https://github.com/facebookarchive/fbctf) — Security and Privacy — Platform to host Capture the Flag competitions
 - [fd](https://github.com/sharkdp/fd) — Developer Tools — Public GitHub software project in Developer Tools.
 - [featherduster](https://github.com/nccgroup/featherduster) — Security and Privacy — An automated, modular cryptanalysis tool; i.e., a Weapon of Math Destruction
@@ -95,10 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [fzf-marks](https://github.com/urbainvaes/fzf-marks) — Other Software — Public GitHub software project in Other Software.
 - [fzf-widgets](https://github.com/ytet5uy4/fzf-widgets) — Other Software — Public GitHub software project in Other Software.
 - [gaad](https://github.com/Comcast/gaad) — Multimedia — GAAD (Go Advanced Audio Decoder)
-- [gambatte](https://github.com/gb-archive/gambatte) — Other Software — Public GitHub software project in Other Software.
-- [game](https://github.com/xelenonz/game) — Games — ROP Wargame repository
-- [gameboy-doctor](https://github.com/robert/gameboy-doctor) — Other Software — Public GitHub software project in Other Software.
-- [Gameboy-MBC5-MBC1-Hybrid](https://github.com/insidegadgets/Gameboy-MBC5-MBC1-Hybrid) — Other Software — Public GitHub software project in Other Software.
-- [garph](https://github.com/stepci/garph) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
-- [gb-hardware](https://github.com/Gekkio/gb-hardware) — Hardware and Embedded — Public GitHub software project in Hardware and Embedded.
-- [gbasm](https://github.com/BonsaiDen/gbasm) — Other Software — Public GitHub software project in Other Software.

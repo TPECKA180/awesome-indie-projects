@@ -2,6 +2,15 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [TrueDraft CAD](https://github.com/truedraftcad/truedraft-cad) — Design — Open-source browser 2D/3D architectural floor plan CAD studio with AutoCAD DXF, Blueprint PDF, and watertight 3D-print STL export.
+- [type-graphql](https://github.com/MichalLytek/type-graphql) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
+- [UglifyJS](https://github.com/mishoo/UglifyJS) — Other Software — JavaScript parser / mangler / compressor / beautifier toolkit
+- [uncompyle](https://github.com/gstarnberger/uncompyle) — Other Software — Python decompiler
+- [undollar](https://github.com/xtyrrell/undollar) — Other Software — Public GitHub software project in Other Software.
+- [unplugin-icons](https://github.com/unplugin/unplugin-icons) — Other Software — Public GitHub software project in Other Software.
+- [Unsup-Im2Im](https://github.com/zsdonghao/Unsup-Im2Im) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
+- [up](https://github.com/shannonmoeller/up) — Developer Tools — Public GitHub software project in Developer Tools.
+- [upload-artifact](https://github.com/actions/upload-artifact) — Other Software — Public GitHub software project in Other Software.
 - [upload-release-asset](https://github.com/actions/upload-release-asset) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [urql](https://github.com/urql-graphql/urql) — Other Software — Public GitHub software project in Other Software.
 - [usbrip](https://github.com/snovvcrash/usbrip) — Security and Privacy — Tracking history of USB events on GNU/Linux
@@ -61,6 +70,7 @@ Generated from `data/catalog/projects.json`.
 - [z.lua](https://github.com/skywind3000/z.lua) — Developer Tools — Public GitHub software project in Developer Tools.
 - [z3](https://github.com/Z3Prover/z3) — Other Software — The Z3 Theorem Prover
 - [zenflow](https://github.com/zendev-sh/zenflow) — Artificial Intelligence — Multi-agent orchestration & workflow engine. Declarative YAML workflows, LLM coordinator with hub-and-spoke mailboxes, race-safe delivery. One YAML file, one Go binary. Runs on any goai-supported provider.
+- [zitadel](https://github.com/zitadel/zitadel) — Other Software — Public GitHub software project in Other Software.
 - [zodql](https://github.com/mattiasahlsen/zodql) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [Zolang](https://github.com/Zolang/Zolang) — Other Software — Public GitHub software project in Other Software.
 - [zoxide](https://github.com/ajeetdsouza/zoxide) — Developer Tools — Public GitHub software project in Developer Tools.

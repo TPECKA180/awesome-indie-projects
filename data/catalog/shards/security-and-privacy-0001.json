@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T08:26:36Z",
+  "generated_at": "2026-12-12T08:28:36Z",
   "category": "Security and Privacy",
   "offset": 0,
-  "count": 57,
+  "count": 58,
   "projects": [
     {
       "repository_id": 73724173,
@@ -2427,6 +2427,55 @@
         "source_license": "CC0-1.0",
         "discovered_at": "2026-12-05T15:37:49Z",
         "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 159254159,
+      "name": "secure",
+      "url": "https://github.com/TypeError/secure",
+      "description": "Public GitHub software project in Security and Privacy.",
+      "github_description": "",
+      "category": "Security and Privacy",
+      "topics": [
+        "asgi",
+        "content-security-policy",
+        "django",
+        "fastapi",
+        "flask"
+      ],
+      "github_topics": [
+        "asgi",
+        "content-security-policy",
+        "django",
+        "fastapi",
+        "flask"
+      ],
+      "aip_tags": [
+        "asgi",
+        "content-security-policy",
+        "django",
+        "fastapi",
+        "flask"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-12T08:28:20Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:28:20Z",
+        "source_commit_sha": "2e59a429d2f5cb81d1c689961f725a78e0370667",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "mjhea0/awesome-fastapi",
+        "source_url": "https://github.com/mjhea0/awesome-fastapi"
       }
     },
     {

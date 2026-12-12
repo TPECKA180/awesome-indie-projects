@@ -2,6 +2,13 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [keen-code](https://github.com/mochow13/keen-code) — Other Software — A context-aware terminal-based coding agent written in Go. Supports multiple-providers, MCPs, Subagents, Agent Skills, controllable tool output retention, hashline edits, and more.
+- [keto](https://github.com/ory/keto) — Libraries and Frameworks — The most scalable and customizable permission server on the market. Fix your slow or broken permission system with Google's proven "Zanzibar" approach. Supports ACL, RBAC, and more. Written in Go, cloud native, headless, API-first. Availabl
+- [kitql](https://github.com/jycouet/kitql) — Other Software — Public GitHub software project in Other Software.
+- [Klakk](https://github.com/levindong2026/klakk-downloads) — Desktop Applications — Official downloads, checksums, and setup guides for Klakk, a keyboard sound app for Windows and macOS with a three-day trial and a one-time purchase per platform.
+- [koa-graphql](https://github.com/graphql-community/koa-graphql) — Other Software — Public GitHub software project in Other Software.
+- [kotlinx.serialization](https://github.com/Kotlin/kotlinx.serialization) — Other Software — Public GitHub software project in Other Software.
+- [Krakatau](https://github.com/Storyyeller/Krakatau) — Other Software — Java decompiler, assembler, and disassembler
 - [kubernetes-client](https://github.com/fabric8io/kubernetes-client) — Other Software — Java client for Kubernetes & OpenShift
 - [kubernetes-failure-stories](https://github.com/hjacobs/kubernetes-failure-stories) — Other Software — Public GitHub software project in Other Software.
 - [labeler](https://github.com/actions/labeler) — Other Software — Public GitHub software project in Other Software.
@@ -95,10 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [murex](https://github.com/lmorg/murex) — Developer Tools — Public GitHub software project in Developer Tools.
 - [music-theory](https://github.com/go-music-theory/music-theory) — Multimedia — Go models of Note, Scale, Chord and Key
 - [MutabilityDetector](https://github.com/MutabilityDetector/MutabilityDetector) — Other Software — Lightweight analysis tool for detecting mutability in Java classes
-- [navi](https://github.com/denisidoro/navi) — Developer Tools — Public GitHub software project in Developer Tools.
-- [NekoCart-GB](https://github.com/zephray/NekoCart-GB) — Other Software — Public GitHub software project in Other Software.
-- [neural-style](https://github.com/anishathalye/neural-style) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
-- [neural-style-tf](https://github.com/cysmith/neural-style-tf) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
-- [neuralart\_tensorflow](https://github.com/ckmarkoh/neuralart_tensorflow) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
-- [new-moon](https://github.com/taniarascia/new-moon) — Web Applications — Public GitHub software project in Web Applications.
-- [nexus](https://github.com/graphql-nexus/nexus) — Other Software — Public GitHub software project in Other Software.

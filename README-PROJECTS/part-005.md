@@ -2,6 +2,13 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [gym\_torcs](https://github.com/ugo-nama-kun/gym_torcs) — Other Software — Public GitHub software project in Other Software.
+- [h2database](https://github.com/h2database/h2database) — Data and Databases — Public GitHub software project in Data and Databases.
+- [haaukins](https://github.com/aau-network-security/haaukins) — Games — A Highly Accessible and Automated Virtualization Platform for Security Education
+- [hack-the-arch](https://github.com/mcpa-stlouis/hack-the-arch) — Other Software — Welcome to HackTheArch! A free open source scoring server for cyber Capture the Flag competitions!
+- [hapi-graphql](https://github.com/SimonDegraeve/hapi-graphql) — Other Software — Public GitHub software project in Other Software.
+- [hapi-plugin-graphiql](https://github.com/rse/hapi-plugin-graphiql) — Other Software — Public GitHub software project in Other Software.
+- [has](https://github.com/kdabir/has) — Developer Tools — Public GitHub software project in Developer Tools.
 - [hash-smith](https://github.com/bluuewhale/hash-smith) — Other Software — Public GitHub software project in Other Software.
 - [hash\_extender](https://github.com/iagox86/hash_extender) — Other Software — Public GitHub software project in Other Software.
 - [haze](https://github.com/chrisbanes/haze) — Other Software — Public GitHub software project in Other Software.
@@ -95,10 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [kaconf](https://github.com/mariomac/kaconf) — Other Software — Public GitHub software project in Other Software.
 - [KafClaw](https://github.com/KafClaw/KafClaw) — Artificial Intelligence — 🦾 Ultra-compact agent framework for Kafka in Go. Operate a distributed swarm.
 - [Kap](https://github.com/wulkano/Kap) — Desktop Applications — Public GitHub software project in Desktop Applications.
-- [keen-code](https://github.com/mochow13/keen-code) — Other Software — A context-aware terminal-based coding agent written in Go. Supports multiple-providers, MCPs, Subagents, Agent Skills, controllable tool output retention, hashline edits, and more.
-- [keto](https://github.com/ory/keto) — Libraries and Frameworks — The most scalable and customizable permission server on the market. Fix your slow or broken permission system with Google's proven "Zanzibar" approach. Supports ACL, RBAC, and more. Written in Go, cloud native, headless, API-first. Availabl
-- [kitql](https://github.com/jycouet/kitql) — Other Software — Public GitHub software project in Other Software.
-- [Klakk](https://github.com/levindong2026/klakk-downloads) — Desktop Applications — Official downloads, checksums, and setup guides for Klakk, a keyboard sound app for Windows and macOS with a three-day trial and a one-time purchase per platform.
-- [koa-graphql](https://github.com/graphql-community/koa-graphql) — Other Software — Public GitHub software project in Other Software.
-- [kotlinx.serialization](https://github.com/Kotlin/kotlinx.serialization) — Other Software — Public GitHub software project in Other Software.
-- [Krakatau](https://github.com/Storyyeller/Krakatau) — Other Software — Java decompiler, assembler, and disassembler

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T08:26:36Z",
+  "generated_at": "2026-12-12T08:28:36Z",
   "projects": [
     {
       "repository_id": 976661020,
@@ -36232,6 +36232,321 @@
         "high-performance"
       ],
       "url": "https://github.com/activej/activej",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-12T08:28:20Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "fastapi-zitadel-auth",
+      "owner_id": 140070827,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:28:20Z",
+        "source_commit_sha": "2e59a429d2f5cb81d1c689961f725a78e0370667",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "mjhea0/awesome-fastapi",
+        "source_url": "https://github.com/mjhea0/awesome-fastapi"
+      },
+      "repository_id": 887161071,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "asyncio",
+        "fastapi",
+        "jwks",
+        "jwt",
+        "oauth2"
+      ],
+      "url": "https://github.com/cleanenergyexchange/fastapi-zitadel-auth",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-12T08:28:20Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "zitadel",
+      "owner_id": 70011121,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:28:20Z",
+        "source_commit_sha": "2e59a429d2f5cb81d1c689961f725a78e0370667",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "mjhea0/awesome-fastapi",
+        "source_url": "https://github.com/mjhea0/awesome-fastapi"
+      },
+      "repository_id": 247714750,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "2fa",
+        "authentication",
+        "authorization",
+        "fido2",
+        "fips-140-3"
+      ],
+      "url": "https://github.com/zitadel/zitadel",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-12T08:28:20Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Libraries and Frameworks",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "name": "fastapi-guard",
+      "owner_id": 295692188,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:28:20Z",
+        "source_commit_sha": "2e59a429d2f5cb81d1c689961f725a78e0370667",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "mjhea0/awesome-fastapi",
+        "source_url": "https://github.com/mjhea0/awesome-fastapi"
+      },
+      "repository_id": 838357935,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "api",
+        "fastapi",
+        "ip",
+        "middleware",
+        "python"
+      ],
+      "url": "https://github.com/Guard-Core/fastapi-guard",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-12T08:28:20Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Security and Privacy",
+      "description": "Public GitHub software project in Security and Privacy.",
+      "name": "secure",
+      "owner_id": 46541691,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:28:20Z",
+        "source_commit_sha": "2e59a429d2f5cb81d1c689961f725a78e0370667",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "mjhea0/awesome-fastapi",
+        "source_url": "https://github.com/mjhea0/awesome-fastapi"
+      },
+      "repository_id": 159254159,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "asgi",
+        "content-security-policy",
+        "django",
+        "fastapi",
+        "flask"
+      ],
+      "url": "https://github.com/TypeError/secure",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-12T08:28:20Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Data and Databases",
+      "description": "Public GitHub software project in Data and Databases.",
+      "name": "edgy",
+      "owner_id": 65982469,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:28:20Z",
+        "source_commit_sha": "2e59a429d2f5cb81d1c689961f725a78e0370667",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "mjhea0/awesome-fastapi",
+        "source_url": "https://github.com/mjhea0/awesome-fastapi"
+      },
+      "repository_id": 635408274,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "anyio",
+        "asyncio",
+        "database",
+        "mysql",
+        "orm"
+      ],
+      "url": "https://github.com/dymmond/edgy",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-12T08:28:20Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "fastapi-sqlalchemy",
+      "owner_id": 31806808,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:28:20Z",
+        "source_commit_sha": "2e59a429d2f5cb81d1c689961f725a78e0370667",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "mjhea0/awesome-fastapi",
+        "source_url": "https://github.com/mjhea0/awesome-fastapi"
+      },
+      "repository_id": 219330762,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "open-source"
+      ],
+      "url": "https://github.com/mfreeborn/fastapi-sqlalchemy",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-12T08:28:20Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Libraries and Frameworks",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "name": "fastapi-sqla",
+      "owner_id": 19158977,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:28:20Z",
+        "source_commit_sha": "2e59a429d2f5cb81d1c689961f725a78e0370667",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "mjhea0/awesome-fastapi",
+        "source_url": "https://github.com/mjhea0/awesome-fastapi"
+      },
+      "repository_id": 298082175,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "fastapi",
+        "fastapi-sqla",
+        "fastapi-sqlalchemy",
+        "library",
+        "sqlalchemy"
+      ],
+      "url": "https://github.com/dialoguemd/fastapi-sqla",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-12T08:28:20Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "FastAPIwee",
+      "owner_id": 22328453,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:28:20Z",
+        "source_commit_sha": "2e59a429d2f5cb81d1c689961f725a78e0370667",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "mjhea0/awesome-fastapi",
+        "source_url": "https://github.com/mjhea0/awesome-fastapi"
+      },
+      "repository_id": 355933812,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "fastapi",
+        "peewee",
+        "python",
+        "python3"
+      ],
+      "url": "https://github.com/Ignisor/FastAPIwee",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-12T08:28:20Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Data and Databases",
+      "description": "Public GitHub software project in Data and Databases.",
+      "name": "peewee",
+      "owner_id": 119974,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:28:20Z",
+        "source_commit_sha": "2e59a429d2f5cb81d1c689961f725a78e0370667",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "mjhea0/awesome-fastapi",
+        "source_url": "https://github.com/mjhea0/awesome-fastapi"
+      },
+      "repository_id": 979480,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "asyncio",
+        "dank",
+        "fastapi",
+        "flask",
+        "gametight"
+      ],
+      "url": "https://github.com/coleifer/peewee",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-12T08:28:20Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "FastSQLA",
+      "owner_id": 75603,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:28:20Z",
+        "source_commit_sha": "2e59a429d2f5cb81d1c689961f725a78e0370667",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "mjhea0/awesome-fastapi",
+        "source_url": "https://github.com/mjhea0/awesome-fastapi"
+      },
+      "repository_id": 820593126,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "async",
+        "asyncio",
+        "fastapi",
+        "fastapi-sqla",
+        "fastapi-sqlalchemy"
+      ],
+      "url": "https://github.com/hadrien/FastSQLA",
       "verification_status": "Discovered"
     }
   ]

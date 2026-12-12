@@ -2,6 +2,13 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [navi](https://github.com/denisidoro/navi) — Developer Tools — Public GitHub software project in Developer Tools.
+- [NekoCart-GB](https://github.com/zephray/NekoCart-GB) — Other Software — Public GitHub software project in Other Software.
+- [neural-style](https://github.com/anishathalye/neural-style) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
+- [neural-style-tf](https://github.com/cysmith/neural-style-tf) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
+- [neuralart\_tensorflow](https://github.com/ckmarkoh/neuralart_tensorflow) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
+- [new-moon](https://github.com/taniarascia/new-moon) — Web Applications — Public GitHub software project in Web Applications.
+- [nexus](https://github.com/graphql-nexus/nexus) — Other Software — Public GitHub software project in Other Software.
 - [ngs](https://github.com/ngs-lang/ngs) — Developer Tools — Public GitHub software project in Developer Tools.
 - [night-config](https://github.com/TheElectronWill/night-config) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [NightShade](https://github.com/akama/NightShade) — Libraries and Frameworks — A simple capture the flag framework.
@@ -53,6 +60,7 @@ Generated from `data/catalog/projects.json`.
 - [pdd](https://github.com/jarun/pdd) — Developer Tools — Public GitHub software project in Developer Tools.
 - [pear](https://github.com/holepunchto/pear) — Developer Tools — Public GitHub software project in Developer Tools.
 - [peda](https://github.com/longld/peda) — Other Software — PEDA - Python Exploit Development Assistance for GDB
+- [peewee](https://github.com/coleifer/peewee) — Data and Databases — Public GitHub software project in Data and Databases.
 - [percol](https://github.com/mooz/percol) — Developer Tools — Public GitHub software project in Developer Tools.
 - [pg-backups-to-s3](https://github.com/Saicheg/pg-backups-to-s3) — Other Software — Public GitHub software project in Other Software.
 - [pg-schema-diff](https://github.com/stripe/pg-schema-diff) — Data and Databases — Public GitHub software project in Data and Databases.
@@ -94,11 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [prettier-vscode](https://github.com/prettier/prettier-vscode) — Developer Tools — Public GitHub software project in Developer Tools.
 - [prettytensor](https://github.com/google/prettytensor) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
 - [prezto](https://github.com/sorin-ionescu/prezto) — Developer Tools — Public GitHub software project in Developer Tools.
-- [private-gpt](https://github.com/zylon-ai/private-gpt) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
-- [protege](https://github.com/protegeproject/protege) — Desktop Applications — Protege Desktop
-- [protoactor-go](https://github.com/asynkron/protoactor-go) — Other Software — Proto Actor - Ultra fast distributed actors for Go, C# and Java/Kotlin
-- [psql2csv](https://github.com/fphilipe/psql2csv) — Data and Databases — Public GitHub software project in Data and Databases.
-- [pushpin](https://github.com/bwhitman/pushpin) — Games — Public GitHub software project in Games.
-- [pwndbg](https://github.com/pwndbg/pwndbg) — Security and Privacy — Exploit Development and Reverse Engineering with GDB & LLDB Made Easy
-- [pwntools](https://github.com/Gallopsled/pwntools) — Security and Privacy — CTF framework and exploit development library
-- [pwntools-write-ups](https://github.com/Gallopsled/pwntools-write-ups) — Security and Privacy — A colleciton of CTF write-ups all using pwntools
