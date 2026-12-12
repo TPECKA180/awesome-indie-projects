@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [opentaint](https://github.com/seqra/opentaint) — Security and Privacy — The open source taint analysis engine. A formal dataflow analysis tool you can customize and self-host, built so AI agents drive your application security analysis without burning tokens on every scan. AI-ready open source alternative to Se
 - [openwhisk](https://github.com/apache/openwhisk) — Other Software — Public GitHub software project in Other Software.
 - [orca-q](https://github.com/cin12211/orca-q) — Data and Databases — Public GitHub software project in Data and Databases.
 - [otellix](https://github.com/oluwajubelo1/otellix) — Artificial Intelligence — OpenTelemetry-native LLM cost tracking, per-user budgets and prompt analytics for Go, with a Laravel Go package and Gin, Echo and Fiber middleware.
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [revapi](https://github.com/revapi/revapi) — Libraries and Frameworks — Revapi is an API analysis and change tracking tool written in Java. Its focus is mainly on Java language itself but it has been specifically designed to not be limited to just Java. API is much more than just java classes - also various con
 - [rewrite](https://github.com/openrewrite/rewrite) — Other Software — Automated mass refactoring of source code.
 - [rgbds](https://github.com/gbdev/rgbds) — Games — Public GitHub software project in Games.
-- [ripgrep](https://github.com/BurntSushi/ripgrep) — Developer Tools — Public GitHub software project in Developer Tools.

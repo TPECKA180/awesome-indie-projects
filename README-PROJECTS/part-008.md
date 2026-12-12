@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [ripgrep](https://github.com/BurntSushi/ripgrep) — Developer Tools — Public GitHub software project in Developer Tools.
 - [RoaringBitmap](https://github.com/RoaringBitmap/RoaringBitmap) — Other Software — Public GitHub software project in Other Software.
 - [rocks.nvim](https://github.com/lumen-oss/rocks.nvim) — Developer Tools — Public GitHub software project in Developer Tools.
 - [RootTheBox](https://github.com/moloch--/RootTheBox) — Security and Privacy — A Game of Hackers (CTF Scoreboard & Game Manager)
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [swift.vim](https://github.com/keith/swift.vim) — Other Software — Public GitHub software project in Other Software.
 - [SwiftGuide](https://github.com/ipader/SwiftGuide) — Other Software — Public GitHub software project in Other Software.
 - [swiftly](https://github.com/swiftlang/swiftly) — Other Software — Public GitHub software project in Other Software.
-- [tablesaw](https://github.com/jtablesaw/tablesaw) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.

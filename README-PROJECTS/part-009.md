@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [tablesaw](https://github.com/jtablesaw/tablesaw) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
 - [tads-boilerplate](https://github.com/thomvaill/tads-boilerplate) — Other Software — Public GitHub software project in Other Software.
 - [taikai](https://github.com/enofex/taikai) — Libraries and Frameworks — Taikai is an extension of the popular ArchUnit library, offering a comprehensive suite of predefined rules and checks tailored for various technologies.🌟 Star if you like it!
 - [TapTargetView](https://github.com/KeepSafe/TapTargetView) — Design — Public GitHub software project in Design.
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [xxh](https://github.com/xxh/xxh) — Developer Tools — Public GitHub software project in Developer Tools.
 - [yash](https://github.com/magicant/yash) — Developer Tools — Public GitHub software project in Developer Tools.
 - [yersinia](https://github.com/tomac/yersinia) — Libraries and Frameworks — A framework for layer 2 attacks
-- [z3](https://github.com/Z3Prover/z3) — Other Software — The Z3 Theorem Prover

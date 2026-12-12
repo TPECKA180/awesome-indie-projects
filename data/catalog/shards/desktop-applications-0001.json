@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T07:58:04Z",
+  "generated_at": "2026-12-12T07:59:40Z",
   "category": "Desktop Applications",
   "offset": 0,
-  "count": 17,
+  "count": 18,
   "projects": [
     {
       "repository_id": 1088150246,
@@ -489,6 +489,51 @@
         "source_repository": "sindresorhus/awesome-electron",
         "source_url": "https://github.com/sindresorhus/awesome-electron"
       }
+    },
+    {
+      "repository_id": 1409464137,
+      "name": "Klakk",
+      "url": "https://github.com/levindong2026/klakk-downloads",
+      "description": "Official downloads, checksums, and setup guides for Klakk, a keyboard sound app for Windows and macOS with a three-day trial and a one-time purchase per platform.",
+      "github_description": "",
+      "category": "Desktop Applications",
+      "topics": [
+        "keyboard-sounds",
+        "macos",
+        "typing-sounds",
+        "windows",
+        "windows-on-arm"
+      ],
+      "github_topics": [
+        "keyboard-sounds",
+        "klakk",
+        "macos",
+        "scoop-bucket",
+        "typing-sounds",
+        "windows",
+        "windows-on-arm"
+      ],
+      "aip_tags": [
+        "keyboard-sounds",
+        "macos",
+        "typing-sounds",
+        "windows",
+        "windows-on-arm"
+      ],
+      "languages": [
+        "Inno Setup",
+        "PowerShell"
+      ],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-12T07:59:40Z",
+      "author_user_id": 274470964,
+      "author_login": "levindong2026",
+      "author_profile_url": "https://github.com/levindong2026",
+      "verification_status": "Owner Verified"
     },
     {
       "repository_id": 44111975,

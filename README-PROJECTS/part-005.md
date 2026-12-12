@@ -72,6 +72,7 @@ Generated from `data/catalog/projects.json`.
 - [keen-code](https://github.com/mochow13/keen-code) — Other Software — A context-aware terminal-based coding agent written in Go. Supports multiple-providers, MCPs, Subagents, Agent Skills, controllable tool output retention, hashline edits, and more.
 - [keto](https://github.com/ory/keto) — Libraries and Frameworks — The most scalable and customizable permission server on the market. Fix your slow or broken permission system with Google's proven "Zanzibar" approach. Supports ACL, RBAC, and more. Written in Go, cloud native, headless, API-first. Availabl
 - [kitql](https://github.com/jycouet/kitql) — Other Software — Public GitHub software project in Other Software.
+- [Klakk](https://github.com/levindong2026/klakk-downloads) — Desktop Applications — Official downloads, checksums, and setup guides for Klakk, a keyboard sound app for Windows and macOS with a three-day trial and a one-time purchase per platform.
 - [koa-graphql](https://github.com/graphql-community/koa-graphql) — Other Software — Public GitHub software project in Other Software.
 - [kotlinx.serialization](https://github.com/Kotlin/kotlinx.serialization) — Other Software — Public GitHub software project in Other Software.
 - [Krakatau](https://github.com/Storyyeller/Krakatau) — Other Software — Java decompiler, assembler, and disassembler
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [litho](https://github.com/meta/litho) — Mobile Applications — Public GitHub software project in Mobile Applications.
 - [Living Planet](https://github.com/TPECKA180/living-planet) — Artificial Intelligence — Живая планета — локальная AI-стратегия: государства, экономика, дипломатия и войны через подключение модели в папке models. Сайт с трансляцией : https://living-planet-global-observatory.branchingdragonfly2.chatgpt.site/
 - [llvm-z80](https://github.com/llvm-z80/llvm-z80) — Web Applications — Public GitHub software project in Web Applications.
-- [LocalAI](https://github.com/mudler/LocalAI) — Artificial Intelligence — LocalAI is the open-source AI engine. Run any model - LLMs, vision, voice, image, video - on any hardware. No GPU required.

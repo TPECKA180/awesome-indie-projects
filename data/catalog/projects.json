@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T07:58:04Z",
+  "generated_at": "2026-12-12T07:59:40Z",
   "projects": [
     {
       "repository_id": 976661020,
@@ -34389,6 +34389,43 @@
       ],
       "url": "https://github.com/uppusaikiran/awesome-ctf-cheatsheet",
       "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-12T07:59:40Z",
+      "author_login": "levindong2026",
+      "author_profile_url": "https://github.com/levindong2026",
+      "author_user_id": 274470964,
+      "category": "Desktop Applications",
+      "description": "Official downloads, checksums, and setup guides for Klakk, a keyboard sound app for Windows and macOS with a three-day trial and a one-time purchase per platform.",
+      "github_description": "",
+      "github_topics": [
+        "keyboard-sounds",
+        "klakk",
+        "macos",
+        "scoop-bucket",
+        "typing-sounds",
+        "windows",
+        "windows-on-arm"
+      ],
+      "languages": [
+        "Inno Setup",
+        "PowerShell"
+      ],
+      "license": {
+        "name": null,
+        "spdx_id": null
+      },
+      "name": "Klakk",
+      "repository_id": 1409464137,
+      "status": "active",
+      "topics": [
+        "keyboard-sounds",
+        "macos",
+        "typing-sounds",
+        "windows",
+        "windows-on-arm"
+      ],
+      "url": "https://github.com/levindong2026/klakk-downloads"
     }
   ]
 }
