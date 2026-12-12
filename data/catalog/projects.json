@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T07:56:01Z",
+  "generated_at": "2026-12-12T07:58:04Z",
   "projects": [
     {
       "repository_id": 976661020,
@@ -34356,6 +34356,38 @@
         "zsh"
       ],
       "url": "https://github.com/gsamokovarov/jump",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-12T07:57:47Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Security and Privacy",
+      "description": "Public GitHub software project in Security and Privacy.",
+      "name": "awesome-ctf-cheatsheet",
+      "owner_id": 9650342,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T07:57:47Z",
+        "source_commit_sha": "eb504b242be3918cbd46e1a5a6274671f477071f",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "apsdehal/awesome-ctf",
+        "source_url": "https://github.com/apsdehal/awesome-ctf"
+      },
+      "repository_id": 239819765,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "awesome-list",
+        "binary-exploitation",
+        "capture-the-flag",
+        "cheatsheet",
+        "cryptography"
+      ],
+      "url": "https://github.com/uppusaikiran/awesome-ctf-cheatsheet",
       "verification_status": "Discovered"
     }
   ]

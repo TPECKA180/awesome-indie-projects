@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [gitmux](https://github.com/arl/gitmux) — Developer Tools — Public GitHub software project in Developer Tools.
 - [gleann](https://github.com/tevfik/gleann) — Artificial Intelligence — A lightweight, high-performance AI/RAG workspace and autonomous agent framework implemented in Go. Inspired by the Leann RAG backend architecture
 - [glide](https://github.com/bumptech/glide) — Mobile Applications — Public GitHub software project in Mobile Applications.
 - [go-aac](https://github.com/tphakala/go-aac) — Multimedia — Pure-Go AAC-LC encoder and decoder, ported from FFmpeg. No cgo.
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [id3v2](https://github.com/n10v/id3v2) — Multimedia — 🎵 ID3 decoding and encoding library for Go
 - [ImageJ](https://github.com/imagej/ImageJ) — Science — Public GitHub software project in Science.
 - [immutables](https://github.com/immutables/immutables) — Other Software — Public GitHub software project in Other Software.
-- [immuto](https://github.com/karunarathnad/immuto) — Other Software — Immuto - Java Records-first object mapper.An annotation processor generates type-safe mapper implementations at compile time; the generated code calls each target record's canonical constructor directly - zero runtime reflection, sealed cla

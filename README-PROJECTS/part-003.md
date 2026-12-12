@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [direnv](https://github.com/direnv/direnv) — Developer Tools — Public GitHub software project in Developer Tools.
 - [django-ai-plugins](https://github.com/vintasoftware/django-ai-plugins) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
 - [dllinjector](https://github.com/OpenSecurityResearch/dllinjector) — Other Software — dll injection tool that implements various methods
 - [dmg-acid2](https://github.com/mattcurrie/dmg-acid2) — Games — Public GitHub software project in Games.
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [git-it-electron](https://github.com/jlord/git-it-electron) — Desktop Applications — Public GitHub software project in Desktop Applications.
 - [github-script](https://github.com/actions/github-script) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [github-vscode-theme](https://github.com/primer/github-vscode-theme) — Developer Tools — Public GitHub software project in Developer Tools.
-- [gitmux](https://github.com/arl/gitmux) — Developer Tools — Public GitHub software project in Developer Tools.

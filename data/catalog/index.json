@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T07:56:01Z",
-  "count": 903,
+  "generated_at": "2026-12-12T07:58:04Z",
+  "count": 904,
   "shard_size": 500,
   "categories": [
     {
@@ -190,11 +190,11 @@
     {
       "category": "Security and Privacy",
       "slug": "security-and-privacy",
-      "count": 55,
+      "count": 56,
       "shards": [
         {
           "path": "data/catalog/shards/security-and-privacy-0001.json",
-          "count": 55
+          "count": 56
         }
       ]
     },

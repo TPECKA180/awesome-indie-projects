@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [tads-boilerplate](https://github.com/thomvaill/tads-boilerplate) — Other Software — Public GitHub software project in Other Software.
 - [taikai](https://github.com/enofex/taikai) — Libraries and Frameworks — Taikai is an extension of the popular ArchUnit library, offering a comprehensive suite of predefined rules and checks tailored for various technologies.🌟 Star if you like it!
 - [TapTargetView](https://github.com/KeepSafe/TapTargetView) — Design — Public GitHub software project in Design.
 - [task-manager](https://github.com/lingtalfi/task-manager) — Other Software — Public GitHub software project in Other Software.
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [yash](https://github.com/magicant/yash) — Developer Tools — Public GitHub software project in Developer Tools.
 - [yersinia](https://github.com/tomac/yersinia) — Libraries and Frameworks — A framework for layer 2 attacks
 - [z3](https://github.com/Z3Prover/z3) — Other Software — The Z3 Theorem Prover
-- [zenflow](https://github.com/zendev-sh/zenflow) — Artificial Intelligence — Multi-agent orchestration & workflow engine. Declarative YAML workflows, LLM coordinator with hub-and-spoke mailboxes, race-safe delivery. One YAML file, one Go binary. Runs on any goai-supported provider.

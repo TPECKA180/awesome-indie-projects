@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [boomerang](https://github.com/BoomerangDecompiler/boomerang) — Other Software — Boomerang Decompiler - Fighting the code-rot :)
 - [borg](https://github.com/ok-borg/borg) — Developer Tools — Public GitHub software project in Developer Tools.
 - [branca](https://github.com/essentialkaos/branca) — Libraries and Frameworks — Authenticated encrypted API tokens (IETF XChaCha20-Poly1305 AEAD) for Golang
 - [branca-spec](https://github.com/tuupola/branca-spec) — Libraries and Frameworks — Authenticated and encrypted API tokens using modern crypto
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [devops-config-generator](https://github.com/Gohar01/devops-config-generator) — Other Software — Public GitHub software project in Other Software.
 - [devtools](https://github.com/vuejs/devtools) — Developer Tools — Public GitHub software project in Developer Tools.
 - [dgs-federation-example](https://github.com/Netflix/dgs-federation-example) — Other Software — Public GitHub software project in Other Software.
-- [direnv](https://github.com/direnv/direnv) — Developer Tools — Public GitHub software project in Developer Tools.

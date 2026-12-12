@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [openwhisk](https://github.com/apache/openwhisk) — Other Software — Public GitHub software project in Other Software.
 - [orca-q](https://github.com/cin12211/orca-q) — Data and Databases — Public GitHub software project in Data and Databases.
 - [otellix](https://github.com/oluwajubelo1/otellix) — Artificial Intelligence — OpenTelemetry-native LLM cost tracking, per-user budgets and prompt analytics for Go, with a Laravel Go package and Gin, Echo and Fiber middleware.
 - [oto](https://github.com/ebitengine/oto) — Multimedia — ♪ A low-level library to play sound on multiple platforms ♪
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [rewrite](https://github.com/openrewrite/rewrite) — Other Software — Automated mass refactoring of source code.
 - [rgbds](https://github.com/gbdev/rgbds) — Games — Public GitHub software project in Games.
 - [ripgrep](https://github.com/BurntSushi/ripgrep) — Developer Tools — Public GitHub software project in Developer Tools.
-- [RoaringBitmap](https://github.com/RoaringBitmap/RoaringBitmap) — Other Software — Public GitHub software project in Other Software.

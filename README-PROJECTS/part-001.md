@@ -69,6 +69,7 @@ Generated from `data/catalog/projects.json`.
 - [awesome-awesomeness](https://github.com/bayandin/awesome-awesomeness) — Other Software — Public GitHub software project in Other Software.
 - [awesome-ci](https://github.com/ligurio/awesome-ci) — Developer Tools — Public GitHub software project in Developer Tools.
 - [awesome-ctf](https://github.com/apsdehal/awesome-ctf) — Security and Privacy — A curated list of CTF frameworks, libraries, resources and softwares
+- [awesome-ctf-cheatsheet](https://github.com/uppusaikiran/awesome-ctf-cheatsheet) — Security and Privacy — Public GitHub software project in Security and Privacy.
 - [awesome-docker](https://github.com/veggiemonk/awesome-docker) — Other Software — Public GitHub software project in Other Software.
 - [awesome-gbadev](https://github.com/gbadev-org/awesome-gbadev) — Games — Public GitHub software project in Games.
 - [awesome-go](https://github.com/avelino/awesome-go) — Libraries and Frameworks — A curated list of awesome Go frameworks, libraries and software
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [boilr](https://github.com/tmrts/boilr) — Developer Tools — Public GitHub software project in Developer Tools.
 - [BoofCV](https://github.com/lessthanoptimal/BoofCV) — Mobile Applications — Public GitHub software project in Mobile Applications.
 - [boom](https://github.com/holman/boom) — Other Software — Public GitHub software project in Other Software.
-- [boomerang](https://github.com/BoomerangDecompiler/boomerang) — Other Software — Boomerang Decompiler - Fighting the code-rot :)
