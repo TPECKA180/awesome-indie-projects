@@ -10,7 +10,7 @@ AIP is a free, international directory for independent software projects hosted 
 
 **The Windows Control Center is a local application. It is not published as a download.**
 
-**Application candidate: 1.1.7 (local only; no Windows binary uploaded).** The working catalog snapshot includes, including Living Planet AI Simulation. The Control Center source and executable remain local. Intelligent Search 1.5.0 is under development; it has not been released.
+**Application candidate: 1.1.7 (local only; no Windows binary uploaded).** Living Planet AI Simulation remains in the catalog. The Control Center source and executable remain local. Intelligent Search 1.5.0 is under development; it has not been released.
 
 | Resource | Link |
 |---|---|
