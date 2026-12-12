@@ -2,6 +2,13 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [infer](https://github.com/meta/infer) — Other Software — A static analyzer for Java, C, C++, and Objective-C
+- [infinispan](https://github.com/infinispan/infinispan) — Data and Databases — Infinispan is an open source data grid platform and highly scalable NoSQL cloud data store.
+- [ion](https://github.com/redox-os/ion) — Operating Systems — Public GitHub software project in Operating Systems.
+- [ios-mvp-template](https://github.com/onl1ner/ios-mvp-template) — Mobile Applications — Public GitHub software project in Mobile Applications.
+- [ios-project-template](https://github.com/messeb/ios-project-template) — Mobile Applications — Public GitHub software project in Mobile Applications.
+- [iTerm2-Color-Schemes](https://github.com/mbadolato/iTerm2-Color-Schemes) — Other Software — Public GitHub software project in Other Software.
+- [j2objc](https://github.com/google/j2objc) — Mobile Applications — Public GitHub software project in Mobile Applications.
 - [jackson-dataformats-text](https://github.com/FasterXML/jackson-dataformats-text) — Other Software — Public GitHub software project in Other Software.
 - [jacoco](https://github.com/jacoco/jacoco) — Libraries and Frameworks — :microscope: Java Code Coverage Library
 - [jacop](https://github.com/radsz/jacop) — Other Software — Public GitHub software project in Other Software.
@@ -50,6 +57,7 @@ Generated from `data/catalog/projects.json`.
 - [jspecify](https://github.com/jspecify/jspecify) — Mobile Applications — An artifact of fully-specified annotations to power static-analysis checks, beginning with nullness analysis.
 - [jspecify-packageinfo-generator](https://github.com/bcaillard/jspecify-packageinfo-generator) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [juice-shop-ctf](https://github.com/juice-shop/juice-shop-ctf) — Security and Privacy — Tool to export Juice Shop challenges and hints in data format compatible with CTFd, RootTheBox or FBCTF
+- [jump](https://github.com/gsamokovarov/jump) — Education — Public GitHub software project in Education.
 - [jwt](https://github.com/pascaldekloe/jwt) — Web Applications — JSON Web Token library
 - [jwt](https://github.com/cristalhq/jwt) — Web Applications — Safe, simple and fast JSON Web Tokens for Go
 - [jwt](https://github.com/golang-jwt/jwt) — Security and Privacy — Go implementation of JSON Web Tokens (JWT).
@@ -94,11 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [llvm-z80](https://github.com/llvm-z80/llvm-z80) — Web Applications — Public GitHub software project in Web Applications.
 - [LocalAI](https://github.com/mudler/LocalAI) — Artificial Intelligence — LocalAI is the open-source AI engine. Run any model - LLMs, vision, voice, image, video - on any hardware. No GPU required.
 - [localaik](https://github.com/harshaneel/localaik) — Artificial Intelligence — localaik is a local compatibility server for a subset of the Gemini and OpenAI APIs. Run one container locally, point your SDK to it, and the proxy serves both protocol shapes on the same port for tests and development.
-- [loginsrv](https://github.com/qvest-digital/loginsrv) — Other Software — JWT login microservice with plugable backends such as OAuth2, Google, Github, htpasswd, osiam, ..
-- [lombok](https://github.com/projectlombok/lombok) — Other Software — Public GitHub software project in Other Software.
-- [Loop](https://github.com/Miserlou/Loop) — Other Software — Public GitHub software project in Other Software.
-- [lottie-android](https://github.com/airbnb/lottie-android) — Mobile Applications — Public GitHub software project in Mobile Applications.
-- [lowcharts](https://github.com/juan-leon/lowcharts) — Developer Tools — Public GitHub software project in Developer Tools.
-- [LSTM-Human-Activity-Recognition](https://github.com/guillaume-chevalier/LSTM-Human-Activity-Recognition) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
-- [luigi](https://github.com/spotify/luigi) — Productivity — Public GitHub software project in Productivity.
-- [macaca](https://github.com/alibaba/macaca) — Mobile Applications — Public GitHub software project in Mobile Applications.

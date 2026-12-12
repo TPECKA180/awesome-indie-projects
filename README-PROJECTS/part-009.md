@@ -2,6 +2,14 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [taikai](https://github.com/enofex/taikai) — Libraries and Frameworks — Taikai is an extension of the popular ArchUnit library, offering a comprehensive suite of predefined rules and checks tailored for various technologies.🌟 Star if you like it!
+- [TapTargetView](https://github.com/KeepSafe/TapTargetView) — Design — Public GitHub software project in Design.
+- [task-manager](https://github.com/lingtalfi/task-manager) — Other Software — Public GitHub software project in Other Software.
+- [td-cli](https://github.com/darrikonn/td-cli) — Developer Tools — Public GitHub software project in Developer Tools.
+- [teable](https://github.com/teableio/teable) — Data and Databases — Public GitHub software project in Data and Databases.
+- [TelegramBots](https://github.com/rubenlagus/TelegramBots) — Libraries and Frameworks — Java library to create bots using Telegram Bots API
+- [temboard](https://github.com/dalibo/temboard) — Data and Databases — Public GitHub software project in Data and Databases.
+- [Tensorflow-101](https://github.com/sjchoi86/Tensorflow-101) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
 - [TensorFlow-Examples](https://github.com/aymericdamien/TensorFlow-Examples) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
 - [tensorflow-on-raspberry-pi](https://github.com/samjabrahams/tensorflow-on-raspberry-pi) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
 - [Tensorflow-Project-Template](https://github.com/mgsalem/Tensorflow-Project-Template) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
@@ -88,10 +96,9 @@ Generated from `data/catalog/projects.json`.
 - [xodus](https://github.com/JetBrains/xodus) — Data and Databases — Public GitHub software project in Data and Databases.
 - [xortool](https://github.com/hellman/xortool) — Security and Privacy — A tool to analyze multi-byte xor cipher
 - [xplr](https://github.com/sayanarijit/xplr) — Developer Tools — Public GitHub software project in Developer Tools.
+- [xsv](https://github.com/BurntSushi/xsv) — Developer Tools — Public GitHub software project in Developer Tools.
+- [xxh](https://github.com/xxh/xxh) — Developer Tools — Public GitHub software project in Developer Tools.
 - [yash](https://github.com/magicant/yash) — Developer Tools — Public GitHub software project in Developer Tools.
 - [yersinia](https://github.com/tomac/yersinia) — Libraries and Frameworks — A framework for layer 2 attacks
 - [z3](https://github.com/Z3Prover/z3) — Other Software — The Z3 Theorem Prover
 - [zenflow](https://github.com/zendev-sh/zenflow) — Artificial Intelligence — Multi-agent orchestration & workflow engine. Declarative YAML workflows, LLM coordinator with hub-and-spoke mailboxes, race-safe delivery. One YAML file, one Go binary. Runs on any goai-supported provider.
-- [zodql](https://github.com/mattiasahlsen/zodql) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
-- [Zolang](https://github.com/Zolang/Zolang) — Other Software — Public GitHub software project in Other Software.
-- [zsteg](https://github.com/zed-0xff/zsteg) — Data and Databases — detect stegano-hidden data in PNG & BMP

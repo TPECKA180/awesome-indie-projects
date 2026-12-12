@@ -2,6 +2,12 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [gleann](https://github.com/tevfik/gleann) — Artificial Intelligence — A lightweight, high-performance AI/RAG workspace and autonomous agent framework implemented in Go. Inspired by the Leann RAG backend architecture
+- [glide](https://github.com/bumptech/glide) — Mobile Applications — Public GitHub software project in Mobile Applications.
+- [go-aac](https://github.com/tphakala/go-aac) — Multimedia — Pure-Go AAC-LC encoder and decoder, ported from FFmpeg. No cgo.
+- [go-audio-resampler](https://github.com/tphakala/go-audio-resampler) — Multimedia — High-quality audio resampling library for Go, based on libsoxr. Polyphase FIR filtering with Kaiser window design, SIMD acceleration, and professional-grade quality.
+- [go-chassis](https://github.com/go-chassis/go-chassis) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
+- [go-flac](https://github.com/tphakala/go-flac) — Multimedia — Native, pure-Go SIMD-accelerated FLAC encoder and decoder
 - [go-githubauth](https://github.com/jferrl/go-githubauth) — Other Software — GitHub App authentication for Go: installation tokens, JWTs and PATs as oauth2.TokenSource, plus webhook signature verification and KMS/HSM signing
 - [go-guardian](https://github.com/shaj13/go-guardian) — Libraries and Frameworks — Go-Guardian is a golang library that provides a simple, clean, and idiomatic way to create powerful modern API and web authentication.
 - [go-iam](https://github.com/melvinodsa/go-iam) — Other Software — iam platform written in golang
@@ -34,6 +40,7 @@ Generated from `data/catalog/projects.json`.
 - [gosamplerate](https://github.com/dh1tw/gosamplerate) — Multimedia — Go Bindings for libsamplerate
 - [gosession](https://github.com/Kwynto/gosession) — Libraries and Frameworks — This is quick session for net/http in golang. This package is perhaps the best implementation of the session mechanism, at least it tries to become one.
 - [goth](https://github.com/markbates/goth) — Web Applications — Package goth provides a simple, clean, and idiomatic way to write authentication packages for Go web applications.
+- [goto](https://github.com/iridakos/goto) — Productivity — Public GitHub software project in Productivity.
 - [GPU Shield](https://github.com/TPECKA180/gpu-shield) — Desktop Applications — A free Windows utility that monitors NVIDIA GPU temperatures and automatically shuts down the computer when a user-defined temperature threshold is reached.
 - [gql](https://github.com/deno-libs/gql) — Other Software — Public GitHub software project in Other Software.
 - [gqloom](https://github.com/modevol-com/gqloom) — Other Software — Public GitHub software project in Other Software.
@@ -95,10 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [ImageJ](https://github.com/imagej/ImageJ) — Science — Public GitHub software project in Science.
 - [immutables](https://github.com/immutables/immutables) — Other Software — Public GitHub software project in Other Software.
 - [immuto](https://github.com/karunarathnad/immuto) — Other Software — Immuto - Java Records-first object mapper.An annotation processor generates type-safe mapper implementations at compile time; the generated code calls each target record's canonical constructor directly - zero runtime reflection, sealed cla
-- [infer](https://github.com/meta/infer) — Other Software — A static analyzer for Java, C, C++, and Objective-C
-- [infinispan](https://github.com/infinispan/infinispan) — Data and Databases — Infinispan is an open source data grid platform and highly scalable NoSQL cloud data store.
-- [ion](https://github.com/redox-os/ion) — Operating Systems — Public GitHub software project in Operating Systems.
-- [ios-mvp-template](https://github.com/onl1ner/ios-mvp-template) — Mobile Applications — Public GitHub software project in Mobile Applications.
-- [ios-project-template](https://github.com/messeb/ios-project-template) — Mobile Applications — Public GitHub software project in Mobile Applications.
-- [iTerm2-Color-Schemes](https://github.com/mbadolato/iTerm2-Color-Schemes) — Other Software — Public GitHub software project in Other Software.
-- [j2objc](https://github.com/google/j2objc) — Mobile Applications — Public GitHub software project in Mobile Applications.

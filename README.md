@@ -43,9 +43,9 @@ Developers may choose to display an AIP badge after a listing is live. It is nev
 ## Live catalog statistics
 
 <!-- AIP:STATS:START -->
-- Projects in the canonical catalog: **893**.
+- Projects in the canonical catalog: **903**.
 - Categories represented: **17**.
-- Catalog snapshot timestamp: `2026-12-12T07:53:44Z`.
+- Catalog snapshot timestamp: `2026-12-12T07:56:01Z`.
 - Machine-readable data: [`data/catalog/projects.json`](data/catalog/projects.json), [direct manifest](data/catalog/direct/manifest.json), [search and facet indexes](data/catalog/direct/indexes/).
 <!-- AIP:STATS:END -->
 
@@ -65,6 +65,7 @@ Machine-readable catalog files: [canonical catalog](data/catalog/projects.json),
 - [part-007.md](README-PROJECTS/part-007.md)
 - [part-008.md](README-PROJECTS/part-008.md)
 - [part-009.md](README-PROJECTS/part-009.md)
+- [part-010.md](README-PROJECTS/part-010.md)
 <!-- AIP:PROJECTS:END -->
 
 Machine-readable source registry and audit evidence: [`data/sources/trusted_sources.json`](data/sources/trusted_sources.json) and [`docs/source-audits/conditional_sources.json`](docs/source-audits/conditional_sources.json). These are local development artifacts. The owner enabled link discovery from the 28 technically audited README sources; the separate audit report records the limits of that evidence.

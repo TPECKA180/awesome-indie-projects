@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T07:53:44Z",
-  "count": 893,
+  "generated_at": "2026-12-12T07:56:01Z",
+  "count": 903,
   "shard_size": 500,
   "categories": [
     {
@@ -63,22 +63,22 @@
     {
       "category": "Developer Tools",
       "slug": "developer-tools",
-      "count": 101,
+      "count": 106,
       "shards": [
         {
           "path": "data/catalog/shards/developer-tools-0001.json",
-          "count": 101
+          "count": 106
         }
       ]
     },
     {
       "category": "Education",
       "slug": "education",
-      "count": 1,
+      "count": 2,
       "shards": [
         {
           "path": "data/catalog/shards/education-0001.json",
-          "count": 1
+          "count": 2
         }
       ]
     },
@@ -157,22 +157,22 @@
     {
       "category": "Other Software",
       "slug": "other-software",
-      "count": 300,
+      "count": 303,
       "shards": [
         {
           "path": "data/catalog/shards/other-software-0001.json",
-          "count": 300
+          "count": 303
         }
       ]
     },
     {
       "category": "Productivity",
       "slug": "productivity",
-      "count": 9,
+      "count": 10,
       "shards": [
         {
           "path": "data/catalog/shards/productivity-0001.json",
-          "count": 9
+          "count": 10
         }
       ]
     },

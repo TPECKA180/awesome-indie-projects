@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T07:53:44Z",
+  "generated_at": "2026-12-12T07:56:01Z",
   "projects": [
     {
       "repository_id": 976661020,
@@ -34053,6 +34053,309 @@
         "reverse-engineering"
       ],
       "url": "https://github.com/JetBrains/fernflower",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-12T07:55:45Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Developer Tools",
+      "description": "Public GitHub software project in Developer Tools.",
+      "name": "xsv",
+      "owner_id": 456674,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T07:55:45Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      },
+      "repository_id": 23560214,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "cli",
+        "command-line",
+        "csv",
+        "rust"
+      ],
+      "url": "https://github.com/BurntSushi/xsv",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-12T07:55:45Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Developer Tools",
+      "description": "Public GitHub software project in Developer Tools.",
+      "name": "xxh",
+      "owner_id": 57318034,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T07:55:45Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      },
+      "repository_id": 219294494,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "awesome",
+        "awesome-ssh",
+        "bash",
+        "devops",
+        "fish"
+      ],
+      "url": "https://github.com/xxh/xxh",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-12T07:55:45Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Developer Tools",
+      "description": "Public GitHub software project in Developer Tools.",
+      "name": "aliasme",
+      "owner_id": 3413874,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T07:55:45Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      },
+      "repository_id": 49169614,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "command-line-tool",
+        "shortcut"
+      ],
+      "url": "https://github.com/Jintin/aliasme",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-12T07:55:45Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "autojump",
+      "owner_id": 622170,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T07:55:45Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      },
+      "repository_id": 107258,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "autojump",
+        "command-line-tool",
+        "filesystem",
+        "python"
+      ],
+      "url": "https://github.com/wting/autojump",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-12T07:55:45Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Developer Tools",
+      "description": "Public GitHub software project in Developer Tools.",
+      "name": "bashmarks",
+      "owner_id": 121183,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T07:55:45Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      },
+      "repository_id": 782118,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "developer-tools"
+      ],
+      "url": "https://github.com/huyng/bashmarks",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-12T07:55:45Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "bd",
+      "owner_id": 1453634,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T07:55:45Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      },
+      "repository_id": 4060587,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "open-source"
+      ],
+      "url": "https://github.com/vigneshwaranr/bd",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-12T07:55:45Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "commacd",
+      "owner_id": 370176,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T07:55:45Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      },
+      "repository_id": 24959087,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "open-source"
+      ],
+      "url": "https://github.com/shyiko/commacd",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-12T07:55:45Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Developer Tools",
+      "description": "Public GitHub software project in Developer Tools.",
+      "name": "enhancd",
+      "owner_id": 4442708,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T07:55:45Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      },
+      "repository_id": 26896068,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "autojump",
+        "bash",
+        "cd",
+        "cli",
+        "command-line-interface"
+      ],
+      "url": "https://github.com/babarot/enhancd",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-12T07:55:45Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Productivity",
+      "description": "Public GitHub software project in Productivity.",
+      "name": "goto",
+      "owner_id": 9477868,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T07:55:45Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      },
+      "repository_id": 123816488,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "aliases",
+        "bash",
+        "directories",
+        "linux",
+        "productivity"
+      ],
+      "url": "https://github.com/iridakos/goto",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-12T07:55:45Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Education",
+      "description": "Public GitHub software project in Education.",
+      "name": "jump",
+      "owner_id": 604618,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T07:55:45Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      },
+      "repository_id": 40844023,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "autojump",
+        "bash",
+        "fish",
+        "fuzzy",
+        "zsh"
+      ],
+      "url": "https://github.com/gsamokovarov/jump",
       "verification_status": "Discovered"
     }
   ]

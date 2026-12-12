@@ -2,6 +2,10 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [borg](https://github.com/ok-borg/borg) — Developer Tools — Public GitHub software project in Developer Tools.
+- [branca](https://github.com/essentialkaos/branca) — Libraries and Frameworks — Authenticated encrypted API tokens (IETF XChaCha20-Poly1305 AEAD) for Golang
+- [branca-spec](https://github.com/tuupola/branca-spec) — Libraries and Frameworks — Authenticated and encrypted API tokens using modern crypto
+- [broot](https://github.com/Canop/broot) — Other Software — Public GitHub software project in Other Software.
 - [browsh](https://github.com/browsh-org/browsh) — Other Software — Public GitHub software project in Other Software.
 - [buck2](https://github.com/meta/buck2) — Other Software — Build system, successor to Buck
 - [buku](https://github.com/jarun/buku) — Developer Tools — Public GitHub software project in Developer Tools.
@@ -43,6 +47,7 @@ Generated from `data/catalog/projects.json`.
 - [coil](https://github.com/coil-kt/coil) — Mobile Applications — Public GitHub software project in Mobile Applications.
 - [colornet](https://github.com/pavelgonchar/colornet) — Other Software — Public GitHub software project in Other Software.
 - [colors](https://github.com/IBM-Design/colors) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
+- [commacd](https://github.com/shyiko/commacd) — Other Software — Public GitHub software project in Other Software.
 - [commix](https://github.com/commixproject/commix) — Operating Systems — Automated Αll-in-One OS command injection exploitation tool.
 - [Compressor](https://github.com/zetbaitsu/Compressor) — Mobile Applications — Public GitHub software project in Mobile Applications.
 - [Conferences.digital](https://github.com/zagahr/Conferences.digital) — Desktop Applications — Public GitHub software project in Desktop Applications.
@@ -97,8 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [devtools](https://github.com/vuejs/devtools) — Developer Tools — Public GitHub software project in Developer Tools.
 - [dgs-federation-example](https://github.com/Netflix/dgs-federation-example) — Other Software — Public GitHub software project in Other Software.
 - [direnv](https://github.com/direnv/direnv) — Developer Tools — Public GitHub software project in Developer Tools.
-- [django-ai-plugins](https://github.com/vintasoftware/django-ai-plugins) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
-- [dllinjector](https://github.com/OpenSecurityResearch/dllinjector) — Other Software — dll injection tool that implements various methods
-- [dmg-acid2](https://github.com/mattcurrie/dmg-acid2) — Games — Public GitHub software project in Games.
-- [dmg-schematics](https://github.com/msinger/dmg-schematics) — Games — Public GitHub software project in Games.
-- [dnote](https://github.com/dnote/dnote) — Developer Tools — Public GitHub software project in Developer Tools.

@@ -2,6 +2,11 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [django-ai-plugins](https://github.com/vintasoftware/django-ai-plugins) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
+- [dllinjector](https://github.com/OpenSecurityResearch/dllinjector) — Other Software — dll injection tool that implements various methods
+- [dmg-acid2](https://github.com/mattcurrie/dmg-acid2) — Games — Public GitHub software project in Games.
+- [dmg-schematics](https://github.com/msinger/dmg-schematics) — Games — Public GitHub software project in Games.
+- [dnote](https://github.com/dnote/dnote) — Developer Tools — Public GitHub software project in Developer Tools.
 - [dnscat2](https://github.com/iagox86/dnscat2) — Other Software — Public GitHub software project in Other Software.
 - [do.sh](https://github.com/8gears/do.sh) — Developer Tools — Public GitHub software project in Developer Tools.
 - [docker-maven-plugin](https://github.com/fabric8io/docker-maven-plugin) — Other Software — Maven plugin for running and creating Docker images
@@ -21,6 +26,7 @@ Generated from `data/catalog/projects.json`.
 - [ember-apollo-client](https://github.com/ember-graphql/ember-apollo-client) — Developer Tools — Public GitHub software project in Developer Tools.
 - [embulk](https://github.com/embulk/embulk) — Data and Databases — Public GitHub software project in Data and Databases.
 - [endurox](https://github.com/endurox-dev/endurox) — Other Software — Public GitHub software project in Other Software.
+- [enhancd](https://github.com/babarot/enhancd) — Developer Tools — Public GitHub software project in Developer Tools.
 - [ergo](https://github.com/ergo-services/ergo) — Libraries and Frameworks — An actor-based Framework with network transparency for creating event-driven architecture in Golang. Inspired by Erlang. Zero dependencies.
 - [error-prone](https://github.com/google/error-prone) — Other Software — Catch common Java mistakes as compile-time errors
 - [error-prone-support](https://github.com/PicnicSupermarket/error-prone-support) — Other Software — Error Prone extensions: extra bug checkers and a large battery of Refaster rules.
@@ -96,9 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [github-script](https://github.com/actions/github-script) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [github-vscode-theme](https://github.com/primer/github-vscode-theme) — Developer Tools — Public GitHub software project in Developer Tools.
 - [gitmux](https://github.com/arl/gitmux) — Developer Tools — Public GitHub software project in Developer Tools.
-- [gleann](https://github.com/tevfik/gleann) — Artificial Intelligence — A lightweight, high-performance AI/RAG workspace and autonomous agent framework implemented in Go. Inspired by the Leann RAG backend architecture
-- [glide](https://github.com/bumptech/glide) — Mobile Applications — Public GitHub software project in Mobile Applications.
-- [go-aac](https://github.com/tphakala/go-aac) — Multimedia — Pure-Go AAC-LC encoder and decoder, ported from FFmpeg. No cgo.
-- [go-audio-resampler](https://github.com/tphakala/go-audio-resampler) — Multimedia — High-quality audio resampling library for Go, based on libsoxr. Polyphase FIR filtering with Kaiser window design, SIMD acceleration, and professional-grade quality.
-- [go-chassis](https://github.com/go-chassis/go-chassis) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
-- [go-flac](https://github.com/tphakala/go-flac) — Multimedia — Native, pure-Go SIMD-accelerated FLAC encoder and decoder

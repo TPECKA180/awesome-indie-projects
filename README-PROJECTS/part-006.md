@@ -2,6 +2,14 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [loginsrv](https://github.com/qvest-digital/loginsrv) — Other Software — JWT login microservice with plugable backends such as OAuth2, Google, Github, htpasswd, osiam, ..
+- [lombok](https://github.com/projectlombok/lombok) — Other Software — Public GitHub software project in Other Software.
+- [Loop](https://github.com/Miserlou/Loop) — Other Software — Public GitHub software project in Other Software.
+- [lottie-android](https://github.com/airbnb/lottie-android) — Mobile Applications — Public GitHub software project in Mobile Applications.
+- [lowcharts](https://github.com/juan-leon/lowcharts) — Developer Tools — Public GitHub software project in Developer Tools.
+- [LSTM-Human-Activity-Recognition](https://github.com/guillaume-chevalier/LSTM-Human-Activity-Recognition) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
+- [luigi](https://github.com/spotify/luigi) — Productivity — Public GitHub software project in Productivity.
+- [macaca](https://github.com/alibaba/macaca) — Mobile Applications — Public GitHub software project in Mobile Applications.
 - [mackup](https://github.com/lra/mackup) — Other Software — Public GitHub software project in Other Software.
 - [Maker](https://github.com/cojen/Maker) — Other Software — Cojen/Maker is a lightweight, full-featured, low-level dynamic Java class generator designed for ease of use.
 - [malgo](https://github.com/gen2brain/malgo) — Multimedia — Mini audio library
@@ -94,11 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [OpenRefine](https://github.com/OpenRefine/OpenRefine) — Data and Databases — Public GitHub software project in Data and Databases.
 - [opentaint](https://github.com/seqra/opentaint) — Security and Privacy — The open source taint analysis engine. A formal dataflow analysis tool you can customize and self-host, built so AI agents drive your application security analysis without burning tokens on every scan. AI-ready open source alternative to Se
 - [openwhisk](https://github.com/apache/openwhisk) — Other Software — Public GitHub software project in Other Software.
-- [orca-q](https://github.com/cin12211/orca-q) — Data and Databases — Public GitHub software project in Data and Databases.
-- [otellix](https://github.com/oluwajubelo1/otellix) — Artificial Intelligence — OpenTelemetry-native LLM cost tracking, per-user budgets and prompt analytics for Go, with a Laravel Go package and Gin, Echo and Fiber middleware.
-- [oto](https://github.com/ebitengine/oto) — Multimedia — ♪ A low-level library to play sound on multiple platforms ♪
-- [otp](https://github.com/erlang/otp) — Other Software — Public GitHub software project in Other Software.
-- [owner](https://github.com/matteobaccan/owner) — Other Software — Public GitHub software project in Other Software.
-- [padding-oracle-attacker](https://github.com/KishanBagaria/padding-oracle-attacker) — Security and Privacy — 🔓 CLI tool and library to execute padding oracle attacks easily, with support for concurrent network requests and an elegant UI.
-- [PAF](https://github.com/ClusterLabs/PAF) — Data and Databases — Public GitHub software project in Data and Databases.
-- [palantir-java-format](https://github.com/palantir/palantir-java-format) — Other Software — A modern, lambda-friendly, 120 character Java formatter.

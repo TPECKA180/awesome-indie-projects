@@ -23,6 +23,7 @@ Generated from `data/catalog/projects.json`.
 - [AlexNet3D](https://github.com/denti/AlexNet3D) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
 - [alf](https://github.com/psyrendust/alf) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [aliases](https://github.com/sebglazebrook/aliases) — Developer Tools — Public GitHub software project in Developer Tools.
+- [aliasme](https://github.com/Jintin/aliasme) — Developer Tools — Public GitHub software project in Developer Tools.
 - [alivejTUI](https://github.com/yehorsyrin/alivejTUI) — Libraries and Frameworks — Declarative TUI library for Java
 - [amplify-js](https://github.com/aws-amplify/amplify-js) — Data and Databases — Public GitHub software project in Data and Databases.
 - [anahata-asi](https://github.com/anahata-os/anahata-asi) — Desktop Applications — Anahata ASI - Artificial Super Intelligence - Cross-Platform, Modular, Enterprise Ready, Open Source, Pure Java, AGI and ASI Containers. Context Window Garbage Collector, Stateful Toolkits, Flight Recorder. Autonomous Observable Auditable J
@@ -60,6 +61,7 @@ Generated from `data/catalog/projects.json`.
 - [auto](https://github.com/google/auto) — Other Software — A collection of source code generators for Java.
 - [autobase](https://github.com/autobase-tech/autobase) — Data and Databases — Public GitHub software project in Data and Databases.
 - [autoenv](https://github.com/hyperupcall/autoenv) — Developer Tools — Public GitHub software project in Developer Tools.
+- [autojump](https://github.com/wting/autojump) — Other Software — Public GitHub software project in Other Software.
 - [ava](https://github.com/avajs/ava) — Developer Tools — Public GitHub software project in Developer Tools.
 - [avaje-config](https://github.com/avaje/avaje-config) — Other Software — Public GitHub software project in Other Software.
 - [avaje-http](https://github.com/avaje/avaje-http) — Other Software — Controller generation for Javalin, Jex, and Helidon SE
@@ -87,7 +89,9 @@ Generated from `data/catalog/projects.json`.
 - [barf-project](https://github.com/programa-stic/barf-project) — Libraries and Frameworks — BARF : A multiplatform open source Binary Analysis and Reverse engineering Framework
 - [bartib](https://github.com/nikolassv/bartib) — Developer Tools — Public GitHub software project in Developer Tools.
 - [bashhub-client](https://github.com/rcaloras/bashhub-client) — Developer Tools — Public GitHub software project in Developer Tools.
+- [bashmarks](https://github.com/huyng/bashmarks) — Developer Tools — Public GitHub software project in Developer Tools.
 - [bazel](https://github.com/bazelbuild/bazel) — Other Software — a fast, scalable, multi-language and extensible build system
+- [bd](https://github.com/vigneshwaranr/bd) — Other Software — Public GitHub software project in Other Software.
 - [bdr](https://github.com/2ndQuadrant/bdr) — Web Applications — Public GitHub software project in Web Applications.
 - [beep](https://github.com/gopxl/beep) — Libraries and Frameworks — A little package that brings sound to any Go application. Suitable for playback and audio-processing.
 - [bettercap](https://github.com/bettercap/bettercap) — Security and Privacy — The Swiss Army knife for 802.11, BLE, HID, CAN-bus, IPv4 and IPv6 networks reconnaissance and MITM attacks.
@@ -98,7 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [BoofCV](https://github.com/lessthanoptimal/BoofCV) — Mobile Applications — Public GitHub software project in Mobile Applications.
 - [boom](https://github.com/holman/boom) — Other Software — Public GitHub software project in Other Software.
 - [boomerang](https://github.com/BoomerangDecompiler/boomerang) — Other Software — Boomerang Decompiler - Fighting the code-rot :)
-- [borg](https://github.com/ok-borg/borg) — Developer Tools — Public GitHub software project in Developer Tools.
-- [branca](https://github.com/essentialkaos/branca) — Libraries and Frameworks — Authenticated encrypted API tokens (IETF XChaCha20-Poly1305 AEAD) for Golang
-- [branca-spec](https://github.com/tuupola/branca-spec) — Libraries and Frameworks — Authenticated and encrypted API tokens using modern crypto
-- [broot](https://github.com/Canop/broot) — Other Software — Public GitHub software project in Other Software.
