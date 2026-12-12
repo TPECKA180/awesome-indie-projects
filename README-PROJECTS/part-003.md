@@ -2,6 +2,8 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [debezium](https://github.com/debezium/debezium) — Data and Databases — Public GitHub software project in Data and Databases.
+- [Decompose](https://github.com/arkivanov/Decompose) — Mobile Applications — Public GitHub software project in Mobile Applications.
 - [DeepOSM](https://github.com/trailbehind/DeepOSM) — Education — Public GitHub software project in Education.
 - [DeepQA](https://github.com/Conchylicultor/DeepQA) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
 - [dekart](https://github.com/dekart-xyz/dekart) — Data and Databases — Public GitHub software project in Data and Databases.
@@ -100,5 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [garph](https://github.com/stepci/garph) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [gb-hardware](https://github.com/Gekkio/gb-hardware) — Hardware and Embedded — Public GitHub software project in Hardware and Embedded.
 - [gbasm](https://github.com/BonsaiDen/gbasm) — Other Software — Public GitHub software project in Other Software.
-- [gbcam-rev-engineer](https://github.com/AntonioND/gbcam-rev-engineer) — Hardware and Embedded — Public GitHub software project in Hardware and Embedded.
-- [gbdk-2020](https://github.com/gbdk-2020/gbdk-2020) — Games — Public GitHub software project in Games.

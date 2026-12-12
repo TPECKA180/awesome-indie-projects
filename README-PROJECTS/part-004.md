@@ -2,6 +2,8 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [gbcam-rev-engineer](https://github.com/AntonioND/gbcam-rev-engineer) — Hardware and Embedded — Public GitHub software project in Hardware and Embedded.
+- [gbdk-2020](https://github.com/gbdk-2020/gbdk-2020) — Games — Public GitHub software project in Games.
 - [gbdk-go](https://github.com/akatsuki105/gbdk-go) — Other Software — Public GitHub software project in Other Software.
 - [gbdk\_playground](https://github.com/mrombout/gbdk_playground) — Other Software — Public GitHub software project in Other Software.
 - [gbe-plus](https://github.com/shonumi/gbe-plus) — Other Software — Public GitHub software project in Other Software.
@@ -100,5 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [hapi-graphql](https://github.com/SimonDegraeve/hapi-graphql) — Other Software — Public GitHub software project in Other Software.
 - [hapi-plugin-graphiql](https://github.com/rse/hapi-plugin-graphiql) — Other Software — Public GitHub software project in Other Software.
 - [has](https://github.com/kdabir/has) — Developer Tools — Public GitHub software project in Developer Tools.
-- [hash-smith](https://github.com/bluuewhale/hash-smith) — Other Software — Public GitHub software project in Other Software.
-- [hash\_extender](https://github.com/iagox86/hash_extender) — Other Software — Public GitHub software project in Other Software.

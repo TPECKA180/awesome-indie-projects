@@ -2,6 +2,15 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [upload-release-asset](https://github.com/actions/upload-release-asset) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
+- [urql](https://github.com/urql-graphql/urql) — Other Software — Public GitHub software project in Other Software.
+- [usbrip](https://github.com/snovvcrash/usbrip) — Security and Privacy — Tracking history of USB events on GNU/Linux
+- [use-omz](https://github.com/getantidote/use-omz) — Other Software — Public GitHub software project in Other Software.
+- [uSockets](https://github.com/uNetworking/uSockets) — Other Software — Public GitHub software project in Other Software.
+- [usql](https://github.com/xo/usql) — Data and Databases — Public GitHub software project in Data and Databases.
+- [uWebSockets](https://github.com/uNetworking/uWebSockets) — Web Applications — Public GitHub software project in Web Applications.
+- [v](https://github.com/rupa/v) — Other Software — Public GitHub software project in Other Software.
+- [v0lt](https://github.com/P1kachu/v0lt) — Security and Privacy — Security CTF Toolkit (Not maintained anymore)
 - [veewee](https://github.com/jedi4ever/veewee) — Other Software — Public GitHub software project in Other Software.
 - [vertx-service-discovery](https://github.com/vert-x3/vertx-service-discovery) — Other Software — Public GitHub software project in Other Software.
 - [vibur-dbcp](https://github.com/vibur/vibur-dbcp) — Other Software — Public GitHub software project in Other Software.
@@ -47,6 +56,7 @@ Generated from `data/catalog/projects.json`.
 - [xxh](https://github.com/xxh/xxh) — Developer Tools — Public GitHub software project in Developer Tools.
 - [yash](https://github.com/magicant/yash) — Developer Tools — Public GitHub software project in Developer Tools.
 - [yersinia](https://github.com/tomac/yersinia) — Libraries and Frameworks — A framework for layer 2 attacks
+- [yesod](https://github.com/yesodweb/yesod) — Web Applications — Public GitHub software project in Web Applications.
 - [z](https://github.com/rupa/z) — Other Software — Public GitHub software project in Other Software.
 - [z.lua](https://github.com/skywind3000/z.lua) — Developer Tools — Public GitHub software project in Developer Tools.
 - [z3](https://github.com/Z3Prover/z3) — Other Software — The Z3 Theorem Prover

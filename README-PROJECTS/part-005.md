@@ -2,6 +2,8 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [hash-smith](https://github.com/bluuewhale/hash-smith) — Other Software — Public GitHub software project in Other Software.
+- [hash\_extender](https://github.com/iagox86/hash_extender) — Other Software — Public GitHub software project in Other Software.
 - [haze](https://github.com/chrisbanes/haze) — Other Software — Public GitHub software project in Other Software.
 - [Herd](https://github.com/russss/Herd) — Operating Systems — Public GitHub software project in Operating Systems.
 - [hhighlighter](https://github.com/paoloantinori/hhighlighter) — Other Software — Public GitHub software project in Other Software.
@@ -31,6 +33,7 @@ Generated from `data/catalog/projects.json`.
 - [ion](https://github.com/redox-os/ion) — Operating Systems — Public GitHub software project in Operating Systems.
 - [ios-mvp-template](https://github.com/onl1ner/ios-mvp-template) — Mobile Applications — Public GitHub software project in Mobile Applications.
 - [ios-project-template](https://github.com/messeb/ios-project-template) — Mobile Applications — Public GitHub software project in Mobile Applications.
+- [iris](https://github.com/kataras/iris) — Web Applications — Public GitHub software project in Web Applications.
 - [iTerm2-Color-Schemes](https://github.com/mbadolato/iTerm2-Color-Schemes) — Other Software — Public GitHub software project in Other Software.
 - [j2objc](https://github.com/google/j2objc) — Mobile Applications — Public GitHub software project in Mobile Applications.
 - [jackson-dataformats-text](https://github.com/FasterXML/jackson-dataformats-text) — Other Software — Public GitHub software project in Other Software.
@@ -99,6 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [koa-graphql](https://github.com/graphql-community/koa-graphql) — Other Software — Public GitHub software project in Other Software.
 - [kotlinx.serialization](https://github.com/Kotlin/kotlinx.serialization) — Other Software — Public GitHub software project in Other Software.
 - [Krakatau](https://github.com/Storyyeller/Krakatau) — Other Software — Java decompiler, assembler, and disassembler
-- [kubernetes-client](https://github.com/fabric8io/kubernetes-client) — Other Software — Java client for Kubernetes & OpenShift
-- [kubernetes-failure-stories](https://github.com/hjacobs/kubernetes-failure-stories) — Other Software — Public GitHub software project in Other Software.
-- [labeler](https://github.com/actions/labeler) — Other Software — Public GitHub software project in Other Software.

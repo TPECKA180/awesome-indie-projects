@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T08:24:35Z",
+  "generated_at": "2026-12-12T08:26:36Z",
   "projects": [
     {
       "repository_id": 976661020,
@@ -35930,6 +35930,308 @@
         "swift-library"
       ],
       "url": "https://github.com/GottaGetSwifty/CodableWrappers",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-12T08:26:20Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Web Applications",
+      "description": "Public GitHub software project in Web Applications.",
+      "name": "iris",
+      "owner_id": 22900943,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:26:20Z",
+        "source_commit_sha": "417c83dc4de7c8e0f2c147b36f12c5e6fbb549b8",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "mfornos/awesome-microservices",
+        "source_url": "https://github.com/mfornos/awesome-microservices"
+      },
+      "repository_id": 50709152,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "dependency-injection",
+        "go",
+        "golang",
+        "http2",
+        "iris"
+      ],
+      "url": "https://github.com/kataras/iris",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-12T08:26:20Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Libraries and Frameworks",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "name": "lura",
+      "owner_id": 82098457,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:26:20Z",
+        "source_commit_sha": "417c83dc4de7c8e0f2c147b36f12c5e6fbb549b8",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "mfornos/awesome-microservices",
+        "source_url": "https://github.com/mfornos/awesome-microservices"
+      },
+      "repository_id": 72875399,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "api-gateway",
+        "apis",
+        "backend-services",
+        "gateway",
+        "gateway-api"
+      ],
+      "url": "https://github.com/luraproject/lura",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-12T08:26:20Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Libraries and Frameworks",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "name": "rpcx",
+      "owner_id": 865763,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:26:20Z",
+        "source_commit_sha": "417c83dc4de7c8e0f2c147b36f12c5e6fbb549b8",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "mfornos/awesome-microservices",
+        "source_url": "https://github.com/mfornos/awesome-microservices"
+      },
+      "repository_id": 59101986,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "dubbo",
+        "grpc",
+        "microservice",
+        "microservices",
+        "rpc"
+      ],
+      "url": "https://github.com/smallnest/rpcx",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-12T08:26:20Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Web Applications",
+      "description": "Public GitHub software project in Web Applications.",
+      "name": "scotty",
+      "owner_id": 6120097,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:26:20Z",
+        "source_commit_sha": "417c83dc4de7c8e0f2c147b36f12c5e6fbb549b8",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "mfornos/awesome-microservices",
+        "source_url": "https://github.com/mfornos/awesome-microservices"
+      },
+      "repository_id": 3077100,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "rest",
+        "rest-api",
+        "web-framework"
+      ],
+      "url": "https://github.com/scotty-web/scotty",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-12T08:26:20Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Web Applications",
+      "description": "Public GitHub software project in Web Applications.",
+      "name": "servant",
+      "owner_id": 10049283,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:26:20Z",
+        "source_commit_sha": "417c83dc4de7c8e0f2c147b36f12c5e6fbb549b8",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "mfornos/awesome-microservices",
+        "source_url": "https://github.com/mfornos/awesome-microservices"
+      },
+      "repository_id": 27440142,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "hacktoberfest",
+        "haskell"
+      ],
+      "url": "https://github.com/haskell-servant/servant",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-12T08:26:20Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Web Applications",
+      "description": "Public GitHub software project in Web Applications.",
+      "name": "yesod",
+      "owner_id": 930379,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:26:20Z",
+        "source_commit_sha": "417c83dc4de7c8e0f2c147b36f12c5e6fbb549b8",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "mfornos/awesome-microservices",
+        "source_url": "https://github.com/mfornos/awesome-microservices"
+      },
+      "repository_id": 237904,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "web"
+      ],
+      "url": "https://github.com/yesodweb/yesod",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-12T08:26:20Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Libraries and Frameworks",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "name": "compojure",
+      "owner_id": 8780,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:26:20Z",
+        "source_commit_sha": "417c83dc4de7c8e0f2c147b36f12c5e6fbb549b8",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "mfornos/awesome-microservices",
+        "source_url": "https://github.com/mfornos/awesome-microservices"
+      },
+      "repository_id": 13677,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "clojure",
+        "http",
+        "ring",
+        "routing"
+      ],
+      "url": "https://github.com/weavejester/compojure",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-12T08:26:20Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "system",
+      "owner_id": 859131,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:26:20Z",
+        "source_commit_sha": "417c83dc4de7c8e0f2c147b36f12c5e6fbb549b8",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "mfornos/awesome-microservices",
+        "source_url": "https://github.com/mfornos/awesome-microservices"
+      },
+      "repository_id": 22241341,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "open-source"
+      ],
+      "url": "https://github.com/danielsz/system",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-12T08:26:20Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "tesla-microservice",
+      "owner_id": 2453764,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:26:20Z",
+        "source_commit_sha": "417c83dc4de7c8e0f2c147b36f12c5e6fbb549b8",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "mfornos/awesome-microservices",
+        "source_url": "https://github.com/mfornos/awesome-microservices"
+      },
+      "repository_id": 29676123,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "open-source"
+      ],
+      "url": "https://github.com/otto-de/tesla-microservice",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-12T08:26:20Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Web Applications",
+      "description": "Public GitHub software project in Web Applications.",
+      "name": "activej",
+      "owner_id": 61243917,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:26:20Z",
+        "source_commit_sha": "417c83dc4de7c8e0f2c147b36f12c5e6fbb549b8",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "mfornos/awesome-microservices",
+        "source_url": "https://github.com/mfornos/awesome-microservices"
+      },
+      "repository_id": 267619299,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "async",
+        "code-generation",
+        "dependency-injection",
+        "framework",
+        "high-performance"
+      ],
+      "url": "https://github.com/activej/activej",
       "verification_status": "Discovered"
     }
   ]

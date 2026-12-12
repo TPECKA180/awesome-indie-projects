@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [Beak](https://github.com/yonaskolb/Beak) — Developer Tools — Public GitHub software project in Developer Tools.
 - [beep](https://github.com/gopxl/beep) — Libraries and Frameworks — A little package that brings sound to any Go application. Suitable for playback and audio-processing.
 - [berrydb-desktop](https://github.com/berry-apps/berrydb-desktop) — Data and Databases — Public GitHub software project in Data and Databases.
 - [bettercap](https://github.com/bettercap/bettercap) — Security and Privacy — The Swiss Army knife for 802.11, BLE, HID, CAN-bus, IPv4 and IPv6 networks reconnaissance and MITM attacks.
@@ -63,6 +64,7 @@ Generated from `data/catalog/projects.json`.
 - [colors](https://github.com/IBM-Design/colors) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [commacd](https://github.com/shyiko/commacd) — Other Software — Public GitHub software project in Other Software.
 - [commix](https://github.com/commixproject/commix) — Operating Systems — Automated Αll-in-One OS command injection exploitation tool.
+- [compojure](https://github.com/weavejester/compojure) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [Compressor](https://github.com/zetbaitsu/Compressor) — Mobile Applications — Public GitHub software project in Mobile Applications.
 - [Conferences.digital](https://github.com/zagahr/Conferences.digital) — Desktop Applications — Public GitHub software project in Desktop Applications.
 - [config](https://github.com/lightbend/config) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
@@ -100,5 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [DCGAN](https://github.com/tensorlayer/DCGAN) — Other Software — Public GitHub software project in Other Software.
 - [dcn.tf](https://github.com/jazzsaxmafia/dcn.tf) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
 - [ddgr](https://github.com/jarun/ddgr) — Developer Tools — Public GitHub software project in Developer Tools.
-- [debezium](https://github.com/debezium/debezium) — Data and Databases — Public GitHub software project in Data and Databases.
-- [Decompose](https://github.com/arkivanov/Decompose) — Mobile Applications — Public GitHub software project in Mobile Applications.

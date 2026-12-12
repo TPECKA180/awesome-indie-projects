@@ -2,6 +2,10 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [PyBoy](https://github.com/Baekalfen/PyBoy) — Games — Public GitHub software project in Games.
+- [pydantic-ai](https://github.com/pydantic/pydantic-ai) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
+- [pylon](https://github.com/getcronit/pylon) — Other Software — Public GitHub software project in Other Software.
+- [q](https://github.com/cal2195/q) — Developer Tools — Public GitHub software project in Developer Tools.
 - [qfc](https://github.com/pindexis/qfc) — Other Software — Public GitHub software project in Other Software.
 - [qira](https://github.com/geohot/qira) — Other Software — QEMU Interactive Runtime Analyser
 - [querydsl](https://github.com/querydsl/querydsl) — Other Software — Public GitHub software project in Other Software.
@@ -41,6 +45,7 @@ Generated from `data/catalog/projects.json`.
 - [ROPgadget](https://github.com/JonathanSalwan/ROPgadget) — Other Software — This tool lets you search your gadgets on your binaries to facilitate your ROP exploitation. ROPgadget supports ELF, PE and Mach-O format on x86, x64, ARM, ARM64, PowerPC, SPARC, MIPS, RISC-V 64, and RISC-V Compressed architectures.
 - [roseau](https://github.com/alien-tools/roseau) — Libraries and Frameworks — Fast and accurate API breaking change and compatibility analysis of Java libraries.
 - [routex](https://github.com/Ad3bay0c/routex) — Artificial Intelligence — Lightweight AI agent runtime for Go. Define multi-agent crews in YAML, run them with goroutines and channels, and let the runtime handle scheduling, parallelism, retries, and observability — without leaving the Go ecosystem.
+- [rpcx](https://github.com/smallnest/rpcx) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [RsaCtfTool](https://github.com/RsaCtfTool/RsaCtfTool) — Security and Privacy — RSA attack tool (mainly for ctf) - retrieve private key from weak public key and/or uncipher data
 - [rsatool](https://github.com/ius/rsatool) — Other Software — rsatool can be used to calculate RSA and RSA-CRT parameters
 - [rtc3test](https://github.com/aaaaaa123456789/rtc3test) — Games — Public GitHub software project in Games.
@@ -56,12 +61,14 @@ Generated from `data/catalog/projects.json`.
 - [schemaspy](https://github.com/schemaspy/schemaspy) — Data and Databases — Public GitHub software project in Data and Databases.
 - [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) — Science — Public GitHub software project in Science.
 - [scorebot](https://github.com/legitbs/scorebot) — Other Software — Public GitHub software project in Other Software.
+- [scotty](https://github.com/scotty-web/scotty) — Web Applications — Public GitHub software project in Web Applications.
 - [scriptella-etl](https://github.com/scriptella/scriptella-etl) — Data and Databases — Public GitHub software project in Data and Databases.
 - [sealed-env](https://github.com/davidalmeidac/sealed-env) — Security and Privacy — Public GitHub software project in Security and Privacy.
 - [SecGen](https://github.com/cliffe/SecGen) — Security and Privacy — Create randomly insecure VMs
 - [semantic-search](https://github.com/DavidBelicza/semantic-search) — Data and Databases — 👀 Semantic search over PDF, Markdown, and source code; chunks and indexes files into AI embeddings in a vector database for meaning-based search.
 - [seq2seq-chatbot](https://github.com/tensorlayer/seq2seq-chatbot) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
 - [seq2seq-signal-prediction](https://github.com/guillaume-chevalier/seq2seq-signal-prediction) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
+- [servant](https://github.com/haskell-servant/servant) — Web Applications — Public GitHub software project in Web Applications.
 - [server](https://github.com/graphitejs/server) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [setup-go](https://github.com/actions/setup-go) — Productivity — Public GitHub software project in Productivity.
 - [setup-node](https://github.com/actions/setup-node) — Productivity — Public GitHub software project in Productivity.
@@ -95,10 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [sonar-java](https://github.com/SonarSource/sonar-java) — Security and Privacy — :coffee: SonarSource Static Analyzer for Java Code Quality and Security
 - [sourcerer](https://github.com/xero/sourcerer) — Developer Tools — Public GitHub software project in Developer Tools.
 - [spark](https://github.com/holman/spark) — Developer Tools — Public GitHub software project in Developer Tools.
-- [spark.fish](https://github.com/jorgebucaran/spark.fish) — Other Software — Public GitHub software project in Other Software.
-- [spin](https://github.com/spinframework/spin) — Other Software — Public GitHub software project in Other Software.
-- [Spin.Swift](https://github.com/Spinners/Spin.Swift) — Other Software — Public GitHub software project in Other Software.
-- [spock](https://github.com/pgEdge/spock) — Other Software — Public GitHub software project in Other Software.
-- [spoon](https://github.com/INRIA/spoon) — Libraries and Frameworks — Spoon is a metaprogramming library to analyze and transform Java source code. :spoon: is made with :heart:, :beers: and :sparkles:. It parses source files to build a well-designed AST with powerful analysis and transformation API.
-- [spot](https://github.com/rauchg/spot) — Other Software — Public GitHub software project in Other Software.
-- [spotbugs](https://github.com/spotbugs/spotbugs) — Other Software — SpotBugs is FindBugs' successor. A tool for static analysis to look for bugs in Java code.

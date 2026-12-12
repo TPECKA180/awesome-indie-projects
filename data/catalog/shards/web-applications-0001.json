@@ -1,10 +1,59 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T08:24:35Z",
+  "generated_at": "2026-12-12T08:26:36Z",
   "category": "Web Applications",
   "offset": 0,
-  "count": 29,
+  "count": 34,
   "projects": [
+    {
+      "repository_id": 267619299,
+      "name": "activej",
+      "url": "https://github.com/activej/activej",
+      "description": "Public GitHub software project in Web Applications.",
+      "github_description": "",
+      "category": "Web Applications",
+      "topics": [
+        "async",
+        "code-generation",
+        "dependency-injection",
+        "framework",
+        "high-performance"
+      ],
+      "github_topics": [
+        "async",
+        "code-generation",
+        "dependency-injection",
+        "framework",
+        "high-performance"
+      ],
+      "aip_tags": [
+        "async",
+        "code-generation",
+        "dependency-injection",
+        "framework",
+        "high-performance"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-12T08:26:20Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:26:20Z",
+        "source_commit_sha": "417c83dc4de7c8e0f2c147b36f12c5e6fbb549b8",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "mfornos/awesome-microservices",
+        "source_url": "https://github.com/mfornos/awesome-microservices"
+      }
+    },
     {
       "repository_id": 399171157,
       "name": "authx",
@@ -571,6 +620,55 @@
       }
     },
     {
+      "repository_id": 50709152,
+      "name": "iris",
+      "url": "https://github.com/kataras/iris",
+      "description": "Public GitHub software project in Web Applications.",
+      "github_description": "",
+      "category": "Web Applications",
+      "topics": [
+        "dependency-injection",
+        "go",
+        "golang",
+        "http2",
+        "iris"
+      ],
+      "github_topics": [
+        "dependency-injection",
+        "go",
+        "golang",
+        "http2",
+        "iris"
+      ],
+      "aip_tags": [
+        "dependency-injection",
+        "go",
+        "golang",
+        "http2",
+        "iris"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-12T08:26:20Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:26:20Z",
+        "source_commit_sha": "417c83dc4de7c8e0f2c147b36f12c5e6fbb549b8",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "mfornos/awesome-microservices",
+        "source_url": "https://github.com/mfornos/awesome-microservices"
+      }
+    },
+    {
       "repository_id": 143336943,
       "name": "jeff",
       "url": "https://github.com/abraithwaite/jeff",
@@ -1008,6 +1106,89 @@
       }
     },
     {
+      "repository_id": 3077100,
+      "name": "scotty",
+      "url": "https://github.com/scotty-web/scotty",
+      "description": "Public GitHub software project in Web Applications.",
+      "github_description": "",
+      "category": "Web Applications",
+      "topics": [
+        "rest",
+        "rest-api",
+        "web-framework"
+      ],
+      "github_topics": [
+        "rest",
+        "rest-api",
+        "web-framework"
+      ],
+      "aip_tags": [
+        "rest",
+        "rest-api",
+        "web-framework"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-12T08:26:20Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:26:20Z",
+        "source_commit_sha": "417c83dc4de7c8e0f2c147b36f12c5e6fbb549b8",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "mfornos/awesome-microservices",
+        "source_url": "https://github.com/mfornos/awesome-microservices"
+      }
+    },
+    {
+      "repository_id": 27440142,
+      "name": "servant",
+      "url": "https://github.com/haskell-servant/servant",
+      "description": "Public GitHub software project in Web Applications.",
+      "github_description": "",
+      "category": "Web Applications",
+      "topics": [
+        "hacktoberfest",
+        "haskell"
+      ],
+      "github_topics": [
+        "hacktoberfest",
+        "haskell"
+      ],
+      "aip_tags": [
+        "hacktoberfest",
+        "haskell"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-12T08:26:20Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:26:20Z",
+        "source_commit_sha": "417c83dc4de7c8e0f2c147b36f12c5e6fbb549b8",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "mfornos/awesome-microservices",
+        "source_url": "https://github.com/mfornos/awesome-microservices"
+      }
+    },
+    {
       "repository_id": 110152097,
       "name": "shellhistory",
       "url": "https://github.com/pawamoy/shellhistory",
@@ -1284,6 +1465,43 @@
         "source_license": "MIT",
         "source_repository": "vuejs/awesome-vue",
         "source_url": "https://github.com/vuejs/awesome-vue"
+      }
+    },
+    {
+      "repository_id": 237904,
+      "name": "yesod",
+      "url": "https://github.com/yesodweb/yesod",
+      "description": "Public GitHub software project in Web Applications.",
+      "github_description": "",
+      "category": "Web Applications",
+      "topics": [
+        "web"
+      ],
+      "github_topics": [
+        "web"
+      ],
+      "aip_tags": [
+        "web"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-12T08:26:20Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:26:20Z",
+        "source_commit_sha": "417c83dc4de7c8e0f2c147b36f12c5e6fbb549b8",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "mfornos/awesome-microservices",
+        "source_url": "https://github.com/mfornos/awesome-microservices"
       }
     }
   ]

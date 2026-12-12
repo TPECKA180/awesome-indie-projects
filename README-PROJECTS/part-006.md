@@ -2,6 +2,9 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [kubernetes-client](https://github.com/fabric8io/kubernetes-client) — Other Software — Java client for Kubernetes & OpenShift
+- [kubernetes-failure-stories](https://github.com/hjacobs/kubernetes-failure-stories) — Other Software — Public GitHub software project in Other Software.
+- [labeler](https://github.com/actions/labeler) — Other Software — Public GitHub software project in Other Software.
 - [landscapist](https://github.com/skydoves/landscapist) — Mobile Applications — Public GitHub software project in Mobile Applications.
 - [langchain](https://github.com/langchain-ai/langchain) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
 - [langchain4j](https://github.com/langchain4j/langchain4j) — Artificial Intelligence — LangChain4j is an idiomatic, open-source Java library for building LLM-powered applications on the JVM. It offers a unified API over popular LLM providers and vector stores, and makes implementing tool calling (including MCP support), agent
@@ -36,6 +39,7 @@ Generated from `data/catalog/projects.json`.
 - [lstm-char-cnn-tensorflow](https://github.com/carpedm20/lstm-char-cnn-tensorflow) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
 - [LSTM-Human-Activity-Recognition](https://github.com/guillaume-chevalier/LSTM-Human-Activity-Recognition) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
 - [luigi](https://github.com/spotify/luigi) — Productivity — Public GitHub software project in Productivity.
+- [lura](https://github.com/luraproject/lura) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [macaca](https://github.com/alibaba/macaca) — Mobile Applications — Public GitHub software project in Mobile Applications.
 - [mackup](https://github.com/lra/mackup) — Other Software — Public GitHub software project in Other Software.
 - [Maker](https://github.com/cojen/Maker) — Other Software — Cojen/Maker is a lightweight, full-featured, low-level dynamic Java class generator designed for ease of use.
@@ -98,7 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [neuralart\_tensorflow](https://github.com/ckmarkoh/neuralart_tensorflow) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
 - [new-moon](https://github.com/taniarascia/new-moon) — Web Applications — Public GitHub software project in Web Applications.
 - [nexus](https://github.com/graphql-nexus/nexus) — Other Software — Public GitHub software project in Other Software.
-- [ngs](https://github.com/ngs-lang/ngs) — Developer Tools — Public GitHub software project in Developer Tools.
-- [night-config](https://github.com/TheElectronWill/night-config) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
-- [NightShade](https://github.com/akama/NightShade) — Libraries and Frameworks — A simple capture the flag framework.
-- [nipe](https://github.com/htrgouvea/nipe) — Security and Privacy — An engine to make Tor network your default gateway

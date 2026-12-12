@@ -2,6 +2,10 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [ngs](https://github.com/ngs-lang/ngs) — Developer Tools — Public GitHub software project in Developer Tools.
+- [night-config](https://github.com/TheElectronWill/night-config) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
+- [NightShade](https://github.com/akama/NightShade) — Libraries and Frameworks — A simple capture the flag framework.
+- [nipe](https://github.com/htrgouvea/nipe) — Security and Privacy — An engine to make Tor network your default gateway
 - [nnn](https://github.com/jarun/nnn) — Developer Tools — Public GitHub software project in Developer Tools.
 - [nozzlr](https://github.com/intrd/nozzlr) — Libraries and Frameworks — DEPRECATED, Nozzlr is a bruteforce framework, trully modular and script-friendly
 - [NTM-tensorflow](https://github.com/carpedm20/NTM-tensorflow) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
@@ -98,7 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [pwndbg](https://github.com/pwndbg/pwndbg) — Security and Privacy — Exploit Development and Reverse Engineering with GDB & LLDB Made Easy
 - [pwntools](https://github.com/Gallopsled/pwntools) — Security and Privacy — CTF framework and exploit development library
 - [pwntools-write-ups](https://github.com/Gallopsled/pwntools-write-ups) — Security and Privacy — A colleciton of CTF write-ups all using pwntools
-- [PyBoy](https://github.com/Baekalfen/PyBoy) — Games — Public GitHub software project in Games.
-- [pydantic-ai](https://github.com/pydantic/pydantic-ai) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
-- [pylon](https://github.com/getcronit/pylon) — Other Software — Public GitHub software project in Other Software.
-- [q](https://github.com/cal2195/q) — Developer Tools — Public GitHub software project in Developer Tools.

@@ -10,6 +10,7 @@ Generated from `data/catalog/projects.json`.
 - [abricotine](https://github.com/brrd/abricotine) — Developer Tools — Public GitHub software project in Developer Tools.
 - [Accio](https://github.com/JamitLabs/Accio) — Mobile Applications — Public GitHub software project in Mobile Applications.
 - [acra](https://github.com/cossacklabs/acra) — Security and Privacy — Public GitHub software project in Security and Privacy.
+- [activej](https://github.com/activej/activej) — Web Applications — Public GitHub software project in Web Applications.
 - [actual-schema-gradle-plugin](https://github.com/YRashid/actual-schema-gradle-plugin) — Data and Databases — Public GitHub software project in Data and Databases.
 - [AegisFlow](https://github.com/saivedant169/AegisFlow) — Data and Databases — Local-first policy gateway for coding agents. Allow, review, or block MCP, shell, SQL, GitHub, and HTTP actions with scoped credentials and signed evidence.
 - [Aetheris](https://github.com/Colin4k1024/Aetheris) — Productivity — Execution runtime for intelligent agents with event-sourced, recoverable task orchestration.
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [bazel](https://github.com/bazelbuild/bazel) — Other Software — a fast, scalable, multi-language and extensible build system
 - [bd](https://github.com/vigneshwaranr/bd) — Other Software — Public GitHub software project in Other Software.
 - [bdr](https://github.com/2ndQuadrant/bdr) — Web Applications — Public GitHub software project in Web Applications.
-- [Beak](https://github.com/yonaskolb/Beak) — Developer Tools — Public GitHub software project in Developer Tools.

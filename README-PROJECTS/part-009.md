@@ -2,6 +2,13 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [spark.fish](https://github.com/jorgebucaran/spark.fish) — Other Software — Public GitHub software project in Other Software.
+- [spin](https://github.com/spinframework/spin) — Other Software — Public GitHub software project in Other Software.
+- [Spin.Swift](https://github.com/Spinners/Spin.Swift) — Other Software — Public GitHub software project in Other Software.
+- [spock](https://github.com/pgEdge/spock) — Other Software — Public GitHub software project in Other Software.
+- [spoon](https://github.com/INRIA/spoon) — Libraries and Frameworks — Spoon is a metaprogramming library to analyze and transform Java source code. :spoon: is made with :heart:, :beers: and :sparkles:. It parses source files to build a well-designed AST with powerful analysis and transformation API.
+- [spot](https://github.com/rauchg/spot) — Other Software — Public GitHub software project in Other Software.
+- [spotbugs](https://github.com/spotbugs/spotbugs) — Other Software — SpotBugs is FindBugs' successor. A tool for static analysis to look for bugs in Java code.
 - [spotless](https://github.com/diffplug/spotless) — Data and Databases — Keep your code spotless
 - [spring-ai](https://github.com/spring-projects/spring-ai) — Artificial Intelligence — An Application Framework for AI Engineering
 - [spring-ai-alibaba](https://github.com/alibaba/spring-ai-alibaba) — Productivity — Agentic AI Framework for Java Developers
@@ -42,6 +49,7 @@ Generated from `data/catalog/projects.json`.
 - [swiftly](https://github.com/swiftlang/swiftly) — Other Software — Public GitHub software project in Other Software.
 - [swiftui-atom-properties](https://github.com/ra1028/swiftui-atom-properties) — Other Software — Public GitHub software project in Other Software.
 - [swiftui-simplex-architecture](https://github.com/Ryu0118/swiftui-simplex-architecture) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
+- [system](https://github.com/danielsz/system) — Other Software — Public GitHub software project in Other Software.
 - [tablesaw](https://github.com/jtablesaw/tablesaw) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
 - [tads-boilerplate](https://github.com/thomvaill/tads-boilerplate) — Other Software — Public GitHub software project in Other Software.
 - [taikai](https://github.com/enofex/taikai) — Libraries and Frameworks — Taikai is an extension of the popular ArchUnit library, offering a comprehensive suite of predefined rules and checks tailored for various technologies.🌟 Star if you like it!
@@ -66,6 +74,7 @@ Generated from `data/catalog/projects.json`.
 - [TensorLayer](https://github.com/tensorlayer/TensorLayer) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
 - [tere](https://github.com/mgunyho/tere) — Other Software — Public GitHub software project in Other Software.
 - [terminal-AdvancedNewFile](https://github.com/tanrax/terminal-AdvancedNewFile) — Other Software — Public GitHub software project in Other Software.
+- [tesla-microservice](https://github.com/otto-de/tesla-microservice) — Other Software — Public GitHub software project in Other Software.
 - [text-to-image](https://github.com/zsdonghao/text-to-image) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
 - [the\_silver\_searcher](https://github.com/ggreer/the_silver_searcher) — Other Software — Public GitHub software project in Other Software.
 - [thefuck](https://github.com/nvbn/thefuck) — Developer Tools — Public GitHub software project in Developer Tools.
@@ -93,12 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [Unsup-Im2Im](https://github.com/zsdonghao/Unsup-Im2Im) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
 - [up](https://github.com/shannonmoeller/up) — Developer Tools — Public GitHub software project in Developer Tools.
 - [upload-artifact](https://github.com/actions/upload-artifact) — Other Software — Public GitHub software project in Other Software.
-- [upload-release-asset](https://github.com/actions/upload-release-asset) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
-- [urql](https://github.com/urql-graphql/urql) — Other Software — Public GitHub software project in Other Software.
-- [usbrip](https://github.com/snovvcrash/usbrip) — Security and Privacy — Tracking history of USB events on GNU/Linux
-- [use-omz](https://github.com/getantidote/use-omz) — Other Software — Public GitHub software project in Other Software.
-- [uSockets](https://github.com/uNetworking/uSockets) — Other Software — Public GitHub software project in Other Software.
-- [usql](https://github.com/xo/usql) — Data and Databases — Public GitHub software project in Data and Databases.
-- [uWebSockets](https://github.com/uNetworking/uWebSockets) — Web Applications — Public GitHub software project in Web Applications.
-- [v](https://github.com/rupa/v) — Other Software — Public GitHub software project in Other Software.
-- [v0lt](https://github.com/P1kachu/v0lt) — Security and Privacy — Security CTF Toolkit (Not maintained anymore)
