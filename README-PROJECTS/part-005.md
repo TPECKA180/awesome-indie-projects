@@ -2,6 +2,8 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [hotplex](https://github.com/hrygo/hotplex) — Artificial Intelligence — HotPlex — Unified access layer for AI Coding Agent.
+- [how2](https://github.com/santinic/how2) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
 - [hr](https://github.com/LuRsT/hr) — Developer Tools — Public GitHub software project in Developer Tools.
 - [hss](https://github.com/six-ddc/hss) — Other Software — Public GitHub software project in Other Software.
 - [hstr](https://github.com/dvorka/hstr) — Developer Tools — Public GitHub software project in Developer Tools.
@@ -100,5 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [lanterna](https://github.com/mabe02/lanterna) — Libraries and Frameworks — Java library for creating text-based GUIs
 - [lazy-cd](https://github.com/pedramamini/lazy-cd) — Other Software — Public GitHub software project in Other Software.
 - [lazy.nvim](https://github.com/folke/lazy.nvim) — Developer Tools — Public GitHub software project in Developer Tools.
-- [lazykali](https://github.com/jlevitsk/lazykali) — Other Software — A refresh of LazyKali which simplifies install of tools and configuration. Original author appears missing.
-- [lettuce](https://github.com/redis/lettuce) — Other Software — Public GitHub software project in Other Software.

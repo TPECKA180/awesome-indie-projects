@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T08:08:36Z",
-  "count": 924,
+  "generated_at": "2026-12-12T08:17:35Z",
+  "count": 934,
   "shard_size": 500,
   "categories": [
     {
@@ -30,11 +30,11 @@
     {
       "category": "Data and Databases",
       "slug": "data-and-databases",
-      "count": 81,
+      "count": 88,
       "shards": [
         {
           "path": "data/catalog/shards/data-and-databases-0001.json",
-          "count": 81
+          "count": 88
         }
       ]
     },
@@ -63,11 +63,11 @@
     {
       "category": "Developer Tools",
       "slug": "developer-tools",
-      "count": 111,
+      "count": 113,
       "shards": [
         {
           "path": "data/catalog/shards/developer-tools-0001.json",
-          "count": 111
+          "count": 113
         }
       ]
     },
@@ -190,11 +190,11 @@
     {
       "category": "Security and Privacy",
       "slug": "security-and-privacy",
-      "count": 56,
+      "count": 57,
       "shards": [
         {
           "path": "data/catalog/shards/security-and-privacy-0001.json",
-          "count": 56
+          "count": 57
         }
       ]
     },

@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [bettercap](https://github.com/bettercap/bettercap) — Security and Privacy — The Swiss Army knife for 802.11, BLE, HID, CAN-bus, IPv4 and IPv6 networks reconnaissance and MITM attacks.
 - [binjgb](https://github.com/binji/binjgb) — Other Software — Public GitHub software project in Other Software.
 - [binwalk](https://github.com/ReFirmLabs/binwalk) — Hardware and Embedded — Firmware Analysis Tool
 - [bitcoinj](https://github.com/bitcoinj/bitcoinj) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
@@ -46,6 +47,7 @@ Generated from `data/catalog/projects.json`.
 - [clear-config-java](https://github.com/japgolly/clear-config-java) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [clickhouse-java](https://github.com/ClickHouse/clickhouse-java) — Other Software — Public GitHub software project in Other Software.
 - [client-query-cache](https://github.com/alessio-locatelli/client-query-cache) — Libraries and Frameworks — A Python library that speeds up repeated PyMongo queries with client-side caching, using MongoDB change streams for automatic cache invalidation; especially useful for read-heavy applications.
+- [cloudberry](https://github.com/apache/cloudberry) — Data and Databases — Public GitHub software project in Data and Databases.
 - [CloudClip](https://github.com/skywind3000/CloudClip) — Other Software — Public GitHub software project in Other Software.
 - [clover](https://github.com/openclover/clover) — Other Software — This repository contains source code of OpenClover Core as well as its integrations: Clover-for-Ant, Clover-for-Eclipse and Clover-for-IDEA plugins. Sources are licensed under Apache 2.0 license.
 - [CocoaPods](https://github.com/CocoaPods/CocoaPods) — Mobile Applications — Public GitHub software project in Mobile Applications.
@@ -100,5 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [dekart](https://github.com/dekart-xyz/dekart) — Data and Databases — Public GitHub software project in Data and Databases.
 - [delete-package-versions](https://github.com/actions/delete-package-versions) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [delta-coverage-plugin](https://github.com/gw-kit/delta-coverage-plugin) — Developer Tools — Gradle plugin and CLI for computing code coverage of new/modified code based on a diff
-- [deltaspike](https://github.com/apache/deltaspike) — Other Software — Public GitHub software project in Other Software.
-- [demovfuscator](https://github.com/leetonidas/demovfuscator) — Other Software — A work-in-progress deobfuscator for movfuscated binaries

@@ -2,6 +2,13 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [RealDiff](https://github.com/issacnitin/RealDiff) — Other Software — Runtime behavior diffs for pull requests
+- [realm-java](https://github.com/realm/realm-java) — Mobile Applications — Public GitHub software project in Mobile Applications.
+- [Recaf](https://github.com/Col-E/Recaf) — Developer Tools — The modern Java bytecode editor
+- [record-builder](https://github.com/Randgalt/record-builder) — Other Software — Public GitHub software project in Other Software.
+- [redash](https://github.com/getredash/redash) — Data and Databases — Public GitHub software project in Data and Databases.
+- [redisson](https://github.com/redisson/redisson) — Data and Databases — Public GitHub software project in Data and Databases.
+- [ReduxUI](https://github.com/gre4ixin/ReduxUI) — Mobile Applications — Public GitHub software project in Mobile Applications.
 - [RefactorFirst](https://github.com/refactorfirst/RefactorFirst) — Libraries and Frameworks — Identifies and prioritizes Class and Package Cycles and Anti-pattens in Java & Kotlin codebases you should refactor first.
 - [regulus](https://github.com/neul-labs/regulus) — Other Software — The EU & UK compliance plane for Google ADK.
 - [relay](https://github.com/meta/relay) — Data and Databases — Public GitHub software project in Data and Databases.
@@ -28,10 +35,12 @@ Generated from `data/catalog/projects.json`.
 - [runner](https://github.com/actions/runner) — Other Software — Public GitHub software project in Other Software.
 - [runner-images](https://github.com/actions/runner-images) — Other Software — Public GitHub software project in Other Software.
 - [rust-gb](https://github.com/zlfn/rust-gb) — Hardware and Embedded — Public GitHub software project in Hardware and Embedded.
+- [sabiql](https://github.com/riii111/sabiql) — Data and Databases — Public GitHub software project in Data and Databases.
 - [SameBoy](https://github.com/LIJI32/SameBoy) — Games — Public GitHub software project in Games.
 - [SameSuite](https://github.com/LIJI32/SameSuite) — Games — Public GitHub software project in Games.
 - [scalecube-services](https://github.com/scalecube/scalecube-services) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [SchemaCrawler](https://github.com/schemacrawler/SchemaCrawler) — Data and Databases — Public GitHub software project in Data and Databases.
+- [schemaspy](https://github.com/schemaspy/schemaspy) — Data and Databases — Public GitHub software project in Data and Databases.
 - [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) — Science — Public GitHub software project in Science.
 - [scorebot](https://github.com/legitbs/scorebot) — Other Software — Public GitHub software project in Other Software.
 - [scriptella-etl](https://github.com/scriptella/scriptella-etl) — Data and Databases — Public GitHub software project in Data and Databases.
@@ -88,17 +97,8 @@ Generated from `data/catalog/projects.json`.
 - [sqladmin](https://github.com/smithyhq/sqladmin) — Web Applications — Public GitHub software project in Web Applications.
 - [sqlline](https://github.com/julianhyde/sqlline) — Data and Databases — Public GitHub software project in Data and Databases.
 - [sqlmap](https://github.com/sqlmapproject/sqlmap) — Data and Databases — Automatic SQL injection and database takeover tool
+- [squix](https://github.com/eduardofuncao/squix) — Data and Databases — Public GitHub software project in Data and Databases.
 - [SRGAN](https://github.com/tensorlayer/SRGAN) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
 - [sshfs](https://github.com/osxfuse/sshfs) — Other Software — Public GitHub software project in Other Software.
 - [stale](https://github.com/actions/stale) — Other Software — Public GitHub software project in Other Software.
 - [starlette-admin](https://github.com/jowilf/starlette-admin) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
-- [starrocks](https://github.com/StarRocks/starrocks) — Data and Databases — Public GitHub software project in Data and Databases.
-- [starter-workflows](https://github.com/actions/starter-workflows) — Other Software — Public GitHub software project in Other Software.
-- [StegCracker](https://github.com/Paradoxis/StegCracker) — Security and Privacy — Steganography brute-force utility to uncover hidden data inside files
-- [stegextract](https://github.com/evyatarmeged/stegextract) — Security and Privacy — Detect hidden files and text in images
-- [stolon](https://github.com/sorintlab/stolon) — Other Software — Public GitHub software project in Other Software.
-- [Store](https://github.com/MobileNativeFoundation/Store) — Data and Databases — Public GitHub software project in Data and Databases.
-- [store.nvim](https://github.com/alex-popov-tech/store.nvim) — Developer Tools — Public GitHub software project in Developer Tools.
-- [storm](https://github.com/apache/storm) — Other Software — Public GitHub software project in Other Software.
-- [Sudocabulary](https://github.com/badarsh2/Sudocabulary) — Other Software — Public GitHub software project in Other Software.
-- [super\_lazy.nvim](https://github.com/cosmicbuffalo/super_lazy.nvim) — Other Software — Public GitHub software project in Other Software.

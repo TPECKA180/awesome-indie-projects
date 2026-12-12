@@ -1,10 +1,59 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T08:08:36Z",
+  "generated_at": "2026-12-12T08:17:35Z",
   "category": "Security and Privacy",
   "offset": 0,
-  "count": 56,
+  "count": 57,
   "projects": [
+    {
+      "repository_id": 73724173,
+      "name": "acra",
+      "url": "https://github.com/cossacklabs/acra",
+      "description": "Public GitHub software project in Security and Privacy.",
+      "github_description": "",
+      "category": "Security and Privacy",
+      "topics": [
+        "crypto",
+        "cryptography",
+        "database-proxy",
+        "databases",
+        "django"
+      ],
+      "github_topics": [
+        "crypto",
+        "cryptography",
+        "database-proxy",
+        "databases",
+        "django"
+      ],
+      "aip_tags": [
+        "crypto",
+        "cryptography",
+        "database-proxy",
+        "databases",
+        "django"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-12T08:17:19Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:17:19Z",
+        "source_commit_sha": "cf91cac12b21903949f054107a6c7b559765764d",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "dhamaniasad/awesome-postgres",
+        "source_url": "https://github.com/dhamaniasad/awesome-postgres"
+      }
+    },
     {
       "repository_id": 31452467,
       "name": "awesome-ctf",

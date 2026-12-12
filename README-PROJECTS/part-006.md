@@ -2,6 +2,8 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [lazykali](https://github.com/jlevitsk/lazykali) — Other Software — A refresh of LazyKali which simplifies install of tools and configuration. Original author appears missing.
+- [lettuce](https://github.com/redis/lettuce) — Other Software — Public GitHub software project in Other Software.
 - [lf](https://github.com/gokcehan/lf) — Other Software — Public GitHub software project in Other Software.
 - [lf.sh](https://github.com/suewonjp/lf.sh) — Other Software — Public GitHub software project in Other Software.
 - [libformatstr](https://github.com/hellman/libformatstr) — Other Software — Simplify format string exploitation.
@@ -51,6 +53,7 @@ Generated from `data/catalog/projects.json`.
 - [mgba](https://github.com/mgba-emu/mgba) — Games — Public GitHub software project in Games.
 - [micro-graphql-react](https://github.com/arackaf/micro-graphql-react) — Other Software — Public GitHub software project in Other Software.
 - [microconfig](https://github.com/microconfig/microconfig) — Other Software — Public GitHub software project in Other Software.
+- [migrationpilot](https://github.com/mickelsamuel/migrationpilot) — Data and Databases — Public GitHub software project in Data and Databases.
 - [min](https://github.com/minbrowser/min) — Security and Privacy — Public GitHub software project in Security and Privacy.
 - [mini.nvim](https://github.com/nvim-mini/mini.nvim) — Developer Tools — Public GitHub software project in Developer Tools.
 - [minimp3](https://github.com/tosone/minimp3) — Other Software — Decode mp3 base on https://github.com/lieff/minimp3
@@ -99,6 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [objection](https://github.com/sensepost/objection) — Mobile Applications — 📱 objection - runtime mobile exploration
 - [oceanic-next-color-scheme](https://github.com/voronianski/oceanic-next-color-scheme) — Other Software — Public GitHub software project in Other Software.
 - [og-aws](https://github.com/open-guides/og-aws) — Web Applications — Public GitHub software project in Web Applications.
-- [oidc](https://github.com/zitadel/oidc) — Libraries and Frameworks — Easy to use OpenID Connect client and server library written for Go and certified by the OpenID Foundation
-- [ojp](https://github.com/Open-J-Proxy/ojp) — Other Software — Public GitHub software project in Other Software.
-- [ok-bash](https://github.com/secretGeek/ok-bash) — Other Software — Public GitHub software project in Other Software.

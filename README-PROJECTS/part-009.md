@@ -2,6 +2,16 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [starrocks](https://github.com/StarRocks/starrocks) — Data and Databases — Public GitHub software project in Data and Databases.
+- [starter-workflows](https://github.com/actions/starter-workflows) — Other Software — Public GitHub software project in Other Software.
+- [StegCracker](https://github.com/Paradoxis/StegCracker) — Security and Privacy — Steganography brute-force utility to uncover hidden data inside files
+- [stegextract](https://github.com/evyatarmeged/stegextract) — Security and Privacy — Detect hidden files and text in images
+- [stolon](https://github.com/sorintlab/stolon) — Other Software — Public GitHub software project in Other Software.
+- [Store](https://github.com/MobileNativeFoundation/Store) — Data and Databases — Public GitHub software project in Data and Databases.
+- [store.nvim](https://github.com/alex-popov-tech/store.nvim) — Developer Tools — Public GitHub software project in Developer Tools.
+- [storm](https://github.com/apache/storm) — Other Software — Public GitHub software project in Other Software.
+- [Sudocabulary](https://github.com/badarsh2/Sudocabulary) — Other Software — Public GitHub software project in Other Software.
+- [super\_lazy.nvim](https://github.com/cosmicbuffalo/super_lazy.nvim) — Other Software — Public GitHub software project in Other Software.
 - [supercov](https://github.com/supercorp-ai/supercov) — Security and Privacy — Coverage for coding agents
 - [svelte-apollo](https://github.com/timhall/svelte-apollo) — Other Software — Public GitHub software project in Other Software.
 - [SVGameBoy](https://github.com/kitsuneh/SVGameBoy) — Games — Public GitHub software project in Games.
@@ -92,13 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [vue-i18n](https://github.com/intlify/vue-i18n) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [w3af](https://github.com/andresriancho/w3af) — Security and Privacy — w3af: web application attack and audit framework, the open source web vulnerability scanner.
 - [wal](https://github.com/dylanaraps/wal) — Other Software — Public GitHub software project in Other Software.
-- [wal-e](https://github.com/wal-e/wal-e) — Data and Databases — Public GitHub software project in Data and Databases.
-- [wal-g](https://github.com/wal-g/wal-g) — Data and Databases — Public GitHub software project in Data and Databases.
-- [wangle](https://github.com/meta/wangle) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
-- [Weakly\_detector](https://github.com/jazzsaxmafia/Weakly_detector) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
-- [web-researcher-mcp](https://github.com/zoharbabin/web-researcher-mcp) — Artificial Intelligence — Search the web and primary sources, read full pages, and check every citation. MCP server for Claude, Cursor, Codex and more. Runs on your machine.
-- [web3j](https://github.com/LFDT-web3j/web3j) — Mobile Applications — Public GitHub software project in Mobile Applications.
-- [webtorrent-desktop](https://github.com/webtorrent/webtorrent-desktop) — Desktop Applications — Public GitHub software project in Desktop Applications.
-- [wemux](https://github.com/zolrath/wemux) — Other Software — Public GitHub software project in Other Software.
-- [wenyan-lang-vscode](https://github.com/antfu/wenyan-lang-vscode) — Developer Tools — Public GitHub software project in Developer Tools.
-- [wiredoctor](https://github.com/ddsha441981/wiredoctor) — Other Software — 🩺 Zero-intrusion runtime diagnostic and architectural analyzer for Spring Boot. Automatically detects cyclic dependencies, proxy overheads, and startup bottlenecks with an interactive physics-based HTML dashboard.

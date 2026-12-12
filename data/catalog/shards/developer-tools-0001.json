@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T08:08:36Z",
+  "generated_at": "2026-12-12T08:17:35Z",
   "category": "Developer Tools",
   "offset": 0,
-  "count": 111,
+  "count": 113,
   "projects": [
     {
       "repository_id": 46560339,
@@ -3462,6 +3462,104 @@
         "source_license": "CC0-1.0",
         "source_repository": "alebcay/awesome-shell",
         "source_url": "https://github.com/alebcay/awesome-shell"
+      }
+    },
+    {
+      "repository_id": 1147458609,
+      "name": "pgplan",
+      "url": "https://github.com/JacobArthurs/pgplan",
+      "description": "Public GitHub software project in Developer Tools.",
+      "github_description": "",
+      "category": "Developer Tools",
+      "topics": [
+        "cli",
+        "cobra",
+        "database",
+        "developer-tools",
+        "golang"
+      ],
+      "github_topics": [
+        "cli",
+        "cobra",
+        "database",
+        "developer-tools",
+        "golang"
+      ],
+      "aip_tags": [
+        "cli",
+        "cobra",
+        "database",
+        "developer-tools",
+        "golang"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-12T08:17:19Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:17:19Z",
+        "source_commit_sha": "cf91cac12b21903949f054107a6c7b559765764d",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "dhamaniasad/awesome-postgres",
+        "source_url": "https://github.com/dhamaniasad/awesome-postgres"
+      }
+    },
+    {
+      "repository_id": 170973361,
+      "name": "pgsh",
+      "url": "https://github.com/sastraxi/pgsh",
+      "description": "Public GitHub software project in Developer Tools.",
+      "github_description": "",
+      "category": "Developer Tools",
+      "topics": [
+        "dotenv",
+        "git",
+        "knex",
+        "postgresql",
+        "psql"
+      ],
+      "github_topics": [
+        "dotenv",
+        "git",
+        "knex",
+        "postgresql",
+        "psql"
+      ],
+      "aip_tags": [
+        "dotenv",
+        "git",
+        "knex",
+        "postgresql",
+        "psql"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-12T08:17:19Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:17:19Z",
+        "source_commit_sha": "cf91cac12b21903949f054107a6c7b559765764d",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "dhamaniasad/awesome-postgres",
+        "source_url": "https://github.com/dhamaniasad/awesome-postgres"
       }
     },
     {

@@ -2,6 +2,8 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [deltaspike](https://github.com/apache/deltaspike) — Other Software — Public GitHub software project in Other Software.
+- [demovfuscator](https://github.com/leetonidas/demovfuscator) — Other Software — A work-in-progress deobfuscator for movfuscated binaries
 - [dependency-analysis-gradle-plugin](https://github.com/autonomousapps/dependency-analysis-gradle-plugin) — Mobile Applications — Gradle plugin for JVM projects written in Java, Kotlin, Groovy, or Scala; and Android projects written in Java or Kotlin. Provides advice for managing dependencies and other applied plugins
 - [Design-Patterns-In-Swift](https://github.com/ochococo/Design-Patterns-In-Swift) — Design — Public GitHub software project in Design.
 - [desk](https://github.com/jamesob/desk) — Developer Tools — Public GitHub software project in Developer Tools.
@@ -100,5 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [gbforth](https://github.com/ams-hackers/gbforth) — Games — Public GitHub software project in Games.
 - [gef](https://github.com/hugsy/gef) — Security and Privacy — GEF (GDB Enhanced Features) - a modern experience for GDB with advanced debugging capabilities for exploit devs & reverse engineers on Linux
 - [generator-jhipster](https://github.com/jhipster/generator-jhipster) — Web Applications — Public GitHub software project in Web Applications.
-- [genieacs-mcp](https://github.com/GeiserX/genieacs-mcp) — Other Software — MCP Server for GenieACS written in Go
-- [genkit](https://github.com/genkit-ai/genkit) — Artificial Intelligence — Open-source framework for building agentic apps in JavaScript, Go, Dart, and Python, built and used in production by Google

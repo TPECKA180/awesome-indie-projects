@@ -9,6 +9,7 @@ Generated from `data/catalog/projects.json`.
 - [about-swift](https://github.com/NicolaLancellotti/about-swift) — Other Software — Public GitHub software project in Other Software.
 - [abricotine](https://github.com/brrd/abricotine) — Developer Tools — Public GitHub software project in Developer Tools.
 - [Accio](https://github.com/JamitLabs/Accio) — Mobile Applications — Public GitHub software project in Mobile Applications.
+- [acra](https://github.com/cossacklabs/acra) — Security and Privacy — Public GitHub software project in Security and Privacy.
 - [actual-schema-gradle-plugin](https://github.com/YRashid/actual-schema-gradle-plugin) — Data and Databases — Public GitHub software project in Data and Databases.
 - [AegisFlow](https://github.com/saivedant169/AegisFlow) — Data and Databases — Local-first policy gateway for coding agents. Allow, review, or block MCP, shell, SQL, GitHub, and HTTP actions with scoped credentials and signed evidence.
 - [Aetheris](https://github.com/Colin4k1024/Aetheris) — Productivity — Execution runtime for intelligent agents with event-sourced, recoverable task orchestration.
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [bd](https://github.com/vigneshwaranr/bd) — Other Software — Public GitHub software project in Other Software.
 - [bdr](https://github.com/2ndQuadrant/bdr) — Web Applications — Public GitHub software project in Web Applications.
 - [beep](https://github.com/gopxl/beep) — Libraries and Frameworks — A little package that brings sound to any Go application. Suitable for playback and audio-processing.
-- [bettercap](https://github.com/bettercap/bettercap) — Security and Privacy — The Swiss Army knife for 802.11, BLE, HID, CAN-bus, IPv4 and IPv6 networks reconnaissance and MITM attacks.
