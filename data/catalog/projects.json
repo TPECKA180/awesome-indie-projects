@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T07:25:18Z",
+  "generated_at": "2026-12-12T07:53:44Z",
   "projects": [
     {
       "repository_id": 976661020,
@@ -33781,6 +33781,279 @@
         "typescript"
       ],
       "url": "https://github.com/truedraftcad/truedraft-cad"
+    },
+    {
+      "added_at": "2026-12-12T07:53:28Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Libraries and Frameworks",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "name": "ical4j",
+      "owner_id": 4686041,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T07:53:28Z",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_file": "README.md",
+        "source_license": "CC-BY-SA-4.0",
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java"
+      },
+      "repository_id": 12554522,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "icalendar",
+        "java",
+        "library",
+        "scheduling"
+      ],
+      "url": "https://github.com/ical4j/ical4j",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-12T07:53:28Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Productivity",
+      "description": "Public GitHub software project in Productivity.",
+      "name": "jollyday",
+      "owner_id": 55287629,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T07:53:28Z",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_file": "README.md",
+        "source_license": "CC-BY-SA-4.0",
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java"
+      },
+      "repository_id": 475804152,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "bank-holidays",
+        "calculate-holidays",
+        "calendar",
+        "hacktoberfest",
+        "holiday"
+      ],
+      "url": "https://github.com/focus-shift/jollyday",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-12T07:53:28Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "threeten-extra",
+      "owner_id": 873264,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T07:53:28Z",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_file": "README.md",
+        "source_license": "CC-BY-SA-4.0",
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java"
+      },
+      "repository_id": 6742151,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "open-source"
+      ],
+      "url": "https://github.com/ThreeTen/threeten-extra",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-12T07:53:28Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Productivity",
+      "description": "Public GitHub software project in Productivity.",
+      "name": "Time4J",
+      "owner_id": 3025695,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T07:53:28Z",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_file": "README.md",
+        "source_license": "CC-BY-SA-4.0",
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java"
+      },
+      "repository_id": 11652141,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "calendar",
+        "duration",
+        "interval",
+        "java",
+        "moon"
+      ],
+      "url": "https://github.com/MenoData/Time4J",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-12T07:53:28Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Libraries and Frameworks",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "name": "bitcoinj",
+      "owner_id": 5951625,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T07:53:28Z",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_file": "README.md",
+        "source_license": "CC-BY-SA-4.0",
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java"
+      },
+      "repository_id": 14514251,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "bech32",
+        "bip141",
+        "bip143",
+        "bip144",
+        "bip173"
+      ],
+      "url": "https://github.com/bitcoinj/bitcoinj",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-12T07:53:28Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "java-tron",
+      "owner_id": 34857411,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T07:53:28Z",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_file": "README.md",
+        "source_license": "CC-BY-SA-4.0",
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java"
+      },
+      "repository_id": 115411826,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "open-source"
+      ],
+      "url": "https://github.com/tronprotocol/java-tron",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-12T07:53:28Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Mobile Applications",
+      "description": "Public GitHub software project in Mobile Applications.",
+      "name": "web3j",
+      "owner_id": 185365164,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T07:53:28Z",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_file": "README.md",
+        "source_license": "CC-BY-SA-4.0",
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java"
+      },
+      "repository_id": 67328052,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "android",
+        "blockchain",
+        "ether",
+        "ethereum",
+        "java"
+      ],
+      "url": "https://github.com/LFDT-web3j/web3j",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-12T07:53:28Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "cfr",
+      "owner_id": 4944144,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T07:53:28Z",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_file": "README.md",
+        "source_license": "CC-BY-SA-4.0",
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java"
+      },
+      "repository_id": 19706727,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "open-source"
+      ],
+      "url": "https://github.com/leibnitz27/cfr",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-12T07:53:28Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "fernflower",
+      "owner_id": 878437,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T07:53:28Z",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_file": "README.md",
+        "source_license": "CC-BY-SA-4.0",
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java"
+      },
+      "repository_id": 24747351,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "decompiler",
+        "java",
+        "reverse-engineering"
+      ],
+      "url": "https://github.com/JetBrains/fernflower",
+      "verification_status": "Discovered"
     }
   ]
 }

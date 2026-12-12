@@ -2,6 +2,9 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [go-githubauth](https://github.com/jferrl/go-githubauth) — Other Software — GitHub App authentication for Go: installation tokens, JWTs and PATs as oauth2.TokenSource, plus webhook signature verification and KMS/HSM signing
+- [go-guardian](https://github.com/shaj13/go-guardian) — Libraries and Frameworks — Go-Guardian is a golang library that provides a simple, clean, and idiomatic way to create powerful modern API and web authentication.
+- [go-iam](https://github.com/melvinodsa/go-iam) — Other Software — iam platform written in golang
 - [go-jose](https://github.com/go-jose/go-jose) — Other Software — An implementation of JOSE standards (JWE, JWS, JWT) in Go
 - [go-jwt](https://github.com/pardnchiu/go-jwt) — Libraries and Frameworks — (module) A Go JWT authentication library with refresh token rotation, Redis-backed revocation, and Gin middleware
 - [go-jwt](https://github.com/deatil/go-jwt) — Web Applications — A JWT (JSON Web Token) library for Go.
@@ -86,6 +89,7 @@ Generated from `data/catalog/projects.json`.
 - [humanize-text](https://github.com/lynote-ai/humanize-text) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
 - [hyper](https://github.com/vercel/hyper) — Desktop Applications — Public GitHub software project in Desktop Applications.
 - [hyper-fetch](https://github.com/BetterTyped/hyper-fetch) — Data and Databases — Public GitHub software project in Data and Databases.
+- [ical4j](https://github.com/ical4j/ical4j) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [ice](https://github.com/zeroc-ice/ice) — Other Software — Public GitHub software project in Other Software.
 - [id3v2](https://github.com/n10v/id3v2) — Multimedia — 🎵 ID3 decoding and encoding library for Go
 - [ImageJ](https://github.com/imagej/ImageJ) — Science — Public GitHub software project in Science.
@@ -98,7 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [ios-project-template](https://github.com/messeb/ios-project-template) — Mobile Applications — Public GitHub software project in Mobile Applications.
 - [iTerm2-Color-Schemes](https://github.com/mbadolato/iTerm2-Color-Schemes) — Other Software — Public GitHub software project in Other Software.
 - [j2objc](https://github.com/google/j2objc) — Mobile Applications — Public GitHub software project in Mobile Applications.
-- [jackson-dataformats-text](https://github.com/FasterXML/jackson-dataformats-text) — Other Software — Public GitHub software project in Other Software.
-- [jacoco](https://github.com/jacoco/jacoco) — Libraries and Frameworks — :microscope: Java Code Coverage Library
-- [jacop](https://github.com/radsz/jacop) — Other Software — Public GitHub software project in Other Software.
-- [jadx](https://github.com/skylot/jadx) — Mobile Applications — Dex to Java decompiler

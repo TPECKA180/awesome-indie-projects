@@ -2,6 +2,12 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [papercolor-theme](https://github.com/NLKNguyen/papercolor-theme) — Design — Public GitHub software project in Design.
+- [paq-nvim](https://github.com/savq/paq-nvim) — Developer Tools — Public GitHub software project in Developer Tools.
+- [patator](https://github.com/lanjelot/patator) — Design — Patator is a multi-purpose brute-forcer, with a modular design and a flexible usage.
+- [PathPicker](https://github.com/meta/PathPicker) — Developer Tools — Public GitHub software project in Developer Tools.
+- [patroni](https://github.com/patroni/patroni) — Other Software — Public GitHub software project in Other Software.
+- [pckr.nvim](https://github.com/lewis6991/pckr.nvim) — Developer Tools — Public GitHub software project in Developer Tools.
 - [pcollections](https://github.com/hrldcpr/pcollections) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [pdd](https://github.com/jarun/pdd) — Developer Tools — Public GitHub software project in Developer Tools.
 - [pear](https://github.com/holepunchto/pear) — Developer Tools — Public GitHub software project in Developer Tools.
@@ -96,9 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [RsaCtfTool](https://github.com/RsaCtfTool/RsaCtfTool) — Security and Privacy — RSA attack tool (mainly for ctf) - retrieve private key from weak public key and/or uncipher data
 - [rsatool](https://github.com/ius/rsatool) — Other Software — rsatool can be used to calculate RSA and RSA-CRT parameters
 - [rtc3test](https://github.com/aaaaaa123456789/rtc3test) — Games — Public GitHub software project in Games.
-- [run-book-template](https://github.com/SkeltonThatcher/run-book-template) — Other Software — Public GitHub software project in Other Software.
-- [runner](https://github.com/actions/runner) — Other Software — Public GitHub software project in Other Software.
-- [runner-images](https://github.com/actions/runner-images) — Other Software — Public GitHub software project in Other Software.
-- [rust-gb](https://github.com/zlfn/rust-gb) — Hardware and Embedded — Public GitHub software project in Hardware and Embedded.
-- [SameBoy](https://github.com/LIJI32/SameBoy) — Games — Public GitHub software project in Games.
-- [SameSuite](https://github.com/LIJI32/SameSuite) — Games — Public GitHub software project in Games.

@@ -2,6 +2,10 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [jackson-dataformats-text](https://github.com/FasterXML/jackson-dataformats-text) — Other Software — Public GitHub software project in Other Software.
+- [jacoco](https://github.com/jacoco/jacoco) — Libraries and Frameworks — :microscope: Java Code Coverage Library
+- [jacop](https://github.com/radsz/jacop) — Other Software — Public GitHub software project in Other Software.
+- [jadx](https://github.com/skylot/jadx) — Mobile Applications — Dex to Java decompiler
 - [jamjet](https://github.com/jamjet-labs/jamjet) — Artificial Intelligence — The open-source safety layer for AI agents — block unsafe tool calls, require approval, enforce budgets, audit, replay.
 - [jansi](https://github.com/fusesource/jansi) — Libraries and Frameworks — Jansi is a small java library that allows you to use ANSI escape sequences to format your console output which works even on windows.
 - [janusgraph](https://github.com/JanusGraph/janusgraph) — Data and Databases — Public GitHub software project in Data and Databases.
@@ -12,6 +16,7 @@ Generated from `data/catalog/projects.json`.
 - [java-genai](https://github.com/googleapis/java-genai) — Artificial Intelligence — Google Gen AI Java SDK provides an interface for developers to integrate Google's generative models into their Java applications.
 - [java-operator-sdk](https://github.com/operator-framework/java-operator-sdk) — Libraries and Frameworks — Java SDK for building Kubernetes Operators
 - [java-sdk](https://github.com/modelcontextprotocol/java-sdk) — Libraries and Frameworks — The official Java SDK for Model Context Protocol servers and clients. Maintained in collaboration with Spring AI
+- [java-tron](https://github.com/tronprotocol/java-tron) — Other Software — Public GitHub software project in Other Software.
 - [javacc](https://github.com/javacc/javacc) — Other Software — Public GitHub software project in Other Software.
 - [javacv](https://github.com/bytedeco/javacv) — Other Software — Public GitHub software project in Other Software.
 - [Javadoc-publisher.yml](https://github.com/MathieuSoysal/Javadoc-publisher.yml) — Other Software — Generate Javadoc from your maven/gradle project and deploy it with GitHub Page.
@@ -37,6 +42,7 @@ Generated from `data/catalog/projects.json`.
 - [joda-beans](https://github.com/JodaOrg/joda-beans) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [john](https://github.com/openwall/john) — Other Software — John the Ripper jumbo - advanced offline password cracker, which supports hundreds of hash and cipher types, and runs on many operating systems, CPUs, GPUs, and even some FPGAs
 - [join-monster](https://github.com/join-monster/join-monster) — Data and Databases — Public GitHub software project in Data and Databases.
+- [jollyday](https://github.com/focus-shift/jollyday) — Productivity — Public GitHub software project in Productivity.
 - [jOOQ](https://github.com/jOOQ/jOOQ) — Data and Databases — Public GitHub software project in Data and Databases.
 - [jqassistant](https://github.com/jQAssistant/jqassistant) — Other Software — Your Software. Your Structures. Your Rules.
 - [jquick-sql](https://github.com/paohaijiao/jquick-sql) — Data and Databases — Public GitHub software project in Data and Databases.
@@ -96,9 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [LSTM-Human-Activity-Recognition](https://github.com/guillaume-chevalier/LSTM-Human-Activity-Recognition) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
 - [luigi](https://github.com/spotify/luigi) — Productivity — Public GitHub software project in Productivity.
 - [macaca](https://github.com/alibaba/macaca) — Mobile Applications — Public GitHub software project in Mobile Applications.
-- [mackup](https://github.com/lra/mackup) — Other Software — Public GitHub software project in Other Software.
-- [Maker](https://github.com/cojen/Maker) — Other Software — Cojen/Maker is a lightweight, full-featured, low-level dynamic Java class generator designed for ease of use.
-- [malgo](https://github.com/gen2brain/malgo) — Multimedia — Mini audio library
-- [Mallette](https://github.com/Colligatio-org/Mallette) — Developer Tools — An offline Windows toolbox that formats JSON, tests regular expressions, computes hashes and Base64, and converts timestamps, with no installation and no network calls.
-- [mapdb](https://github.com/jankotek/mapdb) — Data and Databases — Public GitHub software project in Data and Databases.
-- [mapstruct](https://github.com/mapstruct/mapstruct) — Other Software — An annotation processor for generating type-safe bean mappers

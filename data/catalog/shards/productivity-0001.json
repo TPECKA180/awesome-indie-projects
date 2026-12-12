@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T07:25:18Z",
+  "generated_at": "2026-12-12T07:53:44Z",
   "category": "Productivity",
   "offset": 0,
-  "count": 7,
+  "count": 9,
   "projects": [
     {
       "repository_id": 1151293632,
@@ -96,6 +96,55 @@
         "source_license": "CC0-1.0",
         "source_repository": "alebcay/awesome-shell",
         "source_url": "https://github.com/alebcay/awesome-shell"
+      }
+    },
+    {
+      "repository_id": 475804152,
+      "name": "jollyday",
+      "url": "https://github.com/focus-shift/jollyday",
+      "description": "Public GitHub software project in Productivity.",
+      "github_description": "",
+      "category": "Productivity",
+      "topics": [
+        "bank-holidays",
+        "calculate-holidays",
+        "calendar",
+        "hacktoberfest",
+        "holiday"
+      ],
+      "github_topics": [
+        "bank-holidays",
+        "calculate-holidays",
+        "calendar",
+        "hacktoberfest",
+        "holiday"
+      ],
+      "aip_tags": [
+        "bank-holidays",
+        "calculate-holidays",
+        "calendar",
+        "hacktoberfest",
+        "holiday"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-12T07:53:28Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T07:53:28Z",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_file": "README.md",
+        "source_license": "CC-BY-SA-4.0",
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java"
       }
     },
     {
@@ -315,6 +364,55 @@
         "source_license": "CC-BY-SA-4.0",
         "discovered_at": "2026-12-05T15:28:48Z",
         "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 11652141,
+      "name": "Time4J",
+      "url": "https://github.com/MenoData/Time4J",
+      "description": "Public GitHub software project in Productivity.",
+      "github_description": "",
+      "category": "Productivity",
+      "topics": [
+        "calendar",
+        "duration",
+        "interval",
+        "java",
+        "moon"
+      ],
+      "github_topics": [
+        "calendar",
+        "duration",
+        "interval",
+        "java",
+        "moon"
+      ],
+      "aip_tags": [
+        "calendar",
+        "duration",
+        "interval",
+        "java",
+        "moon"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-12T07:53:28Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T07:53:28Z",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_file": "README.md",
+        "source_license": "CC-BY-SA-4.0",
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java"
       }
     }
   ]

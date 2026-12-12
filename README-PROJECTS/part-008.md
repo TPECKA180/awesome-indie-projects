@@ -2,6 +2,12 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [run-book-template](https://github.com/SkeltonThatcher/run-book-template) — Other Software — Public GitHub software project in Other Software.
+- [runner](https://github.com/actions/runner) — Other Software — Public GitHub software project in Other Software.
+- [runner-images](https://github.com/actions/runner-images) — Other Software — Public GitHub software project in Other Software.
+- [rust-gb](https://github.com/zlfn/rust-gb) — Hardware and Embedded — Public GitHub software project in Hardware and Embedded.
+- [SameBoy](https://github.com/LIJI32/SameBoy) — Games — Public GitHub software project in Games.
+- [SameSuite](https://github.com/LIJI32/SameSuite) — Games — Public GitHub software project in Games.
 - [scalecube-services](https://github.com/scalecube/scalecube-services) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [SchemaCrawler](https://github.com/schemacrawler/SchemaCrawler) — Data and Databases — Public GitHub software project in Data and Databases.
 - [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) — Science — Public GitHub software project in Science.
@@ -96,9 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [TelegramBots](https://github.com/rubenlagus/TelegramBots) — Libraries and Frameworks — Java library to create bots using Telegram Bots API
 - [temboard](https://github.com/dalibo/temboard) — Data and Databases — Public GitHub software project in Data and Databases.
 - [Tensorflow-101](https://github.com/sjchoi86/Tensorflow-101) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
-- [TensorFlow-Examples](https://github.com/aymericdamien/TensorFlow-Examples) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
-- [tensorflow-on-raspberry-pi](https://github.com/samjabrahams/tensorflow-on-raspberry-pi) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
-- [Tensorflow-Project-Template](https://github.com/mgsalem/Tensorflow-Project-Template) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
-- [tensorflow-shakespeare](https://github.com/tokestermw/tensorflow-shakespeare) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
-- [TensorFlow-SIRDS](https://github.com/Mazecreator/TensorFlow-SIRDS) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
-- [TensorFlow-Tutorials](https://github.com/nlintz/TensorFlow-Tutorials) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.

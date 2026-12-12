@@ -2,6 +2,12 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [TensorFlow-Examples](https://github.com/aymericdamien/TensorFlow-Examples) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
+- [tensorflow-on-raspberry-pi](https://github.com/samjabrahams/tensorflow-on-raspberry-pi) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
+- [Tensorflow-Project-Template](https://github.com/mgsalem/Tensorflow-Project-Template) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
+- [tensorflow-shakespeare](https://github.com/tokestermw/tensorflow-shakespeare) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
+- [TensorFlow-SIRDS](https://github.com/Mazecreator/TensorFlow-SIRDS) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
+- [TensorFlow-Tutorials](https://github.com/nlintz/TensorFlow-Tutorials) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
 - [TensorFlow-Tutorials](https://github.com/Hvass-Labs/TensorFlow-Tutorials) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
 - [TensorFlow-World](https://github.com/astorfi/TensorFlow-World) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
 - [TensorFlow\_Exercises](https://github.com/terryum/TensorFlow_Exercises) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
@@ -15,6 +21,8 @@ Generated from `data/catalog/projects.json`.
 - [thermal](https://github.com/jadmadi/thermal) — Developer Tools — Multi-agent terminal heatmap, token FinOps, workload replay, and verifiable receipts for 15+ agents
 - [thingscoop](https://github.com/agermanidis/thingscoop) — Other Software — Public GitHub software project in Other Software.
 - [ThreatMapper](https://github.com/deepfence/ThreatMapper) — Other Software — Public GitHub software project in Other Software.
+- [threeten-extra](https://github.com/ThreeTen/threeten-extra) — Other Software — Public GitHub software project in Other Software.
+- [Time4J](https://github.com/MenoData/Time4J) — Productivity — Public GitHub software project in Productivity.
 - [timefold-solver](https://github.com/TimefoldAI/timefold-solver) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
 - [tink-java](https://github.com/tink-crypto/tink-java) — Security and Privacy — Public GitHub software project in Security and Privacy.
 - [tldr-sh-client](https://github.com/raylee/tldr-sh-client) — Developer Tools — Public GitHub software project in Developer Tools.
@@ -64,6 +72,7 @@ Generated from `data/catalog/projects.json`.
 - [wangle](https://github.com/meta/wangle) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [Weakly\_detector](https://github.com/jazzsaxmafia/Weakly_detector) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
 - [web-researcher-mcp](https://github.com/zoharbabin/web-researcher-mcp) — Artificial Intelligence — Search the web and primary sources, read full pages, and check every citation. MCP server for Claude, Cursor, Codex and more. Runs on your machine.
+- [web3j](https://github.com/LFDT-web3j/web3j) — Mobile Applications — Public GitHub software project in Mobile Applications.
 - [webtorrent-desktop](https://github.com/webtorrent/webtorrent-desktop) — Desktop Applications — Public GitHub software project in Desktop Applications.
 - [wemux](https://github.com/zolrath/wemux) — Other Software — Public GitHub software project in Other Software.
 - [wenyan-lang-vscode](https://github.com/antfu/wenyan-lang-vscode) — Developer Tools — Public GitHub software project in Developer Tools.

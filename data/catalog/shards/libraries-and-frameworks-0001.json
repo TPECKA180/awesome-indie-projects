@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T07:25:18Z",
+  "generated_at": "2026-12-12T07:53:44Z",
   "category": "Libraries and Frameworks",
   "offset": 0,
-  "count": 111,
+  "count": 113,
   "projects": [
     {
       "repository_id": 1180653673,
@@ -558,6 +558,55 @@
         "source_license": "MIT",
         "discovered_at": "2026-12-05T15:42:49Z",
         "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 14514251,
+      "name": "bitcoinj",
+      "url": "https://github.com/bitcoinj/bitcoinj",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "github_description": "",
+      "category": "Libraries and Frameworks",
+      "topics": [
+        "bech32",
+        "bip141",
+        "bip143",
+        "bip144",
+        "bip173"
+      ],
+      "github_topics": [
+        "bech32",
+        "bip141",
+        "bip143",
+        "bip144",
+        "bip173"
+      ],
+      "aip_tags": [
+        "bech32",
+        "bip141",
+        "bip143",
+        "bip144",
+        "bip173"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-12T07:53:28Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T07:53:28Z",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_file": "README.md",
+        "source_license": "CC-BY-SA-4.0",
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java"
       }
     },
     {
@@ -2815,6 +2864,52 @@
         "source_license": "GPL-3.0",
         "source_repository": "gbdev/awesome-gbdev",
         "source_url": "https://github.com/gbdev/awesome-gbdev"
+      }
+    },
+    {
+      "repository_id": 12554522,
+      "name": "ical4j",
+      "url": "https://github.com/ical4j/ical4j",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "github_description": "",
+      "category": "Libraries and Frameworks",
+      "topics": [
+        "icalendar",
+        "java",
+        "library",
+        "scheduling"
+      ],
+      "github_topics": [
+        "icalendar",
+        "java",
+        "library",
+        "scheduling"
+      ],
+      "aip_tags": [
+        "icalendar",
+        "java",
+        "library",
+        "scheduling"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-12T07:53:28Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T07:53:28Z",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_file": "README.md",
+        "source_license": "CC-BY-SA-4.0",
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java"
       }
     },
     {

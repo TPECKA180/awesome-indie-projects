@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [browsh](https://github.com/browsh-org/browsh) — Other Software — Public GitHub software project in Other Software.
 - [buck2](https://github.com/meta/buck2) — Other Software — Build system, successor to Buck
 - [buku](https://github.com/jarun/buku) — Developer Tools — Public GitHub software project in Developer Tools.
 - [byte-buddy](https://github.com/raphw/byte-buddy) — Other Software — Runtime code generation for the Java virtual machine.
@@ -17,6 +18,7 @@ Generated from `data/catalog/projects.json`.
 - [casbin-python-fastapi-casbin-auth](https://github.com/apache/casbin-python-fastapi-casbin-auth) — Web Applications — Public GitHub software project in Web Applications.
 - [cassandra](https://github.com/apache/cassandra) — Data and Databases — Public GitHub software project in Data and Databases.
 - [centraldogma](https://github.com/line/centraldogma) — Developer Tools — Public GitHub software project in Developer Tools.
+- [cfr](https://github.com/leibnitz27/cfr) — Other Software — Public GitHub software project in Other Software.
 - [cgb-acid2](https://github.com/mattcurrie/cgb-acid2) — Games — Public GitHub software project in Games.
 - [chatbot-ui](https://github.com/mckaywrigley/chatbot-ui) — Design — Public GitHub software project in Design.
 - [checkout](https://github.com/actions/checkout) — Other Software — Public GitHub software project in Other Software.
@@ -100,5 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [dmg-acid2](https://github.com/mattcurrie/dmg-acid2) — Games — Public GitHub software project in Games.
 - [dmg-schematics](https://github.com/msinger/dmg-schematics) — Games — Public GitHub software project in Games.
 - [dnote](https://github.com/dnote/dnote) — Developer Tools — Public GitHub software project in Developer Tools.
-- [dnscat2](https://github.com/iagox86/dnscat2) — Other Software — Public GitHub software project in Other Software.
-- [do.sh](https://github.com/8gears/do.sh) — Developer Tools — Public GitHub software project in Developer Tools.

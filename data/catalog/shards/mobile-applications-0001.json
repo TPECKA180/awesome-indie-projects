@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T07:25:18Z",
+  "generated_at": "2026-12-12T07:53:44Z",
   "category": "Mobile Applications",
   "offset": 0,
-  "count": 46,
+  "count": 47,
   "projects": [
     {
       "repository_id": 173737635,
@@ -2197,6 +2197,55 @@
         "source_license": "CC0-1.0",
         "source_repository": "JStumpp/awesome-android",
         "source_url": "https://github.com/JStumpp/awesome-android"
+      }
+    },
+    {
+      "repository_id": 67328052,
+      "name": "web3j",
+      "url": "https://github.com/LFDT-web3j/web3j",
+      "description": "Public GitHub software project in Mobile Applications.",
+      "github_description": "",
+      "category": "Mobile Applications",
+      "topics": [
+        "android",
+        "blockchain",
+        "ether",
+        "ethereum",
+        "java"
+      ],
+      "github_topics": [
+        "android",
+        "blockchain",
+        "ether",
+        "ethereum",
+        "java"
+      ],
+      "aip_tags": [
+        "android",
+        "blockchain",
+        "ether",
+        "ethereum",
+        "java"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-12T07:53:28Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T07:53:28Z",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_file": "README.md",
+        "source_license": "CC-BY-SA-4.0",
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java"
       }
     }
   ]

@@ -93,6 +93,7 @@ Generated from `data/catalog/projects.json`.
 - [bettercap](https://github.com/bettercap/bettercap) — Security and Privacy — The Swiss Army knife for 802.11, BLE, HID, CAN-bus, IPv4 and IPv6 networks reconnaissance and MITM attacks.
 - [binjgb](https://github.com/binji/binjgb) — Other Software — Public GitHub software project in Other Software.
 - [binwalk](https://github.com/ReFirmLabs/binwalk) — Hardware and Embedded — Firmware Analysis Tool
+- [bitcoinj](https://github.com/bitcoinj/bitcoinj) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [boilr](https://github.com/tmrts/boilr) — Developer Tools — Public GitHub software project in Developer Tools.
 - [BoofCV](https://github.com/lessthanoptimal/BoofCV) — Mobile Applications — Public GitHub software project in Mobile Applications.
 - [boom](https://github.com/holman/boom) — Other Software — Public GitHub software project in Other Software.
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [branca](https://github.com/essentialkaos/branca) — Libraries and Frameworks — Authenticated encrypted API tokens (IETF XChaCha20-Poly1305 AEAD) for Golang
 - [branca-spec](https://github.com/tuupola/branca-spec) — Libraries and Frameworks — Authenticated and encrypted API tokens using modern crypto
 - [broot](https://github.com/Canop/broot) — Other Software — Public GitHub software project in Other Software.
-- [browsh](https://github.com/browsh-org/browsh) — Other Software — Public GitHub software project in Other Software.
