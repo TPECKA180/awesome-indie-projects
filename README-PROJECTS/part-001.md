@@ -50,6 +50,7 @@ Generated from `data/catalog/projects.json`.
 - [ArchUnit](https://github.com/TNG/ArchUnit) — Libraries and Frameworks — A Java architecture test library, to specify and assert architecture rules in plain Java
 - [arttime](https://github.com/poetaman/arttime) — Developer Tools — Public GitHub software project in Developer Tools.
 - [asmotor](https://github.com/asmotor/asmotor) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
+- [aspectj](https://github.com/eclipse-aspectj/aspectj) — Other Software — Public GitHub software project in Other Software.
 - [Assembler](https://github.com/ulrikdamm/Assembler) — Other Software — Public GitHub software project in Other Software.
 - [ast](https://github.com/att/ast) — Developer Tools — Public GitHub software project in Developer Tools.
 - [asyncmachine-go](https://github.com/pancsta/asyncmachine-go) — Other Software — state machine which runs code
@@ -65,6 +66,7 @@ Generated from `data/catalog/projects.json`.
 - [ava](https://github.com/avajs/ava) — Developer Tools — Public GitHub software project in Developer Tools.
 - [avaje-config](https://github.com/avaje/avaje-config) — Other Software — Public GitHub software project in Other Software.
 - [avaje-http](https://github.com/avaje/avaje-http) — Other Software — Controller generation for Javalin, Jex, and Helidon SE
+- [avaje-inject](https://github.com/avaje/avaje-inject) — Other Software — Public GitHub software project in Other Software.
 - [await](https://github.com/slavaGanzin/await) — Developer Tools — Public GitHub software project in Developer Tools.
 - [awesome-awesomeness](https://github.com/bayandin/awesome-awesomeness) — Other Software — Public GitHub software project in Other Software.
 - [awesome-ci](https://github.com/ligurio/awesome-ci) — Developer Tools — Public GitHub software project in Developer Tools.
@@ -100,5 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [binwalk](https://github.com/ReFirmLabs/binwalk) — Hardware and Embedded — Firmware Analysis Tool
 - [bitcoinj](https://github.com/bitcoinj/bitcoinj) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [boilr](https://github.com/tmrts/boilr) — Developer Tools — Public GitHub software project in Developer Tools.
-- [BoofCV](https://github.com/lessthanoptimal/BoofCV) — Mobile Applications — Public GitHub software project in Mobile Applications.
-- [boom](https://github.com/holman/boom) — Other Software — Public GitHub software project in Other Software.

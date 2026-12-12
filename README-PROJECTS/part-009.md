@@ -2,6 +2,13 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [swift-mode](https://github.com/swift-emacs/swift-mode) — Other Software — Public GitHub software project in Other Software.
+- [swift-module-template](https://github.com/fulldecent/swift-module-template) — Mobile Applications — Public GitHub software project in Mobile Applications.
+- [swift-package-manager](https://github.com/swiftlang/swift-package-manager) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
+- [swift-tips](https://github.com/vincent-pradeilles/swift-tips) — Other Software — Public GitHub software project in Other Software.
+- [swift.vim](https://github.com/keith/swift.vim) — Other Software — Public GitHub software project in Other Software.
+- [SwiftGuide](https://github.com/ipader/SwiftGuide) — Other Software — Public GitHub software project in Other Software.
+- [swiftly](https://github.com/swiftlang/swiftly) — Other Software — Public GitHub software project in Other Software.
 - [tablesaw](https://github.com/jtablesaw/tablesaw) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
 - [tads-boilerplate](https://github.com/thomvaill/tads-boilerplate) — Other Software — Public GitHub software project in Other Software.
 - [taikai](https://github.com/enofex/taikai) — Libraries and Frameworks — Taikai is an extension of the popular ArchUnit library, offering a comprehensive suite of predefined rules and checks tailored for various technologies.🌟 Star if you like it!
@@ -38,6 +45,7 @@ Generated from `data/catalog/projects.json`.
 - [tldr-sh-client](https://github.com/raylee/tldr-sh-client) — Developer Tools — Public GitHub software project in Developer Tools.
 - [todo-vue](https://github.com/TODOvue/todo-vue) — Other Software — Public GitHub software project in Other Software.
 - [toolshref-tools](https://github.com/toolshref-tools/toolshref-tools) — Other Software — Whether you’re debugging, formatting, or converting something, our tools help you get it done quickly and without hassle.
+- [transformer-api](https://github.com/nbauma109/transformer-api) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [trino](https://github.com/trinodb/trino) — Data and Databases — Public GitHub software project in Data and Databases.
 - [triton](https://github.com/TritonDataCenter/triton) — Other Software — Public GitHub software project in Other Software.
 - [Triton](https://github.com/JonathanSalwan/Triton) — Libraries and Frameworks — Triton is a dynamic binary analysis library. Build your own program analysis tools, automate your reverse engineering, perform software verification or just emulate code.
@@ -68,6 +76,7 @@ Generated from `data/catalog/projects.json`.
 - [vim-monochrome](https://github.com/fxn/vim-monochrome) — Other Software — Public GitHub software project in Other Software.
 - [vim-polyglot](https://github.com/vim-polyglot/vim-polyglot) — Other Software — Public GitHub software project in Other Software.
 - [vim-tomorrow-theme](https://github.com/chriskempson/vim-tomorrow-theme) — Other Software — Public GitHub software project in Other Software.
+- [vineflower](https://github.com/Vineflower/vineflower) — Other Software — Public GitHub software project in Other Software.
 - [volatility](https://github.com/volatilityfoundation/volatility) — Libraries and Frameworks — An advanced memory forensics framework
 - [Voxray](https://github.com/Voxray-AI/Voxray) — Artificial Intelligence — Open-source real-time Voice AI infrastructure in Go. Stream audio via WebRTC or WebSocket, connect STT → LLM → TTS pipelines, and build scalable voice agents and conversational AI applications.
 - [vscode](https://github.com/microsoft/vscode) — Developer Tools — Public GitHub software project in Developer Tools.
@@ -93,12 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [wormhole4j](https://github.com/komamitsu/wormhole4j) — Other Software — Public GitHub software project in Other Software.
 - [write-rnn-tensorflow](https://github.com/hardmaru/write-rnn-tensorflow) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
 - [xcprofiler](https://github.com/giginet/xcprofiler) — Developer Tools — Public GitHub software project in Developer Tools.
-- [xiki](https://github.com/trogdoro/xiki) — Developer Tools — Public GitHub software project in Developer Tools.
-- [xo](https://github.com/xojs/xo) — Other Software — Public GitHub software project in Other Software.
-- [xodus](https://github.com/JetBrains/xodus) — Data and Databases — Public GitHub software project in Data and Databases.
-- [xortool](https://github.com/hellman/xortool) — Security and Privacy — A tool to analyze multi-byte xor cipher
-- [xplr](https://github.com/sayanarijit/xplr) — Developer Tools — Public GitHub software project in Developer Tools.
-- [xsv](https://github.com/BurntSushi/xsv) — Developer Tools — Public GitHub software project in Developer Tools.
-- [xxh](https://github.com/xxh/xxh) — Developer Tools — Public GitHub software project in Developer Tools.
-- [yash](https://github.com/magicant/yash) — Developer Tools — Public GitHub software project in Developer Tools.
-- [yersinia](https://github.com/tomac/yersinia) — Libraries and Frameworks — A framework for layer 2 attacks

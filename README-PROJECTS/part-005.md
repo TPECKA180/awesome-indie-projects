@@ -2,6 +2,13 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [hyper](https://github.com/vercel/hyper) — Desktop Applications — Public GitHub software project in Desktop Applications.
+- [hyper-fetch](https://github.com/BetterTyped/hyper-fetch) — Data and Databases — Public GitHub software project in Data and Databases.
+- [ical4j](https://github.com/ical4j/ical4j) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
+- [ice](https://github.com/zeroc-ice/ice) — Other Software — Public GitHub software project in Other Software.
+- [id3v2](https://github.com/n10v/id3v2) — Multimedia — 🎵 ID3 decoding and encoding library for Go
+- [ImageJ](https://github.com/imagej/ImageJ) — Science — Public GitHub software project in Science.
+- [immutables](https://github.com/immutables/immutables) — Other Software — Public GitHub software project in Other Software.
 - [immuto](https://github.com/karunarathnad/immuto) — Other Software — Immuto - Java Records-first object mapper.An annotation processor generates type-safe mapper implementations at compile time; the generated code calls each target record's canonical constructor directly - zero runtime reflection, sealed cla
 - [infer](https://github.com/meta/infer) — Other Software — A static analyzer for Java, C, C++, and Objective-C
 - [infinispan](https://github.com/infinispan/infinispan) — Data and Databases — Infinispan is an open source data grid platform and highly scalable NoSQL cloud data store.
@@ -95,10 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [libformatstr](https://github.com/hellman/libformatstr) — Other Software — Simplify format string exploitation.
 - [libgdx](https://github.com/libgdx/libgdx) — Games — Public GitHub software project in Games.
 - [LibreChat](https://github.com/LibreChat-AI/LibreChat) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
-- [librectf](https://github.com/easyctf/librectf) — Security and Privacy — CTF in a box. Minimal setup required. (not production-ready yet)
-- [light-4j](https://github.com/networknt/light-4j) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
-- [liquibase](https://github.com/liquibase/liquibase) — Data and Databases — Public GitHub software project in Data and Databases.
-- [liter-llm](https://github.com/xberg-io/liter-llm) — Artificial Intelligence — One API for every LLM: 170+ providers through one client, with a Rust core and native bindings for every major language.
-- [litho](https://github.com/meta/litho) — Mobile Applications — Public GitHub software project in Mobile Applications.
-- [Living Planet](https://github.com/TPECKA180/living-planet) — Artificial Intelligence — Живая планета — локальная AI-стратегия: государства, экономика, дипломатия и войны через подключение модели в папке models. Сайт с трансляцией : https://living-planet-global-observatory.branchingdragonfly2.chatgpt.site/
-- [llvm-z80](https://github.com/llvm-z80/llvm-z80) — Web Applications — Public GitHub software project in Web Applications.

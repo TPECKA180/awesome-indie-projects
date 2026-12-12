@@ -2,6 +2,13 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [librectf](https://github.com/easyctf/librectf) — Security and Privacy — CTF in a box. Minimal setup required. (not production-ready yet)
+- [light-4j](https://github.com/networknt/light-4j) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
+- [liquibase](https://github.com/liquibase/liquibase) — Data and Databases — Public GitHub software project in Data and Databases.
+- [liter-llm](https://github.com/xberg-io/liter-llm) — Artificial Intelligence — One API for every LLM: 170+ providers through one client, with a Rust core and native bindings for every major language.
+- [litho](https://github.com/meta/litho) — Mobile Applications — Public GitHub software project in Mobile Applications.
+- [Living Planet](https://github.com/TPECKA180/living-planet) — Artificial Intelligence — Живая планета — локальная AI-стратегия: государства, экономика, дипломатия и войны через подключение модели в папке models. Сайт с трансляцией : https://living-planet-global-observatory.branchingdragonfly2.chatgpt.site/
+- [llvm-z80](https://github.com/llvm-z80/llvm-z80) — Web Applications — Public GitHub software project in Web Applications.
 - [LocalAI](https://github.com/mudler/LocalAI) — Artificial Intelligence — LocalAI is the open-source AI engine. Run any model - LLMs, vision, voice, image, video - on any hardware. No GPU required.
 - [localaik](https://github.com/harshaneel/localaik) — Artificial Intelligence — localaik is a local compatibility server for a subset of the Gemini and OpenAI APIs. Run one container locally, point your SDK to it, and the proxy serves both protocol shapes on the same port for tests and development.
 - [loginsrv](https://github.com/qvest-digital/loginsrv) — Other Software — JWT login microservice with plugable backends such as OAuth2, Google, Github, htpasswd, osiam, ..
@@ -95,10 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [ollamafarm](https://github.com/presbrey/ollamafarm) — Other Software — Manage and use multiple Ollama instances with automatic offline detection/failover and model availability tracking
 - [omnipitr](https://github.com/omniti-labs/omnipitr) — Other Software — Public GitHub software project in Other Software.
 - [one-dark-syntax](https://github.com/atom/one-dark-syntax) — Other Software — Public GitHub software project in Other Software.
-- [one-light-syntax](https://github.com/atom/one-light-syntax) — Other Software — Public GitHub software project in Other Software.
-- [one\_gadget](https://github.com/david942j/one_gadget) — Security and Privacy — The best tool for finding one gadget RCE in libc.so.6
-- [open-source-ios-apps](https://github.com/dkhamsing/open-source-ios-apps) — Mobile Applications — Public GitHub software project in Mobile Applications.
-- [open-source-mac-os-apps](https://github.com/serhii-londar/open-source-mac-os-apps) — Desktop Applications — Public GitHub software project in Desktop Applications.
-- [opencrud](https://github.com/opencrud/opencrud) — Data and Databases — Public GitHub software project in Data and Databases.
-- [OpenDJ](https://github.com/OpenIdentityPlatform/OpenDJ) — Other Software — Public GitHub software project in Other Software.
-- [OpenRefine](https://github.com/OpenRefine/OpenRefine) — Data and Databases — Public GitHub software project in Data and Databases.

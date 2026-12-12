@@ -2,7 +2,12 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [git-commit-id-maven-plugin](https://github.com/git-commit-id/git-commit-id-maven-plugin) — Developer Tools — Maven plugin which includes build-time git repository information into an POJO / \*.properties). Make your apps tell you which version exactly they were built from! Priceless in large distributed deployments... :-)
+- [git-it-electron](https://github.com/jlord/git-it-electron) — Desktop Applications — Public GitHub software project in Desktop Applications.
+- [github-script](https://github.com/actions/github-script) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
+- [github-vscode-theme](https://github.com/primer/github-vscode-theme) — Developer Tools — Public GitHub software project in Developer Tools.
 - [gitmux](https://github.com/arl/gitmux) — Developer Tools — Public GitHub software project in Developer Tools.
+- [glassfish-hk2](https://github.com/eclipse-ee4j/glassfish-hk2) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [gleann](https://github.com/tevfik/gleann) — Artificial Intelligence — A lightweight, high-performance AI/RAG workspace and autonomous agent framework implemented in Go. Inspired by the Leann RAG backend architecture
 - [glide](https://github.com/bumptech/glide) — Mobile Applications — Public GitHub software project in Mobile Applications.
 - [go-aac](https://github.com/tphakala/go-aac) — Multimedia — Pure-Go AAC-LC encoder and decoder, ported from FFmpeg. No cgo.
@@ -42,6 +47,7 @@ Generated from `data/catalog/projects.json`.
 - [gosession](https://github.com/Kwynto/gosession) — Libraries and Frameworks — This is quick session for net/http in golang. This package is perhaps the best implementation of the session mechanism, at least it tries to become one.
 - [goth](https://github.com/markbates/goth) — Web Applications — Package goth provides a simple, clean, and idiomatic way to write authentication packages for Go web applications.
 - [goto](https://github.com/iridakos/goto) — Productivity — Public GitHub software project in Productivity.
+- [governator](https://github.com/Netflix/governator) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [GPU Shield](https://github.com/TPECKA180/gpu-shield) — Desktop Applications — A free Windows utility that monitors NVIDIA GPU temperatures and automatically shuts down the computer when a user-defined temperature threshold is reached.
 - [gql](https://github.com/deno-libs/gql) — Other Software — Public GitHub software project in Other Software.
 - [gqloom](https://github.com/modevol-com/gqloom) — Other Software — Public GitHub software project in Other Software.
@@ -74,6 +80,7 @@ Generated from `data/catalog/projects.json`.
 - [grok-1](https://github.com/xai-org/grok-1) — Other Software — Public GitHub software project in Other Software.
 - [gruvbox](https://github.com/morhetz/gruvbox) — Other Software — Public GitHub software project in Other Software.
 - [gson](https://github.com/google/gson) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
+- [guice](https://github.com/google/guice) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [h2database](https://github.com/h2database/h2database) — Data and Databases — Public GitHub software project in Data and Databases.
 - [haaukins](https://github.com/aau-network-security/haaukins) — Games — A Highly Accessible and Automated Virtualization Platform for Security Education
 - [hack-the-arch](https://github.com/mcpa-stlouis/hack-the-arch) — Other Software — Welcome to HackTheArch! A free open source scoring server for cyber Capture the Flag competitions!
@@ -95,10 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [hss](https://github.com/six-ddc/hss) — Other Software — Public GitHub software project in Other Software.
 - [hstr](https://github.com/dvorka/hstr) — Developer Tools — Public GitHub software project in Developer Tools.
 - [humanize-text](https://github.com/lynote-ai/humanize-text) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
-- [hyper](https://github.com/vercel/hyper) — Desktop Applications — Public GitHub software project in Desktop Applications.
-- [hyper-fetch](https://github.com/BetterTyped/hyper-fetch) — Data and Databases — Public GitHub software project in Data and Databases.
-- [ical4j](https://github.com/ical4j/ical4j) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
-- [ice](https://github.com/zeroc-ice/ice) — Other Software — Public GitHub software project in Other Software.
-- [id3v2](https://github.com/n10v/id3v2) — Multimedia — 🎵 ID3 decoding and encoding library for Go
-- [ImageJ](https://github.com/imagej/ImageJ) — Science — Public GitHub software project in Science.
-- [immutables](https://github.com/immutables/immutables) — Other Software — Public GitHub software project in Other Software.

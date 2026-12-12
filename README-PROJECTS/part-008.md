@@ -2,6 +2,13 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [repmgr](https://github.com/EnterpriseDB/repmgr) — Data and Databases — Public GitHub software project in Data and Databases.
+- [requery](https://github.com/requery/requery) — Data and Databases — Public GitHub software project in Data and Databases.
+- [resh](https://github.com/curusarn/resh) — Desktop Applications — Public GitHub software project in Desktop Applications.
+- [restoredrill](https://github.com/ahmadpiran/restoredrill) — Data and Databases — Public GitHub software project in Data and Databases.
+- [revapi](https://github.com/revapi/revapi) — Libraries and Frameworks — Revapi is an API analysis and change tracking tool written in Java. Its focus is mainly on Java language itself but it has been specifically designed to not be limited to just Java. API is much more than just java classes - also various con
+- [rewrite](https://github.com/openrewrite/rewrite) — Other Software — Automated mass refactoring of source code.
+- [rgbds](https://github.com/gbdev/rgbds) — Games — Public GitHub software project in Games.
 - [ripgrep](https://github.com/BurntSushi/ripgrep) — Developer Tools — Public GitHub software project in Developer Tools.
 - [RoaringBitmap](https://github.com/RoaringBitmap/RoaringBitmap) — Other Software — Public GitHub software project in Other Software.
 - [rocks.nvim](https://github.com/lumen-oss/rocks.nvim) — Developer Tools — Public GitHub software project in Developer Tools.
@@ -95,10 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [SVGameBoy](https://github.com/kitsuneh/SVGameBoy) — Games — Public GitHub software project in Games.
 - [swift](https://github.com/airbnb/swift) — Mobile Applications — Public GitHub software project in Mobile Applications.
 - [swift-colab](https://github.com/philipturner/swift-colab) — Operating Systems — Public GitHub software project in Operating Systems.
-- [swift-mode](https://github.com/swift-emacs/swift-mode) — Other Software — Public GitHub software project in Other Software.
-- [swift-module-template](https://github.com/fulldecent/swift-module-template) — Mobile Applications — Public GitHub software project in Mobile Applications.
-- [swift-package-manager](https://github.com/swiftlang/swift-package-manager) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
-- [swift-tips](https://github.com/vincent-pradeilles/swift-tips) — Other Software — Public GitHub software project in Other Software.
-- [swift.vim](https://github.com/keith/swift.vim) — Other Software — Public GitHub software project in Other Software.
-- [SwiftGuide](https://github.com/ipader/SwiftGuide) — Other Software — Public GitHub software project in Other Software.
-- [swiftly](https://github.com/swiftlang/swiftly) — Other Software — Public GitHub software project in Other Software.

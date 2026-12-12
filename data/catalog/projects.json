@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T07:59:40Z",
+  "generated_at": "2026-12-12T08:06:17Z",
   "projects": [
     {
       "repository_id": 976661020,
@@ -34426,6 +34426,279 @@
         "windows-on-arm"
       ],
       "url": "https://github.com/levindong2026/klakk-downloads"
+    },
+    {
+      "added_at": "2026-12-12T08:04:20Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Libraries and Frameworks",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "name": "transformer-api",
+      "owner_id": 9403560,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:04:20Z",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_file": "README.md",
+        "source_license": "CC-BY-SA-4.0",
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java"
+      },
+      "repository_id": 453467434,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "bytecode",
+        "cfr",
+        "decompilation",
+        "decompiler",
+        "fernflower"
+      ],
+      "url": "https://github.com/nbauma109/transformer-api",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-12T08:04:20Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "vineflower",
+      "owner_id": 138941471,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:04:20Z",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_file": "README.md",
+        "source_license": "CC-BY-SA-4.0",
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java"
+      },
+      "repository_id": 346465436,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "decompiler",
+        "fernflower",
+        "hacktoberfest",
+        "java"
+      ],
+      "url": "https://github.com/Vineflower/vineflower",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-12T08:04:20Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "deltaspike",
+      "owner_id": 47359,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:04:20Z",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_file": "README.md",
+        "source_license": "CC-BY-SA-4.0",
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java"
+      },
+      "repository_id": 10472781,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "deltaspike",
+        "java",
+        "javaee"
+      ],
+      "url": "https://github.com/apache/deltaspike",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-12T08:04:20Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "avaje-inject",
+      "owner_id": 19895957,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:04:20Z",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_file": "README.md",
+        "source_license": "CC-BY-SA-4.0",
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java"
+      },
+      "repository_id": 156613410,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "annotation-processing",
+        "apt",
+        "avaje",
+        "dagger",
+        "dependency-injection"
+      ],
+      "url": "https://github.com/avaje/avaje-inject",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-12T08:04:20Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Libraries and Frameworks",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "name": "dimension-di",
+      "owner_id": 537977,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:04:20Z",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_file": "README.md",
+        "source_license": "CC-BY-SA-4.0",
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java"
+      },
+      "repository_id": 1087528036,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "dependency-injection",
+        "dependency-management",
+        "di-framework",
+        "ioc-container",
+        "java"
+      ],
+      "url": "https://github.com/akardapolov/dimension-di",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-12T08:04:20Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Libraries and Frameworks",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "name": "governator",
+      "owner_id": 913567,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:04:20Z",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_file": "README.md",
+        "source_license": "CC-BY-SA-4.0",
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java"
+      },
+      "repository_id": 4941867,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "library"
+      ],
+      "url": "https://github.com/Netflix/governator",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-12T08:04:20Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Libraries and Frameworks",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "name": "guice",
+      "owner_id": 1342004,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:04:20Z",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_file": "README.md",
+        "source_license": "CC-BY-SA-4.0",
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java"
+      },
+      "repository_id": 20275545,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "library"
+      ],
+      "url": "https://github.com/google/guice",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-12T08:04:20Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Libraries and Frameworks",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "name": "glassfish-hk2",
+      "owner_id": 31900942,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:04:20Z",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_file": "README.md",
+        "source_license": "CC-BY-SA-4.0",
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java"
+      },
+      "repository_id": 146574601,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "dependency-injection",
+        "glassfish",
+        "hacktoberfest",
+        "hk2",
+        "java"
+      ],
+      "url": "https://github.com/eclipse-ee4j/glassfish-hk2",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-12T08:04:20Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "aspectj",
+      "owner_id": 130459920,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:04:20Z",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_file": "README.md",
+        "source_license": "CC-BY-SA-4.0",
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java"
+      },
+      "repository_id": 283817270,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "open-source"
+      ],
+      "url": "https://github.com/eclipse-aspectj/aspectj",
+      "verification_status": "Discovered"
     }
   ]
 }

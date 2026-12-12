@@ -2,6 +2,13 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [one-light-syntax](https://github.com/atom/one-light-syntax) — Other Software — Public GitHub software project in Other Software.
+- [one\_gadget](https://github.com/david942j/one_gadget) — Security and Privacy — The best tool for finding one gadget RCE in libc.so.6
+- [open-source-ios-apps](https://github.com/dkhamsing/open-source-ios-apps) — Mobile Applications — Public GitHub software project in Mobile Applications.
+- [open-source-mac-os-apps](https://github.com/serhii-londar/open-source-mac-os-apps) — Desktop Applications — Public GitHub software project in Desktop Applications.
+- [opencrud](https://github.com/opencrud/opencrud) — Data and Databases — Public GitHub software project in Data and Databases.
+- [OpenDJ](https://github.com/OpenIdentityPlatform/OpenDJ) — Other Software — Public GitHub software project in Other Software.
+- [OpenRefine](https://github.com/OpenRefine/OpenRefine) — Data and Databases — Public GitHub software project in Data and Databases.
 - [opentaint](https://github.com/seqra/opentaint) — Security and Privacy — The open source taint analysis engine. A formal dataflow analysis tool you can customize and self-host, built so AI agents drive your application security analysis without burning tokens on every scan. AI-ready open source alternative to Se
 - [openwhisk](https://github.com/apache/openwhisk) — Other Software — Public GitHub software project in Other Software.
 - [orca-q](https://github.com/cin12211/orca-q) — Data and Databases — Public GitHub software project in Data and Databases.
@@ -95,10 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [relay](https://github.com/meta/relay) — Data and Databases — Public GitHub software project in Data and Databases.
 - [releaserun-cli](https://github.com/Releaserun/releaserun-cli) — Security and Privacy — CLI tool that scans dependency files for EOL status, CVE risk, and health grade
 - [remap](https://github.com/remondis-it/remap) — Libraries and Frameworks — A declarative mapping library to simplify testable object mappings.
-- [repmgr](https://github.com/EnterpriseDB/repmgr) — Data and Databases — Public GitHub software project in Data and Databases.
-- [requery](https://github.com/requery/requery) — Data and Databases — Public GitHub software project in Data and Databases.
-- [resh](https://github.com/curusarn/resh) — Desktop Applications — Public GitHub software project in Desktop Applications.
-- [restoredrill](https://github.com/ahmadpiran/restoredrill) — Data and Databases — Public GitHub software project in Data and Databases.
-- [revapi](https://github.com/revapi/revapi) — Libraries and Frameworks — Revapi is an API analysis and change tracking tool written in Java. Its focus is mainly on Java language itself but it has been specifically designed to not be limited to just Java. API is much more than just java classes - also various con
-- [rewrite](https://github.com/openrewrite/rewrite) — Other Software — Automated mass refactoring of source code.
-- [rgbds](https://github.com/gbdev/rgbds) — Games — Public GitHub software project in Games.

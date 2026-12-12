@@ -2,6 +2,10 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [devops-config-generator](https://github.com/Gohar01/devops-config-generator) — Other Software — Public GitHub software project in Other Software.
+- [devtools](https://github.com/vuejs/devtools) — Developer Tools — Public GitHub software project in Developer Tools.
+- [dgs-federation-example](https://github.com/Netflix/dgs-federation-example) — Other Software — Public GitHub software project in Other Software.
+- [dimension-di](https://github.com/akardapolov/dimension-di) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [direnv](https://github.com/direnv/direnv) — Developer Tools — Public GitHub software project in Developer Tools.
 - [django-ai-plugins](https://github.com/vintasoftware/django-ai-plugins) — Artificial Intelligence — Public GitHub software project in Artificial Intelligence.
 - [dllinjector](https://github.com/OpenSecurityResearch/dllinjector) — Other Software — dll injection tool that implements various methods
@@ -98,7 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [gestalt](https://github.com/gestalt-config/gestalt) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [giibiiadvance](https://github.com/AntonioND/giibiiadvance) — Other Software — Public GitHub software project in Other Software.
 - [gin](https://github.com/gin-gonic/gin) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
-- [git-commit-id-maven-plugin](https://github.com/git-commit-id/git-commit-id-maven-plugin) — Developer Tools — Maven plugin which includes build-time git repository information into an POJO / \*.properties). Make your apps tell you which version exactly they were built from! Priceless in large distributed deployments... :-)
-- [git-it-electron](https://github.com/jlord/git-it-electron) — Desktop Applications — Public GitHub software project in Desktop Applications.
-- [github-script](https://github.com/actions/github-script) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
-- [github-vscode-theme](https://github.com/primer/github-vscode-theme) — Developer Tools — Public GitHub software project in Developer Tools.

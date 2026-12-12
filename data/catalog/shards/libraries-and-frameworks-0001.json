@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T07:59:40Z",
+  "generated_at": "2026-12-12T08:06:17Z",
   "category": "Libraries and Frameworks",
   "offset": 0,
-  "count": 113,
+  "count": 118,
   "projects": [
     {
       "repository_id": 1180653673,
@@ -1318,6 +1318,55 @@
       }
     },
     {
+      "repository_id": 1087528036,
+      "name": "dimension-di",
+      "url": "https://github.com/akardapolov/dimension-di",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "github_description": "",
+      "category": "Libraries and Frameworks",
+      "topics": [
+        "dependency-injection",
+        "dependency-management",
+        "di-framework",
+        "ioc-container",
+        "java"
+      ],
+      "github_topics": [
+        "dependency-injection",
+        "dependency-management",
+        "di-framework",
+        "ioc-container",
+        "java"
+      ],
+      "aip_tags": [
+        "dependency-injection",
+        "dependency-management",
+        "di-framework",
+        "ioc-container",
+        "java"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-12T08:04:20Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:04:20Z",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_file": "README.md",
+        "source_license": "CC-BY-SA-4.0",
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java"
+      }
+    },
+    {
       "repository_id": 97261581,
       "name": "dotenv",
       "url": "https://github.com/shyiko/dotenv",
@@ -1934,6 +1983,55 @@
       }
     },
     {
+      "repository_id": 146574601,
+      "name": "glassfish-hk2",
+      "url": "https://github.com/eclipse-ee4j/glassfish-hk2",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "github_description": "",
+      "category": "Libraries and Frameworks",
+      "topics": [
+        "dependency-injection",
+        "glassfish",
+        "hacktoberfest",
+        "hk2",
+        "java"
+      ],
+      "github_topics": [
+        "dependency-injection",
+        "glassfish",
+        "hacktoberfest",
+        "hk2",
+        "java"
+      ],
+      "aip_tags": [
+        "dependency-injection",
+        "glassfish",
+        "hacktoberfest",
+        "hk2",
+        "java"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-12T08:04:20Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:04:20Z",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_file": "README.md",
+        "source_license": "CC-BY-SA-4.0",
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java"
+      }
+    },
+    {
       "repository_id": 117545507,
       "name": "go-chassis",
       "url": "https://github.com/go-chassis/go-chassis",
@@ -2505,6 +2603,43 @@
       }
     },
     {
+      "repository_id": 4941867,
+      "name": "governator",
+      "url": "https://github.com/Netflix/governator",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "github_description": "",
+      "category": "Libraries and Frameworks",
+      "topics": [
+        "library"
+      ],
+      "github_topics": [
+        "library"
+      ],
+      "aip_tags": [
+        "library"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-12T08:04:20Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:04:20Z",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_file": "README.md",
+        "source_license": "CC-BY-SA-4.0",
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java"
+      }
+    },
+    {
       "repository_id": 133024258,
       "name": "graphql-api-koa",
       "url": "https://github.com/jaydenseric/graphql-api-koa",
@@ -2827,6 +2962,43 @@
         "source_license": "CC0-1.0",
         "source_repository": "JStumpp/awesome-android",
         "source_url": "https://github.com/JStumpp/awesome-android"
+      }
+    },
+    {
+      "repository_id": 20275545,
+      "name": "guice",
+      "url": "https://github.com/google/guice",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "github_description": "",
+      "category": "Libraries and Frameworks",
+      "topics": [
+        "library"
+      ],
+      "github_topics": [
+        "library"
+      ],
+      "aip_tags": [
+        "library"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-12T08:04:20Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:04:20Z",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_file": "README.md",
+        "source_license": "CC-BY-SA-4.0",
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java"
       }
     },
     {
@@ -4850,6 +5022,55 @@
         "source_license": "CC-BY-SA-4.0",
         "discovered_at": "2026-12-05T15:28:48Z",
         "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 453467434,
+      "name": "transformer-api",
+      "url": "https://github.com/nbauma109/transformer-api",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "github_description": "",
+      "category": "Libraries and Frameworks",
+      "topics": [
+        "bytecode",
+        "cfr",
+        "decompilation",
+        "decompiler",
+        "fernflower"
+      ],
+      "github_topics": [
+        "bytecode",
+        "cfr",
+        "decompilation",
+        "decompiler",
+        "fernflower"
+      ],
+      "aip_tags": [
+        "bytecode",
+        "cfr",
+        "decompilation",
+        "decompiler",
+        "fernflower"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-12T08:04:20Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:04:20Z",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_file": "README.md",
+        "source_license": "CC-BY-SA-4.0",
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java"
       }
     },
     {

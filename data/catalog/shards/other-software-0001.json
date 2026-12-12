@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T07:59:40Z",
+  "generated_at": "2026-12-12T08:06:17Z",
   "category": "Other Software",
   "offset": 0,
-  "count": 303,
+  "count": 307,
   "projects": [
     {
       "repository_id": 132848090,
@@ -672,6 +672,43 @@
       }
     },
     {
+      "repository_id": 283817270,
+      "name": "aspectj",
+      "url": "https://github.com/eclipse-aspectj/aspectj",
+      "description": "Public GitHub software project in Other Software.",
+      "github_description": "",
+      "category": "Other Software",
+      "topics": [
+        "open-source"
+      ],
+      "github_topics": [
+        "open-source"
+      ],
+      "aip_tags": [
+        "open-source"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-12T08:04:20Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:04:20Z",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_file": "README.md",
+        "source_license": "CC-BY-SA-4.0",
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java"
+      }
+    },
+    {
       "repository_id": 67873744,
       "name": "Assembler",
       "url": "https://github.com/ulrikdamm/Assembler",
@@ -1020,6 +1057,55 @@
         "source_license": "CC-BY-SA-4.0",
         "discovered_at": "2026-12-05T15:28:48Z",
         "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 156613410,
+      "name": "avaje-inject",
+      "url": "https://github.com/avaje/avaje-inject",
+      "description": "Public GitHub software project in Other Software.",
+      "github_description": "",
+      "category": "Other Software",
+      "topics": [
+        "annotation-processing",
+        "apt",
+        "avaje",
+        "dagger",
+        "dependency-injection"
+      ],
+      "github_topics": [
+        "annotation-processing",
+        "apt",
+        "avaje",
+        "dagger",
+        "dependency-injection"
+      ],
+      "aip_tags": [
+        "annotation-processing",
+        "apt",
+        "avaje",
+        "dagger",
+        "dependency-injection"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-12T08:04:20Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:04:20Z",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_file": "README.md",
+        "source_license": "CC-BY-SA-4.0",
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java"
       }
     },
     {
@@ -2706,6 +2792,49 @@
         "source_license": "CC0-1.0",
         "source_repository": "jtoy/awesome-tensorflow",
         "source_url": "https://github.com/jtoy/awesome-tensorflow"
+      }
+    },
+    {
+      "repository_id": 10472781,
+      "name": "deltaspike",
+      "url": "https://github.com/apache/deltaspike",
+      "description": "Public GitHub software project in Other Software.",
+      "github_description": "",
+      "category": "Other Software",
+      "topics": [
+        "deltaspike",
+        "java",
+        "javaee"
+      ],
+      "github_topics": [
+        "deltaspike",
+        "java",
+        "javaee"
+      ],
+      "aip_tags": [
+        "deltaspike",
+        "java",
+        "javaee"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-12T08:04:20Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:04:20Z",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_file": "README.md",
+        "source_license": "CC-BY-SA-4.0",
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java"
       }
     },
     {
@@ -12795,6 +12924,52 @@
         "source_license": "CC0-1.0",
         "source_repository": "bnb/awesome-hyper",
         "source_url": "https://github.com/bnb/awesome-hyper"
+      }
+    },
+    {
+      "repository_id": 346465436,
+      "name": "vineflower",
+      "url": "https://github.com/Vineflower/vineflower",
+      "description": "Public GitHub software project in Other Software.",
+      "github_description": "",
+      "category": "Other Software",
+      "topics": [
+        "decompiler",
+        "fernflower",
+        "hacktoberfest",
+        "java"
+      ],
+      "github_topics": [
+        "decompiler",
+        "fernflower",
+        "hacktoberfest",
+        "java"
+      ],
+      "aip_tags": [
+        "decompiler",
+        "fernflower",
+        "hacktoberfest",
+        "java"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-12T08:04:20Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-12T08:04:20Z",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_file": "README.md",
+        "source_license": "CC-BY-SA-4.0",
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java"
       }
     },
     {
