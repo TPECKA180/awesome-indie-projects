@@ -14,7 +14,7 @@ Project Universe is an optional, separately loaded 3D view of the public AIP cat
 
 The map uses repository topics and catalog categories for neighborhoods and constellations. GitHub stars are intended to affect brightness only. GitHub language byte totals and star counts are read from repository facts and carried into catalog records when a re-scan refreshes them. If a record lacks these facts, the renderer uses neutral fallback values; it does not invent a star count or language mix.
 
-The verified local build on 2026-12-12 took 46.916 seconds and used 1,004 projects. It produced 18 populated constellations, 2,071 unique connections, no isolated projects, graph degrees from 1 through 5, and an average degree of 4.125. The complete generated site contained 13,216,887 bytes. The preview manifest measured the same total as the actual output tree. Initial map transfer was 67,786 bytes (46,808 bytes of compressed stars, 14,300 bytes of compressed connections, and the catalog index). Before a metadata refresh, the source catalog had 0/1,004 star counts and 0/1,004 language-byte records; therefore star-luminosity and language-mixture colors use their documented fallback for this snapshot. These facts must be refreshed before interpreting the corresponding visual encoding as live GitHub metadata.
+The public snapshot was refreshed and verified on 2026-12-12. Its 1,004 projects have star counts for 1,004/1,004 projects and language-byte data for 985/1,004 projects (19 have no language-byte data). It produces 18 populated constellations and 2,113 unique connections, with no isolated projects, graph degrees from 1 through 5, and an average degree of 4.209. The complete generated site measured 16,502,850 bytes; the public repository measured 18,378,970 bytes after publication. The build and validation took 240.675 seconds. Initial data requests total 118,011 bytes: 5,508-byte map manifest, 89,280-byte compressed stars, 16,544-byte compressed connections, and the 6,679-byte catalog index. The map uses the documented neutral fallback only for missing language data; no missing star counts remain in this snapshot.
 
 Map stars and connections are transferred as deterministic gzip data wrapped in base64 text so the existing text-only GitHub publisher can publish them without maintaining a second file-transfer path. The browser verifies the encoded size and SHA-256, decompresses locally, then validates the graph. The actual uncompressed and compressed sizes are recorded separately in the manifest. Generator benchmarks on synthetic catalogs are recorded during release validation; they measure CPU generation and serialization, not GPU rendering.
 
@@ -24,7 +24,7 @@ The following measurements are generator-only on this Windows workstation; they 
 
 | Projects | Generation time | Connections | Notes |
 |---:|---:|---:|---|
-| 1,004 real | 46.916 s | 2,071 | Full local site build; 67,786-byte initial map transfer |
+| 1,004 real | 240.675 s | 2,113 | Refreshed public catalog; full build and validation; 118,011-byte initial data requests |
 | 1,000 synthetic | 0.362 s | 2,071 | Universe generator only |
 | 5,000 synthetic | 1.892 s | 10,908 | Universe generator only |
 | 10,000 synthetic | 3.922 s | 22,681 | Universe generator only |
@@ -51,12 +51,12 @@ For update/rescan, GitHub API limits apply. A rescan can require multiple read r
 
 ## Verification snapshot
 
-- Python compilation and the full automated suite are checked during release preparation.
-- The JavaScript syntax is checked independently.
-- Deferred loading must be verified in browser Network tools: before opening `universe.html`, requests for `data/universe/*` and `site/universe/*` must be zero.
-- Browser interaction checks cover loading the map, searching/selecting projects, filters, navigation modes, and narrow layouts.
+- The public home page, catalog page, search JavaScript, stylesheet, pointer, search indexes, Universe page, and map manifest all returned HTTP 200 after publication. The pointer resolves to the same 1,004-project manifest.
+- Public project pages for `client-query-cache` (issue #7) and `Mallette` (issue #9) returned HTTP 200.
+- The full local automated suite passed 134 tests on 2026-12-12; JavaScript syntax and Python compilation were also checked.
+- Deferred loading was verified in the prior browser preview. A full live-browser interaction pass, the 10-scene review, browser GPU frame rate, VRAM, mobile controls, and device compatibility were not measured in this release pass.
 - Synthetic scaling measurements are not a substitute for browser GPU frame-rate or video-memory benchmarks. Those values must be reported only after measurement on target devices.
 
 ## Release status
 
-This document describes the local implementation and the measured local preview. It does not by itself establish that the current map is live on GitHub Pages or that all GitHub metadata has been refreshed. Check the Control Center's deployment status and the live manifest before claiming publication.
+The refreshed map and catalog search are published on GitHub Pages. The 1,004-project catalog refresh has 100% star-count coverage and 98.1% language-byte coverage. Full visual/device performance acceptance remains incomplete as listed above.

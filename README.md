@@ -51,7 +51,7 @@ Developers may choose to display an AIP badge after a listing is live. It is nev
 - Machine-readable data: [`data/catalog/projects.json`](data/catalog/projects.json), [direct manifest](data/catalog/direct/manifest.json), [search and facet indexes](data/catalog/direct/indexes/).
 <!-- AIP:STATS:END -->
 
-Intelligent Search status: [implementation notes](docs/AIP_SEARCH_ENGINE_1.5.0.md); not released.
+Browser-side search is live on the [public catalog](https://tpecka180.github.io/awesome-indie-projects/). See [search implementation and remaining application release gates](docs/AIP_SEARCH_ENGINE_1.5.0.md); the full Windows Control Center 1.5.0 is not released.
 
 Machine-readable catalog files: [canonical catalog](data/catalog/projects.json), [catalog index](data/catalog/index.json), [direct-search manifest](data/catalog/direct/manifest.json), [bounded project blocks](data/catalog/direct/blocks/), and [search/facet index segments](data/catalog/direct/indexes/). The [public JSON endpoint](https://tpecka180.github.io/awesome-indie-projects/projects.json) remains available.
 
