@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T12:50:18Z",
+  "generated_at": "2026-12-17T17:00:19Z",
   "projects": [
     {
       "added_at": "2026-12-06T17:18:47Z",
@@ -66956,6 +66956,313 @@
       "archived": false,
       "created_at": "2013-01-06T22:12:11Z",
       "pushed_at": "2026-01-28T08:51:42Z"
+    },
+    {
+      "added_at": "2026-12-17T17:00:00Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Libraries and Frameworks",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "name": "faux-pas",
+      "owner_id": 1564818,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-17T17:00:00Z",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_file": "README.md",
+        "source_license": "CC-BY-SA-4.0",
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java"
+      },
+      "repository_id": 66434769,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "completable-future",
+        "error-handling",
+        "exception-handling",
+        "functional-programming",
+        "java"
+      ],
+      "url": "https://github.com/zalando/faux-pas",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-17T17:00:00Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Libraries and Frameworks",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "name": "ghidra",
+      "owner_id": 11298292,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-17T17:00:00Z",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_file": "README.md",
+        "source_license": "CC-BY-SA-4.0",
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java"
+      },
+      "repository_id": 173228436,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "disassembler",
+        "reverse-engineering",
+        "software-analysis"
+      ],
+      "url": "https://github.com/NationalSecurityAgency/ghidra",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-17T17:00:00Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "HotswapAgent",
+      "owner_id": 6041435,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-17T17:00:00Z",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_file": "README.md",
+        "source_license": "CC-BY-SA-4.0",
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java"
+      },
+      "repository_id": 14561598,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "open-source"
+      ],
+      "url": "https://github.com/HotswapProjects/HotswapAgent",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-17T17:00:00Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "javaparser",
+      "owner_id": 9988471,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-17T17:00:00Z",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_file": "README.md",
+        "source_license": "CC-BY-SA-4.0",
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java"
+      },
+      "repository_id": 2675355,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "abstract-syntax-tree",
+        "ast",
+        "code-analysis",
+        "code-generation",
+        "code-generator"
+      ],
+      "url": "https://github.com/javaparser/javaparser",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-17T17:00:00Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Developer Tools",
+      "description": "Public GitHub software project in Developer Tools.",
+      "name": "Jctx",
+      "owner_id": 160376221,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-17T17:00:00Z",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_file": "README.md",
+        "source_license": "CC-BY-SA-4.0",
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java"
+      },
+      "repository_id": 1194545869,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "ai",
+        "chatgpt",
+        "claude",
+        "claude-code",
+        "cli"
+      ],
+      "url": "https://github.com/Shashwat-Gupta57/Jctx",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-17T17:00:00Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Developer Tools",
+      "description": "Public GitHub software project in Developer Tools.",
+      "name": "jgit",
+      "owner_id": 119315956,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-17T17:00:00Z",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_file": "README.md",
+        "source_license": "CC-BY-SA-4.0",
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java"
+      },
+      "repository_id": 707747852,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "developer-tools"
+      ],
+      "url": "https://github.com/eclipse-jgit/jgit",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-17T17:00:00Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "manifold",
+      "owner_id": 29243006,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-17T17:00:00Z",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_file": "README.md",
+        "source_license": "CC-BY-SA-4.0",
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java"
+      },
+      "repository_id": 93584426,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "android-studio",
+        "delegation",
+        "duck-typing",
+        "extension-methods",
+        "graphql"
+      ],
+      "url": "https://github.com/manifold-systems/manifold",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-17T17:00:00Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Libraries and Frameworks",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "name": "noexception",
+      "owner_id": 3514517,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-17T17:00:00Z",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_file": "README.md",
+        "source_license": "CC-BY-SA-4.0",
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java"
+      },
+      "repository_id": 94521354,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "exception-handler",
+        "exceptions",
+        "functional-programming",
+        "java-8",
+        "java-library"
+      ],
+      "url": "https://github.com/robertvazan/noexception",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-17T17:00:00Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "RR4J",
+      "owner_id": 21128320,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-17T17:00:00Z",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_file": "README.md",
+        "source_license": "CC-BY-SA-4.0",
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java"
+      },
+      "repository_id": 419383172,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "agent",
+        "bug",
+        "bugs",
+        "debug",
+        "java"
+      ],
+      "url": "https://github.com/Kartikvk1996/RR4J",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-17T17:00:00Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Libraries and Frameworks",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "name": "sneakythrow",
+      "owner_id": 5721205,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-17T17:00:00Z",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_file": "README.md",
+        "source_license": "CC-BY-SA-4.0",
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java"
+      },
+      "repository_id": 122130001,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "exception-handling",
+        "java"
+      ],
+      "url": "https://github.com/rainerhahnekamp/sneakythrow",
+      "verification_status": "Discovered"
     }
   ]
 }

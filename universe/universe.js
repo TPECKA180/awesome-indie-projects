@@ -7,7 +7,7 @@
   const state = { projects: [], stars: [], edges: [], byId: new Map(), starById: new Map(), shardCache: new Map(), catalogIndex: null, allProjectsPromise: null, searchMatches: null, searchGeneration: 0,
     visible: new Uint8Array(), activeCategory: new Set(), selected: null, comparison: null,
     raf: 0, lastFrame: 0, fps: 0, frames: 0, lastFpsTime: 0, speed: 180,
-    camera: { position: [0, 0, 780], yaw: 0, pitch: 0 }, keys: new Set(), touch: new Set(), universeRotation: 0,
+    camera: { position: [0, 0, 780], yaw: 0, pitch: 0 }, keys: new Set(), touch: new Set(),
     pointer: null, mode: "galaxy", quality: "medium", autoLowResolution: false, target: null, orbit: false, orbitAngle: 0,
     cinematic: false, journey: false, journeyVisited: new Set(), journeyNextAt: 0, cameraFlight: null,
     reducedMotion: matchMedia("(prefers-reduced-motion: reduce)").matches,
@@ -157,24 +157,18 @@
     if (!gl.getProgramParameter(item, gl.LINK_STATUS)) throw new Error("WebGL program: " + gl.getProgramInfoLog(item));
     return item;
   }
-  function rotateUniversePoint(point) {
-    const cosine = Math.cos(state.universeRotation), sine = Math.sin(state.universeRotation);
-    return [cosine * point[0] + sine * point[2], point[1], -sine * point[0] + cosine * point[2]];
-  }
   function starPointSize(star) {
     const count = star.starCount;
-    if (!Number.isSafeInteger(count) || count < 0) return 2.8;
-    const cappedCount = Math.min(count, 100000);
-    return 2.8 + 22.4 * Math.log1p(cappedCount) / Math.log1p(100000);
+    if (!Number.isSafeInteger(count) || count < 0) return 4.2;
+    return 4.2 + Math.min(7.5, Math.log1p(count) / Math.LN10 * 1.25);
   }
   const STAR_VERTEX = `#version 300 es
     in vec3 a_position; in vec4 a_color; in float a_size; in float a_alpha; in float a_priority;
-    uniform mat4 u_view; uniform mat4 u_projection; uniform float u_rotation; uniform float u_pixelRatio; uniform float u_time; uniform float u_priorityPulse;
+    uniform mat4 u_view; uniform mat4 u_projection; uniform float u_pixelRatio; uniform float u_time; uniform float u_pulse; uniform float u_priorityPulse;
     out vec4 v_color; out float v_alpha; out float v_priority; out float v_beat;
-    vec3 rotatePoint(vec3 p){float c=cos(u_rotation),s=sin(u_rotation);return vec3(c*p.x+s*p.z,p.y,-s*p.x+c*p.z);}
-    void main(){ vec3 world=rotatePoint(a_position); vec4 view=u_view*vec4(world,1.0); gl_Position=u_projection*view;
-      float depth=max(90.0,-view.z); float beat=0.5+0.5*sin(u_time*2.35+world.x*0.017+world.y*0.009);
-      float pulse=a_priority*u_priorityPulse*(0.04+0.06*beat);
+    void main(){ vec4 view=u_view*vec4(a_position,1.0); gl_Position=u_projection*view;
+      float depth=max(90.0,-view.z); float beat=0.5+0.5*sin(u_time*2.35+a_position.x*0.017+a_position.y*0.009);
+      float pulse=u_pulse*(0.5+0.5*sin(u_time*1.35+a_position.x*0.013))+a_priority*u_priorityPulse*(0.18+0.62*beat);
       gl_PointSize=clamp(a_size*(1.0+pulse)*u_pixelRatio*540.0/depth,1.0,38.0);
       v_color=a_color; v_alpha=a_alpha; v_priority=a_priority; v_beat=beat; }
   `;
@@ -188,9 +182,8 @@
   `;
   const LINE_VERTEX = `#version 300 es
     in vec3 a_position; in vec4 a_color; in float a_alpha; in float a_flow; in float a_strength;
-    uniform mat4 u_view; uniform mat4 u_projection; uniform float u_rotation; out vec4 v_color; out float v_alpha; out float v_flow; out float v_strength;
-    vec3 rotatePoint(vec3 p){float c=cos(u_rotation),s=sin(u_rotation);return vec3(c*p.x+s*p.z,p.y,-s*p.x+c*p.z);}
-    void main(){ gl_Position=u_projection*u_view*vec4(rotatePoint(a_position),1.0); v_color=a_color; v_alpha=a_alpha; v_flow=a_flow; v_strength=a_strength; }
+    uniform mat4 u_view; uniform mat4 u_projection; out vec4 v_color; out float v_alpha; out float v_flow; out float v_strength;
+    void main(){ gl_Position=u_projection*u_view*vec4(a_position,1.0); v_color=a_color; v_alpha=a_alpha; v_flow=a_flow; v_strength=a_strength; }
   `;
   const LINE_FRAGMENT = `#version 300 es
     precision highp float; in vec4 v_color; in float v_alpha; in float v_flow; in float v_strength;
@@ -223,7 +216,7 @@
     state.stars.forEach((star, index) => {
       starPositions.set(star.xyz, index * 3); starColors.set(colorFloats(star.color, 1), index * 4);
       starPriorities[index] = star.topStar ? 1 : 0;
-      starSizes[index] = starPointSize(star); starAlphas[index] = 0.96;
+      starSizes[index] = starPointSize(star) + (star.topStar ? 3.2 : 0); starAlphas[index] = 0.96;
       state.colors[index] = star.color;
     });
     const starPositionBuffer = createBuffer(gl, starPositions), starColorBuffer = createBuffer(gl, starColors), starSizeBuffer = createBuffer(gl, starSizes), starAlphaBuffer = createBuffer(gl, starAlphas, gl.DYNAMIC_DRAW), starPriorityBuffer = createBuffer(gl, starPriorities);
@@ -282,19 +275,20 @@
     state.lastFrame = now; updateCamera(dt);
     resize(); gl.clearColor(.012, .018, .035, 1); gl.clear(gl.COLOR_BUFFER_BIT | gl.DEPTH_BUFFER_BIT);
     const ratio = r.canvas.width / Math.max(1, r.canvas.clientWidth), projection = perspective(Math.PI / 3.15, r.canvas.width / Math.max(1, r.canvas.height), 1, 6500), view = cameraView();
+    const pulse = state.reducedMotion || state.quality === "low" ? 0 : state.quality === "ultra" ? .22 : state.quality === "high" || state.mode === "neural" ? .16 : .07;
     gl.useProgram(r.dustProgram); bindAttribute(gl, r.dustProgram, "a_position", r.dustPositionBuffer, 3); bindAttribute(gl, r.dustProgram, "a_size", r.dustSizeBuffer, 1);
     gl.uniformMatrix4fv(gl.getUniformLocation(r.dustProgram, "u_view"), false, view); gl.uniformMatrix4fv(gl.getUniformLocation(r.dustProgram, "u_projection"), false, projection);
     gl.uniform1f(gl.getUniformLocation(r.dustProgram, "u_pixelRatio"), ratio);
     const dustCount = state.quality === "low" || state.autoLowResolution ? 500 : state.quality === "medium" ? 2400 : state.quality === "high" ? 4400 : r.dustCount;
     gl.drawArrays(gl.POINTS, 0, dustCount);
     gl.useProgram(r.linesProgram); bindAttribute(gl, r.linesProgram, "a_position", r.linePositionBuffer, 3); bindAttribute(gl, r.linesProgram, "a_color", r.lineColorBuffer, 4); bindAttribute(gl, r.linesProgram, "a_alpha", r.lineAlphaBuffer, 1); bindAttribute(gl, r.linesProgram, "a_flow", r.lineFlowBuffer, 1); bindAttribute(gl, r.linesProgram, "a_strength", r.lineStrengthBuffer, 1);
-    gl.uniformMatrix4fv(gl.getUniformLocation(r.linesProgram, "u_view"), false, view); gl.uniformMatrix4fv(gl.getUniformLocation(r.linesProgram, "u_projection"), false, projection); gl.uniform1f(gl.getUniformLocation(r.linesProgram, "u_rotation"), state.universeRotation);
+    gl.uniformMatrix4fv(gl.getUniformLocation(r.linesProgram, "u_view"), false, view); gl.uniformMatrix4fv(gl.getUniformLocation(r.linesProgram, "u_projection"), false, projection);
     gl.uniform1f(gl.getUniformLocation(r.linesProgram, "u_time"), now / 1000);
     gl.uniform1f(gl.getUniformLocation(r.linesProgram, "u_effect"), state.mode === "neural" ? 1.45 : state.quality === "low" ? .3 : state.quality === "medium" ? .65 : 1.0);
     gl.lineWidth(1); gl.drawArrays(gl.LINES, 0, r.edgeCount * 2);
     gl.useProgram(r.starsProgram); bindAttribute(gl, r.starsProgram, "a_position", r.starPositionBuffer, 3); bindAttribute(gl, r.starsProgram, "a_color", r.starColorBuffer, 4); bindAttribute(gl, r.starsProgram, "a_size", r.starSizeBuffer, 1); bindAttribute(gl, r.starsProgram, "a_alpha", r.starAlphaBuffer, 1); bindAttribute(gl, r.starsProgram, "a_priority", r.starPriorityBuffer, 1);
-    gl.uniformMatrix4fv(gl.getUniformLocation(r.starsProgram, "u_view"), false, view); gl.uniformMatrix4fv(gl.getUniformLocation(r.starsProgram, "u_projection"), false, projection); gl.uniform1f(gl.getUniformLocation(r.starsProgram, "u_rotation"), state.universeRotation);
-    gl.uniform1f(gl.getUniformLocation(r.starsProgram, "u_pixelRatio"), ratio); gl.uniform1f(gl.getUniformLocation(r.starsProgram, "u_time"), now / 1000); gl.uniform1f(gl.getUniformLocation(r.starsProgram, "u_priorityPulse"), state.reducedMotion ? 0 : .9);
+    gl.uniformMatrix4fv(gl.getUniformLocation(r.starsProgram, "u_view"), false, view); gl.uniformMatrix4fv(gl.getUniformLocation(r.starsProgram, "u_projection"), false, projection);
+    gl.uniform1f(gl.getUniformLocation(r.starsProgram, "u_pixelRatio"), ratio); gl.uniform1f(gl.getUniformLocation(r.starsProgram, "u_time"), now / 1000); gl.uniform1f(gl.getUniformLocation(r.starsProgram, "u_pulse"), pulse); gl.uniform1f(gl.getUniformLocation(r.starsProgram, "u_priorityPulse"), state.reducedMotion ? 0 : .9);
     gl.drawArrays(gl.POINTS, 0, r.starCount);
     state.frames++;
     if (now - state.lastFpsTime > 900) {
@@ -306,9 +300,6 @@
   }
   function updateCamera(dt) {
     const now = performance.now();
-    const keys = state.keys, shiftHeld = keys.has("ShiftLeft") || keys.has("ShiftRight");
-    const rotationInput = shiftHeld ? Number(keys.has("KeyD")) - Number(keys.has("KeyA")) : 0;
-    if (rotationInput) state.universeRotation = (state.universeRotation + rotationInput * dt * 0.55) % (Math.PI * 2);
     if (state.cameraFlight) {
       const flight = state.cameraFlight, raw = Math.min(1, (now - flight.start) / flight.duration);
       const eased = raw * raw * (3 - 2 * raw);
@@ -323,17 +314,16 @@
       return;
     }
     if (state.journey && now >= state.journeyNextAt) flyJourneyNext();
-    const axes = cameraAxes();
+    const axes = cameraAxes(), keys = state.keys;
     const forward = Number(keys.has("KeyW") || state.touch.has("forward")) - Number(keys.has("KeyS") || state.touch.has("back"));
-    const rotating = shiftHeld && (keys.has("KeyA") || keys.has("KeyD"));
-    const side = rotating ? 0 : Number(keys.has("KeyD") || state.touch.has("right")) - Number(keys.has("KeyA") || state.touch.has("left"));
+    const side = Number(keys.has("KeyD") || state.touch.has("right")) - Number(keys.has("KeyA") || state.touch.has("left"));
     const vertical = Number(keys.has("KeyE") || state.touch.has("up")) - Number(keys.has("KeyQ") || state.touch.has("down"));
     const boosted = keys.has("ShiftLeft") || keys.has("ShiftRight") || state.touch.has("boost"), speed = state.speed * (boosted ? 2.4 : 1) * dt;
     if (state.orbit && state.target) {
       const star = state.stars[state.starById.get(state.target)];
       if (star) {
         state.orbitAngle += dt * .20;
-        const radius=132,p=rotateUniversePoint(star.xyz);
+        const radius=132,p=star.xyz;
         state.camera.position=[p[0]+Math.sin(state.orbitAngle)*radius,p[1]+24+Math.sin(state.orbitAngle*.55)*18,p[2]+Math.cos(state.orbitAngle)*radius];
         const dx=p[0]-state.camera.position[0],dy=p[1]-state.camera.position[1],dz=p[2]-state.camera.position[2],distance=Math.hypot(dx,dy,dz);
         state.camera.yaw=Math.atan2(dx,-dz);state.camera.pitch=Math.asin(Math.max(-1,Math.min(1,dy/distance)));
@@ -344,7 +334,6 @@
     if (state.cinematic && !state.reducedMotion) { state.camera.yaw += dt * .045; state.camera.position[2] += Math.sin(now * .00018) * dt * 13; }
   }
   function projectToScreen(point, view, projection, width, height) {
-    point = rotateUniversePoint(point);
     const v = [view[0]*point[0]+view[4]*point[1]+view[8]*point[2]+view[12], view[1]*point[0]+view[5]*point[1]+view[9]*point[2]+view[13], view[2]*point[0]+view[6]*point[1]+view[10]*point[2]+view[14], 1];
     const x = projection[0]*v[0]+projection[8]*v[2], y = projection[5]*v[1]+projection[9]*v[2], z = projection[10]*v[2]+projection[14];
     const w = -v[2]; if (w <= 1) return null;
@@ -391,7 +380,7 @@
       if (!state.visible[index]) continue;
       const star = state.stars[index];
       if (!star.name) continue;
-      const position=rotateUniversePoint(star.xyz),dx=position[0]-camera[0],dy=position[1]-camera[1],dz=position[2]-camera[2],distance=Math.hypot(dx,dy,dz);
+      const dx=star.xyz[0]-camera[0],dy=star.xyz[1]-camera[1],dz=star.xyz[2]-camera[2],distance=Math.hypot(dx,dy,dz);
       if (distance > proximity) continue;
       const point=projectToScreen(star.xyz,view,projection,width,height);
       if (point && point.x >= 8 && point.x <= width-8 && point.y >= 8 && point.y <= height-8) nearby.push({star,point,distance});
@@ -459,7 +448,7 @@
       state.camera.position=state.camera.position.map((value,index)=>value+axes.forward[index]*amount);
     }, { passive:false });
     canvas.addEventListener("webglcontextlost", (event) => { event.preventDefault(); cancelAnimationFrame(state.raf); showError(new Error(text("Graphics context lost. Reload this page to try again.", "Графический контекст потерян. Обновите страницу."))); });
-    document.addEventListener("keydown", (event) => { if (event.target.matches("input,select,textarea,button,a")) return; state.keys.add(event.code); if (event.code === "Space" || (event.shiftKey && (event.code === "KeyA" || event.code === "KeyD"))) event.preventDefault(); });
+    document.addEventListener("keydown", (event) => { if (/INPUT|SELECT|TEXTAREA/.test(event.target.tagName)) return; state.keys.add(event.code); if (event.code === "Space") event.preventDefault(); });
     document.addEventListener("keyup", (event) => state.keys.delete(event.code));
     window.addEventListener("blur", () => { state.keys.clear(); state.touch.clear(); });
     window.addEventListener("resize", resize);
@@ -660,7 +649,7 @@
   }
   function focusProject(id, moveCamera) {
     const numeric=Number(id);if(!state.starById.has(numeric))return;state.cameraFlight=null;state.target=numeric;state.orbit=false;
-    if(moveCamera!==false){const star=state.stars[state.starById.get(numeric)], p=rotateUniversePoint(star.xyz);state.camera.position=[p[0],p[1]+24,p[2]+118];const dx=p[0]-state.camera.position[0],dy=p[1]-state.camera.position[1],dz=p[2]-state.camera.position[2];state.camera.yaw=Math.atan2(dx,-dz);state.camera.pitch=Math.asin(Math.max(-1,Math.min(1,dy/Math.hypot(dx,dy,dz))));}
+    if(moveCamera!==false){const star=state.stars[state.starById.get(numeric)], p=star.xyz;state.camera.position=[p[0],p[1]+24,p[2]+118];const dx=p[0]-state.camera.position[0],dy=p[1]-state.camera.position[1],dz=p[2]-state.camera.position[2];state.camera.yaw=Math.atan2(dx,-dz);state.camera.pitch=Math.asin(Math.max(-1,Math.min(1,dy/Math.hypot(dx,dy,dz))));}
     showProject(numeric);const project=state.byId.get(numeric);setStatus(text("Focused on ","Фокус на проекте ")+(project?.name||numeric));
   }
   function overview() {
@@ -668,7 +657,7 @@
     $("project-panel").hidden=true;setStatus(text("Showing the full universe","Показана вселенная целиком"));
   }
   function randomFlight() {
-    if(!state.stars.length)return;const star=state.stars[Math.floor(Math.random()*state.stars.length)];const p=rotateUniversePoint(star.xyz);
+    if(!state.stars.length)return;const star=state.stars[Math.floor(Math.random()*state.stars.length)];const p=star.xyz;
     state.camera.position=[p[0]+(Math.random()-.5)*420,p[1]+(Math.random()-.5)*260,p[2]+(Math.random()-.5)*420];
     const target=[p[0]-state.camera.position[0],p[1]-state.camera.position[1],p[2]-state.camera.position[2]];state.camera.yaw=Math.atan2(target[0],-target[2]);state.camera.pitch=Math.asin(target[1]/Math.hypot(...target));
     state.target=Number(star.id);showProject(Number(star.id));setStatus(text("Random flight","Случайный полёт"));
@@ -681,7 +670,7 @@
     if(!next.length)next=state.stars.map((star)=>Number(star.id)).filter((id)=>state.visible[state.starById.get(id)]&&!state.journeyVisited.has(id));
     if(!next.length){state.journeyVisited.clear();next=state.stars.map((star)=>Number(star.id)).filter((id)=>state.visible[state.starById.get(id)]);}
     if(!next.length){state.journey=false;setStatus(text("No visible projects match the journey filters","Фильтры не оставили проектов для маршрута"));return;}
-    const projectId=next[Math.floor(Math.random()*next.length)],star=state.stars[state.starById.get(projectId)],p=rotateUniversePoint(star.xyz);
+    const projectId=next[Math.floor(Math.random()*next.length)],star=state.stars[state.starById.get(projectId)],p=star.xyz;
     state.journeyVisited.add(Number(currentId));
     const fromPosition=[...state.camera.position],toPosition=[p[0],p[1]+24,p[2]+118],dx=p[0]-toPosition[0],dy=p[1]-toPosition[1],dz=p[2]-toPosition[2],distance=Math.hypot(dx,dy,dz);
     state.cameraFlight={projectId,fromPosition,toPosition,fromYaw:state.camera.yaw,toYaw:Math.atan2(dx,-dz),fromPitch:state.camera.pitch,toPitch:Math.asin(Math.max(-1,Math.min(1,dy/distance))),start:performance.now(),duration:state.reducedMotion?40:2200};
@@ -717,7 +706,7 @@
     const interfaceButton=$("interface-toggle");if(interfaceButton){const hidden=document.querySelector(".universe-shell").classList.contains("interface-hidden");interfaceButton.textContent=hidden?text("Show interface","Показать интерфейс"):text("Hide interface","Скрыть интерфейс");}
     const collapseButton=$("collapse-constellations");if(collapseButton){const collapsed=document.querySelector(".constellation-panel").classList.contains("collapsed");collapseButton.setAttribute("aria-label",collapsed?text("Expand constellations","Развернуть созвездия"):text("Collapse constellations","Свернуть созвездия"));}
     const labelHost=$("constellation-labels");if(labelHost)labelHost.setAttribute("aria-label",text("Project and constellation names on the map","Названия проектов и созвездий на карте"));
-    const legend=$("star-legend");if(legend)legend.textContent=text("Star size scales with GitHub stars · max 10× at 100k · Top 20 pulse","Размер по звёздам GitHub · предел 10× при 100 тыс. · топ‑20 пульсирует");
+    const legend=$("star-legend");if(legend)legend.textContent=text("Size = GitHub stars · Top 20 pulse","Размер = звёзды GitHub · топ‑20 пульсирует");
     const built=document.querySelector(".universe-built");if(built)built.textContent=text("Built from ","Построено по ")+state.stars.length.toLocaleString()+text(" catalog projects"," проектам каталога");
   }
   function enableKeyboardShortcut() {

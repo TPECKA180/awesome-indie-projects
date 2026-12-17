@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T12:50:18Z",
+  "generated_at": "2026-12-17T17:00:19Z",
   "category": "Developer Tools",
   "offset": 0,
-  "count": 115,
+  "count": 117,
   "projects": [
     {
       "repository_id": 46560339,
@@ -3675,6 +3675,108 @@
         "source_license": "CC-BY-SA-4.0",
         "discovered_at": "2026-12-05T15:28:48Z",
         "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 1194545869,
+      "name": "Jctx",
+      "url": "https://github.com/Shashwat-Gupta57/Jctx",
+      "description": "Public GitHub software project in Developer Tools.",
+      "github_description": "",
+      "category": "Developer Tools",
+      "topics": [
+        "ai",
+        "chatgpt",
+        "claude",
+        "claude-code",
+        "cli"
+      ],
+      "github_topics": [
+        "ai",
+        "chatgpt",
+        "claude",
+        "claude-code",
+        "cli"
+      ],
+      "aip_tags": [
+        "ai",
+        "chatgpt",
+        "claude",
+        "claude-code",
+        "cli"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-17T17:00:00Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "stargazers_count": null,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": null,
+      "languages_bytes": null,
+      "archived": null,
+      "created_at": null,
+      "pushed_at": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-17T17:00:00Z",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_file": "README.md",
+        "source_license": "CC-BY-SA-4.0",
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java"
+      }
+    },
+    {
+      "repository_id": 707747852,
+      "name": "jgit",
+      "url": "https://github.com/eclipse-jgit/jgit",
+      "description": "Public GitHub software project in Developer Tools.",
+      "github_description": "",
+      "category": "Developer Tools",
+      "topics": [
+        "developer-tools"
+      ],
+      "github_topics": [
+        "developer-tools"
+      ],
+      "aip_tags": [
+        "developer-tools"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-17T17:00:00Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "stargazers_count": null,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": null,
+      "languages_bytes": null,
+      "archived": null,
+      "created_at": null,
+      "pushed_at": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-17T17:00:00Z",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_file": "README.md",
+        "source_license": "CC-BY-SA-4.0",
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java"
       }
     },
     {
