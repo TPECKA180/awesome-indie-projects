@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "generated_at": "2026-12-19T12:56:18Z",
-  "count": 1016,
+  "count": 1017,
   "shard_size": 500,
   "categories": [
     {
@@ -149,13 +149,13 @@
     {
       "category": "Mobile Applications",
       "slug": "mobile-applications",
-      "count": 50,
+      "count": 51,
       "shards": [
         {
           "path": "data/catalog/shards/mobile-applications-0001.json",
-          "count": 50,
-          "bytes": 98488,
-          "sha256": "45c5d02fa8c8852c86c13f82459342da556a6add234858a969a8d1a16f123d30"
+          "count": 51,
+          "bytes": 100094,
+          "sha256": "d5f3c2a679e3e043ac7754d8e6e851a46dd444a490376ba925a86c15c964c6b8"
         }
       ]
     },

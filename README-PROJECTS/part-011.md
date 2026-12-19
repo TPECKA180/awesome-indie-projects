@@ -8,6 +8,7 @@ Generated from `data/catalog/projects.json`.
 - [yash](https://github.com/magicant/yash) — Developer Tools — Yet another shell
 - [yersinia](https://github.com/tomac/yersinia) — Libraries and Frameworks — A framework for layer 2 attacks
 - [yesod](https://github.com/yesodweb/yesod) — Web Applications — A RESTful Haskell web framework built on WAI.
+- [yoio](https://github.com/bitchballout/yoio-bot) — Mobile Applications — Brazilian rule-based Android chatbot with no AI that learns slang, researches in chat and mounts its own replies.
 - [z](https://github.com/rupa/z) — Other Software — z - jump around
 - [z.lua](https://github.com/skywind3000/z.lua) — Developer Tools — :zap: A new cd command that helps you navigate faster by learning your habits.
 - [z3](https://github.com/Z3Prover/z3) — Other Software — The Z3 Theorem Prover

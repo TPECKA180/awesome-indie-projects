@@ -3,7 +3,7 @@
   "generated_at": "2026-12-19T12:56:18Z",
   "category": "Mobile Applications",
   "offset": 0,
-  "count": 50,
+  "count": 51,
   "projects": [
     {
       "repository_id": 173737635,
@@ -3391,6 +3391,71 @@
         "source_repository": "akullpp/awesome-java",
         "source_url": "https://github.com/akullpp/awesome-java"
       }
+    },
+    {
+      "repository_id": 1493956104,
+      "name": "yoio",
+      "url": "https://github.com/bitchballout/yoio-bot",
+      "description": "Brazilian rule-based Android chatbot with no AI that learns slang, researches in chat and mounts its own replies.",
+      "github_description": "",
+      "category": "Mobile Applications",
+      "topics": [
+        "android",
+        "chatbot",
+        "no-ai",
+        "portuguese",
+        "rule-based"
+      ],
+      "github_topics": [
+        "aiml",
+        "android",
+        "android-app",
+        "apk",
+        "brazil",
+        "brazilian-portuguese",
+        "chatbot",
+        "dictionary",
+        "foss",
+        "java",
+        "markov",
+        "mobile",
+        "no-ai",
+        "open-source",
+        "portugues",
+        "portuguese",
+        "rule-based",
+        "slang"
+      ],
+      "aip_tags": [
+        "android",
+        "chatbot",
+        "no-ai",
+        "portuguese",
+        "rule-based"
+      ],
+      "languages": [
+        "Java",
+        "Python",
+        "Shell"
+      ],
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License"
+      },
+      "status": "active",
+      "added_at": "2026-12-19T12:46:48Z",
+      "author_user_id": 331751656,
+      "author_login": "bitchballout",
+      "author_profile_url": "https://github.com/bitchballout",
+      "stargazers_count": null,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": null,
+      "languages_bytes": null,
+      "archived": null,
+      "created_at": null,
+      "pushed_at": null,
+      "verification_status": "Owner Verified"
     }
   ]
 }

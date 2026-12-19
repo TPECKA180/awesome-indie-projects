@@ -67363,6 +67363,55 @@
         "react"
       ],
       "url": "https://github.com/Garyxie-ing/chattable"
+    },
+    {
+      "added_at": "2026-12-19T12:46:48Z",
+      "author_login": "bitchballout",
+      "author_profile_url": "https://github.com/bitchballout",
+      "author_user_id": 331751656,
+      "category": "Mobile Applications",
+      "description": "Brazilian rule-based Android chatbot with no AI that learns slang, researches in chat and mounts its own replies.",
+      "github_description": "",
+      "github_topics": [
+        "aiml",
+        "android",
+        "android-app",
+        "apk",
+        "brazil",
+        "brazilian-portuguese",
+        "chatbot",
+        "dictionary",
+        "foss",
+        "java",
+        "markov",
+        "mobile",
+        "no-ai",
+        "open-source",
+        "portugues",
+        "portuguese",
+        "rule-based",
+        "slang"
+      ],
+      "languages": [
+        "Java",
+        "Python",
+        "Shell"
+      ],
+      "license": {
+        "name": "MIT License",
+        "spdx_id": "MIT"
+      },
+      "name": "yoio",
+      "repository_id": 1493956104,
+      "status": "active",
+      "topics": [
+        "android",
+        "chatbot",
+        "no-ai",
+        "portuguese",
+        "rule-based"
+      ],
+      "url": "https://github.com/bitchballout/yoio-bot"
     }
   ]
 }
