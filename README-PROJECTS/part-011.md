@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [xortool](https://github.com/hellman/xortool) — Security and Privacy — A tool to analyze multi-byte xor cipher
 - [xplr](https://github.com/sayanarijit/xplr) — Developer Tools — A hackable, minimal, fast TUI file explorer
 - [xsv](https://github.com/BurntSushi/xsv) — Developer Tools — A fast CSV command line toolkit written in Rust.
 - [xxh](https://github.com/xxh/xxh) — Developer Tools — 🚀 Bring your favorite shell wherever you go through the ssh. Xonsh shell, fish, zsh, osquery and so on.

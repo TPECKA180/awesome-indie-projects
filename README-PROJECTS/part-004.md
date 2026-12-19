@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [fselect](https://github.com/jhspetersson/fselect) — Data and Databases — Find files with SQL-like queries
 - [funky](https://github.com/bbugyi200/funky) — Developer Tools — Funky takes shell functions to the next level by making them easier to define, more flexible, and more interactive.
 - [fz.sh](https://github.com/johannjahng/fz.sh) — Developer Tools — Cli shell plugin, the missing fuzzy tab completion feature for the z jump around command.
 - [fzf](https://github.com/junegunn/fzf) — Developer Tools — :cherry\_blossom: A command-line fuzzy finder
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [graphql-over-http](https://github.com/graphql/graphql-over-http) — Other Software — Working draft of "GraphQL over HTTP" specification
 - [graphql-scalars](https://github.com/graphql-hive/graphql-scalars) — Libraries and Frameworks — A library of custom GraphQL Scalars for creating precise type-safe GraphQL schemas.
 - [graphql-sequelize](https://github.com/mickhansen/graphql-sequelize) — Data and Databases — GraphQL & Relay for MySQL & Postgres via Sequelize
-- [graphql-spec](https://github.com/graphql/graphql-spec) — Web Applications — GraphQL is a query language and execution engine tied to any backend service.

@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [TapTargetView](https://github.com/KeepSafe/TapTargetView) — Design — An implementation of tap targets from the Material Design guidelines for feature discovery.
 - [task-manager](https://github.com/lingtalfi/task-manager) — Other Software — A task manager for your daily tasks
 - [td-cli](https://github.com/darrikonn/td-cli) — Developer Tools — A todo command line todo manager ✔️
 - [teable](https://github.com/teableio/teable) — Data and Databases — ✨ AI Spreadsheet for Business
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [xiki](https://github.com/trogdoro/xiki) — Developer Tools — A shell console with GUI features
 - [xo](https://github.com/xojs/xo) — Other Software — ❤️ JavaScript/TypeScript linter (ESLint wrapper) with great defaults
 - [xodus](https://github.com/JetBrains/xodus) — Data and Databases — Transactional schema-less embedded database used by JetBrains YouTrack and JetBrains Hub.
-- [xortool](https://github.com/hellman/xortool) — Security and Privacy — A tool to analyze multi-byte xor cipher

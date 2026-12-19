@@ -3,7 +3,7 @@
   "generated_at": "2026-12-19T12:56:18Z",
   "category": "Developer Tools",
   "offset": 0,
-  "count": 117,
+  "count": 118,
   "projects": [
     {
       "repository_id": 46560339,
@@ -1633,6 +1633,66 @@
         "source_repository": "akullpp/awesome-java",
         "source_url": "https://github.com/akullpp/awesome-java"
       }
+    },
+    {
+      "repository_id": 1499840407,
+      "name": "Claude Code HQ",
+      "url": "https://github.com/v4lheru/claude-code-hq-macos",
+      "description": "A native macOS sidebar for reviewing permission requests and following local Claude Code sessions across VS Code, Desktop and Terminal.",
+      "github_description": "",
+      "category": "Developer Tools",
+      "topics": [
+        "claude-code",
+        "developer-tools",
+        "macos-app",
+        "observability",
+        "swiftui"
+      ],
+      "github_topics": [
+        "ai-agents",
+        "claude-code",
+        "claude-code-hooks",
+        "claude-code-tools",
+        "developer-productivity",
+        "developer-tools",
+        "macos",
+        "macos-app",
+        "menu-bar",
+        "menubar-app",
+        "observability",
+        "swift",
+        "swiftui"
+      ],
+      "aip_tags": [
+        "claude-code",
+        "developer-tools",
+        "macos-app",
+        "observability",
+        "swiftui"
+      ],
+      "languages": [
+        "Python",
+        "Shell",
+        "Swift"
+      ],
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License"
+      },
+      "status": "active",
+      "added_at": "2026-12-19T12:46:49Z",
+      "author_user_id": 129070018,
+      "author_login": "v4lheru",
+      "author_profile_url": "https://github.com/v4lheru",
+      "stargazers_count": null,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": null,
+      "languages_bytes": null,
+      "archived": null,
+      "created_at": null,
+      "pushed_at": null,
+      "verification_status": "Owner Verified"
     },
     {
       "repository_id": 231380500,

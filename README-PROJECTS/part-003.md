@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [dagger](https://github.com/google/dagger) — Mobile Applications — A fast dependency injector for Android and Java.
 - [dakera-go](https://github.com/Dakera-AI/dakera-go) — Artificial Intelligence — Go SDK for Dakera AI agent memory — self-hosted, 88.2% LoCoMo. Vectors, hybrid search, knowledge graphs, sessions.
 - [DCGAN](https://github.com/tensorlayer/DCGAN) — Other Software — The Simplest DCGAN Implementation
 - [dcn.tf](https://github.com/jazzsaxmafia/dcn.tf) — Artificial Intelligence — Dynamic Capacity Networks using Tensorflow
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [fpm](https://github.com/jordansissel/fpm) — Libraries and Frameworks — Effing package management! Build packages for multiple platforms (deb, rpm, etc) with great ease and sanity.
 - [fresco](https://github.com/meta/fresco) — Mobile Applications — An Android library for managing images and the memory they use.
 - [frontend-maven-plugin](https://github.com/eirslett/frontend-maven-plugin) — Web Applications — "Maven-node-grunt-gulp-npm-node-plugin to end all maven-node-grunt-gulp-npm-plugins." A Maven plugin that downloads/installs Node and NPM locally, runs NPM install, Grunt, Gulp and/or Karma.
-- [fselect](https://github.com/jhspetersson/fselect) — Data and Databases — Find files with SQL-like queries

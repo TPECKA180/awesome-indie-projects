@@ -50,6 +50,7 @@ Generated from `data/catalog/projects.json`.
 - [Chronicle-Map](https://github.com/OpenHFT/Chronicle-Map) — Other Software — Replicate your Key Value Store across your network, with consistency, persistance and performance.
 - [circuit](https://github.com/slackhq/circuit) — Mobile Applications — ⚡️ A Compose-driven architecture for Kotlin and Android applications.
 - [clai](https://github.com/baalimago/clai) — Artificial Intelligence — Command line artificial intelligence - Context engineering for terminal powerusers
+- [Claude Code HQ](https://github.com/v4lheru/claude-code-hq-macos) — Developer Tools — A native macOS sidebar for reviewing permission requests and following local Claude Code sessions across VS Code, Desktop and Terminal.
 - [claude-agent-sdk-python](https://github.com/anthropics/claude-agent-sdk-python) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [claude-code-go](https://github.com/lancekrogers/claude-code-go) — Artificial Intelligence — Go SDK for Anthropic Claude Code CLI – unofficial Claude Code Go agent SDK
 - [clear-config-java](https://github.com/japgolly/clear-config-java) — Libraries and Frameworks — A modern, type-safe, and highly-composable configuration library with a focus on runtime clarity
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [CycleGAN\_Tensorlayer](https://github.com/luoxier/CycleGAN_Tensorlayer) — Other Software — Re-implement CycleGAN in Tensorlayer
 - [cynative](https://github.com/cynative/cynative) — Artificial Intelligence — Open-source AI agent framework for security engineering across AWS, GCP, Azure, Kubernetes, GitHub & GitLab: AI-powered security review, findings triage, detection and response.
 - [DAGAN](https://github.com/tensorlayer/DAGAN) — Artificial Intelligence — The implementation code for "DAGAN: Deep De-Aliasing Generative Adversarial Networks for Fast Compressed Sensing MRI Reconstruction"
-- [dagger](https://github.com/google/dagger) — Mobile Applications — A fast dependency injector for Android and Java.

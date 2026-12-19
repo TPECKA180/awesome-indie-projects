@@ -67412,6 +67412,50 @@
         "rule-based"
       ],
       "url": "https://github.com/bitchballout/yoio-bot"
+    },
+    {
+      "added_at": "2026-12-19T12:46:49Z",
+      "author_login": "v4lheru",
+      "author_profile_url": "https://github.com/v4lheru",
+      "author_user_id": 129070018,
+      "category": "Developer Tools",
+      "description": "A native macOS sidebar for reviewing permission requests and following local Claude Code sessions across VS Code, Desktop and Terminal.",
+      "github_description": "",
+      "github_topics": [
+        "ai-agents",
+        "claude-code",
+        "claude-code-hooks",
+        "claude-code-tools",
+        "developer-productivity",
+        "developer-tools",
+        "macos",
+        "macos-app",
+        "menu-bar",
+        "menubar-app",
+        "observability",
+        "swift",
+        "swiftui"
+      ],
+      "languages": [
+        "Python",
+        "Shell",
+        "Swift"
+      ],
+      "license": {
+        "name": "MIT License",
+        "spdx_id": "MIT"
+      },
+      "name": "Claude Code HQ",
+      "repository_id": 1499840407,
+      "status": "active",
+      "topics": [
+        "claude-code",
+        "developer-tools",
+        "macos-app",
+        "observability",
+        "swiftui"
+      ],
+      "url": "https://github.com/v4lheru/claude-code-hq-macos"
     }
   ]
 }

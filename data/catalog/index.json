@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "generated_at": "2026-12-19T12:56:18Z",
-  "count": 1017,
+  "count": 1018,
   "shard_size": 500,
   "categories": [
     {
@@ -78,13 +78,13 @@
     {
       "category": "Developer Tools",
       "slug": "developer-tools",
-      "count": 117,
+      "count": 118,
       "shards": [
         {
           "path": "data/catalog/shards/developer-tools-0001.json",
-          "count": 117,
-          "bytes": 221646,
-          "sha256": "c7d1a2f7e707f3398e093a97020d46a4b79b4719ac00c42e4414d231e49be0d7"
+          "count": 118,
+          "bytes": 223261,
+          "sha256": "2d3899e28048bbb96c96fda18bf87bd94ac57b1878ce885a4049bfff76676d4b"
         }
       ]
     },
