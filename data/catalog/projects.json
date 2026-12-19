@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T12:56:18Z",
+  "generated_at": "2026-12-19T13:00:13Z",
   "projects": [
     {
       "added_at": "2026-12-06T17:18:47Z",
@@ -67456,6 +67456,45 @@
         "swiftui"
       ],
       "url": "https://github.com/v4lheru/claude-code-hq-macos"
+    },
+    {
+      "added_at": "2026-12-19T13:00:13Z",
+      "author_login": "DioExodus99",
+      "author_profile_url": "https://github.com/DioExodus99",
+      "author_user_id": 365356060,
+      "category": "Developer Tools",
+      "description": "An offline Python tool that compares Git revisions to flag Markdown links that still work but open the wrong section (submitted by the maintainer with AI assistance).",
+      "github_description": "",
+      "github_topics": [
+        "cli",
+        "code-review",
+        "codex",
+        "documentation",
+        "git",
+        "link-checker",
+        "markdown",
+        "offline",
+        "python"
+      ],
+      "languages": [
+        "Lua",
+        "Python"
+      ],
+      "license": {
+        "name": "MIT License",
+        "spdx_id": "MIT"
+      },
+      "name": "Codex OSS Starter",
+      "repository_id": 1495316025,
+      "status": "active",
+      "topics": [
+        "documentation",
+        "git",
+        "link-checker",
+        "markdown",
+        "python"
+      ],
+      "url": "https://github.com/DioExodus99/codex-oss-starter"
     }
   ]
 }

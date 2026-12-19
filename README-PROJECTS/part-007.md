@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [minimp3](https://github.com/tosone/minimp3) — Other Software — Decode mp3 base on https://github.com/lieff/minimp3
 - [minio-java](https://github.com/minio/minio-java) — Libraries and Frameworks — MinIO Client SDK for Java
 - [Mint](https://github.com/yonaskolb/Mint) — Libraries and Frameworks — A package manager that installs and runs executable Swift packages
 - [mipt-ctf](https://github.com/xairy/mipt-ctf) — Security and Privacy — A small course on CTF (wargames) for beginners \[in Russian\]
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [pgplan](https://github.com/JacobArthurs/pgplan) — Developer Tools — Compare and analyze PostgreSQL EXPLAIN plans from the CLI
 - [pgrwl](https://github.com/pgrwl/pgrwl) — Data and Databases — Cloud-native continuous backup for PostgreSQL - WAL/base-backup streaming, compression, encryption, retention, and monitoring in a single binary.
 - [pgsh](https://github.com/sastraxi/pgsh) — Developer Tools — Branch your PostgreSQL Database like Git
-- [pgweb](https://github.com/sosedoff/pgweb) — Other Software — Cross-platform client for PostgreSQL databases

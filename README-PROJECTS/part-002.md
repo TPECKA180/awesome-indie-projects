@@ -63,6 +63,7 @@ Generated from `data/catalog/projects.json`.
 - [CocoaPods](https://github.com/CocoaPods/CocoaPods) — Mobile Applications — The Cocoa Dependency Manager.
 - [cod](https://github.com/dim-an/cod) — Developer Tools — cod is a completion daemon for bash/fish/zsh
 - [CodableWrappers](https://github.com/GottaGetSwifty/CodableWrappers) — Mobile Applications — Make Custom Serialization of Swift Codable Types easy with Annotations
+- [Codex OSS Starter](https://github.com/DioExodus99/codex-oss-starter) — Developer Tools — An offline Python tool that compares Git revisions to flag Markdown links that still work but open the wrong section (submitted by the maintainer with AI assistance).
 - [codex-sdk-go](https://github.com/pmenglund/codex-sdk-go) — Libraries and Frameworks — Go SDK for Codex app-server: spawn codex app-server, run threads/turns with streaming, approvals, structured output, and typed JSON-RPC access.
 - [coil](https://github.com/coil-kt/coil) — Mobile Applications — Image loading for Android and Compose Multiplatform.
 - [colornet](https://github.com/pavelgonchar/colornet) — Other Software — Neural Network to colorize grayscale images
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [cwe\_checker](https://github.com/fkie-cad/cwe_checker) — Security and Privacy — cwe\_checker finds vulnerable patterns in binary executables
 - [CycleGAN\_Tensorlayer](https://github.com/luoxier/CycleGAN_Tensorlayer) — Other Software — Re-implement CycleGAN in Tensorlayer
 - [cynative](https://github.com/cynative/cynative) — Artificial Intelligence — Open-source AI agent framework for security engineering across AWS, GCP, Azure, Kubernetes, GitHub & GitLab: AI-powered security review, findings triage, detection and response.
-- [DAGAN](https://github.com/tensorlayer/DAGAN) — Artificial Intelligence — The implementation code for "DAGAN: Deep De-Aliasing Generative Adversarial Networks for Fast Compressed Sensing MRI Reconstruction"

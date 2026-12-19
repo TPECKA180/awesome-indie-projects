@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [frontend-maven-plugin](https://github.com/eirslett/frontend-maven-plugin) — Web Applications — "Maven-node-grunt-gulp-npm-node-plugin to end all maven-node-grunt-gulp-npm-plugins." A Maven plugin that downloads/installs Node and NPM locally, runs NPM install, Grunt, Gulp and/or Karma.
 - [fselect](https://github.com/jhspetersson/fselect) — Data and Databases — Find files with SQL-like queries
 - [funky](https://github.com/bbugyi200/funky) — Developer Tools — Funky takes shell functions to the next level by making them easier to define, more flexible, and more interactive.
 - [fz.sh](https://github.com/johannjahng/fz.sh) — Developer Tools — Cli shell plugin, the missing fuzzy tab completion feature for the z jump around command.
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [graphql-orchestrator-java](https://github.com/graph-quilt/graphql-orchestrator-java) — Other Software — GraphQL Orchestrator stitches the schemas from multiple micro-services and orchestrates the graphql queries to these services accurately at runtime
 - [graphql-over-http](https://github.com/graphql/graphql-over-http) — Other Software — Working draft of "GraphQL over HTTP" specification
 - [graphql-scalars](https://github.com/graphql-hive/graphql-scalars) — Libraries and Frameworks — A library of custom GraphQL Scalars for creating precise type-safe GraphQL schemas.
-- [graphql-sequelize](https://github.com/mickhansen/graphql-sequelize) — Data and Databases — GraphQL & Relay for MySQL & Postgres via Sequelize

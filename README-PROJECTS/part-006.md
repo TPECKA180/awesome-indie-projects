@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [jqassistant](https://github.com/jQAssistant/jqassistant) — Other Software — Your Software. Your Structures. Your Rules.
 - [jquick-sql](https://github.com/paohaijiao/jquick-sql) — Data and Databases — JQuick-SQL is a lightweight, open-source SQL parsing tool developed for Java projects, licensed under Apache 2.0. Built based on Grpc, it focuses on efficient and standard SQL syntax parsing, providing reliable basic SQL processing capabili
 - [jsonschema2pojo](https://github.com/joelittlejohn/jsonschema2pojo) — Data and Databases — Generate Java types from JSON or JSON Schema and annotate those types for data-binding with Jackson, Gson, etc
 - [jspecify](https://github.com/jspecify/jspecify) — Mobile Applications — An artifact of fully-specified annotations to power static-analysis checks, beginning with nullness analysis.
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [migrationpilot](https://github.com/mickelsamuel/migrationpilot) — Data and Databases — PostgreSQL migration linter. Blocks unsafe migrations before merge: 112 rules, the real Postgres parser, lock analysis, auto-fix. CLI, GitHub Action, MCP.
 - [min](https://github.com/minbrowser/min) — Security and Privacy — A fast, minimal browser that protects your privacy
 - [mini.nvim](https://github.com/nvim-mini/mini.nvim) — Developer Tools — Library of 45+ independent Lua modules improving Neovim experience with minimal effort
-- [minimp3](https://github.com/tosone/minimp3) — Other Software — Decode mp3 base on https://github.com/lieff/minimp3

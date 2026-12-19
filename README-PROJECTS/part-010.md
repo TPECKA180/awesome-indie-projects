@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [taikai](https://github.com/enofex/taikai) — Libraries and Frameworks — Taikai is an extension of the popular ArchUnit library, offering a comprehensive suite of predefined rules and checks tailored for various technologies.🌟 Star if you like it!
 - [TapTargetView](https://github.com/KeepSafe/TapTargetView) — Design — An implementation of tap targets from the Material Design guidelines for feature discovery.
 - [task-manager](https://github.com/lingtalfi/task-manager) — Other Software — A task manager for your daily tasks
 - [td-cli](https://github.com/darrikonn/td-cli) — Developer Tools — A todo command line todo manager ✔️
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [xcprofiler](https://github.com/giginet/xcprofiler) — Developer Tools — :chart\_with\_upwards\_trend: CLI to profile compilation time of Swift project
 - [xiki](https://github.com/trogdoro/xiki) — Developer Tools — A shell console with GUI features
 - [xo](https://github.com/xojs/xo) — Other Software — ❤️ JavaScript/TypeScript linter (ESLint wrapper) with great defaults
-- [xodus](https://github.com/JetBrains/xodus) — Data and Databases — Transactional schema-less embedded database used by JetBrains YouTrack and JetBrains Hub.

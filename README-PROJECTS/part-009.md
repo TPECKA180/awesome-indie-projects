@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [SecGen](https://github.com/cliffe/SecGen) — Security and Privacy — Create randomly insecure VMs
 - [secure](https://github.com/TypeError/secure) — Security and Privacy — Modern Python library for HTTP security headers with safe defaults, configurable presets, and first-class ASGI/WSGI middleware (FastAPI, Django, Flask, Shiny, and more).
 - [semantic-search](https://github.com/DavidBelicza/semantic-search) — Data and Databases — 👀 Semantic search over PDF, Markdown, and source code; chunks and indexes files into AI embeddings in a vector database for meaning-based search.
 - [seq2seq-chatbot](https://github.com/tensorlayer/seq2seq-chatbot) — Artificial Intelligence — Chatbot in 200 lines of code using TensorLayer
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [system](https://github.com/danielsz/system) — Other Software — Reloaded components à la carte
 - [tablesaw](https://github.com/jtablesaw/tablesaw) — Artificial Intelligence — Java dataframe and visualization library
 - [tads-boilerplate](https://github.com/thomvaill/tads-boilerplate) — Other Software — Terraform + Ansible + Docker Swarm boilerplate = DevOps on :fire::fire::fire: \| Infrastructure as Code
-- [taikai](https://github.com/enofex/taikai) — Libraries and Frameworks — Taikai is an extension of the popular ArchUnit library, offering a comprehensive suite of predefined rules and checks tailored for various technologies.🌟 Star if you like it!

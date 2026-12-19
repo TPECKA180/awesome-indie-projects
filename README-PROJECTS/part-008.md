@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [pgweb](https://github.com/sosedoff/pgweb) — Other Software — Cross-platform client for PostgreSQL databases
 - [pgxcli](https://github.com/balajz/pgxcli) — Data and Databases — Postgres CLI with autocompletion and syntax highlighting
 - [phoenix](https://github.com/apache/phoenix) — Data and Databases — Apache Phoenix
 - [php-censor](https://github.com/php-censor/php-censor) — Other Software — PHP Censor is an open source self-hosted continuous integration server for PHP projects.
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [screenpipe](https://github.com/screenpipe/screenpipe) — Artificial Intelligence — YC (S26) \| Screenpipe finds the work worth automating \| Continuously record computer work locally, discover recurring workflows, and hand the result to any agent you already use.
 - [scriptella-etl](https://github.com/scriptella/scriptella-etl) — Data and Databases — Lightweight, open-source Java ETL and script execution tool for data integration, database migration, and SQL automation using simple XML configuration.
 - [sealed-env](https://github.com/davidalmeidac/sealed-env) — Security and Privacy — Encrypted .env files with TOTP unsealing for production deploys. Cross-stack (Node + Java). Zero deps. Defends against npm supply-chain attacks.
-- [SecGen](https://github.com/cliffe/SecGen) — Security and Privacy — Create randomly insecure VMs

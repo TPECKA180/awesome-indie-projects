@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [xodus](https://github.com/JetBrains/xodus) — Data and Databases — Transactional schema-less embedded database used by JetBrains YouTrack and JetBrains Hub.
 - [xortool](https://github.com/hellman/xortool) — Security and Privacy — A tool to analyze multi-byte xor cipher
 - [xplr](https://github.com/sayanarijit/xplr) — Developer Tools — A hackable, minimal, fast TUI file explorer
 - [xsv](https://github.com/BurntSushi/xsv) — Developer Tools — A fast CSV command line toolkit written in Rust.
