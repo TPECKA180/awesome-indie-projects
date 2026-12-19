@@ -2,6 +2,14 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [mipt-ctf](https://github.com/xairy/mipt-ctf) — Security and Privacy — A small course on CTF (wargames) for beginners \[in Russian\]
+- [miro-mcp-server](https://github.com/olgasafonova/miro-mcp-server) — Artificial Intelligence — MCP server for controlling Miro whiteboards with AI assistants
+- [mkctf](https://github.com/koromodako/mkctf) — Security and Privacy — A CTF framework to create, build, deploy and monitor challenges
+- [mksh-cvs2git](https://github.com/mirabilos/mksh-cvs2git) — Mobile Applications — MirBSD Korn Shell Source Code Mirror – This is a publish-only repository and all pull requests are ignored. This repository is a mirror and may receive forced (non-fast-forward) updates. Please contribute to the CVS repository of The MirOS 
+- [mochiweb](https://github.com/mochi/mochiweb) — Libraries and Frameworks — MochiWeb is an Erlang library for building lightweight HTTP servers.
+- [modality](https://github.com/arkanovicz/modality) — Web Applications — Model Layer Implementation for a J2EE Pull MVC WebApp
+- [modelmapper](https://github.com/modelmapper/modelmapper) — Other Software — Intelligent object mapping
+- [ModernCleanArchitectureSwiftUI](https://github.com/sergdort/ModernCleanArchitectureSwiftUI) — Mobile Applications — Example of Modern Domain Driven modularisation of iOS apps
 - [modernizer-maven-plugin](https://github.com/gaul/modernizer-maven-plugin) — Other Software — Detect uses of legacy Java APIs
 - [molecule](https://github.com/cashapp/molecule) — Other Software — Build a StateFlow stream using Jetpack Compose
 - [mongo-java-driver](https://github.com/mongodb/mongo-java-driver) — Data and Databases — The official MongoDB drivers for Java, Kotlin, and Scala
@@ -26,6 +34,7 @@ Generated from `data/catalog/projects.json`.
 - [NightShade](https://github.com/akama/NightShade) — Libraries and Frameworks — A simple capture the flag framework.
 - [nipe](https://github.com/htrgouvea/nipe) — Security and Privacy — An engine to make Tor network your default gateway
 - [nnn](https://github.com/jarun/nnn) — Developer Tools — n³ The unorthodox terminal file manager
+- [noexception](https://github.com/robertvazan/noexception) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [nozzlr](https://github.com/intrd/nozzlr) — Libraries and Frameworks — DEPRECATED, Nozzlr is a bruteforce framework, trully modular and script-friendly
 - [NTM-tensorflow](https://github.com/carpedm20/NTM-tensorflow) — Artificial Intelligence — "Neural Turing Machine" in Tensorflow
 - [nullaway](https://github.com/apache/nullaway) — Mobile Applications — A tool to help eliminate NullPointerExceptions (NPEs) in your Java code with low build-time overhead
@@ -93,12 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [pgweb](https://github.com/sosedoff/pgweb) — Other Software — Cross-platform client for PostgreSQL databases
 - [pgxcli](https://github.com/balajz/pgxcli) — Data and Databases — Postgres CLI with autocompletion and syntax highlighting
 - [phoenix](https://github.com/apache/phoenix) — Data and Databases — Apache Phoenix
-- [php-censor](https://github.com/php-censor/php-censor) — Other Software — PHP Censor is an open source self-hosted continuous integration server for PHP projects.
-- [phppgadmin](https://github.com/phppgadmin/phppgadmin) — Web Applications — the premier web-based administration tool for postgresql
-- [piccolo\_admin](https://github.com/piccolo-orm/piccolo_admin) — Data and Databases — A powerful web admin for your database.
-- [picocli](https://github.com/remkop/picocli) — Developer Tools — Picocli is a modern framework for building powerful, user-friendly, GraalVM-enabled command line apps with ease. It supports colors, autocompletion, subcommands, and more. In 1 source file so apps can include as source & avoid adding a depe
-- [picoCTF](https://github.com/CyLabAcademy/picoCTF) — Other Software — The platform used to run picoCTF 2019. (deprecated)
-- [pigsty](https://github.com/pgsty/pigsty) — Data and Databases — Enterprise-Grade OSS PostgreSQL Distribution with HA, PITR, IaC, Monitor, 13 kernel forks and 632 PG extensions. Best-of-breed products integrated as a platform. Self-host Postgres like a Pro!
-- [PINCE](https://github.com/korcankaraokcu/PINCE) — Other Software — Reverse engineering tool for Linux
-- [PinCTF](https://github.com/ChrisTheCoolHut/PinCTF) — Security and Privacy — Using Intel's PIN tool to solve CTF problems
-- [pistache](https://github.com/pistacheio/pistache) — Other Software — A high-performance REST toolkit written in C++

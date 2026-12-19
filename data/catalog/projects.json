@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T17:00:19Z",
+  "generated_at": "2026-12-19T12:46:44Z",
   "projects": [
     {
       "added_at": "2026-12-06T17:18:47Z",
@@ -67263,6 +67263,57 @@
       ],
       "url": "https://github.com/rainerhahnekamp/sneakythrow",
       "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-19T12:46:44Z",
+      "author_login": "physicalaff",
+      "author_profile_url": "https://github.com/physicalaff",
+      "author_user_id": 244195106,
+      "category": "Games",
+      "description": "An open-source Chromium extension for reviewing finished chess games and practicing against computer opponents with Stockfish running in the browser.",
+      "github_description": "",
+      "github_topics": [
+        "browser-extension",
+        "chess",
+        "chess-ai",
+        "chess-analysis",
+        "chess-com",
+        "chess-engine",
+        "chess-game",
+        "chess-training",
+        "chrome-extension",
+        "engine",
+        "extension",
+        "javascript",
+        "manifest-v3",
+        "pgn",
+        "pgn-analyzer",
+        "stockfish",
+        "stockfish-wasm",
+        "webassembly"
+      ],
+      "languages": [
+        "C++",
+        "CSS",
+        "HTML",
+        "JavaScript",
+        "Python"
+      ],
+      "license": {
+        "name": "MIT License",
+        "spdx_id": "MIT"
+      },
+      "name": "Knight Chess Helper",
+      "repository_id": 1179890264,
+      "status": "active",
+      "topics": [
+        "browser-extension",
+        "chess",
+        "chess-analysis",
+        "chess-training",
+        "stockfish"
+      ],
+      "url": "https://github.com/physicalaff/Knight-Chess-Helper"
     }
   ]
 }

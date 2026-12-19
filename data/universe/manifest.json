@@ -1,23 +1,23 @@
 {
   "formatVersion": 1,
-  "catalogVersion": "2026-12-17T17:00:19Z",
-  "generatedAt": "2026-12-17T17:00:19Z",
-  "projectCount": 1014,
+  "catalogVersion": "2026-12-19T12:46:44Z",
+  "generatedAt": "2026-12-19T12:46:44Z",
+  "projectCount": 1015,
   "constellationCount": 18,
   "connectionCount": 2138,
   "summary": {
-    "projectCount": 1014,
+    "projectCount": 1015,
     "constellationCount": 18,
     "connectionCount": 2138,
     "minimumDegree": 1,
     "maximumDegree": 5,
-    "averageDegree": 4.217,
+    "averageDegree": 4.213,
     "isolatedCount": 0,
     "languageBytesCoverage": 985,
     "starCountCoverage": 1004,
     "topStarCount": 20,
-    "missingLanguageBytes": 29,
-    "missingStarCounts": 10
+    "missingLanguageBytes": 30,
+    "missingStarCounts": 11
   },
   "constellations": [
     {
@@ -106,7 +106,7 @@
         66.37,
         -193.055
       ],
-      "count": 20
+      "count": 21
     },
     {
       "name": "Hardware and Embedded",
@@ -222,37 +222,37 @@
   "files": {
     "stars": {
       "path": "stars.json.gz.b64",
-      "bytes": 102988,
-      "sha256": "a907a1cab450f553d8567bce27dee7f7e807a9e7f227cb5605c085c798e593cb",
+      "bytes": 103124,
+      "sha256": "68b5aefbc8cee913cf7a90fff0257f68387d7b5335aec3dacbbceb20f298c704",
       "encoding": "base64+gzip",
-      "uncompressedBytes": 495878
+      "uncompressedBytes": 496344
     },
     "connections": {
       "path": "connections.json.gz.b64",
-      "bytes": 16816,
-      "sha256": "95f389db41313341b8822ff70ed4f02fae9aa8ece40e9a20ef8aa9af01beacf4",
+      "bytes": 16800,
+      "sha256": "d7c5ed495594de47b21f58879d018eaee6dbd2523d06533df5f2a4ce74a9ecdf",
       "encoding": "base64+gzip",
       "uncompressedBytes": 35551
     },
     "history": {
       "path": "history.json",
-      "bytes": 12017,
-      "sha256": "2f3ca32212d5a1e417f6ca2ab075bd7a74cc0ff8339cce69ee4fc11c5df45e4e"
+      "bytes": 13216,
+      "sha256": "425495d51b301a20a0163a4415d7bba25320f41148b969b11694ad517bb0e557"
     },
     "catalogIndex": {
       "path": "../catalog/index.json",
       "bytes": 6679,
-      "sha256": "013406326d6536f485159a0f479ff3abab4d0662981b5004680872927be66717"
+      "sha256": "9a9f4b2672a38aa1f35f41a6a07b87a38adff6a3731f45d79a72562ec655124d"
     }
   },
-  "initialDataBytes": 126483,
-  "historySnapshotCount": 2,
+  "initialDataBytes": 126603,
+  "historySnapshotCount": 3,
   "historyAvailableFrom": "2026-12-12",
   "catalogShardCount": 18,
-  "catalogDetailBytes": 1941913,
+  "catalogDetailBytes": 1943691,
   "coordinateRule": "Stable ID/topic/category hash; stars and language weights never affect position.",
   "colorRule": "40% category + 60% byte-weighted GitHub Linguist languages in OKLab; missing byte data is reported and uses category color.",
   "luminosityRule": "Logarithmic GitHub star count; missing counts use minimum visible luminosity and are reported.",
-  "siteBytes": 16524608,
+  "siteBytes": 16735858,
   "siteBudgetState": "ok"
 }

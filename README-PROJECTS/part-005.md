@@ -2,6 +2,8 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [graphql-yoga](https://github.com/graphql-hive/graphql-yoga) — Libraries and Frameworks — 🧘 Rewrite of a fully-featured GraphQL Server with focus on easy setup, performance & great developer experience. The core of Yoga implements WHATWG Fetch API and can run/deploy on any JS environment.
+- [graphql-zeus](https://github.com/graphql-editor/graphql-zeus) — Libraries and Frameworks — GraphQL client and GraphQL code generator with GraphQL autocomplete library generation ⚡⚡⚡ for browser,nodejs and react native ( apollo compatible )
 - [graphqurl](https://github.com/hasura/graphqurl) — Developer Tools — curl for GraphQL with autocomplete, subscriptions and GraphiQL. Also a dead-simple universal javascript GraphQL client.
 - [graymatter](https://github.com/angelnicolasc/graymatter) — Developer Tools — 30 sec to give your AI agents persistent memory. Reduce 90% token consumption while also maintaining quality.
 - [grok-1](https://github.com/xai-org/grok-1) — Other Software — Grok open release
@@ -28,6 +30,7 @@ Generated from `data/catalog/projects.json`.
 - [Homebrew-Gameboy-Cartridge](https://github.com/dwaq/Homebrew-Gameboy-Cartridge) — Libraries and Frameworks — Eagle library, schematic, and board files for a Homebrew Gameboy Cartridge PCB.
 - [horizon-theme-vscode](https://github.com/jolaleye/horizon-theme-vscode) — Developer Tools — :art: A beautifully warm dual theme for Visual Studio Code
 - [hotplex](https://github.com/hrygo/hotplex) — Artificial Intelligence — HotPlex — Unified access layer for AI Coding Agent.
+- [HotswapAgent](https://github.com/HotswapProjects/HotswapAgent) — Other Software — Public GitHub software project in Other Software.
 - [how2](https://github.com/santinic/how2) — Artificial Intelligence — AI for the Command Line
 - [hr](https://github.com/LuRsT/hr) — Developer Tools — A horizontal :straight\_ruler: for your terminal
 - [hss](https://github.com/six-ddc/hss) — Other Software — An interactive parallel ssh client featuring autocomplete and asynchronous execution.
@@ -69,11 +72,13 @@ Generated from `data/catalog/projects.json`.
 - [javacv](https://github.com/bytedeco/javacv) — Other Software — Java interface to OpenCV, FFmpeg, and more
 - [Javadoc-publisher.yml](https://github.com/MathieuSoysal/Javadoc-publisher.yml) — Other Software — Generate Javadoc from your maven/gradle project and deploy it with GitHub Page.
 - [javageci](https://github.com/verhas/javageci) — Libraries and Frameworks — Java Code Generation Framework
+- [javaparser](https://github.com/javaparser/javaparser) — Other Software — Public GitHub software project in Other Software.
 - [javascript-action](https://github.com/actions/javascript-action) — Productivity — Create a JavaScript Action with tests, linting, workflow, publishing, and versioning
 - [javassist](https://github.com/jboss-javassist/javassist) — Other Software — Java bytecode engineering toolkit
 - [jbock](https://github.com/jbock-java/jbock) — Other Software — Reflectionless command line parser
 - [jbot](https://github.com/rampatra/jbot) — Other Software — Make Slack and Facebook Bots in Java.
 - [jcommander](https://github.com/cbeust/jcommander) — Libraries and Frameworks — Command line parsing framework for Java
+- [Jctx](https://github.com/Shashwat-Gupta57/Jctx) — Developer Tools — Public GitHub software project in Developer Tools.
 - [JDA](https://github.com/discord-jda/JDA) — Libraries and Frameworks — Java wrapper for the popular chat & VOIP service: Discord https://discord.com
 - [jdbi](https://github.com/jdbi/jdbi) — Data and Databases — The Jdbi library provides convenient, idiomatic access to relational databases in Java and other JVM technologies such as Kotlin, Clojure or Scala.
 - [jedis](https://github.com/redis/jedis) — Other Software — Redis Java client
@@ -82,6 +87,7 @@ Generated from `data/catalog/projects.json`.
 - [jetcache](https://github.com/alibaba/jetcache) — Libraries and Frameworks — JetCache is a Java cache framework.
 - [jetcd](https://github.com/etcd-io/jetcd) — Other Software — etcd java client
 - [jflex](https://github.com/jflex-de/jflex) — Other Software — The fast scanner generator for Java™ with full Unicode support
+- [jgit](https://github.com/eclipse-jgit/jgit) — Developer Tools — Public GitHub software project in Developer Tools.
 - [JHarmonizer](https://github.com/lemon-ant/JHarmonizer) — Developer Tools — Make Java source layout deterministic: reorder class members safely, keep accessors together, format java-source, and enforce style in CI.
 - [jib](https://github.com/GoogleContainerTools/jib) — Other Software — 🏗 Build container images for your Java applications.
 - [Jinq](https://github.com/my2iu/Jinq) — Other Software — LINQ-style queries for Java 8
@@ -96,9 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [jqassistant](https://github.com/jQAssistant/jqassistant) — Other Software — Your Software. Your Structures. Your Rules.
 - [jquick-sql](https://github.com/paohaijiao/jquick-sql) — Data and Databases — JQuick-SQL is a lightweight, open-source SQL parsing tool developed for Java projects, licensed under Apache 2.0. Built based on Grpc, it focuses on efficient and standard SQL syntax parsing, providing reliable basic SQL processing capabili
 - [jsonschema2pojo](https://github.com/joelittlejohn/jsonschema2pojo) — Data and Databases — Generate Java types from JSON or JSON Schema and annotate those types for data-binding with Jackson, Gson, etc
-- [jspecify](https://github.com/jspecify/jspecify) — Mobile Applications — An artifact of fully-specified annotations to power static-analysis checks, beginning with nullness analysis.
-- [jspecify-packageinfo-generator](https://github.com/bcaillard/jspecify-packageinfo-generator) — Libraries and Frameworks — This Maven plugin automatically generates package-info.java files with JSpecify annotations (@NullMarked or @NullUnmarked), helping you manage nullness boundaries in your Java projects without manual boilerplate.
-- [juice-shop-ctf](https://github.com/juice-shop/juice-shop-ctf) — Security and Privacy — Tool to export Juice Shop challenges and hints in data format compatible with CTFd, RootTheBox or FBCTF
-- [jump](https://github.com/gsamokovarov/jump) — Education — Jump helps you navigate faster by learning your habits. ✌️
-- [jwt](https://github.com/pascaldekloe/jwt) — Web Applications — JSON Web Token library
-- [jwt](https://github.com/cristalhq/jwt) — Web Applications — Safe, simple and fast JSON Web Tokens for Go

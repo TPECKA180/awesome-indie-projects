@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T17:00:19Z",
+  "generated_at": "2026-12-19T12:46:44Z",
   "category": "Games",
   "offset": 0,
-  "count": 20,
+  "count": 21,
   "projects": [
     {
       "repository_id": 161929146,
@@ -608,6 +608,73 @@
         "discovered_at": "2026-12-05T15:37:49Z",
         "classification_version": "1.1.0"
       }
+    },
+    {
+      "repository_id": 1179890264,
+      "name": "Knight Chess Helper",
+      "url": "https://github.com/physicalaff/Knight-Chess-Helper",
+      "description": "An open-source Chromium extension for reviewing finished chess games and practicing against computer opponents with Stockfish running in the browser.",
+      "github_description": "",
+      "category": "Games",
+      "topics": [
+        "browser-extension",
+        "chess",
+        "chess-analysis",
+        "chess-training",
+        "stockfish"
+      ],
+      "github_topics": [
+        "browser-extension",
+        "chess",
+        "chess-ai",
+        "chess-analysis",
+        "chess-com",
+        "chess-engine",
+        "chess-game",
+        "chess-training",
+        "chrome-extension",
+        "engine",
+        "extension",
+        "javascript",
+        "manifest-v3",
+        "pgn",
+        "pgn-analyzer",
+        "stockfish",
+        "stockfish-wasm",
+        "webassembly"
+      ],
+      "aip_tags": [
+        "browser-extension",
+        "chess",
+        "chess-analysis",
+        "chess-training",
+        "stockfish"
+      ],
+      "languages": [
+        "C++",
+        "CSS",
+        "HTML",
+        "JavaScript",
+        "Python"
+      ],
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License"
+      },
+      "status": "active",
+      "added_at": "2026-12-19T12:46:44Z",
+      "author_user_id": 244195106,
+      "author_login": "physicalaff",
+      "author_profile_url": "https://github.com/physicalaff",
+      "stargazers_count": null,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": null,
+      "languages_bytes": null,
+      "archived": null,
+      "created_at": null,
+      "pushed_at": null,
+      "verification_status": "Owner Verified"
     },
     {
       "repository_id": 5373551,

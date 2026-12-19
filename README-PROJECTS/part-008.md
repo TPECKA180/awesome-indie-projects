@@ -2,6 +2,15 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [php-censor](https://github.com/php-censor/php-censor) — Other Software — PHP Censor is an open source self-hosted continuous integration server for PHP projects.
+- [phppgadmin](https://github.com/phppgadmin/phppgadmin) — Web Applications — the premier web-based administration tool for postgresql
+- [piccolo\_admin](https://github.com/piccolo-orm/piccolo_admin) — Data and Databases — A powerful web admin for your database.
+- [picocli](https://github.com/remkop/picocli) — Developer Tools — Picocli is a modern framework for building powerful, user-friendly, GraalVM-enabled command line apps with ease. It supports colors, autocompletion, subcommands, and more. In 1 source file so apps can include as source & avoid adding a depe
+- [picoCTF](https://github.com/CyLabAcademy/picoCTF) — Other Software — The platform used to run picoCTF 2019. (deprecated)
+- [pigsty](https://github.com/pgsty/pigsty) — Data and Databases — Enterprise-Grade OSS PostgreSQL Distribution with HA, PITR, IaC, Monitor, 13 kernel forks and 632 PG extensions. Best-of-breed products integrated as a platform. Self-host Postgres like a Pro!
+- [PINCE](https://github.com/korcankaraokcu/PINCE) — Other Software — Reverse engineering tool for Linux
+- [PinCTF](https://github.com/ChrisTheCoolHut/PinCTF) — Security and Privacy — Using Intel's PIN tool to solve CTF problems
+- [pistache](https://github.com/pistacheio/pistache) — Other Software — A high-performance REST toolkit written in C++
 - [plasma](https://github.com/plasma-disassembler/plasma) — Other Software — Plasma is an interactive disassembler for x86/ARM/MIPS. It can generates indented pseudo-code with colored syntax.
 - [plug](https://github.com/elixir-plug/plug) — Web Applications — Compose web applications with functions
 - [plugin-addict.nvim](https://github.com/piersolenski/plugin-addict.nvim) — Developer Tools — For those who just can't help themselves
@@ -70,6 +79,7 @@ Generated from `data/catalog/projects.json`.
 - [roseau](https://github.com/alien-tools/roseau) — Libraries and Frameworks — Fast and accurate API breaking change and compatibility analysis of Java libraries.
 - [routex](https://github.com/Ad3bay0c/routex) — Artificial Intelligence — Lightweight AI agent runtime for Go. Define multi-agent crews in YAML, run them with goroutines and channels, and let the runtime handle scheduling, parallelism, retries, and observability — without leaving the Go ecosystem.
 - [rpcx](https://github.com/smallnest/rpcx) — Libraries and Frameworks — Best microservices framework in Go, like alibaba Dubbo, but with more features, Scale easily. Try it. Test it. If you feel it's better, use it! 𝐉𝐚𝐯𝐚有𝐝𝐮𝐛𝐛𝐨, 𝐆𝐨𝐥𝐚𝐧𝐠有𝐫𝐩𝐜𝐱! build for cloud!
+- [RR4J](https://github.com/Kartikvk1996/RR4J) — Other Software — Public GitHub software project in Other Software.
 - [RsaCtfTool](https://github.com/RsaCtfTool/RsaCtfTool) — Security and Privacy — RSA attack tool (mainly for ctf) - retrieve private key from weak public key and/or uncipher data
 - [rsatool](https://github.com/ius/rsatool) — Other Software — rsatool can be used to calculate RSA and RSA-CRT parameters
 - [rtc3test](https://github.com/aaaaaa123456789/rtc3test) — Games — MBC3 RTC test for Game Boy flash carts and emulators
@@ -92,13 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [SecGen](https://github.com/cliffe/SecGen) — Security and Privacy — Create randomly insecure VMs
 - [secure](https://github.com/TypeError/secure) — Security and Privacy — Modern Python library for HTTP security headers with safe defaults, configurable presets, and first-class ASGI/WSGI middleware (FastAPI, Django, Flask, Shiny, and more).
 - [semantic-search](https://github.com/DavidBelicza/semantic-search) — Data and Databases — 👀 Semantic search over PDF, Markdown, and source code; chunks and indexes files into AI embeddings in a vector database for meaning-based search.
-- [seq2seq-chatbot](https://github.com/tensorlayer/seq2seq-chatbot) — Artificial Intelligence — Chatbot in 200 lines of code using TensorLayer
-- [seq2seq-signal-prediction](https://github.com/guillaume-chevalier/seq2seq-signal-prediction) — Artificial Intelligence — Signal forecasting with a Sequence-to-Sequence (seq2seq) Recurrent Neural Network (RNN) model in TensorFlow - Guillaume Chevalier
-- [servant](https://github.com/haskell-servant/servant) — Web Applications — Servant is a Haskell DSL for describing, serving, querying, mocking, documenting web applications and more!
-- [server](https://github.com/graphitejs/server) — Libraries and Frameworks — Framework NodeJS for GraphQl
-- [setup-dotnet](https://github.com/actions/setup-dotnet) — Libraries and Frameworks — Set up your GitHub Actions workflow with a specific version of the .NET core sdk
-- [setup-elixir](https://github.com/actions/setup-elixir) — Productivity — Set up your GitHub Actions workflow with OTP and Elixir
-- [setup-go](https://github.com/actions/setup-go) — Productivity — Set up your GitHub Actions workflow with a specific version of Go
-- [setup-haskell](https://github.com/actions/setup-haskell) — Productivity — Set up your GitHub Actions workflow with a specific version of Haskell (GHC and Cabal)
-- [setup-java](https://github.com/actions/setup-java) — Productivity — Set up your GitHub Actions workflow with a specific version of Java
-- [setup-julia](https://github.com/julia-actions/setup-julia) — Other Software — This action sets up a Julia environment for use in actions by downloading a specified version of Julia and adding it to PATH.

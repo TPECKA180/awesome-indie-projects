@@ -2,6 +2,12 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [jspecify](https://github.com/jspecify/jspecify) — Mobile Applications — An artifact of fully-specified annotations to power static-analysis checks, beginning with nullness analysis.
+- [jspecify-packageinfo-generator](https://github.com/bcaillard/jspecify-packageinfo-generator) — Libraries and Frameworks — This Maven plugin automatically generates package-info.java files with JSpecify annotations (@NullMarked or @NullUnmarked), helping you manage nullness boundaries in your Java projects without manual boilerplate.
+- [juice-shop-ctf](https://github.com/juice-shop/juice-shop-ctf) — Security and Privacy — Tool to export Juice Shop challenges and hints in data format compatible with CTFd, RootTheBox or FBCTF
+- [jump](https://github.com/gsamokovarov/jump) — Education — Jump helps you navigate faster by learning your habits. ✌️
+- [jwt](https://github.com/pascaldekloe/jwt) — Web Applications — JSON Web Token library
+- [jwt](https://github.com/cristalhq/jwt) — Web Applications — Safe, simple and fast JSON Web Tokens for Go
 - [jwt](https://github.com/golang-jwt/jwt) — Security and Privacy — Go implementation of JSON Web Tokens (JWT).
 - [jwt-auth](https://github.com/adam-hanna/jwt-auth) — Web Applications — This package provides json web token (jwt) middleware for goLang http servers
 - [jwx](https://github.com/lestrrat-go/jwx) — Security and Privacy — Complete implementation of JWx (Javascript Object Signing and Encryption/JOSE) technologies for Go. #golang #jwt #jws #jwk #jwe
@@ -15,6 +21,7 @@ Generated from `data/catalog/projects.json`.
 - [keto](https://github.com/ory/keto) — Libraries and Frameworks — The most scalable and customizable permission server on the market. Fix your slow or broken permission system with Google's proven "Zanzibar" approach. Supports ACL, RBAC, and more. Written in Go, cloud native, headless, API-first. Availabl
 - [kitql](https://github.com/jycouet/kitql) — Other Software — A set of standalone tools to SpeedRun WebApps!
 - [klakk-downloads](https://github.com/levindong2026/klakk-downloads) — Desktop Applications — Official Klakk keyboard sound app downloads for Windows and macOS, setup guides and checksums.
+- [Knight Chess Helper](https://github.com/physicalaff/Knight-Chess-Helper) — Games — An open-source Chromium extension for reviewing finished chess games and practicing against computer opponents with Stockfish running in the browser.
 - [koa-graphql](https://github.com/graphql-community/koa-graphql) — Other Software — Create a GraphQL HTTP server with Koa.
 - [kotlinx.serialization](https://github.com/Kotlin/kotlinx.serialization) — Other Software — Kotlin multiplatform / multi-format serialization
 - [Krakatau](https://github.com/Storyyeller/Krakatau) — Other Software — Java decompiler, assembler, and disassembler
@@ -63,6 +70,7 @@ Generated from `data/catalog/projects.json`.
 - [Maker](https://github.com/cojen/Maker) — Other Software — Cojen/Maker is a lightweight, full-featured, low-level dynamic Java class generator designed for ease of use.
 - [malgo](https://github.com/gen2brain/malgo) — Multimedia — Mini audio library
 - [Mallette](https://github.com/Colligatio-org/Mallette) — Developer Tools — Offline developer toolbox for Windows. Free, open-source, GPL-3.0.
+- [manifold](https://github.com/manifold-systems/manifold) — Other Software — Public GitHub software project in Other Software.
 - [mapdb](https://github.com/jankotek/mapdb) — Data and Databases — MapDB provides concurrent Maps, Sets and Queues backed by disk storage or off-heap-memory. It is a fast and easy to use embedded Java database engine.
 - [mapstruct](https://github.com/mapstruct/mapstruct) — Other Software — An annotation processor for generating type-safe bean mappers
 - [MariaDB4j](https://github.com/vorburger/MariaDB4j) — Hardware and Embedded — MariaDB Embedded in Java JAR
@@ -94,11 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [minimp3](https://github.com/tosone/minimp3) — Other Software — Decode mp3 base on https://github.com/lieff/minimp3
 - [minio-java](https://github.com/minio/minio-java) — Libraries and Frameworks — MinIO Client SDK for Java
 - [Mint](https://github.com/yonaskolb/Mint) — Libraries and Frameworks — A package manager that installs and runs executable Swift packages
-- [mipt-ctf](https://github.com/xairy/mipt-ctf) — Security and Privacy — A small course on CTF (wargames) for beginners \[in Russian\]
-- [miro-mcp-server](https://github.com/olgasafonova/miro-mcp-server) — Artificial Intelligence — MCP server for controlling Miro whiteboards with AI assistants
-- [mkctf](https://github.com/koromodako/mkctf) — Security and Privacy — A CTF framework to create, build, deploy and monitor challenges
-- [mksh-cvs2git](https://github.com/mirabilos/mksh-cvs2git) — Mobile Applications — MirBSD Korn Shell Source Code Mirror – This is a publish-only repository and all pull requests are ignored. This repository is a mirror and may receive forced (non-fast-forward) updates. Please contribute to the CVS repository of The MirOS 
-- [mochiweb](https://github.com/mochi/mochiweb) — Libraries and Frameworks — MochiWeb is an Erlang library for building lightweight HTTP servers.
-- [modality](https://github.com/arkanovicz/modality) — Web Applications — Model Layer Implementation for a J2EE Pull MVC WebApp
-- [modelmapper](https://github.com/modelmapper/modelmapper) — Other Software — Intelligent object mapping
-- [ModernCleanArchitectureSwiftUI](https://github.com/sergdort/ModernCleanArchitectureSwiftUI) — Mobile Applications — Example of Modern Domain Driven modularisation of iOS apps

@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [fz.sh](https://github.com/johannjahng/fz.sh) — Developer Tools — Cli shell plugin, the missing fuzzy tab completion feature for the z jump around command.
 - [fzf](https://github.com/junegunn/fzf) — Developer Tools — :cherry\_blossom: A command-line fuzzy finder
 - [fzf-marks](https://github.com/urbainvaes/fzf-marks) — Other Software — Plugin to manage bookmarks in bash and zsh
 - [fzf-widgets](https://github.com/ytet5uy4/fzf-widgets) — Other Software — ZLE widgets of fzf
@@ -25,6 +26,7 @@ Generated from `data/catalog/projects.json`.
 - [genkit](https://github.com/genkit-ai/genkit) — Artificial Intelligence — Open-source framework for building agentic apps in JavaScript, Go, Dart, and Python, built and used in production by Google
 - [genql](https://github.com/remorses/genql) — Libraries and Frameworks — Type safe TypeScript client for any GraphQL API
 - [gestalt](https://github.com/gestalt-config/gestalt) — Libraries and Frameworks — A Java configuration library
+- [ghidra](https://github.com/NationalSecurityAgency/ghidra) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [giibiiadvance](https://github.com/AntonioND/giibiiadvance) — Other Software — A GB, GBC and GBA emulator with GB Camera support.
 - [gin](https://github.com/gin-gonic/gin) — Libraries and Frameworks — Gin is a high-performance HTTP web framework written in Go. It provides a Martini-like API but with significantly better performance—up to 40 times faster—thanks to httprouter. Gin is designed for building REST APIs, web applications, and m
 - [git-commit-id-maven-plugin](https://github.com/git-commit-id/git-commit-id-maven-plugin) — Developer Tools — Maven plugin which includes build-time git repository information into an POJO / \*.properties). Make your apps tell you which version exactly they were built from! Priceless in large distributed deployments... :-)
@@ -100,5 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [graphql-sequelize](https://github.com/mickhansen/graphql-sequelize) — Data and Databases — GraphQL & Relay for MySQL & Postgres via Sequelize
 - [graphql-spec](https://github.com/graphql/graphql-spec) — Web Applications — GraphQL is a query language and execution engine tied to any backend service.
 - [graphql-to-type](https://github.com/lkster/graphql-to-type) — Other Software — (almost) Fully functional GraphQL request parser written completely using TypeScript's typing system
-- [graphql-yoga](https://github.com/graphql-hive/graphql-yoga) — Libraries and Frameworks — 🧘 Rewrite of a fully-featured GraphQL Server with focus on easy setup, performance & great developer experience. The core of Yoga implements WHATWG Fetch API and can run/deploy on any JS environment.
-- [graphql-zeus](https://github.com/graphql-editor/graphql-zeus) — Libraries and Frameworks — GraphQL client and GraphQL code generator with GraphQL autocomplete library generation ⚡⚡⚡ for browser,nodejs and react native ( apollo compatible )

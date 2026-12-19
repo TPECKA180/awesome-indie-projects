@@ -2,6 +2,17 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [td-cli](https://github.com/darrikonn/td-cli) — Developer Tools — A todo command line todo manager ✔️
+- [teable](https://github.com/teableio/teable) — Data and Databases — ✨ AI Spreadsheet for Business
+- [TelegramBots](https://github.com/rubenlagus/TelegramBots) — Libraries and Frameworks — Java library to create bots using Telegram Bots API
+- [temboard](https://github.com/dalibo/temboard) — Data and Databases — PostgreSQL Remote Control
+- [Tensorflow-101](https://github.com/sjchoi86/Tensorflow-101) — Artificial Intelligence — TensorFlow Tutorials
+- [TensorFlow-Examples](https://github.com/aymericdamien/TensorFlow-Examples) — Artificial Intelligence — TensorFlow Tutorial and Examples for Beginners (support TF v1 & v2)
+- [tensorflow-on-raspberry-pi](https://github.com/samjabrahams/tensorflow-on-raspberry-pi) — Artificial Intelligence — TensorFlow for Raspberry Pi
+- [Tensorflow-Project-Template](https://github.com/mgsalem/Tensorflow-Project-Template) — Artificial Intelligence — A best practice for tensorflow project template architecture.
+- [tensorflow-shakespeare](https://github.com/tokestermw/tensorflow-shakespeare) — Artificial Intelligence — Neural machine translation between the writings of Shakespeare and modern English using TensorFlow
+- [TensorFlow-SIRDS](https://github.com/Mazecreator/TensorFlow-SIRDS) — Artificial Intelligence — Single Image Random Dot Stereogram for Tensorflow
+- [TensorFlow-Tutorials](https://github.com/nlintz/TensorFlow-Tutorials) — Artificial Intelligence — Simple tutorials using Google's TensorFlow Framework
 - [TensorFlow-Tutorials](https://github.com/Hvass-Labs/TensorFlow-Tutorials) — Artificial Intelligence — TensorFlow Tutorials with YouTube Videos
 - [TensorFlow-World](https://github.com/astorfi/TensorFlow-World) — Artificial Intelligence — :earth\_americas: Simple and ready-to-use tutorials for TensorFlow
 - [TensorFlow\_Exercises](https://github.com/terryum/TensorFlow_Exercises) — Artificial Intelligence — The codes I made while I practiced various TensorFlow examples
@@ -91,14 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [xodus](https://github.com/JetBrains/xodus) — Data and Databases — Transactional schema-less embedded database used by JetBrains YouTrack and JetBrains Hub.
 - [xortool](https://github.com/hellman/xortool) — Security and Privacy — A tool to analyze multi-byte xor cipher
 - [xplr](https://github.com/sayanarijit/xplr) — Developer Tools — A hackable, minimal, fast TUI file explorer
-- [xsv](https://github.com/BurntSushi/xsv) — Developer Tools — A fast CSV command line toolkit written in Rust.
-- [xxh](https://github.com/xxh/xxh) — Developer Tools — 🚀 Bring your favorite shell wherever you go through the ssh. Xonsh shell, fish, zsh, osquery and so on.
-- [yash](https://github.com/magicant/yash) — Developer Tools — Yet another shell
-- [yersinia](https://github.com/tomac/yersinia) — Libraries and Frameworks — A framework for layer 2 attacks
-- [yesod](https://github.com/yesodweb/yesod) — Web Applications — A RESTful Haskell web framework built on WAI.
-- [z](https://github.com/rupa/z) — Other Software — z - jump around
-- [z.lua](https://github.com/skywind3000/z.lua) — Developer Tools — :zap: A new cd command that helps you navigate faster by learning your habits.
-- [z3](https://github.com/Z3Prover/z3) — Other Software — The Z3 Theorem Prover
-- [zenflow](https://github.com/zendev-sh/zenflow) — Artificial Intelligence — Multi-agent orchestration & workflow engine. Declarative YAML workflows, LLM coordinator with hub-and-spoke mailboxes, race-safe delivery. One YAML file, one Go binary. Runs on any goai-supported provider.
-- [zitadel](https://github.com/zitadel/zitadel) — Other Software — ZITADEL - Identity infrastructure, simplified for you.
-- [zodql](https://github.com/mattiasahlsen/zodql) — Libraries and Frameworks — Generate GraphQL queries directly from decorated Zod schemas — no code generation, no duplicate types. Annotate your Zod schemas with GraphQL metadata (variables, arguments, aliases, fragments, and more) and let the library derive fully-for

@@ -80,6 +80,7 @@ Generated from `data/catalog/projects.json`.
 - [FastAPIwee](https://github.com/Ignisor/FastAPIwee) — Other Software — FastAPI + PeeWee = \<3
 - [FastCSV](https://github.com/osiegmar/FastCSV) — Libraries and Frameworks — Fast, lightweight, and RFC 4180 compliant CSV library for Java. Zero dependencies, ~90 KiB. Trusted by Apache NiFi, JUnit, and Neo4j.
 - [FastSQLA](https://github.com/hadrien/FastSQLA) — Other Software — Async SQLAlchemy 2.0+ extension for FastAPI with SQLModel support, built-in pagination & more
+- [faux-pas](https://github.com/zalando/faux-pas) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [fbctf](https://github.com/facebookarchive/fbctf) — Security and Privacy — Platform to host Capture the Flag competitions
 - [fd](https://github.com/sharkdp/fd) — Developer Tools — A simple, fast and user-friendly alternative to 'find'
 - [featherduster](https://github.com/nccgroup/featherduster) — Security and Privacy — An automated, modular cryptanalysis tool; i.e., a Weapon of Math Destruction
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [frontend-maven-plugin](https://github.com/eirslett/frontend-maven-plugin) — Web Applications — "Maven-node-grunt-gulp-npm-node-plugin to end all maven-node-grunt-gulp-npm-plugins." A Maven plugin that downloads/installs Node and NPM locally, runs NPM install, Grunt, Gulp and/or Karma.
 - [fselect](https://github.com/jhspetersson/fselect) — Data and Databases — Find files with SQL-like queries
 - [funky](https://github.com/bbugyi200/funky) — Developer Tools — Funky takes shell functions to the next level by making them easier to define, more flexible, and more interactive.
-- [fz.sh](https://github.com/johannjahng/fz.sh) — Developer Tools — Cli shell plugin, the missing fuzzy tab completion feature for the z jump around command.

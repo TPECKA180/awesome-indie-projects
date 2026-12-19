@@ -2,6 +2,16 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [seq2seq-chatbot](https://github.com/tensorlayer/seq2seq-chatbot) — Artificial Intelligence — Chatbot in 200 lines of code using TensorLayer
+- [seq2seq-signal-prediction](https://github.com/guillaume-chevalier/seq2seq-signal-prediction) — Artificial Intelligence — Signal forecasting with a Sequence-to-Sequence (seq2seq) Recurrent Neural Network (RNN) model in TensorFlow - Guillaume Chevalier
+- [servant](https://github.com/haskell-servant/servant) — Web Applications — Servant is a Haskell DSL for describing, serving, querying, mocking, documenting web applications and more!
+- [server](https://github.com/graphitejs/server) — Libraries and Frameworks — Framework NodeJS for GraphQl
+- [setup-dotnet](https://github.com/actions/setup-dotnet) — Libraries and Frameworks — Set up your GitHub Actions workflow with a specific version of the .NET core sdk
+- [setup-elixir](https://github.com/actions/setup-elixir) — Productivity — Set up your GitHub Actions workflow with OTP and Elixir
+- [setup-go](https://github.com/actions/setup-go) — Productivity — Set up your GitHub Actions workflow with a specific version of Go
+- [setup-haskell](https://github.com/actions/setup-haskell) — Productivity — Set up your GitHub Actions workflow with a specific version of Haskell (GHC and Cabal)
+- [setup-java](https://github.com/actions/setup-java) — Productivity — Set up your GitHub Actions workflow with a specific version of Java
+- [setup-julia](https://github.com/julia-actions/setup-julia) — Other Software — This action sets up a Julia environment for use in actions by downloading a specified version of Julia and adding it to PATH.
 - [setup-node](https://github.com/actions/setup-node) — Productivity — Set up your GitHub Actions workflow with a specific version of node.js
 - [setup-python](https://github.com/actions/setup-python) — Productivity — Set up your GitHub Actions workflow with a specific version of Python
 - [setup-ruby](https://github.com/actions/setup-ruby) — Productivity — Set up your GitHub Actions workflow with a specific version of Ruby
@@ -30,6 +40,7 @@ Generated from `data/catalog/projects.json`.
 - [smart-mirror](https://github.com/evancohen/smart-mirror) — Hardware and Embedded — The fairest of them all. A DIY voice controlled smart mirror with IoT integration.
 - [SmartDeblur](https://github.com/Y-Vladimir/SmartDeblur) — Other Software — Restoration of defocused and blurred photos/images
 - [smooks](https://github.com/smooks/smooks) — Data and Databases — An extensible Java framework for building event-driven applications that break up XML and non-XML data into chunks for data integration
+- [sneakythrow](https://github.com/rainerhahnekamp/sneakythrow) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [snip](https://github.com/edouard-claude/snip) — Developer Tools — CLI proxy that reduces LLM token usage by 60-90%. Declarative YAML filters for Claude Code, Cursor, Copilot, Gemini. rtk alternative in Go.
 - [snips](https://github.com/srijanshetty/snips) — Developer Tools — Easily stash snippets of text and invoke them when needed
 - [sonar-java](https://github.com/SonarSource/sonar-java) — Security and Privacy — :coffee: SonarSource Static Analyzer for Java Code Quality and Security
@@ -91,14 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [taikai](https://github.com/enofex/taikai) — Libraries and Frameworks — Taikai is an extension of the popular ArchUnit library, offering a comprehensive suite of predefined rules and checks tailored for various technologies.🌟 Star if you like it!
 - [TapTargetView](https://github.com/KeepSafe/TapTargetView) — Design — An implementation of tap targets from the Material Design guidelines for feature discovery.
 - [task-manager](https://github.com/lingtalfi/task-manager) — Other Software — A task manager for your daily tasks
-- [td-cli](https://github.com/darrikonn/td-cli) — Developer Tools — A todo command line todo manager ✔️
-- [teable](https://github.com/teableio/teable) — Data and Databases — ✨ AI Spreadsheet for Business
-- [TelegramBots](https://github.com/rubenlagus/TelegramBots) — Libraries and Frameworks — Java library to create bots using Telegram Bots API
-- [temboard](https://github.com/dalibo/temboard) — Data and Databases — PostgreSQL Remote Control
-- [Tensorflow-101](https://github.com/sjchoi86/Tensorflow-101) — Artificial Intelligence — TensorFlow Tutorials
-- [TensorFlow-Examples](https://github.com/aymericdamien/TensorFlow-Examples) — Artificial Intelligence — TensorFlow Tutorial and Examples for Beginners (support TF v1 & v2)
-- [tensorflow-on-raspberry-pi](https://github.com/samjabrahams/tensorflow-on-raspberry-pi) — Artificial Intelligence — TensorFlow for Raspberry Pi
-- [Tensorflow-Project-Template](https://github.com/mgsalem/Tensorflow-Project-Template) — Artificial Intelligence — A best practice for tensorflow project template architecture.
-- [tensorflow-shakespeare](https://github.com/tokestermw/tensorflow-shakespeare) — Artificial Intelligence — Neural machine translation between the writings of Shakespeare and modern English using TensorFlow
-- [TensorFlow-SIRDS](https://github.com/Mazecreator/TensorFlow-SIRDS) — Artificial Intelligence — Single Image Random Dot Stereogram for Tensorflow
-- [TensorFlow-Tutorials](https://github.com/nlintz/TensorFlow-Tutorials) — Artificial Intelligence — Simple tutorials using Google's TensorFlow Framework
