@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [mini.nvim](https://github.com/nvim-mini/mini.nvim) — Developer Tools — Library of 45+ independent Lua modules improving Neovim experience with minimal effort
 - [minimp3](https://github.com/tosone/minimp3) — Other Software — Decode mp3 base on https://github.com/lieff/minimp3
 - [minio-java](https://github.com/minio/minio-java) — Libraries and Frameworks — MinIO Client SDK for Java
 - [Mint](https://github.com/yonaskolb/Mint) — Libraries and Frameworks — A package manager that installs and runs executable Swift packages
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [pglookout](https://github.com/Aiven-Open/pglookout) — Other Software — PostgreSQL replication monitoring and failover daemon
 - [pgplan](https://github.com/JacobArthurs/pgplan) — Developer Tools — Compare and analyze PostgreSQL EXPLAIN plans from the CLI
 - [pgrwl](https://github.com/pgrwl/pgrwl) — Data and Databases — Cloud-native continuous backup for PostgreSQL - WAL/base-backup streaming, compression, encryption, retention, and monitoring in a single binary.
-- [pgsh](https://github.com/sastraxi/pgsh) — Developer Tools — Branch your PostgreSQL Database like Git

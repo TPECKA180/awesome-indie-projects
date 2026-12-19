@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [sealed-env](https://github.com/davidalmeidac/sealed-env) — Security and Privacy — Encrypted .env files with TOTP unsealing for production deploys. Cross-stack (Node + Java). Zero deps. Defends against npm supply-chain attacks.
 - [SecGen](https://github.com/cliffe/SecGen) — Security and Privacy — Create randomly insecure VMs
 - [secure](https://github.com/TypeError/secure) — Security and Privacy — Modern Python library for HTTP security headers with safe defaults, configurable presets, and first-class ASGI/WSGI middleware (FastAPI, Django, Flask, Shiny, and more).
 - [semantic-search](https://github.com/DavidBelicza/semantic-search) — Data and Databases — 👀 Semantic search over PDF, Markdown, and source code; chunks and indexes files into AI embeddings in a vector database for meaning-based search.
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [swiftui-simplex-architecture](https://github.com/Ryu0118/swiftui-simplex-architecture) — Libraries and Frameworks — A Library of simple architecture that decouples state changes from SwiftUI's View
 - [system](https://github.com/danielsz/system) — Other Software — Reloaded components à la carte
 - [tablesaw](https://github.com/jtablesaw/tablesaw) — Artificial Intelligence — Java dataframe and visualization library
-- [tads-boilerplate](https://github.com/thomvaill/tads-boilerplate) — Other Software — Terraform + Ansible + Docker Swarm boilerplate = DevOps on :fire::fire::fire: \| Infrastructure as Code

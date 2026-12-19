@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [tads-boilerplate](https://github.com/thomvaill/tads-boilerplate) — Other Software — Terraform + Ansible + Docker Swarm boilerplate = DevOps on :fire::fire::fire: \| Infrastructure as Code
 - [taikai](https://github.com/enofex/taikai) — Libraries and Frameworks — Taikai is an extension of the popular ArchUnit library, offering a comprehensive suite of predefined rules and checks tailored for various technologies.🌟 Star if you like it!
 - [TapTargetView](https://github.com/KeepSafe/TapTargetView) — Design — An implementation of tap targets from the Material Design guidelines for feature discovery.
 - [task-manager](https://github.com/lingtalfi/task-manager) — Other Software — A task manager for your daily tasks
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [write-rnn-tensorflow](https://github.com/hardmaru/write-rnn-tensorflow) — Artificial Intelligence — Generative Handwriting using LSTM Mixture Density Network with TensorFlow
 - [xcprofiler](https://github.com/giginet/xcprofiler) — Developer Tools — :chart\_with\_upwards\_trend: CLI to profile compilation time of Swift project
 - [xiki](https://github.com/trogdoro/xiki) — Developer Tools — A shell console with GUI features
-- [xo](https://github.com/xojs/xo) — Other Software — ❤️ JavaScript/TypeScript linter (ESLint wrapper) with great defaults

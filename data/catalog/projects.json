@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T13:00:13Z",
+  "generated_at": "2026-12-19T13:00:15Z",
   "projects": [
     {
       "added_at": "2026-12-06T17:18:47Z",
@@ -67495,6 +67495,52 @@
         "python"
       ],
       "url": "https://github.com/DioExodus99/codex-oss-starter"
+    },
+    {
+      "added_at": "2026-12-19T13:00:15Z",
+      "author_login": "ztxtech",
+      "author_profile_url": "https://github.com/ztxtech",
+      "author_user_id": 55232071,
+      "category": "Libraries and Frameworks",
+      "description": "Python library for Dempster-Shafer evidence theory, belief functions, random sets, and evidential learning.",
+      "github_description": "",
+      "github_topics": [
+        "belief-functions",
+        "belief-functions-theory",
+        "dempster-shafer",
+        "dempster-shafer-theory",
+        "evidence-fusion",
+        "evidence-theory",
+        "evidential-deep-learning",
+        "fuzzy",
+        "information-fusion",
+        "information-theory",
+        "python",
+        "sensor-fusion",
+        "uncertainty-quantification"
+      ],
+      "languages": [
+        "CSS",
+        "JavaScript",
+        "Jinja",
+        "Python",
+        "Shell"
+      ],
+      "license": {
+        "name": "MIT License",
+        "spdx_id": "MIT"
+      },
+      "name": "dstz",
+      "repository_id": 811682421,
+      "status": "active",
+      "topics": [
+        "belief-functions",
+        "dempster-shafer",
+        "evidence-theory",
+        "python",
+        "uncertainty-quantification"
+      ],
+      "url": "https://github.com/ztxtech/dstz"
     }
   ]
 }

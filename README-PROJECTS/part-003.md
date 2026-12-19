@@ -44,6 +44,7 @@ Generated from `data/catalog/projects.json`.
 - [DQN-tensorflow](https://github.com/devsisters/DQN-tensorflow) — Artificial Intelligence — Tensorflow implementation of Human-Level Control through Deep Reinforcement Learning
 - [drill](https://github.com/apache/drill) — Data and Databases — Apache Drill is a distributed MPP query layer for self describing data
 - [druid](https://github.com/apache/druid) — Data and Databases — Apache Druid: a high performance real-time analytics database.
+- [dstz](https://github.com/ztxtech/dstz) — Libraries and Frameworks — Python library for Dempster-Shafer evidence theory, belief functions, random sets, and evidential learning.
 - [dvcs-ripper](https://github.com/kost/dvcs-ripper) — Web Applications — Rip web accessible (distributed) version control systems: SVN/GIT/HG...
 - [easy-batch](https://github.com/j-easy/easy-batch) — Libraries and Frameworks — The simple, stupid batch framework for Java
 - [EasyEntityToDTO](https://github.com/Marcel091004/EasyEntityToDTO) — Libraries and Frameworks — A small library to easily map Entitys to DTOs and back for your API
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [flyway](https://github.com/flyway/flyway) — Data and Databases — Flyway by Redgate • Database Migrations Made Easy.
 - [foxy](https://github.com/s-p-k/foxy) — Developer Tools — A simple script that handles bookmarks stored in a txt file.
 - [fpm](https://github.com/jordansissel/fpm) — Libraries and Frameworks — Effing package management! Build packages for multiple platforms (deb, rpm, etc) with great ease and sanity.
-- [fresco](https://github.com/meta/fresco) — Mobile Applications — An Android library for managing images and the memory they use.
