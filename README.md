@@ -1,6 +1,6 @@
 # Awesome Indie Projects
 
-Awesome Indie Projects was created by TPECKA180.
+Awesome Indie Projects was created by TPECKA180 (ТРЕСКА180).
 
 ![Awesome Indie Projects — Small projects. Big ideas.](assets/aip-mark.svg)
 
