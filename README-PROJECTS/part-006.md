@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [jsonschema2pojo](https://github.com/joelittlejohn/jsonschema2pojo) — Data and Databases — Generate Java types from JSON or JSON Schema and annotate those types for data-binding with Jackson, Gson, etc
 - [jspecify](https://github.com/jspecify/jspecify) — Mobile Applications — An artifact of fully-specified annotations to power static-analysis checks, beginning with nullness analysis.
 - [jspecify-packageinfo-generator](https://github.com/bcaillard/jspecify-packageinfo-generator) — Libraries and Frameworks — This Maven plugin automatically generates package-info.java files with JSpecify annotations (@NullMarked or @NullUnmarked), helping you manage nullness boundaries in your Java projects without manual boilerplate.
 - [juice-shop-ctf](https://github.com/juice-shop/juice-shop-ctf) — Security and Privacy — Tool to export Juice Shop challenges and hints in data format compatible with CTFd, RootTheBox or FBCTF
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [mini.nvim](https://github.com/nvim-mini/mini.nvim) — Developer Tools — Library of 45+ independent Lua modules improving Neovim experience with minimal effort
 - [minimp3](https://github.com/tosone/minimp3) — Other Software — Decode mp3 base on https://github.com/lieff/minimp3
 - [minio-java](https://github.com/minio/minio-java) — Libraries and Frameworks — MinIO Client SDK for Java
-- [Mint](https://github.com/yonaskolb/Mint) — Libraries and Frameworks — A package manager that installs and runs executable Swift packages

@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T12:46:44Z",
+  "generated_at": "2026-12-19T12:56:18Z",
   "category": "Artificial Intelligence",
   "offset": 0,
-  "count": 102,
+  "count": 103,
   "projects": [
     {
       "repository_id": 110535597,
@@ -673,6 +673,71 @@
         "source_repository": "steven2358/awesome-generative-ai",
         "source_url": "https://github.com/steven2358/awesome-generative-ai"
       }
+    },
+    {
+      "repository_id": 1474474739,
+      "name": "ChatTable",
+      "url": "https://github.com/Garyxie-ing/chattable",
+      "description": "Open-source multi-AI group chat roundtable where GPT, DeepSeek and Claude discuss together and leave with a result.",
+      "github_description": "",
+      "category": "Artificial Intelligence",
+      "topics": [
+        "ai-chat",
+        "group-chat",
+        "llm",
+        "multi-agent",
+        "react"
+      ],
+      "github_topics": [
+        "ai-agents",
+        "ai-chat",
+        "chatgpt",
+        "claude",
+        "deepseek",
+        "group-chat",
+        "llm",
+        "multi-agent",
+        "multi-ai",
+        "ollama",
+        "open-source",
+        "openai-compatible",
+        "react",
+        "roundtable",
+        "self-hosted",
+        "typescript",
+        "vite"
+      ],
+      "aip_tags": [
+        "ai-chat",
+        "group-chat",
+        "llm",
+        "multi-agent",
+        "react"
+      ],
+      "languages": [
+        "CSS",
+        "Dockerfile",
+        "HTML",
+        "TypeScript"
+      ],
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License"
+      },
+      "status": "active",
+      "added_at": "2026-12-19T12:56:18Z",
+      "author_user_id": 361352511,
+      "author_login": "Garyxie-ing",
+      "author_profile_url": "https://github.com/Garyxie-ing",
+      "stargazers_count": null,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": null,
+      "languages_bytes": null,
+      "archived": null,
+      "created_at": null,
+      "pushed_at": null,
+      "verification_status": "Owner Verified"
     },
     {
       "repository_id": 735283134,

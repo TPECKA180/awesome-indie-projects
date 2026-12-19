@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [xplr](https://github.com/sayanarijit/xplr) — Developer Tools — A hackable, minimal, fast TUI file explorer
 - [xsv](https://github.com/BurntSushi/xsv) — Developer Tools — A fast CSV command line toolkit written in Rust.
 - [xxh](https://github.com/xxh/xxh) — Developer Tools — 🚀 Bring your favorite shell wherever you go through the ssh. Xonsh shell, fish, zsh, osquery and so on.
 - [yash](https://github.com/magicant/yash) — Developer Tools — Yet another shell

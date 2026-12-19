@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [dakera-go](https://github.com/Dakera-AI/dakera-go) — Artificial Intelligence — Go SDK for Dakera AI agent memory — self-hosted, 88.2% LoCoMo. Vectors, hybrid search, knowledge graphs, sessions.
 - [DCGAN](https://github.com/tensorlayer/DCGAN) — Other Software — The Simplest DCGAN Implementation
 - [dcn.tf](https://github.com/jazzsaxmafia/dcn.tf) — Artificial Intelligence — Dynamic Capacity Networks using Tensorflow
 - [ddgr](https://github.com/jarun/ddgr) — Developer Tools — :duck: DuckDuckGo from the terminal
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [fresco](https://github.com/meta/fresco) — Mobile Applications — An Android library for managing images and the memory they use.
 - [frontend-maven-plugin](https://github.com/eirslett/frontend-maven-plugin) — Web Applications — "Maven-node-grunt-gulp-npm-node-plugin to end all maven-node-grunt-gulp-npm-plugins." A Maven plugin that downloads/installs Node and NPM locally, runs NPM install, Grunt, Gulp and/or Karma.
 - [fselect](https://github.com/jhspetersson/fselect) — Data and Databases — Find files with SQL-like queries
-- [funky](https://github.com/bbugyi200/funky) — Developer Tools — Funky takes shell functions to the next level by making them easier to define, more flexible, and more interactive.

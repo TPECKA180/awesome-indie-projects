@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [phoenix](https://github.com/apache/phoenix) — Data and Databases — Apache Phoenix
 - [php-censor](https://github.com/php-censor/php-censor) — Other Software — PHP Censor is an open source self-hosted continuous integration server for PHP projects.
 - [phppgadmin](https://github.com/phppgadmin/phppgadmin) — Web Applications — the premier web-based administration tool for postgresql
 - [piccolo\_admin](https://github.com/piccolo-orm/piccolo_admin) — Data and Databases — A powerful web admin for your database.
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [sealed-env](https://github.com/davidalmeidac/sealed-env) — Security and Privacy — Encrypted .env files with TOTP unsealing for production deploys. Cross-stack (Node + Java). Zero deps. Defends against npm supply-chain attacks.
 - [SecGen](https://github.com/cliffe/SecGen) — Security and Privacy — Create randomly insecure VMs
 - [secure](https://github.com/TypeError/secure) — Security and Privacy — Modern Python library for HTTP security headers with safe defaults, configurable presets, and first-class ASGI/WSGI middleware (FastAPI, Django, Flask, Shiny, and more).
-- [semantic-search](https://github.com/DavidBelicza/semantic-search) — Data and Databases — 👀 Semantic search over PDF, Markdown, and source code; chunks and indexes files into AI embeddings in a vector database for meaning-based search.

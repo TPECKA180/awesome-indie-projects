@@ -40,6 +40,7 @@ Generated from `data/catalog/projects.json`.
 - [cgb-acid2](https://github.com/mattcurrie/cgb-acid2) — Games — 😀 The Acid2 test, now for Game Boy Color! 😀
 - [chat-gpt-jupyter-extension](https://github.com/TiesdeKok/chat-gpt-jupyter-extension) — Communication — A browser extension to provide various AI helper functions in Jupyter Notebooks, powered by ChatGPT.
 - [chatbot-ui](https://github.com/mckaywrigley/chatbot-ui) — Design — AI chat for any model.
+- [ChatTable](https://github.com/Garyxie-ing/chattable) — Artificial Intelligence — Open-source multi-AI group chat roundtable where GPT, DeepSeek and Claude discuss together and leave with a result.
 - [checkout](https://github.com/actions/checkout) — Other Software — Action for checking out a repo
 - [checkstyle](https://github.com/checkstyle/checkstyle) — Other Software — Checkstyle is a development tool to help programmers write Java code that adheres to a coding standard. By default it supports the Google Java Style Guide and Sun Code Conventions, but is highly configurable. It can be invoked with an ANT t
 - [chi](https://github.com/go-chi/chi) — Libraries and Frameworks — lightweight, idiomatic and composable router for building Go HTTP services
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [cynative](https://github.com/cynative/cynative) — Artificial Intelligence — Open-source AI agent framework for security engineering across AWS, GCP, Azure, Kubernetes, GitHub & GitLab: AI-powered security review, findings triage, detection and response.
 - [DAGAN](https://github.com/tensorlayer/DAGAN) — Artificial Intelligence — The implementation code for "DAGAN: Deep De-Aliasing Generative Adversarial Networks for Fast Compressed Sensing MRI Reconstruction"
 - [dagger](https://github.com/google/dagger) — Mobile Applications — A fast dependency injector for Android and Java.
-- [dakera-go](https://github.com/Dakera-AI/dakera-go) — Artificial Intelligence — Go SDK for Dakera AI agent memory — self-hosted, 88.2% LoCoMo. Vectors, hybrid search, knowledge graphs, sessions.

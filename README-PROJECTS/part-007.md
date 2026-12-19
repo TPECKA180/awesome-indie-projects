@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [Mint](https://github.com/yonaskolb/Mint) — Libraries and Frameworks — A package manager that installs and runs executable Swift packages
 - [mipt-ctf](https://github.com/xairy/mipt-ctf) — Security and Privacy — A small course on CTF (wargames) for beginners \[in Russian\]
 - [miro-mcp-server](https://github.com/olgasafonova/miro-mcp-server) — Artificial Intelligence — MCP server for controlling Miro whiteboards with AI assistants
 - [mkctf](https://github.com/koromodako/mkctf) — Security and Privacy — A CTF framework to create, build, deploy and monitor challenges
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [pgsh](https://github.com/sastraxi/pgsh) — Developer Tools — Branch your PostgreSQL Database like Git
 - [pgweb](https://github.com/sosedoff/pgweb) — Other Software — Cross-platform client for PostgreSQL databases
 - [pgxcli](https://github.com/balajz/pgxcli) — Data and Databases — Postgres CLI with autocompletion and syntax highlighting
-- [phoenix](https://github.com/apache/phoenix) — Data and Databases — Apache Phoenix

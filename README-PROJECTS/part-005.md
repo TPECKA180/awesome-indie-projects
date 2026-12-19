@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [graphql-to-type](https://github.com/lkster/graphql-to-type) — Other Software — (almost) Fully functional GraphQL request parser written completely using TypeScript's typing system
 - [graphql-yoga](https://github.com/graphql-hive/graphql-yoga) — Libraries and Frameworks — 🧘 Rewrite of a fully-featured GraphQL Server with focus on easy setup, performance & great developer experience. The core of Yoga implements WHATWG Fetch API and can run/deploy on any JS environment.
 - [graphql-zeus](https://github.com/graphql-editor/graphql-zeus) — Libraries and Frameworks — GraphQL client and GraphQL code generator with GraphQL autocomplete library generation ⚡⚡⚡ for browser,nodejs and react native ( apollo compatible )
 - [graphqurl](https://github.com/hasura/graphqurl) — Developer Tools — curl for GraphQL with autocomplete, subscriptions and GraphiQL. Also a dead-simple universal javascript GraphQL client.
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [jOOQ](https://github.com/jOOQ/jOOQ) — Data and Databases — jOOQ is the best way to write SQL in Java
 - [jqassistant](https://github.com/jQAssistant/jqassistant) — Other Software — Your Software. Your Structures. Your Rules.
 - [jquick-sql](https://github.com/paohaijiao/jquick-sql) — Data and Databases — JQuick-SQL is a lightweight, open-source SQL parsing tool developed for Java projects, licensed under Apache 2.0. Built based on Grpc, it focuses on efficient and standard SQL syntax parsing, providing reliable basic SQL processing capabili
-- [jsonschema2pojo](https://github.com/joelittlejohn/jsonschema2pojo) — Data and Databases — Generate Java types from JSON or JSON Schema and annotate those types for data-binding with Jackson, Gson, etc

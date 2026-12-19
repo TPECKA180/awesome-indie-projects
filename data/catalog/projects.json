@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T12:46:44Z",
+  "generated_at": "2026-12-19T12:56:18Z",
   "projects": [
     {
       "added_at": "2026-12-06T17:18:47Z",
@@ -67314,6 +67314,55 @@
         "stockfish"
       ],
       "url": "https://github.com/physicalaff/Knight-Chess-Helper"
+    },
+    {
+      "added_at": "2026-12-19T12:56:18Z",
+      "author_login": "Garyxie-ing",
+      "author_profile_url": "https://github.com/Garyxie-ing",
+      "author_user_id": 361352511,
+      "category": "Artificial Intelligence",
+      "description": "Open-source multi-AI group chat roundtable where GPT, DeepSeek and Claude discuss together and leave with a result.",
+      "github_description": "",
+      "github_topics": [
+        "ai-agents",
+        "ai-chat",
+        "chatgpt",
+        "claude",
+        "deepseek",
+        "group-chat",
+        "llm",
+        "multi-agent",
+        "multi-ai",
+        "ollama",
+        "open-source",
+        "openai-compatible",
+        "react",
+        "roundtable",
+        "self-hosted",
+        "typescript",
+        "vite"
+      ],
+      "languages": [
+        "CSS",
+        "Dockerfile",
+        "HTML",
+        "TypeScript"
+      ],
+      "license": {
+        "name": "MIT License",
+        "spdx_id": "MIT"
+      },
+      "name": "ChatTable",
+      "repository_id": 1474474739,
+      "status": "active",
+      "topics": [
+        "ai-chat",
+        "group-chat",
+        "llm",
+        "multi-agent",
+        "react"
+      ],
+      "url": "https://github.com/Garyxie-ing/chattable"
     }
   ]
 }
