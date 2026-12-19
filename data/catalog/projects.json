@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T13:00:15Z",
+  "generated_at": "2026-12-19T17:24:54Z",
   "projects": [
     {
       "added_at": "2026-12-06T17:18:47Z",
@@ -67541,6 +67541,40 @@
         "uncertainty-quantification"
       ],
       "url": "https://github.com/ztxtech/dstz"
+    },
+    {
+      "added_at": "2026-12-19T17:24:54Z",
+      "author_login": "shizhen-yi",
+      "author_profile_url": "https://github.com/shizhen-yi",
+      "author_user_id": 268500967,
+      "category": "Artificial Intelligence",
+      "description": "Two Agent Skills with offline Python checks help teams review which sources a reader can access and whether a meeting transcript supports the assigned owner.",
+      "github_description": "",
+      "github_topics": [
+        "access-control",
+        "agent-skills",
+        "knowledge-retrieval",
+        "meeting-notes",
+        "python"
+      ],
+      "languages": [
+        "Python"
+      ],
+      "license": {
+        "name": "MIT License",
+        "spdx_id": "MIT"
+      },
+      "name": "Before You Act",
+      "repository_id": 1501851943,
+      "status": "active",
+      "topics": [
+        "access-control",
+        "agent-skills",
+        "knowledge-retrieval",
+        "meeting-notes",
+        "python"
+      ],
+      "url": "https://github.com/shizhen-yi/before-you-act"
     }
   ]
 }

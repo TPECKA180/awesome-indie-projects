@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [xiki](https://github.com/trogdoro/xiki) — Developer Tools — A shell console with GUI features
 - [xo](https://github.com/xojs/xo) — Other Software — ❤️ JavaScript/TypeScript linter (ESLint wrapper) with great defaults
 - [xodus](https://github.com/JetBrains/xodus) — Data and Databases — Transactional schema-less embedded database used by JetBrains YouTrack and JetBrains Hub.
 - [xortool](https://github.com/hellman/xortool) — Security and Privacy — A tool to analyze multi-byte xor cipher

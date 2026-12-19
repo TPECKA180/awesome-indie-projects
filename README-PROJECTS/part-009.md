@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [scriptella-etl](https://github.com/scriptella/scriptella-etl) — Data and Databases — Lightweight, open-source Java ETL and script execution tool for data integration, database migration, and SQL automation using simple XML configuration.
 - [sealed-env](https://github.com/davidalmeidac/sealed-env) — Security and Privacy — Encrypted .env files with TOTP unsealing for production deploys. Cross-stack (Node + Java). Zero deps. Defends against npm supply-chain attacks.
 - [SecGen](https://github.com/cliffe/SecGen) — Security and Privacy — Create randomly insecure VMs
 - [secure](https://github.com/TypeError/secure) — Security and Privacy — Modern Python library for HTTP security headers with safe defaults, configurable presets, and first-class ASGI/WSGI middleware (FastAPI, Django, Flask, Shiny, and more).
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [swiftui-atom-properties](https://github.com/ra1028/swiftui-atom-properties) — Other Software — ⚛️ Atomic approach state management and dependency injection for SwiftUI
 - [swiftui-simplex-architecture](https://github.com/Ryu0118/swiftui-simplex-architecture) — Libraries and Frameworks — A Library of simple architecture that decouples state changes from SwiftUI's View
 - [system](https://github.com/danielsz/system) — Other Software — Reloaded components à la carte
-- [tablesaw](https://github.com/jtablesaw/tablesaw) — Artificial Intelligence — Java dataframe and visualization library

@@ -6,6 +6,7 @@ Generated from `data/catalog/projects.json`.
 - [Beak](https://github.com/yonaskolb/Beak) — Developer Tools — A command line interface for your Swift scripts
 - [beaker](https://github.com/beakerbrowser/beaker) — Desktop Applications — An experimental peer-to-peer Web browser
 - [beep](https://github.com/gopxl/beep) — Libraries and Frameworks — A little package that brings sound to any Go application. Suitable for playback and audio-processing.
+- [Before You Act](https://github.com/shizhen-yi/before-you-act) — Artificial Intelligence — Two Agent Skills with offline Python checks help teams review which sources a reader can access and whether a meeting transcript supports the assigned owner.
 - [berrydb-desktop](https://github.com/berry-apps/berrydb-desktop) — Data and Databases — Open-source (Apache 2.0) macOS database client in Swift & AppKit for PostgreSQL, MySQL, SQL Server, SQLite, Redis/Valkey, MongoDB, DynamoDB, Elasticsearch and Qdrant, with an optional AI assistant.
 - [bettercap](https://github.com/bettercap/bettercap) — Security and Privacy — The Swiss Army knife for 802.11, BLE, HID, CAN-bus, IPv4 and IPv6 networks reconnaissance and MITM attacks.
 - [BetterCodable](https://github.com/marksands/BetterCodable) — Other Software — Better Codable through Property Wrappers
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [CTFWriteupScrapper](https://github.com/abdilahrf/CTFWriteupScrapper) — Web Applications — Website to Scrapping all writeup from http://ctftime.org/ and you can organize which to read first!
 - [cwe\_checker](https://github.com/fkie-cad/cwe_checker) — Security and Privacy — cwe\_checker finds vulnerable patterns in binary executables
 - [CycleGAN\_Tensorlayer](https://github.com/luoxier/CycleGAN_Tensorlayer) — Other Software — Re-implement CycleGAN in Tensorlayer
-- [cynative](https://github.com/cynative/cynative) — Artificial Intelligence — Open-source AI agent framework for security engineering across AWS, GCP, Azure, Kubernetes, GitHub & GitLab: AI-powered security review, findings triage, detection and response.

@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [jollyday](https://github.com/focus-shift/jollyday) — Productivity — Jollyday - A worldwide public holidays library
 - [jOOQ](https://github.com/jOOQ/jOOQ) — Data and Databases — jOOQ is the best way to write SQL in Java
 - [jqassistant](https://github.com/jQAssistant/jqassistant) — Other Software — Your Software. Your Structures. Your Rules.
 - [jquick-sql](https://github.com/paohaijiao/jquick-sql) — Data and Databases — JQuick-SQL is a lightweight, open-source SQL parsing tool developed for Java projects, licensed under Apache 2.0. Built based on Grpc, it focuses on efficient and standard SQL syntax parsing, providing reliable basic SQL processing capabili
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [micro-graphql-react](https://github.com/arackaf/micro-graphql-react) — Other Software — Light and simple GraphQL React client with extensible, composable cache invalidation. Works with Suspense.
 - [microconfig](https://github.com/microconfig/microconfig) — Other Software — Modern tool for microservice configuration management
 - [migrationpilot](https://github.com/mickelsamuel/migrationpilot) — Data and Databases — PostgreSQL migration linter. Blocks unsafe migrations before merge: 112 rules, the real Postgres parser, lock analysis, auto-fix. CLI, GitHub Action, MCP.
-- [min](https://github.com/minbrowser/min) — Security and Privacy — A fast, minimal browser that protects your privacy

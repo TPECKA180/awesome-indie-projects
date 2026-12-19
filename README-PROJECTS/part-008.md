@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [pgrwl](https://github.com/pgrwl/pgrwl) — Data and Databases — Cloud-native continuous backup for PostgreSQL - WAL/base-backup streaming, compression, encryption, retention, and monitoring in a single binary.
 - [pgsh](https://github.com/sastraxi/pgsh) — Developer Tools — Branch your PostgreSQL Database like Git
 - [pgweb](https://github.com/sosedoff/pgweb) — Other Software — Cross-platform client for PostgreSQL databases
 - [pgxcli](https://github.com/balajz/pgxcli) — Data and Databases — Postgres CLI with autocompletion and syntax highlighting
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [scorebot](https://github.com/legitbs/scorebot) — Other Software — Public GitHub software project in Other Software.
 - [scotty](https://github.com/scotty-web/scotty) — Web Applications — Haskell web framework inspired by Ruby's Sinatra, using WAI and Warp (Official Repository)
 - [screenpipe](https://github.com/screenpipe/screenpipe) — Artificial Intelligence — YC (S26) \| Screenpipe finds the work worth automating \| Continuously record computer work locally, discover recurring workflows, and hand the result to any agent you already use.
-- [scriptella-etl](https://github.com/scriptella/scriptella-etl) — Data and Databases — Lightweight, open-source Java ETL and script execution tool for data integration, database migration, and SQL automation using simple XML configuration.

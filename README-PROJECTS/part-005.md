@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [graphql-over-http](https://github.com/graphql/graphql-over-http) — Other Software — Working draft of "GraphQL over HTTP" specification
 - [graphql-scalars](https://github.com/graphql-hive/graphql-scalars) — Libraries and Frameworks — A library of custom GraphQL Scalars for creating precise type-safe GraphQL schemas.
 - [graphql-sequelize](https://github.com/mickhansen/graphql-sequelize) — Data and Databases — GraphQL & Relay for MySQL & Postgres via Sequelize
 - [graphql-spec](https://github.com/graphql/graphql-spec) — Web Applications — GraphQL is a query language and execution engine tied to any backend service.
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [joda-beans](https://github.com/JodaOrg/joda-beans) — Libraries and Frameworks — Java library to provide an API for beans and properties.
 - [john](https://github.com/openwall/john) — Other Software — John the Ripper jumbo - advanced offline password cracker, which supports hundreds of hash and cipher types, and runs on many operating systems, CPUs, GPUs, and even some FPGAs
 - [join-monster](https://github.com/join-monster/join-monster) — Data and Databases — A GraphQL to SQL query execution layer for query planning and batch data fetching.
-- [jollyday](https://github.com/focus-shift/jollyday) — Productivity — Jollyday - A worldwide public holidays library

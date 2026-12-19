@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [fpm](https://github.com/jordansissel/fpm) — Libraries and Frameworks — Effing package management! Build packages for multiple platforms (deb, rpm, etc) with great ease and sanity.
 - [fresco](https://github.com/meta/fresco) — Mobile Applications — An Android library for managing images and the memory they use.
 - [frontend-maven-plugin](https://github.com/eirslett/frontend-maven-plugin) — Web Applications — "Maven-node-grunt-gulp-npm-node-plugin to end all maven-node-grunt-gulp-npm-plugins." A Maven plugin that downloads/installs Node and NPM locally, runs NPM install, Grunt, Gulp and/or Karma.
 - [fselect](https://github.com/jhspetersson/fselect) — Data and Databases — Find files with SQL-like queries
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [graphql-koa-scripts](https://github.com/ryanhs/graphql-koa-scripts) — Other Software — Apollo Graphql + Koa, just a simplified setup
 - [graphql-mesh](https://github.com/ardatan/graphql-mesh) — Libraries and Frameworks — 🕸️ GraphQL Federation Framework for any API services such as REST, OpenAPI, Swagger, SOAP, gRPC and more...
 - [graphql-orchestrator-java](https://github.com/graph-quilt/graphql-orchestrator-java) — Other Software — GraphQL Orchestrator stitches the schemas from multiple micro-services and orchestrates the graphql queries to these services accurately at runtime
-- [graphql-over-http](https://github.com/graphql/graphql-over-http) — Other Software — Working draft of "GraphQL over HTTP" specification
