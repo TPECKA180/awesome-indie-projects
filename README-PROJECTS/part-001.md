@@ -51,6 +51,7 @@ Generated from `data/catalog/projects.json`.
 - [arangodb-java-driver](https://github.com/arangodb/arangodb-java-driver) — Data and Databases — The official ArangoDB Java driver.
 - [arcadedb](https://github.com/ArcadeData/arcadedb) — Data and Databases — ArcadeDB Multi-Model Database, one DBMS that supports SQL, Cypher, Gremlin, HTTP/JSON, MongoDB and Redis. ArcadeDB is a conceptual fork of OrientDB, the first Multi-Model DBMS. ArcadeDB supports Vector Embeddings.
 - [ArchUnit](https://github.com/TNG/ArchUnit) — Libraries and Frameworks — A Java architecture test library, to specify and assert architecture rules in plain Java
+- [AriadneNSD](https://github.com/reddiana/AriadneNSD) — Developer Tools — A free, open-source browser editor for Nassi-Shneiderman diagrams, drawn by selecting and wrapping blocks and saved as SVG files that carry their own source.
 - [arttime](https://github.com/poetaman/arttime) — Developer Tools — arttime is a CLI application that blends beauty of ASCII / text art with functionality of clock / timer / pattern-based time manager in terminal ⏰
 - [asmotor](https://github.com/asmotor/asmotor) — Libraries and Frameworks — Powerful macro (cross) assembler package for several CPUs
 - [aspectj](https://github.com/eclipse-aspectj/aspectj) — Other Software — Public GitHub software project in Other Software.
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [bashhub-client](https://github.com/rcaloras/bashhub-client) — Developer Tools — :cloud: Bash history in the cloud. Indexed and searchable.
 - [bashmarks](https://github.com/huyng/bashmarks) — Developer Tools — Directory bookmarks for the shell
 - [bazel](https://github.com/bazelbuild/bazel) — Other Software — a fast, scalable, multi-language and extensible build system
-- [bd](https://github.com/vigneshwaranr/bd) — Other Software — Quickly go back to a parent directory in linux instead of typing "cd ../../.." repeatedly

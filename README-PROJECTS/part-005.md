@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [graphql-orchestrator-java](https://github.com/graph-quilt/graphql-orchestrator-java) — Other Software — GraphQL Orchestrator stitches the schemas from multiple micro-services and orchestrates the graphql queries to these services accurately at runtime
 - [graphql-over-http](https://github.com/graphql/graphql-over-http) — Other Software — Working draft of "GraphQL over HTTP" specification
 - [graphql-scalars](https://github.com/graphql-hive/graphql-scalars) — Libraries and Frameworks — A library of custom GraphQL Scalars for creating precise type-safe GraphQL schemas.
 - [graphql-sequelize](https://github.com/mickhansen/graphql-sequelize) — Data and Databases — GraphQL & Relay for MySQL & Postgres via Sequelize
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [jmolecules](https://github.com/xmolecules/jmolecules) — Libraries and Frameworks — Libraries to help developers express architectural abstractions in Java code
 - [joda-beans](https://github.com/JodaOrg/joda-beans) — Libraries and Frameworks — Java library to provide an API for beans and properties.
 - [john](https://github.com/openwall/john) — Other Software — John the Ripper jumbo - advanced offline password cracker, which supports hundreds of hash and cipher types, and runs on many operating systems, CPUs, GPUs, and even some FPGAs
-- [join-monster](https://github.com/join-monster/join-monster) — Data and Databases — A GraphQL to SQL query execution layer for query planning and batch data fetching.

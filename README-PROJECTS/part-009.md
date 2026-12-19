@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [screenpipe](https://github.com/screenpipe/screenpipe) — Artificial Intelligence — YC (S26) \| Screenpipe finds the work worth automating \| Continuously record computer work locally, discover recurring workflows, and hand the result to any agent you already use.
 - [scriptella-etl](https://github.com/scriptella/scriptella-etl) — Data and Databases — Lightweight, open-source Java ETL and script execution tool for data integration, database migration, and SQL automation using simple XML configuration.
 - [sealed-env](https://github.com/davidalmeidac/sealed-env) — Security and Privacy — Encrypted .env files with TOTP unsealing for production deploys. Cross-stack (Node + Java). Zero deps. Defends against npm supply-chain attacks.
 - [SecGen](https://github.com/cliffe/SecGen) — Security and Privacy — Create randomly insecure VMs
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [swiftly](https://github.com/swiftlang/swiftly) — Other Software — A Swift toolchain installer and manager, written in Swift.
 - [swiftui-atom-properties](https://github.com/ra1028/swiftui-atom-properties) — Other Software — ⚛️ Atomic approach state management and dependency injection for SwiftUI
 - [swiftui-simplex-architecture](https://github.com/Ryu0118/swiftui-simplex-architecture) — Libraries and Frameworks — A Library of simple architecture that decouples state changes from SwiftUI's View
-- [system](https://github.com/danielsz/system) — Other Software — Reloaded components à la carte

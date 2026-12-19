@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [bd](https://github.com/vigneshwaranr/bd) — Other Software — Quickly go back to a parent directory in linux instead of typing "cd ../../.." repeatedly
 - [bdr](https://github.com/2ndQuadrant/bdr) — Web Applications — Bi-Directional Multi-Master Replication (BDR) for PostgreSQL, deprecated, please visit 2ndQuadrant website for latest BDR3
 - [Beak](https://github.com/yonaskolb/Beak) — Developer Tools — A command line interface for your Swift scripts
 - [beaker](https://github.com/beakerbrowser/beaker) — Desktop Applications — An experimental peer-to-peer Web browser
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [CTFd](https://github.com/CTFd/CTFd) — Security and Privacy — CTFs as you need them
 - [CTFWriteupScrapper](https://github.com/abdilahrf/CTFWriteupScrapper) — Web Applications — Website to Scrapping all writeup from http://ctftime.org/ and you can organize which to read first!
 - [cwe\_checker](https://github.com/fkie-cad/cwe_checker) — Security and Privacy — cwe\_checker finds vulnerable patterns in binary executables
-- [CycleGAN\_Tensorlayer](https://github.com/luoxier/CycleGAN_Tensorlayer) — Other Software — Re-implement CycleGAN in Tensorlayer

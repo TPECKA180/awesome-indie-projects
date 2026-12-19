@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [xcprofiler](https://github.com/giginet/xcprofiler) — Developer Tools — :chart\_with\_upwards\_trend: CLI to profile compilation time of Swift project
 - [xiki](https://github.com/trogdoro/xiki) — Developer Tools — A shell console with GUI features
 - [xo](https://github.com/xojs/xo) — Other Software — ❤️ JavaScript/TypeScript linter (ESLint wrapper) with great defaults
 - [xodus](https://github.com/JetBrains/xodus) — Data and Databases — Transactional schema-less embedded database used by JetBrains YouTrack and JetBrains Hub.

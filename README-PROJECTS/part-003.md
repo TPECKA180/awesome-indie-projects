@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [CycleGAN\_Tensorlayer](https://github.com/luoxier/CycleGAN_Tensorlayer) — Other Software — Re-implement CycleGAN in Tensorlayer
 - [cynative](https://github.com/cynative/cynative) — Artificial Intelligence — Open-source AI agent framework for security engineering across AWS, GCP, Azure, Kubernetes, GitHub & GitLab: AI-powered security review, findings triage, detection and response.
 - [DAGAN](https://github.com/tensorlayer/DAGAN) — Artificial Intelligence — The implementation code for "DAGAN: Deep De-Aliasing Generative Adversarial Networks for Fast Compressed Sensing MRI Reconstruction"
 - [dagger](https://github.com/google/dagger) — Mobile Applications — A fast dependency injector for Android and Java.
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [flexy-pool](https://github.com/vladmihalcea/flexy-pool) — Data and Databases — FlexyPool adds metrics and failover strategies to a given Connection Pool, allowing it to resize on demand.
 - [flink](https://github.com/apache/flink) — Data and Databases — Apache Flink
 - [flyway](https://github.com/flyway/flyway) — Data and Databases — Flyway by Redgate • Database Migrations Made Easy.
-- [foxy](https://github.com/s-p-k/foxy) — Developer Tools — A simple script that handles bookmarks stored in a txt file.

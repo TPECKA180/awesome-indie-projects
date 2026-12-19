@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T17:24:54Z",
+  "generated_at": "2026-12-19T17:36:19Z",
   "projects": [
     {
       "added_at": "2026-12-06T17:18:47Z",
@@ -67575,6 +67575,50 @@
         "python"
       ],
       "url": "https://github.com/shizhen-yi/before-you-act"
+    },
+    {
+      "added_at": "2026-12-19T17:36:19Z",
+      "author_login": "reddiana",
+      "author_profile_url": "https://github.com/reddiana",
+      "author_user_id": 3464287,
+      "category": "Developer Tools",
+      "description": "A free, open-source browser editor for Nassi-Shneiderman diagrams, drawn by selecting and wrapping blocks and saved as SVG files that carry their own source.",
+      "github_description": "",
+      "github_topics": [
+        "algorithm-visualization",
+        "claude-skill",
+        "diagram-editor",
+        "nassi-shneiderman",
+        "nassi-shneiderman-diagrams",
+        "ns-diagram",
+        "obsidian-plugin",
+        "open-source",
+        "structogram",
+        "struktogramm"
+      ],
+      "languages": [
+        "CSS",
+        "HTML",
+        "JavaScript",
+        "Python",
+        "Shell",
+        "TypeScript"
+      ],
+      "license": {
+        "name": "Apache License 2.0",
+        "spdx_id": "Apache-2.0"
+      },
+      "name": "AriadneNSD",
+      "repository_id": 1408940359,
+      "status": "active",
+      "topics": [
+        "algorithm-visualization",
+        "diagram-editor",
+        "nassi-shneiderman-diagrams",
+        "ns-diagram",
+        "obsidian-plugin"
+      ],
+      "url": "https://github.com/reddiana/AriadneNSD"
     }
   ]
 }

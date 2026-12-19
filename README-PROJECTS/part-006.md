@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [join-monster](https://github.com/join-monster/join-monster) — Data and Databases — A GraphQL to SQL query execution layer for query planning and batch data fetching.
 - [jollyday](https://github.com/focus-shift/jollyday) — Productivity — Jollyday - A worldwide public holidays library
 - [jOOQ](https://github.com/jOOQ/jOOQ) — Data and Databases — jOOQ is the best way to write SQL in Java
 - [jqassistant](https://github.com/jQAssistant/jqassistant) — Other Software — Your Software. Your Structures. Your Rules.
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [mgba](https://github.com/mgba-emu/mgba) — Games — mGBA Game Boy Advance Emulator
 - [micro-graphql-react](https://github.com/arackaf/micro-graphql-react) — Other Software — Light and simple GraphQL React client with extensible, composable cache invalidation. Works with Suspense.
 - [microconfig](https://github.com/microconfig/microconfig) — Other Software — Modern tool for microservice configuration management
-- [migrationpilot](https://github.com/mickelsamuel/migrationpilot) — Data and Databases — PostgreSQL migration linter. Blocks unsafe migrations before merge: 112 rules, the real Postgres parser, lock analysis, auto-fix. CLI, GitHub Action, MCP.

@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [pgplan](https://github.com/JacobArthurs/pgplan) — Developer Tools — Compare and analyze PostgreSQL EXPLAIN plans from the CLI
 - [pgrwl](https://github.com/pgrwl/pgrwl) — Data and Databases — Cloud-native continuous backup for PostgreSQL - WAL/base-backup streaming, compression, encryption, retention, and monitoring in a single binary.
 - [pgsh](https://github.com/sastraxi/pgsh) — Developer Tools — Branch your PostgreSQL Database like Git
 - [pgweb](https://github.com/sosedoff/pgweb) — Other Software — Cross-platform client for PostgreSQL databases
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) — Science — Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use validated skills plus 100+ scientific databases covering biology, chemistry, medicine, and drug discove
 - [scorebot](https://github.com/legitbs/scorebot) — Other Software — Public GitHub software project in Other Software.
 - [scotty](https://github.com/scotty-web/scotty) — Web Applications — Haskell web framework inspired by Ruby's Sinatra, using WAI and Warp (Official Repository)
-- [screenpipe](https://github.com/screenpipe/screenpipe) — Artificial Intelligence — YC (S26) \| Screenpipe finds the work worth automating \| Continuously record computer work locally, discover recurring workflows, and hand the result to any agent you already use.

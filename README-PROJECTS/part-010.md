@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [system](https://github.com/danielsz/system) — Other Software — Reloaded components à la carte
 - [tablesaw](https://github.com/jtablesaw/tablesaw) — Artificial Intelligence — Java dataframe and visualization library
 - [tads-boilerplate](https://github.com/thomvaill/tads-boilerplate) — Other Software — Terraform + Ansible + Docker Swarm boilerplate = DevOps on :fire::fire::fire: \| Infrastructure as Code
 - [taikai](https://github.com/enofex/taikai) — Libraries and Frameworks — Taikai is an extension of the popular ArchUnit library, offering a comprehensive suite of predefined rules and checks tailored for various technologies.🌟 Star if you like it!
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [workflow](https://github.com/sogou/workflow) — Data and Databases — C++ Parallel Computing and Asynchronous Networking Framework
 - [wormhole4j](https://github.com/komamitsu/wormhole4j) — Other Software — High-performance ordered in-memory map for Java, supporting thread-safe concurrent access
 - [write-rnn-tensorflow](https://github.com/hardmaru/write-rnn-tensorflow) — Artificial Intelligence — Generative Handwriting using LSTM Mixture Density Network with TensorFlow
-- [xcprofiler](https://github.com/giginet/xcprofiler) — Developer Tools — :chart\_with\_upwards\_trend: CLI to profile compilation time of Swift project
