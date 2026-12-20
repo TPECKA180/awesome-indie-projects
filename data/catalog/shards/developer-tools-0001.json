@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-20T13:19:21Z",
+  "generated_at": "2026-12-20T13:23:40Z",
   "category": "Developer Tools",
   "offset": 0,
-  "count": 120,
+  "count": 126,
   "projects": [
     {
       "repository_id": 46560339,
@@ -1232,6 +1232,57 @@
       }
     },
     {
+      "repository_id": 11490604,
+      "name": "bash-powerline",
+      "url": "https://github.com/riobard/bash-powerline",
+      "description": "Public GitHub software project in Developer Tools.",
+      "github_description": "",
+      "category": "Developer Tools",
+      "topics": [
+        "bash",
+        "powerline",
+        "shell"
+      ],
+      "github_topics": [
+        "bash",
+        "powerline",
+        "shell"
+      ],
+      "aip_tags": [
+        "bash",
+        "powerline",
+        "shell"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-17T17:04:59Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "stargazers_count": null,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": null,
+      "languages_bytes": null,
+      "archived": null,
+      "created_at": null,
+      "pushed_at": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-17T17:04:59Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      }
+    },
+    {
       "repository_id": 12858849,
       "name": "bashhub-client",
       "url": "https://github.com/rcaloras/bashhub-client",
@@ -1608,6 +1659,51 @@
       "provenance": {
         "classification_version": "1.1.7",
         "discovered_at": "2026-12-06T14:32:50Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      }
+    },
+    {
+      "repository_id": 21528995,
+      "name": "bullet-train.zsh",
+      "url": "https://github.com/caiogondim/bullet-train.zsh",
+      "description": "Public GitHub software project in Developer Tools.",
+      "github_description": "",
+      "category": "Developer Tools",
+      "topics": [
+        "developer-tools"
+      ],
+      "github_topics": [
+        "developer-tools"
+      ],
+      "aip_tags": [
+        "developer-tools"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-17T17:04:59Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "stargazers_count": null,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": null,
+      "languages_bytes": null,
+      "archived": null,
+      "created_at": null,
+      "pushed_at": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-17T17:04:59Z",
         "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
         "source_file": "README.md",
         "source_license": "CC0-1.0",
@@ -3064,6 +3160,63 @@
       }
     },
     {
+      "repository_id": 56933990,
+      "name": "geometry",
+      "url": "https://github.com/geometry-zsh/geometry",
+      "description": "Public GitHub software project in Developer Tools.",
+      "github_description": "",
+      "category": "Developer Tools",
+      "topics": [
+        "geometry",
+        "prompt",
+        "shell",
+        "theme",
+        "zsh"
+      ],
+      "github_topics": [
+        "geometry",
+        "prompt",
+        "shell",
+        "theme",
+        "zsh"
+      ],
+      "aip_tags": [
+        "geometry",
+        "prompt",
+        "shell",
+        "theme",
+        "zsh"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-17T17:04:59Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "stargazers_count": null,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": null,
+      "languages_bytes": null,
+      "archived": null,
+      "created_at": null,
+      "pushed_at": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-17T17:04:59Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      }
+    },
+    {
       "repository_id": 1361792,
       "name": "git-commit-id-maven-plugin",
       "url": "https://github.com/git-commit-id/git-commit-id-maven-plugin",
@@ -3119,6 +3272,51 @@
         "source_license": "CC-BY-SA-4.0",
         "discovered_at": "2026-12-05T15:28:48Z",
         "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 26676,
+      "name": "git-prompt",
+      "url": "https://github.com/lvv/git-prompt",
+      "description": "Public GitHub software project in Developer Tools.",
+      "github_description": "",
+      "category": "Developer Tools",
+      "topics": [
+        "developer-tools"
+      ],
+      "github_topics": [
+        "developer-tools"
+      ],
+      "aip_tags": [
+        "developer-tools"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-17T17:04:59Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "stargazers_count": null,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": null,
+      "languages_bytes": null,
+      "archived": null,
+      "created_at": null,
+      "pushed_at": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-17T17:04:59Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
       }
     },
     {
@@ -3248,6 +3446,51 @@
       }
     },
     {
+      "repository_id": 13535524,
+      "name": "gittify",
+      "url": "https://github.com/momeni/gittify",
+      "description": "Public GitHub software project in Developer Tools.",
+      "github_description": "",
+      "category": "Developer Tools",
+      "topics": [
+        "developer-tools"
+      ],
+      "github_topics": [
+        "developer-tools"
+      ],
+      "aip_tags": [
+        "developer-tools"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-17T17:04:59Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "stargazers_count": null,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": null,
+      "languages_bytes": null,
+      "archived": null,
+      "created_at": null,
+      "pushed_at": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-17T17:04:59Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      }
+    },
+    {
       "repository_id": 1015796704,
       "name": "gocue",
       "url": "https://github.com/iSerganov/gocue",
@@ -3306,6 +3549,63 @@
         "source_license": "MIT",
         "discovered_at": "2026-12-05T15:42:49Z",
         "classification_version": "1.1.0"
+      }
+    },
+    {
+      "repository_id": 14510138,
+      "name": "Gogh",
+      "url": "https://github.com/Gogh-Co/Gogh",
+      "description": "Public GitHub software project in Developer Tools.",
+      "github_description": "",
+      "category": "Developer Tools",
+      "topics": [
+        "bash",
+        "color-scheme",
+        "gnome-terminal",
+        "iterm2",
+        "linux"
+      ],
+      "github_topics": [
+        "bash",
+        "color-scheme",
+        "gnome-terminal",
+        "iterm2",
+        "linux"
+      ],
+      "aip_tags": [
+        "bash",
+        "color-scheme",
+        "gnome-terminal",
+        "iterm2",
+        "linux"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-17T17:04:59Z",
+      "author_user_id": null,
+      "author_login": null,
+      "author_profile_url": null,
+      "stargazers_count": null,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": null,
+      "languages_bytes": null,
+      "archived": null,
+      "created_at": null,
+      "pushed_at": null,
+      "verification_status": "Discovered",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-17T17:04:59Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
       }
     },
     {

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-20T13:19:21Z",
+  "generated_at": "2026-12-20T13:23:40Z",
   "projects": [
     {
       "added_at": "2026-12-06T17:18:47Z",
@@ -67659,6 +67659,303 @@
         "python"
       ],
       "url": "https://github.com/shizhen-yi/agent-field-checks"
+    },
+    {
+      "added_at": "2026-12-17T17:04:59Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Developer Tools",
+      "description": "Public GitHub software project in Developer Tools.",
+      "name": "bash-powerline",
+      "owner_id": 22984,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-17T17:04:59Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      },
+      "repository_id": 11490604,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "bash",
+        "powerline",
+        "shell"
+      ],
+      "url": "https://github.com/riobard/bash-powerline",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-17T17:04:59Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "bashstrap",
+      "owner_id": 692762,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-17T17:04:59Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      },
+      "repository_id": 12419075,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "open-source"
+      ],
+      "url": "https://github.com/barryclark/bashstrap",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-17T17:04:59Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Developer Tools",
+      "description": "Public GitHub software project in Developer Tools.",
+      "name": "bullet-train.zsh",
+      "owner_id": 33044,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-17T17:04:59Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      },
+      "repository_id": 21528995,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "developer-tools"
+      ],
+      "url": "https://github.com/caiogondim/bullet-train.zsh",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-17T17:04:59Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "emojify",
+      "owner_id": 4957913,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-17T17:04:59Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      },
+      "repository_id": 39602644,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "open-source"
+      ],
+      "url": "https://github.com/mrowa44/emojify",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-17T17:04:59Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Developer Tools",
+      "description": "Public GitHub software project in Developer Tools.",
+      "name": "geometry",
+      "owner_id": 30869588,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-17T17:04:59Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      },
+      "repository_id": 56933990,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "geometry",
+        "prompt",
+        "shell",
+        "theme",
+        "zsh"
+      ],
+      "url": "https://github.com/geometry-zsh/geometry",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-17T17:04:59Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Developer Tools",
+      "description": "Public GitHub software project in Developer Tools.",
+      "name": "git-prompt",
+      "owner_id": 12983,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-17T17:04:59Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      },
+      "repository_id": 26676,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "developer-tools"
+      ],
+      "url": "https://github.com/lvv/git-prompt",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-17T17:04:59Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Developer Tools",
+      "description": "Public GitHub software project in Developer Tools.",
+      "name": "gittify",
+      "owner_id": 906106,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-17T17:04:59Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      },
+      "repository_id": 13535524,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "developer-tools"
+      ],
+      "url": "https://github.com/momeni/gittify",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-17T17:04:59Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Developer Tools",
+      "description": "Public GitHub software project in Developer Tools.",
+      "name": "Gogh",
+      "owner_id": 103956694,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-17T17:04:59Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      },
+      "repository_id": 14510138,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "bash",
+        "color-scheme",
+        "gnome-terminal",
+        "iterm2",
+        "linux"
+      ],
+      "url": "https://github.com/Gogh-Co/Gogh",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-17T17:04:59Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "liquidprompt",
+      "owner_id": 143748946,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-17T17:04:59Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      },
+      "repository_id": 5109468,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "bash",
+        "linux-shell",
+        "powerline",
+        "prompt",
+        "prompt-toolkit"
+      ],
+      "url": "https://github.com/liquidprompt/liquidprompt",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-17T17:04:59Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Data and Databases",
+      "description": "Public GitHub software project in Data and Databases.",
+      "name": "mysql-colorize",
+      "owner_id": 25201012,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-17T17:04:59Z",
+        "source_commit_sha": "cb355ae98ca6edc2d84de7e6376c7895066a65cb",
+        "source_file": "README.md",
+        "source_license": "CC0-1.0",
+        "source_repository": "alebcay/awesome-shell",
+        "source_url": "https://github.com/alebcay/awesome-shell"
+      },
+      "repository_id": 35941395,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "mysql",
+        "mysql-client",
+        "mysql-colorize",
+        "zsh"
+      ],
+      "url": "https://github.com/zpm-zsh/mysql-colorize",
+      "verification_status": "Discovered"
     }
   ]
 }
