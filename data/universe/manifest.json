@@ -1,23 +1,23 @@
 {
   "formatVersion": 1,
-  "catalogVersion": "2026-12-20T13:23:40Z",
-  "generatedAt": "2026-12-20T13:23:40Z",
-  "projectCount": 1033,
+  "catalogVersion": "2026-12-20T13:30:01Z",
+  "generatedAt": "2026-12-20T13:30:01Z",
+  "projectCount": 1043,
   "constellationCount": 18,
-  "connectionCount": 2161,
+  "connectionCount": 2187,
   "summary": {
-    "projectCount": 1033,
+    "projectCount": 1043,
     "constellationCount": 18,
-    "connectionCount": 2161,
+    "connectionCount": 2187,
     "minimumDegree": 1,
     "maximumDegree": 5,
-    "averageDegree": 4.184,
+    "averageDegree": 4.194,
     "isolatedCount": 0,
     "languageBytesCoverage": 985,
     "starCountCoverage": 1004,
     "topStarCount": 20,
-    "missingLanguageBytes": 48,
-    "missingStarCounts": 29
+    "missingLanguageBytes": 58,
+    "missingStarCounts": 39
   },
   "constellations": [
     {
@@ -51,7 +51,7 @@
         -19.892,
         88.448
       ],
-      "count": 94
+      "count": 97
     },
     {
       "name": "Design",
@@ -62,7 +62,7 @@
         172.166,
         -63.208
       ],
-      "count": 8
+      "count": 9
     },
     {
       "name": "Desktop Applications",
@@ -128,7 +128,7 @@
         -213.097,
         -72.314
       ],
-      "count": 130
+      "count": 131
     },
     {
       "name": "Mobile Applications",
@@ -172,7 +172,7 @@
         -20.505,
         221.354
       ],
-      "count": 336
+      "count": 341
     },
     {
       "name": "Productivity",
@@ -222,37 +222,37 @@
   "files": {
     "stars": {
       "path": "stars.json.gz.b64",
-      "bytes": 104508,
-      "sha256": "279dbf94ebc1a5a5131c831e56257d8ee1b6457be99c5358b6ac9932c36937bb",
+      "bytes": 105212,
+      "sha256": "545d2b91839a47284d7a5024cf0cedad5cb7d839c403753a86ec11223e17e1c9",
       "encoding": "base64+gzip",
-      "uncompressedBytes": 504346
+      "uncompressedBytes": 508527
     },
     "connections": {
       "path": "connections.json.gz.b64",
-      "bytes": 16956,
-      "sha256": "9309fc3bcd347a608058a355b886b4b3f7a379334daca6cb4b4831bd95aab629",
+      "bytes": 17192,
+      "sha256": "5ed462cdad266283741631066ded160d5452a757ac40e1f72b2500fc6de1b1f5",
       "encoding": "base64+gzip",
-      "uncompressedBytes": 35971
+      "uncompressedBytes": 36456
     },
     "history": {
       "path": "history.json",
-      "bytes": 14578,
-      "sha256": "f2533bcd14aca684009766cf5893185fb6e75de80d351417ed7c747d93d85426"
+      "bytes": 14666,
+      "sha256": "49c5fbf77b035e6f23d21251b337c7e55c053bc9ba3ba658c5ced87fb4c7eb62"
     },
     "catalogIndex": {
       "path": "../catalog/index.json",
       "bytes": 6680,
-      "sha256": "ca18ed96b4e1164f67bf7d6857bcc52656bbb3ae63011daa8f1dcf5ebb7e7163"
+      "sha256": "e6a39f567e43e538a1a7385b005458a53ce8d45f408249659aaf4a1cd214b399"
     }
   },
-  "initialDataBytes": 128144,
+  "initialDataBytes": 129084,
   "historySnapshotCount": 4,
   "historyAvailableFrom": "2026-12-12",
   "catalogShardCount": 18,
-  "catalogDetailBytes": 1970836,
+  "catalogDetailBytes": 1985867,
   "coordinateRule": "Stable ID/topic/category hash; stars and language weights never affect position.",
   "colorRule": "40% category + 60% byte-weighted GitHub Linguist languages in OKLab; missing byte data is reported and uses category color.",
   "luminosityRule": "Logarithmic GitHub star count; missing counts use minimum visible luminosity and are reported.",
-  "siteBytes": 16909025,
+  "siteBytes": 17079510,
   "siteBudgetState": "ok"
 }

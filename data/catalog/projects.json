@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-20T13:23:40Z",
+  "generated_at": "2026-12-20T13:30:01Z",
   "projects": [
     {
       "added_at": "2026-12-06T17:18:47Z",
@@ -67955,6 +67955,311 @@
         "zsh"
       ],
       "url": "https://github.com/zpm-zsh/mysql-colorize",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-19T17:39:57Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "tail",
+      "owner_id": 3280689,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-19T17:39:57Z",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_file": "README.md",
+        "source_license": "CC-BY-SA-4.0",
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java"
+      },
+      "repository_id": 246714603,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "java",
+        "tail-call-optimization",
+        "trampolines"
+      ],
+      "url": "https://github.com/nrktkt/tail",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-19T17:39:57Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "geode",
+      "owner_id": 47359,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-19T17:39:57Z",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_file": "README.md",
+        "source_license": "CC-BY-SA-4.0",
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java"
+      },
+      "repository_id": 34839383,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "apache",
+        "datagrid",
+        "geode"
+      ],
+      "url": "https://github.com/apache/geode",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-19T17:39:57Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Data and Databases",
+      "description": "Public GitHub software project in Data and Databases.",
+      "name": "zookeeper",
+      "owner_id": 47359,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-19T17:39:57Z",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_file": "README.md",
+        "source_license": "CC-BY-SA-4.0",
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java"
+      },
+      "repository_id": 160999,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "apache",
+        "configuration-management",
+        "consensus",
+        "coordination",
+        "database"
+      ],
+      "url": "https://github.com/apache/zookeeper",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-19T17:39:57Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Libraries and Frameworks",
+      "description": "Public GitHub software project in Libraries and Frameworks.",
+      "name": "AxonFramework",
+      "owner_id": 29336451,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-19T17:39:57Z",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_file": "README.md",
+        "source_license": "CC-BY-SA-4.0",
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java"
+      },
+      "repository_id": 2899580,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "cqrs",
+        "dcb",
+        "ddd",
+        "domain-driven-design",
+        "domaindrivendesign"
+      ],
+      "url": "https://github.com/AxonIQ/AxonFramework",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-19T17:39:57Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Data and Databases",
+      "description": "Public GitHub software project in Data and Databases.",
+      "name": "curator",
+      "owner_id": 47359,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-19T17:39:57Z",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_file": "README.md",
+        "source_license": "CC-BY-SA-4.0",
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java"
+      },
+      "repository_id": 17359057,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "consensus",
+        "curator",
+        "database",
+        "java",
+        "zookeeper"
+      ],
+      "url": "https://github.com/apache/curator",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-19T17:39:57Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Design",
+      "description": "Public GitHub software project in Design.",
+      "name": "dropwizard-circuitbreaker",
+      "owner_id": 6954433,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-19T17:39:57Z",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_file": "README.md",
+        "source_license": "CC-BY-SA-4.0",
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java"
+      },
+      "repository_id": 43739496,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "circuit-breaker",
+        "dropwizard"
+      ],
+      "url": "https://github.com/mtakaki/dropwizard-circuitbreaker",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-19T17:39:57Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "failsafe",
+      "owner_id": 53882029,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-19T17:39:57Z",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_file": "README.md",
+        "source_license": "CC-BY-SA-4.0",
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java"
+      },
+      "repository_id": 38279457,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "bulkhead",
+        "circuit-breaker",
+        "fallback",
+        "java",
+        "rate-limiter"
+      ],
+      "url": "https://github.com/failsafe-lib/failsafe",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-19T17:39:57Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "Fuse",
+      "owner_id": 22118418,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-19T17:39:57Z",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_file": "README.md",
+        "source_license": "CC-BY-SA-4.0",
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java"
+      },
+      "repository_id": 1354957326,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "open-source"
+      ],
+      "url": "https://github.com/FrodyGr/Fuse",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-19T17:39:57Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Data and Databases",
+      "description": "Public GitHub software project in Data and Databases.",
+      "name": "hazelcast",
+      "owner_id": 1453152,
+      "owner_type": "Organization",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-19T17:39:57Z",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_file": "README.md",
+        "source_license": "CC-BY-SA-4.0",
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java"
+      },
+      "repository_id": 3786237,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "big-data",
+        "caching",
+        "data-in-motion",
+        "data-insights",
+        "distributed"
+      ],
+      "url": "https://github.com/hazelcast/hazelcast",
+      "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-19T17:39:57Z",
+      "author_login": null,
+      "author_profile_url": null,
+      "author_user_id": null,
+      "category": "Other Software",
+      "description": "Public GitHub software project in Other Software.",
+      "name": "JGroups",
+      "owner_id": 457949,
+      "owner_type": "User",
+      "provenance": {
+        "classification_version": "1.1.7",
+        "discovered_at": "2026-12-19T17:39:57Z",
+        "source_commit_sha": "46bce2a6da3f11dc35bcc68dbf9473b2dc4f8ee0",
+        "source_file": "README.md",
+        "source_license": "CC-BY-SA-4.0",
+        "source_repository": "akullpp/awesome-java",
+        "source_url": "https://github.com/akullpp/awesome-java"
+      },
+      "repository_id": 1059430,
+      "source": "discovered",
+      "status": "active",
+      "topics": [
+        "open-source"
+      ],
+      "url": "https://github.com/belaban/JGroups",
       "verification_status": "Discovered"
     }
   ]
