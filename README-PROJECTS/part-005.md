@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [graphql-mesh](https://github.com/ardatan/graphql-mesh) — Libraries and Frameworks — 🕸️ GraphQL Federation Framework for any API services such as REST, OpenAPI, Swagger, SOAP, gRPC and more...
 - [graphql-orchestrator-java](https://github.com/graph-quilt/graphql-orchestrator-java) — Other Software — GraphQL Orchestrator stitches the schemas from multiple micro-services and orchestrates the graphql queries to these services accurately at runtime
 - [graphql-over-http](https://github.com/graphql/graphql-over-http) — Other Software — Working draft of "GraphQL over HTTP" specification
 - [graphql-scalars](https://github.com/graphql-hive/graphql-scalars) — Libraries and Frameworks — A library of custom GraphQL Scalars for creating precise type-safe GraphQL schemas.
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [jline3](https://github.com/jline/jline3) — Developer Tools — JLine is a Java library for handling console input.
 - [jmolecules](https://github.com/xmolecules/jmolecules) — Libraries and Frameworks — Libraries to help developers express architectural abstractions in Java code
 - [joda-beans](https://github.com/JodaOrg/joda-beans) — Libraries and Frameworks — Java library to provide an API for beans and properties.
-- [john](https://github.com/openwall/john) — Other Software — John the Ripper jumbo - advanced offline password cracker, which supports hundreds of hash and cipher types, and runs on many operating systems, CPUs, GPUs, and even some FPGAs

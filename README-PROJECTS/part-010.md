@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [swiftui-simplex-architecture](https://github.com/Ryu0118/swiftui-simplex-architecture) — Libraries and Frameworks — A Library of simple architecture that decouples state changes from SwiftUI's View
 - [system](https://github.com/danielsz/system) — Other Software — Reloaded components à la carte
 - [tablesaw](https://github.com/jtablesaw/tablesaw) — Artificial Intelligence — Java dataframe and visualization library
 - [tads-boilerplate](https://github.com/thomvaill/tads-boilerplate) — Other Software — Terraform + Ansible + Docker Swarm boilerplate = DevOps on :fire::fire::fire: \| Infrastructure as Code
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [wla-dx](https://github.com/vhelin/wla-dx) — Libraries and Frameworks — WLA DX - Yet Another ANSI C GB-Z80/Z80/Z80N/eZ80/6502/65C02/65CE02/65816/68000/6800/6801/6809/8008/8080/HUC6280/SPC-700/SuperFX/Cx4/SH-2/CP1610 Multi Platform Cross Assembler Package
 - [workflow](https://github.com/sogou/workflow) — Data and Databases — C++ Parallel Computing and Asynchronous Networking Framework
 - [wormhole4j](https://github.com/komamitsu/wormhole4j) — Other Software — High-performance ordered in-memory map for Java, supporting thread-safe concurrent access
-- [write-rnn-tensorflow](https://github.com/hardmaru/write-rnn-tensorflow) — Artificial Intelligence — Generative Handwriting using LSTM Mixture Density Network with TensorFlow

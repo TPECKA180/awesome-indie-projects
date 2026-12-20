@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T17:36:19Z",
+  "generated_at": "2026-12-20T13:19:21Z",
   "projects": [
     {
       "added_at": "2026-12-06T17:18:47Z",
@@ -67619,6 +67619,46 @@
         "obsidian-plugin"
       ],
       "url": "https://github.com/reddiana/AriadneNSD"
+    },
+    {
+      "added_at": "2026-12-20T13:19:21Z",
+      "author_login": "shizhen-yi",
+      "author_profile_url": "https://github.com/shizhen-yi",
+      "author_user_id": 268500967,
+      "category": "Artificial Intelligence",
+      "description": "Five local Python Agent Skills help check evidence, from missing files in a restored workspace to product claims that apply to a different SKU or market.",
+      "github_description": "",
+      "github_topics": [
+        "agent-skills",
+        "cli",
+        "data-validation",
+        "fact-checking",
+        "local-first",
+        "product-data",
+        "python",
+        "reproducibility"
+      ],
+      "languages": [
+        "CSS",
+        "HTML",
+        "JavaScript",
+        "Python"
+      ],
+      "license": {
+        "name": "MIT License",
+        "spdx_id": "MIT"
+      },
+      "name": "Agent Field Checks",
+      "repository_id": 1502994965,
+      "status": "active",
+      "topics": [
+        "agent-skills",
+        "cli",
+        "data-validation",
+        "local-first",
+        "python"
+      ],
+      "url": "https://github.com/shizhen-yi/agent-field-checks"
     }
   ]
 }

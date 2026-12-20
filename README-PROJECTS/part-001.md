@@ -15,6 +15,7 @@ Generated from `data/catalog/projects.json`.
 - [AegisFlow](https://github.com/saivedant169/AegisFlow) — Data and Databases — Local-first policy gateway for coding agents. Allow, review, or block MCP, shell, SQL, GitHub, and HTTP actions with scoped credentials and signed evidence.
 - [Aetheris](https://github.com/Colin4k1024/Aetheris) — Productivity — Execution runtime for intelligent agents with event-sourced, recoverable task orchestration.
 - [aflare](https://github.com/alib8b8/aflare) — Artificial Intelligence — Local-first automation Agent & deterministic workflow engine — the secure control layer between AI and your data. Data stays local. Connect your own LLM / files / notes / databases via Connector API. ReAct reasoning · DAG/WAL/Saga/idempoten
+- [Agent Field Checks](https://github.com/shizhen-yi/agent-field-checks) — Artificial Intelligence — Five local Python Agent Skills help check evidence, from missing files in a restored workspace to product claims that apply to a different SKU or market.
 - [agent-sdk-go](https://github.com/agenticenv/agent-sdk-go) — Libraries and Frameworks — Durable execution framework for AI agents in Go. Keeps agent state, tool calls, and execution loops resilient across process crashes.
 - [agents](https://github.com/wshobson/agents) — Developer Tools — Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCode, Antigravity CLI, GitHub Copilot, and Pi, written once in Markdown and adapted to each tool by generators with validation and evals.
 - [agentscope-java](https://github.com/agentscope-ai/agentscope-java) — Artificial Intelligence — Build distributed, production-grade, long-running agents.
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [bash-git-prompt](https://github.com/magicmonty/bash-git-prompt) — Developer Tools — An informative and fancy bash prompt for Git users
 - [bashhub-client](https://github.com/rcaloras/bashhub-client) — Developer Tools — :cloud: Bash history in the cloud. Indexed and searchable.
 - [bashmarks](https://github.com/huyng/bashmarks) — Developer Tools — Directory bookmarks for the shell
-- [bazel](https://github.com/bazelbuild/bazel) — Other Software — a fast, scalable, multi-language and extensible build system

@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [cwe\_checker](https://github.com/fkie-cad/cwe_checker) — Security and Privacy — cwe\_checker finds vulnerable patterns in binary executables
 - [CycleGAN\_Tensorlayer](https://github.com/luoxier/CycleGAN_Tensorlayer) — Other Software — Re-implement CycleGAN in Tensorlayer
 - [cynative](https://github.com/cynative/cynative) — Artificial Intelligence — Open-source AI agent framework for security engineering across AWS, GCP, Azure, Kubernetes, GitHub & GitLab: AI-powered security review, findings triage, detection and response.
 - [DAGAN](https://github.com/tensorlayer/DAGAN) — Artificial Intelligence — The implementation code for "DAGAN: Deep De-Aliasing Generative Adversarial Networks for Fast Compressed Sensing MRI Reconstruction"
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [flask-login](https://github.com/maxcountryman/flask-login) — Other Software — Flask user session management.
 - [flexy-pool](https://github.com/vladmihalcea/flexy-pool) — Data and Databases — FlexyPool adds metrics and failover strategies to a given Connection Pool, allowing it to resize on demand.
 - [flink](https://github.com/apache/flink) — Data and Databases — Apache Flink
-- [flyway](https://github.com/flyway/flyway) — Data and Databases — Flyway by Redgate • Database Migrations Made Easy.

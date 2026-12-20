@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [flyway](https://github.com/flyway/flyway) — Data and Databases — Flyway by Redgate • Database Migrations Made Easy.
 - [foxy](https://github.com/s-p-k/foxy) — Developer Tools — A simple script that handles bookmarks stored in a txt file.
 - [fpm](https://github.com/jordansissel/fpm) — Libraries and Frameworks — Effing package management! Build packages for multiple platforms (deb, rpm, etc) with great ease and sanity.
 - [fresco](https://github.com/meta/fresco) — Mobile Applications — An Android library for managing images and the memory they use.
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [graphql-jit](https://github.com/zalando-incubator/graphql-jit) — Other Software — GraphQL execution using a JIT compiler
 - [graphql-js](https://github.com/graphql/graphql-js) — Other Software — A reference implementation of GraphQL for JavaScript
 - [graphql-koa-scripts](https://github.com/ryanhs/graphql-koa-scripts) — Other Software — Apollo Graphql + Koa, just a simplified setup
-- [graphql-mesh](https://github.com/ardatan/graphql-mesh) — Libraries and Frameworks — 🕸️ GraphQL Federation Framework for any API services such as REST, OpenAPI, Swagger, SOAP, gRPC and more...

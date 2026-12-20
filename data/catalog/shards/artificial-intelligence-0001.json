@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T17:36:19Z",
+  "generated_at": "2026-12-20T13:19:21Z",
   "category": "Artificial Intelligence",
   "offset": 0,
-  "count": 104,
+  "count": 105,
   "projects": [
     {
       "repository_id": 110535597,
@@ -236,6 +236,62 @@
         "discovered_at": "2026-12-05T15:42:49Z",
         "classification_version": "1.1.0"
       }
+    },
+    {
+      "repository_id": 1502994965,
+      "name": "Agent Field Checks",
+      "url": "https://github.com/shizhen-yi/agent-field-checks",
+      "description": "Five local Python Agent Skills help check evidence, from missing files in a restored workspace to product claims that apply to a different SKU or market.",
+      "github_description": "",
+      "category": "Artificial Intelligence",
+      "topics": [
+        "agent-skills",
+        "cli",
+        "data-validation",
+        "local-first",
+        "python"
+      ],
+      "github_topics": [
+        "agent-skills",
+        "cli",
+        "data-validation",
+        "fact-checking",
+        "local-first",
+        "product-data",
+        "python",
+        "reproducibility"
+      ],
+      "aip_tags": [
+        "agent-skills",
+        "cli",
+        "data-validation",
+        "local-first",
+        "python"
+      ],
+      "languages": [
+        "CSS",
+        "HTML",
+        "JavaScript",
+        "Python"
+      ],
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License"
+      },
+      "status": "active",
+      "added_at": "2026-12-20T13:19:21Z",
+      "author_user_id": 268500967,
+      "author_login": "shizhen-yi",
+      "author_profile_url": "https://github.com/shizhen-yi",
+      "stargazers_count": null,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": null,
+      "languages_bytes": null,
+      "archived": null,
+      "created_at": null,
+      "pushed_at": null,
+      "verification_status": "Owner Verified"
     },
     {
       "repository_id": 1062297179,

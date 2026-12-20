@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [write-rnn-tensorflow](https://github.com/hardmaru/write-rnn-tensorflow) — Artificial Intelligence — Generative Handwriting using LSTM Mixture Density Network with TensorFlow
 - [xcprofiler](https://github.com/giginet/xcprofiler) — Developer Tools — :chart\_with\_upwards\_trend: CLI to profile compilation time of Swift project
 - [xiki](https://github.com/trogdoro/xiki) — Developer Tools — A shell console with GUI features
 - [xo](https://github.com/xojs/xo) — Other Software — ❤️ JavaScript/TypeScript linter (ESLint wrapper) with great defaults

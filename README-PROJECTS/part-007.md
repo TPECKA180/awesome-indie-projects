@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [microconfig](https://github.com/microconfig/microconfig) — Other Software — Modern tool for microservice configuration management
 - [migrationpilot](https://github.com/mickelsamuel/migrationpilot) — Data and Databases — PostgreSQL migration linter. Blocks unsafe migrations before merge: 112 rules, the real Postgres parser, lock analysis, auto-fix. CLI, GitHub Action, MCP.
 - [min](https://github.com/minbrowser/min) — Security and Privacy — A fast, minimal browser that protects your privacy
 - [mini.nvim](https://github.com/nvim-mini/mini.nvim) — Developer Tools — Library of 45+ independent Lua modules improving Neovim experience with minimal effort
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [pgbackweb](https://github.com/eduardolat/pgbackweb) — Data and Databases — 🐘 Effortless PostgreSQL backups with a user-friendly web interface! 🌐💾
 - [pgcli](https://github.com/dbcli/pgcli) — Data and Databases — Postgres CLI with autocompletion and syntax highlighting
 - [pghoard](https://github.com/Aiven-Open/pghoard) — Other Software — PostgreSQL® backup and restore service
-- [pglookout](https://github.com/Aiven-Open/pglookout) — Other Software — PostgreSQL replication monitoring and failover daemon

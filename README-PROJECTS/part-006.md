@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [john](https://github.com/openwall/john) — Other Software — John the Ripper jumbo - advanced offline password cracker, which supports hundreds of hash and cipher types, and runs on many operating systems, CPUs, GPUs, and even some FPGAs
 - [join-monster](https://github.com/join-monster/join-monster) — Data and Databases — A GraphQL to SQL query execution layer for query planning and batch data fetching.
 - [jollyday](https://github.com/focus-shift/jollyday) — Productivity — Jollyday - A worldwide public holidays library
 - [jOOQ](https://github.com/jOOQ/jOOQ) — Data and Databases — jOOQ is the best way to write SQL in Java
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [metasploit-framework](https://github.com/rapid7/metasploit-framework) — Libraries and Frameworks — Metasploit Framework
 - [mgba](https://github.com/mgba-emu/mgba) — Games — mGBA Game Boy Advance Emulator
 - [micro-graphql-react](https://github.com/arackaf/micro-graphql-react) — Other Software — Light and simple GraphQL React client with extensible, composable cache invalidation. Works with Suspense.
-- [microconfig](https://github.com/microconfig/microconfig) — Other Software — Modern tool for microservice configuration management
