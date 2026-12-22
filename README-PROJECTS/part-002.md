@@ -2,6 +2,9 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [bashhub-client](https://github.com/rcaloras/bashhub-client) — Developer Tools — :cloud: Bash history in the cloud. Indexed and searchable.
+- [bashmarks](https://github.com/huyng/bashmarks) — Developer Tools — Directory bookmarks for the shell
+- [bashstrap](https://github.com/barryclark/bashstrap) — Other Software — Public GitHub software project in Other Software.
 - [bazel](https://github.com/bazelbuild/bazel) — Other Software — a fast, scalable, multi-language and extensible build system
 - [bd](https://github.com/vigneshwaranr/bd) — Other Software — Quickly go back to a parent directory in linux instead of typing "cd ../../.." repeatedly
 - [bdr](https://github.com/2ndQuadrant/bdr) — Web Applications — Bi-Directional Multi-Master Replication (BDR) for PostgreSQL, deprecated, please visit 2ndQuadrant website for latest BDR3
@@ -26,6 +29,7 @@ Generated from `data/catalog/projects.json`.
 - [browsh](https://github.com/browsh-org/browsh) — Other Software — A fully-modern text-based browser, rendering to TTY and browsers
 - [buck2](https://github.com/meta/buck2) — Other Software — Build system, successor to Buck
 - [buku](https://github.com/jarun/buku) — Developer Tools — :bookmark: Personal mini-web in text
+- [bullet-train.zsh](https://github.com/caiogondim/bullet-train.zsh) — Developer Tools — Public GitHub software project in Developer Tools.
 - [byte-buddy](https://github.com/raphw/byte-buddy) — Other Software — Runtime code generation for the Java virtual machine.
 - [bytecode-viewer](https://github.com/Konloch/bytecode-viewer) — Mobile Applications — A Java 8+ Jar & Android APK Reverse Engineering Suite (Decompiler, Editor, Debugger & More)
 - [byteman](https://github.com/bytemanproject/byteman) — Other Software — Byteman Project main repo
@@ -98,7 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [CTF-Writeups](https://github.com/0e85dc6eaf/CTF-Writeups) — Security and Privacy — Writeups/solutions
 - [ctf-writeups](https://github.com/mzfr/ctf-writeups) — Security and Privacy — Writeups of Capture The Flag Competitions
 - [ctf-writeups](https://github.com/SababaSec/ctf-writeups) — Security and Privacy — Capture The Flag competition challenge write-ups
-- [ctf\_import](https://github.com/sciencemanx/ctf_import) — Security and Privacy — Run basic functions from stripped binaries cross platform
-- [CTF\_WRITEUPS](https://github.com/smokeleeteveryday/CTF_WRITEUPS) — Security and Privacy — CTF Writeups
-- [CTFd](https://github.com/CTFd/CTFd) — Security and Privacy — CTFs as you need them
-- [CTFWriteupScrapper](https://github.com/abdilahrf/CTFWriteupScrapper) — Web Applications — Website to Scrapping all writeup from http://ctftime.org/ and you can organize which to read first!

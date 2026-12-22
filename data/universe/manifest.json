@@ -1,23 +1,23 @@
 {
   "formatVersion": 1,
-  "catalogVersion": "2026-12-20T13:30:01Z",
-  "generatedAt": "2026-12-20T13:30:01Z",
-  "projectCount": 1043,
+  "catalogVersion": "2026-12-22T17:16:11Z",
+  "generatedAt": "2026-12-22T17:16:11Z",
+  "projectCount": 1044,
   "constellationCount": 18,
-  "connectionCount": 2187,
+  "connectionCount": 2190,
   "summary": {
-    "projectCount": 1043,
+    "projectCount": 1044,
     "constellationCount": 18,
-    "connectionCount": 2187,
+    "connectionCount": 2190,
     "minimumDegree": 1,
     "maximumDegree": 5,
-    "averageDegree": 4.194,
+    "averageDegree": 4.195,
     "isolatedCount": 0,
     "languageBytesCoverage": 985,
     "starCountCoverage": 1004,
     "topStarCount": 20,
-    "missingLanguageBytes": 58,
-    "missingStarCounts": 39
+    "missingLanguageBytes": 59,
+    "missingStarCounts": 40
   },
   "constellations": [
     {
@@ -150,7 +150,7 @@
         129.701,
         -161.942
       ],
-      "count": 13
+      "count": 14
     },
     {
       "name": "Operating Systems",
@@ -222,37 +222,37 @@
   "files": {
     "stars": {
       "path": "stars.json.gz.b64",
-      "bytes": 105212,
-      "sha256": "545d2b91839a47284d7a5024cf0cedad5cb7d839c403753a86ec11223e17e1c9",
+      "bytes": 105324,
+      "sha256": "12edb6f8e5a054caad5068f19741526c1206111753a96680389e214f74f7d242",
       "encoding": "base64+gzip",
-      "uncompressedBytes": 508527
+      "uncompressedBytes": 509008
     },
     "connections": {
       "path": "connections.json.gz.b64",
-      "bytes": 17192,
-      "sha256": "5ed462cdad266283741631066ded160d5452a757ac40e1f72b2500fc6de1b1f5",
+      "bytes": 17208,
+      "sha256": "fe3a4fd7395bd17b829ae768e45fe2e326a5c4e19a498957d21d3b217fde2709",
       "encoding": "base64+gzip",
-      "uncompressedBytes": 36456
+      "uncompressedBytes": 36502
     },
     "history": {
       "path": "history.json",
-      "bytes": 14666,
-      "sha256": "49c5fbf77b035e6f23d21251b337c7e55c053bc9ba3ba658c5ced87fb4c7eb62"
+      "bytes": 15865,
+      "sha256": "dac17d3283447989130f7965a632fd5e32b8a864d0770fcd13cec0bcb45c9a3b"
     },
     "catalogIndex": {
       "path": "../catalog/index.json",
       "bytes": 6680,
-      "sha256": "e6a39f567e43e538a1a7385b005458a53ce8d45f408249659aaf4a1cd214b399"
+      "sha256": "a9cc2713306e64e4d2917d2748daf19b636d5145da13d64bf4b8653e5e29952c"
     }
   },
-  "initialDataBytes": 129084,
-  "historySnapshotCount": 4,
+  "initialDataBytes": 129212,
+  "historySnapshotCount": 5,
   "historyAvailableFrom": "2026-12-12",
   "catalogShardCount": 18,
-  "catalogDetailBytes": 1985867,
+  "catalogDetailBytes": 1987332,
   "coordinateRule": "Stable ID/topic/category hash; stars and language weights never affect position.",
   "colorRule": "40% category + 60% byte-weighted GitHub Linguist languages in OKLab; missing byte data is reported and uses category color.",
   "luminosityRule": "Logarithmic GitHub star count; missing counts use minimum visible luminosity and are reported.",
-  "siteBytes": 17079510,
+  "siteBytes": 17291934,
   "siteBudgetState": "ok"
 }

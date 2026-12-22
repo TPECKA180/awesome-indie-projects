@@ -2,6 +2,22 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [jdbi](https://github.com/jdbi/jdbi) — Data and Databases — The Jdbi library provides convenient, idiomatic access to relational databases in Java and other JVM technologies such as Kotlin, Clojure or Scala.
+- [jedis](https://github.com/redis/jedis) — Other Software — Redis Java client
+- [jeff](https://github.com/abraithwaite/jeff) — Web Applications — 🍍Jeff provides the simplest way to manage web sessions in Go.
+- [jellybeans.vim](https://github.com/nanotech/jellybeans.vim) — Other Software — A colorful, dark color scheme for Vim.
+- [jetcache](https://github.com/alibaba/jetcache) — Libraries and Frameworks — JetCache is a Java cache framework.
+- [jetcd](https://github.com/etcd-io/jetcd) — Other Software — etcd java client
+- [jflex](https://github.com/jflex-de/jflex) — Other Software — The fast scanner generator for Java™ with full Unicode support
+- [jgit](https://github.com/eclipse-jgit/jgit) — Developer Tools — Public GitHub software project in Developer Tools.
+- [JGroups](https://github.com/belaban/JGroups) — Other Software — Public GitHub software project in Other Software.
+- [JHarmonizer](https://github.com/lemon-ant/JHarmonizer) — Developer Tools — Make Java source layout deterministic: reorder class members safely, keep accessors together, format java-source, and enforce style in CI.
+- [jib](https://github.com/GoogleContainerTools/jib) — Other Software — 🏗 Build container images for your Java applications.
+- [Jinq](https://github.com/my2iu/Jinq) — Other Software — LINQ-style queries for Java 8
+- [jkube](https://github.com/eclipse-jkube/jkube) — Other Software — Build and Deploy java applications on Kubernetes
+- [jline3](https://github.com/jline/jline3) — Developer Tools — JLine is a Java library for handling console input.
+- [jmolecules](https://github.com/xmolecules/jmolecules) — Libraries and Frameworks — Libraries to help developers express architectural abstractions in Java code
+- [joda-beans](https://github.com/JodaOrg/joda-beans) — Libraries and Frameworks — Java library to provide an API for beans and properties.
 - [john](https://github.com/openwall/john) — Other Software — John the Ripper jumbo - advanced offline password cracker, which supports hundreds of hash and cipher types, and runs on many operating systems, CPUs, GPUs, and even some FPGAs
 - [join-monster](https://github.com/join-monster/join-monster) — Data and Databases — A GraphQL to SQL query execution layer for query planning and batch data fetching.
 - [jollyday](https://github.com/focus-shift/jollyday) — Productivity — Jollyday - A worldwide public holidays library
@@ -20,6 +36,7 @@ Generated from `data/catalog/projects.json`.
 - [jwx](https://github.com/lestrrat-go/jwx) — Security and Privacy — Complete implementation of JWx (Javascript Object Signing and Encryption/JOSE) technologies for Go. #golang #jwt #jws #jwk #jwe
 - [k](https://github.com/supercrabtree/k) — Other Software — k is the new l, yo
 - [k](https://github.com/lingtalfi/k) — Other Software — K get kool aliases (and more) working with a simple one-liner.
+- [K-Shorts Studio](https://github.com/lsszz2100/kshorts-studio) — Multimedia — Open-source Windows desktop app that turns a topic into a Korean AI short with script, voice, subtitles and BGM.
 - [kaconf](https://github.com/mariomac/kaconf) — Other Software — KickAss Configuration. An annotation-based configuration system for Java and Kotlin
 - [KafClaw](https://github.com/KafClaw/KafClaw) — Artificial Intelligence — 🦾 Ultra-compact agent framework for Kafka in Go. Operate a distributed swarm.
 - [Kap](https://github.com/wulkano/Kap) — Desktop Applications — An open-source screen recorder built with web technology
@@ -55,6 +72,7 @@ Generated from `data/catalog/projects.json`.
 - [librectf](https://github.com/easyctf/librectf) — Security and Privacy — CTF in a box. Minimal setup required. (not production-ready yet)
 - [light-4j](https://github.com/networknt/light-4j) — Libraries and Frameworks — A fast, lightweight and more productive microservices framework
 - [liquibase](https://github.com/liquibase/liquibase) — Data and Databases — Main Liquibase Source
+- [liquidprompt](https://github.com/liquidprompt/liquidprompt) — Other Software — Public GitHub software project in Other Software.
 - [liter-llm](https://github.com/xberg-io/liter-llm) — Artificial Intelligence — One API for every LLM: 170+ providers through one client, with a Rust core and native bindings for every major language.
 - [litho](https://github.com/meta/litho) — Mobile Applications — A declarative framework for building efficient UIs on Android.
 - [living-planet](https://github.com/TPECKA180/living-planet) — Artificial Intelligence — Живая планета — локальная AI-стратегия: государства, экономика, дипломатия и войны через подключение модели в папке models. Сайт с трансляцией : https://living-planet-global-observatory.branchingdragonfly2.chatgpt.site/
@@ -84,21 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [markdownlint](https://github.com/DavidAnson/markdownlint) — Other Software — A Node.js style checker and lint tool for Markdown/CommonMark files.
 - [marker](https://github.com/pindexis/marker) — Other Software — The terminal command palette
 - [markright](https://github.com/dvcrn/markright) — Developer Tools — ➡ Tauri powered markdown editor with live preview
-- [masscan](https://github.com/robertdavidgraham/masscan) — Other Software — TCP port scanner, spews SYN packets asynchronously, scanning entire Internet in under 5 minutes.
-- [material-components-android](https://github.com/material-components/material-components-android) — Mobile Applications — \[MAINTENANCE MODE\] Modular and customizable Material Design UI components for Android
-- [MaterialDrawer](https://github.com/mikepenz/MaterialDrawer) — Mobile Applications — The flexible, easy to use, all in one drawer library for your Android project. Now brand new with material 2 design.
-- [materialshell](https://github.com/carloscuesta/materialshell) — Developer Tools — A material design theme for your terminal. ✨
-- [maven](https://github.com/apache/maven) — Other Software — Apache Maven core
-- [maven-wrapper](https://github.com/apache/maven-wrapper) — Other Software — Apache Maven Wrapper
-- [mcfly](https://github.com/cantino/mcfly) — Developer Tools — Fly through your shell history. Great Scott!
-- [mcp-go](https://github.com/mark3labs/mcp-go) — Artificial Intelligence — A Go implementation of the Model Context Protocol (MCP), enabling seamless integration between LLM applications and external data sources and tools.
-- [mealybug-tearoom-tests](https://github.com/mattcurrie/mealybug-tearoom-tests) — Games — 🪲☕️ Game Boy emulator test ROMs
-- [media](https://github.com/androidx/media) — Mobile Applications — Jetpack Media3 support libraries for media use cases, including ExoPlayer, an extensible media player for Android
-- [medis](https://github.com/luin/medis) — Desktop Applications — 💻 Medis is a beautiful, easy-to-use Mac database management application for Redis.
-- [melange](https://github.com/pthm/melange) — Data and Databases — OpenFGA-to-PostgreSQL authorization compiler. Generates specialized SQL functions from .fga schemas that query your existing tables. Zero sync, always consistent.
-- [mellivora](https://github.com/Nakiami/mellivora) — Security and Privacy — Mellivora is a CTF engine written in PHP
-- [memn2n](https://github.com/domluna/memn2n) — Artificial Intelligence — End-To-End Memory Network using Tensorflow
-- [mercurius](https://github.com/mercurius-js/mercurius) — Other Software — Implement GraphQL servers and gateways with Fastify
-- [metasploit-framework](https://github.com/rapid7/metasploit-framework) — Libraries and Frameworks — Metasploit Framework
-- [mgba](https://github.com/mgba-emu/mgba) — Games — mGBA Game Boy Advance Emulator
-- [micro-graphql-react](https://github.com/arackaf/micro-graphql-react) — Other Software — Light and simple GraphQL React client with extensible, composable cache invalidation. Works with Suspense.

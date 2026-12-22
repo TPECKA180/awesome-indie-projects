@@ -2,6 +2,24 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [masscan](https://github.com/robertdavidgraham/masscan) — Other Software — TCP port scanner, spews SYN packets asynchronously, scanning entire Internet in under 5 minutes.
+- [material-components-android](https://github.com/material-components/material-components-android) — Mobile Applications — \[MAINTENANCE MODE\] Modular and customizable Material Design UI components for Android
+- [MaterialDrawer](https://github.com/mikepenz/MaterialDrawer) — Mobile Applications — The flexible, easy to use, all in one drawer library for your Android project. Now brand new with material 2 design.
+- [materialshell](https://github.com/carloscuesta/materialshell) — Developer Tools — A material design theme for your terminal. ✨
+- [maven](https://github.com/apache/maven) — Other Software — Apache Maven core
+- [maven-wrapper](https://github.com/apache/maven-wrapper) — Other Software — Apache Maven Wrapper
+- [mcfly](https://github.com/cantino/mcfly) — Developer Tools — Fly through your shell history. Great Scott!
+- [mcp-go](https://github.com/mark3labs/mcp-go) — Artificial Intelligence — A Go implementation of the Model Context Protocol (MCP), enabling seamless integration between LLM applications and external data sources and tools.
+- [mealybug-tearoom-tests](https://github.com/mattcurrie/mealybug-tearoom-tests) — Games — 🪲☕️ Game Boy emulator test ROMs
+- [media](https://github.com/androidx/media) — Mobile Applications — Jetpack Media3 support libraries for media use cases, including ExoPlayer, an extensible media player for Android
+- [medis](https://github.com/luin/medis) — Desktop Applications — 💻 Medis is a beautiful, easy-to-use Mac database management application for Redis.
+- [melange](https://github.com/pthm/melange) — Data and Databases — OpenFGA-to-PostgreSQL authorization compiler. Generates specialized SQL functions from .fga schemas that query your existing tables. Zero sync, always consistent.
+- [mellivora](https://github.com/Nakiami/mellivora) — Security and Privacy — Mellivora is a CTF engine written in PHP
+- [memn2n](https://github.com/domluna/memn2n) — Artificial Intelligence — End-To-End Memory Network using Tensorflow
+- [mercurius](https://github.com/mercurius-js/mercurius) — Other Software — Implement GraphQL servers and gateways with Fastify
+- [metasploit-framework](https://github.com/rapid7/metasploit-framework) — Libraries and Frameworks — Metasploit Framework
+- [mgba](https://github.com/mgba-emu/mgba) — Games — mGBA Game Boy Advance Emulator
+- [micro-graphql-react](https://github.com/arackaf/micro-graphql-react) — Other Software — Light and simple GraphQL React client with extensible, composable cache invalidation. Works with Suspense.
 - [microconfig](https://github.com/microconfig/microconfig) — Other Software — Modern tool for microservice configuration management
 - [migrationpilot](https://github.com/mickelsamuel/migrationpilot) — Data and Databases — PostgreSQL migration linter. Blocks unsafe migrations before merge: 112 rules, the real Postgres parser, lock analysis, auto-fix. CLI, GitHub Action, MCP.
 - [min](https://github.com/minbrowser/min) — Security and Privacy — A fast, minimal browser that protects your privacy
@@ -29,6 +47,7 @@ Generated from `data/catalog/projects.json`.
 - [murex](https://github.com/lmorg/murex) — Developer Tools — A smarter shell and scripting environment with advanced features designed for usability, safety and productivity (eg smarter DevOps tooling)
 - [music-theory](https://github.com/go-music-theory/music-theory) — Multimedia — Go models of Note, Scale, Chord and Key
 - [MutabilityDetector](https://github.com/MutabilityDetector/MutabilityDetector) — Other Software — Lightweight analysis tool for detecting mutability in Java classes
+- [mysql-colorize](https://github.com/zpm-zsh/mysql-colorize) — Data and Databases — Public GitHub software project in Data and Databases.
 - [navi](https://github.com/denisidoro/navi) — Developer Tools — An interactive cheatsheet tool for the command-line
 - [NekoCart-GB](https://github.com/zephray/NekoCart-GB) — Other Software — Open-source Gameboy Flash Cartridge using an Xilinx CPLD as MBC
 - [neural-style](https://github.com/anishathalye/neural-style) — Artificial Intelligence — Neural style in TensorFlow! 🎨
@@ -83,22 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [papercolor-theme](https://github.com/NLKNguyen/papercolor-theme) — Design — :art: Light & Dark Vim color schemes inspired by Google's Material Design
 - [paq-nvim](https://github.com/savq/paq-nvim) — Developer Tools — 🌚 Neovim package manager
 - [patator](https://github.com/lanjelot/patator) — Design — Patator is a multi-purpose brute-forcer, with a modular design and a flexible usage.
-- [PathPicker](https://github.com/meta/PathPicker) — Developer Tools — PathPicker accepts a wide range of input -- output from git commands, grep results, searches -- pretty much anything. After parsing the input, PathPicker presents you with a nice UI to select which files you're interested in. After that you
-- [patroni](https://github.com/patroni/patroni) — Other Software — A template for PostgreSQL High Availability with Etcd, Consul, ZooKeeper, or Kubernetes
-- [pckr.nvim](https://github.com/lewis6991/pckr.nvim) — Developer Tools — Spiritual successor of https://github.com/wbthomason/packer.nvim
-- [pcollections](https://github.com/hrldcpr/pcollections) — Libraries and Frameworks — A Persistent Java Collections Library
-- [pdd](https://github.com/jarun/pdd) — Developer Tools — :date: Tiny date, time diff calculator with piggybacked timers
-- [pear](https://github.com/holepunchto/pear) — Developer Tools — Peer-to-Peer (P2P) Install & Deploy CLI
-- [peda](https://github.com/longld/peda) — Other Software — PEDA - Python Exploit Development Assistance for GDB
-- [peewee](https://github.com/coleifer/peewee) — Data and Databases — a small, expressive orm -- supports postgresql, mysql, sqlite, now with asyncio
-- [percol](https://github.com/mooz/percol) — Developer Tools — adds flavor of interactive filtering to the traditional pipe concept of UNIX shell
-- [pg-backups-to-s3](https://github.com/Saicheg/pg-backups-to-s3) — Other Software — Small tool to create your postgresql backups on regular bases and upload them to S3
-- [pg-schema-diff](https://github.com/stripe/pg-schema-diff) — Data and Databases — Go library for diffing Postgres schemas and generating SQL migrations
-- [pg-status](https://github.com/krylosov-aa/pg-status) — Data and Databases — A microservice (sidecar) that helps instantly determine the status of your PostgreSQL hosts including whether they are alive, which one is the master, which ones are replicas, and how far each replica is lagging behind the master.
-- [pg\_auto\_failover](https://github.com/hapostgres/pg_auto_failover) — Data and Databases — Postgres extension and service for automated failover and high-availability
-- [pg\_back](https://github.com/orgrim/pg_back) — Other Software — Simple backup tool for PostgreSQL
-- [pg\_probackup](https://github.com/postgrespro/pg_probackup) — Other Software — Backup and recovery manager for PostgreSQL
-- [pgbackup-sidecar](https://github.com/Musab520/pgbackup-sidecar) — Other Software — Public GitHub software project in Other Software.
-- [pgbackweb](https://github.com/eduardolat/pgbackweb) — Data and Databases — 🐘 Effortless PostgreSQL backups with a user-friendly web interface! 🌐💾
-- [pgcli](https://github.com/dbcli/pgcli) — Data and Databases — Postgres CLI with autocompletion and syntax highlighting
-- [pghoard](https://github.com/Aiven-Open/pghoard) — Other Software — PostgreSQL® backup and restore service

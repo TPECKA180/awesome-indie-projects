@@ -2,6 +2,26 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [vscode-language-babel](https://github.com/michaelgmcd/vscode-language-babel) — Developer Tools — VSCode syntax highlighting for today's JavaScript
+- [vscode-recipes](https://github.com/microsoft/vscode-recipes) — Developer Tools — Public GitHub software project in Developer Tools.
+- [vue](https://github.com/vuejs/vue) — Web Applications — This is the repo for Vue 2. For Vue 3, go to https://github.com/vuejs/core
+- [vue-i18n](https://github.com/intlify/vue-i18n) — Libraries and Frameworks — Vue I18n for Vue 3
+- [w3af](https://github.com/andresriancho/w3af) — Security and Privacy — w3af: web application attack and audit framework, the open source web vulnerability scanner.
+- [wal](https://github.com/dylanaraps/wal) — Other Software — 🎨 Generate and change colorschemes on the fly. Deprecated, use pywal instead. --\>
+- [wal-e](https://github.com/wal-e/wal-e) — Data and Databases — Continuous Archiving for Postgres
+- [wal-g](https://github.com/wal-g/wal-g) — Data and Databases — Archival and Restoration for databases in the Cloud
+- [wangle](https://github.com/meta/wangle) — Libraries and Frameworks — Wangle is a framework providing a set of common client/server abstractions for building services in a consistent, modular, and composable way.
+- [Weakly\_detector](https://github.com/jazzsaxmafia/Weakly_detector) — Artificial Intelligence — Tensorflow implementation of "Learning Deep Features for Discriminative Localization"
+- [web-researcher-mcp](https://github.com/zoharbabin/web-researcher-mcp) — Artificial Intelligence — Search the web and primary sources, read full pages, and check every citation. MCP server for Claude, Cursor, Codex and more. Runs on your machine.
+- [web3j](https://github.com/LFDT-web3j/web3j) — Mobile Applications — Lightweight Java and Android library for integration with Ethereum clients
+- [webtorrent-desktop](https://github.com/webtorrent/webtorrent-desktop) — Desktop Applications — ❤️ Streaming torrent app for Mac, Windows, and Linux
+- [wemux](https://github.com/zolrath/wemux) — Other Software — Multi-User Tmux Made Easy
+- [wenyan-lang-vscode](https://github.com/antfu/wenyan-lang-vscode) — Developer Tools — 文言 Wenyan Lang for VS Code
+- [wiredoctor](https://github.com/ddsha441981/wiredoctor) — Other Software — 🩺 Zero-intrusion runtime diagnostic and architectural analyzer for Spring Boot. Automatically detects cyclic dependencies, proxy overheads, and startup bottlenecks with an interactive physics-based HTML dashboard.
+- [wiz](https://github.com/wiz-lang/wiz) — Other Software — A high-level assembly language for writing homebrew software and games on retro console platforms.
+- [wla-dx](https://github.com/vhelin/wla-dx) — Libraries and Frameworks — WLA DX - Yet Another ANSI C GB-Z80/Z80/Z80N/eZ80/6502/65C02/65CE02/65816/68000/6800/6801/6809/8008/8080/HUC6280/SPC-700/SuperFX/Cx4/SH-2/CP1610 Multi Platform Cross Assembler Package
+- [workflow](https://github.com/sogou/workflow) — Data and Databases — C++ Parallel Computing and Asynchronous Networking Framework
+- [wormhole4j](https://github.com/komamitsu/wormhole4j) — Other Software — High-performance ordered in-memory map for Java, supporting thread-safe concurrent access
 - [write-rnn-tensorflow](https://github.com/hardmaru/write-rnn-tensorflow) — Artificial Intelligence — Generative Handwriting using LSTM Mixture Density Network with TensorFlow
 - [xcprofiler](https://github.com/giginet/xcprofiler) — Developer Tools — :chart\_with\_upwards\_trend: CLI to profile compilation time of Swift project
 - [xiki](https://github.com/trogdoro/xiki) — Developer Tools — A shell console with GUI features
@@ -22,6 +42,7 @@ Generated from `data/catalog/projects.json`.
 - [zitadel](https://github.com/zitadel/zitadel) — Other Software — ZITADEL - Identity infrastructure, simplified for you.
 - [zodql](https://github.com/mattiasahlsen/zodql) — Libraries and Frameworks — Generate GraphQL queries directly from decorated Zod schemas — no code generation, no duplicate types. Annotate your Zod schemas with GraphQL metadata (variables, arguments, aliases, fragments, and more) and let the library derive fully-for
 - [Zolang](https://github.com/Zolang/Zolang) — Other Software — A programming language for generating code for multiple platforms
+- [zookeeper](https://github.com/apache/zookeeper) — Data and Databases — Public GitHub software project in Data and Databases.
 - [zoxide](https://github.com/ajeetdsouza/zoxide) — Developer Tools — A smarter cd command. Supports all major shells.
 - [zpyi](https://github.com/sakshamsharma/zpyi) — Developer Tools — The power of python in your Zsh - Unobtrusive and easy python scripting in shell
 - [zsteg](https://github.com/zed-0xff/zsteg) — Data and Databases — detect stegano-hidden data in PNG & BMP

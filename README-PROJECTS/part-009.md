@@ -2,6 +2,25 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [roseau](https://github.com/alien-tools/roseau) — Libraries and Frameworks — Fast and accurate API breaking change and compatibility analysis of Java libraries.
+- [routex](https://github.com/Ad3bay0c/routex) — Artificial Intelligence — Lightweight AI agent runtime for Go. Define multi-agent crews in YAML, run them with goroutines and channels, and let the runtime handle scheduling, parallelism, retries, and observability — without leaving the Go ecosystem.
+- [rpcx](https://github.com/smallnest/rpcx) — Libraries and Frameworks — Best microservices framework in Go, like alibaba Dubbo, but with more features, Scale easily. Try it. Test it. If you feel it's better, use it! 𝐉𝐚𝐯𝐚有𝐝𝐮𝐛𝐛𝐨, 𝐆𝐨𝐥𝐚𝐧𝐠有𝐫𝐩𝐜𝐱! build for cloud!
+- [RR4J](https://github.com/Kartikvk1996/RR4J) — Other Software — Public GitHub software project in Other Software.
+- [RsaCtfTool](https://github.com/RsaCtfTool/RsaCtfTool) — Security and Privacy — RSA attack tool (mainly for ctf) - retrieve private key from weak public key and/or uncipher data
+- [rsatool](https://github.com/ius/rsatool) — Other Software — rsatool can be used to calculate RSA and RSA-CRT parameters
+- [rtc3test](https://github.com/aaaaaa123456789/rtc3test) — Games — MBC3 RTC test for Game Boy flash carts and emulators
+- [run-book-template](https://github.com/SkeltonThatcher/run-book-template) — Other Software — Run Book / Operations Manual template for modern software systems
+- [runner](https://github.com/actions/runner) — Other Software — The Runner for GitHub Actions :rocket:
+- [runner-images](https://github.com/actions/runner-images) — Other Software — GitHub Actions runner images
+- [rust-gb](https://github.com/zlfn/rust-gb) — Hardware and Embedded — Write Game Boy programs in Rust
+- [sabiql](https://github.com/riii111/sabiql) — Data and Databases — Fast, safe-by-design, Vim-first TUI for PostgreSQL, MySQL, and SQLite, built in Rust.
+- [SameBoy](https://github.com/LIJI32/SameBoy) — Games — Game Boy and Game Boy Color emulator written in C
+- [SameSuite](https://github.com/LIJI32/SameSuite) — Games — A suite of Game Boy tests, used for hardware research and emulator testing
+- [scalecube-services](https://github.com/scalecube/scalecube-services) — Libraries and Frameworks — Microservices library - scalecube-services is a high throughput, low latency reactive microservices library built to scale. It features: API-Gateways, service-discovery, service-load-balancing, the architecture supports plug-and-play servic
+- [SchemaCrawler](https://github.com/schemacrawler/SchemaCrawler) — Data and Databases — Free database schema discovery and comprehension tool
+- [schemaspy](https://github.com/schemaspy/schemaspy) — Data and Databases — Database documentation built easy
+- [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) — Science — Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use validated skills plus 100+ scientific databases covering biology, chemistry, medicine, and drug discove
+- [scorebot](https://github.com/legitbs/scorebot) — Other Software — Public GitHub software project in Other Software.
 - [scotty](https://github.com/scotty-web/scotty) — Web Applications — Haskell web framework inspired by Ruby's Sinatra, using WAI and Warp (Official Repository)
 - [screenpipe](https://github.com/screenpipe/screenpipe) — Artificial Intelligence — YC (S26) \| Screenpipe finds the work worth automating \| Continuously record computer work locally, discover recurring workflows, and hand the result to any agent you already use.
 - [scriptella-etl](https://github.com/scriptella/scriptella-etl) — Data and Databases — Lightweight, open-source Java ETL and script execution tool for data integration, database migration, and SQL automation using simple XML configuration.
@@ -83,22 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [stegextract](https://github.com/evyatarmeged/stegextract) — Security and Privacy — Detect hidden files and text in images
 - [stolon](https://github.com/sorintlab/stolon) — Other Software — PostgreSQL cloud native High Availability and more.
 - [Store](https://github.com/MobileNativeFoundation/Store) — Data and Databases — A library for reading and writing data that lives in network, disk, and memory.
-- [store.nvim](https://github.com/alex-popov-tech/store.nvim) — Developer Tools — 🤖 6200+ neovim plugins database with automatic installation! 🚀
-- [storm](https://github.com/apache/storm) — Other Software — Apache Storm
-- [storm](https://github.com/stanford-oval/storm) — Artificial Intelligence — An LLM-powered knowledge curation system that researches a topic and generates a full-length report with citations.
-- [Sudocabulary](https://github.com/badarsh2/Sudocabulary) — Other Software — Vocabulary on your terminal
-- [super\_lazy.nvim](https://github.com/cosmicbuffalo/super_lazy.nvim) — Other Software — Extension for lazy.nvim to enable management of multiple lockfiles across multiple configuration repos
-- [supercov](https://github.com/supercorp-ai/supercov) — Security and Privacy — Free, open-source coverage for coding agents: finds the lines your tests miss, per test, with branch and MC/DC
-- [svelte-apollo](https://github.com/timhall/svelte-apollo) — Other Software — Svelte integration for Apollo GraphQL
-- [SVGameBoy](https://github.com/kitsuneh/SVGameBoy) — Games — A systemVerilog implementation of Game Boy on DE1-SoC
-- [swift](https://github.com/airbnb/swift) — Mobile Applications — Airbnb's Swift Style Guide
-- [swift-colab](https://github.com/philipturner/swift-colab) — Operating Systems — Swift kernel for Google Colaboratory
-- [swift-composable-architecture](https://github.com/pointfreeco/swift-composable-architecture) — Libraries and Frameworks — A library for building applications in a consistent and understandable way, with composition, testing, and ergonomics in mind.
-- [swift-mode](https://github.com/swift-emacs/swift-mode) — Other Software — Emacs support for Apple's Swift programming language.
-- [swift-module-template](https://github.com/fulldecent/swift-module-template) — Mobile Applications — An opinionated starting point for awesome, reusable Swift 6 modules
-- [swift-package-manager](https://github.com/swiftlang/swift-package-manager) — Libraries and Frameworks — The Package Manager for the Swift Programming Language
-- [swift-tips](https://github.com/vincent-pradeilles/swift-tips) — Other Software — A collection useful tips for the Swift language
-- [swift.vim](https://github.com/keith/swift.vim) — Other Software — Vim runtime files for Swift
-- [SwiftGuide](https://github.com/ipader/SwiftGuide) — Other Software — Swift Featured Projects in brain Mapping
-- [swiftly](https://github.com/swiftlang/swiftly) — Other Software — A Swift toolchain installer and manager, written in Swift.
-- [swiftui-atom-properties](https://github.com/ra1028/swiftui-atom-properties) — Other Software — ⚛️ Atomic approach state management and dependency injection for SwiftUI

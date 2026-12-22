@@ -2,6 +2,20 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [gracker](https://github.com/Samuirai/gracker) — Other Software — WebEngineering Project
+- [gradle](https://github.com/gradle/gradle) — Other Software — Adaptable, fast automation for all
+- [graffle](https://github.com/graffle-js/graffle) — Other Software — Simple GraphQL Client for JavaScript. Minimal. Extensible. Type Safe. Runs everywhere.
+- [graphql-ably-pubsub](https://github.com/ably-labs/graphql-ably-pubsub) — Other Software — Public GitHub software project in Other Software.
+- [graphql-api-koa](https://github.com/jaydenseric/graphql-api-koa) — Libraries and Frameworks — GraphQL execution and error handling middleware written from scratch for Koa.
+- [graphql-apis](https://github.com/APIs-guru/graphql-apis) — Libraries and Frameworks — 📜 A collective list of public GraphQL APIs
+- [graphql-bookshelf](https://github.com/brysgo/graphql-bookshelf) — Other Software — Some help defining GraphQL schema around BookshelfJS models
+- [graphql-code-generator](https://github.com/dotansimha/graphql-code-generator) — Mobile Applications — A tool for generating code based on a GraphQL schema and GraphQL operations (query/mutation/subscription), with flexible support for custom plugins.
+- [graphql-helix](https://github.com/contra/graphql-helix) — Other Software — A highly evolved GraphQL HTTP Server 🧬
+- [graphql-hooks](https://github.com/nearform/graphql-hooks) — Other Software — 🎣 Minimal hooks-first GraphQL client
+- [graphql-java-kickstart-federation-example](https://github.com/setchy/graphql-java-kickstart-federation-example) — Other Software — A GraphQL Java Kickstart federation example, ported from netflix/dgs-federation-example.
+- [graphql-jit](https://github.com/zalando-incubator/graphql-jit) — Other Software — GraphQL execution using a JIT compiler
+- [graphql-js](https://github.com/graphql/graphql-js) — Other Software — A reference implementation of GraphQL for JavaScript
+- [graphql-koa-scripts](https://github.com/ryanhs/graphql-koa-scripts) — Other Software — Apollo Graphql + Koa, just a simplified setup
 - [graphql-mesh](https://github.com/ardatan/graphql-mesh) — Libraries and Frameworks — 🕸️ GraphQL Federation Framework for any API services such as REST, OpenAPI, Swagger, SOAP, gRPC and more...
 - [graphql-orchestrator-java](https://github.com/graph-quilt/graphql-orchestrator-java) — Other Software — GraphQL Orchestrator stitches the schemas from multiple micro-services and orchestrates the graphql queries to these services accurately at runtime
 - [graphql-over-http](https://github.com/graphql/graphql-over-http) — Other Software — Working draft of "GraphQL over HTTP" specification
@@ -27,6 +41,7 @@ Generated from `data/catalog/projects.json`.
 - [hash-smith](https://github.com/bluuewhale/hash-smith) — Other Software — Fast & memory efficient hash tables for Java
 - [hash\_extender](https://github.com/iagox86/hash_extender) — Other Software — Public GitHub software project in Other Software.
 - [haze](https://github.com/chrisbanes/haze) — Other Software — Background blurring for Compose Multiplatform / Jetpack Compose
+- [hazelcast](https://github.com/hazelcast/hazelcast) — Data and Databases — Public GitHub software project in Data and Databases.
 - [hello-world-javascript-action](https://github.com/actions/hello-world-javascript-action) — Other Software — A template to demonstrate how to build a JavaScript action.
 - [Herd](https://github.com/russss/Herd) — Operating Systems — A single-command bittorrent distribution system, based on Twitter's Murder
 - [hhighlighter](https://github.com/paoloantinori/hhighlighter) — Other Software — A command line tool to highlight terms
@@ -87,18 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [jcommander](https://github.com/cbeust/jcommander) — Libraries and Frameworks — Command line parsing framework for Java
 - [Jctx](https://github.com/Shashwat-Gupta57/Jctx) — Developer Tools — Public GitHub software project in Developer Tools.
 - [JDA](https://github.com/discord-jda/JDA) — Libraries and Frameworks — Java wrapper for the popular chat & VOIP service: Discord https://discord.com
-- [jdbi](https://github.com/jdbi/jdbi) — Data and Databases — The Jdbi library provides convenient, idiomatic access to relational databases in Java and other JVM technologies such as Kotlin, Clojure or Scala.
-- [jedis](https://github.com/redis/jedis) — Other Software — Redis Java client
-- [jeff](https://github.com/abraithwaite/jeff) — Web Applications — 🍍Jeff provides the simplest way to manage web sessions in Go.
-- [jellybeans.vim](https://github.com/nanotech/jellybeans.vim) — Other Software — A colorful, dark color scheme for Vim.
-- [jetcache](https://github.com/alibaba/jetcache) — Libraries and Frameworks — JetCache is a Java cache framework.
-- [jetcd](https://github.com/etcd-io/jetcd) — Other Software — etcd java client
-- [jflex](https://github.com/jflex-de/jflex) — Other Software — The fast scanner generator for Java™ with full Unicode support
-- [jgit](https://github.com/eclipse-jgit/jgit) — Developer Tools — Public GitHub software project in Developer Tools.
-- [JHarmonizer](https://github.com/lemon-ant/JHarmonizer) — Developer Tools — Make Java source layout deterministic: reorder class members safely, keep accessors together, format java-source, and enforce style in CI.
-- [jib](https://github.com/GoogleContainerTools/jib) — Other Software — 🏗 Build container images for your Java applications.
-- [Jinq](https://github.com/my2iu/Jinq) — Other Software — LINQ-style queries for Java 8
-- [jkube](https://github.com/eclipse-jkube/jkube) — Other Software — Build and Deploy java applications on Kubernetes
-- [jline3](https://github.com/jline/jline3) — Developer Tools — JLine is a Java library for handling console input.
-- [jmolecules](https://github.com/xmolecules/jmolecules) — Libraries and Frameworks — Libraries to help developers express architectural abstractions in Java code
-- [joda-beans](https://github.com/JodaOrg/joda-beans) — Libraries and Frameworks — Java library to provide an API for beans and properties.

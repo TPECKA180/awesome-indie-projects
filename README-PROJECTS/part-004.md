@@ -2,6 +2,14 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [fibratus](https://github.com/rabbitstack/fibratus) — Security and Privacy — Security sensor for realtime threat detection and protection
+- [first-interaction](https://github.com/actions/first-interaction) — Other Software — An action for filtering pull requests and issues from first-time contributors
+- [flac](https://github.com/mewkiz/flac) — Libraries and Frameworks — Package flac provides access to FLAC (Free Lossless Audio Codec) streams.
+- [flare-vm](https://github.com/mandiant/flare-vm) — Other Software — A collection of software installations scripts for Windows systems that allows you to easily setup and maintain a reverse engineering environment on a VM.
+- [flask-jwt-extended](https://github.com/vimalloc/flask-jwt-extended) — Other Software — An open source Flask extension that provides JWT support (with batteries included)!
+- [flask-login](https://github.com/maxcountryman/flask-login) — Other Software — Flask user session management.
+- [flexy-pool](https://github.com/vladmihalcea/flexy-pool) — Data and Databases — FlexyPool adds metrics and failover strategies to a given Connection Pool, allowing it to resize on demand.
+- [flink](https://github.com/apache/flink) — Data and Databases — Apache Flink
 - [flyway](https://github.com/flyway/flyway) — Data and Databases — Flyway by Redgate • Database Migrations Made Easy.
 - [foxy](https://github.com/s-p-k/foxy) — Developer Tools — A simple script that handles bookmarks stored in a txt file.
 - [fpm](https://github.com/jordansissel/fpm) — Libraries and Frameworks — Effing package management! Build packages for multiple platforms (deb, rpm, etc) with great ease and sanity.
@@ -9,6 +17,7 @@ Generated from `data/catalog/projects.json`.
 - [frontend-maven-plugin](https://github.com/eirslett/frontend-maven-plugin) — Web Applications — "Maven-node-grunt-gulp-npm-node-plugin to end all maven-node-grunt-gulp-npm-plugins." A Maven plugin that downloads/installs Node and NPM locally, runs NPM install, Grunt, Gulp and/or Karma.
 - [fselect](https://github.com/jhspetersson/fselect) — Data and Databases — Find files with SQL-like queries
 - [funky](https://github.com/bbugyi200/funky) — Developer Tools — Funky takes shell functions to the next level by making them easier to define, more flexible, and more interactive.
+- [Fuse](https://github.com/FrodyGr/Fuse) — Other Software — Public GitHub software project in Other Software.
 - [fz.sh](https://github.com/johannjahng/fz.sh) — Developer Tools — Cli shell plugin, the missing fuzzy tab completion feature for the z jump around command.
 - [fzf](https://github.com/junegunn/fzf) — Developer Tools — :cherry\_blossom: A command-line fuzzy finder
 - [fzf-marks](https://github.com/urbainvaes/fzf-marks) — Other Software — Plugin to manage bookmarks in bash and zsh
@@ -32,16 +41,20 @@ Generated from `data/catalog/projects.json`.
 - [genieacs-mcp](https://github.com/GeiserX/genieacs-mcp) — Other Software — MCP Server for GenieACS written in Go
 - [genkit](https://github.com/genkit-ai/genkit) — Artificial Intelligence — Open-source framework for building agentic apps in JavaScript, Go, Dart, and Python, built and used in production by Google
 - [genql](https://github.com/remorses/genql) — Libraries and Frameworks — Type safe TypeScript client for any GraphQL API
+- [geode](https://github.com/apache/geode) — Other Software — Public GitHub software project in Other Software.
+- [geometry](https://github.com/geometry-zsh/geometry) — Developer Tools — Public GitHub software project in Developer Tools.
 - [gestalt](https://github.com/gestalt-config/gestalt) — Libraries and Frameworks — A Java configuration library
 - [ghidra](https://github.com/NationalSecurityAgency/ghidra) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [giibiiadvance](https://github.com/AntonioND/giibiiadvance) — Other Software — A GB, GBC and GBA emulator with GB Camera support.
 - [gin](https://github.com/gin-gonic/gin) — Libraries and Frameworks — Gin is a high-performance HTTP web framework written in Go. It provides a Martini-like API but with significantly better performance—up to 40 times faster—thanks to httprouter. Gin is designed for building REST APIs, web applications, and m
 - [git-commit-id-maven-plugin](https://github.com/git-commit-id/git-commit-id-maven-plugin) — Developer Tools — Maven plugin which includes build-time git repository information into an POJO / \*.properties). Make your apps tell you which version exactly they were built from! Priceless in large distributed deployments... :-)
 - [git-it-electron](https://github.com/jlord/git-it-electron) — Desktop Applications — :computer: :mortar\_board: Git-it is a (Mac, Win, Linux) Desktop App for Learning Git and GitHub
+- [git-prompt](https://github.com/lvv/git-prompt) — Developer Tools — Public GitHub software project in Developer Tools.
 - [github-script](https://github.com/actions/github-script) — Libraries and Frameworks — Write workflows scripting the GitHub API in JavaScript
 - [github-vscode-theme](https://github.com/primer/github-vscode-theme) — Developer Tools — GitHub's VS Code themes
 - [gitify](https://github.com/gitify-app/gitify) — Desktop Applications — Git notifications on your menu bar. Available on macOS, Windows & Linux.
 - [gitmux](https://github.com/arl/gitmux) — Developer Tools — :computer: Git in your tmux status bar
+- [gittify](https://github.com/momeni/gittify) — Developer Tools — Public GitHub software project in Developer Tools.
 - [glassfish-hk2](https://github.com/eclipse-ee4j/glassfish-hk2) — Libraries and Frameworks — Dynamic dependency injection framework
 - [gleann](https://github.com/tevfik/gleann) — Artificial Intelligence — A lightweight, high-performance AI/RAG workspace and autonomous agent framework implemented in Go. Inspired by the Leann RAG backend architecture
 - [glide](https://github.com/bumptech/glide) — Mobile Applications — An image loading and caching library for Android focused on smooth scrolling
@@ -68,6 +81,7 @@ Generated from `data/catalog/projects.json`.
 - [gocue](https://github.com/iSerganov/gocue) — Developer Tools — CLI utility for fast calculation of track cue points, crossfade overlay, ReplayGain, loudness and more.
 - [godot](https://github.com/godotengine/godot) — Games — Godot Engine – Multi-platform 2D and 3D game engine
 - [gofr](https://github.com/gofr-dev/gofr) — Libraries and Frameworks — An opinionated GoLang framework for accelerated microservice development. Built in support for databases and observability.
+- [Gogh](https://github.com/Gogh-Co/Gogh) — Developer Tools — Public GitHub software project in Developer Tools.
 - [goiabada](https://github.com/leodip/goiabada) — Security and Privacy — Goiabada is an OAuth2 / OpenID Connect server written in Go.
 - [golem](https://github.com/abubakarsiddik31/golem) — Artificial Intelligence — Golem: a type-safe AI agent framework for Go. Pydantic AI-style typed agents with zero dependencies, per-run cost caps, and an offline test model.
 - [gologin](https://github.com/dghubble/gologin) — Other Software — Go login handlers for authentication providers (OAuth1, OAuth2)
@@ -88,17 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [gql](https://github.com/deno-libs/gql) — Other Software — ☁ Universal GraphQL HTTP middleware for Deno and Bun
 - [gqloom](https://github.com/modevol-com/gqloom) — Other Software — Weave GraphQL schema and resolvers using runtime types in TypeScript/JavaScript
 - [gqty](https://github.com/gqty-dev/gqty) — Other Software — The No-GraphQL Client for TypeScript
-- [gracker](https://github.com/Samuirai/gracker) — Other Software — WebEngineering Project
-- [gradle](https://github.com/gradle/gradle) — Other Software — Adaptable, fast automation for all
-- [graffle](https://github.com/graffle-js/graffle) — Other Software — Simple GraphQL Client for JavaScript. Minimal. Extensible. Type Safe. Runs everywhere.
-- [graphql-ably-pubsub](https://github.com/ably-labs/graphql-ably-pubsub) — Other Software — Public GitHub software project in Other Software.
-- [graphql-api-koa](https://github.com/jaydenseric/graphql-api-koa) — Libraries and Frameworks — GraphQL execution and error handling middleware written from scratch for Koa.
-- [graphql-apis](https://github.com/APIs-guru/graphql-apis) — Libraries and Frameworks — 📜 A collective list of public GraphQL APIs
-- [graphql-bookshelf](https://github.com/brysgo/graphql-bookshelf) — Other Software — Some help defining GraphQL schema around BookshelfJS models
-- [graphql-code-generator](https://github.com/dotansimha/graphql-code-generator) — Mobile Applications — A tool for generating code based on a GraphQL schema and GraphQL operations (query/mutation/subscription), with flexible support for custom plugins.
-- [graphql-helix](https://github.com/contra/graphql-helix) — Other Software — A highly evolved GraphQL HTTP Server 🧬
-- [graphql-hooks](https://github.com/nearform/graphql-hooks) — Other Software — 🎣 Minimal hooks-first GraphQL client
-- [graphql-java-kickstart-federation-example](https://github.com/setchy/graphql-java-kickstart-federation-example) — Other Software — A GraphQL Java Kickstart federation example, ported from netflix/dgs-federation-example.
-- [graphql-jit](https://github.com/zalando-incubator/graphql-jit) — Other Software — GraphQL execution using a JIT compiler
-- [graphql-js](https://github.com/graphql/graphql-js) — Other Software — A reference implementation of GraphQL for JavaScript
-- [graphql-koa-scripts](https://github.com/ryanhs/graphql-koa-scripts) — Other Software — Apollo Graphql + Koa, just a simplified setup

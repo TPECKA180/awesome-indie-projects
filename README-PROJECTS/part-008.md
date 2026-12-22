@@ -2,6 +2,25 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [PathPicker](https://github.com/meta/PathPicker) — Developer Tools — PathPicker accepts a wide range of input -- output from git commands, grep results, searches -- pretty much anything. After parsing the input, PathPicker presents you with a nice UI to select which files you're interested in. After that you
+- [patroni](https://github.com/patroni/patroni) — Other Software — A template for PostgreSQL High Availability with Etcd, Consul, ZooKeeper, or Kubernetes
+- [pckr.nvim](https://github.com/lewis6991/pckr.nvim) — Developer Tools — Spiritual successor of https://github.com/wbthomason/packer.nvim
+- [pcollections](https://github.com/hrldcpr/pcollections) — Libraries and Frameworks — A Persistent Java Collections Library
+- [pdd](https://github.com/jarun/pdd) — Developer Tools — :date: Tiny date, time diff calculator with piggybacked timers
+- [pear](https://github.com/holepunchto/pear) — Developer Tools — Peer-to-Peer (P2P) Install & Deploy CLI
+- [peda](https://github.com/longld/peda) — Other Software — PEDA - Python Exploit Development Assistance for GDB
+- [peewee](https://github.com/coleifer/peewee) — Data and Databases — a small, expressive orm -- supports postgresql, mysql, sqlite, now with asyncio
+- [percol](https://github.com/mooz/percol) — Developer Tools — adds flavor of interactive filtering to the traditional pipe concept of UNIX shell
+- [pg-backups-to-s3](https://github.com/Saicheg/pg-backups-to-s3) — Other Software — Small tool to create your postgresql backups on regular bases and upload them to S3
+- [pg-schema-diff](https://github.com/stripe/pg-schema-diff) — Data and Databases — Go library for diffing Postgres schemas and generating SQL migrations
+- [pg-status](https://github.com/krylosov-aa/pg-status) — Data and Databases — A microservice (sidecar) that helps instantly determine the status of your PostgreSQL hosts including whether they are alive, which one is the master, which ones are replicas, and how far each replica is lagging behind the master.
+- [pg\_auto\_failover](https://github.com/hapostgres/pg_auto_failover) — Data and Databases — Postgres extension and service for automated failover and high-availability
+- [pg\_back](https://github.com/orgrim/pg_back) — Other Software — Simple backup tool for PostgreSQL
+- [pg\_probackup](https://github.com/postgrespro/pg_probackup) — Other Software — Backup and recovery manager for PostgreSQL
+- [pgbackup-sidecar](https://github.com/Musab520/pgbackup-sidecar) — Other Software — Public GitHub software project in Other Software.
+- [pgbackweb](https://github.com/eduardolat/pgbackweb) — Data and Databases — 🐘 Effortless PostgreSQL backups with a user-friendly web interface! 🌐💾
+- [pgcli](https://github.com/dbcli/pgcli) — Data and Databases — Postgres CLI with autocompletion and syntax highlighting
+- [pghoard](https://github.com/Aiven-Open/pghoard) — Other Software — PostgreSQL® backup and restore service
 - [pglookout](https://github.com/Aiven-Open/pglookout) — Other Software — PostgreSQL replication monitoring and failover daemon
 - [pgplan](https://github.com/JacobArthurs/pgplan) — Developer Tools — Compare and analyze PostgreSQL EXPLAIN plans from the CLI
 - [pgrwl](https://github.com/pgrwl/pgrwl) — Data and Databases — Cloud-native continuous backup for PostgreSQL - WAL/base-backup streaming, compression, encryption, retention, and monitoring in a single binary.
@@ -83,22 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [rocks.nvim](https://github.com/lumen-oss/rocks.nvim) — Developer Tools — 🌒 Neovim plugin management inspired by Cargo, powered by luarocks
 - [RootTheBox](https://github.com/moloch--/RootTheBox) — Security and Privacy — A Game of Hackers (CTF Scoreboard & Game Manager)
 - [ROPgadget](https://github.com/JonathanSalwan/ROPgadget) — Other Software — This tool lets you search your gadgets on your binaries to facilitate your ROP exploitation. ROPgadget supports ELF, PE and Mach-O format on x86, x64, ARM, ARM64, PowerPC, SPARC, MIPS, RISC-V 64, and RISC-V Compressed architectures.
-- [roseau](https://github.com/alien-tools/roseau) — Libraries and Frameworks — Fast and accurate API breaking change and compatibility analysis of Java libraries.
-- [routex](https://github.com/Ad3bay0c/routex) — Artificial Intelligence — Lightweight AI agent runtime for Go. Define multi-agent crews in YAML, run them with goroutines and channels, and let the runtime handle scheduling, parallelism, retries, and observability — without leaving the Go ecosystem.
-- [rpcx](https://github.com/smallnest/rpcx) — Libraries and Frameworks — Best microservices framework in Go, like alibaba Dubbo, but with more features, Scale easily. Try it. Test it. If you feel it's better, use it! 𝐉𝐚𝐯𝐚有𝐝𝐮𝐛𝐛𝐨, 𝐆𝐨𝐥𝐚𝐧𝐠有𝐫𝐩𝐜𝐱! build for cloud!
-- [RR4J](https://github.com/Kartikvk1996/RR4J) — Other Software — Public GitHub software project in Other Software.
-- [RsaCtfTool](https://github.com/RsaCtfTool/RsaCtfTool) — Security and Privacy — RSA attack tool (mainly for ctf) - retrieve private key from weak public key and/or uncipher data
-- [rsatool](https://github.com/ius/rsatool) — Other Software — rsatool can be used to calculate RSA and RSA-CRT parameters
-- [rtc3test](https://github.com/aaaaaa123456789/rtc3test) — Games — MBC3 RTC test for Game Boy flash carts and emulators
-- [run-book-template](https://github.com/SkeltonThatcher/run-book-template) — Other Software — Run Book / Operations Manual template for modern software systems
-- [runner](https://github.com/actions/runner) — Other Software — The Runner for GitHub Actions :rocket:
-- [runner-images](https://github.com/actions/runner-images) — Other Software — GitHub Actions runner images
-- [rust-gb](https://github.com/zlfn/rust-gb) — Hardware and Embedded — Write Game Boy programs in Rust
-- [sabiql](https://github.com/riii111/sabiql) — Data and Databases — Fast, safe-by-design, Vim-first TUI for PostgreSQL, MySQL, and SQLite, built in Rust.
-- [SameBoy](https://github.com/LIJI32/SameBoy) — Games — Game Boy and Game Boy Color emulator written in C
-- [SameSuite](https://github.com/LIJI32/SameSuite) — Games — A suite of Game Boy tests, used for hardware research and emulator testing
-- [scalecube-services](https://github.com/scalecube/scalecube-services) — Libraries and Frameworks — Microservices library - scalecube-services is a high throughput, low latency reactive microservices library built to scale. It features: API-Gateways, service-discovery, service-load-balancing, the architecture supports plug-and-play servic
-- [SchemaCrawler](https://github.com/schemacrawler/SchemaCrawler) — Data and Databases — Free database schema discovery and comprehension tool
-- [schemaspy](https://github.com/schemaspy/schemaspy) — Data and Databases — Database documentation built easy
-- [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) — Science — Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use validated skills plus 100+ scientific databases covering biology, chemistry, medicine, and drug discove
-- [scorebot](https://github.com/legitbs/scorebot) — Other Software — Public GitHub software project in Other Software.

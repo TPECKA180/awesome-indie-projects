@@ -95,10 +95,10 @@ Generated from `data/catalog/projects.json`.
 - [awesome-zsh-plugins](https://github.com/unixorn/awesome-zsh-plugins) — Other Software — A collection of ZSH frameworks, plugins, themes and tutorials.
 - [awesomecicd](https://github.com/awsomecicd/awesomecicd) — Other Software — Opensource code for automation
 - [aws-sdk-java-v2](https://github.com/aws/aws-sdk-java-v2) — Libraries and Frameworks — The official AWS SDK for Java - Version 2
+- [AxonFramework](https://github.com/AxonIQ/AxonFramework) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [barf-project](https://github.com/programa-stic/barf-project) — Libraries and Frameworks — BARF : A multiplatform open source Binary Analysis and Reverse engineering Framework
 - [bartib](https://github.com/nikolassv/bartib) — Developer Tools — A simple timetracker for the command line. It saves a log of all tracked activities as a plaintext file and allows you to create flexible reports.
 - [base16-builder](https://github.com/base16-builder/base16-builder) — Other Software — :hammer: Base16 Builder is a nimble command-line tool that generates themes for your favourite programs.
 - [bash-full-of-colors](https://github.com/slomkowski/bash-full-of-colors) — Other Software — Advanced .bashrc and .bash\_profile coming together with colorful output.
 - [bash-git-prompt](https://github.com/magicmonty/bash-git-prompt) — Developer Tools — An informative and fancy bash prompt for Git users
-- [bashhub-client](https://github.com/rcaloras/bashhub-client) — Developer Tools — :cloud: Bash history in the cloud. Indexed and searchable.
-- [bashmarks](https://github.com/huyng/bashmarks) — Developer Tools — Directory bookmarks for the shell
+- [bash-powerline](https://github.com/riobard/bash-powerline) — Developer Tools — Public GitHub software project in Developer Tools.

@@ -2,11 +2,31 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [store.nvim](https://github.com/alex-popov-tech/store.nvim) — Developer Tools — 🤖 6200+ neovim plugins database with automatic installation! 🚀
+- [storm](https://github.com/apache/storm) — Other Software — Apache Storm
+- [storm](https://github.com/stanford-oval/storm) — Artificial Intelligence — An LLM-powered knowledge curation system that researches a topic and generates a full-length report with citations.
+- [Sudocabulary](https://github.com/badarsh2/Sudocabulary) — Other Software — Vocabulary on your terminal
+- [super\_lazy.nvim](https://github.com/cosmicbuffalo/super_lazy.nvim) — Other Software — Extension for lazy.nvim to enable management of multiple lockfiles across multiple configuration repos
+- [supercov](https://github.com/supercorp-ai/supercov) — Security and Privacy — Free, open-source coverage for coding agents: finds the lines your tests miss, per test, with branch and MC/DC
+- [svelte-apollo](https://github.com/timhall/svelte-apollo) — Other Software — Svelte integration for Apollo GraphQL
+- [SVGameBoy](https://github.com/kitsuneh/SVGameBoy) — Games — A systemVerilog implementation of Game Boy on DE1-SoC
+- [swift](https://github.com/airbnb/swift) — Mobile Applications — Airbnb's Swift Style Guide
+- [swift-colab](https://github.com/philipturner/swift-colab) — Operating Systems — Swift kernel for Google Colaboratory
+- [swift-composable-architecture](https://github.com/pointfreeco/swift-composable-architecture) — Libraries and Frameworks — A library for building applications in a consistent and understandable way, with composition, testing, and ergonomics in mind.
+- [swift-mode](https://github.com/swift-emacs/swift-mode) — Other Software — Emacs support for Apple's Swift programming language.
+- [swift-module-template](https://github.com/fulldecent/swift-module-template) — Mobile Applications — An opinionated starting point for awesome, reusable Swift 6 modules
+- [swift-package-manager](https://github.com/swiftlang/swift-package-manager) — Libraries and Frameworks — The Package Manager for the Swift Programming Language
+- [swift-tips](https://github.com/vincent-pradeilles/swift-tips) — Other Software — A collection useful tips for the Swift language
+- [swift.vim](https://github.com/keith/swift.vim) — Other Software — Vim runtime files for Swift
+- [SwiftGuide](https://github.com/ipader/SwiftGuide) — Other Software — Swift Featured Projects in brain Mapping
+- [swiftly](https://github.com/swiftlang/swiftly) — Other Software — A Swift toolchain installer and manager, written in Swift.
+- [swiftui-atom-properties](https://github.com/ra1028/swiftui-atom-properties) — Other Software — ⚛️ Atomic approach state management and dependency injection for SwiftUI
 - [swiftui-simplex-architecture](https://github.com/Ryu0118/swiftui-simplex-architecture) — Libraries and Frameworks — A Library of simple architecture that decouples state changes from SwiftUI's View
 - [system](https://github.com/danielsz/system) — Other Software — Reloaded components à la carte
 - [tablesaw](https://github.com/jtablesaw/tablesaw) — Artificial Intelligence — Java dataframe and visualization library
 - [tads-boilerplate](https://github.com/thomvaill/tads-boilerplate) — Other Software — Terraform + Ansible + Docker Swarm boilerplate = DevOps on :fire::fire::fire: \| Infrastructure as Code
 - [taikai](https://github.com/enofex/taikai) — Libraries and Frameworks — Taikai is an extension of the popular ArchUnit library, offering a comprehensive suite of predefined rules and checks tailored for various technologies.🌟 Star if you like it!
+- [tail](https://github.com/nrktkt/tail) — Other Software — Public GitHub software project in Other Software.
 - [TapTargetView](https://github.com/KeepSafe/TapTargetView) — Design — An implementation of tap targets from the Material Design guidelines for feature discovery.
 - [task-manager](https://github.com/lingtalfi/task-manager) — Other Software — A task manager for your daily tasks
 - [td-cli](https://github.com/darrikonn/td-cli) — Developer Tools — A todo command line todo manager ✔️
@@ -82,23 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [volatility](https://github.com/volatilityfoundation/volatility) — Libraries and Frameworks — An advanced memory forensics framework
 - [Voxray](https://github.com/Voxray-AI/Voxray) — Artificial Intelligence — Open-source real-time Voice AI infrastructure in Go. Stream audio via WebRTC or WebSocket, connect STT → LLM → TTS pipelines, and build scalable voice agents and conversational AI applications.
 - [vscode](https://github.com/microsoft/vscode) — Developer Tools — Visual Studio Code
-- [vscode-language-babel](https://github.com/michaelgmcd/vscode-language-babel) — Developer Tools — VSCode syntax highlighting for today's JavaScript
-- [vscode-recipes](https://github.com/microsoft/vscode-recipes) — Developer Tools — Public GitHub software project in Developer Tools.
-- [vue](https://github.com/vuejs/vue) — Web Applications — This is the repo for Vue 2. For Vue 3, go to https://github.com/vuejs/core
-- [vue-i18n](https://github.com/intlify/vue-i18n) — Libraries and Frameworks — Vue I18n for Vue 3
-- [w3af](https://github.com/andresriancho/w3af) — Security and Privacy — w3af: web application attack and audit framework, the open source web vulnerability scanner.
-- [wal](https://github.com/dylanaraps/wal) — Other Software — 🎨 Generate and change colorschemes on the fly. Deprecated, use pywal instead. --\>
-- [wal-e](https://github.com/wal-e/wal-e) — Data and Databases — Continuous Archiving for Postgres
-- [wal-g](https://github.com/wal-g/wal-g) — Data and Databases — Archival and Restoration for databases in the Cloud
-- [wangle](https://github.com/meta/wangle) — Libraries and Frameworks — Wangle is a framework providing a set of common client/server abstractions for building services in a consistent, modular, and composable way.
-- [Weakly\_detector](https://github.com/jazzsaxmafia/Weakly_detector) — Artificial Intelligence — Tensorflow implementation of "Learning Deep Features for Discriminative Localization"
-- [web-researcher-mcp](https://github.com/zoharbabin/web-researcher-mcp) — Artificial Intelligence — Search the web and primary sources, read full pages, and check every citation. MCP server for Claude, Cursor, Codex and more. Runs on your machine.
-- [web3j](https://github.com/LFDT-web3j/web3j) — Mobile Applications — Lightweight Java and Android library for integration with Ethereum clients
-- [webtorrent-desktop](https://github.com/webtorrent/webtorrent-desktop) — Desktop Applications — ❤️ Streaming torrent app for Mac, Windows, and Linux
-- [wemux](https://github.com/zolrath/wemux) — Other Software — Multi-User Tmux Made Easy
-- [wenyan-lang-vscode](https://github.com/antfu/wenyan-lang-vscode) — Developer Tools — 文言 Wenyan Lang for VS Code
-- [wiredoctor](https://github.com/ddsha441981/wiredoctor) — Other Software — 🩺 Zero-intrusion runtime diagnostic and architectural analyzer for Spring Boot. Automatically detects cyclic dependencies, proxy overheads, and startup bottlenecks with an interactive physics-based HTML dashboard.
-- [wiz](https://github.com/wiz-lang/wiz) — Other Software — A high-level assembly language for writing homebrew software and games on retro console platforms.
-- [wla-dx](https://github.com/vhelin/wla-dx) — Libraries and Frameworks — WLA DX - Yet Another ANSI C GB-Z80/Z80/Z80N/eZ80/6502/65C02/65CE02/65816/68000/6800/6801/6809/8008/8080/HUC6280/SPC-700/SuperFX/Cx4/SH-2/CP1610 Multi Platform Cross Assembler Package
-- [workflow](https://github.com/sogou/workflow) — Data and Databases — C++ Parallel Computing and Asynchronous Networking Framework
-- [wormhole4j](https://github.com/komamitsu/wormhole4j) — Other Software — High-performance ordered in-memory map for Java, supporting thread-safe concurrent access

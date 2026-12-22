@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-20T13:30:01Z",
+  "generated_at": "2026-12-22T17:16:11Z",
   "projects": [
     {
       "added_at": "2026-12-06T17:18:47Z",
@@ -68261,6 +68261,45 @@
       ],
       "url": "https://github.com/belaban/JGroups",
       "verification_status": "Discovered"
+    },
+    {
+      "added_at": "2026-12-22T17:16:11Z",
+      "author_login": "lsszz2100",
+      "author_profile_url": "https://github.com/lsszz2100",
+      "author_user_id": 31720566,
+      "category": "Multimedia",
+      "description": "Open-source Windows desktop app that turns a topic into a Korean AI short with script, voice, subtitles and BGM.",
+      "github_description": "",
+      "github_topics": [
+        "ai-video",
+        "korean",
+        "shorts-automation",
+        "text-to-video",
+        "tts",
+        "youtube-shorts"
+      ],
+      "languages": [
+        "Batchfile",
+        "CSS",
+        "HTML",
+        "JavaScript",
+        "TypeScript"
+      ],
+      "license": {
+        "name": "MIT License",
+        "spdx_id": "MIT"
+      },
+      "name": "K-Shorts Studio",
+      "repository_id": 1457757866,
+      "status": "active",
+      "topics": [
+        "ai-video",
+        "korean",
+        "shorts-automation",
+        "text-to-video",
+        "youtube-shorts"
+      ],
+      "url": "https://github.com/lsszz2100/kshorts-studio"
     }
   ]
 }
