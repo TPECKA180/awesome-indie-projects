@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [Voxray](https://github.com/Voxray-AI/Voxray) — Artificial Intelligence — Open-source real-time Voice AI infrastructure in Go. Stream audio via WebRTC or WebSocket, connect STT → LLM → TTS pipelines, and build scalable voice agents and conversational AI applications.
 - [vscode](https://github.com/microsoft/vscode) — Developer Tools — Visual Studio Code
 - [vscode-language-babel](https://github.com/michaelgmcd/vscode-language-babel) — Developer Tools — VSCode syntax highlighting for today's JavaScript
 - [vscode-recipes](https://github.com/microsoft/vscode-recipes) — Developer Tools — Public GitHub software project in Developer Tools.

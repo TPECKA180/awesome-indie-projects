@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T15:13:39Z",
+  "generated_at": "2026-12-27T15:23:18Z",
   "projects": [
     {
       "added_at": "2026-12-06T17:18:47Z",
@@ -68339,6 +68339,42 @@
         "quiz-generator"
       ],
       "url": "https://github.com/ebrahim-ch1334/ai-study-companion"
+    },
+    {
+      "added_at": "2026-12-27T15:23:18Z",
+      "author_login": "ebrahim-ch1334",
+      "author_profile_url": "https://github.com/ebrahim-ch1334",
+      "author_user_id": 374056047,
+      "category": "Education",
+      "description": "A Python student study planner and spaced-repetition flashcard app with AWS deployment architecture documentation.",
+      "github_description": "",
+      "github_topics": [
+        "aws",
+        "flashcards",
+        "python",
+        "spaced-repetition",
+        "student-project",
+        "study-planner"
+      ],
+      "languages": [
+        "Dockerfile",
+        "Python"
+      ],
+      "license": {
+        "name": "MIT License",
+        "spdx_id": "MIT"
+      },
+      "name": "StudyCloud Assistant",
+      "repository_id": 1513115222,
+      "status": "active",
+      "topics": [
+        "aws",
+        "flashcards",
+        "python",
+        "spaced-repetition",
+        "study-planner"
+      ],
+      "url": "https://github.com/ebrahim-ch1334/studycloud-assistant"
     }
   ]
 }

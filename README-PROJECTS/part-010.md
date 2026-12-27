@@ -6,6 +6,7 @@ Generated from `data/catalog/projects.json`.
 - [store.nvim](https://github.com/alex-popov-tech/store.nvim) — Developer Tools — 🤖 6200+ neovim plugins database with automatic installation! 🚀
 - [storm](https://github.com/apache/storm) — Other Software — Apache Storm
 - [storm](https://github.com/stanford-oval/storm) — Artificial Intelligence — An LLM-powered knowledge curation system that researches a topic and generates a full-length report with citations.
+- [StudyCloud Assistant](https://github.com/ebrahim-ch1334/studycloud-assistant) — Education — A Python student study planner and spaced-repetition flashcard app with AWS deployment architecture documentation.
 - [Sudocabulary](https://github.com/badarsh2/Sudocabulary) — Other Software — Vocabulary on your terminal
 - [super\_lazy.nvim](https://github.com/cosmicbuffalo/super_lazy.nvim) — Other Software — Extension for lazy.nvim to enable management of multiple lockfiles across multiple configuration repos
 - [supercov](https://github.com/supercorp-ai/supercov) — Security and Privacy — Free, open-source coverage for coding agents: finds the lines your tests miss, per test, with branch and MC/DC
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [vineflower](https://github.com/Vineflower/vineflower) — Other Software — Modern Java decompiler aiming to be as accurate as possible, with an emphasis on output quality. Fork of the Fernflower decompiler.
 - [Viperit](https://github.com/ferranabello/Viperit) — Mobile Applications — Viper Framework for iOS using Swift
 - [volatility](https://github.com/volatilityfoundation/volatility) — Libraries and Frameworks — An advanced memory forensics framework
-- [Voxray](https://github.com/Voxray-AI/Voxray) — Artificial Intelligence — Open-source real-time Voice AI infrastructure in Go. Stream audio via WebRTC or WebSocket, connect STT → LLM → TTS pipelines, and build scalable voice agents and conversational AI applications.
