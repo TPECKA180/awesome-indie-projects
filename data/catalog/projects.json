@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T15:45:35Z",
+  "generated_at": "2026-12-27T15:49:19Z",
   "projects": [
     {
       "added_at": "2026-12-06T17:18:47Z",
@@ -68614,6 +68614,44 @@
         "thermal-printer"
       ],
       "url": "https://github.com/lsustc/thermal-label-4x6-check"
+    },
+    {
+      "added_at": "2026-12-27T15:49:19Z",
+      "author_login": "lsustc",
+      "author_profile_url": "https://github.com/lsustc",
+      "author_user_id": 20509834,
+      "category": "Productivity",
+      "description": "Zero-dependency MIT Python CLI and browser diagnostic tool that checks paperback interior PDF trim size, three-edge bleed, and mirrored gutter geometry.",
+      "github_description": "",
+      "github_topics": [
+        "amazon-kdp",
+        "book-formatting",
+        "kdp",
+        "pdf-preflight",
+        "print-on-demand",
+        "self-publishing"
+      ],
+      "languages": [
+        "CSS",
+        "HTML",
+        "JavaScript",
+        "Python"
+      ],
+      "license": {
+        "name": "MIT License",
+        "spdx_id": "MIT"
+      },
+      "name": "kdp-bleed-preflight",
+      "repository_id": 1503078699,
+      "status": "active",
+      "topics": [
+        "amazon-kdp",
+        "book-formatting",
+        "kdp",
+        "pdf-preflight",
+        "self-publishing"
+      ],
+      "url": "https://github.com/lsustc/kdp-bleed-preflight"
     }
   ]
 }

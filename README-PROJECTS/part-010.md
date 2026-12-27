@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [starrocks](https://github.com/StarRocks/starrocks) — Data and Databases — The world's fastest open query engine for sub-second analytics both on and off the data lakehouse. With the flexibility to support nearly any scenario, StarRocks provides best-in-class performance for multi-dimensional analytics, real-time 
 - [starter-workflows](https://github.com/actions/starter-workflows) — Other Software — Accelerating new GitHub Actions workflows
 - [StateViewController](https://github.com/davidask/StateViewController) — Mobile Applications — Stateful view controller containment for iOS and tvOS
 - [StegCracker](https://github.com/Paradoxis/StegCracker) — Security and Privacy — Steganography brute-force utility to uncover hidden data inside files
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [vibur-dbcp](https://github.com/vibur/vibur-dbcp) — Other Software — Vibur DBCP - concurrent and dynamic JDBC connection pool
 - [vico](https://github.com/patrykandpatrick/vico) — Mobile Applications — A powerful and extensible chart library for Compose Multiplatform.
 - [vim-colors-solarized](https://github.com/altercation/vim-colors-solarized) — Developer Tools — precision colorscheme for the vim text editor
-- [vim-hybrid](https://github.com/w0ng/vim-hybrid) — Other Software — A dark color scheme for Vim

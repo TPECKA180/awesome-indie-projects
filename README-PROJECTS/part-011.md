@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [vim-hybrid](https://github.com/w0ng/vim-hybrid) — Other Software — A dark color scheme for Vim
 - [vim-monochrome](https://github.com/fxn/vim-monochrome) — Other Software — Monochrome color scheme for Vim
 - [vim-polyglot](https://github.com/vim-polyglot/vim-polyglot) — Other Software — A solid language pack for Vim.
 - [vim-tomorrow-theme](https://github.com/chriskempson/vim-tomorrow-theme) — Other Software — Tomorrow Theme for Vim

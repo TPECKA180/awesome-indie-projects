@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [rgbds](https://github.com/gbdev/rgbds) — Games — Rednex Game Boy Development System - An assembly toolchain for the Nintendo Game Boy and Game Boy Color
 - [ripgrep](https://github.com/BurntSushi/ripgrep) — Developer Tools — ripgrep recursively searches directories for a regex pattern while respecting your gitignore
 - [RL\_toolbox](https://github.com/jjkke88/RL_toolbox) — Education — reinfore learning tool box, contains trpo, a3c algorithm for continous action space
 - [RoaringBitmap](https://github.com/RoaringBitmap/RoaringBitmap) — Other Software — A better compressed bitset in Java: used by Apache Spark, Netflix Atlas, Apache Pinot, Tablesaw, and many others
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [sshfs](https://github.com/osxfuse/sshfs) — Other Software — File system based on the SSH File Transfer Protocol
 - [stale](https://github.com/actions/stale) — Other Software — Marks issues and pull requests that have not had recent interaction
 - [starlette-admin](https://github.com/jowilf/starlette-admin) — Libraries and Frameworks — Fast, beautiful and extensible administrative interface framework for FastApi & Starlette applications
-- [starrocks](https://github.com/StarRocks/starrocks) — Data and Databases — The world's fastest open query engine for sub-second analytics both on and off the data lakehouse. With the flexibility to support nearly any scenario, StarRocks provides best-in-class performance for multi-dimensional analytics, real-time 

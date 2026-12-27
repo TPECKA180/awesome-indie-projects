@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [palantir-java-format](https://github.com/palantir/palantir-java-format) — Other Software — A modern, lambda-friendly, 120 character Java formatter.
 - [Paper2Agent](https://github.com/jmiao24/Paper2Agent) — Artificial Intelligence — Paper2Agent is a multi-agent AI system that automatically transforms research papers into interactive AI agents.
 - [papercolor-theme](https://github.com/NLKNguyen/papercolor-theme) — Design — :art: Light & Dark Vim color schemes inspired by Google's Material Design
 - [paq-nvim](https://github.com/savq/paq-nvim) — Developer Tools — 🌚 Neovim package manager
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [restoredrill](https://github.com/ahmadpiran/restoredrill) — Data and Databases — Proves your PostgreSQL and MySQL backups actually restore, before you find out the hard way.
 - [revapi](https://github.com/revapi/revapi) — Libraries and Frameworks — Revapi is an API analysis and change tracking tool written in Java. Its focus is mainly on Java language itself but it has been specifically designed to not be limited to just Java. API is much more than just java classes - also various con
 - [rewrite](https://github.com/openrewrite/rewrite) — Other Software — Automated mass refactoring of source code.
-- [rgbds](https://github.com/gbdev/rgbds) — Games — Rednex Game Boy Development System - An assembly toolchain for the Nintendo Game Boy and Game Boy Color

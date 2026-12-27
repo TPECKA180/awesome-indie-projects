@@ -43,6 +43,7 @@ Generated from `data/catalog/projects.json`.
 - [kaconf](https://github.com/mariomac/kaconf) — Other Software — KickAss Configuration. An annotation-based configuration system for Java and Kotlin
 - [KafClaw](https://github.com/KafClaw/KafClaw) — Artificial Intelligence — 🦾 Ultra-compact agent framework for Kafka in Go. Operate a distributed swarm.
 - [Kap](https://github.com/wulkano/Kap) — Desktop Applications — An open-source screen recorder built with web technology
+- [kdp-bleed-preflight](https://github.com/lsustc/kdp-bleed-preflight) — Productivity — Zero-dependency MIT Python CLI and browser diagnostic tool that checks paperback interior PDF trim size, three-edge bleed, and mirrored gutter geometry.
 - [keen-code](https://github.com/mochow13/keen-code) — Other Software — A context-aware terminal-based coding agent written in Go. Supports multiple-providers, MCPs, Subagents, Agent Skills, controllable tool output retention, hashline edits, and more.
 - [keeweb](https://github.com/keeweb/keeweb) — Security and Privacy — Free cross-platform password manager compatible with KeePass
 - [keto](https://github.com/ory/keto) — Libraries and Frameworks — The most scalable and customizable permission server on the market. Fix your slow or broken permission system with Google's proven "Zanzibar" approach. Supports ACL, RBAC, and more. Written in Go, cloud native, headless, API-first. Availabl
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [manifold](https://github.com/manifold-systems/manifold) — Other Software — Public GitHub software project in Other Software.
 - [mapdb](https://github.com/jankotek/mapdb) — Data and Databases — MapDB provides concurrent Maps, Sets and Queues backed by disk storage or off-heap-memory. It is a fast and easy to use embedded Java database engine.
 - [mapstruct](https://github.com/mapstruct/mapstruct) — Other Software — An annotation processor for generating type-safe bean mappers
-- [MariaDB4j](https://github.com/vorburger/MariaDB4j) — Hardware and Embedded — MariaDB Embedded in Java JAR
