@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [Store](https://github.com/MobileNativeFoundation/Store) — Data and Databases — A library for reading and writing data that lives in network, disk, and memory.
 - [store.nvim](https://github.com/alex-popov-tech/store.nvim) — Developer Tools — 🤖 6200+ neovim plugins database with automatic installation! 🚀
 - [storm](https://github.com/apache/storm) — Other Software — Apache Storm
 - [storm](https://github.com/stanford-oval/storm) — Artificial Intelligence — An LLM-powered knowledge curation system that researches a topic and generates a full-length report with citations.
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [Viperit](https://github.com/ferranabello/Viperit) — Mobile Applications — Viper Framework for iOS using Swift
 - [volatility](https://github.com/volatilityfoundation/volatility) — Libraries and Frameworks — An advanced memory forensics framework
 - [Voxray](https://github.com/Voxray-AI/Voxray) — Artificial Intelligence — Open-source real-time Voice AI infrastructure in Go. Stream audio via WebRTC or WebSocket, connect STT → LLM → TTS pipelines, and build scalable voice agents and conversational AI applications.
-- [vscode](https://github.com/microsoft/vscode) — Developer Tools — Visual Studio Code

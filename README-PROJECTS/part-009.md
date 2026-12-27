@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [ROPgadget](https://github.com/JonathanSalwan/ROPgadget) — Other Software — This tool lets you search your gadgets on your binaries to facilitate your ROP exploitation. ROPgadget supports ELF, PE and Mach-O format on x86, x64, ARM, ARM64, PowerPC, SPARC, MIPS, RISC-V 64, and RISC-V Compressed architectures.
 - [roseau](https://github.com/alien-tools/roseau) — Libraries and Frameworks — Fast and accurate API breaking change and compatibility analysis of Java libraries.
 - [routex](https://github.com/Ad3bay0c/routex) — Artificial Intelligence — Lightweight AI agent runtime for Go. Define multi-agent crews in YAML, run them with goroutines and channels, and let the runtime handle scheduling, parallelism, retries, and observability — without leaving the Go ecosystem.
 - [rpcx](https://github.com/smallnest/rpcx) — Libraries and Frameworks — Best microservices framework in Go, like alibaba Dubbo, but with more features, Scale easily. Try it. Test it. If you feel it's better, use it! 𝐉𝐚𝐯𝐚有𝐝𝐮𝐛𝐛𝐨, 𝐆𝐨𝐥𝐚𝐧𝐠有𝐫𝐩𝐜𝐱! build for cloud!
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [StegCracker](https://github.com/Paradoxis/StegCracker) — Security and Privacy — Steganography brute-force utility to uncover hidden data inside files
 - [stegextract](https://github.com/evyatarmeged/stegextract) — Security and Privacy — Detect hidden files and text in images
 - [stolon](https://github.com/sorintlab/stolon) — Other Software — PostgreSQL cloud native High Availability and more.
-- [Store](https://github.com/MobileNativeFoundation/Store) — Data and Databases — A library for reading and writing data that lives in network, disk, and memory.

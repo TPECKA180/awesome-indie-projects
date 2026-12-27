@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [ctf-writeups](https://github.com/SababaSec/ctf-writeups) — Security and Privacy — Capture The Flag competition challenge write-ups
 - [ctf\_import](https://github.com/sciencemanx/ctf_import) — Security and Privacy — Run basic functions from stripped binaries cross platform
 - [CTF\_WRITEUPS](https://github.com/smokeleeteveryday/CTF_WRITEUPS) — Security and Privacy — CTF Writeups
 - [CTFd](https://github.com/CTFd/CTFd) — Security and Privacy — CTFs as you need them
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [featherduster](https://github.com/nccgroup/featherduster) — Security and Privacy — An automated, modular cryptanalysis tool; i.e., a Weapon of Math Destruction
 - [federation-jvm](https://github.com/apollographql/federation-jvm) — Other Software — JVM support for Apollo Federation
 - [fernflower](https://github.com/JetBrains/fernflower) — Other Software — Decompiler from Java bytecode to Java, used in IntelliJ IDEA.
-- [fiber](https://github.com/gofiber/fiber) — Web Applications — ⚡️ Express inspired web framework written in Go

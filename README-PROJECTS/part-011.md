@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [vscode](https://github.com/microsoft/vscode) — Developer Tools — Visual Studio Code
 - [vscode-language-babel](https://github.com/michaelgmcd/vscode-language-babel) — Developer Tools — VSCode syntax highlighting for today's JavaScript
 - [vscode-recipes](https://github.com/microsoft/vscode-recipes) — Developer Tools — Public GitHub software project in Developer Tools.
 - [vue](https://github.com/vuejs/vue) — Web Applications — This is the repo for Vue 2. For Vue 3, go to https://github.com/vuejs/core

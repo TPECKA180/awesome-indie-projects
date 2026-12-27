@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [markright](https://github.com/dvcrn/markright) — Developer Tools — ➡ Tauri powered markdown editor with live preview
 - [masscan](https://github.com/robertdavidgraham/masscan) — Other Software — TCP port scanner, spews SYN packets asynchronously, scanning entire Internet in under 5 minutes.
 - [material-components-android](https://github.com/material-components/material-components-android) — Mobile Applications — \[MAINTENANCE MODE\] Modular and customizable Material Design UI components for Android
 - [MaterialDrawer](https://github.com/mikepenz/MaterialDrawer) — Mobile Applications — The flexible, easy to use, all in one drawer library for your Android project. Now brand new with material 2 design.
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [Paper2Agent](https://github.com/jmiao24/Paper2Agent) — Artificial Intelligence — Paper2Agent is a multi-agent AI system that automatically transforms research papers into interactive AI agents.
 - [papercolor-theme](https://github.com/NLKNguyen/papercolor-theme) — Design — :art: Light & Dark Vim color schemes inspired by Google's Material Design
 - [paq-nvim](https://github.com/savq/paq-nvim) — Developer Tools — 🌚 Neovim package manager
-- [patator](https://github.com/lanjelot/patator) — Design — Patator is a multi-purpose brute-forcer, with a modular design and a flexible usage.

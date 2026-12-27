@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [bash-powerline](https://github.com/riobard/bash-powerline) — Developer Tools — Public GitHub software project in Developer Tools.
 - [bashhub-client](https://github.com/rcaloras/bashhub-client) — Developer Tools — :cloud: Bash history in the cloud. Indexed and searchable.
 - [bashmarks](https://github.com/huyng/bashmarks) — Developer Tools — Directory bookmarks for the shell
 - [bashstrap](https://github.com/barryclark/bashstrap) — Other Software — Public GitHub software project in Other Software.
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [CTF-Writeups](https://github.com/HackThisSite/CTF-Writeups) — Security and Privacy — Things we learned from Capture The Flag hacking competitions we participated in.
 - [CTF-Writeups](https://github.com/0e85dc6eaf/CTF-Writeups) — Security and Privacy — Writeups/solutions
 - [ctf-writeups](https://github.com/mzfr/ctf-writeups) — Security and Privacy — Writeups of Capture The Flag Competitions
-- [ctf-writeups](https://github.com/SababaSec/ctf-writeups) — Security and Privacy — Capture The Flag competition challenge write-ups

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T17:16:11Z",
+  "generated_at": "2026-12-27T15:13:39Z",
   "projects": [
     {
       "added_at": "2026-12-06T17:18:47Z",
@@ -68300,6 +68300,45 @@
         "youtube-shorts"
       ],
       "url": "https://github.com/lsszz2100/kshorts-studio"
+    },
+    {
+      "added_at": "2026-12-27T15:13:39Z",
+      "author_login": "ebrahim-ch1334",
+      "author_profile_url": "https://github.com/ebrahim-ch1334",
+      "author_user_id": 374056047,
+      "category": "Education",
+      "description": "Offline-first AI study companion that summarizes notes and generates flashcards, quizzes, and spaced-repetition study plans.",
+      "github_description": "",
+      "github_topics": [
+        "artificial-intelligence",
+        "education",
+        "flashcards",
+        "offline-first",
+        "python",
+        "quiz-generator",
+        "spaced-repetition",
+        "student-project",
+        "study-planner"
+      ],
+      "languages": [
+        "Dockerfile",
+        "Python"
+      ],
+      "license": {
+        "name": "MIT License",
+        "spdx_id": "MIT"
+      },
+      "name": "AI Study Companion",
+      "repository_id": 1513157825,
+      "status": "active",
+      "topics": [
+        "artificial-intelligence",
+        "education",
+        "flashcards",
+        "python",
+        "quiz-generator"
+      ],
+      "url": "https://github.com/ebrahim-ch1334/ai-study-companion"
     }
   ]
 }

@@ -21,6 +21,7 @@ Generated from `data/catalog/projects.json`.
 - [agentscope-java](https://github.com/agentscope-ai/agentscope-java) — Artificial Intelligence — Build distributed, production-grade, long-running agents.
 - [agy-mcp](https://github.com/tphakala/agy-mcp) — Developer Tools — agy-mcp: Model Context Protocol (MCP) server for Google Antigravity CLI (agy) with async supervision and completion wakes.
 - [ai](https://github.com/JoakimCarlsson/ai) — Artificial Intelligence — A Go toolkit for building AI agents and applications across multiple providers. Unified LLM client, agent framework with handoffs, tool calling, streaming, structured output, MCP integration, and cost tracking.
+- [AI Study Companion](https://github.com/ebrahim-ch1334/ai-study-companion) — Education — Offline-first AI study companion that summarizes notes and generates flashcards, quizzes, and spaced-repetition study plans.
 - [ai-gateway](https://github.com/ferro-labs/ai-gateway) — Artificial Intelligence — Unified AI Gateway for 30+ LLMs (OpenAI, Anthropic, Bedrock, Azure etc) with Caching, Guardrails, A/B test & cost controls. Go-native Fastest & Scalable AI Gateway LiteLLM & Kong AI Gateway alternative.
 - [airline](https://github.com/rvesse/airline) — Developer Tools — Java annotation-based framework for parsing Git like command line structures with deep extensibility
 - [AlexNet3D](https://github.com/denti/AlexNet3D) — Artificial Intelligence — This is implementation of AlexNet(2012) with 3D Convolution on TensorFlow (AlexNet 3D).
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [base16-builder](https://github.com/base16-builder/base16-builder) — Other Software — :hammer: Base16 Builder is a nimble command-line tool that generates themes for your favourite programs.
 - [bash-full-of-colors](https://github.com/slomkowski/bash-full-of-colors) — Other Software — Advanced .bashrc and .bash\_profile coming together with colorful output.
 - [bash-git-prompt](https://github.com/magicmonty/bash-git-prompt) — Developer Tools — An informative and fancy bash prompt for Git users
-- [bash-powerline](https://github.com/riobard/bash-powerline) — Developer Tools — Public GitHub software project in Developer Tools.

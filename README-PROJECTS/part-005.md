@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [gqty](https://github.com/gqty-dev/gqty) — Other Software — The No-GraphQL Client for TypeScript
 - [gracker](https://github.com/Samuirai/gracker) — Other Software — WebEngineering Project
 - [gradle](https://github.com/gradle/gradle) — Other Software — Adaptable, fast automation for all
 - [graffle](https://github.com/graffle-js/graffle) — Other Software — Simple GraphQL Client for JavaScript. Minimal. Extensible. Type Safe. Runs everywhere.
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [jbot](https://github.com/rampatra/jbot) — Other Software — Make Slack and Facebook Bots in Java.
 - [jcommander](https://github.com/cbeust/jcommander) — Libraries and Frameworks — Command line parsing framework for Java
 - [Jctx](https://github.com/Shashwat-Gupta57/Jctx) — Developer Tools — Public GitHub software project in Developer Tools.
-- [JDA](https://github.com/discord-jda/JDA) — Libraries and Frameworks — Java wrapper for the popular chat & VOIP service: Discord https://discord.com

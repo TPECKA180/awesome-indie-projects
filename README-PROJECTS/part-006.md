@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [JDA](https://github.com/discord-jda/JDA) — Libraries and Frameworks — Java wrapper for the popular chat & VOIP service: Discord https://discord.com
 - [jdbi](https://github.com/jdbi/jdbi) — Data and Databases — The Jdbi library provides convenient, idiomatic access to relational databases in Java and other JVM technologies such as Kotlin, Clojure or Scala.
 - [jedis](https://github.com/redis/jedis) — Other Software — Redis Java client
 - [jeff](https://github.com/abraithwaite/jeff) — Web Applications — 🍍Jeff provides the simplest way to manage web sessions in Go.
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [MariaDB4j](https://github.com/vorburger/MariaDB4j) — Hardware and Embedded — MariaDB Embedded in Java JAR
 - [markdownlint](https://github.com/DavidAnson/markdownlint) — Other Software — A Node.js style checker and lint tool for Markdown/CommonMark files.
 - [marker](https://github.com/pindexis/marker) — Other Software — The terminal command palette
-- [markright](https://github.com/dvcrn/markright) — Developer Tools — ➡ Tauri powered markdown editor with live preview

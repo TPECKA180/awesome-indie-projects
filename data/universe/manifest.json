@@ -1,23 +1,23 @@
 {
   "formatVersion": 1,
-  "catalogVersion": "2026-12-22T17:16:11Z",
-  "generatedAt": "2026-12-22T17:16:11Z",
-  "projectCount": 1044,
+  "catalogVersion": "2026-12-27T15:13:39Z",
+  "generatedAt": "2026-12-27T15:13:39Z",
+  "projectCount": 1045,
   "constellationCount": 18,
-  "connectionCount": 2190,
+  "connectionCount": 2193,
   "summary": {
-    "projectCount": 1044,
+    "projectCount": 1045,
     "constellationCount": 18,
-    "connectionCount": 2190,
+    "connectionCount": 2193,
     "minimumDegree": 1,
     "maximumDegree": 5,
-    "averageDegree": 4.195,
+    "averageDegree": 4.197,
     "isolatedCount": 0,
     "languageBytesCoverage": 985,
     "starCountCoverage": 1004,
     "topStarCount": 20,
-    "missingLanguageBytes": 59,
-    "missingStarCounts": 40
+    "missingLanguageBytes": 60,
+    "missingStarCounts": 41
   },
   "constellations": [
     {
@@ -95,7 +95,7 @@
         91.883,
         -121.403
       ],
-      "count": 4
+      "count": 5
     },
     {
       "name": "Games",
@@ -222,37 +222,37 @@
   "files": {
     "stars": {
       "path": "stars.json.gz.b64",
-      "bytes": 105324,
-      "sha256": "12edb6f8e5a054caad5068f19741526c1206111753a96680389e214f74f7d242",
+      "bytes": 105448,
+      "sha256": "21047e2b9d34b54707d5c3105116d77e1b94d1865caaaf90420b893e6528951d",
       "encoding": "base64+gzip",
-      "uncompressedBytes": 509008
+      "uncompressedBytes": 509463
     },
     "connections": {
       "path": "connections.json.gz.b64",
-      "bytes": 17208,
-      "sha256": "fe3a4fd7395bd17b829ae768e45fe2e326a5c4e19a498957d21d3b217fde2709",
+      "bytes": 17232,
+      "sha256": "e1e416262d64e87a317974fc70fc0457f03355f1bae07892aeff6f3220202ead",
       "encoding": "base64+gzip",
-      "uncompressedBytes": 36502
+      "uncompressedBytes": 36555
     },
     "history": {
       "path": "history.json",
-      "bytes": 15865,
-      "sha256": "dac17d3283447989130f7965a632fd5e32b8a864d0770fcd13cec0bcb45c9a3b"
+      "bytes": 17064,
+      "sha256": "989862c87116c1be9cb2633d276e19caa33db697835f143a66c4776bf81bb02d"
     },
     "catalogIndex": {
       "path": "../catalog/index.json",
       "bytes": 6680,
-      "sha256": "a9cc2713306e64e4d2917d2748daf19b636d5145da13d64bf4b8653e5e29952c"
+      "sha256": "bcd9e30d7ab56ae6ce3944552ab4a014cef2604a8cbcd81f51ad0d78106bfda2"
     }
   },
-  "initialDataBytes": 129212,
-  "historySnapshotCount": 5,
+  "initialDataBytes": 129360,
+  "historySnapshotCount": 6,
   "historyAvailableFrom": "2026-12-12",
   "catalogShardCount": 18,
-  "catalogDetailBytes": 1987332,
+  "catalogDetailBytes": 1988878,
   "coordinateRule": "Stable ID/topic/category hash; stars and language weights never affect position.",
   "colorRule": "40% category + 60% byte-weighted GitHub Linguist languages in OKLab; missing byte data is reported and uses category color.",
   "luminosityRule": "Logarithmic GitHub star count; missing counts use minimum visible luminosity and are reported.",
-  "siteBytes": 17291934,
+  "siteBytes": 17317574,
   "siteBudgetState": "ok"
 }

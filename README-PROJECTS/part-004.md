@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [fiber](https://github.com/gofiber/fiber) — Web Applications — ⚡️ Express inspired web framework written in Go
 - [fibratus](https://github.com/rabbitstack/fibratus) — Security and Privacy — Security sensor for realtime threat detection and protection
 - [first-interaction](https://github.com/actions/first-interaction) — Other Software — An action for filtering pull requests and issues from first-time contributors
 - [flac](https://github.com/mewkiz/flac) — Libraries and Frameworks — Package flac provides access to FLAC (Free Lossless Audio Codec) streams.
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [gpu-shield](https://github.com/TPECKA180/gpu-shield) — Other Software — Windows GPU temperature guard: configurable shutdown threshold, system tray and recommendations for 20 popular GPUs.
 - [gql](https://github.com/deno-libs/gql) — Other Software — ☁ Universal GraphQL HTTP middleware for Deno and Bun
 - [gqloom](https://github.com/modevol-com/gqloom) — Other Software — Weave GraphQL schema and resolvers using runtime types in TypeScript/JavaScript
-- [gqty](https://github.com/gqty-dev/gqty) — Other Software — The No-GraphQL Client for TypeScript

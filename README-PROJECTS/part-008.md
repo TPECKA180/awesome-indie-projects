@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [patator](https://github.com/lanjelot/patator) — Design — Patator is a multi-purpose brute-forcer, with a modular design and a flexible usage.
 - [PathPicker](https://github.com/meta/PathPicker) — Developer Tools — PathPicker accepts a wide range of input -- output from git commands, grep results, searches -- pretty much anything. After parsing the input, PathPicker presents you with a nice UI to select which files you're interested in. After that you
 - [patroni](https://github.com/patroni/patroni) — Other Software — A template for PostgreSQL High Availability with Etcd, Consul, ZooKeeper, or Kubernetes
 - [pckr.nvim](https://github.com/lewis6991/pckr.nvim) — Developer Tools — Spiritual successor of https://github.com/wbthomason/packer.nvim
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [RoaringBitmap](https://github.com/RoaringBitmap/RoaringBitmap) — Other Software — A better compressed bitset in Java: used by Apache Spark, Netflix Atlas, Apache Pinot, Tablesaw, and many others
 - [rocks.nvim](https://github.com/lumen-oss/rocks.nvim) — Developer Tools — 🌒 Neovim plugin management inspired by Cargo, powered by luarocks
 - [RootTheBox](https://github.com/moloch--/RootTheBox) — Security and Privacy — A Game of Hackers (CTF Scoreboard & Game Manager)
-- [ROPgadget](https://github.com/JonathanSalwan/ROPgadget) — Other Software — This tool lets you search your gadgets on your binaries to facilitate your ROP exploitation. ROPgadget supports ELF, PE and Mach-O format on x86, x64, ARM, ARM64, PowerPC, SPARC, MIPS, RISC-V 64, and RISC-V Compressed architectures.
