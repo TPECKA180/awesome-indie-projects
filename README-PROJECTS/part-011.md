@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [Viperit](https://github.com/ferranabello/Viperit) — Mobile Applications — Viper Framework for iOS using Swift
 - [volatility](https://github.com/volatilityfoundation/volatility) — Libraries and Frameworks — An advanced memory forensics framework
 - [Voxray](https://github.com/Voxray-AI/Voxray) — Artificial Intelligence — Open-source real-time Voice AI infrastructure in Go. Stream audio via WebRTC or WebSocket, connect STT → LLM → TTS pipelines, and build scalable voice agents and conversational AI applications.
 - [vscode](https://github.com/microsoft/vscode) — Developer Tools — Visual Studio Code

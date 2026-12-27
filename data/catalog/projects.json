@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T15:26:53Z",
+  "generated_at": "2026-12-27T15:30:28Z",
   "projects": [
     {
       "added_at": "2026-12-06T17:18:47Z",
@@ -68411,6 +68411,50 @@
         "zero-dependency"
       ],
       "url": "https://github.com/cydiz/pigment-mix"
+    },
+    {
+      "added_at": "2026-12-27T15:30:28Z",
+      "author_login": "ThamaraiselvanS2005",
+      "author_profile_url": "https://github.com/ThamaraiselvanS2005",
+      "author_user_id": 204438515,
+      "category": "Developer Tools",
+      "description": "Prism checks translated layouts at larger text sizes and compares local JSON files for missing messages and changed placeholders.",
+      "github_description": "",
+      "github_topics": [
+        "accessibility",
+        "accessibility-testing",
+        "axe-core",
+        "i18n",
+        "internationalization",
+        "javascript",
+        "keyboard-navigation",
+        "localization",
+        "playwright",
+        "regression-testing",
+        "right-to-left",
+        "tamil",
+        "visual-testing"
+      ],
+      "languages": [
+        "Batchfile",
+        "CSS",
+        "HTML",
+        "JavaScript"
+      ],
+      "license": {
+        "name": "MIT License",
+        "spdx_id": "MIT"
+      },
+      "name": "Prism",
+      "repository_id": 1503340478,
+      "status": "active",
+      "topics": [
+        "accessibility-testing",
+        "javascript",
+        "localization",
+        "playwright"
+      ],
+      "url": "https://github.com/ThamaraiselvanS2005/prism"
     }
   ]
 }

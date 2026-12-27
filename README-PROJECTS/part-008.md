@@ -55,6 +55,7 @@ Generated from `data/catalog/projects.json`.
 - [prettier-vscode](https://github.com/prettier/prettier-vscode) — Developer Tools — Visual Studio Code extension for Prettier
 - [prettytensor](https://github.com/google/prettytensor) — Artificial Intelligence — Pretty Tensor: Fluent Networks in TensorFlow
 - [prezto](https://github.com/sorin-ionescu/prezto) — Developer Tools — The configuration framework for Zsh
+- [Prism](https://github.com/ThamaraiselvanS2005/prism) — Developer Tools — Prism checks translated layouts at larger text sizes and compares local JSON files for missing messages and changed placeholders.
 - [private-gpt](https://github.com/zylon-ai/private-gpt) — Artificial Intelligence — Complete API layer for private AI applications on local models: RAG, skills, tools, MCP, text-to-sql, and more. Works with any OpenAI-compatible inference server.
 - [protege](https://github.com/protegeproject/protege) — Desktop Applications — Protege Desktop
 - [protoactor-go](https://github.com/asynkron/protoactor-go) — Other Software — Proto Actor - Ultra fast distributed actors for Go, C# and Java/Kotlin
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [ripgrep](https://github.com/BurntSushi/ripgrep) — Developer Tools — ripgrep recursively searches directories for a regex pattern while respecting your gitignore
 - [RL\_toolbox](https://github.com/jjkke88/RL_toolbox) — Education — reinfore learning tool box, contains trpo, a3c algorithm for continous action space
 - [RoaringBitmap](https://github.com/RoaringBitmap/RoaringBitmap) — Other Software — A better compressed bitset in Java: used by Apache Spark, Netflix Atlas, Apache Pinot, Tablesaw, and many others
-- [rocks.nvim](https://github.com/lumen-oss/rocks.nvim) — Developer Tools — 🌒 Neovim plugin management inspired by Cargo, powered by luarocks

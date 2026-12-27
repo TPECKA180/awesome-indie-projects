@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [rocks.nvim](https://github.com/lumen-oss/rocks.nvim) — Developer Tools — 🌒 Neovim plugin management inspired by Cargo, powered by luarocks
 - [RootTheBox](https://github.com/moloch--/RootTheBox) — Security and Privacy — A Game of Hackers (CTF Scoreboard & Game Manager)
 - [ROPgadget](https://github.com/JonathanSalwan/ROPgadget) — Other Software — This tool lets you search your gadgets on your binaries to facilitate your ROP exploitation. ROPgadget supports ELF, PE and Mach-O format on x86, x64, ARM, ARM64, PowerPC, SPARC, MIPS, RISC-V 64, and RISC-V Compressed architectures.
 - [roseau](https://github.com/alien-tools/roseau) — Libraries and Frameworks — Fast and accurate API breaking change and compatibility analysis of Java libraries.
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [starter-workflows](https://github.com/actions/starter-workflows) — Other Software — Accelerating new GitHub Actions workflows
 - [StateViewController](https://github.com/davidask/StateViewController) — Mobile Applications — Stateful view controller containment for iOS and tvOS
 - [StegCracker](https://github.com/Paradoxis/StegCracker) — Security and Privacy — Steganography brute-force utility to uncover hidden data inside files
-- [stegextract](https://github.com/evyatarmeged/stegextract) — Security and Privacy — Detect hidden files and text in images

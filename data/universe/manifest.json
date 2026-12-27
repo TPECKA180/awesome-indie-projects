@@ -1,23 +1,23 @@
 {
   "formatVersion": 1,
-  "catalogVersion": "2026-12-27T15:26:53Z",
-  "generatedAt": "2026-12-27T15:26:53Z",
-  "projectCount": 1047,
+  "catalogVersion": "2026-12-27T15:30:28Z",
+  "generatedAt": "2026-12-27T15:30:28Z",
+  "projectCount": 1048,
   "constellationCount": 18,
-  "connectionCount": 2199,
+  "connectionCount": 2202,
   "summary": {
-    "projectCount": 1047,
+    "projectCount": 1048,
     "constellationCount": 18,
-    "connectionCount": 2199,
+    "connectionCount": 2202,
     "minimumDegree": 1,
     "maximumDegree": 5,
-    "averageDegree": 4.201,
+    "averageDegree": 4.202,
     "isolatedCount": 0,
     "languageBytesCoverage": 985,
     "starCountCoverage": 1004,
     "topStarCount": 20,
-    "missingLanguageBytes": 62,
-    "missingStarCounts": 43
+    "missingLanguageBytes": 63,
+    "missingStarCounts": 44
   },
   "constellations": [
     {
@@ -84,7 +84,7 @@
         -31.688,
         -113.558
       ],
-      "count": 126
+      "count": 127
     },
     {
       "name": "Education",
@@ -222,37 +222,37 @@
   "files": {
     "stars": {
       "path": "stars.json.gz.b64",
-      "bytes": 105600,
-      "sha256": "0ef7e74598fe969b6f8f1ae8817334c18e13da0f212ecf349960d5107a1dfb9e",
+      "bytes": 105692,
+      "sha256": "3e8b06970f02250136a3f64c3d8e41f14e0628994b794becab381a2d260f6676",
       "encoding": "base64+gzip",
-      "uncompressedBytes": 510383
+      "uncompressedBytes": 510862
     },
     "connections": {
       "path": "connections.json.gz.b64",
-      "bytes": 17272,
-      "sha256": "f48657b1a67d7c8fe7c0946a07e7b573adea2674b0d1134644adbd4e99821e1b",
+      "bytes": 17296,
+      "sha256": "2e6ac68b257b8a21a78dacecfa55513de9003d46188ebf2f310e405b8f6e477b",
       "encoding": "base64+gzip",
-      "uncompressedBytes": 36663
+      "uncompressedBytes": 36717
     },
     "history": {
       "path": "history.json",
-      "bytes": 17086,
-      "sha256": "be0f04f12e9ae331e4889507a050e6738f3d6b27a5a00a48bbc1f4c00f78beb0"
+      "bytes": 17097,
+      "sha256": "0bad84796b512d06a02f7274ff09bdc7bab90a87aad314badec995a8f5995039"
     },
     "catalogIndex": {
       "path": "../catalog/index.json",
       "bytes": 6681,
-      "sha256": "9266cfb573d8264fef25608f9985334999765085c83711e92fe88e1525a56db6"
+      "sha256": "4a7e323e7cbc6276abadb63788bda1299f6afc09f41fdc423ce81f451364994c"
     }
   },
-  "initialDataBytes": 129553,
+  "initialDataBytes": 129669,
   "historySnapshotCount": 6,
   "historyAvailableFrom": "2026-12-12",
   "catalogShardCount": 18,
-  "catalogDetailBytes": 1991750,
+  "catalogDetailBytes": 1993383,
   "coordinateRule": "Stable ID/topic/category hash; stars and language weights never affect position.",
   "colorRule": "40% category + 60% byte-weighted GitHub Linguist languages in OKLab; missing byte data is reported and uses category color.",
   "luminosityRule": "Logarithmic GitHub star count; missing counts use minimum visible luminosity and are reported.",
-  "siteBytes": 17367819,
+  "siteBytes": 17396515,
   "siteBudgetState": "ok"
 }
