@@ -1,23 +1,23 @@
 {
   "formatVersion": 1,
-  "catalogVersion": "2026-12-27T15:23:18Z",
-  "generatedAt": "2026-12-27T15:23:18Z",
-  "projectCount": 1046,
+  "catalogVersion": "2026-12-27T15:26:53Z",
+  "generatedAt": "2026-12-27T15:26:53Z",
+  "projectCount": 1047,
   "constellationCount": 18,
-  "connectionCount": 2196,
+  "connectionCount": 2199,
   "summary": {
-    "projectCount": 1046,
+    "projectCount": 1047,
     "constellationCount": 18,
-    "connectionCount": 2196,
+    "connectionCount": 2199,
     "minimumDegree": 1,
     "maximumDegree": 5,
-    "averageDegree": 4.199,
+    "averageDegree": 4.201,
     "isolatedCount": 0,
     "languageBytesCoverage": 985,
     "starCountCoverage": 1004,
     "topStarCount": 20,
-    "missingLanguageBytes": 61,
-    "missingStarCounts": 42
+    "missingLanguageBytes": 62,
+    "missingStarCounts": 43
   },
   "constellations": [
     {
@@ -128,7 +128,7 @@
         -213.097,
         -72.314
       ],
-      "count": 131
+      "count": 132
     },
     {
       "name": "Mobile Applications",
@@ -222,37 +222,37 @@
   "files": {
     "stars": {
       "path": "stars.json.gz.b64",
-      "bytes": 105508,
-      "sha256": "364452d555ef16ca49b7be6260a586d2605deff15bc578733f78a1de0fb23f6e",
+      "bytes": 105600,
+      "sha256": "0ef7e74598fe969b6f8f1ae8817334c18e13da0f212ecf349960d5107a1dfb9e",
       "encoding": "base64+gzip",
-      "uncompressedBytes": 509921
+      "uncompressedBytes": 510383
     },
     "connections": {
       "path": "connections.json.gz.b64",
-      "bytes": 17252,
-      "sha256": "3274be6e84f942cc045fc449bd6c54d93dc1111786d81e442b1615f91c5ba108",
+      "bytes": 17272,
+      "sha256": "f48657b1a67d7c8fe7c0946a07e7b573adea2674b0d1134644adbd4e99821e1b",
       "encoding": "base64+gzip",
-      "uncompressedBytes": 36609
+      "uncompressedBytes": 36663
     },
     "history": {
       "path": "history.json",
-      "bytes": 17075,
-      "sha256": "11c50807f2059690519298622cdeeb24e5e070148da60086d66e2a267a0efe87"
+      "bytes": 17086,
+      "sha256": "be0f04f12e9ae331e4889507a050e6738f3d6b27a5a00a48bbc1f4c00f78beb0"
     },
     "catalogIndex": {
       "path": "../catalog/index.json",
       "bytes": 6681,
-      "sha256": "4d420da9dcc13c85933107a17ded2d3149f23eafcc618efb6a95f88832ab4ad4"
+      "sha256": "9266cfb573d8264fef25608f9985334999765085c83711e92fe88e1525a56db6"
     }
   },
-  "initialDataBytes": 129441,
+  "initialDataBytes": 129553,
   "historySnapshotCount": 6,
   "historyAvailableFrom": "2026-12-12",
   "catalogShardCount": 18,
-  "catalogDetailBytes": 1990300,
+  "catalogDetailBytes": 1991750,
   "coordinateRule": "Stable ID/topic/category hash; stars and language weights never affect position.",
   "colorRule": "40% category + 60% byte-weighted GitHub Linguist languages in OKLab; missing byte data is reported and uses category color.",
   "luminosityRule": "Logarithmic GitHub star count; missing counts use minimum visible luminosity and are reported.",
-  "siteBytes": 17336576,
+  "siteBytes": 17367819,
   "siteBudgetState": "ok"
 }

@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [stolon](https://github.com/sorintlab/stolon) — Other Software — PostgreSQL cloud native High Availability and more.
 - [Store](https://github.com/MobileNativeFoundation/Store) — Data and Databases — A library for reading and writing data that lives in network, disk, and memory.
 - [store.nvim](https://github.com/alex-popov-tech/store.nvim) — Developer Tools — 🤖 6200+ neovim plugins database with automatic installation! 🚀
 - [storm](https://github.com/apache/storm) — Other Software — Apache Storm
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [vim-tomorrow-theme](https://github.com/chriskempson/vim-tomorrow-theme) — Other Software — Tomorrow Theme for Vim
 - [vineflower](https://github.com/Vineflower/vineflower) — Other Software — Modern Java decompiler aiming to be as accurate as possible, with an emphasis on output quality. Fork of the Fernflower decompiler.
 - [Viperit](https://github.com/ferranabello/Viperit) — Mobile Applications — Viper Framework for iOS using Swift
-- [volatility](https://github.com/volatilityfoundation/volatility) — Libraries and Frameworks — An advanced memory forensics framework

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T15:23:18Z",
+  "generated_at": "2026-12-27T15:26:53Z",
   "projects": [
     {
       "added_at": "2026-12-06T17:18:47Z",
@@ -68375,6 +68375,42 @@
         "study-planner"
       ],
       "url": "https://github.com/ebrahim-ch1334/studycloud-assistant"
+    },
+    {
+      "added_at": "2026-12-27T15:26:53Z",
+      "author_login": "cydiz",
+      "author_profile_url": "https://github.com/cydiz",
+      "author_user_id": 4023211,
+      "category": "Libraries and Frameworks",
+      "description": "Zero-dependency JavaScript library for subtractive paint mixing (blue and yellow blend to green), sRGB and OKLab comparison, and CIEDE2000 perceptual color scoring.",
+      "github_description": "",
+      "github_topics": [
+        "ciede2000",
+        "color-mixing",
+        "color-science",
+        "javascript",
+        "oklab",
+        "paint-mixing",
+        "zero-dependency"
+      ],
+      "languages": [
+        "JavaScript"
+      ],
+      "license": {
+        "name": "MIT License",
+        "spdx_id": "MIT"
+      },
+      "name": "pigment-mix",
+      "repository_id": 1507283348,
+      "status": "active",
+      "topics": [
+        "ciede2000",
+        "color-mixing",
+        "javascript",
+        "oklab",
+        "zero-dependency"
+      ],
+      "url": "https://github.com/cydiz/pigment-mix"
     }
   ]
 }

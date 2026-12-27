@@ -34,6 +34,7 @@ Generated from `data/catalog/projects.json`.
 - [piccolo\_admin](https://github.com/piccolo-orm/piccolo_admin) — Data and Databases — A powerful web admin for your database.
 - [picocli](https://github.com/remkop/picocli) — Developer Tools — Picocli is a modern framework for building powerful, user-friendly, GraalVM-enabled command line apps with ease. It supports colors, autocompletion, subcommands, and more. In 1 source file so apps can include as source & avoid adding a depe
 - [picoCTF](https://github.com/CyLabAcademy/picoCTF) — Other Software — The platform used to run picoCTF 2019. (deprecated)
+- [pigment-mix](https://github.com/cydiz/pigment-mix) — Libraries and Frameworks — Zero-dependency JavaScript library for subtractive paint mixing (blue and yellow blend to green), sRGB and OKLab comparison, and CIEDE2000 perceptual color scoring.
 - [pigsty](https://github.com/pgsty/pigsty) — Data and Databases — Enterprise-Grade OSS PostgreSQL Distribution with HA, PITR, IaC, Monitor, 13 kernel forks and 632 PG extensions. Best-of-breed products integrated as a platform. Self-host Postgres like a Pro!
 - [PINCE](https://github.com/korcankaraokcu/PINCE) — Other Software — Reverse engineering tool for Linux
 - [PinCTF](https://github.com/ChrisTheCoolHut/PinCTF) — Security and Privacy — Using Intel's PIN tool to solve CTF problems
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [RL\_toolbox](https://github.com/jjkke88/RL_toolbox) — Education — reinfore learning tool box, contains trpo, a3c algorithm for continous action space
 - [RoaringBitmap](https://github.com/RoaringBitmap/RoaringBitmap) — Other Software — A better compressed bitset in Java: used by Apache Spark, Netflix Atlas, Apache Pinot, Tablesaw, and many others
 - [rocks.nvim](https://github.com/lumen-oss/rocks.nvim) — Developer Tools — 🌒 Neovim plugin management inspired by Cargo, powered by luarocks
-- [RootTheBox](https://github.com/moloch--/RootTheBox) — Security and Privacy — A Game of Hackers (CTF Scoreboard & Game Manager)
