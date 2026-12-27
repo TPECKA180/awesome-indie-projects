@@ -60,6 +60,7 @@ Generated from `data/catalog/projects.json`.
 - [the\_silver\_searcher](https://github.com/ggreer/the_silver_searcher) — Other Software — A code-searching tool similar to ack, but faster.
 - [thefuck](https://github.com/nvbn/thefuck) — Developer Tools — Magnificent app which corrects your previous console command.
 - [thermal](https://github.com/jadmadi/thermal) — Developer Tools — Multi-agent terminal heatmap, token FinOps, workload replay, and verifiable receipts for 15+ agents
+- [thermal-label-4x6-check](https://github.com/lsustc/thermal-label-4x6-check) — Productivity — Zero-dependency MIT Python CLI and browser diagnostic tool that inspects shipping label PDFs for 4x6 thermal page geometry and barcode scaling issues.
 - [thingscoop](https://github.com/agermanidis/thingscoop) — Other Software — Search and filter videos based on objects that appear in them using convolutional neural networks
 - [ThreatMapper](https://github.com/deepfence/ThreatMapper) — Other Software — Open Source Cloud Native Application Protection Platform (CNAPP)
 - [threeten-extra](https://github.com/ThreeTen/threeten-extra) — Other Software — Provides additional date-time classes that complement those in JDK 8
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [vico](https://github.com/patrykandpatrick/vico) — Mobile Applications — A powerful and extensible chart library for Compose Multiplatform.
 - [vim-colors-solarized](https://github.com/altercation/vim-colors-solarized) — Developer Tools — precision colorscheme for the vim text editor
 - [vim-hybrid](https://github.com/w0ng/vim-hybrid) — Other Software — A dark color scheme for Vim
-- [vim-monochrome](https://github.com/fxn/vim-monochrome) — Other Software — Monochrome color scheme for Vim

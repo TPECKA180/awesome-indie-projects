@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [vim-monochrome](https://github.com/fxn/vim-monochrome) — Other Software — Monochrome color scheme for Vim
 - [vim-polyglot](https://github.com/vim-polyglot/vim-polyglot) — Other Software — A solid language pack for Vim.
 - [vim-tomorrow-theme](https://github.com/chriskempson/vim-tomorrow-theme) — Other Software — Tomorrow Theme for Vim
 - [vineflower](https://github.com/Vineflower/vineflower) — Other Software — Modern Java decompiler aiming to be as accurate as possible, with an emphasis on output quality. Fork of the Fernflower decompiler.

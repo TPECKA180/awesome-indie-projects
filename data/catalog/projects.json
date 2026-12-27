@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T15:41:40Z",
+  "generated_at": "2026-12-27T15:45:35Z",
   "projects": [
     {
       "added_at": "2026-12-06T17:18:47Z",
@@ -68574,6 +68574,46 @@
         "tokens"
       ],
       "url": "https://github.com/lsszz2100/agentspend"
+    },
+    {
+      "added_at": "2026-12-27T15:45:35Z",
+      "author_login": "lsustc",
+      "author_profile_url": "https://github.com/lsustc",
+      "author_user_id": 20509834,
+      "category": "Productivity",
+      "description": "Zero-dependency MIT Python CLI and browser diagnostic tool that inspects shipping label PDFs for 4x6 thermal page geometry and barcode scaling issues.",
+      "github_description": "",
+      "github_topics": [
+        "4x6-label",
+        "ecommerce",
+        "munbyn",
+        "pdf-preflight",
+        "rollo",
+        "shipping-labels",
+        "thermal-printer",
+        "zebra"
+      ],
+      "languages": [
+        "CSS",
+        "HTML",
+        "JavaScript",
+        "Python"
+      ],
+      "license": {
+        "name": "MIT License",
+        "spdx_id": "MIT"
+      },
+      "name": "thermal-label-4x6-check",
+      "repository_id": 1503103103,
+      "status": "active",
+      "topics": [
+        "4x6-label",
+        "ecommerce",
+        "pdf-preflight",
+        "shipping-labels",
+        "thermal-printer"
+      ],
+      "url": "https://github.com/lsustc/thermal-label-4x6-check"
     }
   ]
 }
