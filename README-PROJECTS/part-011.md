@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [vim-tomorrow-theme](https://github.com/chriskempson/vim-tomorrow-theme) — Other Software — Tomorrow Theme for Vim
 - [vineflower](https://github.com/Vineflower/vineflower) — Other Software — Modern Java decompiler aiming to be as accurate as possible, with an emphasis on output quality. Fork of the Fernflower decompiler.
 - [Viperit](https://github.com/ferranabello/Viperit) — Mobile Applications — Viper Framework for iOS using Swift
 - [volatility](https://github.com/volatilityfoundation/volatility) — Libraries and Frameworks — An advanced memory forensics framework

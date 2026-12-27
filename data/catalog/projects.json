@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T15:34:05Z",
+  "generated_at": "2026-12-27T15:37:50Z",
   "projects": [
     {
       "added_at": "2026-12-06T17:18:47Z",
@@ -68497,6 +68497,48 @@
         "windows"
       ],
       "url": "https://github.com/lsszz2100/barohae"
+    },
+    {
+      "added_at": "2026-12-27T15:37:50Z",
+      "author_login": "rushmanthnalluri",
+      "author_profile_url": "https://github.com/rushmanthnalluri",
+      "author_user_id": 223413137,
+      "category": "Developer Tools",
+      "description": "AI-assisted MIT-licensed catalog of open-source software alternatives, developer free-tier services and public API metadata with offline Python search.",
+      "github_description": "",
+      "github_topics": [
+        "awesome-list",
+        "developer-tools",
+        "foss",
+        "free-for-dev",
+        "free-software",
+        "open-source",
+        "open-source-alternatives",
+        "public-apis",
+        "python",
+        "resources",
+        "self-hosted"
+      ],
+      "languages": [
+        "HTML",
+        "JavaScript",
+        "Python"
+      ],
+      "license": {
+        "name": "MIT License",
+        "spdx_id": "MIT"
+      },
+      "name": "Open Source Alternatives",
+      "repository_id": 1510867614,
+      "status": "active",
+      "topics": [
+        "developer-tools",
+        "open-source",
+        "open-source-alternatives",
+        "public-apis",
+        "python"
+      ],
+      "url": "https://github.com/rushmanthnalluri/open-source-alternatives"
     }
   ]
 }

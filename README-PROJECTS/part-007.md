@@ -84,6 +84,7 @@ Generated from `data/catalog/projects.json`.
 - [one-dark-syntax](https://github.com/atom/one-dark-syntax) — Other Software — Atom One dark syntax theme
 - [one-light-syntax](https://github.com/atom/one-light-syntax) — Other Software — Atom One light syntax theme
 - [one\_gadget](https://github.com/david942j/one_gadget) — Security and Privacy — The best tool for finding one gadget RCE in libc.so.6
+- [Open Source Alternatives](https://github.com/rushmanthnalluri/open-source-alternatives) — Developer Tools — AI-assisted MIT-licensed catalog of open-source software alternatives, developer free-tier services and public API metadata with offline Python search.
 - [open-notebook](https://github.com/lfnovo/open-notebook) — Education — An Open Source implementation of Notebook LM with more flexibility and features
 - [open-source-ios-apps](https://github.com/dkhamsing/open-source-ios-apps) — Mobile Applications — :iphone: Collaborative List of Open-Source iOS Apps
 - [open-source-mac-os-apps](https://github.com/serhii-londar/open-source-mac-os-apps) — Desktop Applications — 🚀 Awesome list of open source applications for macOS. https://serhii-londar.github.io/open-source-mac-os-apps https://t.me/s/opensourcemacosapps
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [PAF](https://github.com/ClusterLabs/PAF) — Data and Databases — PostgreSQL Automatic Failover: High-Availibility for Postgres, based on Pacemaker and Corosync.
 - [palantir-java-format](https://github.com/palantir/palantir-java-format) — Other Software — A modern, lambda-friendly, 120 character Java formatter.
 - [Paper2Agent](https://github.com/jmiao24/Paper2Agent) — Artificial Intelligence — Paper2Agent is a multi-agent AI system that automatically transforms research papers into interactive AI agents.
-- [papercolor-theme](https://github.com/NLKNguyen/papercolor-theme) — Design — :art: Light & Dark Vim color schemes inspired by Google's Material Design
