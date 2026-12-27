@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T15:49:19Z",
+  "generated_at": "2026-12-27T15:53:19Z",
   "projects": [
     {
       "added_at": "2026-12-06T17:18:47Z",
@@ -68652,6 +68652,44 @@
         "self-publishing"
       ],
       "url": "https://github.com/lsustc/kdp-bleed-preflight"
+    },
+    {
+      "added_at": "2026-12-27T15:53:19Z",
+      "author_login": "aaqilmohamedkt",
+      "author_profile_url": "https://github.com/aaqilmohamedkt",
+      "author_user_id": 301678182,
+      "category": "Developer Tools",
+      "description": "Local Rust CLI by its author, submitted with AI assistance, that compresses LLM prompts, estimates tokens, and tracks usage budgets so Claude limits last longer.",
+      "github_description": "",
+      "github_topics": [
+        "ai-tools",
+        "claude",
+        "claude-ai",
+        "cli",
+        "developer-tools",
+        "llm",
+        "prompt-engineering",
+        "rust",
+        "token-optimization"
+      ],
+      "languages": [
+        "Rust"
+      ],
+      "license": {
+        "name": "MIT License",
+        "spdx_id": "MIT"
+      },
+      "name": "Claude Limit Saver",
+      "repository_id": 1504322025,
+      "status": "active",
+      "topics": [
+        "ai-tools",
+        "cli",
+        "developer-tools",
+        "rust",
+        "token-optimization"
+      ],
+      "url": "https://github.com/aaqilmohamedkt/claude-limit-saver"
     }
   ]
 }

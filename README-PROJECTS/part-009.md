@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [rewrite](https://github.com/openrewrite/rewrite) — Other Software — Automated mass refactoring of source code.
 - [rgbds](https://github.com/gbdev/rgbds) — Games — Rednex Game Boy Development System - An assembly toolchain for the Nintendo Game Boy and Game Boy Color
 - [ripgrep](https://github.com/BurntSushi/ripgrep) — Developer Tools — ripgrep recursively searches directories for a regex pattern while respecting your gitignore
 - [RL\_toolbox](https://github.com/jjkke88/RL_toolbox) — Education — reinfore learning tool box, contains trpo, a3c algorithm for continous action space
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [SRGAN](https://github.com/tensorlayer/SRGAN) — Artificial Intelligence — Photo-Realistic Single Image Super-Resolution Using a Generative Adversarial Network
 - [sshfs](https://github.com/osxfuse/sshfs) — Other Software — File system based on the SSH File Transfer Protocol
 - [stale](https://github.com/actions/stale) — Other Software — Marks issues and pull requests that have not had recent interaction
-- [starlette-admin](https://github.com/jowilf/starlette-admin) — Libraries and Frameworks — Fast, beautiful and extensible administrative interface framework for FastApi & Starlette applications

@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [gpu-shield](https://github.com/TPECKA180/gpu-shield) — Other Software — Windows GPU temperature guard: configurable shutdown threshold, system tray and recommendations for 20 popular GPUs.
 - [gql](https://github.com/deno-libs/gql) — Other Software — ☁ Universal GraphQL HTTP middleware for Deno and Bun
 - [gqloom](https://github.com/modevol-com/gqloom) — Other Software — Weave GraphQL schema and resolvers using runtime types in TypeScript/JavaScript
 - [gqty](https://github.com/gqty-dev/gqty) — Other Software — The No-GraphQL Client for TypeScript
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [javascript-action](https://github.com/actions/javascript-action) — Productivity — Create a JavaScript Action with tests, linting, workflow, publishing, and versioning
 - [javassist](https://github.com/jboss-javassist/javassist) — Other Software — Java bytecode engineering toolkit
 - [jbock](https://github.com/jbock-java/jbock) — Other Software — Reflectionless command line parser
-- [jbot](https://github.com/rampatra/jbot) — Other Software — Make Slack and Facebook Bots in Java.

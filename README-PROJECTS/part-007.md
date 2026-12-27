@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [mapstruct](https://github.com/mapstruct/mapstruct) — Other Software — An annotation processor for generating type-safe bean mappers
 - [MariaDB4j](https://github.com/vorburger/MariaDB4j) — Hardware and Embedded — MariaDB Embedded in Java JAR
 - [markdownlint](https://github.com/DavidAnson/markdownlint) — Other Software — A Node.js style checker and lint tool for Markdown/CommonMark files.
 - [marker](https://github.com/pindexis/marker) — Other Software — The terminal command palette
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [otp](https://github.com/erlang/otp) — Other Software — Erlang/OTP
 - [owner](https://github.com/matteobaccan/owner) — Other Software — Get rid of the boilerplate code in properties based configuration.
 - [padding-oracle-attacker](https://github.com/KishanBagaria/padding-oracle-attacker) — Security and Privacy — 🔓 CLI tool and library to execute padding oracle attacks easily, with support for concurrent network requests and an elegant UI.
-- [PAF](https://github.com/ClusterLabs/PAF) — Data and Databases — PostgreSQL Automatic Failover: High-Availibility for Postgres, based on Pacemaker and Corosync.

@@ -61,6 +61,7 @@ Generated from `data/catalog/projects.json`.
 - [circuit](https://github.com/slackhq/circuit) — Mobile Applications — ⚡️ A Compose-driven architecture for Kotlin and Android applications.
 - [clai](https://github.com/baalimago/clai) — Artificial Intelligence — Command line artificial intelligence - Context engineering for terminal powerusers
 - [Claude Code HQ](https://github.com/v4lheru/claude-code-hq-macos) — Developer Tools — A native macOS sidebar for reviewing permission requests and following local Claude Code sessions across VS Code, Desktop and Terminal.
+- [Claude Limit Saver](https://github.com/aaqilmohamedkt/claude-limit-saver) — Developer Tools — Local Rust CLI by its author, submitted with AI assistance, that compresses LLM prompts, estimates tokens, and tracks usage budgets so Claude limits last longer.
 - [claude-agent-sdk-python](https://github.com/anthropics/claude-agent-sdk-python) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [claude-code-go](https://github.com/lancekrogers/claude-code-go) — Artificial Intelligence — Go SDK for Anthropic Claude Code CLI – unofficial Claude Code Go agent SDK
 - [clear-config-java](https://github.com/japgolly/clear-config-java) — Libraries and Frameworks — A modern, type-safe, and highly-composable configuration library with a focus on runtime clarity
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [crewai-go](https://github.com/rhgs/crewai-go) — Artificial Intelligence — Orchestration of autonomous, collaborative AI agents in Go — an idiomatic Go port of CrewAI.
 - [CRUDGen](https://github.com/bariskokulu/CRUDGen) — Other Software — Compile-time annotation processor for Spring Boot. Generates predictable REST APIs, DTOs, JSON Patch endpoints, and N+1 safe JPA repositories without runtime reflection.
 - [ctf-tools](https://github.com/zardus/ctf-tools) — Security and Privacy — Some setup scripts for security research tools.
-- [CTF-Writeups](https://github.com/HackThisSite/CTF-Writeups) — Security and Privacy — Things we learned from Capture The Flag hacking competitions we participated in.
