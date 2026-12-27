@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [fernflower](https://github.com/JetBrains/fernflower) — Other Software — Decompiler from Java bytecode to Java, used in IntelliJ IDEA.
 - [fiber](https://github.com/gofiber/fiber) — Web Applications — ⚡️ Express inspired web framework written in Go
 - [fibratus](https://github.com/rabbitstack/fibratus) — Security and Privacy — Security sensor for realtime threat detection and protection
 - [first-interaction](https://github.com/actions/first-interaction) — Other Software — An action for filtering pull requests and issues from first-time contributors
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [gpt-code-ui](https://github.com/ricklamers/gpt-code-ui) — Design — An open source implementation of OpenAI's ChatGPT Code interpreter
 - [gpu-shield](https://github.com/TPECKA180/gpu-shield) — Other Software — Windows GPU temperature guard: configurable shutdown threshold, system tray and recommendations for 20 popular GPUs.
 - [gql](https://github.com/deno-libs/gql) — Other Software — ☁ Universal GraphQL HTTP middleware for Deno and Bun
-- [gqloom](https://github.com/modevol-com/gqloom) — Other Software — Weave GraphQL schema and resolvers using runtime types in TypeScript/JavaScript

@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [StegCracker](https://github.com/Paradoxis/StegCracker) — Security and Privacy — Steganography brute-force utility to uncover hidden data inside files
 - [stegextract](https://github.com/evyatarmeged/stegextract) — Security and Privacy — Detect hidden files and text in images
 - [stolon](https://github.com/sorintlab/stolon) — Other Software — PostgreSQL cloud native High Availability and more.
 - [Store](https://github.com/MobileNativeFoundation/Store) — Data and Databases — A library for reading and writing data that lives in network, disk, and memory.
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [vim-monochrome](https://github.com/fxn/vim-monochrome) — Other Software — Monochrome color scheme for Vim
 - [vim-polyglot](https://github.com/vim-polyglot/vim-polyglot) — Other Software — A solid language pack for Vim.
 - [vim-tomorrow-theme](https://github.com/chriskempson/vim-tomorrow-theme) — Other Software — Tomorrow Theme for Vim
-- [vineflower](https://github.com/Vineflower/vineflower) — Other Software — Modern Java decompiler aiming to be as accurate as possible, with an emphasis on output quality. Fork of the Fernflower decompiler.

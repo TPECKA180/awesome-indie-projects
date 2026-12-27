@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [paq-nvim](https://github.com/savq/paq-nvim) — Developer Tools — 🌚 Neovim package manager
 - [patator](https://github.com/lanjelot/patator) — Design — Patator is a multi-purpose brute-forcer, with a modular design and a flexible usage.
 - [PathPicker](https://github.com/meta/PathPicker) — Developer Tools — PathPicker accepts a wide range of input -- output from git commands, grep results, searches -- pretty much anything. After parsing the input, PathPicker presents you with a nice UI to select which files you're interested in. After that you
 - [patroni](https://github.com/patroni/patroni) — Other Software — A template for PostgreSQL High Availability with Etcd, Consul, ZooKeeper, or Kubernetes
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [rgbds](https://github.com/gbdev/rgbds) — Games — Rednex Game Boy Development System - An assembly toolchain for the Nintendo Game Boy and Game Boy Color
 - [ripgrep](https://github.com/BurntSushi/ripgrep) — Developer Tools — ripgrep recursively searches directories for a regex pattern while respecting your gitignore
 - [RL\_toolbox](https://github.com/jjkke88/RL_toolbox) — Education — reinfore learning tool box, contains trpo, a3c algorithm for continous action space
-- [RoaringBitmap](https://github.com/RoaringBitmap/RoaringBitmap) — Other Software — A better compressed bitset in Java: used by Apache Spark, Netflix Atlas, Apache Pinot, Tablesaw, and many others

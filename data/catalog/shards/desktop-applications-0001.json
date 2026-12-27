@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T15:30:28Z",
+  "generated_at": "2026-12-27T15:34:05Z",
   "category": "Desktop Applications",
   "offset": 0,
-  "count": 21,
+  "count": 22,
   "projects": [
     {
       "repository_id": 1088150246,
@@ -143,6 +143,64 @@
         "source_repository": "matteocrippa/awesome-swift",
         "source_url": "https://github.com/matteocrippa/awesome-swift"
       }
+    },
+    {
+      "repository_id": 1510197471,
+      "name": "barohae",
+      "url": "https://github.com/lsszz2100/barohae",
+      "description": "Windows desktop widget that clicks, types and fills forms by voice or chat using the Claude, GPT or Gemini account you already have.",
+      "github_description": "",
+      "category": "Desktop Applications",
+      "topics": [
+        "ai-agent",
+        "computer-use",
+        "desktop-automation",
+        "voice-assistant",
+        "windows"
+      ],
+      "github_topics": [
+        "ai-agent",
+        "ai-tools",
+        "computer-use",
+        "desktop-automation",
+        "opensource",
+        "python",
+        "voice-assistant",
+        "voice-control",
+        "windows",
+        "windows-widget"
+      ],
+      "aip_tags": [
+        "ai-agent",
+        "computer-use",
+        "desktop-automation",
+        "voice-assistant",
+        "windows"
+      ],
+      "languages": [
+        "Batchfile",
+        "HTML",
+        "Python",
+        "VBScript"
+      ],
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License"
+      },
+      "status": "active",
+      "added_at": "2026-12-27T15:34:05Z",
+      "author_user_id": 31720566,
+      "author_login": "lsszz2100",
+      "author_profile_url": "https://github.com/lsszz2100",
+      "stargazers_count": null,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": null,
+      "languages_bytes": null,
+      "archived": null,
+      "created_at": null,
+      "pushed_at": null,
+      "verification_status": "Owner Verified"
     },
     {
       "repository_id": 59700207,

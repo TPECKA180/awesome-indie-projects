@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [Jctx](https://github.com/Shashwat-Gupta57/Jctx) — Developer Tools — Public GitHub software project in Developer Tools.
 - [JDA](https://github.com/discord-jda/JDA) — Libraries and Frameworks — Java wrapper for the popular chat & VOIP service: Discord https://discord.com
 - [jdbi](https://github.com/jdbi/jdbi) — Data and Databases — The Jdbi library provides convenient, idiomatic access to relational databases in Java and other JVM technologies such as Kotlin, Clojure or Scala.
 - [jedis](https://github.com/redis/jedis) — Other Software — Redis Java client
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [mapstruct](https://github.com/mapstruct/mapstruct) — Other Software — An annotation processor for generating type-safe bean mappers
 - [MariaDB4j](https://github.com/vorburger/MariaDB4j) — Hardware and Embedded — MariaDB Embedded in Java JAR
 - [markdownlint](https://github.com/DavidAnson/markdownlint) — Other Software — A Node.js style checker and lint tool for Markdown/CommonMark files.
-- [marker](https://github.com/pindexis/marker) — Other Software — The terminal command palette

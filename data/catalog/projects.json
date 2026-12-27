@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T15:30:28Z",
+  "generated_at": "2026-12-27T15:34:05Z",
   "projects": [
     {
       "added_at": "2026-12-06T17:18:47Z",
@@ -68455,6 +68455,48 @@
         "playwright"
       ],
       "url": "https://github.com/ThamaraiselvanS2005/prism"
+    },
+    {
+      "added_at": "2026-12-27T15:34:05Z",
+      "author_login": "lsszz2100",
+      "author_profile_url": "https://github.com/lsszz2100",
+      "author_user_id": 31720566,
+      "category": "Desktop Applications",
+      "description": "Windows desktop widget that clicks, types and fills forms by voice or chat using the Claude, GPT or Gemini account you already have.",
+      "github_description": "",
+      "github_topics": [
+        "ai-agent",
+        "ai-tools",
+        "computer-use",
+        "desktop-automation",
+        "opensource",
+        "python",
+        "voice-assistant",
+        "voice-control",
+        "windows",
+        "windows-widget"
+      ],
+      "languages": [
+        "Batchfile",
+        "HTML",
+        "Python",
+        "VBScript"
+      ],
+      "license": {
+        "name": "MIT License",
+        "spdx_id": "MIT"
+      },
+      "name": "barohae",
+      "repository_id": 1510197471,
+      "status": "active",
+      "topics": [
+        "ai-agent",
+        "computer-use",
+        "desktop-automation",
+        "voice-assistant",
+        "windows"
+      ],
+      "url": "https://github.com/lsszz2100/barohae"
     }
   ]
 }

@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [marker](https://github.com/pindexis/marker) — Other Software — The terminal command palette
 - [markright](https://github.com/dvcrn/markright) — Developer Tools — ➡ Tauri powered markdown editor with live preview
 - [masscan](https://github.com/robertdavidgraham/masscan) — Other Software — TCP port scanner, spews SYN packets asynchronously, scanning entire Internet in under 5 minutes.
 - [material-components-android](https://github.com/material-components/material-components-android) — Mobile Applications — \[MAINTENANCE MODE\] Modular and customizable Material Design UI components for Android
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [palantir-java-format](https://github.com/palantir/palantir-java-format) — Other Software — A modern, lambda-friendly, 120 character Java formatter.
 - [Paper2Agent](https://github.com/jmiao24/Paper2Agent) — Artificial Intelligence — Paper2Agent is a multi-agent AI system that automatically transforms research papers into interactive AI agents.
 - [papercolor-theme](https://github.com/NLKNguyen/papercolor-theme) — Design — :art: Light & Dark Vim color schemes inspired by Google's Material Design
-- [paq-nvim](https://github.com/savq/paq-nvim) — Developer Tools — 🌚 Neovim package manager
