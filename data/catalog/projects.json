@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T15:53:19Z",
+  "generated_at": "2026-12-27T15:57:00Z",
   "projects": [
     {
       "added_at": "2026-12-06T17:18:47Z",
@@ -68690,6 +68690,39 @@
         "token-optimization"
       ],
       "url": "https://github.com/aaqilmohamedkt/claude-limit-saver"
+    },
+    {
+      "added_at": "2026-12-27T15:57:00Z",
+      "author_login": "Pocketaigc",
+      "author_profile_url": "https://github.com/Pocketaigc",
+      "author_user_id": 208216565,
+      "category": "Developer Tools",
+      "description": "Runnable Python, Node.js, cURL, and Bruno examples for checking logged-out Reddit post visibility against AutoMod filtering and running OpenAPI 3.1 rule pre-checks.",
+      "github_description": "",
+      "github_topics": [
+        "developer-tools",
+        "indie-hackers",
+        "openapi",
+        "reddit-api",
+        "saas-marketing",
+        "social-media-automation"
+      ],
+      "languages": [],
+      "license": {
+        "name": "MIT License",
+        "spdx_id": "MIT"
+      },
+      "name": "Reddit AutoMod Pre-Check Examples",
+      "repository_id": 1497346793,
+      "status": "active",
+      "topics": [
+        "developer-tools",
+        "indie-hackers",
+        "openapi",
+        "reddit-api",
+        "social-media-automation"
+      ],
+      "url": "https://github.com/Pocketaigc/reddit-automod-precheck-examples"
     }
   ]
 }

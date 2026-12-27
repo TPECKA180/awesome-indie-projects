@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [vico](https://github.com/patrykandpatrick/vico) — Mobile Applications — A powerful and extensible chart library for Compose Multiplatform.
 - [vim-colors-solarized](https://github.com/altercation/vim-colors-solarized) — Developer Tools — precision colorscheme for the vim text editor
 - [vim-hybrid](https://github.com/w0ng/vim-hybrid) — Other Software — A dark color scheme for Vim
 - [vim-monochrome](https://github.com/fxn/vim-monochrome) — Other Software — Monochrome color scheme for Vim

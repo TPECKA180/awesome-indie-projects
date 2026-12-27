@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T15:53:19Z",
+  "generated_at": "2026-12-27T15:57:00Z",
   "category": "Developer Tools",
   "offset": 0,
-  "count": 130,
+  "count": 131,
   "projects": [
     {
       "repository_id": 46560339,
@@ -6525,6 +6525,55 @@
         "discovered_at": "2026-12-05T15:28:48Z",
         "classification_version": "1.1.0"
       }
+    },
+    {
+      "repository_id": 1497346793,
+      "name": "Reddit AutoMod Pre-Check Examples",
+      "url": "https://github.com/Pocketaigc/reddit-automod-precheck-examples",
+      "description": "Runnable Python, Node.js, cURL, and Bruno examples for checking logged-out Reddit post visibility against AutoMod filtering and running OpenAPI 3.1 rule pre-checks.",
+      "github_description": "",
+      "category": "Developer Tools",
+      "topics": [
+        "developer-tools",
+        "indie-hackers",
+        "openapi",
+        "reddit-api",
+        "social-media-automation"
+      ],
+      "github_topics": [
+        "developer-tools",
+        "indie-hackers",
+        "openapi",
+        "reddit-api",
+        "saas-marketing",
+        "social-media-automation"
+      ],
+      "aip_tags": [
+        "developer-tools",
+        "indie-hackers",
+        "openapi",
+        "reddit-api",
+        "social-media-automation"
+      ],
+      "languages": [],
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License"
+      },
+      "status": "active",
+      "added_at": "2026-12-27T15:57:00Z",
+      "author_user_id": 208216565,
+      "author_login": "Pocketaigc",
+      "author_profile_url": "https://github.com/Pocketaigc",
+      "stargazers_count": null,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": null,
+      "languages_bytes": null,
+      "archived": null,
+      "created_at": null,
+      "pushed_at": null,
+      "verification_status": "Owner Verified"
     },
     {
       "repository_id": 53631945,

@@ -90,6 +90,7 @@ Generated from `data/catalog/projects.json`.
 - [Recaf](https://github.com/Col-E/Recaf) — Developer Tools — The modern Java bytecode editor
 - [record-builder](https://github.com/Randgalt/record-builder) — Other Software — Record builder generator for Java records
 - [redash](https://github.com/getredash/redash) — Data and Databases — Make Your Company Data Driven. Connect to any data source, easily visualize, dashboard and share your data.
+- [Reddit AutoMod Pre-Check Examples](https://github.com/Pocketaigc/reddit-automod-precheck-examples) — Developer Tools — Runnable Python, Node.js, cURL, and Bruno examples for checking logged-out Reddit post visibility against AutoMod filtering and running OpenAPI 3.1 rule pre-checks.
 - [redisson](https://github.com/redisson/redisson) — Data and Databases — Redisson: Valkey & Redis Java Client and Real-Time Data Platform. Sync/Async/RxJava/Reactive API. Extends Valkey and Redis with over 60 objects and services: Set, Multimap, SortedSet, Map, List, Queue, Deque, Semaphore, Lock, AtomicLong, Ma
 - [ReduxUI](https://github.com/gre4ixin/ReduxUI) — Mobile Applications — 💎 Redux like architecture for SwiftUI
 - [RefactorFirst](https://github.com/refactorfirst/RefactorFirst) — Libraries and Frameworks — Identifies and prioritizes Class and Package Cycles and Anti-pattens in Java & Kotlin codebases you should refactor first.
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [requery](https://github.com/requery/requery) — Data and Databases — requery - modern SQL based query & persistence for Java / Kotlin / Android
 - [resh](https://github.com/curusarn/resh) — Desktop Applications — RESH ❯❯ Contextual shell history for zsh and bash
 - [restoredrill](https://github.com/ahmadpiran/restoredrill) — Data and Databases — Proves your PostgreSQL and MySQL backups actually restore, before you find out the hard way.
-- [revapi](https://github.com/revapi/revapi) — Libraries and Frameworks — Revapi is an API analysis and change tracking tool written in Java. Its focus is mainly on Java language itself but it has been specifically designed to not be limited to just Java. API is much more than just java classes - also various con

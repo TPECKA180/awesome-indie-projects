@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [revapi](https://github.com/revapi/revapi) — Libraries and Frameworks — Revapi is an API analysis and change tracking tool written in Java. Its focus is mainly on Java language itself but it has been specifically designed to not be limited to just Java. API is much more than just java classes - also various con
 - [rewrite](https://github.com/openrewrite/rewrite) — Other Software — Automated mass refactoring of source code.
 - [rgbds](https://github.com/gbdev/rgbds) — Games — Rednex Game Boy Development System - An assembly toolchain for the Nintendo Game Boy and Game Boy Color
 - [ripgrep](https://github.com/BurntSushi/ripgrep) — Developer Tools — ripgrep recursively searches directories for a regex pattern while respecting your gitignore
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [squix](https://github.com/eduardofuncao/squix) — Data and Databases — A CLI tool for managing and executing SQL queries across multiple databases. Written in Go, made beautiful with BubbleTea
 - [SRGAN](https://github.com/tensorlayer/SRGAN) — Artificial Intelligence — Photo-Realistic Single Image Super-Resolution Using a Generative Adversarial Network
 - [sshfs](https://github.com/osxfuse/sshfs) — Other Software — File system based on the SSH File Transfer Protocol
-- [stale](https://github.com/actions/stale) — Other Software — Marks issues and pull requests that have not had recent interaction

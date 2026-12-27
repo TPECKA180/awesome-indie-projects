@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [stale](https://github.com/actions/stale) — Other Software — Marks issues and pull requests that have not had recent interaction
 - [starlette-admin](https://github.com/jowilf/starlette-admin) — Libraries and Frameworks — Fast, beautiful and extensible administrative interface framework for FastApi & Starlette applications
 - [starrocks](https://github.com/StarRocks/starrocks) — Data and Databases — The world's fastest open query engine for sub-second analytics both on and off the data lakehouse. With the flexibility to support nearly any scenario, StarRocks provides best-in-class performance for multi-dimensional analytics, real-time 
 - [starter-workflows](https://github.com/actions/starter-workflows) — Other Software — Accelerating new GitHub Actions workflows
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [veewee](https://github.com/jedi4ever/veewee) — Other Software — Easing the building of vagrant boxes
 - [vertx-service-discovery](https://github.com/vert-x3/vertx-service-discovery) — Other Software — Some tools one can use for doing microservices with Vert.x
 - [vibur-dbcp](https://github.com/vibur/vibur-dbcp) — Other Software — Vibur DBCP - concurrent and dynamic JDBC connection pool
-- [vico](https://github.com/patrykandpatrick/vico) — Mobile Applications — A powerful and extensible chart library for Compose Multiplatform.
