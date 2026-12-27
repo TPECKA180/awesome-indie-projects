@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [federation-jvm](https://github.com/apollographql/federation-jvm) — Other Software — JVM support for Apollo Federation
 - [fernflower](https://github.com/JetBrains/fernflower) — Other Software — Decompiler from Java bytecode to Java, used in IntelliJ IDEA.
 - [fiber](https://github.com/gofiber/fiber) — Web Applications — ⚡️ Express inspired web framework written in Go
 - [fibratus](https://github.com/rabbitstack/fibratus) — Security and Privacy — Security sensor for realtime threat detection and protection
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [governator](https://github.com/Netflix/governator) — Libraries and Frameworks — Governator is a library of extensions and utilities that enhance Google Guice to provide: classpath scanning and automatic binding, lifecycle management, configuration to field mapping, field validation and parallelized object warmup.
 - [gpt-code-ui](https://github.com/ricklamers/gpt-code-ui) — Design — An open source implementation of OpenAI's ChatGPT Code interpreter
 - [gpu-shield](https://github.com/TPECKA180/gpu-shield) — Other Software — Windows GPU temperature guard: configurable shutdown threshold, system tray and recommendations for 20 popular GPUs.
-- [gql](https://github.com/deno-libs/gql) — Other Software — ☁ Universal GraphQL HTTP middleware for Deno and Bun

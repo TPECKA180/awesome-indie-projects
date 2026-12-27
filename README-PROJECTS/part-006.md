@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [jcommander](https://github.com/cbeust/jcommander) — Libraries and Frameworks — Command line parsing framework for Java
 - [Jctx](https://github.com/Shashwat-Gupta57/Jctx) — Developer Tools — Public GitHub software project in Developer Tools.
 - [JDA](https://github.com/discord-jda/JDA) — Libraries and Frameworks — Java wrapper for the popular chat & VOIP service: Discord https://discord.com
 - [jdbi](https://github.com/jdbi/jdbi) — Data and Databases — The Jdbi library provides convenient, idiomatic access to relational databases in Java and other JVM technologies such as Kotlin, Clojure or Scala.
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [mapdb](https://github.com/jankotek/mapdb) — Data and Databases — MapDB provides concurrent Maps, Sets and Queues backed by disk storage or off-heap-memory. It is a fast and easy to use embedded Java database engine.
 - [mapstruct](https://github.com/mapstruct/mapstruct) — Other Software — An annotation processor for generating type-safe bean mappers
 - [MariaDB4j](https://github.com/vorburger/MariaDB4j) — Hardware and Embedded — MariaDB Embedded in Java JAR
-- [markdownlint](https://github.com/DavidAnson/markdownlint) — Other Software — A Node.js style checker and lint tool for Markdown/CommonMark files.

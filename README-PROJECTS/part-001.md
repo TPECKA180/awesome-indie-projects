@@ -19,6 +19,7 @@ Generated from `data/catalog/projects.json`.
 - [agent-sdk-go](https://github.com/agenticenv/agent-sdk-go) — Libraries and Frameworks — Durable execution framework for AI agents in Go. Keeps agent state, tool calls, and execution loops resilient across process crashes.
 - [agents](https://github.com/wshobson/agents) — Developer Tools — Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCode, Antigravity CLI, GitHub Copilot, and Pi, written once in Markdown and adapted to each tool by generators with validation and evals.
 - [agentscope-java](https://github.com/agentscope-ai/agentscope-java) — Artificial Intelligence — Build distributed, production-grade, long-running agents.
+- [agentspend](https://github.com/lsszz2100/agentspend) — Developer Tools — Zero-dependency Node.js CLI that reads local Claude Code and Codex CLI logs and shows token usage by day, project and model.
 - [agy-mcp](https://github.com/tphakala/agy-mcp) — Developer Tools — agy-mcp: Model Context Protocol (MCP) server for Google Antigravity CLI (agy) with async supervision and completion wakes.
 - [ai](https://github.com/JoakimCarlsson/ai) — Artificial Intelligence — A Go toolkit for building AI agents and applications across multiple providers. Unified LLM client, agent framework with handoffs, tool calling, streaming, structured output, MCP integration, and cost tracking.
 - [AI Study Companion](https://github.com/ebrahim-ch1334/ai-study-companion) — Education — Offline-first AI study companion that summarizes notes and generates flashcards, quizzes, and spaced-repetition study plans.
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [barohae](https://github.com/lsszz2100/barohae) — Desktop Applications — Windows desktop widget that clicks, types and fills forms by voice or chat using the Claude, GPT or Gemini account you already have.
 - [bartib](https://github.com/nikolassv/bartib) — Developer Tools — A simple timetracker for the command line. It saves a log of all tracked activities as a plaintext file and allows you to create flexible reports.
 - [base16-builder](https://github.com/base16-builder/base16-builder) — Other Software — :hammer: Base16 Builder is a nimble command-line tool that generates themes for your favourite programs.
-- [bash-full-of-colors](https://github.com/slomkowski/bash-full-of-colors) — Other Software — Advanced .bashrc and .bash\_profile coming together with colorful output.

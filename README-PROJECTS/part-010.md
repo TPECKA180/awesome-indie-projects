@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [starter-workflows](https://github.com/actions/starter-workflows) — Other Software — Accelerating new GitHub Actions workflows
 - [StateViewController](https://github.com/davidask/StateViewController) — Mobile Applications — Stateful view controller containment for iOS and tvOS
 - [StegCracker](https://github.com/Paradoxis/StegCracker) — Security and Privacy — Steganography brute-force utility to uncover hidden data inside files
 - [stegextract](https://github.com/evyatarmeged/stegextract) — Security and Privacy — Detect hidden files and text in images
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [vim-colors-solarized](https://github.com/altercation/vim-colors-solarized) — Developer Tools — precision colorscheme for the vim text editor
 - [vim-hybrid](https://github.com/w0ng/vim-hybrid) — Other Software — A dark color scheme for Vim
 - [vim-monochrome](https://github.com/fxn/vim-monochrome) — Other Software — Monochrome color scheme for Vim
-- [vim-polyglot](https://github.com/vim-polyglot/vim-polyglot) — Other Software — A solid language pack for Vim.

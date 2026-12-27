@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [bash-full-of-colors](https://github.com/slomkowski/bash-full-of-colors) — Other Software — Advanced .bashrc and .bash\_profile coming together with colorful output.
 - [bash-git-prompt](https://github.com/magicmonty/bash-git-prompt) — Developer Tools — An informative and fancy bash prompt for Git users
 - [bash-powerline](https://github.com/riobard/bash-powerline) — Developer Tools — Public GitHub software project in Developer Tools.
 - [bashhub-client](https://github.com/rcaloras/bashhub-client) — Developer Tools — :cloud: Bash history in the cloud. Indexed and searchable.
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [CRUDGen](https://github.com/bariskokulu/CRUDGen) — Other Software — Compile-time annotation processor for Spring Boot. Generates predictable REST APIs, DTOs, JSON Patch endpoints, and N+1 safe JPA repositories without runtime reflection.
 - [ctf-tools](https://github.com/zardus/ctf-tools) — Security and Privacy — Some setup scripts for security research tools.
 - [CTF-Writeups](https://github.com/HackThisSite/CTF-Writeups) — Security and Privacy — Things we learned from Capture The Flag hacking competitions we participated in.
-- [CTF-Writeups](https://github.com/0e85dc6eaf/CTF-Writeups) — Security and Privacy — Writeups/solutions

@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [CTF-Writeups](https://github.com/0e85dc6eaf/CTF-Writeups) — Security and Privacy — Writeups/solutions
 - [ctf-writeups](https://github.com/mzfr/ctf-writeups) — Security and Privacy — Writeups of Capture The Flag Competitions
 - [ctf-writeups](https://github.com/SababaSec/ctf-writeups) — Security and Privacy — Capture The Flag competition challenge write-ups
 - [ctf\_import](https://github.com/sciencemanx/ctf_import) — Security and Privacy — Run basic functions from stripped binaries cross platform
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [fbctf](https://github.com/facebookarchive/fbctf) — Security and Privacy — Platform to host Capture the Flag competitions
 - [fd](https://github.com/sharkdp/fd) — Developer Tools — A simple, fast and user-friendly alternative to 'find'
 - [featherduster](https://github.com/nccgroup/featherduster) — Security and Privacy — An automated, modular cryptanalysis tool; i.e., a Weapon of Math Destruction
-- [federation-jvm](https://github.com/apollographql/federation-jvm) — Other Software — JVM support for Apollo Federation

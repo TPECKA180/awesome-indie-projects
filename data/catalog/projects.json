@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T15:37:50Z",
+  "generated_at": "2026-12-27T15:41:40Z",
   "projects": [
     {
       "added_at": "2026-12-06T17:18:47Z",
@@ -68539,6 +68539,41 @@
         "python"
       ],
       "url": "https://github.com/rushmanthnalluri/open-source-alternatives"
+    },
+    {
+      "added_at": "2026-12-27T15:41:40Z",
+      "author_login": "lsszz2100",
+      "author_profile_url": "https://github.com/lsszz2100",
+      "author_user_id": 31720566,
+      "category": "Developer Tools",
+      "description": "Zero-dependency Node.js CLI that reads local Claude Code and Codex CLI logs and shows token usage by day, project and model.",
+      "github_description": "",
+      "github_topics": [
+        "ai-agents",
+        "claude-code",
+        "cli",
+        "codex",
+        "developer-tools",
+        "tokens"
+      ],
+      "languages": [
+        "JavaScript"
+      ],
+      "license": {
+        "name": "MIT License",
+        "spdx_id": "MIT"
+      },
+      "name": "agentspend",
+      "repository_id": 1508105698,
+      "status": "active",
+      "topics": [
+        "claude-code",
+        "cli",
+        "codex",
+        "developer-tools",
+        "tokens"
+      ],
+      "url": "https://github.com/lsszz2100/agentspend"
     }
   ]
 }
