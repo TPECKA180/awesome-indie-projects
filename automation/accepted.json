@@ -7,7 +7,8 @@
       "owner_id": 131521949,
       "body_sha256": "76f1908a1276dd1e9c94a2e138e6c277555296d815abd11922368c27683c568a",
       "day": "2026-12-29",
-      "version": "5d2d080aa29091cb7b1ec0b1b8dc6a148c85443ee2bdd69e62dbbb2ee99b2192"
+      "version": "5d2d080aa29091cb7b1ec0b1b8dc6a148c85443ee2bdd69e62dbbb2ee99b2192",
+      "completed": true
     },
     {
       "issue": 42,
@@ -15,7 +16,8 @@
       "owner_id": 356909350,
       "body_sha256": "00645908e2b1d5dddc56410257d587c95cbf226476bf418c64b05eedd6730eea",
       "day": "2026-12-29",
-      "version": "5d2d080aa29091cb7b1ec0b1b8dc6a148c85443ee2bdd69e62dbbb2ee99b2192"
+      "version": "5d2d080aa29091cb7b1ec0b1b8dc6a148c85443ee2bdd69e62dbbb2ee99b2192",
+      "completed": true
     },
     {
       "issue": 43,
@@ -23,7 +25,8 @@
       "owner_id": 356909350,
       "body_sha256": "c16f05ecd2930c048c0227e6e19100d7437a41039674478c832f37d63ac700a6",
       "day": "2026-12-29",
-      "version": "5d2d080aa29091cb7b1ec0b1b8dc6a148c85443ee2bdd69e62dbbb2ee99b2192"
+      "version": "5d2d080aa29091cb7b1ec0b1b8dc6a148c85443ee2bdd69e62dbbb2ee99b2192",
+      "completed": true
     }
   ]
 }
