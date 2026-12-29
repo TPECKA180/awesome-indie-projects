@@ -15,6 +15,20 @@
   let dictionary = [];
   const selectedTags = new Set();
   let debounce;
+  let startRetry = 0, starting = false;
+  const siteMeta = document.querySelector('meta[name="aip-site-version"]');
+  let fileDescriptors = new Map();
+  function versionedUrl(value) {
+    const url = new URL(value, document.baseURI);
+    if (siteMeta) url.searchParams.set("aip_v", siteMeta.content);
+    return url.href;
+  }
+  async function checkDigest(buffer, expected) {
+    if (!expected || !globalThis.crypto?.subtle) return;
+    const bytes = new Uint8Array(await crypto.subtle.digest("SHA-256", buffer));
+    const actual = Array.from(bytes, (byte) => byte.toString(16).padStart(2, "0")).join("");
+    if (actual !== expected) throw new Error("Catalog files belong to different site versions. Please retry after deployment.");
+  }
 
   const byId = (id) => document.getElementById(id);
   const uiText = (english, russian) => document.documentElement?.lang === "ru" ? russian : english;
@@ -123,11 +137,20 @@
       boundedSet(cache, key, entry.value, limit, maxBytes, entry.bytes);
       return entry.value;
     }
-    const response = await fetch(url, { signal, cache: "force-cache", headers: { Accept: "application/json" } });
-    if (!response.ok) throw new Error(`Catalog request failed (${response.status})`);
+    const relative = url.startsWith(rawBase + "/") ? url.slice(rawBase.length + 1) : "";
+    const expected = relative === "manifest.json" ? siteMeta?.dataset.catalogSha256 : fileDescriptors.get(relative)?.sha256;
+    let response, buffer;
+    if (globalThis.AIPSiteUpdate?.fetchBytes) {
+      ({ response, buffer } = await globalThis.AIPSiteUpdate.fetchBytes(versionedUrl(url), expected, maxBytes, signal));
+    } else {
+      response = await fetch(versionedUrl(url), { signal, cache: "no-cache", headers: { Accept: "application/json" } });
+      if (!response.ok) throw new Error("Catalog request failed: " + response.status);
+      buffer = await response.arrayBuffer();
+      if (buffer.byteLength > maxBytes) throw new Error("Catalog JSON exceeds the 4 MB safety limit");
+      await checkDigest(buffer, expected);
+    }
     const headerBytes = Number(response.headers.get("Content-Length")) || 0;
-    if (headerBytes > maxBytes) throw new Error("Catalog JSON exceeds the 4 MB safety limit");
-    const value = await response.json();
+    const value = JSON.parse(new TextDecoder().decode(buffer));
     const bytes = headerBytes || JSON.stringify(value).length * 2;
     return boundedSet(cache, key, value, limit, maxBytes, bytes);
   }
@@ -392,25 +415,29 @@
     runSearch();
   }
   async function start() {
+    if (starting) return;
+    starting = true;
+    clearTimeout(startRetry); startRetry = 0;
     try {
       rawBase = new URL("data/catalog/direct", document.baseURI).toString().replace(/\/$/, "");
-      const response = await fetch(rawBase + "/manifest.json", { cache: "force-cache" });
-      if (!response.ok) throw new Error(`manifest request failed (${response.status})`);
-      const manifestBytes = Number(response.headers.get("Content-Length")) || 0;
-      if (manifestBytes > MAX_INDEX_CACHE_BYTES) throw new Error("Catalog manifest exceeds the 4 MB safety limit");
-      manifest = await response.json();
+      const manifestUrl = rawBase + "/manifest.json";
+      manifest = await getJson(manifestUrl, new AbortController().signal, indexCache, manifestUrl, 8, MAX_INDEX_CACHE_BYTES);
       if (manifest.schema_version !== 1 || !Number.isInteger(manifest.block_count) || !manifest.segments) throw new Error("unsupported catalog index");
+      fileDescriptors = new Map((manifest.files || []).map((item) => [item.path, item]));
       if (manifest.dictionary?.path) {
         const key = rawBase + "/" + manifest.dictionary.path;
         try { dictionary = (await getJson(key, new AbortController().signal, indexCache, key, 8, MAX_INDEX_CACHE_BYTES)).concepts || []; }
         catch (_) { dictionary = []; }
       }
       const initialQuery = new URLSearchParams(globalThis.location?.search || "").get("q");
-      if (initialQuery) byId("search").value = initialQuery;
+      if (initialQuery && !globalThis.AIPSiteUpdate?.restored?.catalog) byId("search").value = initialQuery;
+      for (const tag of globalThis.AIPSiteUpdate?.restored?.tags || []) selectedTags.add(tag);
+      renderSelectedTags();
       await runSearch();
     } catch (error) {
       byId("search-status").textContent = `Catalog could not load: ${error.message}. Try again later.`;
-    }
+      startRetry = setTimeout(() => { if (document.visibilityState === "visible" && navigator.onLine !== false) start(); else startRetry = setTimeout(start, 60000); }, 60000);
+    } finally { starting = false; }
   }
   byId("catalogFilters").addEventListener("submit", (event) => {
     event.preventDefault();
@@ -435,5 +462,10 @@
   byId("language").addEventListener("input", () => { clearTimeout(debounce); debounce = setTimeout(() => suggest("language", "languages", "language-options"), 180); });
   byId("license").addEventListener("input", () => { clearTimeout(debounce); debounce = setTimeout(() => suggest("license", "licenses", "license-options"), 180); });
   document.addEventListener?.("aip:languagechange", () => { if (manifest) runSearch(); });
+  globalThis.addEventListener?.("online", () => { if (startRetry) start(); });
+  globalThis.addEventListener?.("aip:save-site-state", (event) => {
+    event.detail.tags = [...selectedTags];
+    event.detail.catalog = true;
+  });
   start();
 })();

@@ -4,6 +4,7 @@
   const lang = () => document.documentElement.lang === "ru" ? "ru" : "en";
   const text = (en, ru) => lang() === "ru" ? ru : en;
   const rootUrl = new URL("./", location.href);
+  const siteMeta = document.querySelector('meta[name="aip-site-version"]');
   const state = { projects: [], stars: [], edges: [], byId: new Map(), starById: new Map(), shardCache: new Map(), catalogIndex: null, allProjectsPromise: null, searchMatches: null, searchGeneration: 0,
     visible: new Uint8Array(), activeCategory: new Set(), selected: null, comparison: null,
     raf: 0, lastFrame: 0, fps: 0, frames: 0, lastFpsTime: 0, speed: 180,
@@ -13,6 +14,17 @@
     reducedMotion: matchMedia("(prefers-reduced-motion: reduce)").matches,
     manifest: null, gl: null, renderer: null, colors: [], starSizes: [], projectMap: new Map(),
     labelNodes: [], projectLabelNodes: [], filterTimer: 0, loadStarted: 0 };
+  const savedFields = ["universe-search", "language-filter", "developer-filter", "star-filter",
+    "hidden-gems", "newborn-stars", "archived-stars", "quality-select", "speed-control"];
+  window.addEventListener("aip:before-site-update", (event) => {
+    if (state.pointer || state.keys.size || state.touch.size || state.cameraFlight || state.journey || state.cinematic || state.orbit) event.preventDefault();
+  });
+  window.addEventListener("aip:save-site-state", (event) => {
+    const fields = {};
+    for (const id of savedFields) { const field = $(id); if (field) fields[id] = { value: field.value, checked: field.checked }; }
+    event.detail.universe = { fields, categories: [...state.activeCategory], camera: state.camera,
+      rotation: state.universeRotation, selected: state.selected };
+  });
 
   const safeRepoUrl = (value) => {
     try { const url = new URL(String(value || "")); return url.protocol === "https:" && url.hostname === "github.com" ? url.href : ""; }
@@ -26,14 +38,21 @@
   };
   async function fetchJson(relative, expected) {
     const url = new URL(relative, rootUrl);
-    const response = await fetch(url.href, { cache: "no-cache", headers: { Accept: "application/json" } });
-    if (!response.ok) throw new Error("Data request failed: " + response.status + " · " + relative);
-    const buffer = await response.arrayBuffer();
+    if (siteMeta) url.searchParams.set("aip_v", siteMeta.content);
+    const expectedHash = expected?.sha256 || (relative === "data/universe/manifest.json" ? siteMeta?.dataset.universeSha256 : "");
+    let buffer;
+    if (window.AIPSiteUpdate?.fetchBytes) {
+      ({ buffer } = await window.AIPSiteUpdate.fetchBytes(url.href, expectedHash, expected?.bytes || 4194304));
+    } else {
+      const response = await fetch(url.href, { cache: "no-cache", headers: { Accept: "application/json" } });
+      if (!response.ok) throw new Error("Data request failed: " + response.status + " · " + relative);
+      buffer = await response.arrayBuffer();
+    }
     if (expected && Number.isFinite(expected.bytes) && buffer.byteLength !== expected.bytes) throw new Error("Data size check failed: " + relative);
-    if (expected && expected.sha256 && crypto.subtle) {
+    if (expectedHash && globalThis.crypto?.subtle && !window.AIPSiteUpdate?.fetchBytes) {
       const digest = new Uint8Array(await crypto.subtle.digest("SHA-256", buffer));
       const actual = Array.from(digest, (v) => v.toString(16).padStart(2, "0")).join("");
-      if (actual !== expected.sha256) throw new Error("Data integrity check failed: " + relative);
+      if (actual !== expectedHash) throw new Error("Data integrity check failed: " + relative);
     }
     if (expected && expected.encoding === "base64+gzip") {
       if (typeof DecompressionStream !== "function") throw new Error("This browser cannot decompress the map data. Please use a current browser or return to the catalog.");
@@ -582,7 +601,7 @@
     const host=$("constellation-list"); host.replaceChildren();
     for(const category of state.manifest.constellations||[]) {
       if(Number(category.count)<1)continue;
-      const button=document.createElement("button");button.type="button";button.className="constellation-item";button.setAttribute("aria-pressed","true");button.style.setProperty("--constellation-color",category.color);
+      const button=document.createElement("button");button.type="button";button.className="constellation-item";button.dataset.category=category.name;button.setAttribute("aria-pressed","true");button.style.setProperty("--constellation-color",category.color);
       const dot=document.createElement("i"), label=document.createElement("strong"), total=document.createElement("small"); dot.className="constellation-swatch";dot.style.color=category.color;dot.style.backgroundColor=category.color;dot.setAttribute("aria-hidden","true");label.textContent=category.name;total.textContent=Number(category.count).toLocaleString();button.append(dot,label,total);
       button.addEventListener("click",()=>{if(state.activeCategory.has(category.name))state.activeCategory.delete(category.name);else state.activeCategory.add(category.name);button.setAttribute("aria-pressed",String(!state.activeCategory.size||state.activeCategory.has(category.name)));button.classList.toggle("selected",state.activeCategory.has(category.name));applyFilters();}); host.append(button);
     }
@@ -728,22 +747,50 @@
       if(event.code==="KeyR")randomFlight();
     });
   }
+  let loadRetry = 0, starting = false;
   async function start() {
+    if (starting) return;
+    starting = true; clearTimeout(loadRetry); loadRetry = 0;
+    $("universe-error").hidden = true; $("load-state").hidden = false;
+    let dataLoaded = false;
     state.loadStarted=performance.now();
     try{
       const progress=$("load-progress");progress.value=0;
-      await loadData();populateFilters();createLabels();
+      await loadData(); dataLoaded = true; populateFilters();createLabels();
       const savedQuality=(()=>{try{return localStorage.getItem("aip-universe-quality");}catch(_){return null;}})();
       if(savedQuality&&["low","medium","high","ultra","auto"].includes(savedQuality))state.quality=savedQuality;
       $("quality-select").value=state.quality;state.mode=$("mode-select").value;state.speed=Number($("speed-control").value);
       initRenderer();bindCanvas();bindInputs();enableKeyboardShortcut();applyFilters();refreshDynamicText();
+      const restored = window.AIPSiteUpdate?.restored?.universe;
+      if (restored) {
+        for (const [id, value] of Object.entries(restored.fields || {})) {
+          const field = $(id); if (!field) continue;
+          field.value = value.value; if (typeof value.checked === "boolean") field.checked = value.checked;
+        }
+        state.activeCategory = new Set(restored.categories || []);
+        document.querySelectorAll(".constellation-item").forEach((button) => {
+          const selected = state.activeCategory.has(button.dataset.category);
+          button.classList.toggle("selected", selected);
+          button.setAttribute("aria-pressed", String(!state.activeCategory.size || selected));
+        });
+        if (restored.camera && Array.isArray(restored.camera.position) && restored.camera.position.length === 3 &&
+            restored.camera.position.every(Number.isFinite) && Number.isFinite(restored.camera.yaw) && Number.isFinite(restored.camera.pitch)) state.camera = restored.camera;
+        if (Number.isFinite(restored.rotation)) state.universeRotation = restored.rotation;
+        state.speed = Number($("speed-control").value); changeQuality($("quality-select").value, false);
+        if (restored.selected && state.starById.has(Number(restored.selected))) showProject(Number(restored.selected), false);
+        if ($("universe-search").value) searchProjects(); else applyFilters();
+      }
       const elapsed=Math.round(performance.now()-state.loadStarted);$("load-progress").value=100;$("load-message").textContent=text("Ready","Готово");
       setTimeout(()=>{$("load-state").hidden=true;},350);state.lastFpsTime=performance.now();state.raf=requestAnimationFrame(draw);
-      const requested=Number(new URL(location.href).searchParams.get("project"));if(requested&&state.starById.has(requested)){showProject(requested);focusProject(requested);}
+      const requested=Number(new URL(location.href).searchParams.get("project"));if(!restored&&requested&&state.starById.has(requested)){showProject(requested);focusProject(requested);}
       else setStatus(text("Map ready in ","Карта готова за ")+elapsed+" ms");
       if(state.manifest.summary.missingStarCounts||state.manifest.summary.missingLanguageBytes)
         setStatus(text("Map ready · some GitHub metadata is not published","Карта готова · часть метаданных GitHub в каталоге отсутствует"));
-    }catch(error){showError(error);}
+    }catch(error){
+      showError(error);
+      if (!dataLoaded) loadRetry = setTimeout(start, 60000);
+    } finally { starting = false; }
   }
+  window.addEventListener("online", () => { if (loadRetry) start(); });
   document.addEventListener("DOMContentLoaded",start,{once:true});
 })();

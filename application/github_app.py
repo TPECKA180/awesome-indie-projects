@@ -487,11 +487,11 @@ class GitHubAppClient:
 
     @staticmethod
     def _validate_catalog_files(files: dict[str, str]) -> dict[str, str]:
-        allowed_roots = ("data/catalog/", "projects/", "developers/", "categories/", "topics/", "badges/", "README-PROJECTS/")
+        allowed_roots = ("data/catalog/", "data/universe/", "universe/", "projects/", "developers/", "categories/", "topics/", "badges/", "README-PROJECTS/")
         allowed_root_files = {
-            "index.html", "catalog.html", "developers.html", "rules.html", "projects.json",
+            "index.html", "catalog.html", "developers.html", "rules.html", "universe.html", "projects.json",
             "developers.json", "robots.txt", "sitemap.xml", "feed.xml", "llms.txt", ".nojekyll",
-            "catalog_engine.js", "catalog-pointer.json",
+            "catalog_engine.js", "catalog-pointer.json", "style.css", "site-ui.js", "site-update.js", "site-version.json",
             "README.md",
             "docs/DIRECT_CATALOG.md",
         }

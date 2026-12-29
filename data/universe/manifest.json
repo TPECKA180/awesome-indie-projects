@@ -237,7 +237,7 @@
     "history": {
       "path": "history.json",
       "bytes": 18370,
-      "sha256": "717ca73463e90ab0624036ed8cf9b0e97f899c7871938e05276931b4081108e2"
+      "sha256": "6db860d530e9c4c5f4a347500488452f70b2e25659507f8a58cc17596a639efc"
     },
     "catalogIndex": {
       "path": "../catalog/index.json",
@@ -253,6 +253,6 @@
   "coordinateRule": "Stable ID/topic/category hash; stars and language weights never affect position.",
   "colorRule": "40% category + 60% byte-weighted GitHub Linguist languages in OKLab; missing byte data is reported and uses category color.",
   "luminosityRule": "Logarithmic GitHub star count; missing counts use minimum visible luminosity and are reported.",
-  "siteBytes": 15412119,
+  "siteBytes": 16433778,
   "siteBudgetState": "ok"
 }

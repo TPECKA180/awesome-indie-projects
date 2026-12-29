@@ -3,6 +3,8 @@ from __future__ import annotations
 
 import html
 import hashlib
+import base64
+import gzip
 import json
 import re
 import sys
@@ -14,8 +16,12 @@ from xml.etree.ElementTree import Element, SubElement, tostring
 if str(Path(__file__).resolve().parent) not in sys.path:
     sys.path.insert(0, str(Path(__file__).resolve().parent))
 from catalog_data import build_catalog_data
+from cache_updates import install_site_updates
 
 ROOT = Path(__file__).resolve().parents[1]
+if str(ROOT) not in sys.path:
+    sys.path.insert(0, str(ROOT))
+from engine.aip.universe import build_universe
 BASE = "https://tpecka180.github.io/awesome-indie-projects/"
 CATALOG = ROOT / "data/catalog/projects.json"
 CATEGORIES = ROOT / "data/taxonomy/categories.json"
@@ -38,6 +44,7 @@ def _page_schema(
     projects: list[dict[str, object]] | None = None,
     developers: list[tuple[int, dict[str, object]]] | None = None,
     software_version: str = AIP_VERSION,
+    project_by_id: dict[int, dict[str, object]] | None = None,
 ) -> dict[str, object]:
     person_id = "https://tpecka180.github.io/TPECKA180/#person"
     catalog_id = base.rstrip("/") + "/#catalog"
@@ -100,11 +107,9 @@ def _page_schema(
             "query-input": "required name=search_term_string",
         },
     }
-    project_by_id = {
-        int(project["repository_id"]): project
-        for project in (projects or [])
-        if project.get("repository_id") is not None
-    }
+    if project_by_id is None:
+        project_by_id = {int(project["repository_id"]): project for project in (projects or [])
+                         if project.get("repository_id") is not None}
     project_match = re.search(r"/projects/(\d+)/?$", urlsplit(canonical).path)
     project = project_by_id.get(int(project_match.group(1))) if project_match else None
     graph: list[dict[str, object]] = [
@@ -171,6 +176,8 @@ def inject_sitewide_jsonld(
         re.IGNORECASE,
     )
     updated = 0
+    project_by_id = {int(project["repository_id"]): project for project in (projects or [])
+                     if project.get("repository_id") is not None}
     for path in root.rglob("*.html"):
         content = path.read_text(encoding="utf-8")
         if not re.search(r"</head\s*>", content, re.IGNORECASE):
@@ -181,7 +188,7 @@ def inject_sitewide_jsonld(
         else:
             relative = path.relative_to(root).as_posix()
             canonical = base if relative == "index.html" else base + relative.removesuffix("index.html")
-        graph = _schema_json(_page_schema(canonical, base=base, projects=projects, developers=developers))
+        graph = _schema_json(_page_schema(canonical, base=base, developers=developers, project_by_id=project_by_id))
         content = script.sub("", content)
         tag = f'<script type="application/ld+json">{graph}</script>'
         content, replacements = re.subn(r"</head\s*>", lambda _: tag + "</head>", content, count=1, flags=re.IGNORECASE)
@@ -192,8 +199,88 @@ def inject_sitewide_jsonld(
     return updated
 
 
+def inject_sitewide_ui(root: Path) -> int:
+    """Install the locally stored theme and language controls on every generated HTML page."""
+    updated = 0
+    theme_script = (
+        '<script>try{const t=localStorage.getItem("aip-theme");'
+        'if(t==="dark"||t==="light")document.documentElement.dataset.theme=t;}catch(_){}</script>'
+    )
+    controls = (
+        '<button class="language-toggle" id="language-toggle" type="button" aria-label="Switch language to Russian">EN</button>'
+        '<button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to dark theme">◐</button>'
+    )
+    for path in root.rglob("*.html"):
+        content = path.read_text(encoding="utf-8")
+        if not re.search(r"</head\s*>", content, re.IGNORECASE):
+            continue
+        relative = path.relative_to(root)
+        prefix = "../" * (len(relative.parts) - 1)
+        if 'id="theme-toggle"' not in content:
+            content, replaced = re.subn(r"</nav\s*>", lambda _: controls + "</nav>", content, count=1, flags=re.IGNORECASE)
+            if replaced != 1:
+                continue
+        if "aip-theme" not in content:
+            content, _ = re.subn(r"</head\s*>", lambda _: theme_script + "</head>", content, count=1, flags=re.IGNORECASE)
+        if "site-ui.js" not in content:
+            script_tag = f'<script defer src="{prefix}site-ui.js"></script>'
+            content, replaced = re.subn(r"</body\s*>", lambda _: script_tag + "</body>", content, count=1, flags=re.IGNORECASE)
+            if replaced != 1:
+                continue
+        path.write_text(content, encoding="utf-8", newline="\n")
+        updated += 1
+    return updated
+
+
 def slug(value: str) -> str:
     return re.sub(r"-+", "-", re.sub(r"[^a-z0-9]+", "-", value.casefold())).strip("-") or "other"
+
+
+def build_compact_universe_history(
+    projects: list[dict[str, object]], generated: str,
+    previous: dict[str, object] | None = None,
+) -> dict[str, object]:
+    """Keep one small aggregate catalog snapshot per build date, never a map copy."""
+    previous = previous if isinstance(previous, dict) else {}
+    snapshots = previous.get("snapshots")
+    snapshots = [dict(item) for item in snapshots if isinstance(item, dict)] if isinstance(snapshots, list) else []
+    old_ids = previous.get("currentRepositoryIds")
+    old_ids = {int(value) for value in old_ids if isinstance(value, int) and value > 0} if isinstance(old_ids, list) else set()
+    project_ids = {int(project["repository_id"]) for project in projects}
+    category_counts: dict[str, int] = {}
+    language_counts: dict[str, int] = {}
+    star_total = star_coverage = 0
+    for project in projects:
+        category = str(project.get("category") or "Unclassified")
+        category_counts[category] = category_counts.get(category, 0) + 1
+        values = project.get("languages") or ([project["language"]] if project.get("language") else [])
+        if isinstance(values, dict):
+            values = list(values)
+        if isinstance(values, (list, tuple, set)):
+            for language in set(str(item).strip() for item in values if str(item).strip()):
+                language_counts[language] = language_counts.get(language, 0) + 1
+        count = project.get("stargazers_count", project.get("stars", project.get("star_count")))
+        if isinstance(count, int) and not isinstance(count, bool) and count >= 0:
+            star_total += count
+            star_coverage += 1
+    date = generated[:10]
+    snapshot = {
+        "date": date, "catalogVersion": generated, "projectCount": len(projects),
+        "categoryCounts": dict(sorted(category_counts.items(), key=lambda item: item[0].casefold())),
+        "languageProjectCounts": dict(sorted(language_counts.items(), key=lambda item: (-item[1], item[0].casefold()))[:50]),
+        "starCountCoverage": star_coverage, "totalStars": star_total,
+        "addedCount": len(project_ids - old_ids), "removedCount": len(old_ids - project_ids),
+    }
+    if snapshots and snapshots[-1].get("date") == date:
+        snapshots[-1] = snapshot
+    else:
+        snapshots.append(snapshot)
+    snapshots = snapshots[-365:]
+    return {
+        "schemaVersion": 1, "historyAvailableFrom": snapshots[0]["date"] if snapshots else date,
+        "snapshotCount": len(snapshots), "currentRepositoryIds": sorted(project_ids),
+        "snapshots": snapshots,
+    }
 
 
 def public_catalog_entry(project: dict[str, object]) -> dict[str, object]:
@@ -202,13 +289,41 @@ def public_catalog_entry(project: dict[str, object]) -> dict[str, object]:
             "repository_id", "name", "url", "description", "github_description",
             "category", "topics", "github_topics", "aip_tags", "languages", "license",
             "status", "added_at", "author_user_id", "author_login", "author_profile_url",
+            "stargazers_count", "stars", "star_count", "language_bytes",
+            "languages_bytes", "archived", "created_at", "pushed_at",
         )
     }
     result["description"] = str(result.get("description") or "")[:500]
     result["github_description"] = str(result.get("github_description") or "")[:500]
     result["github_topics"] = sorted(set(project.get("github_topics") or project.get("topics") or ()), key=str.casefold)
     result["aip_tags"] = sorted(set(project.get("aip_tags") or project.get("topics") or ()), key=str.casefold)
-    result["languages"] = sorted(set(project.get("languages") or ([project["language"]] if project.get("language") else [])), key=str.casefold)
+    raw_languages = project.get("languages") or ([project["language"]] if project.get("language") else [])
+    if isinstance(raw_languages, dict):
+        raw_languages = list(raw_languages)
+    if not isinstance(raw_languages, (list, tuple, set)):
+        raw_languages = []
+    result["languages"] = sorted({str(value) for value in raw_languages if str(value).strip()}, key=str.casefold)
+    language_bytes = project.get("language_bytes", project.get("languages_bytes"))
+    if isinstance(language_bytes, dict):
+        clean_bytes = {}
+        for language, count in language_bytes.items():
+            try:
+                number = int(count)
+            except (TypeError, ValueError, OverflowError):
+                continue
+            if isinstance(language, str) and language.strip() and number > 0:
+                clean_bytes[language.strip()] = number
+        result["language_bytes"] = clean_bytes or None
+    else:
+        result["language_bytes"] = None
+    for key in ("stargazers_count", "stars", "star_count"):
+        try:
+            count = int(project[key])
+        except (KeyError, TypeError, ValueError, OverflowError):
+            continue
+        if count >= 0:
+            result["stargazers_count"] = count
+            break
     license_value = project.get("license")
     if not isinstance(license_value, dict):
         license_value = {"spdx_id": project.get("license_spdx"), "name": project.get("license_name")}
@@ -262,10 +377,13 @@ def write_sitemaps(urls: Iterable[str], root: Path, base: str) -> list[str]:
 def main(
     *, output_root: Path | None = None, source_root: Path | None = None,
     catalog_data: dict[str, object] | None = None, base_url: str | None = None,
+    universe_previous_layout: dict[str, object] | None = None,
+    universe_history: dict[str, object] | None = None,
 ) -> dict[str, object]:
     output_root = Path(output_root) if output_root is not None else ROOT
     output_root.mkdir(parents=True, exist_ok=True)
     source_root = Path(source_root) if source_root is not None else None
+    project_root = source_root or ROOT
     root = output_root
     base = base_url or BASE
     catalog_path = source_root / "data/catalog/projects.json" if source_root is not None else CATALOG
@@ -342,7 +460,7 @@ def main(
         project_html = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{esc(project.get("name", "Project"))} — Awesome Indie Projects</title><meta name="description" content="{esc(project.get("description", ""))}">
 <link rel="canonical" href="{base}{project_page}"><link rel="stylesheet" href="../../style.css"></head>
-<body><header><nav><a class="brand" href="../../">AIP</a><a href="../../catalog.html">Catalog</a><a href="../../rules.html">Rules</a></nav></header>
+<body><header><nav><a class="brand" href="../../">Awesome Indie Projects</a><a href="../../catalog.html" data-i18n="nav.catalog">Catalog</a><a href="../../rules.html" data-i18n="nav.rules">Rules</a></nav></header>
 <main><p class="eyebrow">{esc(project.get("category", "Unclassified"))}</p><h1>{esc(project.get("name", "Unnamed project"))}</h1>
 {verification_badge}
 <p class="lead">{esc(project.get("description", ""))}</p><p><a class="button primary" href="{esc(project.get("url", ""))}">Visit GitHub repository</a></p>
@@ -375,7 +493,7 @@ def main(
         developers_index.write(f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Developers — Awesome Indie Projects</title><meta name="description" content="Independent developers with projects in the AIP catalog.">
 <link rel="canonical" href="{base}developers.html"><link rel="stylesheet" href="style.css"></head>
-<body><header><nav><a class="brand" href="./">AIP</a><a href="catalog.html">Catalog</a><a href="developers.html">Developers</a></nav></header>
+<body><header><nav><a class="brand" href="./">Awesome Indie Projects</a><a href="catalog.html" data-i18n="nav.catalog">Catalog</a><a href="developers.html" data-i18n="nav.developers">Developers</a></nav></header>
 <main><p class="eyebrow">THE PEOPLE BEHIND THE PROJECTS</p><h1>Developers</h1><ul class="project-list">''')
         if not sorted_developers:
             developers_index.write('<li class="empty">No developers have published projects yet.</li>')
@@ -404,7 +522,7 @@ def main(
                 page.write(f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{esc(login)} — AIP Developers</title><meta name="description" content="{len(author_projects)} published independent software project(s) by {esc(login)}.">
 <link rel="canonical" href="{base}developers/{author_id}/"><link rel="stylesheet" href="../../style.css"></head>
-<body><header><nav><a class="brand" href="../../">AIP</a><a href="../../catalog.html">Catalog</a><a href="../../developers.html">Developers</a></nav></header>
+<body><header><nav><a class="brand" href="../../">Awesome Indie Projects</a><a href="../../catalog.html" data-i18n="nav.catalog">Catalog</a><a href="../../developers.html" data-i18n="nav.developers">Developers</a></nav></header>
 <main><p class="eyebrow">INDEPENDENT DEVELOPER</p><h1>{esc(login)}</h1>
 <p><a class="button" href="{esc(profile_url)}">GitHub profile</a></p>
 <section class="stats"><div><strong>{len(author_projects)}</strong><span>published projects</span></div>
@@ -436,10 +554,16 @@ def main(
         if not sorted_developers:
             pass
 
+    projects_by_category: dict[str, list[dict[str, object]]] = {}
+    projects_by_topic: dict[str, list[dict[str, object]]] = {}
+    for project in projects:
+        projects_by_category.setdefault(str(project.get("category", "")), []).append(project)
+        for topic in set(project.get("topics", [])):
+            projects_by_topic.setdefault(str(topic), []).append(project)
     category_paths: list[str] = []
     for category in categories:
         category_slug = slug(category)
-        matching = [p for p in projects if p.get("category") == category]
+        matching = projects_by_category.get(category, [])
         entries = "\n".join(
             f'<li><a href="../../projects/{int(p["repository_id"])}/">{esc(p.get("name", ""))}</a>'
             f'<p>{esc(p.get("description", ""))}</p></li>' for p in matching
@@ -449,18 +573,18 @@ def main(
         html_page = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{esc(category)} — Awesome Indie Projects</title><meta name="description" content="Independent software projects in {esc(category)}.">
 <link rel="canonical" href="{base}categories/{category_slug}/"><link rel="stylesheet" href="../../style.css"></head>
-<body><header><nav><a class="brand" href="../../">AIP</a><a href="../../catalog.html">Catalog</a><a href="../../rules.html">Rules</a></nav></header>
+<body><header><nav><a class="brand" href="../../">Awesome Indie Projects</a><a href="../../catalog.html" data-i18n="nav.catalog">Catalog</a><a href="../../rules.html" data-i18n="nav.rules">Rules</a></nav></header>
 <main><p class="eyebrow">CATEGORY</p><h1>{esc(category)}</h1><p>{len(matching)} project(s)</p><ul class="project-list">{entries}</ul></main>
 <footer><a href="../../catalog.html">All projects</a></footer></body></html>"""
         target = root / category_path
         target.parent.mkdir(parents=True, exist_ok=True)
         target.write_text(html_page, encoding="utf-8", newline="\n")
 
-    topic_values = sorted({str(topic) for p in projects for topic in p.get("topics", [])})
+    topic_values = sorted(projects_by_topic)
     topic_paths: list[str] = []
     for topic in topic_values:
         topic_slug = slug(topic)
-        matching = [p for p in projects if topic in p.get("topics", [])]
+        matching = projects_by_topic[topic]
         entries = "\n".join(
             f'<li><a href="../../projects/{int(p["repository_id"])}/">{esc(p.get("name", ""))}</a>'
             f'<p>{esc(p.get("description", ""))}</p></li>' for p in matching
@@ -470,7 +594,7 @@ def main(
         html_page = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{esc(topic)} — Awesome Indie Projects</title><meta name="description" content="Independent software projects tagged {esc(topic)}.">
 <link rel="canonical" href="{base}topics/{topic_slug}/"><link rel="stylesheet" href="../../style.css"></head>
-<body><header><nav><a class="brand" href="../../">AIP</a><a href="../../catalog.html">Catalog</a><a href="../../rules.html">Rules</a></nav></header>
+<body><header><nav><a class="brand" href="../../">Awesome Indie Projects</a><a href="../../catalog.html" data-i18n="nav.catalog">Catalog</a><a href="../../rules.html" data-i18n="nav.rules">Rules</a></nav></header>
 <main><p class="eyebrow">TOPIC</p><h1>{esc(topic)}</h1><ul class="project-list">{entries}</ul></main>
 <footer><a href="../../catalog.html">All projects</a></footer></body></html>"""
         target = root / topic_path
@@ -488,14 +612,18 @@ def main(
 <meta property="og:title" content="Awesome Indie Projects"><meta property="og:description" content="Small projects. Big ideas. Equal opportunities.">
 <meta property="og:type" content="website"><meta property="og:url" content="{base}"><meta property="og:image" content="{base}social-card.svg">
 </head>
-<body><header><nav><a class="brand" href="./">AIP</a><a href="catalog.html">Catalog</a><a href="developers.html">Developers</a><a href="rules.html">Rules</a><a href="https://github.com/TPECKA180/awesome-indie-projects">GitHub</a></nav></header>
-<main><p class="eyebrow">INDEPENDENT SOFTWARE DIRECTORY</p><h1>Small projects.<br><em>Big ideas.</em></h1>
-<p class="lead">A free, global catalog for independent software creators. Discover projects across tools, games, science, productivity, and more.</p>
-<div class="actions"><a class="button primary" href="https://github.com/TPECKA180/awesome-indie-projects/issues/new/choose">Submit a project</a><a class="button" href="catalog.html">Browse the catalog</a></div>
-<section class="stats"><div><strong>{count}</strong><span>projects listed</span></div><div><strong>0</strong><span>minimum stars</span></div><div><strong>Free</strong><span>submissions</span></div></section>
-<section><h2>Transparent by design</h2><p>Submissions are checked using published, deterministic rules on the maintainer’s local computer. Popularity does not influence admission. The desktop app can inspect submissions in Dry Run or apply decisions after explicit operator confirmation. Accepted projects are published with generated catalog pages; rejected issues receive an explanation and are closed. Organization requests remain pending until authority can be verified.</p><p><a href="rules.html">Read the submission rules →</a></p></section>
-<section><h2>Explore by category</h2><ul class="categories">{category_list}</ul></section>
-<section><h2>For developers</h2><p>Each listing has a permanent project page and an optional badge. A backlink, star, or subscription is never required.</p><p>Created by <a href="https://tpecka180.github.io/TPECKA180/">TPECKA180</a>.</p></section></main>
+<body><header><nav><a class="brand" href="./">Awesome Indie Projects</a><a href="catalog.html" data-i18n="nav.catalog">Catalog</a><a href="universe.html" data-i18n="nav.universe">Project Universe</a><a href="developers.html" data-i18n="nav.developers">Developers</a><a href="rules.html" data-i18n="nav.rules">Rules</a><a href="https://github.com/TPECKA180/awesome-indie-projects" data-i18n="nav.github">GitHub</a></nav></header>
+<main class="home-main"><section class="hero-grid">
+<div class="hero-copy"><p class="eyebrow" data-i18n="home.eyebrow">INDEPENDENT SOFTWARE · SEARCHED FAIRLY</p><h1 data-i18n="home.title">Find the right tool.<br><em>Describe what you need.</em></h1>
+<p class="lead" data-i18n="home.lead">Search independent GitHub software in everyday language. AIP matches your request against project details in your browser. Popularity does not boost a result.</p>
+<form class="search-box" id="home-search" action="catalog.html" method="get" role="search"><div class="search-controls"><label class="search-line"><svg class="search-symbol" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8" stroke="currentColor" stroke-width="1.7"/><path d="m16 16 5 5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg><textarea id="home-query" name="q" rows="1" maxlength="512" required data-i18n-placeholder="home.searchPlaceholder" placeholder="Try ‘compress a video without losing much quality’" aria-label="Describe what software you need" aria-controls="home-suggestions" aria-expanded="false" autocomplete="off"></textarea></label><button class="search-submit" type="submit"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-i18n="home.searchButton">Search</span></button></div><div class="search-suggestions" id="home-suggestions" role="listbox" aria-label="Suggested searches" hidden></div><div class="search-footnote"><span data-i18n="home.searchHint">Use a sentence, a feature, or a problem.</span><span>⌘ / Ctrl + Enter</span></div></form>
+<div class="examples"><span class="examples-label" data-i18n="home.examples">Try a search</span><button class="query-chip" type="button" data-query-en="Free screen recorder for Linux" data-query-ru="Бесплатная запись экрана для Linux">Free screen recorder for Linux</button><button class="query-chip" type="button" data-query-en="Compress video without noticeable quality loss" data-query-ru="Сжать видео без заметной потери качества" data-i18n="home.exampleCompress">Compress video without noticeable quality loss</button><button class="query-chip" type="button" data-query-en="Alternative to Photoshop, not GIMP" data-query-ru="Альтернатива Photoshop, не GIMP">Alternative to Photoshop, not GIMP</button></div>
+<div class="actions"><a class="button primary" href="https://github.com/TPECKA180/awesome-indie-projects/issues/new/choose" data-i18n="home.submit">Submit a project</a><a class="button" href="catalog.html" data-i18n="home.browse">Browse the catalog</a></div>
+<a class="universe-callout" href="universe.html"><span class="universe-callout-icon" aria-hidden="true">✦</span><span><strong data-i18n="home.universe">EXPLORE THE UNIVERSE</strong><small data-i18n="home.universeTeaser">Discover independent software in a living 3D universe.</small></span><span aria-hidden="true">↗</span></a></div>
+<aside class="hero-aside"><span class="aside-overline">AIP · OPEN SOFTWARE INDEX</span><div class="fairness-card"><div class="fairness-mark" aria-hidden="true">✳</div><h2 data-i18n="home.fairTitle">Discovery by fit, not fame</h2><p data-i18n="home.fairBody">Every project can be found through its features and description. Stars and follower counts do not influence ranking.</p></div><div class="fairness-stat"><span data-i18n="home.index">Index</span><strong data-i18n="home.indexValue">Independent GitHub projects</strong></div><div class="fairness-stat"><span data-i18n="home.searchKind">Search</span><strong data-i18n="home.searchKindValue">Private · in your browser</strong></div></aside></section>
+<section class="stats" aria-label="Catalog statistics"><div><strong>{count}</strong><span data-i18n="home.projects">projects in the catalog</span></div><div><strong>0</strong><span data-i18n="home.stars">minimum stars required</span></div><div><strong>Free</strong><span data-i18n="home.price">free to submit</span></div></section>
+<section><div class="section-heading"><h2 data-i18n="home.categories">Explore categories</h2><a href="catalog.html" data-i18n="home.allCategories">View all projects →</a></div><ul class="category-grid">{category_list}</ul></section>
+<section class="about-strip"><div><p class="eyebrow" data-i18n="home.aboutTitle">A catalog built for independent software</p><p data-i18n="home.aboutText">AIP is a community catalog of software hosted on GitHub. Search is performed on this page using the published catalog; no query is sent to a search service.</p></div><div><h2>Small projects.<br><em>Big ideas.</em></h2><p>Created by <a href="https://tpecka180.github.io/TPECKA180/">TPECKA180</a>. <a href="rules.html">Read our fair submission rules →</a></p></div></section></main>
 <footer><span>Awesome Indie Projects · {generated[:4]}</span><a href="https://github.com/TPECKA180/awesome-indie-projects">Source and updates</a><a href="feed.xml">RSS</a><a href="projects.json">JSON</a></footer></body></html>"""
     (root / "index.html").write_text(page, encoding="utf-8", newline="\n")
 
@@ -503,26 +631,26 @@ def main(
         catalog_file.write(f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Catalog — Awesome Indie Projects</title><meta name="description" content="Browse independent software projects in the Awesome Indie Projects catalog.">
 <link rel="canonical" href="{base}catalog.html"><link rel="stylesheet" href="style.css"><script defer src="catalog_engine.js"></script></head>
-<body><header><nav><a class="brand" href="./">AIP</a><a href="catalog.html">Catalog</a><a href="rules.html">Rules</a></nav></header>
-<main><p class="eyebrow">THE DIRECTORY</p><h1>Project catalog</h1><p>{count} projects currently listed.</p>
-<form class="filters" id="catalogFilters"><label>Search <input id="search" type="search" autocomplete="off" placeholder="Project, description, topic or language"></label>
-<label>Category <input id="category" list="category-options"><datalist id="category-options">{''.join(f'<option value="{esc(c)}">' for c in categories)}</datalist></label>
-<label>Tags <span class="tag-entry"><input id="topic" list="tag-options" autocomplete="off"><button id="add-tag" type="button" aria-label="Add tag">Add</button></span></label><datalist id="tag-options"></datalist>
+<body><header><nav><a class="brand" href="./">Awesome Indie Projects</a><a href="catalog.html" data-i18n="nav.catalog">Catalog</a><a href="universe.html" data-i18n="nav.universe">Project Universe</a><a href="developers.html" data-i18n="nav.developers">Developers</a><a href="rules.html" data-i18n="nav.rules">Rules</a><a href="https://github.com/TPECKA180/awesome-indie-projects" data-i18n="nav.github">GitHub</a></nav></header>
+<main class="catalog-main"><div class="catalog-heading"><div><p class="eyebrow">AIP · SEARCH RESULTS</p><h1 data-i18n="catalog.title">Find a project</h1><p>{count} <span data-i18n="catalog.count">projects listed</span></p></div><div class="actions"><a class="button" href="universe.html" data-i18n="nav.universe">Explore the Universe</a><a class="button primary" href="https://github.com/TPECKA180/awesome-indie-projects/issues/new/choose" data-i18n="home.submit">Submit a project</a></div></div>
+<div class="catalog-layout"><aside class="filter-panel"><h2 data-i18n="catalog.filters">Refine your search</h2><form class="filters" id="catalogFilters"><label><span data-i18n="catalog.query">Search by need or feature</span><input id="search" type="search" autocomplete="off" data-i18n-placeholder="catalog.placeholder" placeholder="Project, task, feature…"></label>
+<label><span data-i18n="catalog.category">Category</span> <input id="category" list="category-options"><datalist id="category-options">{''.join(f'<option value="{esc(c)}">' for c in categories)}</datalist></label>
+<label><span data-i18n="catalog.tags">Topics</span> <span class="tag-entry"><input id="topic" list="tag-options" autocomplete="off" aria-label="Add a topic"><button id="add-tag" type="button" aria-label="Add tag" data-i18n="catalog.add">Add</button></span></label><datalist id="tag-options"></datalist>
 <div class="selected-tags" id="selected-tags" aria-label="Selected tags" aria-live="polite"></div>
-<label>Language <input id="language" list="language-options"><datalist id="language-options"></datalist></label>
-<label>License <input id="license" list="license-options"><datalist id="license-options"></datalist></label>
-<label><input id="match-mode" type="checkbox"> Match any tag (OR)</label>
-<button type="submit">Search</button></form>
-<p id="search-status" role="status" aria-live="polite">Catalog search loads on demand.</p>
-<ul class="project-list" id="projects"><li class="empty">Search the catalog or choose a category.</li></ul>
-<nav class="pagination" aria-label="Catalog pages"><button id="previous-page" type="button" disabled>Previous</button><span id="page-status">—</span><button id="next-page" type="button" disabled>Next</button></nav>
-<p class="small">Search loads matching index segments and only the project blocks needed for this page. Data is pinned to one published repository revision.</p></main>
+<label><span data-i18n="catalog.language">Programming language</span><input id="language" list="language-options"><datalist id="language-options"></datalist></label>
+<label><span data-i18n="catalog.license">License</span><input id="license" list="license-options"><datalist id="license-options"></datalist></label>
+<label><input id="match-mode" type="checkbox"><span data-i18n="catalog.any">Match any topic</span></label>
+<button type="submit" data-i18n="catalog.submit">Search projects</button></form></aside>
+<section class="results-column" aria-label="Search results"><div class="results-toolbar"><p data-i18n="catalog.resultNote">Ranked against the published catalog · no popularity boost</p><p id="search-status" role="status" aria-live="polite">Loading the index…</p></div>
+<ul class="project-list" id="projects"><li class="empty" data-i18n="catalog.empty">Describe what you need or choose a filter to get started.</li></ul>
+<nav class="pagination" aria-label="Catalog pages"><button id="previous-page" type="button" disabled data-i18n="catalog.previous">Previous</button><span id="page-status">—</span><button id="next-page" type="button" disabled data-i18n="catalog.next">Next</button></nav>
+<p class="small" data-i18n="catalog.clientNote">Search indexes run in your browser. Queries are not sent to GitHub or another search service.</p></section></div></main>
 <footer><a href="./">Home</a><a href="projects.json">Machine-readable JSON</a></footer></body></html>""")
 
     rules_html = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Rules — Awesome Indie Projects</title><meta name="description" content="Published AIP project submission and moderation rules.">
 <link rel="canonical" href="{base}rules.html"><link rel="stylesheet" href="style.css"></head>
-<body><header><nav><a class="brand" href="./">AIP</a><a href="catalog.html">Catalog</a><a href="rules.html">Rules</a></nav></header>
+<body><header><nav><a class="brand" href="./">Awesome Indie Projects</a><a href="catalog.html" data-i18n="nav.catalog">Catalog</a><a href="rules.html" data-i18n="nav.rules">Rules</a></nav></header>
 <main><p class="eyebrow">FAIR AND PREDICTABLE</p><h1>Submission rules</h1>
 <p>The desktop app evaluates submissions locally. Dry Run is read-only; applying decisions and publishing accepted projects requires explicit operator confirmation. These are the version 1.1.7 admission rules.</p>
 <ol><li>Submit one existing, public, non-empty GitHub repository. There is no minimum repository age.</li>
@@ -541,6 +669,7 @@ def main(
         str(project.get("category") or "Unclassified") for project in projects
     }, key=str.casefold)
     category_index: list[dict[str, object]] = []
+    project_locations: dict[int, tuple[str, int]] = {}
     used_slugs: set[str] = set()
     shards_dir = root / "data/catalog/shards"
     shards_dir.mkdir(parents=True, exist_ok=True)
@@ -563,12 +692,16 @@ def main(
             relative_path = f"data/catalog/shards/{shard_name}"
             shard_path = root / relative_path
             shard_path.parent.mkdir(parents=True, exist_ok=True)
-            shard_path.write_text(json.dumps({
+            shard_bytes = (json.dumps({
                 "schema_version": 1, "generated_at": generated, "category": category,
                 "offset": offset, "count": len(shard_projects),
                     "projects": [public_catalog_entry(project) for project in shard_projects],
-            }, ensure_ascii=False, indent=2) + "\n", encoding="utf-8", newline="\n")
-            shard_refs.append({"path": relative_path, "count": len(shard_projects)})
+            }, ensure_ascii=False, indent=2) + "\n").encode("utf-8")
+            shard_path.write_bytes(shard_bytes)
+            for record_offset, project in enumerate(shard_projects):
+                project_locations[int(project["repository_id"])] = (relative_path, record_offset)
+            shard_refs.append({"path": relative_path, "count": len(shard_projects),
+                               "bytes": len(shard_bytes), "sha256": hashlib.sha256(shard_bytes).hexdigest()})
         category_index.append({"category": category, "slug": category_slug,
                                "count": len(category_projects), "shards": shard_refs})
     catalog_index_path = root / "data/catalog/index.json"
@@ -582,6 +715,99 @@ def main(
         generated_at=generated,
     )
 
+    # Generate the map from the same catalog snapshot as the search pages. The
+    # browser receives only precomputed positions, colors, and bounded edges.
+    universe = build_universe(
+        {"generated_at": generated, "projects": projects}, category_names,
+        previous_layout=universe_previous_layout,
+    )
+    projects_by_id = {int(project["repository_id"]): project for project in projects}
+    for star in universe["stars"]:
+        project_id = int(star["id"])
+        project = projects_by_id[project_id]
+        shard_path, shard_offset = project_locations[project_id]
+        star["catalogShard"] = shard_path
+        star["shardOffset"] = shard_offset
+        public_entry = public_catalog_entry(project)
+        star["languages"] = public_entry["languages"]
+        star["starCount"] = next((public_entry.get(key) for key in ("stargazers_count", "stars", "star_count") if public_entry.get(key) is not None), None)
+        star["addedAt"] = project.get("added_at")
+        star["pushedAt"] = project.get("pushed_at")
+        star["archived"] = bool(project.get("archived", False))
+        star["developer"] = str(project.get("author_login") or str(project.get("full_name") or "").partition("/")[0] or "")
+        star["developerId"] = project.get("author_user_id")
+    universe_dir = root / "data/universe"
+    universe_dir.mkdir(parents=True, exist_ok=True)
+    stars_json = json.dumps({"formatVersion": 1, "stars": universe["stars"]}, ensure_ascii=False,
+                            separators=(",", ":")).encode("utf-8")
+    edges_json = json.dumps({"formatVersion": 1, "edges": universe["connections"]}, ensure_ascii=False,
+                            separators=(",", ":")).encode("utf-8")
+    # Keep map transfers compact while preserving the existing text-only
+    # GitHub publication pipeline. Browsers verify the encoded bytes and then
+    # decode gzip locally with the built-in DecompressionStream API.
+    stars_bytes = base64.b64encode(gzip.compress(stars_json, compresslevel=9, mtime=0))
+    edges_bytes = base64.b64encode(gzip.compress(edges_json, compresslevel=9, mtime=0))
+    history = build_compact_universe_history(projects, generated, universe_history)
+    history_bytes = (json.dumps(history, ensure_ascii=False, separators=(",", ":")) + "\n").encode("utf-8")
+    catalog_index_path = root / "data/catalog/index.json"
+    catalog_index_bytes = catalog_index_path.read_bytes()
+    manifest = {
+        "formatVersion": universe["formatVersion"],
+        "catalogVersion": generated,
+        "generatedAt": generated,
+        "projectCount": universe["summary"]["projectCount"],
+        "constellationCount": universe["summary"]["constellationCount"],
+        "connectionCount": universe["summary"]["connectionCount"],
+        "summary": universe["summary"],
+        "constellations": universe["constellations"],
+        "files": {
+            "stars": {"path": "stars.json.gz.b64", "bytes": len(stars_bytes),
+                      "sha256": hashlib.sha256(stars_bytes).hexdigest(),
+                      "encoding": "base64+gzip", "uncompressedBytes": len(stars_json)},
+            "connections": {"path": "connections.json.gz.b64", "bytes": len(edges_bytes),
+                            "sha256": hashlib.sha256(edges_bytes).hexdigest(),
+                            "encoding": "base64+gzip", "uncompressedBytes": len(edges_json)},
+            "history": {"path": "history.json", "bytes": len(history_bytes),
+                        "sha256": hashlib.sha256(history_bytes).hexdigest()},
+            "catalogIndex": {"path": "../catalog/index.json", "bytes": len(catalog_index_bytes),
+                             "sha256": hashlib.sha256(catalog_index_bytes).hexdigest()},
+        },
+        "initialDataBytes": len(stars_bytes) + len(edges_bytes) + len(catalog_index_bytes),
+        "historySnapshotCount": history["snapshotCount"],
+        "historyAvailableFrom": history["historyAvailableFrom"],
+        "catalogShardCount": sum(len(item["shards"]) for item in category_index),
+        "catalogDetailBytes": sum(int(shard["bytes"]) for item in category_index for shard in item["shards"]),
+        "coordinateRule": "Stable ID/topic/category hash; stars and language weights never affect position.",
+        "colorRule": "40% category + 60% byte-weighted GitHub Linguist languages in OKLab; missing byte data is reported and uses category color.",
+        "luminosityRule": "Logarithmic GitHub star count; missing counts use minimum visible luminosity and are reported.",
+    }
+    (universe_dir / "stars.json.gz.b64").write_bytes(stars_bytes)
+    (universe_dir / "connections.json.gz.b64").write_bytes(edges_bytes)
+    (universe_dir / "history.json").write_bytes(history_bytes)
+    (universe_dir / "manifest.json").write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + "\n",
+                                                encoding="utf-8", newline="\n")
+    page_template = project_root / "site/universe/index.html"
+    if page_template.is_file():
+        universe_assets = (
+            project_root / "style.css",
+            project_root / "site/site-ui.js",
+            project_root / "site/universe/universe.css",
+            project_root / "site/universe/universe.js",
+        )
+        asset_digest = hashlib.sha256(b"\0".join(
+            asset.read_bytes() for asset in universe_assets if asset.is_file()
+        )).hexdigest()[:16]
+        page = page_template.read_text(encoding="utf-8").replace("{{PROJECT_COUNT}}", str(count))
+        page = page.replace("{{GENERATED_AT}}", esc(generated))
+        page = page.replace("{{UNIVERSE_ASSET_VERSION}}", asset_digest)
+        (root / "universe.html").write_text(page, encoding="utf-8", newline="\n")
+    for asset in ("universe.js", "universe.css"):
+        source = project_root / "site/universe" / asset
+        if source.is_file():
+            target = root / "universe" / asset
+            target.parent.mkdir(parents=True, exist_ok=True)
+            target.write_bytes(source.read_bytes())
+
     (root / "projects.json").write_text(json.dumps({
         "schema_version": 1, "generated_at": generated, "count": count,
         "deprecated": True,
@@ -594,7 +820,7 @@ def main(
 
     sitemap_urls = (
         url for group in (
-            [base, base + "catalog.html", base + "rules.html", base + "developers.html"],
+            [base, base + "catalog.html", base + "rules.html", base + "developers.html", base + "universe.html"],
             category_paths, topic_paths,
             (base + f"projects/{int(p['repository_id'])}/" for p in projects),
             (base + f"developers/{author_id}/" for author_id, _ in sorted_developers),
@@ -622,11 +848,42 @@ def main(
         encoding="utf-8",
     )
     (root / ".nojekyll").write_text("", encoding="utf-8")
-    client_script = ROOT / "site/catalog_engine.js"
+    stylesheet = project_root / "style.css"
+    if stylesheet.is_file():
+        (root / "style.css").write_bytes(stylesheet.read_bytes())
+    client_script = project_root / "site/catalog_engine.js"
     if client_script.is_file():
         (root / "catalog_engine.js").write_bytes(client_script.read_bytes())
+    ui_script = project_root / "site/site-ui.js"
+    if ui_script.is_file():
+        (root / "site-ui.js").write_bytes(ui_script.read_bytes())
+    update_script = project_root / "site/site-update.js"
+    if not update_script.is_file():
+        update_script = Path(__file__).resolve().with_name("site-update.js")
+    (root / "site-update.js").write_bytes(update_script.read_bytes())
+    inject_sitewide_ui(root)
     inject_sitewide_jsonld(root, base=base, projects=projects, developers=sorted_developers)
-    return {"project_count": count, "developer_count": len(developers), "generated_at": generated}
+    manifest_path = root / "data/universe/manifest.json"
+    manifest_data = json.loads(manifest_path.read_text(encoding="utf-8"))
+    install_site_updates(root)
+    for _ in range(4):
+        measured_site_bytes = sum(path.stat().st_size for path in root.rglob("*") if path.is_file())
+        measured_budget = (
+            "critical" if measured_site_bytes >= 900 * 1024 * 1024
+            else "warning" if measured_site_bytes >= 800 * 1024 * 1024 else "ok"
+        )
+        if manifest_data.get("siteBytes") == measured_site_bytes and manifest_data.get("siteBudgetState") == measured_budget:
+            break
+        manifest_data["siteBytes"] = measured_site_bytes
+        manifest_data["siteBudgetState"] = measured_budget
+        serialized_manifest = json.dumps(manifest_data, ensure_ascii=False, indent=2) + "\n"
+        manifest_path.write_text(serialized_manifest, encoding="utf-8", newline="\n")
+    install_site_updates(root)
+    return {
+        "project_count": count, "developer_count": len(developers), "generated_at": generated,
+        "universe": universe["summary"], "universe_layout": universe["layout"],
+        "universe_bytes": len(stars_bytes) + len(edges_bytes),
+    }
 
 
 if __name__ == "__main__":
