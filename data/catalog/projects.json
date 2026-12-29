@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T11:38:24Z",
+  "generated_at": "2026-12-29T14:59:39Z",
   "projects": [
     {
       "added_at": "2026-12-06T17:18:47Z",
@@ -68804,6 +68804,153 @@
       "full_name": "AIGovDev/aigov-core",
       "archived": false,
       "pushed_at": "2026-12-29T10:49:17Z"
+    },
+    {
+      "repository_id": 1515010806,
+      "name": "TidyStage",
+      "url": "https://github.com/scweos/TidyStage",
+      "description": "TidyStage finds identical files by SHA-256 and lets you choose which copy to keep, move the others aside and undo the whole batch.",
+      "github_description": "",
+      "category": "Desktop Applications",
+      "topics": [
+        "duplicate-file-finder",
+        "file-history",
+        "file-management",
+        "offline-first",
+        "python"
+      ],
+      "github_topics": [
+        "deduplication",
+        "duplicate-file-finder",
+        "file-history",
+        "file-management",
+        "file-organizer",
+        "linux",
+        "macos",
+        "offline-first",
+        "python",
+        "sha256",
+        "windows"
+      ],
+      "languages": [
+        "C",
+        "CSS",
+        "HTML",
+        "JavaScript",
+        "Objective-C",
+        "Python"
+      ],
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License"
+      },
+      "status": "active",
+      "added_at": "2026-12-29T14:59:39Z",
+      "author_user_id": 131521949,
+      "author_login": "scweos",
+      "author_profile_url": "https://github.com/scweos",
+      "verification_status": "Owner Verified",
+      "stargazers_count": 0,
+      "language_bytes": {
+        "Python": 207649,
+        "JavaScript": 134858,
+        "HTML": 130810,
+        "CSS": 46448,
+        "Objective-C": 25009,
+        "C": 18004
+      },
+      "archived": false,
+      "pushed_at": "2026-12-28T13:28:08Z"
+    },
+    {
+      "repository_id": 1512335772,
+      "name": "Korean Review Reply Generator",
+      "url": "https://github.com/treo66243-ctrl/review-generator",
+      "description": "Free web tool for small businesses to generate customer review replies (Korean-only UI, no sign-up, up to 3/day).",
+      "github_description": "",
+      "category": "Business and Finance",
+      "topics": [
+        "customer-service",
+        "korean",
+        "review",
+        "review-reply",
+        "small-business"
+      ],
+      "github_topics": [
+        "customer-service",
+        "korean",
+        "review",
+        "review-reply",
+        "small-business"
+      ],
+      "languages": [
+        "HTML",
+        "JavaScript",
+        "Python"
+      ],
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License"
+      },
+      "status": "active",
+      "added_at": "2026-12-29T14:59:39Z",
+      "author_user_id": 356909350,
+      "author_login": "treo66243-ctrl",
+      "author_profile_url": "https://github.com/treo66243-ctrl",
+      "verification_status": "Owner Verified",
+      "stargazers_count": 0,
+      "language_bytes": {
+        "HTML": 119551,
+        "Python": 2611,
+        "JavaScript": 2159
+      },
+      "archived": false,
+      "pushed_at": "2026-12-29T14:43:51Z"
+    },
+    {
+      "repository_id": 1512335577,
+      "name": "Dopamine Fortune Test",
+      "url": "https://github.com/treo66243-ctrl/dopamine-test",
+      "description": "A free Korean-only 10-question entertainment fortune/personality test about dopamine habits, no sign-up required.",
+      "github_description": "",
+      "category": "Games",
+      "topics": [
+        "fortune",
+        "fortune-telling",
+        "korean",
+        "personality-test",
+        "quiz"
+      ],
+      "github_topics": [
+        "fortune",
+        "fortune-telling",
+        "korean",
+        "personality-test",
+        "quiz"
+      ],
+      "languages": [
+        "HTML",
+        "JavaScript",
+        "Python"
+      ],
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License"
+      },
+      "status": "active",
+      "added_at": "2026-12-29T14:59:39Z",
+      "author_user_id": 356909350,
+      "author_login": "treo66243-ctrl",
+      "author_profile_url": "https://github.com/treo66243-ctrl",
+      "verification_status": "Owner Verified",
+      "stargazers_count": 0,
+      "language_bytes": {
+        "HTML": 108573,
+        "JavaScript": 3388,
+        "Python": 2611
+      },
+      "archived": false,
+      "pushed_at": "2026-12-29T12:43:22Z"
     }
   ]
 }

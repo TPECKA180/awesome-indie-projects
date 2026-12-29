@@ -2,6 +2,8 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [requery](https://github.com/requery/requery) — Data and Databases — requery - modern SQL based query & persistence for Java / Kotlin / Android
+- [resh](https://github.com/curusarn/resh) — Desktop Applications — RESH ❯❯ Contextual shell history for zsh and bash
 - [restoredrill](https://github.com/ahmadpiran/restoredrill) — Data and Databases — Proves your PostgreSQL and MySQL backups actually restore, before you find out the hard way.
 - [revapi](https://github.com/revapi/revapi) — Libraries and Frameworks — Revapi is an API analysis and change tracking tool written in Java. Its focus is mainly on Java language itself but it has been specifically designed to not be limited to just Java. API is much more than just java classes - also various con
 - [rewrite](https://github.com/openrewrite/rewrite) — Other Software — Automated mass refactoring of source code.
@@ -100,5 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [sqlectron](https://github.com/sqlectron/sqlectron) — Data and Databases — A simple and lightweight SQL client desktop with cross database and platform support.
 - [sqlline](https://github.com/julianhyde/sqlline) — Data and Databases — Shell for issuing SQL to relational databases via JDBC
 - [sqlmap](https://github.com/sqlmapproject/sqlmap) — Data and Databases — Automatic SQL injection and database takeover tool
-- [squix](https://github.com/eduardofuncao/squix) — Data and Databases — A CLI tool for managing and executing SQL queries across multiple databases. Written in Go, made beautiful with BubbleTea
-- [SRGAN](https://github.com/tensorlayer/SRGAN) — Artificial Intelligence — Photo-Realistic Single Image Super-Resolution Using a Generative Adversarial Network

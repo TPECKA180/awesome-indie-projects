@@ -1,4 +1,24 @@
 {
   "schema_version": 1,
-  "status": "not_run"
+  "checked_at": "2026-12-29T14:59:39Z",
+  "status": "prepared",
+  "daily_limit": 10,
+  "decisions_today": 5,
+  "this_run": {
+    "accepted": 3,
+    "rejected": 1,
+    "pending": 0,
+    "retry": 0
+  },
+  "open_submissions": 3,
+  "review_required": 0,
+  "site_version": "5d2d080aa29091cb7b1ec0b1b8dc6a148c85443ee2bdd69e62dbbb2ee99b2192",
+  "build_seconds": 10.249,
+  "generated_site_bytes": 18558399,
+  "evaluations": 4,
+  "evaluation_seconds_total": 3.99,
+  "evaluation_seconds_max": 1.197,
+  "prepare_seconds": 22.621,
+  "prepared_at": "2026-12-29T15:00:02Z",
+  "run_url": "https://github.com/TPECKA180/awesome-indie-projects/actions/runs/52547067557"
 }

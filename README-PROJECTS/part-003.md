@@ -50,6 +50,7 @@ Generated from `data/catalog/projects.json`.
 - [docker-maven-plugin](https://github.com/fabric8io/docker-maven-plugin) — Other Software — Maven plugin for running and creating Docker images
 - [dokimos](https://github.com/dokimos-dev/dokimos) — Artificial Intelligence — LLM and agent evaluation for Java & Kotlin. Runs in JUnit and CI. Spring AI, LangChain4j, Koog, Embabel, and any LLM client.
 - [domain-transfer-network](https://github.com/yunjey/domain-transfer-network) — Artificial Intelligence — TensorFlow Implementation of Unsupervised Cross-Domain Image Generation
+- [Dopamine Fortune Test](https://github.com/treo66243-ctrl/dopamine-test) — Games — A free Korean-only 10-question entertainment fortune/personality test about dopamine habits, no sign-up required.
 - [doris](https://github.com/apache/doris) — Data and Databases — Apache Doris is a real-time analytics and hybrid search database for AI agents.
 - [dotenv](https://github.com/shyiko/dotenv) — Libraries and Frameworks — A twelve-factor configuration (12factor.net/config) library for Java 8+
 - [dotsindicator](https://github.com/tommybuonomo/dotsindicator) — Mobile Applications — Dots indicators for Android ViewPager and Compose
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [FastCSV](https://github.com/osiegmar/FastCSV) — Libraries and Frameworks — Fast, lightweight, and RFC 4180 compliant CSV library for Java. Zero dependencies, ~90 KiB. Trusted by Apache NiFi, JUnit, and Neo4j.
 - [FastSQLA](https://github.com/hadrien/FastSQLA) — Other Software — Async SQLAlchemy 2.0+ extension for FastAPI with SQLModel support, built-in pagination & more
 - [faux-pas](https://github.com/zalando/faux-pas) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
-- [fbctf](https://github.com/facebookarchive/fbctf) — Security and Privacy — Platform to host Capture the Flag competitions

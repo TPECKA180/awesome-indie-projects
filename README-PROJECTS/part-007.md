@@ -2,6 +2,8 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [Mallette](https://github.com/Colligatio-org/Mallette) — Developer Tools — Offline developer toolbox for Windows. Free, open-source, GPL-3.0.
+- [manifold](https://github.com/manifold-systems/manifold) — Other Software — Public GitHub software project in Other Software.
 - [mapdb](https://github.com/jankotek/mapdb) — Data and Databases — MapDB provides concurrent Maps, Sets and Queues backed by disk storage or off-heap-memory. It is a fast and easy to use embedded Java database engine.
 - [mapstruct](https://github.com/mapstruct/mapstruct) — Other Software — An annotation processor for generating type-safe bean mappers
 - [MariaDB4j](https://github.com/vorburger/MariaDB4j) — Hardware and Embedded — MariaDB Embedded in Java JAR
@@ -100,5 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [orca-q](https://github.com/cin12211/orca-q) — Data and Databases — The open source \| Next Generation database editor
 - [otellix](https://github.com/oluwajubelo1/otellix) — Artificial Intelligence — OpenTelemetry-native LLM cost tracking, per-user budgets and prompt analytics for Go, with a Laravel Go package and Gin, Echo and Fiber middleware.
 - [oto](https://github.com/ebitengine/oto) — Multimedia — ♪ A low-level library to play sound on multiple platforms ♪
-- [otp](https://github.com/erlang/otp) — Other Software — Erlang/OTP
-- [owner](https://github.com/matteobaccan/owner) — Other Software — Get rid of the boilerplate code in properties based configuration.

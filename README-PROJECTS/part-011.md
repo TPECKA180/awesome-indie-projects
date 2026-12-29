@@ -2,6 +2,9 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [v0lt](https://github.com/P1kachu/v0lt) — Security and Privacy — Security CTF Toolkit (Not maintained anymore)
+- [veewee](https://github.com/jedi4ever/veewee) — Other Software — Easing the building of vagrant boxes
+- [vertx-service-discovery](https://github.com/vert-x3/vertx-service-discovery) — Other Software — Some tools one can use for doing microservices with Vert.x
 - [vibur-dbcp](https://github.com/vibur/vibur-dbcp) — Other Software — Vibur DBCP - concurrent and dynamic JDBC connection pool
 - [vico](https://github.com/patrykandpatrick/vico) — Mobile Applications — A powerful and extensible chart library for Compose Multiplatform.
 - [vim-colors-solarized](https://github.com/altercation/vim-colors-solarized) — Developer Tools — precision colorscheme for the vim text editor

@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-29T14:59:39Z",
+  "category": "Business and Finance",
+  "offset": 0,
+  "count": 1,
+  "projects": [
+    {
+      "repository_id": 1512335772,
+      "name": "Korean Review Reply Generator",
+      "url": "https://github.com/treo66243-ctrl/review-generator",
+      "description": "Free web tool for small businesses to generate customer review replies (Korean-only UI, no sign-up, up to 3/day).",
+      "github_description": "",
+      "category": "Business and Finance",
+      "topics": [
+        "customer-service",
+        "korean",
+        "review",
+        "review-reply",
+        "small-business"
+      ],
+      "github_topics": [
+        "customer-service",
+        "korean",
+        "review",
+        "review-reply",
+        "small-business"
+      ],
+      "aip_tags": [
+        "customer-service",
+        "korean",
+        "review",
+        "review-reply",
+        "small-business"
+      ],
+      "languages": [
+        "HTML",
+        "JavaScript",
+        "Python"
+      ],
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License"
+      },
+      "status": "active",
+      "added_at": "2026-12-29T14:59:39Z",
+      "author_user_id": 356909350,
+      "author_login": "treo66243-ctrl",
+      "author_profile_url": "https://github.com/treo66243-ctrl",
+      "stargazers_count": 0,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "HTML": 119551,
+        "Python": 2611,
+        "JavaScript": 2159
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": null,
+      "pushed_at": "2026-12-29T14:43:51Z",
+      "verification_status": "Owner Verified"
+    }
+  ]
+}

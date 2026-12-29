@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T11:38:24Z",
+  "generated_at": "2026-12-29T14:59:39Z",
   "category": "Games",
   "offset": 0,
-  "count": 21,
+  "count": 22,
   "projects": [
     {
       "repository_id": 161929146,
@@ -238,6 +238,62 @@
         "source_repository": "gbdev/awesome-gbdev",
         "source_url": "https://github.com/gbdev/awesome-gbdev"
       }
+    },
+    {
+      "repository_id": 1512335577,
+      "name": "Dopamine Fortune Test",
+      "url": "https://github.com/treo66243-ctrl/dopamine-test",
+      "description": "A free Korean-only 10-question entertainment fortune/personality test about dopamine habits, no sign-up required.",
+      "github_description": "",
+      "category": "Games",
+      "topics": [
+        "fortune",
+        "fortune-telling",
+        "korean",
+        "personality-test",
+        "quiz"
+      ],
+      "github_topics": [
+        "fortune",
+        "fortune-telling",
+        "korean",
+        "personality-test",
+        "quiz"
+      ],
+      "aip_tags": [
+        "fortune",
+        "fortune-telling",
+        "korean",
+        "personality-test",
+        "quiz"
+      ],
+      "languages": [
+        "HTML",
+        "JavaScript",
+        "Python"
+      ],
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License"
+      },
+      "status": "active",
+      "added_at": "2026-12-29T14:59:39Z",
+      "author_user_id": 356909350,
+      "author_login": "treo66243-ctrl",
+      "author_profile_url": "https://github.com/treo66243-ctrl",
+      "stargazers_count": 0,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "HTML": 108573,
+        "JavaScript": 3388,
+        "Python": 2611
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": null,
+      "pushed_at": "2026-12-29T12:43:22Z",
+      "verification_status": "Owner Verified"
     },
     {
       "repository_id": 30856141,

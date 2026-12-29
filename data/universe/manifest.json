@@ -1,20 +1,20 @@
 {
   "formatVersion": 1,
-  "catalogVersion": "2026-12-29T11:38:24Z",
-  "generatedAt": "2026-12-29T11:38:24Z",
-  "projectCount": 1056,
-  "constellationCount": 18,
-  "connectionCount": 2226,
+  "catalogVersion": "2026-12-29T14:59:39Z",
+  "generatedAt": "2026-12-29T14:59:39Z",
+  "projectCount": 1059,
+  "constellationCount": 19,
+  "connectionCount": 2234,
   "summary": {
-    "projectCount": 1056,
-    "constellationCount": 18,
-    "connectionCount": 2226,
+    "projectCount": 1059,
+    "constellationCount": 19,
+    "connectionCount": 2234,
     "minimumDegree": 1,
     "maximumDegree": 5,
-    "averageDegree": 4.216,
+    "averageDegree": 4.219,
     "isolatedCount": 0,
-    "languageBytesCoverage": 986,
-    "starCountCoverage": 1005,
+    "languageBytesCoverage": 989,
+    "starCountCoverage": 1008,
     "topStarCount": 20,
     "missingLanguageBytes": 70,
     "missingStarCounts": 51
@@ -30,6 +30,17 @@
         145.187
       ],
       "count": 106
+    },
+    {
+      "name": "Business and Finance",
+      "id": "business and finance",
+      "color": "#62dc3f",
+      "center": [
+        -169.426,
+        179.735,
+        38.6
+      ],
+      "count": 1
     },
     {
       "name": "Communication",
@@ -73,7 +84,7 @@
         129.812,
         -61.141
       ],
-      "count": 22
+      "count": 23
     },
     {
       "name": "Developer Tools",
@@ -106,7 +117,7 @@
         66.37,
         -193.055
       ],
-      "count": 21
+      "count": 22
     },
     {
       "name": "Hardware and Embedded",
@@ -222,37 +233,37 @@
   "files": {
     "stars": {
       "path": "stars.json.gz.b64",
-      "bytes": 106432,
-      "sha256": "3070d933ce0a79ac54880fc0ef7c7afe66fc855f6d96d9b1df8f6195acafff0c",
+      "bytes": 106788,
+      "sha256": "b260b6c9ca63e952b8872fbd11172c36a08b03817efcbdb18d5e9b2a15a67ca4",
       "encoding": "base64+gzip",
-      "uncompressedBytes": 514714
+      "uncompressedBytes": 516203
     },
     "connections": {
       "path": "connections.json.gz.b64",
-      "bytes": 17484,
-      "sha256": "b9151c304b531cd5aa594c5bc3cd0469f5d9f6dca25af14dfcbcd707838c8895",
+      "bytes": 17556,
+      "sha256": "db385ea99d8aac4acd791e8a6724abb0539ae8cb8b58f787ae02752302e62379",
       "encoding": "base64+gzip",
-      "uncompressedBytes": 37151
+      "uncompressedBytes": 37288
     },
     "history": {
       "path": "history.json",
-      "bytes": 18370,
-      "sha256": "6db860d530e9c4c5f4a347500488452f70b2e25659507f8a58cc17596a639efc"
+      "bytes": 18428,
+      "sha256": "396ab10fd0a51f3af79b27299260f4e7a7b23a39ae507ac5b8f9134870a1b290"
     },
     "catalogIndex": {
       "path": "../catalog/index.json",
-      "bytes": 6681,
-      "sha256": "58f71695f9d19bf3569bd36e95b82bfd8f8ac8e79846bc18fd7565160cd09aed"
+      "bytes": 6914,
+      "sha256": "0becc46c65b766839940a8a35f68b99a2f2bebd37c0d19e9448ddfefb25cb7db"
     }
   },
-  "initialDataBytes": 130597,
+  "initialDataBytes": 131258,
   "historySnapshotCount": 7,
   "historyAvailableFrom": "2026-12-12",
-  "catalogShardCount": 18,
-  "catalogDetailBytes": 2006255,
+  "catalogShardCount": 19,
+  "catalogDetailBytes": 2011231,
   "coordinateRule": "Stable ID/topic/category hash; stars and language weights never affect position.",
   "colorRule": "40% category + 60% byte-weighted GitHub Linguist languages in OKLab; missing byte data is reported and uses category color.",
   "luminosityRule": "Logarithmic GitHub star count; missing counts use minimum visible luminosity and are reported.",
-  "siteBytes": 16433778,
+  "siteBytes": 16528067,
   "siteBudgetState": "ok"
 }

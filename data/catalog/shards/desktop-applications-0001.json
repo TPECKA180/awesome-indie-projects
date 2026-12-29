@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T11:38:24Z",
+  "generated_at": "2026-12-29T14:59:39Z",
   "category": "Desktop Applications",
   "offset": 0,
-  "count": 22,
+  "count": 23,
   "projects": [
     {
       "repository_id": 1088150246,
@@ -1502,6 +1502,74 @@
         "source_repository": "sindresorhus/awesome-electron",
         "source_url": "https://github.com/sindresorhus/awesome-electron"
       }
+    },
+    {
+      "repository_id": 1515010806,
+      "name": "TidyStage",
+      "url": "https://github.com/scweos/TidyStage",
+      "description": "TidyStage finds identical files by SHA-256 and lets you choose which copy to keep, move the others aside and undo the whole batch.",
+      "github_description": "",
+      "category": "Desktop Applications",
+      "topics": [
+        "duplicate-file-finder",
+        "file-history",
+        "file-management",
+        "offline-first",
+        "python"
+      ],
+      "github_topics": [
+        "deduplication",
+        "duplicate-file-finder",
+        "file-history",
+        "file-management",
+        "file-organizer",
+        "linux",
+        "macos",
+        "offline-first",
+        "python",
+        "sha256",
+        "windows"
+      ],
+      "aip_tags": [
+        "duplicate-file-finder",
+        "file-history",
+        "file-management",
+        "offline-first",
+        "python"
+      ],
+      "languages": [
+        "C",
+        "CSS",
+        "HTML",
+        "JavaScript",
+        "Objective-C",
+        "Python"
+      ],
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License"
+      },
+      "status": "active",
+      "added_at": "2026-12-29T14:59:39Z",
+      "author_user_id": 131521949,
+      "author_login": "scweos",
+      "author_profile_url": "https://github.com/scweos",
+      "stargazers_count": 0,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Python": 207649,
+        "JavaScript": 134858,
+        "HTML": 130810,
+        "CSS": 46448,
+        "Objective-C": 25009,
+        "C": 18004
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": null,
+      "pushed_at": "2026-12-28T13:28:08Z",
+      "verification_status": "Owner Verified"
     },
     {
       "repository_id": 35015575,

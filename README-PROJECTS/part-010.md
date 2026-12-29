@@ -2,6 +2,8 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [squix](https://github.com/eduardofuncao/squix) — Data and Databases — A CLI tool for managing and executing SQL queries across multiple databases. Written in Go, made beautiful with BubbleTea
+- [SRGAN](https://github.com/tensorlayer/SRGAN) — Artificial Intelligence — Photo-Realistic Single Image Super-Resolution Using a Generative Adversarial Network
 - [sshfs](https://github.com/osxfuse/sshfs) — Other Software — File system based on the SSH File Transfer Protocol
 - [stale](https://github.com/actions/stale) — Other Software — Marks issues and pull requests that have not had recent interaction
 - [starlette-admin](https://github.com/jowilf/starlette-admin) — Libraries and Frameworks — Fast, beautiful and extensible administrative interface framework for FastApi & Starlette applications
@@ -68,6 +70,7 @@ Generated from `data/catalog/projects.json`.
 - [thingscoop](https://github.com/agermanidis/thingscoop) — Other Software — Search and filter videos based on objects that appear in them using convolutional neural networks
 - [ThreatMapper](https://github.com/deepfence/ThreatMapper) — Other Software — Open Source Cloud Native Application Protection Platform (CNAPP)
 - [threeten-extra](https://github.com/ThreeTen/threeten-extra) — Other Software — Provides additional date-time classes that complement those in JDK 8
+- [TidyStage](https://github.com/scweos/TidyStage) — Desktop Applications — TidyStage finds identical files by SHA-256 and lets you choose which copy to keep, move the others aside and undo the whole batch.
 - [Time4J](https://github.com/MenoData/Time4J) — Productivity — Advanced date, time and interval library for Java with sun/moon-astronomy and calendars like Chinese, Coptic, Ethiopian, French Republican, Hebrew, Hijri, Historic Christian, Indian National, Japanese, Julian, Korean, Minguo, Persian, Thai,
 - [timefold-solver](https://github.com/TimefoldAI/timefold-solver) — Artificial Intelligence — The open source Solver AI for Java and Kotlin to optimize scheduling and routing. Solve the vehicle routing problem, employee rostering, task assignment, maintenance scheduling and other planning problems.
 - [tink-java](https://github.com/tink-crypto/tink-java) — Security and Privacy — Java implementation of Tink
@@ -99,6 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [usql](https://github.com/xo/usql) — Data and Databases — Universal command-line interface for SQL databases
 - [uWebSockets](https://github.com/uNetworking/uWebSockets) — Web Applications — Simple, secure & standards compliant web server for the most demanding of applications
 - [v](https://github.com/rupa/v) — Other Software — z for vim
-- [v0lt](https://github.com/P1kachu/v0lt) — Security and Privacy — Security CTF Toolkit (Not maintained anymore)
-- [veewee](https://github.com/jedi4ever/veewee) — Other Software — Easing the building of vagrant boxes
-- [vertx-service-discovery](https://github.com/vert-x3/vertx-service-discovery) — Other Software — Some tools one can use for doing microservices with Vert.x
