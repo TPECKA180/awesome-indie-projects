@@ -57,6 +57,21 @@ def test_rejects_unchecked_agreement():
     unchecked = parse_issue_form(BODY.replace("[x]", "[ ]"))
     assert decision(submission=unchecked).reason_codes == ("agreement_missing",)
 
+
+def test_github_checkbox_variants_and_disclosure_are_supported():
+    body = BODY.replace("[x]", "[X]") + "\n\nDisclosure: prepared with assistance."
+    assert parse_issue_form(body).agreement
+    ambiguous = body.replace("[X] I accept the submission rules.", "[X] I accept the submission rules.\n- [ ] I accept the submission rules.")
+    assert not parse_issue_form(ambiguous).agreement
+
+
+def test_plain_parenthetical_description_is_allowed():
+    sub = parse_issue_form(BODY.replace(
+        "A civilization simulator for building and exploring virtual worlds.",
+        "A Markdown link checker (submitted by the maintainer).",
+    ))
+    assert "description_invalid" not in decision(submission=sub).reason_codes
+
 def test_new_repositories_are_not_rejected_for_age():
     facts = RepositoryFacts(42, "example", "living-planet", True, False, BASE, owner_id=7, topics=("games", "python"))
     assert "repository_age_not_over_14_days" not in decision(repository=facts).reason_codes

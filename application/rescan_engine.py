@@ -140,6 +140,15 @@ class CatalogRescanEngine:
             updated["description"] = facts.description[:500]
         updated["github_topics"] = sorted(set(facts.topics), key=str.casefold)
         updated["languages"] = sorted(set(facts.languages), key=str.casefold)
+        if facts.stargazers_count is not None:
+            updated["stargazers_count"] = int(facts.stargazers_count)
+        if facts.language_bytes is not None:
+            updated["language_bytes"] = dict(facts.language_bytes)
+        if facts.archived is not None:
+            updated["archived"] = bool(facts.archived)
+        if facts.pushed_at is not None:
+            updated["pushed_at"] = facts.pushed_at.astimezone(timezone.utc).isoformat().replace("+00:00", "Z")
+        updated["created_at"] = facts.created_at.astimezone(timezone.utc).isoformat().replace("+00:00", "Z")
         updated["license"] = {
             "spdx_id": facts.license_spdx or "Unknown", "name": facts.license_name or "Unknown",
         }
@@ -159,6 +168,7 @@ class CatalogRescanEngine:
         changed = any(updated.get(key) != previous.get(key) for key in (
             "name", "url", "full_name", "github_description", "description", "github_topics",
             "aip_tags", "languages", "license", "category",
+            "stargazers_count", "language_bytes", "archived", "created_at", "pushed_at",
         ))
         if updated["url"] != current_url:
             updated["previous_urls"] = list(dict.fromkeys([*(previous.get("previous_urls") or []), current_url]))
@@ -174,7 +184,44 @@ class CatalogRescanEngine:
         stop = should_stop or (lambda: False)
         with self.store.connect() as db:
             rows = db.execute("SELECT repository_id,input_json,attempts FROM rescan_queue WHERE run_id=? AND state IN ('queued','retry') ORDER BY repository_id", (run_id,)).fetchall()
-        for row in rows:
+            db.execute("UPDATE rescan_runs SET state='RUNNING',updated_at=?,last_error=NULL,retry_at=NULL WHERE run_id=?", (self._stamp(), run_id))
+
+        async def refresh_row(row) -> None:
+            repository_id = int(row["repository_id"])
+            previous = json.loads(row["input_json"])
+            with self.store.connect() as db:
+                db.execute("UPDATE rescan_queue SET state='running',updated_at=? WHERE run_id=? AND repository_id=?", (self._stamp(), run_id, repository_id))
+                db.execute("UPDATE rescan_runs SET updated_at=?,last_error=NULL,retry_at=NULL WHERE run_id=?", (self._stamp(), run_id))
+            try:
+                facts = await self.public.repository_facts(str(previous.get("url") or ""), check_contents=False)
+                state, updated, error = self._refresh_project(previous, facts)
+                self._save_result(run_id, repository_id, state, updated, error, int(row["attempts"]) + 1)
+            except GitHubAPIError as exc:
+                if exc.status_code == 404:
+                    self._save_result(run_id, repository_id, "needs_review", None, "repository_unavailable_404", int(row["attempts"]) + 1)
+                else:
+                    code = f"github_{exc.status_code}"
+                    self._save_result(run_id, repository_id, "retry", None, code, int(row["attempts"]) + 1)
+                    wait_state = "WAITING_RATE_LIMIT" if exc.status_code in {403, 429} else "WAITING_NETWORK"
+                    with self.store.connect() as db:
+                        db.execute("UPDATE rescan_runs SET state=?,last_error=?,retry_at=?,updated_at=? WHERE run_id=?",
+                                   (wait_state, code, exc.retry_at.isoformat() if exc.retry_at else None, self._stamp(), run_id))
+                    return
+            except (httpx.HTTPError, OSError, asyncio.TimeoutError, ValueError) as exc:
+                code = type(exc).__name__
+                self._save_result(run_id, repository_id, "retry", None, code, int(row["attempts"]) + 1)
+                with self.store.connect() as db:
+                    db.execute("UPDATE rescan_runs SET state='WAITING_NETWORK',last_error=?,retry_at=NULL,updated_at=? WHERE run_id=?", (code, self._stamp(), run_id))
+                return
+            if on_progress is not None:
+                try:
+                    on_progress(self.status(run_id))
+                except Exception:
+                    pass
+
+        # A small fixed batch improves throughput while limiting API bursts.
+        batch_size = 3
+        for offset in range(0, len(rows), batch_size):
             if stop():
                 with self.store.connect() as db:
                     db.execute("UPDATE rescan_runs SET state='STOP_REQUESTED',updated_at=? WHERE run_id=?", (self._stamp(), run_id))
@@ -183,37 +230,10 @@ class CatalogRescanEngine:
                 with self.store.connect() as db:
                     db.execute("UPDATE rescan_runs SET state='PAUSED',updated_at=? WHERE run_id=?", (self._stamp(), run_id))
                 return self.status(run_id)
-            repository_id = int(row["repository_id"])
-            previous = json.loads(row["input_json"])
-            with self.store.connect() as db:
-                db.execute("UPDATE rescan_queue SET state='running',updated_at=? WHERE run_id=? AND repository_id=?", (self._stamp(), run_id, repository_id))
-                db.execute("UPDATE rescan_runs SET updated_at=?,last_error=NULL,retry_at=NULL WHERE run_id=?", (self._stamp(), run_id))
-            try:
-                facts = await self.public.repository_facts(str(previous.get("url") or ""))
-                state, updated, error = self._refresh_project(previous, facts)
-                self._save_result(run_id, repository_id, state, updated, error, int(row["attempts"]) + 1)
-            except GitHubAPIError as exc:
-                if exc.status_code == 404:
-                    self._save_result(run_id, repository_id, "needs_review", None, "repository_unavailable_404", int(row["attempts"]) + 1)
-                    continue
-                code = f"github_{exc.status_code}"
-                self._save_result(run_id, repository_id, "retry", None, code, int(row["attempts"]) + 1)
-                wait_state = "WAITING_RATE_LIMIT" if exc.status_code in {403, 429} else "WAITING_NETWORK"
-                with self.store.connect() as db:
-                    db.execute("UPDATE rescan_runs SET state=?,last_error=?,retry_at=?,updated_at=? WHERE run_id=?",
-                               (wait_state, code, exc.retry_at.isoformat() if exc.retry_at else None, self._stamp(), run_id))
-                return self.status(run_id)
-            except (httpx.HTTPError, OSError, asyncio.TimeoutError, ValueError) as exc:
-                code = type(exc).__name__
-                self._save_result(run_id, repository_id, "retry", None, code, int(row["attempts"]) + 1)
-                with self.store.connect() as db:
-                    db.execute("UPDATE rescan_runs SET state='WAITING_NETWORK',last_error=?,retry_at=NULL,updated_at=? WHERE run_id=?", (code, self._stamp(), run_id))
-                return self.status(run_id)
-            if on_progress is not None:
-                try:
-                    on_progress(self.status(run_id))
-                except Exception:
-                    pass
+            await asyncio.gather(*(refresh_row(row) for row in rows[offset:offset + batch_size]))
+            current = self.status(run_id)
+            if current["state"] in {"WAITING_RATE_LIMIT", "WAITING_NETWORK"}:
+                return current
 
         state = self.status(run_id)
         if state["remaining"]:
@@ -234,7 +254,8 @@ class CatalogRescanEngine:
                 refreshed = json.loads(result["result_json"])
                 canonical = projects[repository_id]
                 for field in ("name", "url", "full_name", "description", "github_description", "github_topics",
-                              "aip_tags", "languages", "license", "category"):
+                              "aip_tags", "languages", "license", "category", "stargazers_count",
+                              "language_bytes", "archived", "created_at", "pushed_at"):
                     if field in refreshed:
                         canonical[field] = refreshed[field]
         staged["schema_version"] = snapshot.get("schema_version", staged.get("schema_version", 1))
@@ -242,7 +263,7 @@ class CatalogRescanEngine:
         staged["generated_at"] = self._stamp()
         readme_reader = getattr(self.app, "read_public_readme", None)
         readme_template = await readme_reader() if callable(readme_reader) else None
-        files = build_catalog_publication(staged, readme_template=readme_template)
+        files = build_catalog_publication(staged, readme_template=readme_template, cache_universe_layout=True)
         if on_progress is not None:
             try:
                 on_progress({**state, "state": "PUBLISHING"})

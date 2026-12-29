@@ -144,6 +144,8 @@ def test_accepted_issue_publishes_then_replies_labels_and_closes(tmp_path):
     assert app.commit_count == 1, (result, app.events)
     assert app.events.index("publish") < app.events.index("comment")
     assert app.events.index("comment") < app.events.index("label:aip:accepted")
+    assert "please consider starring" in app.comment_bodies[0]
+    assert "https://github.com/TPECKA180/awesome-indie-projects" in app.comment_bodies[0]
     assert app.events.index("label:aip:accepted") < app.events.index("close:completed")
     assert app.issue["state"] == "closed"
     assert store.list_projects()[0]["repository_id"] == 42

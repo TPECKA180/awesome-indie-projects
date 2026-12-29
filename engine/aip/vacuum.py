@@ -339,6 +339,7 @@ def classify_repository(
 ) -> Classification:
     """Classify using fixed lexicons; input descriptions are never copied to output."""
     category_values = set(categories)
+    topic_values = set(allowed_topics)
     normalized_topics = {re.sub(r"[^a-z0-9]+", "-", str(x).casefold()).strip("-") for x in topics}
     normalized_topics = {topic for topic in normalized_topics if re.fullmatch(r"[a-z0-9](?:[a-z0-9-]{0,48}[a-z0-9])?", topic)}
     name_tokens = set(re.findall(r"[a-z0-9]+", name.casefold()))

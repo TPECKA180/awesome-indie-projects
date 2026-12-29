@@ -13,12 +13,13 @@ from engine.aip.core import (
     RepositoryFacts,
     SubmissionFormatError,
     evaluate,
+    has_submission_marker,
     parse_issue_form,
 )
 from engine.aip.store import CatalogStore
 
 from .github_app import GitHubAPIError, GitHubAppClient
-from .public_api import PublicGitHubClient
+from .public_api import PublicGitHubClient, RepositoryNotPublicError
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -57,16 +58,13 @@ class SubmissionProcessor:
     async def list_open_issues(self, *, max_pages: int = 100) -> list[dict[str, Any]]:
         found: list[dict[str, Any]] = []
         for page in range(1, max_pages + 1):
-            etag = self.store.get_sync_state(f"issues-etag:{page}")
-            items, new_etag, not_modified = await self.app_client.list_submission_issue_page(
-                page=page, etag=etag
-            )
+            # A 304 contains no issues. The store does not retain complete page
+            # snapshots, so reusing an ETag would silently skip still-open work
+            # after a dry run or restart.
+            items, _, not_modified = await self.app_client.list_submission_issue_page(page=page, etag=None)
             if not_modified:
-                # This page and later pages have not changed since the previous scan.
-                break
-            if new_etag:
-                self.store.set_sync_state(f"issues-etag:{page}", new_etag)
-            found.extend(items)
+                raise RuntimeError("GitHub returned an empty cached submission page")
+            found.extend(item for item in items if "pull_request" not in item and has_submission_marker(item))
             if len(items) < 100:
                 break
         else:
@@ -138,6 +136,10 @@ class SubmissionProcessor:
             facts: RepositoryFacts = await self.public_client.repository_facts(
                 submission.repository_url
             )
+        except RepositoryNotPublicError:
+            result = Decision("rejected", ("repository_not_found_or_private",))
+            self.store.save_decision(issue_id, result, body_hash, current)
+            return result
         except GitHubAPIError as exc:
             if exc.status_code == 404:
                 result = Decision("rejected", ("repository_not_found_or_private",))

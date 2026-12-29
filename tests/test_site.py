@@ -1,14 +1,111 @@
 import importlib.util
+import html
 import json
 import re
+import base64
+import gzip
+import hashlib
 from pathlib import Path
-from application.publication import build_catalog_publication
+import pytest
+from application.publication import build_catalog_publication, validate_universe_publication
 
 
 SITE_BUILDER = Path(__file__).parents[1] / "site" / "build_site.py"
+PACKAGING_SPEC = Path(__file__).parents[1] / "packaging" / "AIP_Control_Center.spec"
 spec = importlib.util.spec_from_file_location("aip_site_builder", SITE_BUILDER)
 builder = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(builder)
+
+
+@pytest.fixture(autouse=True)
+def isolate_application_runtime(tmp_path, monkeypatch):
+    """Keep site-build tests from writing metrics/layout into the user's live data folder."""
+    monkeypatch.setenv("AIP_DATA_DIRECTORY", str(tmp_path / "isolated-aip-runtime"))
+
+
+def test_desktop_bundle_contains_every_runtime_site_helper():
+    packaging_spec = PACKAGING_SPEC.read_text(encoding="utf-8")
+    for helper in ("build_site.py", "catalog_data.py", "catalog_engine.js", "site-ui.js"):
+        assert f'ROOT / "site" / "{helper}"' in packaging_spec
+    assert 'ROOT / "pyproject.toml"' in packaging_spec
+    for asset in ("index.html", "universe.js", "universe.css"):
+        assert f'ROOT / "site" / "universe" / "{asset}"' in packaging_spec
+    assert '"engine.aip.universe"' in packaging_spec
+    assert 'ROOT / "style.css"' in packaging_spec
+
+
+def test_universe_is_deferred_to_its_own_page_and_catalog_shards_are_verified(tmp_path):
+    repository = SITE_BUILDER.parent.parent
+    catalog = {"generated_at": "2026-12-12T00:00:00Z", "projects": [{
+        "repository_id": 4321, "name": "Universe fixture", "url": "https://github.com/alice/universe-fixture",
+        "description": "A small local Project Universe fixture.", "category": "Developer Tools",
+        "topics": ["visualization", "3d"], "languages": ["Python", "Rust"],
+        "stargazers_count": 12, "language_bytes": {"Python": 700, "Rust": 300},
+        "added_at": "2026-12-11T00:00:00Z", "author_login": "alice",
+    }]}
+    result = builder.main(output_root=tmp_path, source_root=repository, catalog_data=catalog)
+    homepage = (tmp_path / "index.html").read_text(encoding="utf-8")
+    assert 'href="universe.html"' in homepage
+    assert "universe/universe.js" not in homepage and "data/universe/" not in homepage
+    assert "preload" not in homepage.casefold() and "prefetch" not in homepage.casefold()
+    page = (tmp_path / "universe.html").read_text(encoding="utf-8")
+    assert re.search(r'<script defer src="universe/universe\.js\?v=[^"]+"></script>', page)
+    asset_version = hashlib.sha256(b"\0".join(
+        path.read_bytes() for path in (
+            repository / "style.css",
+            repository / "site/site-ui.js",
+            repository / "site/universe/universe.css",
+            repository / "site/universe/universe.js",
+        ) if path.is_file()
+    )).hexdigest()[:16]
+    for asset in ("style.css", "universe/universe.css", "universe/universe.js", "site-ui.js"):
+        assert f'{asset}?v={asset_version}' in page
+    assert "{{UNIVERSE_ASSET_VERSION}}" not in page
+    assert (tmp_path / "universe/universe.js").is_file()
+    assert result["universe"]["projectCount"] == 1
+    manifest = json.loads((tmp_path / "data/universe/manifest.json").read_text(encoding="utf-8"))
+    index = json.loads((tmp_path / "data/catalog/index.json").read_text(encoding="utf-8"))
+    star_payload = (tmp_path / "data/universe" / manifest["files"]["stars"]["path"]).read_bytes()
+    if manifest["files"]["stars"].get("encoding") == "base64+gzip":
+        star_payload = gzip.decompress(base64.b64decode(star_payload, validate=True))
+    star = json.loads(star_payload)["stars"][0]
+    shard_ref = next(shard for category in index["categories"] for shard in category["shards"])
+    shard_bytes = (tmp_path / shard_ref["path"]).read_bytes()
+    assert hashlib.sha256(shard_bytes).hexdigest() == shard_ref["sha256"]
+    assert star["catalogShard"] == shard_ref["path"] and star["shardOffset"] == 0
+    assert star["starCount"] == 12 and star["languages"] == ["Python", "Rust"]
+    assert star["name"] == "Universe fixture" and star["topStar"] is True
+    assert star["languageBytesAvailable"] is True and star["starCountAvailable"] is True
+    assert manifest["catalogDetailBytes"] >= shard_ref["bytes"]
+    assert manifest["historySnapshotCount"] == 1
+    assert manifest["files"]["stars"]["encoding"] == "base64+gzip"
+    assert manifest["initialDataBytes"] < 5 * 1024 * 1024
+    assert "history" in manifest["files"]
+    assert manifest["initialDataBytes"] < (
+        manifest["files"]["stars"]["bytes"] + manifest["files"]["connections"]["bytes"]
+        + manifest["files"]["catalogIndex"]["bytes"] + manifest["files"]["history"]["bytes"]
+    )
+    assert manifest["siteBytes"] == sum(path.stat().st_size for path in tmp_path.rglob("*") if path.is_file())
+
+
+def test_universe_publication_validator_detects_shard_tampering(tmp_path):
+    repository = SITE_BUILDER.parent.parent
+    catalog = {"generated_at": "2026-12-12T00:00:00Z", "projects": [{
+        "repository_id": 4321, "name": "Universe fixture", "url": "https://github.com/alice/universe-fixture",
+        "description": "A small local Project Universe fixture.", "category": "Developer Tools",
+        "topics": ["visualization", "3d"], "languages": ["Python"],
+    }]}
+    files = build_catalog_publication(catalog, source_root=repository)
+    result = validate_universe_publication(files)
+    assert result["projectCount"] == 1 and result["minimumDegree"] == 0
+    index = json.loads(files["data/catalog/index.json"])
+    shard = next(
+        item["shards"][0]["path"] for item in index["categories"] if item["shards"]
+    )
+    files[shard] += " "
+    import pytest
+    with pytest.raises(ValueError, match="checksum"):
+        validate_universe_publication(files)
 
 
 def test_site_builder_creates_stable_project_and_taxonomy_pages(tmp_path, monkeypatch):
@@ -28,11 +125,17 @@ def test_site_builder_creates_stable_project_and_taxonomy_pages(tmp_path, monkey
         }],
     }), encoding="utf-8")
     taxonomy.write_text(json.dumps({"categories": ["Developer Tools", "Games"]}), encoding="utf-8")
+    (root / "site").mkdir()
+    (root / "site/site-ui.js").write_text("// local UI controls", encoding="utf-8")
+    (root / "style.css").write_text(":root { color-scheme: light; }", encoding="utf-8")
     monkeypatch.setattr(builder, "ROOT", root)
     monkeypatch.setattr(builder, "CATALOG", catalog)
     monkeypatch.setattr(builder, "CATEGORIES", taxonomy)
 
     builder.main()
+
+    assert (root / "style.css").read_text(encoding="utf-8") == ":root { color-scheme: light; }"
+    assert (root / "site-ui.js").read_text(encoding="utf-8") == "// local UI controls"
 
     html_pages = list(root.rglob("*.html"))
     assert html_pages
@@ -57,7 +160,7 @@ def test_site_builder_creates_stable_project_and_taxonomy_pages(tmp_path, monkey
         assert catalog_node["url"] == "https://tpecka180.github.io/awesome-indie-projects/"
         assert catalog_node["applicationCategory"] == "DeveloperApplication"
         assert catalog_node["operatingSystem"] == "Web, Cross-platform"
-        assert catalog_node["softwareVersion"] == "1.1.7"
+        assert catalog_node["softwareVersion"] == builder.AIP_VERSION
         assert catalog_node["description"].endswith("Powered by AIP Algorithmic Brain.")
         assert catalog_node["license"] == "https://opensource.org/licenses/MIT"
         assert catalog_node["author"] == {"@id": person["@id"]}
@@ -68,6 +171,14 @@ def test_site_builder_creates_stable_project_and_taxonomy_pages(tmp_path, monkey
         assert catalog_node["potentialAction"]["query-input"] == "required name=search_term_string"
 
     homepage = (root / "index.html").read_text(encoding="utf-8")
+    visible_homepage = re.sub(r"<script\b[^>]*>.*?</script>", "", homepage, flags=re.DOTALL | re.IGNORECASE)
+    visible_homepage = html.unescape(re.sub(r"<[^>]+>", " ", visible_homepage))
+    assert "Compress video without noticeable quality loss" in visible_homepage
+    assert not re.search(r"[А-Яа-яЁё]", visible_homepage), "English homepage must not expose Russian UI copy"
+    ui_source = (SITE_BUILDER.parent / "site-ui.js").read_text(encoding="utf-8")
+    english_suggestions = re.search(r"en:\s*\[(.*?)\],\s*ru:\s*\[", ui_source, re.DOTALL)
+    assert english_suggestions
+    assert not re.search(r"[А-Яа-яЁё]", english_suggestions.group(1)), "English autocomplete must not contain Russian suggestions"
     assert 'Created by <a href="https://tpecka180.github.io/TPECKA180/">TPECKA180</a>' in homepage
     home_graph = json.loads(re.search(r'<script type="application/ld\+json">(.*?)</script>', homepage, re.DOTALL).group(1))
     assert next(node for node in home_graph["@graph"] if node["@id"].endswith("#webpage"))["mainEntity"] == {"@id": "https://tpecka180.github.io/awesome-indie-projects/#catalog"}
@@ -129,6 +240,10 @@ def test_catalog_publication_renders_in_isolated_staging_without_touching_checko
     files = build_catalog_publication(catalog)
 
     assert files["data/catalog/projects.json"].startswith('{\n  "schema_version": 1')
+    assert "theme-toggle" in files["index.html"]
+    assert "site-ui.js" in files["index.html"]
+    assert files["site-ui.js"] == (SITE_BUILDER.parent / "site-ui.js").read_text(encoding="utf-8")
+    assert files["style.css"] == (SITE_BUILDER.parent.parent / "style.css").read_text(encoding="utf-8")
     assert "AIP fixture" in files["projects/98765/index.html"]
     assert "alice" in files["developers/7/index.html"]
     assert "98765" in files["sitemap.xml"]
@@ -153,7 +268,7 @@ def test_catalog_publication_renders_in_isolated_staging_without_touching_checko
     engine = files["catalog_engine.js"]
     assert "const selectedTags = new Set()" in engine
     assert "totalMatches" in engine and "matches.length" not in engine.split('byId("next-page")', 1)[1].split("));", 1)[0]
-    assert 'new URLSearchParams(window.location.search).get("q")' in engine
+    assert 'new URLSearchParams(globalThis.location?.search || "").get("q")' in engine
     assert 'url.searchParams.set("q", query)' in engine
     assert (SITE_BUILDER.parent.parent / "index.html").read_bytes() == before
     assert all("private" not in path.casefold() for path in files)

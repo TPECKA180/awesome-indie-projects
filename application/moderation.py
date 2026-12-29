@@ -7,14 +7,22 @@ from datetime import datetime, timezone
 from typing import Any, Awaitable, Callable
 
 from engine.aip.codes import describe
-from engine.aip.core import Decision, SubmissionFormatError, parse_issue_form
+from engine.aip.core import Decision, SubmissionFormatError, has_submission_marker, parse_issue_form
 from engine.aip.store import CatalogStore
 
 from .github_app import GitHubAPIError, GitHubAppClient
 from .processor import SubmissionProcessor
 from .publication import build_catalog_publication
+from .project_records import submission_project, acceptance_message
 
 SITE_BASE = "https://tpecka180.github.io/awesome-indie-projects/"
+PENDING_MESSAGE = (
+    "This submission is waiting for organization authorization verification. "
+    "AIP will not publish it until an authorized representative can be verified. "
+    "Please provide public evidence of your authority in this issue.\n\n"
+    "Rules: https://github.com/TPECKA180/awesome-indie-projects/blob/main/MODERATION.md\n\n"
+    "— AIP Algorithmic Brain"
+)
 
 
 class RemoteActionBusy(RuntimeError):
@@ -119,6 +127,13 @@ class ModerationRunner:
 
     async def process_issue(self, issue: dict[str, Any], *, now: datetime | None = None) -> Decision:
         current_time = now or datetime.now(timezone.utc)
+        guard = getattr(self.app_client, "cloud_moderation_enabled", None)
+        if callable(guard):
+            try:
+                if await guard():
+                    return Decision("retry", ("cloud_moderation_owns_queue",))
+            except Exception as exc:
+                return Decision("retry", ("cloud_moderation_state_unavailable",), details=(self._retry_code(exc),))
         try:
             issue_id = int(issue["number"])
             current_issue = await self.app_client.get_issue(issue_id)
@@ -131,7 +146,20 @@ class ModerationRunner:
             for label in current_issue.get("labels", []) if isinstance(label, dict)
         }
         if "submission" not in labels:
-            return Decision("retry", ("submission_label_removed",))
+            if not has_submission_marker(current_issue):
+                return Decision("retry", ("submission_label_removed",))
+            # A matching prefix makes the issue discoverable even if the form
+            # failed to apply its label. Only live moderation writes the label.
+            try:
+                await self.app_client.ensure_issue_label(issue_id, "submission")
+                current_issue = await self.app_client.get_issue(issue_id)
+                labels = {str(label.get("name", "")).casefold()
+                          for label in current_issue.get("labels", []) if isinstance(label, dict)}
+                if ("submission" not in labels or "pull_request" in current_issue
+                        or str(current_issue.get("state", "")).casefold() != "open"):
+                    return Decision("retry", ("submission_label_not_confirmed",))
+            except Exception as exc:
+                return Decision("retry", ("submission_label_retry",), details=(self._retry_code(exc),))
 
         body_hash = self._body_sha(current_issue)
         try:
@@ -253,32 +281,10 @@ class ModerationRunner:
                 self.store.save_decision(issue_id, retry, body_hash, now)
                 return retry
             added_at = self.store.first_decision_at(issue_id, "accepted") or now
-            project = {
-                "repository_id": facts.repository_id,
-                "name": submission.project_name,
-                "url": facts.canonical_url or f"https://github.com/{facts.owner}/{facts.name}",
-                "description": submission.description,
-                "github_description": "",  # Never copy untrusted repository prose into an owner-submitted listing.
-                "category": submission.category,
-                "topics": sorted(set(submission.topics)),
-                "github_topics": sorted(set(facts.topics), key=str.casefold),
-                "languages": list(facts.languages),
-                "license": {"spdx_id": facts.license_spdx, "name": facts.license_name},
-                "status": "active",
-                "added_at": added_at.astimezone(timezone.utc).isoformat(timespec="seconds").replace("+00:00", "Z"),
-                "author_user_id": author_user_id,
-                "author_login": str(author["login"]),
-                "author_profile_url": str(author["profile_url"]),
-            }
             existing_discovered = next(
-                (item for item in catalog["projects"]
-                 if int(item["repository_id"]) == facts.repository_id
-                 and item.get("verification_status") == "Discovered"),
-                None,
-            )
-            if existing_discovered:
-                project["verification_status"] = "Owner Verified"
-                project["provenance"] = existing_discovered.get("provenance", {})
+                (item for item in catalog["projects"] if int(item["repository_id"]) == facts.repository_id
+                 and item.get("verification_status") == "Discovered"), None)
+            project = submission_project(submission, facts, author, added_at, existing_discovered)
             job = self.store.prepare_publication_job(
                 issue_id=issue_id, repository_id=facts.repository_id, project=project,
                 issue_body_sha256=body_hash, expected_owner_id=int(facts.owner_id),
@@ -313,7 +319,10 @@ class ModerationRunner:
         catalog_data["generated_at"] = generated.replace(microsecond=0).isoformat().replace("+00:00", "Z")
         readme_reader = getattr(self.app_client, "read_public_readme", None)
         readme_template = await readme_reader() if callable(readme_reader) else None
-        files = build_catalog_publication(catalog_data, base_url=self.site_base, readme_template=readme_template)
+        files = build_catalog_publication(
+            catalog_data, base_url=self.site_base, readme_template=readme_template,
+            cache_universe_layout=True,
+        )
         file_payload_sha = hashlib.sha256(
             json.dumps(files, ensure_ascii=False, sort_keys=True, separators=(",", ":")).encode("utf-8")
         ).hexdigest()
@@ -354,13 +363,7 @@ class ModerationRunner:
     ) -> Decision:
         issue_id = int(issue["number"])
         project = job["project"]
-        message = (
-            "Congratulations! Your project passed AIP's deterministic verification and has been added.\n\n"
-            f"Project: {project['name']}\n\nCategory: {project['category']}\n\n"
-            f"Catalog entry: {self.site_base}projects/{int(project['repository_id'])}/\n\n"
-            "Thank you for contributing to the independent developer ecosystem.\n\n"
-            "— AIP Algorithmic Brain"
-        )
+        message = acceptance_message(project, self.site_base)
         await self._action(
             issue_id=issue_id, kind="comment:accepted", payload={"body": message, "body_sha256": body_hash}, now=now,
             perform=lambda key: self.app_client.ensure_issue_comment(issue_id, idempotency_key=key, body=message),
@@ -406,15 +409,12 @@ class ModerationRunner:
 
     async def _apply_pending(
         self, issue: dict[str, Any], decision: Decision, body_hash: str, now: datetime,
+        *, repository_id: int | None = None,
     ) -> Decision:
         issue_id = int(issue["number"])
-        message = (
-            "This submission is waiting for organization authorization verification. "
-            "AIP will not publish it until an authorized representative can be verified. "
-            "Please provide public evidence of your authority in this issue.\n\n"
-            "Rules: https://github.com/TPECKA180/awesome-indie-projects/blob/main/MODERATION.md\n\n"
-            "— AIP Algorithmic Brain"
-        )
+        message = PENDING_MESSAGE
+        if repository_id is not None:
+            message += f"\n\n<!-- aip-pending-repository:{int(repository_id)} -->"
         await self._action(
             issue_id=issue_id, kind="comment:authorization-pending",
             payload={"body": message, "body_sha256": body_hash}, now=now,

@@ -7,7 +7,7 @@ import re
 from typing import Iterable
 from urllib.parse import urlparse
 
-RULESET_VERSION = "1.1.7"
+RULESET_VERSION = "1.1.9"
 HEADINGS = (
     "Project Name", "GitHub Repository URL", "Ownership Authorization",
     "Short Description", "Main Category", "Topics", "Agreement",
@@ -41,6 +41,10 @@ class RepositoryFacts:
     languages: tuple[str, ...] = ()
     license_spdx: str | None = None
     license_name: str | None = None
+    stargazers_count: int | None = None
+    language_bytes: dict[str, int] | None = None
+    archived: bool | None = None
+    pushed_at: datetime | None = None
 
 @dataclass(frozen=True)
 class PriorSubmission:
@@ -63,6 +67,21 @@ class SubmissionFormatError(ValueError):
 _HEADING_RE = re.compile(r"^### (.+?)\s*$", re.MULTILINE)
 _URL_RE = re.compile(r"^https://github\.com/([A-Za-z0-9-]+)/([A-Za-z0-9_.-]+?)/?$", re.IGNORECASE)
 _TOPIC_RE = re.compile(r"^[a-z0-9](?:[a-z0-9-]{0,48}[a-z0-9])?$", re.IGNORECASE)
+
+_SUBMISSION_PREFIX = re.compile(r"^\s*(?:#{1,6}\s+)?\[submission\]\\?:", re.IGNORECASE)
+
+
+def has_submission_marker(issue: dict) -> bool:
+    """Recognize the submission label or an explicit marker at the start of an issue."""
+    labels = issue.get("labels") or []
+    if any(isinstance(label, dict) and str(label.get("name", "")).casefold() == "submission"
+           for label in labels):
+        return True
+    for field in ("title", "body"):
+        value = issue.get(field)
+        if isinstance(value, str) and _SUBMISSION_PREFIX.match(value.lstrip("\ufeff")):
+            return True
+    return False
 
 def parse_issue_form(body: str) -> Submission:
     """Parse the rendered GitHub Issue Form body, requiring each exact field once."""
@@ -88,7 +107,10 @@ def parse_issue_form(body: str) -> Submission:
     topics = tuple(x.strip().lower() for x in topic_values if x.strip())
     if not topics:
         raise SubmissionFormatError("topic_list_contains_empty_value")
-    agreement = values["Agreement"] == "- [x] I accept the submission rules."
+    # GitHub accepts both [x] and [X]. Authors may append a disclosure after
+    # the checkbox. Require exactly one matching checkbox to avoid ambiguity.
+    checks = re.findall(r"(?m)^[ \t]*- \[([xX ])\] I accept the submission rules\.[ \t]*\r?$", values["Agreement"])
+    agreement = len(checks) == 1 and checks[0].lower() == "x"
     return Submission(
         values["Project Name"], values["GitHub Repository URL"].strip(),
         values["Ownership Authorization"], values["Short Description"],
@@ -100,7 +122,7 @@ def _valid_description(value: str) -> bool:
         return False
     if re.search(r"<[^>]*>|https?://|www\.", value, re.IGNORECASE):
         return False
-    if chr(96) in value or re.search(r"[*_~\[\]()]", value) or re.search(r"(?m)^\s{0,3}#{1,6}\s|^\s{0,3}>", value):
+    if chr(96) in value or re.search(r"[*_~\[\]]", value) or re.search(r"(?m)^\s{0,3}#{1,6}\s|^\s{0,3}>", value):
         return False
     letters = [c for c in value if c.isalpha()]
     return bool(letters) and sum(c.isascii() for c in letters) / len(letters) >= 0.9

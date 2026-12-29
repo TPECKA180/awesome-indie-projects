@@ -398,7 +398,7 @@ class AutonomousVacuumEngine:
             catalog_data = dict(catalog)
             catalog_data["projects"] = merged
             catalog_data["generated_at"] = self.now().replace(microsecond=0).isoformat().replace("+00:00", "Z")
-            files = build_catalog_publication(catalog_data)
+            files = build_catalog_publication(catalog_data, cache_universe_layout=True)
             self._record_transition(machine, run_id, VacuumState.COMMITTING_BATCH, source_id=source_id, reason="batch_staged_locally")
             if self.should_emergency_stop():
                 self.store.fail_vacuum_batch(run_id, error_code="emergency_stop", now=self.now())

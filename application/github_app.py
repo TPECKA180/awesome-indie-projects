@@ -114,6 +114,14 @@ def private_key_is_configured() -> bool:
 
 
 class GitHubAppClient:
+    comment_author_login: str | None = None
+    MAX_PUBLIC_CATALOG_BYTES = 50 * 1024 * 1024
+    MAX_PUBLICATION_FILE_BYTES = 50 * 1024 * 1024
+    TREE_INLINE_SINGLE_FILE_BYTES = 3 * 1024 * 1024
+    TREE_INLINE_BATCH_BYTES = 4 * 1024 * 1024
+    PUBLIC_SITE_WARN_BYTES = 800 * 1024 * 1024
+    PUBLIC_SITE_CRITICAL_BYTES = 900 * 1024 * 1024
+    PUBLIC_SITE_PUBLISH_CEILING_BYTES = 950 * 1024 * 1024
     """App installation client hard-limited to the AIP repository."""
 
     def __init__(
@@ -308,12 +316,13 @@ class GitHubAppClient:
             "GET",
             f"/repos/{APP_REPOSITORY}/issues",
             headers=headers,
-            params={"state": "open", "labels": "submission", "per_page": 100, "page": page},
+            params={"state": "open", "per_page": 100, "page": page},
         )
         if response.status_code == 304:
             return [], etag, True
         entries = response.json()
-        return [item for item in entries if "pull_request" not in item], response.headers.get("ETag"), False
+        # Preserve the raw page length for pagination, including pull requests.
+        return entries, response.headers.get("ETag"), False
 
     async def read_public_catalog(self, *, branch: str = "main") -> dict[str, Any]:
         """Read and validate the public catalog from the narrowly scoped AIP repository."""
@@ -324,10 +333,32 @@ class GitHubAppClient:
             params={"ref": branch},
         )
         payload = response.json()
-        if payload.get("encoding") != "base64" or not isinstance(payload.get("content"), str):
+        encoding = payload.get("encoding")
+        expected_size = payload.get("size")
+        try:
+            expected_size = int(expected_size) if expected_size is not None else None
+        except (TypeError, ValueError):
+            raise ValueError("GitHub returned an invalid catalog file size")
+        if expected_size is not None and not 0 <= expected_size <= self.MAX_PUBLIC_CATALOG_BYTES:
+            raise ValueError("The public catalog exceeds the 50 MB read limit")
+        if encoding == "base64" and isinstance(payload.get("content"), str):
+            encoded = "".join(payload["content"].split())
+        elif encoding == "none":
+            blob_sha = str(payload.get("sha", ""))
+            if not re.fullmatch(r"[0-9a-f]{40}", blob_sha):
+                raise ValueError("GitHub omitted the large catalog's valid blob ID")
+            blob_response = await self.request("GET", f"/repos/{APP_REPOSITORY}/git/blobs/{blob_sha}")
+            blob = blob_response.json()
+            if blob.get("sha") != blob_sha or blob.get("encoding") != "base64" or not isinstance(blob.get("content"), str):
+                raise ValueError("GitHub returned an invalid large-catalog blob")
+            encoded = "".join(blob["content"].split())
+        else:
             raise ValueError("GitHub returned an unsupported catalog file encoding")
         try:
-            raw = base64.b64decode(payload["content"], validate=False).decode("utf-8")
+            catalog_bytes = base64.b64decode(encoded, validate=True)
+            if expected_size is not None and len(catalog_bytes) != expected_size:
+                raise ValueError("GitHub returned a catalog blob with the wrong size")
+            raw = catalog_bytes.decode("utf-8")
             catalog = json.loads(raw)
         except (binascii.Error, UnicodeDecodeError, json.JSONDecodeError) as exc:
             raise ValueError("The public catalog is not valid UTF-8 JSON") from exc
@@ -392,7 +423,10 @@ class GitHubAppClient:
             )
             comments = response.json()
             for comment in comments:
-                if marker in str(comment.get("body", "")):
+                author = comment.get("user") or {}
+                trusted = (author.get("login") == self.comment_author_login if self.comment_author_login
+                           else author.get("type") == "Bot")
+                if trusted and marker in str(comment.get("body", "")):
                     return {"created": False, "id": comment.get("id"), "html_url": comment.get("html_url")}
             if len(comments) < 100:
                 break
@@ -410,6 +444,23 @@ class GitHubAppClient:
         number = self._validate_issue_number(issue_number)
         response = await self.request("GET", f"/repos/{APP_REPOSITORY}/issues/{number}")
         return response.json()
+
+    async def cloud_moderation_enabled(self) -> bool:
+        """Prevent a local moderator from writing while the hosted queue owns moderation."""
+        try:
+            response = await self.request(
+                "GET", f"/repos/{APP_REPOSITORY}/contents/automation/config.json",
+                params={"ref": "main"},
+            )
+        except GitHubAPIError as exc:
+            if exc.status_code == 404:
+                return False
+            raise
+        content = response.json()
+        config = json.loads(base64.b64decode(content["content"]))
+        if not isinstance(config.get("enabled"), bool):
+            raise ValueError("Invalid cloud moderation configuration")
+        return config["enabled"]
 
     async def ensure_repository_label(
         self, name: str, *, color: str, description: str,
@@ -448,6 +499,7 @@ class GitHubAppClient:
         if not normalized or len(normalized) > 50 or any(ord(char) < 32 for char in normalized):
             raise ValueError("Issue label must contain 1–50 printable characters")
         workflow_labels = {
+            "submission": ("1d76db", "Project submission for AIP moderation."),
             "aip:accepted": ("0e8a16", "Accepted by AIP deterministic moderation."),
             "aip:rejected": ("d73a4a", "Rejected by AIP deterministic moderation."),
             "aip:authorization-pending": ("fbca04", "Waiting for verifiable organization authorization."),
@@ -491,9 +543,12 @@ class GitHubAppClient:
         allowed_root_files = {
             "index.html", "catalog.html", "developers.html", "rules.html", "universe.html", "projects.json",
             "developers.json", "robots.txt", "sitemap.xml", "feed.xml", "llms.txt", ".nojekyll",
-            "catalog_engine.js", "catalog-pointer.json", "style.css", "site-ui.js", "site-update.js", "site-version.json",
+            "catalog_engine.js", "catalog-pointer.json", "style.css", "site-ui.js",
+            "site-update.js", "site-version.json",
             "README.md",
             "docs/DIRECT_CATALOG.md",
+            "docs/AIP_SEARCH_ENGINE_1.5.0.md",
+            "docs/PROJECT_UNIVERSE.md",
         }
         if not files:
             raise ValueError("Catalog publication must contain at least one file")
@@ -508,12 +563,53 @@ class GitHubAppClient:
                 or not (raw_path in allowed_root_files or re.fullmatch(r"sitemap-\d{4,}\.xml", raw_path) or raw_path.startswith(allowed_roots))
             ):
                 raise ValueError(f"Catalog path is outside the publication allowlist: {raw_path}")
-            if len(content.encode("utf-8")) > 1_000_000:
-                raise ValueError(f"Catalog file exceeds the 1 MB safety limit: {raw_path}")
+            if len(content.encode("utf-8")) > GitHubAppClient.MAX_PUBLICATION_FILE_BYTES:
+                raise ValueError(f"Publication file exceeds the 50 MB safety limit: {raw_path}")
             checked[raw_path] = content
         return dict(sorted(checked.items()))
 
     async def publish_catalog_files(
+        self, files: dict[str, str], *, issue_number: int | None = None,
+        commit_message: str | None = None,
+        before_ref_update: Callable[[], Awaitable[None]] | None = None,
+        progress_callback: Callable[[dict[str, Any]], None] | None = None,
+    ) -> dict[str, Any]:
+        """Publish the prepared files and keep the local Universe monitor current."""
+        from .config import update_universe_status
+
+        try:
+            update_universe_status(state="Publishing", publishStartedAt=datetime.now(timezone.utc).isoformat(timespec="seconds"), lastError="")
+        except Exception:
+            pass
+        try:
+            result = await self._publish_catalog_files_impl(
+                files, issue_number=issue_number, commit_message=commit_message,
+                before_ref_update=before_ref_update, progress_callback=progress_callback,
+            )
+        except Exception as exc:
+            try:
+                update_universe_status(state="Error", lastError=(type(exc).__name__ + ": " + str(exc))[:500])
+            except Exception:
+                pass
+            raise
+        try:
+            history_payload = files.get("data/universe/history.json")
+            if history_payload:
+                try:
+                    from .config import save_universe_history
+                    save_universe_history(json.loads(history_payload))
+                except (OSError, ValueError, TypeError):
+                    pass
+            update_universe_status(
+                state="Ready", lastPublishedAt=datetime.now(timezone.utc).isoformat(timespec="seconds"),
+                lastCommitSha=str(result.get("commit_sha") or ""),
+                publicRepositoryBytes=result.get("repository_bytes"), lastError="",
+            )
+        except Exception:
+            pass
+        return result
+
+    async def _publish_catalog_files_impl(
         self, files: dict[str, str], *, issue_number: int | None = None,
         commit_message: str | None = None,
         before_ref_update: Callable[[], Awaitable[None]] | None = None,
@@ -546,6 +642,30 @@ class GitHubAppClient:
             for entry in tree_raw.get("tree", [])
             if entry.get("type") == "blob" and entry.get("path")
         }
+        blob_entries = [entry for entry in tree_raw.get("tree", []) if entry.get("type") == "blob" and entry.get("path")]
+        if any(entry.get("size") is None for entry in blob_entries):
+            raise RuntimeError("GitHub omitted repository blob sizes; publication stopped because the site-size limit cannot be checked safely")
+        current_sizes = {str(entry["path"]): int(entry["size"]) for entry in blob_entries}
+        current_site_bytes = sum(current_sizes.values())
+        projected_site_bytes = current_site_bytes
+        for path, content in checked.items():
+            projected_site_bytes += len(content.encode("utf-8")) - current_sizes.get(path, 0)
+        if projected_site_bytes >= self.PUBLIC_SITE_PUBLISH_CEILING_BYTES:
+            largest_current = sorted(((size, path) for path, size in current_sizes.items()), reverse=True)[:8]
+            raise RuntimeError(
+                "Publication stopped: repository site would exceed the 950 MB internal ceiling "
+                f"({projected_site_bytes} bytes). Largest current files: "
+                + ", ".join(f"{path} ({size} bytes)" for size, path in largest_current)
+            )
+        if progress_callback is not None and projected_site_bytes >= self.PUBLIC_SITE_WARN_BYTES:
+            progress_callback({
+                "state": "SITE_SIZE_CRITICAL" if projected_site_bytes >= self.PUBLIC_SITE_CRITICAL_BYTES else "SITE_SIZE_WARNING",
+                "repository_bytes_before": current_site_bytes,
+                "repository_bytes_after": projected_site_bytes,
+                "warning_bytes": self.PUBLIC_SITE_WARN_BYTES,
+                "critical_bytes": self.PUBLIC_SITE_CRITICAL_BYTES,
+                "publish_ceiling_bytes": self.PUBLIC_SITE_PUBLISH_CEILING_BYTES,
+            })
         changed = {
             path: content for path, content in checked.items()
             if current.get(path) != sha1(
@@ -553,12 +673,20 @@ class GitHubAppClient:
             ).hexdigest()
         }
         if not changed:
-            return {"created": False, "commit_sha": head_sha, "changed_paths": []}
+            return {"created": False, "commit_sha": head_sha, "changed_paths": [],
+                    "repository_bytes": current_site_bytes}
 
-        async def create_immutable_object(path: str, payload: dict[str, Any]) -> httpx.Response:
+        async def create_immutable_object(
+            path: str, payload: dict[str, Any] | bytes, *, raw_json: bool = False,
+        ) -> httpx.Response:
             """Retry Git object creation; blobs, trees, and commits do not move refs."""
             for attempt in range(3):
                 try:
+                    if raw_json:
+                        return await self.request(
+                            "POST", path, write=True, content=payload,
+                            headers={"Content-Type": "application/json"},
+                        )
                     return await self.request("POST", path, write=True, json=payload)
                 except GitHubAPIError as exc:
                     if exc.status_code < 500 or attempt == 2:
@@ -569,20 +697,56 @@ class GitHubAppClient:
                 await asyncio.sleep(2 ** attempt)
             raise RuntimeError("Git object retry loop ended unexpectedly")
 
-        entries = []
-        for index, (path, content) in enumerate(changed.items(), start=1):
-            blob = await create_immutable_object(
-                f"/repos/{APP_REPOSITORY}/git/blobs",
-                {"content": content, "encoding": "utf-8"},
+        # Inline ordinary text files in bounded Git tree requests. Creating one
+        # Git blob per file is needlessly slow for a generated static site with
+        # thousands of pages and can exhaust the installation's API budget.
+        # The Git Trees API accepts either `content` or `sha` for each entry.
+        tree_sha = base_tree_sha
+        batch: list[dict[str, str]] = []
+        batch_bytes = 0
+        files_written = 0
+
+        async def flush_tree_batch() -> None:
+            nonlocal tree_sha, batch, batch_bytes, files_written
+            if not batch:
+                return
+            payload = json.dumps(
+                {"base_tree": tree_sha, "tree": batch},
+                ensure_ascii=False,
+                separators=(",", ":"),
+            ).encode("utf-8")
+            response = await create_immutable_object(
+                f"/repos/{APP_REPOSITORY}/git/trees", payload, raw_json=True,
             )
-            entries.append({"path": path, "mode": "100644", "type": "blob", "sha": blob.json()["sha"]})
-            if progress_callback is not None and (index == len(changed) or index % 25 == 0):
-                progress_callback({"state": "PUBLISHING", "files_written": index, "files_total": len(changed)})
-        tree = await create_immutable_object(
-            f"/repos/{APP_REPOSITORY}/git/trees",
-            {"base_tree": base_tree_sha, "tree": entries},
-        )
-        tree_sha = str(tree.json()["sha"])
+            tree_sha = str(response.json()["sha"])
+            files_written += len(batch)
+            if progress_callback is not None:
+                progress_callback({"state": "PUBLISHING", "files_written": files_written,
+                                   "files_total": len(changed)})
+            batch = []
+            batch_bytes = 0
+
+        for path, content in changed.items():
+            entry: dict[str, str] = {"path": path, "mode": "100644", "type": "blob"}
+            encoded_size = len(content.encode("utf-8"))
+            if encoded_size <= self.TREE_INLINE_SINGLE_FILE_BYTES:
+                entry["content"] = content
+                entry_size = len(json.dumps(entry, ensure_ascii=False, separators=(",", ":")).encode("utf-8")) + 1
+                if batch and batch_bytes + entry_size > self.TREE_INLINE_BATCH_BYTES:
+                    await flush_tree_batch()
+                batch.append(entry)
+                batch_bytes += entry_size
+            else:
+                await flush_tree_batch()
+                blob = await create_immutable_object(
+                    f"/repos/{APP_REPOSITORY}/git/blobs",
+                    {"content": content, "encoding": "utf-8"},
+                )
+                entry["sha"] = str(blob.json()["sha"])
+                batch.append(entry)
+                batch_bytes = len(json.dumps(entry, ensure_ascii=False, separators=(",", ":")).encode("utf-8")) + 1
+                await flush_tree_batch()
+        await flush_tree_batch()
         commit = await create_immutable_object(
             f"/repos/{APP_REPOSITORY}/git/commits",
             {"message": message, "tree": tree_sha, "parents": [head_sha]},
@@ -615,7 +779,10 @@ class GitHubAppClient:
         }
         if any(verified.get(path) != blob_sha for path, blob_sha in expected.items()):
             raise RuntimeError("Published commit does not contain every expected catalog file")
-        result = {"created": True, "commit_sha": commit_sha, "changed_paths": list(changed)}
+        result = {
+            "created": True, "commit_sha": commit_sha, "changed_paths": list(changed),
+            "repository_bytes": projected_site_bytes,
+        }
         # Publish the pointer as a child commit: the pointer never names the
         # commit that contains itself, while the catalog files remain immutable.
         if "data/catalog/direct/manifest.json" in changed and "catalog-pointer.json" not in checked:
@@ -638,4 +805,5 @@ class GitHubAppClient:
             )
             result["pointer_commit_sha"] = pointer_commit.get("commit_sha")
             result["changed_paths"] = [*result["changed_paths"], *pointer_commit.get("changed_paths", [])]
+            result["repository_bytes"] = pointer_commit.get("repository_bytes", result["repository_bytes"])
         return result

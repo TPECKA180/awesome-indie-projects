@@ -184,6 +184,15 @@ def test_classifier_keeps_any_valid_github_topics_without_static_allowlist():
     assert result.eligible
     assert {"artificial-intelligence", "multi-agent-systems"}.issubset(result.tags)
 
+
+def test_classifier_uses_allowed_category_fallback_when_topics_are_empty():
+    result = classify_repository(
+        name="python-cli-tool", description="Command line developer tool", topics=(), language="Python",
+        categories=["Developer Tools"], allowed_topics=["developer-tools"],
+    )
+    assert result.eligible
+    assert result.tags == ("developer-tools",)
+
 def test_repository_eligibility_has_no_age_gate_and_keeps_owner_removal_suppression():
     classification = classify_repository(
         name="cli-tool", description="Command line software", topics=("cli",), language="Python",

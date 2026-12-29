@@ -34,7 +34,8 @@ def test_moderation_comment_is_reconciled_by_marker_before_retry():
         if request.method == "POST" and request.url.path.endswith("/comments"):
             writes.append(request)
             body = json.loads(request.content)["body"]
-            comment = {"id": 88, "html_url": "https://github.com/example/comment", "body": body}
+            comment = {"id": 88, "html_url": "https://github.com/example/comment", "body": body,
+                       "user": {"type": "Bot", "login": "aip[bot]"}}
             comments.append(comment)
             return httpx.Response(201, json=comment)
         raise AssertionError((request.method, request.url))
@@ -245,18 +246,14 @@ def test_catalog_files_publish_in_one_fast_forward_commit_and_reconcile_retry():
             return httpx.Response(200, json={"truncated": False, "tree": []})
         if path.endswith("/git/trees/" + tree_sha) and request.method == "GET":
             return httpx.Response(200, json={
-                "truncated": False, "tree": [{"path": "data/catalog/projects.json", "type": "blob", "sha": blob_sha}],
+                "truncated": False, "tree": [{"path": "data/catalog/projects.json", "type": "blob", "sha": blob_sha, "size": len(content.encode())}],
             })
-        if path.endswith("/git/blobs") and request.method == "POST":
-            write_methods.append((request.method, request.url.path))
-            assert json.loads(request.content) == {"content": content, "encoding": "utf-8"}
-            return httpx.Response(201, json={"sha": blob_sha})
         if path.endswith("/git/trees") and request.method == "POST":
             write_methods.append((request.method, request.url.path))
             payload = json.loads(request.content)
             assert payload["base_tree"] == "d" * 40
             assert payload["tree"] == [{
-                "path": "data/catalog/projects.json", "mode": "100644", "type": "blob", "sha": blob_sha,
+                "path": "data/catalog/projects.json", "mode": "100644", "type": "blob", "content": content,
             }]
             return httpx.Response(201, json={"sha": tree_sha})
         if path.endswith("/git/commits") and request.method == "POST":
@@ -288,10 +285,12 @@ def test_catalog_files_publish_in_one_fast_forward_commit_and_reconcile_retry():
             )
             assert first == {
                 "created": True, "commit_sha": commit_sha, "changed_paths": ["data/catalog/projects.json"],
+                "repository_bytes": len(content.encode()),
             }
-            assert second == {"created": False, "commit_sha": commit_sha, "changed_paths": []}
+            assert second == {"created": False, "commit_sha": commit_sha, "changed_paths": [],
+                              "repository_bytes": len(content.encode())}
             assert [method for method, _ in write_methods].count("PATCH") == 1
-            assert [method for method, _ in write_methods].count("POST") == 3
+            assert [method for method, _ in write_methods].count("POST") == 2
         finally:
             await client.close()
             await http.aclose()
@@ -302,6 +301,15 @@ def test_catalog_files_publish_in_one_fast_forward_commit_and_reconcile_retry():
 def test_catalog_publisher_rejects_paths_outside_the_publication_allowlist():
     with pytest.raises(ValueError, match="allowlist"):
         GitHubAppClient._validate_catalog_files({"../../README.md": "do not overwrite"})
+    with pytest.raises(ValueError, match="allowlist"):
+        GitHubAppClient._validate_catalog_files({"docs/private-notes.md": "not publishable"})
+    assert GitHubAppClient._validate_catalog_files({
+        "docs/PROJECT_UNIVERSE.md": "public implementation notes",
+        "docs/AIP_SEARCH_ENGINE_1.5.0.md": "public search status",
+    }) == {
+        "docs/AIP_SEARCH_ENGINE_1.5.0.md": "public search status",
+        "docs/PROJECT_UNIVERSE.md": "public implementation notes",
+    }
 
 
 def test_read_public_catalog_decodes_and_validates_repository_identity():
@@ -328,6 +336,50 @@ def test_read_public_catalog_decodes_and_validates_repository_identity():
         client = GitHubAppClient(AppConfig(34, 12), private_key=pem, client=http)
         try:
             assert await client.read_public_catalog() == catalog
+        finally:
+            await client.close()
+            await http.aclose()
+
+    asyncio.run(run())
+
+
+def test_read_public_catalog_fetches_git_blob_when_contents_api_omits_large_content():
+    private = rsa.generate_private_key(public_exponent=65537, key_size=2048)
+    pem = private.private_bytes(
+        serialization.Encoding.PEM, serialization.PrivateFormat.PKCS8, serialization.NoEncryption(),
+    ).decode()
+    catalog = {"schema_version": 1, "projects": [{"repository_id": 99, "name": "AIP fixture"}]}
+    payload = json.dumps(catalog, separators=(",", ":")).encode()
+    blob_sha = sha1(b"blob " + str(len(payload)).encode("ascii") + b"\0" + payload).hexdigest()
+    calls = []
+
+    def handler(request):
+        calls.append(request.url.path)
+        if request.url.path.endswith("/access_tokens"):
+            return httpx.Response(201, json={
+                "token": "test-token",
+                "expires_at": (datetime.now(timezone.utc) + timedelta(hours=1)).isoformat(),
+                "permissions": {"metadata": "read", "issues": "write", "contents": "write"},
+                "repositories": [{"full_name": APP_REPOSITORY}],
+            })
+        if request.url.path.endswith("/contents/data/catalog/projects.json"):
+            return httpx.Response(200, json={"encoding": "none", "content": "", "size": len(payload), "sha": blob_sha})
+        if request.url.path.endswith(f"/git/blobs/{blob_sha}"):
+            return httpx.Response(200, json={
+                "encoding": "base64", "content": base64.encodebytes(payload).decode(),
+                "size": len(payload), "sha": blob_sha,
+            })
+        raise AssertionError(request.url)
+
+    async def run():
+        http = httpx.AsyncClient(base_url=API_BASE, transport=httpx.MockTransport(handler))
+        client = GitHubAppClient(AppConfig(34, 12), private_key=pem, client=http)
+        try:
+            assert await client.read_public_catalog() == catalog
+            assert calls[-2:] == [
+                "/repos/TPECKA180/awesome-indie-projects/contents/data/catalog/projects.json",
+                f"/repos/TPECKA180/awesome-indie-projects/git/blobs/{blob_sha}",
+            ]
         finally:
             await client.close()
             await http.aclose()

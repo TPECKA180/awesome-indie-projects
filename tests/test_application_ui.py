@@ -12,6 +12,7 @@ from engine.aip.core import Decision
 
 def test_control_center_translates_all_static_views_and_switches_back(tmp_path, monkeypatch):
     app = QApplication.instance() or QApplication([])
+    monkeypatch.setenv("AIP_DATA_DIRECTORY", str(tmp_path / "aip-data"))
     monkeypatch.setattr(app_main, "database_path", lambda: tmp_path / "catalog.sqlite3")
     monkeypatch.setattr(app_main, "load_config", lambda: {})
     monkeypatch.setattr(app_main, "backup_dir", lambda: tmp_path / "backups")

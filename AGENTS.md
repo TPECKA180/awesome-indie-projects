@@ -3,7 +3,7 @@
 ## Product and constraints
 Awesome Indie Projects (AIP) is an independently operated catalog of public GitHub software projects created by TPECKA180. The local Windows application is AIP Control Center; its deterministic rule engine is AIP Algorithmic Brain; its security subsystem is AIP Guardian.
 
-Moderation must remain deterministic and local. Do not use AI, LLMs, machine learning, paid APIs, GitHub Actions, external automation servers, or Codex as a runtime moderator. Codex may help develop and verify the software. Never claim a feature, test, integration, or publication succeeded unless it was performed.
+Moderation must remain deterministic. GitHub Actions may host the same AIP rule engine for the autonomous queue. Do not use AI, LLMs, machine learning, paid APIs, or external automation servers as runtime moderators. Codex may help develop and verify the software. Never claim a feature, test, integration, or publication succeeded unless it was performed.
 
 ## Architecture
 - engine/aip: pure domain rules and parsing. Keep network and GUI code out of the rule engine.
@@ -13,6 +13,7 @@ Moderation must remain deterministic and local. Do not use AI, LLMs, machine lea
 - tests: deterministic tests and mocked API cases.
 - SQLite is the local state store; use UTC timestamps and stable GitHub numeric IDs.
 - GitHub App access must be limited to this repository. Store private keys only in Windows protected storage; never log tokens or secrets.
+- Hosted moderation uses the repository-scoped GITHUB_TOKEN. The desktop moderator must yield to the hosted queue while automation/config.json enables it. Older installed desktop builds must be updated before they can enforce this guard.
 
 ## Moderation invariants
 - A submitted repository must be public, exist, and be non-empty.

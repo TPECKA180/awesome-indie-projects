@@ -1,5 +1,13 @@
 # Awesome Indie Projects
 
+## Autonomous moderation on GitHub
+
+GitHub Actions runs the deterministic AIP moderator without a running desktop computer. The daily and issue-event workflows share a UTC limit of ten decisions, publish validated batches through GitHub Pages, and reply after the public site is verified.
+
+- [Cloud moderation instructions in Russian](docs/CLOUD_MODERATION_RU.md)
+- [Daily workflow](https://github.com/TPECKA180/awesome-indie-projects/actions/workflows/aip-daily.yml)
+- [Cloud health status](automation/status.json)
+
 Awesome Indie Projects was created by TPECKA180.
 
 ![Awesome Indie Projects — Small projects. Big ideas.](assets/aip-mark.svg)

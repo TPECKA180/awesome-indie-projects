@@ -10,17 +10,18 @@ import threading
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
-from PySide6.QtCore import QObject, QRunnable, QStandardPaths, QThreadPool, QTimer, QUrl, Signal, Slot
-from PySide6.QtGui import QDesktopServices
+from PySide6.QtCore import QObject, QRunnable, QStandardPaths, QThreadPool, QTimer, QUrl, Qt, Signal, Slot
+from PySide6.QtGui import QAction, QDesktopServices
+from PySide6.QtNetwork import QNetworkAccessManager, QNetworkRequest
 from PySide6.QtWidgets import (
     QApplication, QComboBox, QFileDialog, QFormLayout, QFrame, QGridLayout, QHBoxLayout, QLabel,
     QLineEdit, QMainWindow, QMessageBox, QPushButton, QStackedWidget, QTableWidget,
-    QTableWidgetItem, QVBoxLayout, QWidget,
+    QTableWidgetItem, QVBoxLayout, QWidget, QMenu, QStyle, QSystemTrayIcon,
 )
 
 from engine.aip.core import RULESET_VERSION
 from engine.aip.store import CatalogStore
-from .config import backup_dir, database_path, load_config, save_config
+from .config import backup_dir, database_path, load_config, load_universe_status, save_config, update_universe_status
 from .github_app import AppConfig, GitHubAPIError, GitHubAppClient, private_key_is_configured, store_private_key_in_keyring
 from .moderation import ModerationRunner
 from .processor import SubmissionProcessor
@@ -40,10 +41,13 @@ NAV_ITEMS = [
     ("Publication History", "Publication History"), ("Audit Log", "Audit Log"),
     ("Autonomous Vacuum", "Autonomous Vacuum"),
     ("Catalog ReScan", "Catalog ReScan"),
+    ("Project Universe", "Project Universe"),
     ("Settings", "Settings"), ("Backup and Recovery", "Backup and Recovery"),
 ]
 
 RU = {
+    "Cloud automation: checking GitHub…": "Облако · проверка GitHub…",
+    "Open cloud runs": "Открыть облачные запуски",
     "Dashboard": "Обзор", "Incoming Submissions": "Новые заявки", "Processing Queue": "Очередь",
     "Author Registry": "Реестр авторов",
     "Accepted Projects": "Принятые проекты", "Rejected Submissions": "Отклонённые заявки",
@@ -51,7 +55,7 @@ RU = {
     "Algorithmic Brain": "Алгоритмическое ядро", "Security Center": "Безопасность",
     "API Statistics": "Статистика API", "Publication History": "История публикаций",
     "Audit Log": "Журнал аудита", "Autonomous Vacuum": "Автономный пылесос",
-    "Catalog ReScan": "Переобход каталога",
+    "Catalog ReScan": "Переобход каталога", "Project Universe": "Вселенная проектов",
     "AIP ReScan Engine": "Движок переобхода AIP",
     "Start or resume full re-scan": "Запустить или продолжить полный переобход",
     "Pause re-scan": "Приостановить переобход", "Stop re-scan": "Остановить переобход",
@@ -67,6 +71,17 @@ RU = {
     "Processed": "Обработано", "Updated": "Обновлено", "Unchanged": "Без изменений",
     "Needs review": "Требует проверки", "Retryable": "Повторить позже", "Last error": "Последняя ошибка",
     "Full catalog re-scan finished.": "Полный переобход каталога завершён.",
+    "Build Universe": "Собрать вселенную проектов",
+    "Update Universe": "Обновить вселенную проектов",
+    "Full Rebuild": "Полная перестройка",
+    "Validate Universe": "Проверить вселенную проектов",
+    "Publish Universe": "Опубликовать вселенную проектов",
+    "View Universe Status": "Показать состояние карты",
+    "Project Universe build finished.": "Сборка Project Universe завершена.",
+    "Project Universe validation passed.": "Проверка Project Universe пройдена.",
+    "Project Universe publication verified.": "Публикация Project Universe проверена.",
+    "The public map deployment could not be verified; the GitHub commit may already exist.":
+        "Не удалось подтвердить публикацию карты; коммит GitHub уже мог быть создан.",
     "Manual refresh of every project in the public catalog. Progress is saved in the local database.":
         "Обновление всех проектов открытого каталога вручную. Прогресс сохраняется в локальной базе данных.",
     "The re-scan is paused with progress saved.": "Переобход приостановлен, прогресс сохранён.",
@@ -74,6 +89,13 @@ RU = {
     "Autonomous Vacuum Engine": "Автономный движок сбора проектов",
     "Settings": "Настройки", "Backup and Recovery": "Резервные копии",
     "Start": "Запуск", "Pause": "Пауза", "Stop": "Стоп", "Process Now": "Обработать сейчас",
+    "Start submissions": "Запуск заявок", "Submission mode · 60 seconds": "Режим заявок · 60 секунд",
+    "Checking submissions…": "Проверка заявок…",
+    "Submission check failed. The next scheduled check will retry.": "Проверка заявок не удалась. Повторим при следующей проверке.",
+    "Show window": "Открыть окно", "Exit": "Выход",
+    "Check and process submissions every 60 seconds, publishing accepted projects to GitHub. Discovery stays off. Continue?":
+        "Проверять заявки каждые 60 секунд и публиковать принятые проекты в GitHub. Поиск новых источников выключен. Продолжить?",
+    "AIP continues in the system tray.": "AIP продолжает работу в системном трее.",
     "Dry Run": "Пробный запуск", "Synchronize": "Синхронизация", "Moderate": "Модерировать",
     "Backup": "Резервная копия",
     "Emergency Stop": "Аварийная остановка",
@@ -200,7 +222,8 @@ RU = {
     "No automated publication has been performed.": "Автоматических публикаций пока не было.",
     "Local, secret-free catalog publication job history.": "Локальная история задач публикации каталога без секретных данных.",
     "Decision snapshots and reason codes are recorded in the local SQLite database.": "Решения и коды причин записываются в локальную базу SQLite.",
-    "Create a consistent SQLite backup in F:\\AIP\\BACKUPS.": "Создание согласованной резервной копии SQLite в F:\\AIP\\BACKUPS.",
+    "Create a consistent SQLite backup on the G: AIP data drive.": "Создание согласованной резервной копии SQLite на диске G:.",
+    "Project Universe": "Вселенная проектов", "Refresh": "Обновить показатели", "Open public map": "Открыть публичную карту",
     "This view is not implemented yet.": "Этот экран ещё не реализован.",
     "Offline · Dry Run": "Нет подключения · пробный запуск",
     "A task is already running.": "Задача уже выполняется.",
@@ -477,8 +500,63 @@ class DashboardPanel(QWidget):
         self.last_sync = QLabel("Last sync: Never")
         self.last_sync.setObjectName("muted")
         layout.addWidget(self.last_sync)
+        self.cloud_status = QLabel("Cloud automation: checking GitHub…")
+        self.cloud_status.setTextFormat(Qt.TextFormat.PlainText)
+        self.cloud_status.setWordWrap(True)
+        self.cloud_status.setObjectName("muted")
+        layout.addWidget(self.cloud_status)
+        self.cloud_run_url = "https://github.com/TPECKA180/awesome-indie-projects/actions/workflows/aip-daily.yml"
+        cloud_link = QPushButton("Open cloud runs")
+        cloud_link.clicked.connect(lambda: QDesktopServices.openUrl(QUrl(self.cloud_run_url)))
+        layout.addWidget(cloud_link)
+        self.cloud_network = QNetworkAccessManager(self)
+        self.cloud_network.finished.connect(self.cloud_status_received)
+        self.cloud_timer = QTimer(self)
+        self.cloud_timer.setInterval(300_000)
+        self.cloud_timer.timeout.connect(self.refresh_cloud_status)
+        self.cloud_timer.start()
+        QTimer.singleShot(2000, self.refresh_cloud_status)
         layout.addStretch(1)
         self.refresh()
+
+    @Slot()
+    def refresh_cloud_status(self):
+        url = QUrl("https://raw.githubusercontent.com/TPECKA180/awesome-indie-projects/main/automation/status.json"
+                   + "?t=" + str(int(datetime.now(timezone.utc).timestamp())))
+        request = QNetworkRequest(url)
+        request.setTransferTimeout(15000)
+        request.setAttribute(QNetworkRequest.Attribute.CacheLoadControlAttribute,
+                             QNetworkRequest.CacheLoadControl.AlwaysNetwork)
+        self.cloud_network.get(request)
+
+    @Slot(object)
+    def cloud_status_received(self, reply):
+        try:
+            if reply.error():
+                raise ValueError("Cloud status unavailable")
+            raw = bytes(reply.readAll())
+            if len(raw) > 65536:
+                raise ValueError("Cloud status too large")
+            data = json.loads(raw)
+            stamp = str(data.get("checked_at", "—"))
+            today = int(data.get("decisions_today", 0))
+            remaining = int(data.get("open_submissions", 0))
+            status = str(data.get("status", "—"))
+            run_url = str(data.get("run_url", ""))
+            if re.fullmatch(r"https://github\.com/TPECKA180/awesome-indie-projects/actions/runs/[0-9]+", run_url):
+                self.cloud_run_url = run_url
+            if self.main.language == "Русский":
+                status = {"checked": "проверено", "prepared": "ожидает публикации", "published": "опубликовано",
+                          "review_required": "нужна проверка", "not_run": "не запускалось"}.get(status, status)
+                message = f"Облако · {status} · проверка {stamp} · решений сегодня {today} · открыто {remaining}"
+            else:
+                message = f"Cloud · {status} · checked {stamp} · decisions today {today} · open {remaining}"
+            self.cloud_status.setText(message)
+        except (ValueError, TypeError, json.JSONDecodeError):
+            self.cloud_status.setText("Состояние облака недоступно" if self.main.language == "Русский"
+                                      else "Cloud status unavailable")
+        finally:
+            reply.deleteLater()
 
     def card(self, label: str, initial: str, row: QHBoxLayout) -> QLabel:
         frame = QFrame()
@@ -1000,6 +1078,171 @@ class StoreTablePanel(QWidget):
                 self.table.setItem(r, c, QTableWidgetItem("" if value is None else str(value)))
 
 
+class UniversePanel(QWidget):
+    """Live, factual monitor for the map generated by the existing publish pipeline."""
+
+    SITE_URL = "https://tpecka180.github.io/awesome-indie-projects/universe.html"
+    FIELD_LABELS = {
+        "state": ("State", "Состояние"),
+        "lastBuildAt": ("Last build", "Последняя сборка"),
+        "lastPublishedAt": ("Last publication", "Последняя публикация"),
+        "catalogVersion": ("Catalog version", "Версия каталога"),
+        "projectCount": ("Projects / stars", "Проекты / звёзды"),
+        "constellationCount": ("Constellations", "Созвездия"),
+        "connectionCount": ("Connections", "Связи"),
+        "isolatedCount": ("Isolated stars", "Изолированные звёзды"),
+        "linkLimits": ("Connection limit violations", "Нарушения лимита связей"),
+        "universeDataBytes": ("Map data size", "Размер данных карты"),
+        "generatedSiteBytes": ("Generated site files", "Размер собранного сайта"),
+        "publicRepositoryBytes": ("Repository size upper bound", "Верхняя оценка размера репозитория"),
+        "buildSeconds": ("Build time", "Время сборки"),
+        "languageBytesCoverage": ("Language byte cache", "Покрытие байтами языков"),
+        "starCountCoverage": ("GitHub star count coverage", "Покрытие счётчиком звёзд GitHub"),
+        "lastCommitSha": ("Published commit", "Опубликованный коммит"),
+        "lastError": ("Last error", "Последняя ошибка"),
+    }
+
+    def __init__(self, main_window: "MainWindow"):
+        super().__init__()
+        self.main = main_window
+        layout = QVBoxLayout(self)
+        heading = QLabel("Project Universe")
+        heading.setObjectName("pageTitle")
+        layout.addWidget(heading)
+        self.hint = QLabel()
+        self.hint.setWordWrap(True)
+        self.hint.setObjectName("muted")
+        layout.addWidget(self.hint)
+        self.values: dict[str, QLabel] = {}
+        self.row_labels: dict[str, QLabel] = {}
+        form = QFormLayout()
+        for key, names in self.FIELD_LABELS.items():
+            label = QLabel(names[0] if self.main.language == "English" else names[1])
+            value = QLabel("—")
+            value.setWordWrap(True)
+            value.setTextInteractionFlags(Qt.TextInteractionFlag.TextSelectableByMouse)
+            if key in {"state", "lastError"}:
+                value.setObjectName("status" if key == "state" else "muted")
+            form.addRow(label, value)
+            self.values[key] = value
+            self.row_labels[key] = label
+        layout.addLayout(form)
+        actions = QHBoxLayout()
+        self.refresh_button = QPushButton()
+        self.refresh_button.clicked.connect(self.refresh)
+        self.open_site_button = QPushButton()
+        self.open_site_button.clicked.connect(lambda: QDesktopServices.openUrl(QUrl(self.SITE_URL)))
+        self.action_buttons: list[QPushButton] = []
+        actions.addWidget(self.refresh_button)
+        actions.addWidget(self.open_site_button)
+        layout.addLayout(actions)
+        commands = QGridLayout()
+        definitions = (
+            ("Build Universe", lambda: self.main.run_universe_task("build")),
+            ("Update Universe", self.main.start_rescan),
+            ("Full Rebuild", lambda: self.main.run_universe_task("rebuild")),
+            ("Validate Universe", lambda: self.main.run_universe_task("validate")),
+            ("Publish Universe", lambda: self.main.run_universe_task("publish")),
+            ("View Universe Status", self.show_status),
+        )
+        for index, (label, callback) in enumerate(definitions):
+            button = QPushButton(label)
+            button.clicked.connect(callback)
+            commands.addWidget(button, index // 3, index % 3)
+            self.action_buttons.append(button)
+        layout.addLayout(commands)
+        layout.addStretch(1)
+        self.timer = QTimer(self)
+        self.timer.setInterval(5000)
+        self.timer.timeout.connect(self.refresh)
+        self.timer.start()
+        self.refresh()
+
+    @staticmethod
+    def _size(value: object, language: str) -> str:
+        try:
+            size = int(value)
+        except (TypeError, ValueError, OverflowError):
+            return "—"
+        units = ("Б", "КиБ", "МиБ", "ГиБ") if language == "Русский" else ("B", "KiB", "MiB", "GiB")
+        amount = float(size)
+        unit = 0
+        while amount >= 1024 and unit < len(units) - 1:
+            amount /= 1024
+            unit += 1
+        return f"{amount:.2f} {units[unit]}"
+
+    @staticmethod
+    def _coverage(value: object, total: object) -> str:
+        try:
+            count, denominator = int(value), int(total)
+        except (TypeError, ValueError, OverflowError):
+            return "—"
+        percentage = (100.0 * count / denominator) if denominator else 0.0
+        return f"{count:,} / {denominator:,} ({percentage:.1f}%)"
+
+    def refresh(self):
+        status = load_universe_status()
+        language = self.main.language
+        self.hint.setText(
+            "Метрики обновляет тот же локальный сборщик и процесс публикации GitHub, который обновляет каталог."
+            if language == "Русский" else
+            "Live metrics are written by the same local build and GitHub publication pipeline that updates the catalog."
+        )
+        self.refresh_button.setText("Обновить показатели" if language == "Русский" else "Refresh")
+        self.open_site_button.setText("Открыть публичную карту" if language == "Русский" else "Open public map")
+        for button in self.action_buttons:
+            button.setText(translate_text(button.text(), language))
+        for key, label in self.row_labels.items():
+            label.setText(self.FIELD_LABELS[key][1 if language == "Русский" else 0])
+        missing = "Not built yet" if language == "English" else "Карта ещё не собиралась"
+        no_errors = "None recorded" if language == "English" else "Нет"
+        value = str(status.get("state", missing))
+        state_names = {"Ready": "Готово", "Building": "Сборка", "Publishing": "Публикация", "Error": "Ошибка"}
+        self.values["state"].setText(state_names.get(value, value) if language == "Русский" else value)
+        self.values["lastBuildAt"].setText(str(status.get("lastBuildAt") or "—"))
+        self.values["lastPublishedAt"].setText(str(status.get("lastPublishedAt") or "—"))
+        self.values["catalogVersion"].setText(str(status.get("catalogVersion") or "—"))
+        self.values["projectCount"].setText(str(status.get("projectCount", "—")))
+        self.values["constellationCount"].setText(str(status.get("constellationCount", "—")))
+        self.values["connectionCount"].setText(str(status.get("connectionCount", "—")))
+        self.values["isolatedCount"].setText(str(status.get("isolatedCount", "—")))
+        try:
+            project_count = int(status.get("projectCount", 0) or 0)
+            isolated = int(status.get("isolatedCount", 0) or 0) if project_count >= 2 else 0
+            violations = isolated + max(0, int(status.get("maximumDegree", 0) or 0) - 5)
+            limit_value = str(violations)
+        except (TypeError, ValueError):
+            limit_value = "—"
+        self.values["linkLimits"].setText(limit_value)
+        self.values["universeDataBytes"].setText(self._size(status.get("universeDataBytes"), language))
+        self.values["generatedSiteBytes"].setText(self._size(status.get("generatedSiteBytes"), language))
+        self.values["publicRepositoryBytes"].setText(self._size(status.get("publicRepositoryBytes"), language))
+        seconds = status.get("buildSeconds")
+        self.values["buildSeconds"].setText((f"{seconds} сек." if language == "Русский" else f"{seconds} s") if seconds is not None else "—")
+        total = status.get("projectCount")
+        self.values["languageBytesCoverage"].setText(self._coverage(status.get("languageBytesCoverage"), total))
+        self.values["starCountCoverage"].setText(self._coverage(status.get("starCountCoverage"), total))
+        commit = str(status.get("lastCommitSha") or "—")
+        self.values["lastCommitSha"].setText(commit[:12] if commit != "—" else commit)
+        self.values["lastError"].setText(str(status.get("lastError") or no_errors))
+
+    def show_status(self):
+        self.refresh()
+        status = load_universe_status()
+        language = self.main.language
+        summary = "\n".join((
+            ("Состояние: " if language == "Русский" else "State: ") + str(status.get("state", "—")),
+            ("Последняя сборка: " if language == "Русский" else "Last build: ") + str(status.get("lastBuildAt", "—")),
+            ("Последняя публикация: " if language == "Русский" else "Last publication: ") + str(status.get("lastPublishedAt", "—")),
+            ("Проектов / связей: " if language == "Русский" else "Projects / links: ") +
+            f"{status.get('projectCount', '—')} / {status.get('connectionCount', '—')}",
+            ("Коммит: " if language == "Русский" else "Commit: ") + str(status.get("lastCommitSha", "—")),
+            ("Ошибка: " if language == "Русский" else "Error: ") + str(status.get("lastError") or "—"),
+        ))
+        QMessageBox.information(self, "Project Universe", summary)
+
+
 class MainWindow(QMainWindow):
     def __init__(self):
         super().__init__()
@@ -1020,6 +1263,8 @@ class MainWindow(QMainWindow):
         self.vacuum_sources = load_trusted_sources(str(self.vacuum_registry_path))
         self.vacuum_emergency_stop = threading.Event()
         self.vacuum_schedule_enabled = False
+        self._exit_requested = False
+        self.tray = None
         self.rescan_pause_event = threading.Event()
         self.rescan_stop_event = threading.Event()
 
@@ -1057,7 +1302,8 @@ class MainWindow(QMainWindow):
             "Audit Log": "Decision snapshots and reason codes are recorded in the local SQLite database.",
             "Autonomous Vacuum": "Owner-enabled link discovery from technically audited README sources; entries use independently retrieved project facts.",
             "Catalog ReScan": "Manually refreshes every published project, saves each checkpoint locally, and publishes one validated metadata snapshot.",
-            "Backup and Recovery": "Create a consistent SQLite backup in F:\\AIP\\BACKUPS.",
+            "Project Universe": "Shows only measured build and publication metrics from the locally generated 3D catalog map.",
+            "Backup and Recovery": "Create a consistent SQLite backup on the G: AIP data drive.",
         }
         for key, label in NAV_ITEMS:
             if key == "Dashboard":
@@ -1125,6 +1371,8 @@ class MainWindow(QMainWindow):
                 page = VacuumPanel(self)
             elif key == "Catalog ReScan":
                 page = ReScanPanel(self)
+            elif key == "Project Universe":
+                page = UniversePanel(self)
             else:
                 page = InfoPanel(label, descriptions.get(key, "This view is not implemented yet."))
             self.pages[key] = page
@@ -1146,7 +1394,7 @@ class MainWindow(QMainWindow):
         content_layout.addWidget(self.stack, 1)
         action_row = QHBoxLayout()
         for label, callback in (
-            ("Start", self.start), ("Pause", self.pause), ("Stop", self.stop),
+            ("Start submissions", self.start_submissions), ("Start", self.start), ("Pause", self.pause), ("Stop", self.stop),
             ("Process Now", self.moderate_now), ("Dry Run", self.run_dry_run),
             ("Synchronize", self.run_dry_run), ("Moderate", self.moderate_now), ("Backup", self.backup),
             ("Restore", self.restore_backup),
@@ -1178,6 +1426,54 @@ class MainWindow(QMainWindow):
             QTableCornerButton::section { background:#202820; border:1px solid #344035; }
         """)
         self.language_choice.setCurrentText("Русский")
+        self._setup_tray()
+
+    def _setup_tray(self):
+        if not QSystemTrayIcon.isSystemTrayAvailable():
+            return
+        self.tray = QSystemTrayIcon(self.style().standardIcon(QStyle.StandardPixmap.SP_ComputerIcon), self)
+        menu = QMenu(self)
+        self.tray_show = menu.addAction(translate_text("Show window", self.language), self.show_from_tray)
+        self.tray_pause = menu.addAction(translate_text("Pause", self.language), self.pause)
+        self.tray_stop = menu.addAction(translate_text("Stop", self.language), self.stop)
+        self.tray_exit = menu.addAction(translate_text("Exit", self.language), self.request_exit)
+        self.tray.setContextMenu(menu)
+        self.tray.activated.connect(self._tray_activated)
+        self.tray.setToolTip("AIP Control Center")
+        self.tray.show()
+
+    def _tray_activated(self, reason):
+        if reason in (QSystemTrayIcon.ActivationReason.Trigger, QSystemTrayIcon.ActivationReason.DoubleClick):
+            self.show_from_tray()
+
+    def show_from_tray(self):
+        self.showNormal()
+        self.raise_()
+        self.activateWindow()
+
+    def request_exit(self):
+        self._exit_requested = True
+        self.timer.stop()
+        self.vacuum_schedule_enabled = False
+        self.scheduled_mode_state = "stopped"
+        if self.current_task is None:
+            self.close()
+        else:
+            self.hide()
+
+    def closeEvent(self, event):
+        if not self._exit_requested and self.tray is not None and self.scheduled_mode_state == "running":
+            event.ignore()
+            self.hide()
+            self.tray.showMessage("AIP Control Center", translate_text("AIP continues in the system tray.", self.language))
+            return
+        if self.current_task is not None:
+            event.ignore()
+            self.request_exit()
+            return
+        if self.tray is not None:
+            self.tray.hide()
+        event.accept()
 
     def select_page(self, name: str):
         self.stack.setCurrentWidget(self.pages[name])
@@ -1191,6 +1487,9 @@ class MainWindow(QMainWindow):
 
     def apply_translations(self):
         """Refresh visible labels, buttons, form hints, and table text."""
+        if self.tray is not None:
+            for action in (self.tray_show, self.tray_pause, self.tray_stop, self.tray_exit):
+                action.setText(translate_text(action.text(), self.language))
         self.setWindowTitle(translate_text("AIP Control Center", self.language))
         for label in self.findChildren(QLabel):
             label.setText(translate_text(label.text(), self.language))
@@ -1214,6 +1513,9 @@ class MainWindow(QMainWindow):
         rescan_panel = self.pages.get("Catalog ReScan")
         if isinstance(rescan_panel, ReScanPanel):
             rescan_panel.refresh()
+        universe_panel = self.pages.get("Project Universe")
+        if isinstance(universe_panel, UniversePanel):
+            universe_panel.refresh()
 
     def _config(self) -> AppConfig | None:
         try:
@@ -1273,6 +1575,69 @@ class MainWindow(QMainWindow):
 
         self._launch(task, "Full catalog re-scan finished.", mode="rescan")
 
+    def run_universe_task(self, action: str):
+        if action not in {"build", "rebuild", "validate", "publish"}:
+            raise ValueError("Unknown Project Universe action")
+        if self.current_task is not None:
+            QMessageBox.information(self, "AIP", translate_text("A task is already running.", self.language))
+            return
+        cfg = self._config()
+        if cfg is None:
+            self.settings.message.setText(translate_text("Save valid App ID and Installation ID first.", self.language))
+            self.select_page("Settings")
+            return
+
+        async def task():
+            app = GitHubAppClient(cfg)
+            try:
+                from .publication import build_catalog_publication, validate_universe_publication
+                source_sha = await app.current_main_sha()
+                catalog = await app.read_public_catalog(branch=source_sha)
+                readme = await app.read_public_readme(ref=source_sha)
+                files = build_catalog_publication(
+                    catalog, readme_template=readme,
+                    cache_universe_layout=action != "rebuild",
+                )
+                metrics = validate_universe_publication(files)
+                manifest = json.loads(files["data/universe/manifest.json"])
+                update_universe_status(
+                    state="Ready", lastValidatedAt=datetime.now(timezone.utc).isoformat(timespec="seconds"),
+                    lastAction=action, sourceCommitSha=source_sha,
+                )
+                if action == "publish":
+                    publication = await app.publish_catalog_files(
+                        files, commit_message="Publish AIP Project Universe",
+                    )
+                    update_universe_status(lastCommitSha=publication.get("commit_sha", ""))
+                    from .public_api import PublicGitHubClient
+                    public = PublicGitHubClient()
+                    try:
+                        verified = await public.verify_universe_deployment(manifest)
+                    finally:
+                        await public.close()
+                    if not verified:
+                        update_universe_status(
+                            state="Error",
+                            lastError="The GitHub commit may exist, but GitHub Pages did not serve the expected Universe manifest before timeout.",
+                        )
+                        return {**metrics, "commit_sha": publication.get("commit_sha"), "deployed": False}
+                    update_universe_status(
+                        state="Ready", universePageVerifiedAt=datetime.now(timezone.utc).isoformat(timespec="seconds"),
+                        lastError="",
+                    )
+                    return {**metrics, "commit_sha": publication.get("commit_sha"), "deployed": True}
+                return {**metrics, "catalogVersion": manifest.get("catalogVersion"), "action": action}
+            finally:
+                await app.close()
+
+        messages = {
+            "build": "Project Universe build finished.",
+            "rebuild": "Project Universe build finished.",
+            "validate": "Project Universe validation passed.",
+            "publish": "Project Universe publication verified.",
+        }
+        self._launch(task, messages[action], mode="universe_" + action)
+
     def pause_rescan(self):
         if self.current_task is not None and getattr(self, "task_mode", None) == "rescan":
             self.rescan_pause_event.set()
@@ -1331,7 +1696,7 @@ class MainWindow(QMainWindow):
             if isinstance(page, (AuthorsPanel, StoreTablePanel, BackupPanel, SecurityPanel, VacuumPanel, ReScanPanel)):
                 page.refresh()
         if mode == "moderation" and self.scheduled_mode_state == "running" and self.timer.isActive():
-            footer = "Automatic moderation · 60 seconds"
+            footer = "Automatic moderation · 60 seconds" if self.vacuum_schedule_enabled else "Submission mode · 60 seconds"
         elif mode == "moderation" and self.scheduled_mode_state == "paused":
             footer = "Paused · automatic moderation"
         elif mode == "moderation" and self.scheduled_mode_state == "stopped":
@@ -1344,6 +1709,16 @@ class MainWindow(QMainWindow):
             if any(decision.status == "retry" for _, decision in decisions):
                 message = "Moderation finished with retryable items. Review the issue results before retrying."
         self.dashboard.status.setText(message)
+        if mode == "universe_publish" and isinstance(result, dict) and not result.get("deployed"):
+            self.dashboard.status.setText(translate_text(
+                "The public map deployment could not be verified; the GitHub commit may already exist.", self.language,
+            ))
+        elif mode.startswith("universe_") and isinstance(result, dict):
+            action = mode.removeprefix("universe_")
+            details = f" · {result.get('projectCount', 0)} projects · {result.get('connectionCount', 0)} connections"
+            if result.get("commit_sha"):
+                details += " · " + str(result["commit_sha"])[:12]
+            self.dashboard.status.setText(message + details)
         if mode == "vacuum_dry":
             panel = self.pages.get("Autonomous Vacuum")
             if isinstance(panel, VacuumPanel) and isinstance(result, list):
@@ -1384,11 +1759,23 @@ class MainWindow(QMainWindow):
                           for number, decision in result) or "No open submissions found."
             )
         self.apply_translations()
+        if self._exit_requested:
+            self.close()
 
     @Slot(str)
     def _task_failed(self, error: str, mode: str = "dry_run"):
         self.current_task = None
         self.moderation_stop = None
+        if self._exit_requested:
+            self.close()
+            return
+        if mode == "moderation" and self.scheduled_mode_state == "running" and self.timer.isActive():
+            self.footer_status.setText("Submission mode · 60 seconds" if not self.vacuum_schedule_enabled
+                                       else "Automatic moderation · 60 seconds")
+            self.dashboard.status.setText("Submission check failed. The next scheduled check will retry.")
+            self.settings.message.setText(error)
+            self.apply_translations()
+            return
         self.footer_status.setText("Connection unavailable")
         if mode == "connection":
             self.connection_verified = False
@@ -1399,6 +1786,10 @@ class MainWindow(QMainWindow):
             "Moderation stopped. Check the GitHub issue and catalog before retrying; some actions may already have completed."
             if mode == "moderation" else "Dry Run stopped. No GitHub writes were made."
         )
+        if mode == "universe_publish":
+            self.dashboard.status.setText(translate_text(
+                "The public map deployment could not be verified; the GitHub commit may already exist.", self.language,
+            ))
         vacuum_panel = self.pages.get("Autonomous Vacuum")
         if mode == "vacuum_dry" and isinstance(vacuum_panel, VacuumPanel):
             vacuum_panel.status.setText(translate_text(error, self.language))
@@ -1447,8 +1838,11 @@ class MainWindow(QMainWindow):
 
         async def task():
             client = GitHubAppClient(cfg)
-            processor = SubmissionProcessor(self.store, client)
+            public_client = None
             try:
+                token = await client.installation_token()
+                public_client = PublicGitHubClient(token=token.value)
+                processor = SubmissionProcessor(self.store, client, public_client=public_client)
                 # This path never posts comments, closes issues, or publishes files.
                 decisions = await processor.dry_run()
                 stats = {
@@ -1459,7 +1853,8 @@ class MainWindow(QMainWindow):
                 }
                 return {"decisions": decisions, "api_stats": stats}
             finally:
-                await processor.close()
+                if public_client is not None:
+                    await public_client.close()
                 await client.close()
 
         self._launch(task, "Dry Run completed. No GitHub writes were made.")
@@ -1588,6 +1983,7 @@ class MainWindow(QMainWindow):
             finally:
                 if processor is not None:
                     await processor.close()
+                    await processor.public_client.close()
                 await client.close()
 
         self._launch(task, "Moderation completed. Review the issue results and GitHub audit log.", mode="moderation")
@@ -1603,17 +1999,33 @@ class MainWindow(QMainWindow):
             self.select_page("Settings")
             self.apply_translations()
             return
+        self.dashboard.status.setText("Checking submissions…")
+        self.apply_translations()
         self._run_moderation(cfg)
 
     @Slot()
     def start(self):
+        self._start_scheduled(include_vacuum=True)
+
+    @Slot()
+    def start_submissions(self):
+        self._start_scheduled(include_vacuum=False)
+
+    def _start_scheduled(self, *, include_vacuum: bool):
+        if self.current_task is not None:
+            QMessageBox.information(self, "AIP", translate_text("A task is already running.", self.language))
+            return
         cfg = self._config()
         if cfg is None:
             self.select_page("Settings")
             return
         choice = QMessageBox.warning(
             self, translate_text("Confirm GitHub moderation", self.language),
-            translate_text("Start checks submissions every 60 seconds and immediately runs one batch of up to 10 candidates from the next enabled discovery source after an empty queue check; the queue is checked again after each batch. API/network errors prevent vacuum runs. Only project links and independently retrieved facts are published. Continue?", self.language),
+            translate_text(
+                "Start checks submissions every 60 seconds and immediately runs one batch of up to 10 candidates from the next enabled discovery source after an empty queue check; the queue is checked again after each batch. API/network errors prevent vacuum runs. Only project links and independently retrieved facts are published. Continue?"
+                if include_vacuum else
+                "Check and process submissions every 60 seconds, publishing accepted projects to GitHub. Discovery stays off. Continue?",
+                self.language),
             QMessageBox.StandardButton.Yes | QMessageBox.StandardButton.Cancel,
             QMessageBox.StandardButton.Cancel,
         )
@@ -1621,10 +2033,10 @@ class MainWindow(QMainWindow):
             self.dashboard.status.setText("Moderation cancelled.")
             self.apply_translations()
             return
-        self.vacuum_schedule_enabled = True
+        self.vacuum_schedule_enabled = include_vacuum
         now = datetime.now(timezone.utc)
         for source in self.vacuum_sources:
-            if source.import_enabled and source.legal_status == "OPERATOR_APPROVED_DISCOVERY":
+            if include_vacuum and source.import_enabled and source.legal_status == "OPERATOR_APPROVED_DISCOVERY":
                 self.store.set_vacuum_source_activation(
                     source.source_id, activated=True, now=now,
                     operator_approved_at=now,
@@ -1632,7 +2044,7 @@ class MainWindow(QMainWindow):
         self.vacuum_emergency_stop.clear()
         self.timer.start()
         self.scheduled_mode_state = "running"
-        self.footer_status.setText("Automatic moderation · 60 seconds")
+        self.footer_status.setText("Automatic moderation · 60 seconds" if include_vacuum else "Submission mode · 60 seconds")
         self.apply_translations()
         self.run_scheduled_moderation()
 

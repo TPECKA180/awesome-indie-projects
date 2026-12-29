@@ -38,6 +38,22 @@ class FakeAppClient:
         pass
 
 
+def test_open_queue_is_read_again_after_dry_run_or_restart(tmp_path):
+    class CachedPageClient:
+        async def list_submission_issue_page(self, *, page, etag=None):
+            assert page == 1
+            return ([], '"same"', True) if etag else ([issue()], '"same"', False)
+
+    store = CatalogStore(tmp_path / "queue.sqlite3")
+    store.set_sync_state("issues-etag:1", '"same"')
+    processor = SubmissionProcessor(store, CachedPageClient(), FakePublicClient())
+    async def read_twice():
+        return await processor.list_open_issues(), await processor.list_open_issues()
+    first, second = asyncio.run(read_twice())
+    assert [item["number"] for item in first] == [10]
+    assert second == first
+
+
 class FakePublicClient:
     def __init__(self, facts=None, *, user_id=7, current_login=None, error=None):
         self.facts = facts
@@ -63,6 +79,7 @@ class FakePublicClient:
 def issue(number=10, body=BODY, login="alice"):
     return {
         "number": number,
+        "labels": [{"name": "submission"}],
         "created_at": (NOW-timedelta(days=1)).isoformat(),
         "body": body,
         "user": {"id": 7, "login": login, "html_url": f"https://github.com/{login}"},

@@ -15,6 +15,10 @@ from .github_app import API_BASE, API_VERSION, GitHubAPIError
 REPOSITORY_URL = re.compile(r"^https://github\.com/([A-Za-z0-9-]+)/([A-Za-z0-9_.-]+)/?$", re.I)
 
 
+class RepositoryNotPublicError(ValueError):
+    """The API returned a repository that cannot be published."""
+
+
 class PublicGitHubClient:
     """Fetch public metadata without assuming an installation can read outside AIP."""
 
@@ -212,7 +216,41 @@ class PublicGitHubClient:
                 await asyncio.sleep(min(delay, max(0.0, deadline - time.monotonic())))
                 delay = min(delay * 2, 20.0)
 
-    async def repository_facts(self, url: str) -> RepositoryFacts:
+    async def verify_universe_deployment(
+        self, expected_manifest: dict[str, object], *, timeout_seconds: float = 240.0,
+    ) -> bool:
+        """Poll the fixed public Pages origin until it serves the built map version."""
+        expected_count = int(expected_manifest.get("projectCount", -1))
+        expected_version = str(expected_manifest.get("catalogVersion", ""))
+        if expected_count < 0 or not expected_version:
+            raise ValueError("Universe deployment verification needs a complete manifest")
+        base = "https://tpecka180.github.io/awesome-indie-projects/"
+        deadline = time.monotonic() + max(0.0, min(float(timeout_seconds), 300.0))
+        delay = 2.0
+        async with httpx.AsyncClient(timeout=httpx.Timeout(12.0, connect=5.0), follow_redirects=True) as owned_client:
+            client = self._client if not self._owns_client else owned_client
+            while True:
+                cache_buster = str(int(time.time()))
+                try:
+                    page, manifest = await asyncio.gather(
+                        client.get(base + "universe.html", params={"aip_verify": cache_buster}),
+                        client.get(base + "data/universe/manifest.json", params={"aip_verify": cache_buster}),
+                    )
+                    if page.status_code == 200 and manifest.status_code == 200:
+                        parsed = manifest.json()
+                        correct_version = str(parsed.get("catalogVersion", "")) == expected_version
+                        correct_count = int(parsed.get("projectCount", -1)) == expected_count
+                        map_script = "universe/universe.js" in page.text
+                        if correct_version and correct_count and map_script:
+                            return True
+                except (httpx.HTTPError, ValueError, TypeError):
+                    pass
+                if time.monotonic() >= deadline:
+                    return False
+                await asyncio.sleep(min(delay, max(0.0, deadline - time.monotonic())))
+                delay = min(delay * 1.7, 20.0)
+
+    async def repository_facts(self, url: str, *, check_contents: bool = True) -> RepositoryFacts:
         match = REPOSITORY_URL.fullmatch(url.strip())
         if not match:
             raise ValueError("Repository URL is not canonical")
@@ -221,16 +259,24 @@ class PublicGitHubClient:
         response = await self._get(path)
         raw = response.json()
         if raw.get("private") or raw.get("visibility") != "public":
-            raise ValueError("Repository is not public")
+            raise RepositoryNotPublicError("Repository is not public")
         created_at = datetime.fromisoformat(raw["created_at"].replace("Z", "+00:00"))
-        try:
-            contents = await self._get(path + "/contents")
-            body = contents.json()
-            is_empty = not isinstance(body, list) or len(body) == 0
-        except GitHubAPIError as exc:
-            if exc.status_code != 404:
-                raise
-            is_empty = True
+        if check_contents:
+            try:
+                contents = await self._get(path + "/contents")
+                body = contents.json()
+                is_empty = not isinstance(body, list) or len(body) == 0
+            except GitHubAPIError as exc:
+                if exc.status_code != 404:
+                    raise
+                is_empty = True
+        else:
+            # Existing catalog entries were already checked for contents at intake.
+            # Metadata refresh can trust repository size and avoid a redundant request.
+            try:
+                is_empty = int(raw.get("size") or 0) <= 0
+            except (TypeError, ValueError):
+                is_empty = False
         topics = tuple(raw.get("topics") or ())
         if not topics:
             try:
@@ -241,12 +287,17 @@ class PublicGitHubClient:
                     raise
         language = str(raw.get("language") or "") or None
         languages: tuple[str, ...] = (language,) if language else ()
+        language_bytes: dict[str, int] | None = None
         try:
             language_response = await self._get(path + "/languages")
             language_payload = language_response.json()
             if isinstance(language_payload, dict):
+                language_bytes = {
+                    str(item): int(count) for item, count in language_payload.items()
+                    if isinstance(item, str) and item and isinstance(count, int) and count > 0
+                }
                 languages = tuple(sorted(
-                    (str(item) for item in language_payload if isinstance(item, str) and item),
+                    language_bytes,
                     key=str.casefold,
                 ))
         except GitHubAPIError as exc:
@@ -271,6 +322,10 @@ class PublicGitHubClient:
             languages=languages,
             license_spdx=str(license_data.get("spdx_id") or "") or None,
             license_name=str(license_data.get("name") or "") or None,
+            stargazers_count=(int(raw["stargazers_count"]) if isinstance(raw.get("stargazers_count"), int) and raw["stargazers_count"] >= 0 else None),
+            language_bytes=language_bytes,
+            archived=(raw.get("archived") if isinstance(raw.get("archived"), bool) else None),
+            pushed_at=(datetime.fromisoformat(raw["pushed_at"].replace("Z", "+00:00")) if isinstance(raw.get("pushed_at"), str) else None),
         )
 
     async def user_snapshot(self, login: str) -> dict[str, int | str]:

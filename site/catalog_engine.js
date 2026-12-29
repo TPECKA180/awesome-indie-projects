@@ -16,7 +16,7 @@
   const selectedTags = new Set();
   let debounce;
   let startRetry = 0, starting = false;
-  const siteMeta = document.querySelector('meta[name="aip-site-version"]');
+  const siteMeta = document.querySelector?.('meta[name="aip-site-version"]');
   let fileDescriptors = new Map();
   function versionedUrl(value) {
     const url = new URL(value, document.baseURI);
