@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [ctf-tools](https://github.com/zardus/ctf-tools) — Security and Privacy — Some setup scripts for security research tools.
 - [CTF-Writeups](https://github.com/HackThisSite/CTF-Writeups) — Security and Privacy — Things we learned from Capture The Flag hacking competitions we participated in.
 - [CTF-Writeups](https://github.com/0e85dc6eaf/CTF-Writeups) — Security and Privacy — Writeups/solutions
 - [ctf-writeups](https://github.com/mzfr/ctf-writeups) — Security and Privacy — Writeups of Capture The Flag Competitions
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [FastSQLA](https://github.com/hadrien/FastSQLA) — Other Software — Async SQLAlchemy 2.0+ extension for FastAPI with SQLModel support, built-in pagination & more
 - [faux-pas](https://github.com/zalando/faux-pas) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [fbctf](https://github.com/facebookarchive/fbctf) — Security and Privacy — Platform to host Capture the Flag competitions
-- [fd](https://github.com/sharkdp/fd) — Developer Tools — A simple, fast and user-friendly alternative to 'find'

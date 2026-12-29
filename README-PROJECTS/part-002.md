@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [base16-builder](https://github.com/base16-builder/base16-builder) — Other Software — :hammer: Base16 Builder is a nimble command-line tool that generates themes for your favourite programs.
 - [bash-full-of-colors](https://github.com/slomkowski/bash-full-of-colors) — Other Software — Advanced .bashrc and .bash\_profile coming together with colorful output.
 - [bash-git-prompt](https://github.com/magicmonty/bash-git-prompt) — Developer Tools — An informative and fancy bash prompt for Git users
 - [bash-powerline](https://github.com/riobard/bash-powerline) — Developer Tools — Public GitHub software project in Developer Tools.
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [crewAI](https://github.com/crewAIInc/crewAI) — Artificial Intelligence — Framework for orchestrating role-playing, autonomous AI agents. By fostering collaborative intelligence, CrewAI empowers agents to work together seamlessly, tackling complex tasks.
 - [crewai-go](https://github.com/rhgs/crewai-go) — Artificial Intelligence — Orchestration of autonomous, collaborative AI agents in Go — an idiomatic Go port of CrewAI.
 - [CRUDGen](https://github.com/bariskokulu/CRUDGen) — Other Software — Compile-time annotation processor for Spring Boot. Generates predictable REST APIs, DTOs, JSON Patch endpoints, and N+1 safe JPA repositories without runtime reflection.
-- [ctf-tools](https://github.com/zardus/ctf-tools) — Security and Privacy — Some setup scripts for security research tools.

@@ -24,6 +24,7 @@ Generated from `data/catalog/projects.json`.
 - [ai](https://github.com/JoakimCarlsson/ai) — Artificial Intelligence — A Go toolkit for building AI agents and applications across multiple providers. Unified LLM client, agent framework with handoffs, tool calling, streaming, structured output, MCP integration, and cost tracking.
 - [AI Study Companion](https://github.com/ebrahim-ch1334/ai-study-companion) — Education — Offline-first AI study companion that summarizes notes and generates flashcards, quizzes, and spaced-repetition study plans.
 - [ai-gateway](https://github.com/ferro-labs/ai-gateway) — Artificial Intelligence — Unified AI Gateway for 30+ LLMs (OpenAI, Anthropic, Bedrock, Azure etc) with Caching, Guardrails, A/B test & cost controls. Go-native Fastest & Scalable AI Gateway LiteLLM & Kong AI Gateway alternative.
+- [AIGov Core](https://github.com/AIGovDev/aigov-core) — Artificial Intelligence — Self-hosted Rust runtime for structured AI governance evidence, deterministic verdicts and verifiable hash-linked audit exports.
 - [airline](https://github.com/rvesse/airline) — Developer Tools — Java annotation-based framework for parsing Git like command line structures with deep extensibility
 - [AlexNet3D](https://github.com/denti/AlexNet3D) — Artificial Intelligence — This is implementation of AlexNet(2012) with 3D Convolution on TensorFlow (AlexNet 3D).
 - [alf](https://github.com/psyrendust/alf) — Libraries and Frameworks — Alf is an out of this world super fast and configurable framework for zsh; it's modeled after Prezto and Antigen while utilizing Oh My Zsh under the covers; and offers standard defaults, aliases, functions, auto completion, automated update
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [barf-project](https://github.com/programa-stic/barf-project) — Libraries and Frameworks — BARF : A multiplatform open source Binary Analysis and Reverse engineering Framework
 - [barohae](https://github.com/lsszz2100/barohae) — Desktop Applications — Windows desktop widget that clicks, types and fills forms by voice or chat using the Claude, GPT or Gemini account you already have.
 - [bartib](https://github.com/nikolassv/bartib) — Developer Tools — A simple timetracker for the command line. It saves a log of all tracked activities as a plaintext file and allows you to create flexible reports.
-- [base16-builder](https://github.com/base16-builder/base16-builder) — Other Software — :hammer: Base16 Builder is a nimble command-line tool that generates themes for your favourite programs.

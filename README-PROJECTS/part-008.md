@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [padding-oracle-attacker](https://github.com/KishanBagaria/padding-oracle-attacker) — Security and Privacy — 🔓 CLI tool and library to execute padding oracle attacks easily, with support for concurrent network requests and an elegant UI.
 - [PAF](https://github.com/ClusterLabs/PAF) — Data and Databases — PostgreSQL Automatic Failover: High-Availibility for Postgres, based on Pacemaker and Corosync.
 - [palantir-java-format](https://github.com/palantir/palantir-java-format) — Other Software — A modern, lambda-friendly, 120 character Java formatter.
 - [Paper2Agent](https://github.com/jmiao24/Paper2Agent) — Artificial Intelligence — Paper2Agent is a multi-agent AI system that automatically transforms research papers into interactive AI agents.
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [repmgr](https://github.com/EnterpriseDB/repmgr) — Data and Databases — A lightweight replication manager for PostgreSQL (Postgres)
 - [requery](https://github.com/requery/requery) — Data and Databases — requery - modern SQL based query & persistence for Java / Kotlin / Android
 - [resh](https://github.com/curusarn/resh) — Desktop Applications — RESH ❯❯ Contextual shell history for zsh and bash
-- [restoredrill](https://github.com/ahmadpiran/restoredrill) — Data and Databases — Proves your PostgreSQL and MySQL backups actually restore, before you find out the hard way.

@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [gpt-code-ui](https://github.com/ricklamers/gpt-code-ui) — Design — An open source implementation of OpenAI's ChatGPT Code interpreter
 - [gpu-shield](https://github.com/TPECKA180/gpu-shield) — Other Software — Windows GPU temperature guard: configurable shutdown threshold, system tray and recommendations for 20 popular GPUs.
 - [gql](https://github.com/deno-libs/gql) — Other Software — ☁ Universal GraphQL HTTP middleware for Deno and Bun
 - [gqloom](https://github.com/modevol-com/gqloom) — Other Software — Weave GraphQL schema and resolvers using runtime types in TypeScript/JavaScript
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [javaparser](https://github.com/javaparser/javaparser) — Other Software — Public GitHub software project in Other Software.
 - [javascript-action](https://github.com/actions/javascript-action) — Productivity — Create a JavaScript Action with tests, linting, workflow, publishing, and versioning
 - [javassist](https://github.com/jboss-javassist/javassist) — Other Software — Java bytecode engineering toolkit
-- [jbock](https://github.com/jbock-java/jbock) — Other Software — Reflectionless command line parser

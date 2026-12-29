@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [jbock](https://github.com/jbock-java/jbock) — Other Software — Reflectionless command line parser
 - [jbot](https://github.com/rampatra/jbot) — Other Software — Make Slack and Facebook Bots in Java.
 - [jcommander](https://github.com/cbeust/jcommander) — Libraries and Frameworks — Command line parsing framework for Java
 - [Jctx](https://github.com/Shashwat-Gupta57/Jctx) — Developer Tools — Public GitHub software project in Developer Tools.
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [malgo](https://github.com/gen2brain/malgo) — Multimedia — Mini audio library
 - [Mallette](https://github.com/Colligatio-org/Mallette) — Developer Tools — Offline developer toolbox for Windows. Free, open-source, GPL-3.0.
 - [manifold](https://github.com/manifold-systems/manifold) — Other Software — Public GitHub software project in Other Software.
-- [mapdb](https://github.com/jankotek/mapdb) — Data and Databases — MapDB provides concurrent Maps, Sets and Queues backed by disk storage or off-heap-memory. It is a fast and easy to use embedded Java database engine.

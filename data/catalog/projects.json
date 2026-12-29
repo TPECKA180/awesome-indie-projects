@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T15:57:00Z",
+  "generated_at": "2026-12-29T11:38:24Z",
   "projects": [
     {
       "added_at": "2026-12-06T17:18:47Z",
@@ -68723,6 +68723,87 @@
         "social-media-automation"
       ],
       "url": "https://github.com/Pocketaigc/reddit-automod-precheck-examples"
+    },
+    {
+      "repository_id": 1246441108,
+      "name": "AIGov Core",
+      "url": "https://github.com/AIGovDev/aigov-core",
+      "description": "Self-hosted Rust runtime for structured AI governance evidence, deterministic verdicts and verifiable hash-linked audit exports.",
+      "github_description": "",
+      "category": "Artificial Intelligence",
+      "topics": [
+        "ai-governance",
+        "ai-safety",
+        "audit-runtime",
+        "mcp",
+        "rust"
+      ],
+      "github_topics": [
+        "agent-authorization",
+        "agent-safety",
+        "ai-agents",
+        "ai-audit",
+        "ai-compliance",
+        "ai-governance",
+        "ai-infrastructure",
+        "ai-safety",
+        "append-only-ledger",
+        "audit-runtime",
+        "audit-trail",
+        "governance-runtime",
+        "llmops",
+        "mcp",
+        "mlops",
+        "policy-engine",
+        "python",
+        "runtime-enforcement",
+        "rust",
+        "trustworthy-ai"
+      ],
+      "languages": [
+        "Python",
+        "Rust",
+        "TLA",
+        "Makefile",
+        "Shell",
+        "HTML",
+        "TypeScript",
+        "PLpgSQL",
+        "Dockerfile",
+        "TeX",
+        "Lean",
+        "Go Template"
+      ],
+      "language_bytes": {
+        "Python": 4666882,
+        "Rust": 2136079,
+        "TLA": 30050,
+        "Makefile": 23398,
+        "Shell": 21062,
+        "HTML": 20283,
+        "TypeScript": 13574,
+        "PLpgSQL": 12977,
+        "Dockerfile": 7616,
+        "TeX": 6099,
+        "Lean": 3586,
+        "Go Template": 1039
+      },
+      "stargazers_count": 4,
+      "license": {
+        "spdx_id": "AGPL-3.0",
+        "name": "GNU Affero General Public License v3.0"
+      },
+      "status": "active",
+      "added_at": "2026-12-29T11:38:24Z",
+      "author_user_id": 95243292,
+      "author_login": "MonikaDvorackova",
+      "author_profile_url": "https://github.com/MonikaDvorackova",
+      "owner_id": 317270774,
+      "owner_type": "Organization",
+      "verification_status": "Owner Verified",
+      "full_name": "AIGovDev/aigov-core",
+      "archived": false,
+      "pushed_at": "2026-12-29T10:49:17Z"
     }
   ]
 }

@@ -1,20 +1,20 @@
 {
   "formatVersion": 1,
-  "catalogVersion": "2026-12-27T15:57:00Z",
-  "generatedAt": "2026-12-27T15:57:00Z",
-  "projectCount": 1055,
+  "catalogVersion": "2026-12-29T11:38:24Z",
+  "generatedAt": "2026-12-29T11:38:24Z",
+  "projectCount": 1056,
   "constellationCount": 18,
-  "connectionCount": 2223,
+  "connectionCount": 2226,
   "summary": {
-    "projectCount": 1055,
+    "projectCount": 1056,
     "constellationCount": 18,
-    "connectionCount": 2223,
+    "connectionCount": 2226,
     "minimumDegree": 1,
     "maximumDegree": 5,
-    "averageDegree": 4.214,
+    "averageDegree": 4.216,
     "isolatedCount": 0,
-    "languageBytesCoverage": 985,
-    "starCountCoverage": 1004,
+    "languageBytesCoverage": 986,
+    "starCountCoverage": 1005,
     "topStarCount": 20,
     "missingLanguageBytes": 70,
     "missingStarCounts": 51
@@ -29,7 +29,7 @@
         161.483,
         145.187
       ],
-      "count": 105
+      "count": 106
     },
     {
       "name": "Communication",
@@ -222,37 +222,37 @@
   "files": {
     "stars": {
       "path": "stars.json.gz.b64",
-      "bytes": 106284,
-      "sha256": "3697c5d586d0fd8c0d4a1fbc2ca67190e66b6c5492020bd14ac792c6c6027975",
+      "bytes": 106432,
+      "sha256": "3070d933ce0a79ac54880fc0ef7c7afe66fc855f6d96d9b1df8f6195acafff0c",
       "encoding": "base64+gzip",
-      "uncompressedBytes": 514131
+      "uncompressedBytes": 514714
     },
     "connections": {
       "path": "connections.json.gz.b64",
-      "bytes": 17464,
-      "sha256": "d4a59111e152a77601932f2ec6f1b95a9b97306bce816e9a894ee49072e1dd51",
+      "bytes": 17484,
+      "sha256": "b9151c304b531cd5aa594c5bc3cd0469f5d9f6dca25af14dfcbcd707838c8895",
       "encoding": "base64+gzip",
-      "uncompressedBytes": 37098
+      "uncompressedBytes": 37151
     },
     "history": {
       "path": "history.json",
-      "bytes": 17174,
-      "sha256": "c4d94d8cdb6d47e4e0b6d95bacb8e09da918564f7ecbe6da31491864a6855f9a"
+      "bytes": 18370,
+      "sha256": "717ca73463e90ab0624036ed8cf9b0e97f899c7871938e05276931b4081108e2"
     },
     "catalogIndex": {
       "path": "../catalog/index.json",
       "bytes": 6681,
-      "sha256": "176cd74e30d5eec81009081d958cf1a74a5b0fd52db00e1df120275462753053"
+      "sha256": "58f71695f9d19bf3569bd36e95b82bfd8f8ac8e79846bc18fd7565160cd09aed"
     }
   },
-  "initialDataBytes": 130429,
-  "historySnapshotCount": 6,
+  "initialDataBytes": 130597,
+  "historySnapshotCount": 7,
   "historyAvailableFrom": "2026-12-12",
   "catalogShardCount": 18,
-  "catalogDetailBytes": 2003974,
+  "catalogDetailBytes": 2006255,
   "coordinateRule": "Stable ID/topic/category hash; stars and language weights never affect position.",
   "colorRule": "40% category + 60% byte-weighted GitHub Linguist languages in OKLab; missing byte data is reported and uses category color.",
   "luminosityRule": "Logarithmic GitHub star count; missing counts use minimum visible luminosity and are reported.",
-  "siteBytes": 17581835,
+  "siteBytes": 15412119,
   "siteBudgetState": "ok"
 }
