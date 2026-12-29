@@ -20,11 +20,11 @@ jobs:
       deploy: ${{ steps.prepare.outputs.deploy }}
       version: ${{ steps.prepare.outputs.version }}
     steps:
-      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
           ref: main
           fetch-depth: 1
-      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
         with:
           python-version: '3.12'
       - name: Install runtime dependencies
@@ -57,10 +57,11 @@ jobs:
       - name: Prepare Pages artifact
         if: steps.prepare.outputs.deploy == 'true'
         run: python -m automation.runner pack "$RUNNER_TEMP/aip-site"
-      - uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa
+      - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf
         if: steps.prepare.outputs.deploy == 'true'
         with:
           path: ${{ runner.temp }}/aip-site
+          include-hidden-files: true
   deploy:
     if: needs.prepare.outputs.deploy == 'true'
     needs: prepare
@@ -75,7 +76,7 @@ jobs:
     steps:
       - name: Deploy validated site
         id: deployment
-        uses: actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346
   finalize:
     if: needs.prepare.outputs.deploy == 'true'
     needs: [prepare, deploy]
@@ -85,10 +86,10 @@ jobs:
       contents: write
       issues: write
     steps:
-      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
           ref: main
-      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
         with:
           python-version: '3.12'
       - run: python -m pip install --requirement requirements-cloud.txt
