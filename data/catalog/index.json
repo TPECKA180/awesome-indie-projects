@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T14:59:39Z",
-  "count": 1059,
+  "generated_at": "2026-12-29T17:39:42Z",
+  "count": 1060,
   "shard_size": 500,
   "categories": [
     {
@@ -13,7 +13,7 @@
           "path": "data/catalog/shards/artificial-intelligence-0001.json",
           "count": 106,
           "bytes": 217394,
-          "sha256": "19b8792d348fc9102e73f4fb2515c04b1be874e5b9d366889a35aa67416f8840"
+          "sha256": "42a7111f8876fd7ba07e0a675b3337a73cc03950a89447ded4cdf13ae48047e4"
         }
       ]
     },
@@ -26,7 +26,7 @@
           "path": "data/catalog/shards/business-and-finance-0001.json",
           "count": 1,
           "bytes": 1692,
-          "sha256": "33e0d8f64290f441b36fbb593ef68e6afab68326d4fae3ba4f133b7589fca13c"
+          "sha256": "d7df8a8d5ee92ab26c684bb527d200153889ade715eaeeeb1e66316964e2df10"
         }
       ]
     },
@@ -39,7 +39,7 @@
           "path": "data/catalog/shards/communication-0001.json",
           "count": 1,
           "bytes": 2126,
-          "sha256": "8438f83507e58107d4d8cbac636b2eba734b303c8445244ef5747d375e1c98ae"
+          "sha256": "4f5da01cb2197452924f2e3edf98c3f6c5940833324da05c8d52306a7247eb82"
         }
       ]
     },
@@ -52,7 +52,7 @@
           "path": "data/catalog/shards/data-and-databases-0001.json",
           "count": 97,
           "bytes": 207438,
-          "sha256": "854d32dff3df2fe882bac7f005a691ac4bdc96805ede5e082b7699190ad3ce41"
+          "sha256": "c4127ca11c8082a585e8037d1e6e2f6a11a880898a5ae0d6c918d7ca023f18bf"
         }
       ]
     },
@@ -65,7 +65,7 @@
           "path": "data/catalog/shards/design-0001.json",
           "count": 9,
           "bytes": 16356,
-          "sha256": "63785e6818c9c3ccd4e3ed11f09c6d99e152267e459252a4f912bef4969c8606"
+          "sha256": "e01f5f25dbf0f949b04e301bd5a558ffaf2efe146630870833f9f7855a8a8890"
         }
       ]
     },
@@ -78,7 +78,7 @@
           "path": "data/catalog/shards/desktop-applications-0001.json",
           "count": 23,
           "bytes": 46057,
-          "sha256": "490440327649bf694e03789413f57a1e2defbd8b3bf12b39809ce60cdd2744a6"
+          "sha256": "78c10c9dc830d1c3ac069b5673527cc250b13f84d2ffa9d9e46a83f345b59e99"
         }
       ]
     },
@@ -91,7 +91,7 @@
           "path": "data/catalog/shards/developer-tools-0001.json",
           "count": 131,
           "bytes": 242707,
-          "sha256": "7b21e8d8ca3864eed52936a538c35ebba55e362493f4cb4f7e3ee4818292b64b"
+          "sha256": "da885d785d0d4879cbd4affadbe59302c188de8c179c3964210dd7bf50bda734"
         }
       ]
     },
@@ -104,20 +104,20 @@
           "path": "data/catalog/shards/education-0001.json",
           "count": 6,
           "bytes": 10328,
-          "sha256": "a96bc74815c8686f9c19e37498279199736d3d34925d848e22612139aa082a0c"
+          "sha256": "1340e05a62fa812b95401a1c2d9b85409f44d5b1536b4fdf07941232b4d0aadb"
         }
       ]
     },
     {
       "category": "Games",
       "slug": "games",
-      "count": 22,
+      "count": 23,
       "shards": [
         {
           "path": "data/catalog/shards/games-0001.json",
-          "count": 22,
-          "bytes": 40950,
-          "sha256": "94948d5baa2bd34c234b8f407c49fa7589553c3e808d7d87f6c52d3519d4cc5c"
+          "count": 23,
+          "bytes": 42470,
+          "sha256": "1de2f716b17ed37aaa79474f784e64a7841e834508d369e5ec6d54ef48c83b72"
         }
       ]
     },
@@ -130,7 +130,7 @@
           "path": "data/catalog/shards/hardware-and-embedded-0001.json",
           "count": 6,
           "bytes": 10652,
-          "sha256": "39c4b3de571f4b7ed0b2d42502d5cc8fe4818ff3f50dc2c49c99e77aba14ab97"
+          "sha256": "9b15fe112e499220721e61404b96e310f38f7698be80e7e263a06692affb65b4"
         }
       ]
     },
@@ -143,7 +143,7 @@
           "path": "data/catalog/shards/libraries-and-frameworks-0001.json",
           "count": 132,
           "bytes": 251049,
-          "sha256": "e06b03dbacfe43729a73f61dcc18a89f5d014074bfe89421a3b4a8667baeaacf"
+          "sha256": "138ecb7516027536124ecc3abae607e6a8cd9c12d8b8b67887491f5440fcbc6a"
         }
       ]
     },
@@ -162,7 +162,7 @@
           "path": "data/catalog/shards/mobile-applications-0001.json",
           "count": 51,
           "bytes": 100094,
-          "sha256": "5715f071ccebcb32957fca959ca1b1938b46563036423da40e7e0ea1292ce090"
+          "sha256": "09a991a6e668a86dc7669a2b432a6c2ae7a4bf1b47912d07b109cbc533b24f09"
         }
       ]
     },
@@ -175,7 +175,7 @@
           "path": "data/catalog/shards/multimedia-0001.json",
           "count": 14,
           "bytes": 24345,
-          "sha256": "0d296000fcba47645b2a8cb7f3ff56549cb1139f1662b46e06b84067fd2e9e1d"
+          "sha256": "64d0200a956a3433bd8b62df1ad9218fbf864e907224b8122754a0b04f5e4f9e"
         }
       ]
     },
@@ -188,7 +188,7 @@
           "path": "data/catalog/shards/operating-systems-0001.json",
           "count": 4,
           "bytes": 6845,
-          "sha256": "779a81cc17b1a4798b256a3408f84706dbc104844957bded13d60ebdfc344598"
+          "sha256": "d23bcbd87729a7edf5128f0f7f4b836bc87ac1aa999d8a67a0df23d06fa18c08"
         }
       ]
     },
@@ -201,7 +201,7 @@
           "path": "data/catalog/shards/other-software-0001.json",
           "count": 341,
           "bytes": 609036,
-          "sha256": "32d0f38dda698892147fd29a027f5f810d8b63dd845d4bea8b8164659f8cab4a"
+          "sha256": "807947c0dfd08730c993e2e326cfdd86968dbf240f09341fe4d462413e035148"
         }
       ]
     },
@@ -214,7 +214,7 @@
           "path": "data/catalog/shards/productivity-0001.json",
           "count": 18,
           "bytes": 32021,
-          "sha256": "adec1981167c089cb55bf38298d527375fb3210d1fd4ccd6874736cb33eccee8"
+          "sha256": "51d61b9db85be2427b824416d7b3afb4a8745d94d0cd08922ad912219a52ed8f"
         }
       ]
     },
@@ -227,7 +227,7 @@
           "path": "data/catalog/shards/science-0001.json",
           "count": 2,
           "bytes": 4735,
-          "sha256": "9ede69daacb4fe48d27d4148afd71f9953b1724c4556209f0cb64871929d9c00"
+          "sha256": "4542ab9d4ed49964e5acc683be8660c889b7c4f1fdca50c1dba7490aca750605"
         }
       ]
     },
@@ -240,7 +240,7 @@
           "path": "data/catalog/shards/security-and-privacy-0001.json",
           "count": 60,
           "bytes": 120865,
-          "sha256": "a65bcff4ea9a1097fbde9fe5ac42a07294a32bafbd90cf45ae9325f382f4e0ad"
+          "sha256": "9704fa3ac992a2490b4d7913a741af74a39ad0b2e0189cc917c66f365cbadb3e"
         }
       ]
     },
@@ -253,7 +253,7 @@
           "path": "data/catalog/shards/web-applications-0001.json",
           "count": 35,
           "bytes": 66541,
-          "sha256": "0de43caa190ed65ef2207999cfe39c39cffa553827349cdc4fb512455ca66323"
+          "sha256": "e4966729f8aa7234cbd1c9688e8dedaeb7e7eec6da5ed843671e758b86d47859"
         }
       ]
     }

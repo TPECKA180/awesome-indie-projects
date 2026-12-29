@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T14:59:39Z",
+  "generated_at": "2026-12-29T17:39:42Z",
   "projects": [
     {
       "added_at": "2026-12-06T17:18:47Z",
@@ -68951,6 +68951,52 @@
       },
       "archived": false,
       "pushed_at": "2026-12-29T12:43:22Z"
+    },
+    {
+      "repository_id": 1515516597,
+      "name": "SUMBI — The Breath of Jeju",
+      "url": "https://github.com/lsszz2100/sumbi-haenyeo-jeju",
+      "description": "Single-file 3D freediving game about Korea's Jeju haenyeo: one breath per dive, pry abalone and sea urchins from a basalt reef and surface in the golden breath zone.",
+      "github_description": "",
+      "category": "Games",
+      "topics": [
+        "freediving",
+        "haenyeo",
+        "jeju",
+        "threejs",
+        "webgl"
+      ],
+      "github_topics": [
+        "freediving",
+        "haenyeo",
+        "jeju",
+        "threejs",
+        "webaudio",
+        "webgl"
+      ],
+      "languages": [
+        "HTML",
+        "JavaScript",
+        "Python"
+      ],
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License"
+      },
+      "status": "active",
+      "added_at": "2026-12-29T17:39:42Z",
+      "author_user_id": 31720566,
+      "author_login": "lsszz2100",
+      "author_profile_url": "https://github.com/lsszz2100",
+      "verification_status": "Owner Verified",
+      "stargazers_count": 0,
+      "language_bytes": {
+        "HTML": 1065656,
+        "JavaScript": 107694,
+        "Python": 28550
+      },
+      "archived": false,
+      "pushed_at": "2026-12-28T18:45:07Z"
     }
   ]
 }

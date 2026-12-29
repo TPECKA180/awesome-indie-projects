@@ -19,6 +19,7 @@ Generated from `data/catalog/projects.json`.
 - [storm](https://github.com/stanford-oval/storm) — Artificial Intelligence — An LLM-powered knowledge curation system that researches a topic and generates a full-length report with citations.
 - [StudyCloud Assistant](https://github.com/ebrahim-ch1334/studycloud-assistant) — Education — A Python student study planner and spaced-repetition flashcard app with AWS deployment architecture documentation.
 - [Sudocabulary](https://github.com/badarsh2/Sudocabulary) — Other Software — Vocabulary on your terminal
+- [SUMBI — The Breath of Jeju](https://github.com/lsszz2100/sumbi-haenyeo-jeju) — Games — Single-file 3D freediving game about Korea's Jeju haenyeo: one breath per dive, pry abalone and sea urchins from a basalt reef and surface in the golden breath zone.
 - [super\_lazy.nvim](https://github.com/cosmicbuffalo/super_lazy.nvim) — Other Software — Extension for lazy.nvim to enable management of multiple lockfiles across multiple configuration repos
 - [supercov](https://github.com/supercorp-ai/supercov) — Security and Privacy — Free, open-source coverage for coding agents: finds the lines your tests miss, per test, with branch and MC/DC
 - [svelte-apollo](https://github.com/timhall/svelte-apollo) — Other Software — Svelte integration for Apollo GraphQL
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [uSockets](https://github.com/uNetworking/uSockets) — Other Software — Miniscule cross-platform eventing, networking & crypto for async applications
 - [usql](https://github.com/xo/usql) — Data and Databases — Universal command-line interface for SQL databases
 - [uWebSockets](https://github.com/uNetworking/uWebSockets) — Web Applications — Simple, secure & standards compliant web server for the most demanding of applications
-- [v](https://github.com/rupa/v) — Other Software — z for vim
