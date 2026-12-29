@@ -489,6 +489,8 @@ def pack(destination):
         if not path.is_file() or path.is_symlink() or not path.resolve().is_relative_to(ROOT):
             continue
         relative = path.relative_to(ROOT).as_posix()
+        if relative == "data/catalog/shards/README.md":
+            continue
         if path.suffix.lower() not in {".html", ".json", ".b64", ".css", ".js", ".svg", ".xml", ".txt"} and relative != ".nojekyll":
             raise ValueError("Unexpected file in site artifact: " + relative)
         if relative in SITE_FILES or re.fullmatch(r"sitemap(?:-[0-9]+)?\.xml", relative) or relative.startswith(SITE_ROOTS):

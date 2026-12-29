@@ -217,3 +217,19 @@ def test_pending_snapshot_is_recovered_only_from_our_bot():
     assert asyncio.run(runner.pending_comment_state(Client(), {**issue, "body": "edited"})) == (42, False)
     comment["user"]["login"] = "someone-else"
     assert asyncio.run(runner.pending_comment_state(Client(), issue)) == (None, False)
+
+
+def test_pack_preserves_public_verification_and_skips_catalog_documentation(monkeypatch, tmp_path):
+    root = tmp_path / "source"
+    root.mkdir()
+    monkeypatch.setattr(runner, "ROOT", root)
+    for name in ("index.html", "googlef60a21260a2901bd.html", "data/catalog/shards/README.md",
+                 "data/catalog/shards/example.json"):
+        path = root / name
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text("test", encoding="utf-8")
+    destination = tmp_path / "site"
+    runner.pack(destination)
+    assert (destination / "googlef60a21260a2901bd.html").is_file()
+    assert (destination / "data/catalog/shards/example.json").is_file()
+    assert not (destination / "data/catalog/shards/README.md").exists()
