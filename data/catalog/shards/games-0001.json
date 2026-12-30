@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T17:39:42Z",
+  "generated_at": "2026-12-30T03:29:12Z",
   "category": "Games",
   "offset": 0,
-  "count": 23,
+  "count": 24,
   "projects": [
     {
       "repository_id": 161929146,
@@ -664,6 +664,79 @@
         "discovered_at": "2026-12-05T15:37:49Z",
         "classification_version": "1.1.0"
       }
+    },
+    {
+      "repository_id": 1511644079,
+      "name": "Keypad Era",
+      "url": "https://github.com/xianliflc/java_port_games",
+      "description": "Unofficial ports of old Java phone games with original assets, fixes and new content, playable in the browser. More languages are planned.",
+      "github_description": "",
+      "category": "Games",
+      "topics": [
+        "game-port",
+        "godot",
+        "j2me",
+        "retrogaming",
+        "web-games"
+      ],
+      "github_topics": [
+        "browser-game",
+        "fan-port",
+        "feature-phone",
+        "game-port",
+        "game-ports",
+        "game-preservation",
+        "game-remake",
+        "godot",
+        "godot-game",
+        "html5-games",
+        "j2me",
+        "j2me-games",
+        "j2me-port",
+        "java-games",
+        "java-me",
+        "retro-games",
+        "retrogaming",
+        "rpg-game",
+        "unofficial-port",
+        "web-games"
+      ],
+      "aip_tags": [
+        "game-port",
+        "godot",
+        "j2me",
+        "retrogaming",
+        "web-games"
+      ],
+      "languages": [
+        "CSS",
+        "HTML",
+        "JavaScript",
+        "Python"
+      ],
+      "license": {
+        "spdx_id": "Unknown",
+        "name": "Unknown"
+      },
+      "status": "active",
+      "added_at": "2026-12-30T03:29:12Z",
+      "author_user_id": 7773105,
+      "author_login": "xianliflc",
+      "author_profile_url": "https://github.com/xianliflc",
+      "stargazers_count": 1,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "Python": 89993,
+        "JavaScript": 34735,
+        "CSS": 29806,
+        "HTML": 15904
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": null,
+      "pushed_at": "2026-12-30T01:01:28Z",
+      "verification_status": "Owner Verified"
     },
     {
       "repository_id": 1179890264,

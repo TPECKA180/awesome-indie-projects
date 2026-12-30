@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [malgo](https://github.com/gen2brain/malgo) — Multimedia — Mini audio library
 - [Mallette](https://github.com/Colligatio-org/Mallette) — Developer Tools — Offline developer toolbox for Windows. Free, open-source, GPL-3.0.
 - [manifold](https://github.com/manifold-systems/manifold) — Other Software — Public GitHub software project in Other Software.
 - [mapdb](https://github.com/jankotek/mapdb) — Data and Databases — MapDB provides concurrent Maps, Sets and Queues backed by disk storage or off-heap-memory. It is a fast and easy to use embedded Java database engine.
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [openwhisk](https://github.com/apache/openwhisk) — Other Software — Apache OpenWhisk is an open source serverless cloud platform
 - [orca-q](https://github.com/cin12211/orca-q) — Data and Databases — The open source \| Next Generation database editor
 - [otellix](https://github.com/oluwajubelo1/otellix) — Artificial Intelligence — OpenTelemetry-native LLM cost tracking, per-user budgets and prompt analytics for Go, with a Laravel Go package and Gin, Echo and Fiber middleware.
-- [oto](https://github.com/ebitengine/oto) — Multimedia — ♪ A low-level library to play sound on multiple platforms ♪

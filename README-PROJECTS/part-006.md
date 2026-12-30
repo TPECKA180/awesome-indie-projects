@@ -50,6 +50,7 @@ Generated from `data/catalog/projects.json`.
 - [keen-code](https://github.com/mochow13/keen-code) — Other Software — A context-aware terminal-based coding agent written in Go. Supports multiple-providers, MCPs, Subagents, Agent Skills, controllable tool output retention, hashline edits, and more.
 - [keeweb](https://github.com/keeweb/keeweb) — Security and Privacy — Free cross-platform password manager compatible with KeePass
 - [keto](https://github.com/ory/keto) — Libraries and Frameworks — The most scalable and customizable permission server on the market. Fix your slow or broken permission system with Google's proven "Zanzibar" approach. Supports ACL, RBAC, and more. Written in Go, cloud native, headless, API-first. Availabl
+- [Keypad Era](https://github.com/xianliflc/java_port_games) — Games — Unofficial ports of old Java phone games with original assets, fixes and new content, playable in the browser. More languages are planned.
 - [kitql](https://github.com/jycouet/kitql) — Other Software — A set of standalone tools to SpeedRun WebApps!
 - [klakk-downloads](https://github.com/levindong2026/klakk-downloads) — Desktop Applications — Official Klakk keyboard sound app downloads for Windows and macOS, setup guides and checksums.
 - [Knight Chess Helper](https://github.com/physicalaff/Knight-Chess-Helper) — Games — An open-source Chromium extension for reviewing finished chess games and practicing against computer opponents with Stockfish running in the browser.
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [macaca](https://github.com/alibaba/macaca) — Mobile Applications — Automation solution for multi-platform. 多端自动化解决方案
 - [mackup](https://github.com/lra/mackup) — Other Software — Backup and keep your application settings in sync.
 - [Maker](https://github.com/cojen/Maker) — Other Software — Cojen/Maker is a lightweight, full-featured, low-level dynamic Java class generator designed for ease of use.
-- [malgo](https://github.com/gen2brain/malgo) — Multimedia — Mini audio library

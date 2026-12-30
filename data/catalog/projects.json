@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T17:39:42Z",
+  "generated_at": "2026-12-30T03:29:12Z",
   "projects": [
     {
       "added_at": "2026-12-06T17:18:47Z",
@@ -68997,6 +68997,68 @@
       },
       "archived": false,
       "pushed_at": "2026-12-28T18:45:07Z"
+    },
+    {
+      "repository_id": 1511644079,
+      "name": "Keypad Era",
+      "url": "https://github.com/xianliflc/java_port_games",
+      "description": "Unofficial ports of old Java phone games with original assets, fixes and new content, playable in the browser. More languages are planned.",
+      "github_description": "",
+      "category": "Games",
+      "topics": [
+        "game-port",
+        "godot",
+        "j2me",
+        "retrogaming",
+        "web-games"
+      ],
+      "github_topics": [
+        "browser-game",
+        "fan-port",
+        "feature-phone",
+        "game-port",
+        "game-ports",
+        "game-preservation",
+        "game-remake",
+        "godot",
+        "godot-game",
+        "html5-games",
+        "j2me",
+        "j2me-games",
+        "j2me-port",
+        "java-games",
+        "java-me",
+        "retro-games",
+        "retrogaming",
+        "rpg-game",
+        "unofficial-port",
+        "web-games"
+      ],
+      "languages": [
+        "CSS",
+        "HTML",
+        "JavaScript",
+        "Python"
+      ],
+      "license": {
+        "spdx_id": null,
+        "name": null
+      },
+      "status": "active",
+      "added_at": "2026-12-30T03:29:12Z",
+      "author_user_id": 7773105,
+      "author_login": "xianliflc",
+      "author_profile_url": "https://github.com/xianliflc",
+      "verification_status": "Owner Verified",
+      "stargazers_count": 1,
+      "language_bytes": {
+        "Python": 89993,
+        "JavaScript": 34735,
+        "CSS": 29806,
+        "HTML": 15904
+      },
+      "archived": false,
+      "pushed_at": "2026-12-30T01:01:28Z"
     }
   ]
 }

@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [oto](https://github.com/ebitengine/oto) — Multimedia — ♪ A low-level library to play sound on multiple platforms ♪
 - [otp](https://github.com/erlang/otp) — Other Software — Erlang/OTP
 - [owner](https://github.com/matteobaccan/owner) — Other Software — Get rid of the boilerplate code in properties based configuration.
 - [padding-oracle-attacker](https://github.com/KishanBagaria/padding-oracle-attacker) — Security and Privacy — 🔓 CLI tool and library to execute padding oracle attacks easily, with support for concurrent network requests and an elegant UI.
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [relay](https://github.com/meta/relay) — Data and Databases — Relay is a JavaScript framework for building data-driven React applications.
 - [releaserun-cli](https://github.com/Releaserun/releaserun-cli) — Security and Privacy — CLI tool that scans dependency files for EOL status, CVE risk, and health grade
 - [remap](https://github.com/remondis-it/remap) — Libraries and Frameworks — A declarative mapping library to simplify testable object mappings.
-- [repmgr](https://github.com/EnterpriseDB/repmgr) — Data and Databases — A lightweight replication manager for PostgreSQL (Postgres)

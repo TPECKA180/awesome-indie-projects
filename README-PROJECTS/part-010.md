@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [sqlmap](https://github.com/sqlmapproject/sqlmap) — Data and Databases — Automatic SQL injection and database takeover tool
 - [squix](https://github.com/eduardofuncao/squix) — Data and Databases — A CLI tool for managing and executing SQL queries across multiple databases. Written in Go, made beautiful with BubbleTea
 - [SRGAN](https://github.com/tensorlayer/SRGAN) — Artificial Intelligence — Photo-Realistic Single Image Super-Resolution Using a Generative Adversarial Network
 - [sshfs](https://github.com/osxfuse/sshfs) — Other Software — File system based on the SSH File Transfer Protocol
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [use-omz](https://github.com/getantidote/use-omz) — Other Software — A plugin to make using Oh-My-Zsh with antidote seamless
 - [uSockets](https://github.com/uNetworking/uSockets) — Other Software — Miniscule cross-platform eventing, networking & crypto for async applications
 - [usql](https://github.com/xo/usql) — Data and Databases — Universal command-line interface for SQL databases
-- [uWebSockets](https://github.com/uNetworking/uWebSockets) — Web Applications — Simple, secure & standards compliant web server for the most demanding of applications

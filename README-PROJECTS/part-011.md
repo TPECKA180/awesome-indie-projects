@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [uWebSockets](https://github.com/uNetworking/uWebSockets) — Web Applications — Simple, secure & standards compliant web server for the most demanding of applications
 - [v](https://github.com/rupa/v) — Other Software — z for vim
 - [v0lt](https://github.com/P1kachu/v0lt) — Security and Privacy — Security CTF Toolkit (Not maintained anymore)
 - [veewee](https://github.com/jedi4ever/veewee) — Other Software — Easing the building of vagrant boxes
