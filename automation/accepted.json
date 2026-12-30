@@ -70,7 +70,8 @@
       "owner_id": 4253551,
       "body_sha256": "3eaa82b859d6344abe22724e14bccffefdfe990aed7d912a57747740d9683603",
       "day": "2026-12-30",
-      "version": "735bfed9fa4bdcc22c0dd0412dbd5c4f5fe6d30d4742ecf13975f81ee50b73d1"
+      "version": "735bfed9fa4bdcc22c0dd0412dbd5c4f5fe6d30d4742ecf13975f81ee50b73d1",
+      "completed": true
     }
   ]
 }
