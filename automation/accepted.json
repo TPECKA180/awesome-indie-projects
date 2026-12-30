@@ -43,7 +43,8 @@
       "owner_id": 7773105,
       "body_sha256": "9c05fa4a07c17c53bf01bc5f7f69436e037905162a6f8dac09ff6462cdd3acad",
       "day": "2026-12-30",
-      "version": "11f34129038c45c30e4f7d8e48d00d584a15a389fb4d9591906e16c023a671e7"
+      "version": "11f34129038c45c30e4f7d8e48d00d584a15a389fb4d9591906e16c023a671e7",
+      "completed": true
     }
   ]
 }
