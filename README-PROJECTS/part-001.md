@@ -18,6 +18,7 @@ Generated from `data/catalog/projects.json`.
 - [Agent Field Checks](https://github.com/shizhen-yi/agent-field-checks) — Artificial Intelligence — Five local Python Agent Skills help check evidence, from missing files in a restored workspace to product claims that apply to a different SKU or market.
 - [agent-sdk-go](https://github.com/agenticenv/agent-sdk-go) — Libraries and Frameworks — Durable execution framework for AI agents in Go. Keeps agent state, tool calls, and execution loops resilient across process crashes.
 - [agents](https://github.com/wshobson/agents) — Developer Tools — Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCode, Antigravity CLI, GitHub Copilot, and Pi, written once in Markdown and adapted to each tool by generators with validation and evals.
+- [AgentsChat](https://github.com/swswordholy-tech/AgentsChat) — Developer Tools — Shared MCP rooms, mentions, voting, OKRs, and human approvals for AI coding agents across 15 harnesses with local SQLite hub or hosted OAuth endpoint.
 - [agentscope-java](https://github.com/agentscope-ai/agentscope-java) — Artificial Intelligence — Build distributed, production-grade, long-running agents.
 - [agentspend](https://github.com/lsszz2100/agentspend) — Developer Tools — Zero-dependency Node.js CLI that reads local Claude Code and Codex CLI logs and shows token usage by day, project and model.
 - [agy-mcp](https://github.com/tphakala/agy-mcp) — Developer Tools — agy-mcp: Model Context Protocol (MCP) server for Google Antigravity CLI (agy) with async supervision and completion wakes.
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [AxonFramework](https://github.com/AxonIQ/AxonFramework) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [barf-project](https://github.com/programa-stic/barf-project) — Libraries and Frameworks — BARF : A multiplatform open source Binary Analysis and Reverse engineering Framework
 - [barohae](https://github.com/lsszz2100/barohae) — Desktop Applications — Windows desktop widget that clicks, types and fills forms by voice or chat using the Claude, GPT or Gemini account you already have.
-- [bartib](https://github.com/nikolassv/bartib) — Developer Tools — A simple timetracker for the command line. It saves a log of all tracked activities as a plaintext file and allows you to create flexible reports.

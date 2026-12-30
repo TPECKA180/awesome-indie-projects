@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [usql](https://github.com/xo/usql) — Data and Databases — Universal command-line interface for SQL databases
 - [uWebSockets](https://github.com/uNetworking/uWebSockets) — Web Applications — Simple, secure & standards compliant web server for the most demanding of applications
 - [v](https://github.com/rupa/v) — Other Software — z for vim
 - [v0lt](https://github.com/P1kachu/v0lt) — Security and Privacy — Security CTF Toolkit (Not maintained anymore)

@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [goto](https://github.com/iridakos/goto) — Productivity — Alias and navigate to directories with tab completion in Linux
 - [governator](https://github.com/Netflix/governator) — Libraries and Frameworks — Governator is a library of extensions and utilities that enhance Google Guice to provide: classpath scanning and automatic binding, lifecycle management, configuration to field mapping, field validation and parallelized object warmup.
 - [gpt-code-ui](https://github.com/ricklamers/gpt-code-ui) — Design — An open source implementation of OpenAI's ChatGPT Code interpreter
 - [gpu-shield](https://github.com/TPECKA180/gpu-shield) — Other Software — Windows GPU temperature guard: configurable shutdown threshold, system tray and recommendations for 20 popular GPUs.
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [Javadoc-publisher.yml](https://github.com/MathieuSoysal/Javadoc-publisher.yml) — Other Software — Generate Javadoc from your maven/gradle project and deploy it with GitHub Page.
 - [javageci](https://github.com/verhas/javageci) — Libraries and Frameworks — Java Code Generation Framework
 - [javaparser](https://github.com/javaparser/javaparser) — Other Software — Public GitHub software project in Other Software.
-- [javascript-action](https://github.com/actions/javascript-action) — Productivity — Create a JavaScript Action with tests, linting, workflow, publishing, and versioning

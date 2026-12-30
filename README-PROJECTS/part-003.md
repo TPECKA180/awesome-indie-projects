@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [CRUDGen](https://github.com/bariskokulu/CRUDGen) — Other Software — Compile-time annotation processor for Spring Boot. Generates predictable REST APIs, DTOs, JSON Patch endpoints, and N+1 safe JPA repositories without runtime reflection.
 - [ctf-tools](https://github.com/zardus/ctf-tools) — Security and Privacy — Some setup scripts for security research tools.
 - [CTF-Writeups](https://github.com/HackThisSite/CTF-Writeups) — Security and Privacy — Things we learned from Capture The Flag hacking competitions we participated in.
 - [CTF-Writeups](https://github.com/0e85dc6eaf/CTF-Writeups) — Security and Privacy — Writeups/solutions
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [FastAPIwee](https://github.com/Ignisor/FastAPIwee) — Other Software — FastAPI + PeeWee = \<3
 - [FastCSV](https://github.com/osiegmar/FastCSV) — Libraries and Frameworks — Fast, lightweight, and RFC 4180 compliant CSV library for Java. Zero dependencies, ~90 KiB. Trusted by Apache NiFi, JUnit, and Neo4j.
 - [FastSQLA](https://github.com/hadrien/FastSQLA) — Other Software — Async SQLAlchemy 2.0+ extension for FastAPI with SQLModel support, built-in pagination & more
-- [faux-pas](https://github.com/zalando/faux-pas) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.

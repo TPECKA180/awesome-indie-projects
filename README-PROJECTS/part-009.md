@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [remap](https://github.com/remondis-it/remap) — Libraries and Frameworks — A declarative mapping library to simplify testable object mappings.
 - [repmgr](https://github.com/EnterpriseDB/repmgr) — Data and Databases — A lightweight replication manager for PostgreSQL (Postgres)
 - [requery](https://github.com/requery/requery) — Data and Databases — requery - modern SQL based query & persistence for Java / Kotlin / Android
 - [resh](https://github.com/curusarn/resh) — Desktop Applications — RESH ❯❯ Contextual shell history for zsh and bash
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [spring-data-jpa-mongodb-expressions](https://github.com/mhewedy/spring-data-jpa-mongodb-expressions) — Data and Databases — Use the MongoDB query language to query your relational database, typically from frontend.
 - [sqladmin](https://github.com/smithyhq/sqladmin) — Web Applications — SQLAlchemy Admin for FastAPI and Starlette
 - [sqlectron](https://github.com/sqlectron/sqlectron) — Data and Databases — A simple and lightweight SQL client desktop with cross database and platform support.
-- [sqlline](https://github.com/julianhyde/sqlline) — Data and Databases — Shell for issuing SQL to relational databases via JDBC

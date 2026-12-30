@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [javascript-action](https://github.com/actions/javascript-action) — Productivity — Create a JavaScript Action with tests, linting, workflow, publishing, and versioning
 - [javassist](https://github.com/jboss-javassist/javassist) — Other Software — Java bytecode engineering toolkit
 - [jbock](https://github.com/jbock-java/jbock) — Other Software — Reflectionless command line parser
 - [jbot](https://github.com/rampatra/jbot) — Other Software — Make Slack and Facebook Bots in Java.
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [lura](https://github.com/luraproject/lura) — Libraries and Frameworks — Ultra performant API Gateway with middlewares. A project hosted at The Linux Foundation
 - [macaca](https://github.com/alibaba/macaca) — Mobile Applications — Automation solution for multi-platform. 多端自动化解决方案
 - [mackup](https://github.com/lra/mackup) — Other Software — Backup and keep your application settings in sync.
-- [Maker](https://github.com/cojen/Maker) — Other Software — Cojen/Maker is a lightweight, full-featured, low-level dynamic Java class generator designed for ease of use.

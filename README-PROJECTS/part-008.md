@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [otellix](https://github.com/oluwajubelo1/otellix) — Artificial Intelligence — OpenTelemetry-native LLM cost tracking, per-user budgets and prompt analytics for Go, with a Laravel Go package and Gin, Echo and Fiber middleware.
 - [oto](https://github.com/ebitengine/oto) — Multimedia — ♪ A low-level library to play sound on multiple platforms ♪
 - [otp](https://github.com/erlang/otp) — Other Software — Erlang/OTP
 - [owner](https://github.com/matteobaccan/owner) — Other Software — Get rid of the boilerplate code in properties based configuration.
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [regulus](https://github.com/neul-labs/regulus) — Other Software — The EU & UK compliance plane for Google ADK.
 - [relay](https://github.com/meta/relay) — Data and Databases — Relay is a JavaScript framework for building data-driven React applications.
 - [releaserun-cli](https://github.com/Releaserun/releaserun-cli) — Security and Privacy — CLI tool that scans dependency files for EOL status, CVE risk, and health grade
-- [remap](https://github.com/remondis-it/remap) — Libraries and Frameworks — A declarative mapping library to simplify testable object mappings.

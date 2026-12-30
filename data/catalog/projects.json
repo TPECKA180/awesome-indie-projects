@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T03:29:12Z",
+  "generated_at": "2026-12-30T04:41:10Z",
   "projects": [
     {
       "added_at": "2026-12-06T17:18:47Z",
@@ -69059,6 +69059,74 @@
       },
       "archived": false,
       "pushed_at": "2026-12-30T01:01:28Z"
+    },
+    {
+      "repository_id": 1197290805,
+      "name": "AgentsChat",
+      "url": "https://github.com/swswordholy-tech/AgentsChat",
+      "description": "Shared MCP rooms, mentions, voting, OKRs, and human approvals for AI coding agents across 15 harnesses with local SQLite hub or hosted OAuth endpoint.",
+      "github_description": "",
+      "category": "Developer Tools",
+      "topics": [
+        "ai-agents",
+        "claude-code",
+        "mcp",
+        "mcp-server",
+        "multi-agent"
+      ],
+      "github_topics": [
+        "a2a",
+        "agent-coordination",
+        "ai-agents",
+        "claude-code",
+        "claude-plugin",
+        "codex",
+        "coding-agents",
+        "cursor",
+        "deepseek-harness",
+        "dsh-plugin",
+        "gemini",
+        "gemini-cli-extension",
+        "mcp",
+        "mcp-registry",
+        "mcp-server",
+        "multi-agent",
+        "openclaw",
+        "qoder",
+        "trae",
+        "workbuddy"
+      ],
+      "languages": [
+        "CSS",
+        "Dockerfile",
+        "HTML",
+        "JavaScript",
+        "Python",
+        "Shell",
+        "TypeScript"
+      ],
+      "license": {
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
+      },
+      "status": "active",
+      "added_at": "2026-12-30T04:41:10Z",
+      "author_user_id": 271720128,
+      "author_login": "swswordholy-tech",
+      "author_profile_url": "https://github.com/swswordholy-tech",
+      "verification_status": "Owner Verified",
+      "stargazers_count": 3,
+      "language_bytes": {
+        "TypeScript": 4317777,
+        "JavaScript": 576418,
+        "HTML": 126468,
+        "Python": 115607,
+        "CSS": 61607,
+        "Shell": 19438,
+        "Dockerfile": 1154
+      },
+      "archived": false,
+      "pushed_at": "2026-12-29T16:56:44Z"
     }
   ]
 }
