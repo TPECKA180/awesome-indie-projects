@@ -61,7 +61,8 @@
       "owner_id": 359542199,
       "body_sha256": "84169f2150fdf4e17a298532d86b3c159bb014e096760d146b28f0607670e0fd",
       "day": "2026-12-30",
-      "version": "209ee1bec83c788b1a622bc202894dfa02a038ca72713b23460e3da3109f7791"
+      "version": "209ee1bec83c788b1a622bc202894dfa02a038ca72713b23460e3da3109f7791",
+      "completed": true
     }
   ]
 }
