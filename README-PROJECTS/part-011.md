@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [use-omz](https://github.com/getantidote/use-omz) — Other Software — A plugin to make using Oh-My-Zsh with antidote seamless
 - [uSockets](https://github.com/uNetworking/uSockets) — Other Software — Miniscule cross-platform eventing, networking & crypto for async applications
 - [usql](https://github.com/xo/usql) — Data and Databases — Universal command-line interface for SQL databases
 - [uWebSockets](https://github.com/uNetworking/uWebSockets) — Web Applications — Simple, secure & standards compliant web server for the most demanding of applications

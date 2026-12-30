@@ -97,8 +97,8 @@ Generated from `data/catalog/projects.json`.
 - [open-notebook](https://github.com/lfnovo/open-notebook) — Education — An Open Source implementation of Notebook LM with more flexibility and features
 - [open-source-ios-apps](https://github.com/dkhamsing/open-source-ios-apps) — Mobile Applications — :iphone: Collaborative List of Open-Source iOS Apps
 - [open-source-mac-os-apps](https://github.com/serhii-londar/open-source-mac-os-apps) — Desktop Applications — 🚀 Awesome list of open source applications for macOS. https://serhii-londar.github.io/open-source-mac-os-apps https://t.me/s/opensourcemacosapps
+- [opencode-litestream](https://github.com/ralphilius/opencode-litestream) — Data and Databases — OpenCode plugin that monitors and supervises Litestream continuous backup and point-in-time restore for the opencode.db SQLite database.
 - [opencrud](https://github.com/opencrud/opencrud) — Data and Databases — OpenCRUD is a GraphQL CRUD API specification for databases
 - [OpenDJ](https://github.com/OpenIdentityPlatform/OpenDJ) — Other Software — OpenDJ is an open-source LDAP directory server written in Java. It provides robust, scalable, and secure directory services for identity management, access control, and authentication in enterprise environments. OpenDJ supports LDAPv3 stand
 - [OpenRefine](https://github.com/OpenRefine/OpenRefine) — Data and Databases — OpenRefine is a free, open source power tool for working with messy data and improving it
 - [opentaint](https://github.com/seqra/opentaint) — Security and Privacy — The open source taint analysis engine. A formal dataflow analysis tool you can customize and self-host, built so AI agents drive your application security analysis without burning tokens on every scan. AI-ready open source alternative to Se
-- [openwhisk](https://github.com/apache/openwhisk) — Other Software — Apache OpenWhisk is an open source serverless cloud platform

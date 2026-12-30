@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T12:46:06Z",
+  "generated_at": "2026-12-30T14:19:15Z",
   "projects": [
     {
       "added_at": "2026-12-06T17:18:47Z",
@@ -69181,6 +69181,49 @@
       },
       "archived": false,
       "pushed_at": "2026-12-30T12:40:16Z"
+    },
+    {
+      "repository_id": 1518030655,
+      "name": "opencode-litestream",
+      "url": "https://github.com/ralphilius/opencode-litestream",
+      "description": "OpenCode plugin that monitors and supervises Litestream continuous backup and point-in-time restore for the opencode.db SQLite database.",
+      "github_description": "",
+      "category": "Data and Databases",
+      "topics": [
+        "backup",
+        "litestream",
+        "opencode",
+        "opencode-plugin",
+        "sqlite"
+      ],
+      "github_topics": [
+        "backup",
+        "litestream",
+        "opencode",
+        "opencode-plugin",
+        "replication",
+        "restic",
+        "sqlite"
+      ],
+      "languages": [
+        "TypeScript"
+      ],
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License"
+      },
+      "status": "active",
+      "added_at": "2026-12-30T14:19:15Z",
+      "author_user_id": 4253551,
+      "author_login": "ralphilius",
+      "author_profile_url": "https://github.com/ralphilius",
+      "verification_status": "Owner Verified",
+      "stargazers_count": 0,
+      "language_bytes": {
+        "TypeScript": 75823
+      },
+      "archived": false,
+      "pushed_at": "2026-12-30T12:42:52Z"
     }
   ]
 }

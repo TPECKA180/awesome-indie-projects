@@ -1,20 +1,20 @@
 {
   "formatVersion": 1,
-  "catalogVersion": "2026-12-30T12:46:06Z",
-  "generatedAt": "2026-12-30T12:46:06Z",
-  "projectCount": 1063,
+  "catalogVersion": "2026-12-30T14:19:15Z",
+  "generatedAt": "2026-12-30T14:19:15Z",
+  "projectCount": 1064,
   "constellationCount": 19,
-  "connectionCount": 2246,
+  "connectionCount": 2249,
   "summary": {
-    "projectCount": 1063,
+    "projectCount": 1064,
     "constellationCount": 19,
-    "connectionCount": 2246,
+    "connectionCount": 2249,
     "minimumDegree": 1,
     "maximumDegree": 5,
-    "averageDegree": 4.226,
+    "averageDegree": 4.227,
     "isolatedCount": 0,
-    "languageBytesCoverage": 993,
-    "starCountCoverage": 1012,
+    "languageBytesCoverage": 994,
+    "starCountCoverage": 1013,
     "topStarCount": 20,
     "missingLanguageBytes": 70,
     "missingStarCounts": 51
@@ -62,7 +62,7 @@
         -19.892,
         88.448
       ],
-      "count": 97
+      "count": 98
     },
     {
       "name": "Design",
@@ -233,37 +233,37 @@
   "files": {
     "stars": {
       "path": "stars.json.gz.b64",
-      "bytes": 107248,
-      "sha256": "5f90c26fdf03ae31d11e1958dc6a64127e0b04915c925272e961888f37195d79",
+      "bytes": 107344,
+      "sha256": "321943b2934b74af9bf34539b6d0a4b9c3480dda00ae4fc1bc2e98a683e83cab",
       "encoding": "base64+gzip",
-      "uncompressedBytes": 518143
+      "uncompressedBytes": 518616
     },
     "connections": {
       "path": "connections.json.gz.b64",
-      "bytes": 17640,
-      "sha256": "84a181ed197c9ce4916644a2047d293f6b2f59988f194667e3f926fa3f00e234",
+      "bytes": 17668,
+      "sha256": "6f6719a1ceb2434ced0b1f4aac0350ecf02bf8531f5ec547feba75ce5f736dd3",
       "encoding": "base64+gzip",
-      "uncompressedBytes": 37508
+      "uncompressedBytes": 37563
     },
     "history": {
       "path": "history.json",
-      "bytes": 19682,
-      "sha256": "1c85e6b7c2d3d528bd696617d9ce6e2cb03e99f7fdc2071816443e0172b4a764"
+      "bytes": 19693,
+      "sha256": "0034df0d61abe4c8e4dbe9db4e4926b75c031b679f2cb7b5b3c03c9c381461aa"
     },
     "catalogIndex": {
       "path": "../catalog/index.json",
       "bytes": 6914,
-      "sha256": "671eab29d382abb4b39a472abfaa25fd1ee4f367e149024574c4a9378ded2923"
+      "sha256": "e8409e5d92c04909db6302d6982b23b3b9bf07b6f02da727b78e93c89ad17b84"
     }
   },
-  "initialDataBytes": 131802,
+  "initialDataBytes": 131926,
   "historySnapshotCount": 8,
   "historyAvailableFrom": "2026-12-12",
   "catalogShardCount": 19,
-  "catalogDetailBytes": 2018366,
+  "catalogDetailBytes": 2019836,
   "coordinateRule": "Stable ID/topic/category hash; stars and language weights never affect position.",
   "colorRule": "40% category + 60% byte-weighted GitHub Linguist languages in OKLab; missing byte data is reported and uses category color.",
   "luminosityRule": "Logarithmic GitHub star count; missing counts use minimum visible luminosity and are reported.",
-  "siteBytes": 16644514,
+  "siteBytes": 16668875,
   "siteBudgetState": "ok"
 }
