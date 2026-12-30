@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [releaserun-cli](https://github.com/Releaserun/releaserun-cli) — Security and Privacy — CLI tool that scans dependency files for EOL status, CVE risk, and health grade
 - [remap](https://github.com/remondis-it/remap) — Libraries and Frameworks — A declarative mapping library to simplify testable object mappings.
 - [repmgr](https://github.com/EnterpriseDB/repmgr) — Data and Databases — A lightweight replication manager for PostgreSQL (Postgres)
 - [requery](https://github.com/requery/requery) — Data and Databases — requery - modern SQL based query & persistence for Java / Kotlin / Android
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [spring-data-dynamic-query](https://github.com/tdilber/spring-data-dynamic-query) — Data and Databases — Unified Object base Dynamic Query for Sql, MongoDb, Elasticsearch with Auto Join, Auto Projection and so many advanced feature.
 - [spring-data-jpa-mongodb-expressions](https://github.com/mhewedy/spring-data-jpa-mongodb-expressions) — Data and Databases — Use the MongoDB query language to query your relational database, typically from frontend.
 - [sqladmin](https://github.com/smithyhq/sqladmin) — Web Applications — SQLAlchemy Admin for FastAPI and Starlette
-- [sqlectron](https://github.com/sqlectron/sqlectron) — Data and Databases — A simple and lightweight SQL client desktop with cross database and platform support.

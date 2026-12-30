@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T04:41:10Z",
+  "generated_at": "2026-12-30T12:46:06Z",
   "projects": [
     {
       "added_at": "2026-12-06T17:18:47Z",
@@ -69127,6 +69127,60 @@
       },
       "archived": false,
       "pushed_at": "2026-12-29T16:56:44Z"
+    },
+    {
+      "repository_id": 1517989768,
+      "name": "AssetTrail",
+      "url": "https://github.com/xming5432-collab/assettrail",
+      "description": "Check a static site or web game for missing assets and incorrect deployment paths in a browser, from the command line or during a Vite build.",
+      "github_description": "",
+      "category": "Developer Tools",
+      "topics": [
+        "deployment",
+        "developer-tools",
+        "github-pages",
+        "html5-games",
+        "vite-plugin"
+      ],
+      "github_topics": [
+        "asset-management",
+        "cli",
+        "deployment",
+        "developer-tools",
+        "github-pages",
+        "gltf",
+        "html5-games",
+        "javascript",
+        "offline",
+        "static-site",
+        "threejs",
+        "vite",
+        "vite-plugin",
+        "webgl"
+      ],
+      "languages": [
+        "CSS",
+        "HTML",
+        "JavaScript"
+      ],
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License"
+      },
+      "status": "active",
+      "added_at": "2026-12-30T12:46:06Z",
+      "author_user_id": 359542199,
+      "author_login": "xming5432-collab",
+      "author_profile_url": "https://github.com/xming5432-collab",
+      "verification_status": "Owner Verified",
+      "stargazers_count": 0,
+      "language_bytes": {
+        "JavaScript": 132865,
+        "CSS": 11815,
+        "HTML": 8360
+      },
+      "archived": false,
+      "pushed_at": "2026-12-30T12:40:16Z"
     }
   ]
 }

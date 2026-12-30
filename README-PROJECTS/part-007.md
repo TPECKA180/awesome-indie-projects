@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [mackup](https://github.com/lra/mackup) — Other Software — Backup and keep your application settings in sync.
 - [Maker](https://github.com/cojen/Maker) — Other Software — Cojen/Maker is a lightweight, full-featured, low-level dynamic Java class generator designed for ease of use.
 - [malgo](https://github.com/gen2brain/malgo) — Multimedia — Mini audio library
 - [Mallette](https://github.com/Colligatio-org/Mallette) — Developer Tools — Offline developer toolbox for Windows. Free, open-source, GPL-3.0.
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [OpenRefine](https://github.com/OpenRefine/OpenRefine) — Data and Databases — OpenRefine is a free, open source power tool for working with messy data and improving it
 - [opentaint](https://github.com/seqra/opentaint) — Security and Privacy — The open source taint analysis engine. A formal dataflow analysis tool you can customize and self-host, built so AI agents drive your application security analysis without burning tokens on every scan. AI-ready open source alternative to Se
 - [openwhisk](https://github.com/apache/openwhisk) — Other Software — Apache OpenWhisk is an open source serverless cloud platform
-- [orca-q](https://github.com/cin12211/orca-q) — Data and Databases — The open source \| Next Generation database editor

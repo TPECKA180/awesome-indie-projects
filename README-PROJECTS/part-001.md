@@ -62,6 +62,7 @@ Generated from `data/catalog/projects.json`.
 - [aspectj](https://github.com/eclipse-aspectj/aspectj) — Other Software — Public GitHub software project in Other Software.
 - [asreview](https://github.com/asreview/asreview) — Artificial Intelligence — Active learning for systematic reviews
 - [Assembler](https://github.com/ulrikdamm/Assembler) — Other Software — Assembler for Gameboy games
+- [AssetTrail](https://github.com/xming5432-collab/assettrail) — Developer Tools — Check a static site or web game for missing assets and incorrect deployment paths in a browser, from the command line or during a Vite build.
 - [ast](https://github.com/att/ast) — Developer Tools — AST - AT&T Software Technology
 - [asyncmachine-go](https://github.com/pancsta/asyncmachine-go) — Other Software — state machine which runs code
 - [atlas](https://github.com/ariga/atlas) — Other Software — Declarative schema migrations with schema-as-code workflows
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [aws-sdk-java-v2](https://github.com/aws/aws-sdk-java-v2) — Libraries and Frameworks — The official AWS SDK for Java - Version 2
 - [AxonFramework](https://github.com/AxonIQ/AxonFramework) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [barf-project](https://github.com/programa-stic/barf-project) — Libraries and Frameworks — BARF : A multiplatform open source Binary Analysis and Reverse engineering Framework
-- [barohae](https://github.com/lsszz2100/barohae) — Desktop Applications — Windows desktop widget that clicks, types and fills forms by voice or chat using the Claude, GPT or Gemini account you already have.

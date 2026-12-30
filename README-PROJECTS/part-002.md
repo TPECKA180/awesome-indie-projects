@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [barohae](https://github.com/lsszz2100/barohae) — Desktop Applications — Windows desktop widget that clicks, types and fills forms by voice or chat using the Claude, GPT or Gemini account you already have.
 - [bartib](https://github.com/nikolassv/bartib) — Developer Tools — A simple timetracker for the command line. It saves a log of all tracked activities as a plaintext file and allows you to create flexible reports.
 - [base16-builder](https://github.com/base16-builder/base16-builder) — Other Software — :hammer: Base16 Builder is a nimble command-line tool that generates themes for your favourite programs.
 - [bash-full-of-colors](https://github.com/slomkowski/bash-full-of-colors) — Other Software — Advanced .bashrc and .bash\_profile coming together with colorful output.
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [create-release](https://github.com/actions/create-release) — Libraries and Frameworks — An Action to create releases via the GitHub Release API
 - [creddump](https://github.com/moyix/creddump) — Other Software — Automatically exported from code.google.com/p/creddump
 - [crewAI](https://github.com/crewAIInc/crewAI) — Artificial Intelligence — Framework for orchestrating role-playing, autonomous AI agents. By fostering collaborative intelligence, CrewAI empowers agents to work together seamlessly, tackling complex tasks.
-- [crewai-go](https://github.com/rhgs/crewai-go) — Artificial Intelligence — Orchestration of autonomous, collaborative AI agents in Go — an idiomatic Go port of CrewAI.

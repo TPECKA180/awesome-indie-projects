@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [sqlectron](https://github.com/sqlectron/sqlectron) — Data and Databases — A simple and lightweight SQL client desktop with cross database and platform support.
 - [sqlline](https://github.com/julianhyde/sqlline) — Data and Databases — Shell for issuing SQL to relational databases via JDBC
 - [sqlmap](https://github.com/sqlmapproject/sqlmap) — Data and Databases — Automatic SQL injection and database takeover tool
 - [squix](https://github.com/eduardofuncao/squix) — Data and Databases — A CLI tool for managing and executing SQL queries across multiple databases. Written in Go, made beautiful with BubbleTea
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [urql](https://github.com/urql-graphql/urql) — Other Software — The highly customizable and versatile GraphQL client with which you add on features like normalized caching as you grow.
 - [usbrip](https://github.com/snovvcrash/usbrip) — Security and Privacy — Tracking history of USB events on GNU/Linux
 - [use-omz](https://github.com/getantidote/use-omz) — Other Software — A plugin to make using Oh-My-Zsh with antidote seamless
-- [uSockets](https://github.com/uNetworking/uSockets) — Other Software — Miniscule cross-platform eventing, networking & crypto for async applications

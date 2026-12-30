@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [goth](https://github.com/markbates/goth) — Web Applications — Package goth provides a simple, clean, and idiomatic way to write authentication packages for Go web applications.
 - [goto](https://github.com/iridakos/goto) — Productivity — Alias and navigate to directories with tab completion in Linux
 - [governator](https://github.com/Netflix/governator) — Libraries and Frameworks — Governator is a library of extensions and utilities that enhance Google Guice to provide: classpath scanning and automatic binding, lifecycle management, configuration to field mapping, field validation and parallelized object warmup.
 - [gpt-code-ui](https://github.com/ricklamers/gpt-code-ui) — Design — An open source implementation of OpenAI's ChatGPT Code interpreter
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [javacv](https://github.com/bytedeco/javacv) — Other Software — Java interface to OpenCV, FFmpeg, and more
 - [Javadoc-publisher.yml](https://github.com/MathieuSoysal/Javadoc-publisher.yml) — Other Software — Generate Javadoc from your maven/gradle project and deploy it with GitHub Page.
 - [javageci](https://github.com/verhas/javageci) — Libraries and Frameworks — Java Code Generation Framework
-- [javaparser](https://github.com/javaparser/javaparser) — Other Software — Public GitHub software project in Other Software.

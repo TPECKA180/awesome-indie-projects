@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [javaparser](https://github.com/javaparser/javaparser) — Other Software — Public GitHub software project in Other Software.
 - [javascript-action](https://github.com/actions/javascript-action) — Productivity — Create a JavaScript Action with tests, linting, workflow, publishing, and versioning
 - [javassist](https://github.com/jboss-javassist/javassist) — Other Software — Java bytecode engineering toolkit
 - [jbock](https://github.com/jbock-java/jbock) — Other Software — Reflectionless command line parser
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [luigi](https://github.com/spotify/luigi) — Productivity — Luigi is a Python module that helps you build complex pipelines of batch jobs. It handles dependency resolution, workflow management, visualization etc. It also comes with Hadoop support built in.
 - [lura](https://github.com/luraproject/lura) — Libraries and Frameworks — Ultra performant API Gateway with middlewares. A project hosted at The Linux Foundation
 - [macaca](https://github.com/alibaba/macaca) — Mobile Applications — Automation solution for multi-platform. 多端自动化解决方案
-- [mackup](https://github.com/lra/mackup) — Other Software — Backup and keep your application settings in sync.
