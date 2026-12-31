@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [ReduxUI](https://github.com/gre4ixin/ReduxUI) — Mobile Applications — 💎 Redux like architecture for SwiftUI
 - [RefactorFirst](https://github.com/refactorfirst/RefactorFirst) — Libraries and Frameworks — Identifies and prioritizes Class and Package Cycles and Anti-pattens in Java & Kotlin codebases you should refactor first.
 - [regulus](https://github.com/neul-labs/regulus) — Other Software — The EU & UK compliance plane for Google ADK.
 - [relay](https://github.com/meta/relay) — Data and Databases — Relay is a JavaScript framework for building data-driven React applications.
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [spotless](https://github.com/diffplug/spotless) — Data and Databases — Keep your code spotless
 - [spring-ai](https://github.com/spring-projects/spring-ai) — Artificial Intelligence — An Application Framework for AI Engineering
 - [spring-ai-alibaba](https://github.com/alibaba/spring-ai-alibaba) — Productivity — Agentic AI Framework for Java Developers
-- [spring-crud-generator](https://github.com/mzivkovicdev/spring-crud-generator) — Data and Databases — Generate production-ready Spring Boot backend boilerplate from a single YAML or JSON spec.

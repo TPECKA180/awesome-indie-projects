@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T12:35:55Z",
+  "generated_at": "2026-12-31T16:29:50Z",
   "category": "Developer Tools",
   "offset": 0,
-  "count": 133,
+  "count": 134,
   "projects": [
     {
       "repository_id": 46560339,
@@ -5010,6 +5010,67 @@
         "source_repository": "alebcay/awesome-shell",
         "source_url": "https://github.com/alebcay/awesome-shell"
       }
+    },
+    {
+      "repository_id": 1321385576,
+      "name": "Mergestorm CLI",
+      "url": "https://github.com/marginsystems/mergestorm-cli",
+      "description": "A command-line client for reviewing local Git diffs and GitHub pull requests with Vortex, managing stacked changes and running tests on cloud machines.",
+      "github_description": "",
+      "category": "Developer Tools",
+      "topics": [
+        "ai-code-review",
+        "cli",
+        "cloud-computing",
+        "developer-tools",
+        "pull-requests"
+      ],
+      "github_topics": [
+        "ai-agents",
+        "ai-code-review",
+        "cli",
+        "cloud-computing",
+        "code-review",
+        "command-line-tool",
+        "continuous-integration",
+        "developer-tools",
+        "git",
+        "github",
+        "merge-queue",
+        "mergestorm",
+        "pull-requests",
+        "stacked-prs"
+      ],
+      "aip_tags": [
+        "ai-code-review",
+        "cli",
+        "cloud-computing",
+        "developer-tools",
+        "pull-requests"
+      ],
+      "languages": [
+        "TypeScript"
+      ],
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License"
+      },
+      "status": "active",
+      "added_at": "2026-12-31T16:29:50Z",
+      "author_user_id": 45528597,
+      "author_login": "marginsystems",
+      "author_profile_url": "https://github.com/marginsystems",
+      "stargazers_count": 2,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "TypeScript": 2096466
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": null,
+      "pushed_at": "2026-12-30T23:26:13Z",
+      "verification_status": "Owner Verified"
     },
     {
       "repository_id": 378088544,

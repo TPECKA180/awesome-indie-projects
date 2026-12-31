@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T12:35:55Z",
+  "generated_at": "2026-12-31T16:29:50Z",
   "projects": [
     {
       "added_at": "2026-12-06T17:18:47Z",
@@ -69351,6 +69351,56 @@
       },
       "archived": false,
       "pushed_at": "2026-12-30T08:25:34Z"
+    },
+    {
+      "repository_id": 1321385576,
+      "name": "Mergestorm CLI",
+      "url": "https://github.com/marginsystems/mergestorm-cli",
+      "description": "A command-line client for reviewing local Git diffs and GitHub pull requests with Vortex, managing stacked changes and running tests on cloud machines.",
+      "github_description": "",
+      "category": "Developer Tools",
+      "topics": [
+        "ai-code-review",
+        "cli",
+        "cloud-computing",
+        "developer-tools",
+        "pull-requests"
+      ],
+      "github_topics": [
+        "ai-agents",
+        "ai-code-review",
+        "cli",
+        "cloud-computing",
+        "code-review",
+        "command-line-tool",
+        "continuous-integration",
+        "developer-tools",
+        "git",
+        "github",
+        "merge-queue",
+        "mergestorm",
+        "pull-requests",
+        "stacked-prs"
+      ],
+      "languages": [
+        "TypeScript"
+      ],
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License"
+      },
+      "status": "active",
+      "added_at": "2026-12-31T16:29:50Z",
+      "author_user_id": 45528597,
+      "author_login": "marginsystems",
+      "author_profile_url": "https://github.com/marginsystems",
+      "verification_status": "Owner Verified",
+      "stargazers_count": 2,
+      "language_bytes": {
+        "TypeScript": 2096466
+      },
+      "archived": false,
+      "pushed_at": "2026-12-30T23:26:13Z"
     }
   ]
 }

@@ -30,6 +30,7 @@ Generated from `data/catalog/projects.json`.
 - [mellivora](https://github.com/Nakiami/mellivora) — Security and Privacy — Mellivora is a CTF engine written in PHP
 - [memn2n](https://github.com/domluna/memn2n) — Artificial Intelligence — End-To-End Memory Network using Tensorflow
 - [mercurius](https://github.com/mercurius-js/mercurius) — Other Software — Implement GraphQL servers and gateways with Fastify
+- [Mergestorm CLI](https://github.com/marginsystems/mergestorm-cli) — Developer Tools — A command-line client for reviewing local Git diffs and GitHub pull requests with Vortex, managing stacked changes and running tests on cloud machines.
 - [metasploit-framework](https://github.com/rapid7/metasploit-framework) — Libraries and Frameworks — Metasploit Framework
 - [mgba](https://github.com/mgba-emu/mgba) — Games — mGBA Game Boy Advance Emulator
 - [micro-graphql-react](https://github.com/arackaf/micro-graphql-react) — Other Software — Light and simple GraphQL React client with extensible, composable cache invalidation. Works with Suspense.
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [open-source-mac-os-apps](https://github.com/serhii-londar/open-source-mac-os-apps) — Desktop Applications — 🚀 Awesome list of open source applications for macOS. https://serhii-londar.github.io/open-source-mac-os-apps https://t.me/s/opensourcemacosapps
 - [opencode-litestream](https://github.com/ralphilius/opencode-litestream) — Data and Databases — OpenCode plugin that monitors and supervises Litestream continuous backup and point-in-time restore for the opencode.db SQLite database.
 - [opencrud](https://github.com/opencrud/opencrud) — Data and Databases — OpenCRUD is a GraphQL CRUD API specification for databases
-- [OpenDJ](https://github.com/OpenIdentityPlatform/OpenDJ) — Other Software — OpenDJ is an open-source LDAP directory server written in Java. It provides robust, scalable, and secure directory services for identity management, access control, and authentication in enterprise environments. OpenDJ supports LDAPv3 stand
