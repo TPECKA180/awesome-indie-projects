@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [opencrud](https://github.com/opencrud/opencrud) — Data and Databases — OpenCRUD is a GraphQL CRUD API specification for databases
 - [OpenDJ](https://github.com/OpenIdentityPlatform/OpenDJ) — Other Software — OpenDJ is an open-source LDAP directory server written in Java. It provides robust, scalable, and secure directory services for identity management, access control, and authentication in enterprise environments. OpenDJ supports LDAPv3 stand
 - [OpenRefine](https://github.com/OpenRefine/OpenRefine) — Data and Databases — OpenRefine is a free, open source power tool for working with messy data and improving it
 - [opentaint](https://github.com/seqra/opentaint) — Security and Privacy — The open source taint analysis engine. A formal dataflow analysis tool you can customize and self-host, built so AI agents drive your application security analysis without burning tokens on every scan. AI-ready open source alternative to Se
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [record-builder](https://github.com/Randgalt/record-builder) — Other Software — Record builder generator for Java records
 - [redash](https://github.com/getredash/redash) — Data and Databases — Make Your Company Data Driven. Connect to any data source, easily visualize, dashboard and share your data.
 - [Reddit AutoMod Pre-Check Examples](https://github.com/Pocketaigc/reddit-automod-precheck-examples) — Developer Tools — Runnable Python, Node.js, cURL, and Bruno examples for checking logged-out Reddit post visibility against AutoMod filtering and running OpenAPI 3.1 rule pre-checks.
-- [redisson](https://github.com/redisson/redisson) — Data and Databases — Redisson: Valkey & Redis Java Client and Real-Time Data Platform. Sync/Async/RxJava/Reactive API. Extends Valkey and Redis with over 60 objects and services: Set, Multimap, SortedSet, Map, List, Queue, Deque, Semaphore, Lock, AtomicLong, Ma

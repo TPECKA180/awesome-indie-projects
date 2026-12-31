@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [spring-ai-alibaba](https://github.com/alibaba/spring-ai-alibaba) — Productivity — Agentic AI Framework for Java Developers
 - [spring-crud-generator](https://github.com/mzivkovicdev/spring-crud-generator) — Data and Databases — Generate production-ready Spring Boot backend boilerplate from a single YAML or JSON spec.
 - [spring-data-dynamic-query](https://github.com/tdilber/spring-data-dynamic-query) — Data and Databases — Unified Object base Dynamic Query for Sql, MongoDb, Elasticsearch with Auto Join, Auto Projection and so many advanced feature.
 - [spring-data-jpa-mongodb-expressions](https://github.com/mhewedy/spring-data-jpa-mongodb-expressions) — Data and Databases — Use the MongoDB query language to query your relational database, typically from frontend.
@@ -77,6 +78,7 @@ Generated from `data/catalog/projects.json`.
 - [thermal-label-4x6-check](https://github.com/lsustc/thermal-label-4x6-check) — Productivity — Zero-dependency MIT Python CLI and browser diagnostic tool that inspects shipping label PDFs for 4x6 thermal page geometry and barcode scaling issues.
 - [thingscoop](https://github.com/agermanidis/thingscoop) — Other Software — Search and filter videos based on objects that appear in them using convolutional neural networks
 - [ThreatMapper](https://github.com/deepfence/ThreatMapper) — Other Software — Open Source Cloud Native Application Protection Platform (CNAPP)
+- [Three.js Game Rendering](https://github.com/marginsystems/threejs-game-rendering) — Developer Tools — A collection of coding agent skills for building and debugging Three.js games, covering Blender lighting, physics, character animation and performance.
 - [threeten-extra](https://github.com/ThreeTen/threeten-extra) — Other Software — Provides additional date-time classes that complement those in JDK 8
 - [TidyStage](https://github.com/scweos/TidyStage) — Desktop Applications — TidyStage finds identical files by SHA-256 and lets you choose which copy to keep, move the others aside and undo the whole batch.
 - [Time4J](https://github.com/MenoData/Time4J) — Productivity — Advanced date, time and interval library for Java with sun/moon-astronomy and calendars like Chinese, Coptic, Ethiopian, French Republican, Hebrew, Hijri, Historic Christian, Indian National, Japanese, Julian, Korean, Minguo, Persian, Thai,
@@ -100,5 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [undollar](https://github.com/xtyrrell/undollar) — Other Software — undollar eats the dollar sign in the command you just pasted into your terminal
 - [unplugin-icons](https://github.com/unplugin/unplugin-icons) — Other Software — 🤹 Access thousands of icons as components on-demand universally.
 - [Unsup-Im2Im](https://github.com/zsdonghao/Unsup-Im2Im) — Artificial Intelligence — Unsupervised Image to Image Translation with Generative Adversarial Networks
-- [up](https://github.com/shannonmoeller/up) — Developer Tools — Quickly navigate to a parent directory via tab-completion.
-- [upload-artifact](https://github.com/actions/upload-artifact) — Other Software — Public GitHub software project in Other Software.

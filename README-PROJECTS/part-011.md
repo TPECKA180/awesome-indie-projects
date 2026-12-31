@@ -2,6 +2,8 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [up](https://github.com/shannonmoeller/up) — Developer Tools — Quickly navigate to a parent directory via tab-completion.
+- [upload-artifact](https://github.com/actions/upload-artifact) — Other Software — Public GitHub software project in Other Software.
 - [upload-release-asset](https://github.com/actions/upload-release-asset) — Libraries and Frameworks — An Action to upload a release asset via the GitHub Release API
 - [urql](https://github.com/urql-graphql/urql) — Other Software — The highly customizable and versatile GraphQL client with which you add on features like normalized caching as you grow.
 - [usbrip](https://github.com/snovvcrash/usbrip) — Security and Privacy — Tracking history of USB events on GNU/Linux

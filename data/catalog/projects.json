@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T16:29:50Z",
+  "generated_at": "2026-12-31T18:25:42Z",
   "projects": [
     {
       "added_at": "2026-12-06T17:18:47Z",
@@ -69401,6 +69401,122 @@
       },
       "archived": false,
       "pushed_at": "2026-12-30T23:26:13Z"
+    },
+    {
+      "repository_id": 1345533999,
+      "name": "Mergestorm MCP",
+      "url": "https://github.com/marginsystems/mergestorm-mcp",
+      "description": "An MCP server that lets coding agents request Vortex code reviews, manage stacked GitHub pull requests and run builds in the cloud through a local client.",
+      "github_description": "",
+      "category": "Developer Tools",
+      "topics": [
+        "agent-skills",
+        "ai-code-review",
+        "browser-automation",
+        "cloud-computing",
+        "mcp-server"
+      ],
+      "github_topics": [
+        "agent-skills",
+        "ai-agents",
+        "ai-code-review",
+        "browser-automation",
+        "claude-code",
+        "cloud-computing",
+        "code-review",
+        "codex",
+        "developer-tools",
+        "gemini-cli-extension",
+        "github",
+        "mcp",
+        "mcp-server",
+        "merge-queue",
+        "mergestorm",
+        "model-context-protocol",
+        "pull-requests",
+        "stacked-prs"
+      ],
+      "languages": [
+        "TypeScript"
+      ],
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License"
+      },
+      "status": "active",
+      "added_at": "2026-12-31T18:25:42Z",
+      "author_user_id": 45528597,
+      "author_login": "marginsystems",
+      "author_profile_url": "https://github.com/marginsystems",
+      "verification_status": "Owner Verified",
+      "stargazers_count": 1,
+      "language_bytes": {
+        "TypeScript": 589460
+      },
+      "archived": false,
+      "pushed_at": "2026-12-31T00:29:30Z"
+    },
+    {
+      "repository_id": 1506040374,
+      "name": "Three.js Game Rendering",
+      "url": "https://github.com/marginsystems/threejs-game-rendering",
+      "description": "A collection of coding agent skills for building and debugging Three.js games, covering Blender lighting, physics, character animation and performance.",
+      "github_description": "",
+      "category": "Developer Tools",
+      "topics": [
+        "agent-skills",
+        "blender",
+        "game-development",
+        "threejs",
+        "webgl"
+      ],
+      "github_topics": [
+        "agent-skills",
+        "ai-agents",
+        "blender",
+        "browser-game",
+        "character-animation",
+        "claude-code",
+        "claude-code-plugin",
+        "codex",
+        "cursor",
+        "game-development",
+        "game-physics",
+        "gamedev",
+        "gltf",
+        "multiplayer",
+        "skills",
+        "threejs",
+        "webgl",
+        "webgl2"
+      ],
+      "languages": [
+        "CSS",
+        "HTML",
+        "JavaScript",
+        "Python",
+        "Shell"
+      ],
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License"
+      },
+      "status": "active",
+      "added_at": "2026-12-31T18:25:42Z",
+      "author_user_id": 45528597,
+      "author_login": "marginsystems",
+      "author_profile_url": "https://github.com/marginsystems",
+      "verification_status": "Owner Verified",
+      "stargazers_count": 65,
+      "language_bytes": {
+        "JavaScript": 514434,
+        "Python": 86126,
+        "CSS": 15336,
+        "HTML": 15288,
+        "Shell": 1936
+      },
+      "archived": false,
+      "pushed_at": "2026-12-30T21:56:23Z"
     }
   ]
 }

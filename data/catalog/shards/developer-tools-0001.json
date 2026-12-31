@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T16:29:50Z",
+  "generated_at": "2026-12-31T18:25:42Z",
   "category": "Developer Tools",
   "offset": 0,
-  "count": 134,
+  "count": 136,
   "projects": [
     {
       "repository_id": 46560339,
@@ -5073,6 +5073,71 @@
       "verification_status": "Owner Verified"
     },
     {
+      "repository_id": 1345533999,
+      "name": "Mergestorm MCP",
+      "url": "https://github.com/marginsystems/mergestorm-mcp",
+      "description": "An MCP server that lets coding agents request Vortex code reviews, manage stacked GitHub pull requests and run builds in the cloud through a local client.",
+      "github_description": "",
+      "category": "Developer Tools",
+      "topics": [
+        "agent-skills",
+        "ai-code-review",
+        "browser-automation",
+        "cloud-computing",
+        "mcp-server"
+      ],
+      "github_topics": [
+        "agent-skills",
+        "ai-agents",
+        "ai-code-review",
+        "browser-automation",
+        "claude-code",
+        "cloud-computing",
+        "code-review",
+        "codex",
+        "developer-tools",
+        "gemini-cli-extension",
+        "github",
+        "mcp",
+        "mcp-server",
+        "merge-queue",
+        "mergestorm",
+        "model-context-protocol",
+        "pull-requests",
+        "stacked-prs"
+      ],
+      "aip_tags": [
+        "agent-skills",
+        "ai-code-review",
+        "browser-automation",
+        "cloud-computing",
+        "mcp-server"
+      ],
+      "languages": [
+        "TypeScript"
+      ],
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License"
+      },
+      "status": "active",
+      "added_at": "2026-12-31T18:25:42Z",
+      "author_user_id": 45528597,
+      "author_login": "marginsystems",
+      "author_profile_url": "https://github.com/marginsystems",
+      "stargazers_count": 1,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "TypeScript": 589460
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": null,
+      "pushed_at": "2026-12-31T00:29:30Z",
+      "verification_status": "Owner Verified"
+    },
+    {
       "repository_id": 378088544,
       "name": "mini.nvim",
       "url": "https://github.com/nvim-mini/mini.nvim",
@@ -7733,6 +7798,79 @@
         "discovered_at": "2026-12-05T15:42:49Z",
         "classification_version": "1.1.0"
       }
+    },
+    {
+      "repository_id": 1506040374,
+      "name": "Three.js Game Rendering",
+      "url": "https://github.com/marginsystems/threejs-game-rendering",
+      "description": "A collection of coding agent skills for building and debugging Three.js games, covering Blender lighting, physics, character animation and performance.",
+      "github_description": "",
+      "category": "Developer Tools",
+      "topics": [
+        "agent-skills",
+        "blender",
+        "game-development",
+        "threejs",
+        "webgl"
+      ],
+      "github_topics": [
+        "agent-skills",
+        "ai-agents",
+        "blender",
+        "browser-game",
+        "character-animation",
+        "claude-code",
+        "claude-code-plugin",
+        "codex",
+        "cursor",
+        "game-development",
+        "game-physics",
+        "gamedev",
+        "gltf",
+        "multiplayer",
+        "skills",
+        "threejs",
+        "webgl",
+        "webgl2"
+      ],
+      "aip_tags": [
+        "agent-skills",
+        "blender",
+        "game-development",
+        "threejs",
+        "webgl"
+      ],
+      "languages": [
+        "CSS",
+        "HTML",
+        "JavaScript",
+        "Python",
+        "Shell"
+      ],
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License"
+      },
+      "status": "active",
+      "added_at": "2026-12-31T18:25:42Z",
+      "author_user_id": 45528597,
+      "author_login": "marginsystems",
+      "author_profile_url": "https://github.com/marginsystems",
+      "stargazers_count": 65,
+      "stars": null,
+      "star_count": null,
+      "language_bytes": {
+        "JavaScript": 514434,
+        "Python": 86126,
+        "CSS": 15336,
+        "HTML": 15288,
+        "Shell": 1936
+      },
+      "languages_bytes": null,
+      "archived": false,
+      "created_at": null,
+      "pushed_at": "2026-12-30T21:56:23Z",
+      "verification_status": "Owner Verified"
     },
     {
       "repository_id": 48976785,
