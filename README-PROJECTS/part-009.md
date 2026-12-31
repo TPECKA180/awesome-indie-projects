@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [regulus](https://github.com/neul-labs/regulus) — Other Software — The EU & UK compliance plane for Google ADK.
 - [relay](https://github.com/meta/relay) — Data and Databases — Relay is a JavaScript framework for building data-driven React applications.
 - [releaserun-cli](https://github.com/Releaserun/releaserun-cli) — Security and Privacy — CLI tool that scans dependency files for EOL status, CVE risk, and health grade
 - [remap](https://github.com/remondis-it/remap) — Libraries and Frameworks — A declarative mapping library to simplify testable object mappings.
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [spring-ai-alibaba](https://github.com/alibaba/spring-ai-alibaba) — Productivity — Agentic AI Framework for Java Developers
 - [spring-crud-generator](https://github.com/mzivkovicdev/spring-crud-generator) — Data and Databases — Generate production-ready Spring Boot backend boilerplate from a single YAML or JSON spec.
 - [spring-data-dynamic-query](https://github.com/tdilber/spring-data-dynamic-query) — Data and Databases — Unified Object base Dynamic Query for Sql, MongoDb, Elasticsearch with Auto Join, Auto Projection and so many advanced feature.
-- [spring-data-jpa-mongodb-expressions](https://github.com/mhewedy/spring-data-jpa-mongodb-expressions) — Data and Databases — Use the MongoDB query language to query your relational database, typically from frontend.

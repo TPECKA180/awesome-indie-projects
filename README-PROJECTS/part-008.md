@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [opentaint](https://github.com/seqra/opentaint) — Security and Privacy — The open source taint analysis engine. A formal dataflow analysis tool you can customize and self-host, built so AI agents drive your application security analysis without burning tokens on every scan. AI-ready open source alternative to Se
 - [openwhisk](https://github.com/apache/openwhisk) — Other Software — Apache OpenWhisk is an open source serverless cloud platform
 - [orca-q](https://github.com/cin12211/orca-q) — Data and Databases — The open source \| Next Generation database editor
 - [otellix](https://github.com/oluwajubelo1/otellix) — Artificial Intelligence — OpenTelemetry-native LLM cost tracking, per-user budgets and prompt analytics for Go, with a Laravel Go package and Gin, Echo and Fiber middleware.
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [redisson](https://github.com/redisson/redisson) — Data and Databases — Redisson: Valkey & Redis Java Client and Real-Time Data Platform. Sync/Async/RxJava/Reactive API. Extends Valkey and Redis with over 60 objects and services: Set, Multimap, SortedSet, Map, List, Queue, Deque, Semaphore, Lock, AtomicLong, Ma
 - [ReduxUI](https://github.com/gre4ixin/ReduxUI) — Mobile Applications — 💎 Redux like architecture for SwiftUI
 - [RefactorFirst](https://github.com/refactorfirst/RefactorFirst) — Libraries and Frameworks — Identifies and prioritizes Class and Package Cycles and Anti-pattens in Java & Kotlin codebases you should refactor first.
-- [regulus](https://github.com/neul-labs/regulus) — Other Software — The EU & UK compliance plane for Google ADK.

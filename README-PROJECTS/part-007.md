@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [macaca](https://github.com/alibaba/macaca) — Mobile Applications — Automation solution for multi-platform. 多端自动化解决方案
 - [mackup](https://github.com/lra/mackup) — Other Software — Backup and keep your application settings in sync.
 - [Maker](https://github.com/cojen/Maker) — Other Software — Cojen/Maker is a lightweight, full-featured, low-level dynamic Java class generator designed for ease of use.
 - [malgo](https://github.com/gen2brain/malgo) — Multimedia — Mini audio library
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [opencrud](https://github.com/opencrud/opencrud) — Data and Databases — OpenCRUD is a GraphQL CRUD API specification for databases
 - [OpenDJ](https://github.com/OpenIdentityPlatform/OpenDJ) — Other Software — OpenDJ is an open-source LDAP directory server written in Java. It provides robust, scalable, and secure directory services for identity management, access control, and authentication in enterprise environments. OpenDJ supports LDAPv3 stand
 - [OpenRefine](https://github.com/OpenRefine/OpenRefine) — Data and Databases — OpenRefine is a free, open source power tool for working with messy data and improving it
-- [opentaint](https://github.com/seqra/opentaint) — Security and Privacy — The open source taint analysis engine. A formal dataflow analysis tool you can customize and self-host, built so AI agents drive your application security analysis without burning tokens on every scan. AI-ready open source alternative to Se

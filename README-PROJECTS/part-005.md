@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [gosession](https://github.com/Kwynto/gosession) — Libraries and Frameworks — This is quick session for net/http in golang. This package is perhaps the best implementation of the session mechanism, at least it tries to become one.
 - [goth](https://github.com/markbates/goth) — Web Applications — Package goth provides a simple, clean, and idiomatic way to write authentication packages for Go web applications.
 - [goto](https://github.com/iridakos/goto) — Productivity — Alias and navigate to directories with tab completion in Linux
 - [governator](https://github.com/Netflix/governator) — Libraries and Frameworks — Governator is a library of extensions and utilities that enhance Google Guice to provide: classpath scanning and automatic binding, lifecycle management, configuration to field mapping, field validation and parallelized object warmup.
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [javacc](https://github.com/javacc/javacc) — Other Software — JavaCC - a parser generator for building parsers from grammars. It can generate code in Java, C++ and C#.
 - [javacv](https://github.com/bytedeco/javacv) — Other Software — Java interface to OpenCV, FFmpeg, and more
 - [Javadoc-publisher.yml](https://github.com/MathieuSoysal/Javadoc-publisher.yml) — Other Software — Generate Javadoc from your maven/gradle project and deploy it with GitHub Page.
-- [javageci](https://github.com/verhas/javageci) — Libraries and Frameworks — Java Code Generation Framework

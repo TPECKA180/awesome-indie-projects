@@ -8,6 +8,7 @@ Generated from `data/catalog/projects.json`.
 - [fd](https://github.com/sharkdp/fd) — Developer Tools — A simple, fast and user-friendly alternative to 'find'
 - [featherduster](https://github.com/nccgroup/featherduster) — Security and Privacy — An automated, modular cryptanalysis tool; i.e., a Weapon of Math Destruction
 - [federation-jvm](https://github.com/apollographql/federation-jvm) — Other Software — JVM support for Apollo Federation
+- [FeedLatch](https://github.com/kinglongxxx/feedlatch) — Data and Databases — Compare a supplier CSV with the last approved snapshot and flag missing SKUs, stockouts and large price changes before import.
 - [fernflower](https://github.com/JetBrains/fernflower) — Other Software — Decompiler from Java bytecode to Java, used in IntelliJ IDEA.
 - [fiber](https://github.com/gofiber/fiber) — Web Applications — ⚡️ Express inspired web framework written in Go
 - [fibratus](https://github.com/rabbitstack/fibratus) — Security and Privacy — Security sensor for realtime threat detection and protection
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [googlr](https://github.com/Astranno/googlr) — Desktop Applications — Googlr is a command line tool that lets you search Google from your terminal.
 - [gorbac](https://github.com/mikespook/gorbac) — Other Software — goRBAC provides a lightweight role-based access control (RBAC) implementation in Golang.
 - [gosamplerate](https://github.com/dh1tw/gosamplerate) — Multimedia — Go Bindings for libsamplerate
-- [gosession](https://github.com/Kwynto/gosession) — Libraries and Frameworks — This is quick session for net/http in golang. This package is perhaps the best implementation of the session mechanism, at least it tries to become one.
