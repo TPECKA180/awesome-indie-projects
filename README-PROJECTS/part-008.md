@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [OpenRefine](https://github.com/OpenRefine/OpenRefine) — Data and Databases — OpenRefine is a free, open source power tool for working with messy data and improving it
 - [opentaint](https://github.com/seqra/opentaint) — Security and Privacy — The open source taint analysis engine. A formal dataflow analysis tool you can customize and self-host, built so AI agents drive your application security analysis without burning tokens on every scan. AI-ready open source alternative to Se
 - [openwhisk](https://github.com/apache/openwhisk) — Other Software — Apache OpenWhisk is an open source serverless cloud platform
 - [orca-q](https://github.com/cin12211/orca-q) — Data and Databases — The open source \| Next Generation database editor
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [Reddit AutoMod Pre-Check Examples](https://github.com/Pocketaigc/reddit-automod-precheck-examples) — Developer Tools — Runnable Python, Node.js, cURL, and Bruno examples for checking logged-out Reddit post visibility against AutoMod filtering and running OpenAPI 3.1 rule pre-checks.
 - [redisson](https://github.com/redisson/redisson) — Data and Databases — Redisson: Valkey & Redis Java Client and Real-Time Data Platform. Sync/Async/RxJava/Reactive API. Extends Valkey and Redis with over 60 objects and services: Set, Multimap, SortedSet, Map, List, Queue, Deque, Semaphore, Lock, AtomicLong, Ma
 - [ReduxUI](https://github.com/gre4ixin/ReduxUI) — Mobile Applications — 💎 Redux like architecture for SwiftUI
-- [RefactorFirst](https://github.com/refactorfirst/RefactorFirst) — Libraries and Frameworks — Identifies and prioritizes Class and Package Cycles and Anti-pattens in Java & Kotlin codebases you should refactor first.

@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [crewAI](https://github.com/crewAIInc/crewAI) — Artificial Intelligence — Framework for orchestrating role-playing, autonomous AI agents. By fostering collaborative intelligence, CrewAI empowers agents to work together seamlessly, tackling complex tasks.
 - [crewai-go](https://github.com/rhgs/crewai-go) — Artificial Intelligence — Orchestration of autonomous, collaborative AI agents in Go — an idiomatic Go port of CrewAI.
 - [CRUDGen](https://github.com/bariskokulu/CRUDGen) — Other Software — Compile-time annotation processor for Spring Boot. Generates predictable REST APIs, DTOs, JSON Patch endpoints, and N+1 safe JPA repositories without runtime reflection.
 - [ctf-tools](https://github.com/zardus/ctf-tools) — Security and Privacy — Some setup scripts for security research tools.
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [fastapi\_login](https://github.com/maxrdu/fastapi_login) — Other Software — FastAPI-Login tries to provide similar functionality as Flask-Login does.
 - [fastapi\_simple\_security](https://github.com/mrtolkien/fastapi_simple_security) — Security and Privacy — Drop-in API-key based security for FastAPI
 - [FastAPIwee](https://github.com/Ignisor/FastAPIwee) — Other Software — FastAPI + PeeWee = \<3
-- [FastCSV](https://github.com/osiegmar/FastCSV) — Libraries and Frameworks — Fast, lightweight, and RFC 4180 compliant CSV library for Java. Zero dependencies, ~90 KiB. Trusted by Apache NiFi, JUnit, and Neo4j.

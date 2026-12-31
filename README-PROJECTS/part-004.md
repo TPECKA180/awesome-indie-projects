@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [FastCSV](https://github.com/osiegmar/FastCSV) — Libraries and Frameworks — Fast, lightweight, and RFC 4180 compliant CSV library for Java. Zero dependencies, ~90 KiB. Trusted by Apache NiFi, JUnit, and Neo4j.
 - [FastSQLA](https://github.com/hadrien/FastSQLA) — Other Software — Async SQLAlchemy 2.0+ extension for FastAPI with SQLModel support, built-in pagination & more
 - [faux-pas](https://github.com/zalando/faux-pas) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
 - [fbctf](https://github.com/facebookarchive/fbctf) — Security and Privacy — Platform to host Capture the Flag competitions
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [googler](https://github.com/jarun/googler) — Developer Tools — :mag: Google from the terminal
 - [googlr](https://github.com/Astranno/googlr) — Desktop Applications — Googlr is a command line tool that lets you search Google from your terminal.
 - [gorbac](https://github.com/mikespook/gorbac) — Other Software — goRBAC provides a lightweight role-based access control (RBAC) implementation in Golang.
-- [gosamplerate](https://github.com/dh1tw/gosamplerate) — Multimedia — Go Bindings for libsamplerate

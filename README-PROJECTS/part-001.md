@@ -23,6 +23,7 @@ Generated from `data/catalog/projects.json`.
 - [agentspend](https://github.com/lsszz2100/agentspend) — Developer Tools — Zero-dependency Node.js CLI that reads local Claude Code and Codex CLI logs and shows token usage by day, project and model.
 - [agy-mcp](https://github.com/tphakala/agy-mcp) — Developer Tools — agy-mcp: Model Context Protocol (MCP) server for Google Antigravity CLI (agy) with async supervision and completion wakes.
 - [ai](https://github.com/JoakimCarlsson/ai) — Artificial Intelligence — A Go toolkit for building AI agents and applications across multiple providers. Unified LLM client, agent framework with handoffs, tool calling, streaming, structured output, MCP integration, and cost tracking.
+- [AI State Dock](https://github.com/51909058-cpu/ai-state-dock) — Desktop Applications — A Windows desktop app shows coding agents as characters in a shared room and flags the one waiting for your input.
 - [AI Study Companion](https://github.com/ebrahim-ch1334/ai-study-companion) — Education — Offline-first AI study companion that summarizes notes and generates flashcards, quizzes, and spaced-repetition study plans.
 - [ai-gateway](https://github.com/ferro-labs/ai-gateway) — Artificial Intelligence — Unified AI Gateway for 30+ LLMs (OpenAI, Anthropic, Bedrock, Azure etc) with Caching, Guardrails, A/B test & cost controls. Go-native Fastest & Scalable AI Gateway LiteLLM & Kong AI Gateway alternative.
 - [AIGov Core](https://github.com/AIGovDev/aigov-core) — Artificial Intelligence — Self-hosted Rust runtime for structured AI governance evidence, deterministic verdicts and verifiable hash-linked audit exports.
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [awesomecicd](https://github.com/awsomecicd/awesomecicd) — Other Software — Opensource code for automation
 - [aws-sdk-java-v2](https://github.com/aws/aws-sdk-java-v2) — Libraries and Frameworks — The official AWS SDK for Java - Version 2
 - [AxonFramework](https://github.com/AxonIQ/AxonFramework) — Libraries and Frameworks — Public GitHub software project in Libraries and Frameworks.
-- [barf-project](https://github.com/programa-stic/barf-project) — Libraries and Frameworks — BARF : A multiplatform open source Binary Analysis and Reverse engineering Framework

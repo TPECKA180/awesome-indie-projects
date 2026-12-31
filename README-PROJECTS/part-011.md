@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [urql](https://github.com/urql-graphql/urql) — Other Software — The highly customizable and versatile GraphQL client with which you add on features like normalized caching as you grow.
 - [usbrip](https://github.com/snovvcrash/usbrip) — Security and Privacy — Tracking history of USB events on GNU/Linux
 - [use-omz](https://github.com/getantidote/use-omz) — Other Software — A plugin to make using Oh-My-Zsh with antidote seamless
 - [uSockets](https://github.com/uNetworking/uSockets) — Other Software — Miniscule cross-platform eventing, networking & crypto for async applications

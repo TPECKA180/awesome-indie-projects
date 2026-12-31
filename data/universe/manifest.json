@@ -1,20 +1,20 @@
 {
   "formatVersion": 1,
-  "catalogVersion": "2026-12-31T12:32:19Z",
-  "generatedAt": "2026-12-31T12:32:19Z",
-  "projectCount": 1065,
+  "catalogVersion": "2026-12-31T12:35:55Z",
+  "generatedAt": "2026-12-31T12:35:55Z",
+  "projectCount": 1066,
   "constellationCount": 19,
-  "connectionCount": 2252,
+  "connectionCount": 2255,
   "summary": {
-    "projectCount": 1065,
+    "projectCount": 1066,
     "constellationCount": 19,
-    "connectionCount": 2252,
+    "connectionCount": 2255,
     "minimumDegree": 1,
     "maximumDegree": 5,
-    "averageDegree": 4.229,
+    "averageDegree": 4.231,
     "isolatedCount": 0,
-    "languageBytesCoverage": 995,
-    "starCountCoverage": 1014,
+    "languageBytesCoverage": 996,
+    "starCountCoverage": 1015,
     "topStarCount": 20,
     "missingLanguageBytes": 70,
     "missingStarCounts": 51
@@ -84,7 +84,7 @@
         129.812,
         -61.141
       ],
-      "count": 23
+      "count": 24
     },
     {
       "name": "Developer Tools",
@@ -233,37 +233,37 @@
   "files": {
     "stars": {
       "path": "stars.json.gz.b64",
-      "bytes": 107452,
-      "sha256": "2e255e12b8ab8f2a3c9e6679e6d0f426c9761ffcc39f81f14cf63b9ec128a360",
+      "bytes": 107592,
+      "sha256": "f5efa33ea6edb10fb9a6733dff58bac0668234a749ceb601e3e8282714d8be02",
       "encoding": "base64+gzip",
-      "uncompressedBytes": 519083
+      "uncompressedBytes": 519638
     },
     "connections": {
       "path": "connections.json.gz.b64",
-      "bytes": 17688,
-      "sha256": "01a81042508e567857e90dc5e70fbf3d4bc6f6962b6abe2f7e3d3c8cbbfe55ff",
+      "bytes": 17708,
+      "sha256": "4675187aad744635616c76ba7e826e4f38f1eb6f36d3caf8226e2b08c1242b1a",
       "encoding": "base64+gzip",
-      "uncompressedBytes": 37617
+      "uncompressedBytes": 37673
     },
     "history": {
       "path": "history.json",
-      "bytes": 20914,
-      "sha256": "f919acfa8d8c8a7741d68c3f196345299c1d59914d8455a3ac26f40751e2af26"
+      "bytes": 20925,
+      "sha256": "262a63168ab0246ddfce7082b904191a68aeca841b5fdd54c5366f9fbcb3bc2b"
     },
     "catalogIndex": {
       "path": "../catalog/index.json",
       "bytes": 6914,
-      "sha256": "4eb1fc3fa42acc3bcf8299c392a08c7e811b27b3020b152bbc0e89611dc512a8"
+      "sha256": "2a613f43b58b06096af5863dac84729345f43435994ac8303ced3fb4bf03c9d0"
     }
   },
-  "initialDataBytes": 132054,
+  "initialDataBytes": 132214,
   "historySnapshotCount": 9,
   "historyAvailableFrom": "2026-12-12",
   "catalogShardCount": 19,
-  "catalogDetailBytes": 2021573,
+  "catalogDetailBytes": 2023710,
   "coordinateRule": "Stable ID/topic/category hash; stars and language weights never affect position.",
   "colorRule": "40% category + 60% byte-weighted GitHub Linguist languages in OKLab; missing byte data is reported and uses category color.",
   "luminosityRule": "Logarithmic GitHub star count; missing counts use minimum visible luminosity and are reported.",
-  "siteBytes": 16699765,
+  "siteBytes": 16731109,
   "siteBudgetState": "ok"
 }
