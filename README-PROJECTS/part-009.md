@@ -11,6 +11,7 @@ Generated from `data/catalog/projects.json`.
 - [remap](https://github.com/remondis-it/remap) — Libraries and Frameworks — A declarative mapping library to simplify testable object mappings.
 - [repmgr](https://github.com/EnterpriseDB/repmgr) — Data and Databases — A lightweight replication manager for PostgreSQL (Postgres)
 - [requery](https://github.com/requery/requery) — Data and Databases — requery - modern SQL based query & persistence for Java / Kotlin / Android
+- [research-brief-kit](https://github.com/lsszz2100/research-brief-kit) — Developer Tools — Zero-dependency Python CLI that turns one topic into a sourced Korean market-research brief as Markdown, a standalone HTML report and optional MP3 narration.
 - [resh](https://github.com/curusarn/resh) — Desktop Applications — RESH ❯❯ Contextual shell history for zsh and bash
 - [restoredrill](https://github.com/ahmadpiran/restoredrill) — Data and Databases — Proves your PostgreSQL and MySQL backups actually restore, before you find out the hard way.
 - [revapi](https://github.com/revapi/revapi) — Libraries and Frameworks — Revapi is an API analysis and change tracking tool written in Java. Its focus is mainly on Java language itself but it has been specifically designed to not be limited to just Java. API is much more than just java classes - also various con
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [spot](https://github.com/rauchg/spot) — Other Software — Tiny file search utility (bash)
 - [spotbugs](https://github.com/spotbugs/spotbugs) — Other Software — SpotBugs is FindBugs' successor. A tool for static analysis to look for bugs in Java code.
 - [spotless](https://github.com/diffplug/spotless) — Data and Databases — Keep your code spotless
-- [spring-ai](https://github.com/spring-projects/spring-ai) — Artificial Intelligence — An Application Framework for AI Engineering

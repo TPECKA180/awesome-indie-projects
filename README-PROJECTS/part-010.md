@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [spring-ai](https://github.com/spring-projects/spring-ai) — Artificial Intelligence — An Application Framework for AI Engineering
 - [spring-ai-alibaba](https://github.com/alibaba/spring-ai-alibaba) — Productivity — Agentic AI Framework for Java Developers
 - [spring-crud-generator](https://github.com/mzivkovicdev/spring-crud-generator) — Data and Databases — Generate production-ready Spring Boot backend boilerplate from a single YAML or JSON spec.
 - [spring-data-dynamic-query](https://github.com/tdilber/spring-data-dynamic-query) — Data and Databases — Unified Object base Dynamic Query for Sql, MongoDb, Elasticsearch with Auto Join, Auto Projection and so many advanced feature.
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [uncompyle](https://github.com/gstarnberger/uncompyle) — Other Software — Python decompiler
 - [undollar](https://github.com/xtyrrell/undollar) — Other Software — undollar eats the dollar sign in the command you just pasted into your terminal
 - [unplugin-icons](https://github.com/unplugin/unplugin-icons) — Other Software — 🤹 Access thousands of icons as components on-demand universally.
-- [Unsup-Im2Im](https://github.com/zsdonghao/Unsup-Im2Im) — Artificial Intelligence — Unsupervised Image to Image Translation with Generative Adversarial Networks

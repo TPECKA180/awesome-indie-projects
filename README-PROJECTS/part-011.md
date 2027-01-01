@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [Unsup-Im2Im](https://github.com/zsdonghao/Unsup-Im2Im) — Artificial Intelligence — Unsupervised Image to Image Translation with Generative Adversarial Networks
 - [up](https://github.com/shannonmoeller/up) — Developer Tools — Quickly navigate to a parent directory via tab-completion.
 - [upload-artifact](https://github.com/actions/upload-artifact) — Other Software — Public GitHub software project in Other Software.
 - [upload-release-asset](https://github.com/actions/upload-release-asset) — Libraries and Frameworks — An Action to upload a release asset via the GitHub Release API

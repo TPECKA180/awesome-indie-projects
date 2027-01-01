@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T18:25:42Z",
+  "generated_at": "2027-01-01T02:24:40Z",
   "projects": [
     {
       "added_at": "2026-12-06T17:18:47Z",
@@ -69517,6 +69517,50 @@
       },
       "archived": false,
       "pushed_at": "2026-12-30T21:56:23Z"
+    },
+    {
+      "repository_id": 1515669397,
+      "name": "research-brief-kit",
+      "url": "https://github.com/lsszz2100/research-brief-kit",
+      "description": "Zero-dependency Python CLI that turns one topic into a sourced Korean market-research brief as Markdown, a standalone HTML report and optional MP3 narration.",
+      "github_description": "",
+      "category": "Developer Tools",
+      "topics": [
+        "cli",
+        "html-report",
+        "python",
+        "research",
+        "tts"
+      ],
+      "github_topics": [
+        "cli",
+        "html-report",
+        "market-research",
+        "nimble",
+        "python",
+        "research",
+        "tts",
+        "you-com"
+      ],
+      "languages": [
+        "Python"
+      ],
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License"
+      },
+      "status": "active",
+      "added_at": "2027-01-01T02:24:40Z",
+      "author_user_id": 31720566,
+      "author_login": "lsszz2100",
+      "author_profile_url": "https://github.com/lsszz2100",
+      "verification_status": "Owner Verified",
+      "stargazers_count": 0,
+      "language_bytes": {
+        "Python": 56402
+      },
+      "archived": false,
+      "pushed_at": "2027-01-01T02:19:04Z"
     }
   ]
 }
