@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [unplugin-icons](https://github.com/unplugin/unplugin-icons) — Other Software — 🤹 Access thousands of icons as components on-demand universally.
 - [Unsup-Im2Im](https://github.com/zsdonghao/Unsup-Im2Im) — Artificial Intelligence — Unsupervised Image to Image Translation with Generative Adversarial Networks
 - [up](https://github.com/shannonmoeller/up) — Developer Tools — Quickly navigate to a parent directory via tab-completion.
 - [upload-artifact](https://github.com/actions/upload-artifact) — Other Software — Public GitHub software project in Other Software.

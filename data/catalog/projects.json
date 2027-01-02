@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T02:24:40Z",
+  "generated_at": "2027-01-02T02:30:56Z",
   "projects": [
     {
       "added_at": "2026-12-06T17:18:47Z",
@@ -69561,6 +69561,67 @@
       },
       "archived": false,
       "pushed_at": "2027-01-01T02:19:04Z"
+    },
+    {
+      "repository_id": 1447981796,
+      "name": "Nuri",
+      "url": "https://github.com/lsszz2100/Nuri",
+      "description": "Open-source Windows AI browser that does web and PC tasks step by step with your own AI subscription; backs up and restores task history as JSON.",
+      "github_description": "",
+      "category": "Desktop Applications",
+      "topics": [
+        "ai-agent",
+        "ai-browser",
+        "computer-use",
+        "desktop-app",
+        "electron"
+      ],
+      "github_topics": [
+        "ai-agent",
+        "ai-browser",
+        "browser-automation",
+        "computer-use",
+        "desktop-app",
+        "electron",
+        "korean",
+        "playwright",
+        "windows"
+      ],
+      "languages": [
+        "Batchfile",
+        "C#",
+        "CSS",
+        "HTML",
+        "JavaScript",
+        "PowerShell",
+        "Shell",
+        "Swift",
+        "TypeScript"
+      ],
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License"
+      },
+      "status": "active",
+      "added_at": "2027-01-02T02:30:56Z",
+      "author_user_id": 31720566,
+      "author_login": "lsszz2100",
+      "author_profile_url": "https://github.com/lsszz2100",
+      "verification_status": "Owner Verified",
+      "stargazers_count": 18,
+      "language_bytes": {
+        "JavaScript": 666158,
+        "CSS": 458182,
+        "TypeScript": 135190,
+        "C#": 93228,
+        "HTML": 34654,
+        "Swift": 29359,
+        "PowerShell": 9948,
+        "Shell": 3788,
+        "Batchfile": 893
+      },
+      "archived": false,
+      "pushed_at": "2027-01-02T02:28:15Z"
     }
   ]
 }

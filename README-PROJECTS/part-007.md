@@ -79,6 +79,7 @@ Generated from `data/catalog/projects.json`.
 - [nozzlr](https://github.com/intrd/nozzlr) — Libraries and Frameworks — DEPRECATED, Nozzlr is a bruteforce framework, trully modular and script-friendly
 - [NTM-tensorflow](https://github.com/carpedm20/NTM-tensorflow) — Artificial Intelligence — "Neural Turing Machine" in Tensorflow
 - [nullaway](https://github.com/apache/nullaway) — Mobile Applications — A tool to help eliminate NullPointerExceptions (NPEs) in your Java code with low build-time overhead
+- [Nuri](https://github.com/lsszz2100/Nuri) — Desktop Applications — Open-source Windows AI browser that does web and PC tasks step by step with your own AI subscription; backs up and restores task history as JSON.
 - [nushell](https://github.com/nushell/nushell) — Developer Tools — A new type of shell
 - [nvim-plug](https://github.com/wsdjeg/nvim-plug) — Developer Tools — simple neovim plugin manager written in Lua
 - [nyagram](https://github.com/Kaleert/nyagram) — Libraries and Frameworks — Modern & Powerful Telegram-bot-api framework/library with custom features!
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [open-notebook](https://github.com/lfnovo/open-notebook) — Education — An Open Source implementation of Notebook LM with more flexibility and features
 - [open-source-ios-apps](https://github.com/dkhamsing/open-source-ios-apps) — Mobile Applications — :iphone: Collaborative List of Open-Source iOS Apps
 - [open-source-mac-os-apps](https://github.com/serhii-londar/open-source-mac-os-apps) — Desktop Applications — 🚀 Awesome list of open source applications for macOS. https://serhii-londar.github.io/open-source-mac-os-apps https://t.me/s/opensourcemacosapps
-- [opencode-litestream](https://github.com/ralphilius/opencode-litestream) — Data and Databases — OpenCode plugin that monitors and supervises Litestream continuous backup and point-in-time restore for the opencode.db SQLite database.
