@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [spotbugs](https://github.com/spotbugs/spotbugs) — Other Software — SpotBugs is FindBugs' successor. A tool for static analysis to look for bugs in Java code.
 - [spotless](https://github.com/diffplug/spotless) — Data and Databases — Keep your code spotless
 - [spring-ai](https://github.com/spring-projects/spring-ai) — Artificial Intelligence — An Application Framework for AI Engineering
 - [spring-ai-alibaba](https://github.com/alibaba/spring-ai-alibaba) — Productivity — Agentic AI Framework for Java Developers
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [typescript-action](https://github.com/actions/typescript-action) — Productivity — Create a TypeScript Action with tests, linting, workflow, publishing, and versioning
 - [UglifyJS](https://github.com/mishoo/UglifyJS) — Other Software — JavaScript parser / mangler / compressor / beautifier toolkit
 - [uncompyle](https://github.com/gstarnberger/uncompyle) — Other Software — Python decompiler
-- [undollar](https://github.com/xtyrrell/undollar) — Other Software — undollar eats the dollar sign in the command you just pasted into your terminal

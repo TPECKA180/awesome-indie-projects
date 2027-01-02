@@ -46,6 +46,7 @@ Generated from `data/catalog/projects.json`.
 - [scotty](https://github.com/scotty-web/scotty) — Web Applications — Haskell web framework inspired by Ruby's Sinatra, using WAI and Warp (Official Repository)
 - [screenpipe](https://github.com/screenpipe/screenpipe) — Artificial Intelligence — YC (S26) \| Screenpipe finds the work worth automating \| Continuously record computer work locally, discover recurring workflows, and hand the result to any agent you already use.
 - [scriptella-etl](https://github.com/scriptella/scriptella-etl) — Data and Databases — Lightweight, open-source Java ETL and script execution tool for data integration, database migration, and SQL automation using simple XML configuration.
+- [ScrollCadence](https://github.com/coderpan/ScrollCadence) — Developer Tools — Zero-dependency Swift 6 AppKit diagnostic package and CLI that compares macOS scroll-event timestamps against handler arrival timing on 60 Hz and 120 Hz pipelines.
 - [sealed-env](https://github.com/davidalmeidac/sealed-env) — Security and Privacy — Encrypted .env files with TOTP unsealing for production deploys. Cross-stack (Node + Java). Zero deps. Defends against npm supply-chain attacks.
 - [SecGen](https://github.com/cliffe/SecGen) — Security and Privacy — Create randomly insecure VMs
 - [secure](https://github.com/TypeError/secure) — Security and Privacy — Modern Python library for HTTP security headers with safe defaults, configurable presets, and first-class ASGI/WSGI middleware (FastAPI, Django, Flask, Shiny, and more).
@@ -101,4 +102,3 @@ Generated from `data/catalog/projects.json`.
 - [spock](https://github.com/pgEdge/spock) — Other Software — Logical multi-master PostgreSQL replication
 - [spoon](https://github.com/INRIA/spoon) — Libraries and Frameworks — Spoon is a metaprogramming library to analyze and transform Java source code. :spoon: is made with :heart:, :beers: and :sparkles:. It parses source files to build a well-designed AST with powerful analysis and transformation API.
 - [spot](https://github.com/rauchg/spot) — Other Software — Tiny file search utility (bash)
-- [spotbugs](https://github.com/spotbugs/spotbugs) — Other Software — SpotBugs is FindBugs' successor. A tool for static analysis to look for bugs in Java code.

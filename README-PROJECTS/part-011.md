@@ -2,6 +2,7 @@
 
 Generated from `data/catalog/projects.json`.
 
+- [undollar](https://github.com/xtyrrell/undollar) — Other Software — undollar eats the dollar sign in the command you just pasted into your terminal
 - [unplugin-icons](https://github.com/unplugin/unplugin-icons) — Other Software — 🤹 Access thousands of icons as components on-demand universally.
 - [Unsup-Im2Im](https://github.com/zsdonghao/Unsup-Im2Im) — Artificial Intelligence — Unsupervised Image to Image Translation with Generative Adversarial Networks
 - [up](https://github.com/shannonmoeller/up) — Developer Tools — Quickly navigate to a parent directory via tab-completion.
