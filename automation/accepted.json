@@ -133,7 +133,8 @@
       "owner_id": 31720566,
       "body_sha256": "c1331fd4e4d22ec5a458759948c32b3207b71bb8d6ee519407cb946edb5a6c33",
       "day": "2027-01-02",
-      "version": "2e3c8607f0f63041473985d3a88906cfedb289fee777ec98b03f0973159170a5"
+      "version": "2e3c8607f0f63041473985d3a88906cfedb289fee777ec98b03f0973159170a5",
+      "completed": true
     }
   ]
 }

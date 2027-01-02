@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "checked_at": "2027-01-02T02:30:56Z",
-  "status": "prepared",
+  "status": "published",
   "daily_limit": 10,
   "decisions_today": 1,
   "this_run": {
@@ -20,5 +20,8 @@
   "evaluation_seconds_max": 1.292,
   "prepare_seconds": 11.009,
   "prepared_at": "2027-01-02T02:31:07Z",
-  "run_url": "https://github.com/TPECKA180/awesome-indie-projects/actions/runs/53236102169"
+  "run_url": "https://github.com/TPECKA180/awesome-indie-projects/actions/runs/53236102169",
+  "deployed_version": "2e3c8607f0f63041473985d3a88906cfedb289fee777ec98b03f0973159170a5",
+  "publication_verified_at": "2027-01-02T02:31:48Z",
+  "deployment_and_verification_seconds": 41.371
 }
